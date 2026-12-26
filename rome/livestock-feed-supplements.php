@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Rome | Varah";
-  $description = "Livestock feed supplement range from India for Rome sheep, goat, beef and dairy farms, feed firms, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Rome importers, feed firms, vets, sheep, goat, beef and dairy farms: rumen, bloat and iron, by Varah.";
   $keyword = "Livestock Feed Supplements manufacturer in Rome,Livestock Feed Supplements supplier in Rome,Livestock Feed Supplements exporter in Rome,Third party manufacturing of livestock feed supplements in Rome,Private label livestock feed supplements in Rome";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Rome</h1>
-                    <p class="vpro-product-subtitle">Put Your Hand Into the Stone Mouth and Tell a Lie, and It Will Bite It Off, So People Say, and Then They Hesitate</p>
+                    <p class="vpro-product-subtitle">Support for Ruminants Between Summer Stubble, Autumn Grass and Winter Concentrate</p>
 
                     <div class="vpro-product-features">
-                        <p>A round face, as tall as a man, holes for eyes, a beard, a mouth that's worn smooth. Presumably it was a drain cover. There's a queue in front of it. Grown-ups giggle, push up their sleeves, and just before their fingers are in they stop for a moment and think about something. You can see it. For sheep, goat, beef and dairy farms, feed firms, vets and importers that need a livestock feed supplement manufacturer in Rome, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Small errors in the amount of grain or pellets can upset a flock within hours. Weighing feed, dividing meals and offering hay first are simple habits that prevent many losses. For sheep, goat, beef and dairy farms, feed firms, vets and importers that need a livestock feed supplement manufacturer in Rome, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For milking ewes, goats, hill cattle, fatteners and dry cows</li>
                             <li><i class="fas fa-check"></i> For pasture, hay, straw, barley, oats and pellets</li>
-                            <li><i class="fas fa-check"></i> For summer drought, autumn flush, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> Hand in, and no fibs</li>
+                            <li><i class="fas fa-check"></i> For summer drought, autumn grass, weaning and transport</li>
+                            <li><i class="fas fa-check"></i> Used beside measured feed changes</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Stone Face</h2>
-                    <p class="vpro-science-desc">Your turn.</p>
+                    <h2 class="vpro-science-title">Three Demanding Periods in the Year</h2>
+                    <p class="vpro-science-desc">Each has its own rumen risk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Mouth</h3>
-                                <p>Teeth, cud, smell. It never lies.</p>
+                                <h3>October</h3>
+                                <p>Fast-growing grass contains much water and protein but little fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hand</h3>
-                                <p>A daily check, at the front.</p>
+                                <h3>December</h3>
+                                <p>Milking ewes receive more concentrate to support milk for cheese.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Queue</h3>
-                                <p>Animals waiting at the trough.</p>
+                                <h3>Spring</h3>
+                                <p>Wet clover can cause bloat, especially in hungry animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Reach, Answer</h2>
+      <h2>Measure Every<br>Change</h2>
       <p>
-        Honestly.
+        Replace estimates with real quantities.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          What did they really eat today?
+          Check how many grams a bucket or scoop contains.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Reach</h3>
+        <h3>Step 2: Divide</h3>
         <p>
-          Look at cud, dung and belly.
+          Split concentrate into several meals with roughage available.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Answer</h3>
+        <h3>Step 3: Inspect</h3>
         <p>
-          Change what the mouth tells you.
+          Look for soft grey dung, whole grains and reduced cud chewing.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Did You Think Of Just Then?</h2>
-                <p>I only gave them a little more barley. A livestock feed supplement manufacturer in Rome's market hears that sentence often, and always with a slight pause before it. How much's a little? Weighed, or by the bucket? Since when? The rumen knows it already, it's in the dung, grey, soft, with whole grains.</p>
-                <p>The dangerous weeks: October, when it rains after four months of drought and the hills go green in ten days. The grass is water and protein, there's hardly any fibre in it. Hay before going out, fewer hours, clostridial vaccine beforehand. Then December, when ewes with full udders are given pellets by the kilo so there'll be milk for cheese: in portions, at milking, not more than a few hundred grams in one go. And spring clover, wet, that's bloat.</p>
-                <p>Cattle on the hills in August: hay, protein, water. No bag can replace that.</p>
-                <p>For a changeover yeast, enzymes or herbs may be of use for the label's days, if they're authorised for the species. The importer looks. For mild bloat there's the 100 ml bottle, on advice, if cleared. If she can't get her breath: vet.</p>
-                <p>Copper: sheep, every bag, every time.</p>
-                <p>Put it in. The cardboard's as high as the door, the girl's painted a face on it, with a hole for a mouth, and behind it sits the vet on a stool. The uncle goes first. Hand in. How much barley did you give them? A little. SNAP. Ow! That was a clothes peg. How much? A bucket. For how many? Four. Since when? Since, well, yesterday. SNAP. Since Sunday! he shouts. All at once? He looks at his hand, which he's quite fond of. All at once, he says in a small voice. The peg stays open. So, says the mouth: hay, today and tomorrow, and barley down to a cup, then a bit more every three days. In that time something from a packet, nine days, for the stomach. Now the nephew. Did you shut the gate to the clover? There's a long pause. He's thinking. You can hear him. He pulls his hand out and runs. Good, says the vet. The grandmother puts her arm in as well, up to the elbow, calmly. The mouth's got no questions. In the film that everybody knows the actor pulled his hand out and it was gone, up his sleeve, and the actress screamed for real, nobody had told her. They only shot it once. Since then the queue's been round the block. Most people take a photo and leave quickly. The attendant says that some come back alone towards evening, without a camera.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke and worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's for nine days, if the answer was honest. How much's a little?</p>
+                <h2>Safe Feeding of Flocks and Herds in Central Italy</h2>
+                <p>Many digestive problems begin with an unmeasured increase in feed. A livestock feed supplement manufacturer in Rome's market should ask for grams per head and number of meals, not only the name of the concentrate. A few extra scoops may be harmless for one group and dangerous for another. Weighing the ration again is often the quickest way to find the cause of soft dung or falling milk.</p>
+                <p>Autumn grass is a sharp change after months of dry pasture. Feed hay in the morning, limit the first grazing hours and extend them over two to three weeks. Ask the vet about vaccination against clostridial diseases well before the rain is expected. Sudden deaths in good animals must be investigated, since several diseases can look alike.</p>
+                <p>Milking ewes should receive pellets or cereals in modest portions. A common practical limit is about 300 to 400 grams per meal, although the diet as a whole decides what is safe. Long hay or other suitable fibre protects chewing and rumen function. Yeast may be considered if it is permitted for sheep and used as directed.</p>
+                <p>Beef cattle on hill pasture need a plan for August. When grass is dry, protein, energy and water usually limit them before a herbal product can help. Provide hay or suitable feed, check springs and tanks, and reduce the number of animals if pasture is exhausted. Minerals can be added after the base diet is secured.</p>
+                <p>Clover and lucerne can cause foam in the rumen. For mild bloat, the 100 ml item may be given on veterinary advice, if the product has been cleared for that use. An animal that struggles to breathe is in immediate danger. Call the vet, remove the rest of the group from the field and stay with the animal.</p>
+                <p>Transport, weaning and mixing of groups reduce feed intake. Provide hay, water, rest and familiar feed before and after the event. Stress products can support a short period but cannot correct crowding or rough handling. For every sheep product, read copper together with the other feeds.</p>
+                <p>Daily elements are covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery after worms or fluke by <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should have a defined role in a ration that is weighed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Rome</h2>
-                <p>Weigh a little, then write: a livestock feed supplement supplier in Rome would like grams, not buckets. Species, weight, head, date of the rain.</p>
-                <p>Shepherds' co-ops order in August for October. A livestock feed supplement that comes in November has missed the flush.</p>
-                <p>Live yeast stays cool.</p>
-                <p>The next questions:</p>
+                <p>Please send feed quantities before and after the planned change. A livestock feed supplement supplier in Rome can identify risky steps and discuss whether rumen support is suitable.</p>
+                <p>Feed firms may include an item in a seasonal programme. A livestock feed supplement for autumn grazing should reach farms before the first long rain, with directions for each species.</p>
+                <p>Store herbs, yeast and powders in their original closed packs.</p>
+                <p>Other products for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Feed firms might carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a face of their own</a>.</p>
+                <p>Co-ops and feed firms may create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a seasonal product of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Rome</h2>
-                <p>Yeast by strain, enzymes, herbs, category, Italian text: importer. If you need a livestock feed supplement exporter in Rome, have the strain checked over the winter.</p>
-                <p>At the end of the queue: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Snap? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs may be feed materials, additives or unsuitable, depending on type and use. A buyer who needs a livestock feed supplement exporter in Rome should let the importer review each plant, enzyme and yeast by name.</p>
+                <p>Order preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>How much concentrate do your animals receive per meal? <a href="../contact-us.php" title="Contact Us">Send us the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much pellet can a milking ewe have at once?</span>
+                        <span>How much pellet feed can a milking ewe have at once?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rule not more than about 300 to 400 grams per meal, with hay. Have the day's total calculated.</p>
+                        <p>A common limit is about 300 to 400 grams per meal, with hay available. Have the total daily ration calculated.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do sheep die after the first autumn rain?</span>
+                        <span>Why can sheep die after the first autumn rain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often enterotoxaemia or bloat. Vaccinate before, give hay first, graze for short times.</p>
+                        <p>Enterotoxaemia and bloat are possible causes. Vaccinate in advance, offer hay first, limit grazing and have deaths examined.</p>
                     </div>
                 </div>
 
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some as feed materials, some as additives, some not. A livestock feed supplement supplier in Rome should leave that to the importer.</p>
+                        <p>It depends on the plant, category and species. A livestock feed supplement supplier in Rome should provide details so that the importer can decide.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By dose and days. Contact us as a livestock feed supplement exporter in Rome for the sum.</p>
+                        <p>It can be calculated from dose and days. Contact us as a livestock feed supplement exporter in Rome with both figures.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much pellet can a milking ewe have at once?",
+      "name": "How much pellet feed can a milking ewe have at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rule not more than about 300 to 400 grams per meal, with hay. Have the day's total calculated."
+        "text": "A common limit is about 300 to 400 grams per meal, with hay available. Have the total daily ration calculated."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do sheep die after the first autumn rain?",
+      "name": "Why can sheep die after the first autumn rain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often enterotoxaemia or bloat. Vaccinate before, give hay first, graze for short times."
+        "text": "Enterotoxaemia and bloat are possible causes. Vaccinate in advance, offer hay first, limit grazing and have deaths examined."
       }
     },
     {
@@ -332,7 +332,7 @@
       "name": "Can herbs be used in the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some as feed materials, some as additives, some not. A livestock feed supplement supplier in Rome should leave that to the importer."
+        "text": "It depends on the plant, category and species. A livestock feed supplement supplier in Rome should provide details so that the importer can decide."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Is there a pack for 200 ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By dose and days. Contact us as a livestock feed supplement exporter in Rome for the sum."
+        "text": "It can be calculated from dose and days. Contact us as a livestock feed supplement exporter in Rome with both figures."
       }
     }
   ]

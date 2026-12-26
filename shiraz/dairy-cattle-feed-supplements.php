@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Shiraz | Varah";
-  $description = "Dairy cattle feed supplements from India for Shiraz dairies, co-ops, vets, feed mills and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Shiraz dairies, cooperatives and vets. Varah Healthcare offers energy, calcium, udder and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Shiraz,Dairy Cattle Feed Supplements supplier in Shiraz,Dairy Cattle Feed Supplements exporter in Shiraz,Third party manufacturing of dairy cattle feed supplements in Shiraz,Private label dairy cattle feed supplements in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">On the Edge of the Desert They Made Ice in January, Stored It Under a Clay Dome, and in August There Was Still Some Left</p>
+                    <p class="vpro-product-subtitle">Summer Planning and Lactation Support for Dairies in Fars Province</p>
 
                     <div class="vpro-product-features">
-                        <p>A cone of mud, as high as a church, walls two metres thick. Beside it a long wall that gives shade, and a shallow basin. On clear winter nights they let water in, a finger deep. By dawn: ice. Break it up, down with it into the pit, straw, the next layer, straw. In summer they sold it by the bowl, with syrup and thin noodles. Outside it was forty-two degrees. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Shiraz, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farms near Shiraz need to prepare for summer months before the heat arrives. Forage stocks, shade, water and the ration for fresh cows decide how much milk is lost. For dairies, cooperatives, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Shiraz, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large dry-lot dairies, small farms and rearing units</li>
-                            <li><i class="fas fa-check"></i> For maize silage, lucerne, straw, barley, bran and by-products</li>
-                            <li><i class="fas fa-check"></i> For heat, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Laid down in January, for August</li>
+                            <li><i class="fas fa-check"></i> For family dairies, cooperatives and larger units</li>
+                            <li><i class="fas fa-check"></i> For rations with maize silage, straw and lucerne</li>
+                            <li><i class="fas fa-check"></i> Products grouped by calving, peak and breeding</li>
+                            <li><i class="fas fa-check"></i> Source of fat stated on request</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Clay Dome</h2>
-                    <p class="vpro-science-desc">Brr. In August!</p>
+                    <h2 class="vpro-science-title">Tasks Before the First Hot Week</h2>
+                    <p class="vpro-science-desc">Complete them during spring.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ice</h3>
-                                <p>Silage, condition. Laid in on time.</p>
+                                <h3>Forage Stock</h3>
+                                <p>Calculate silage and hay until the next harvest, with a reserve.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Straw</h3>
-                                <p>Fibre between the layers. It keeps.</p>
+                                <h3>Shade and Air</h3>
+                                <p>Repair roofs, clean fans and include the dry-cow area.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bowl</h3>
-                                <p>Extras. One each, for those who need it.</p>
+                                <h3>Water Supply</h3>
+                                <p>Add troughs so that cows do not wait after milking.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Freeze,<br>Layer, Serve</h2>
+      <h2>Three Feeding<br>Periods to Manage</h2>
       <p>
-        A finger deep.
+        Each period has its own target.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Freeze</h3>
+        <h3>Step 1: Fresh Cows</h3>
         <p>
-          Store good fodder when there is some.
+          Raise intake steadily and check for ketosis.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Layer</h3>
+        <h3>Step 2: Peak Milk</h3>
         <p>
-          Build a ration with fibre and energy.
+          Balance energy, fibre and protein with forage tests.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Late Lactation</h3>
         <p>
-          Share it out by stage, in the cool.
+          Restore body condition without making cows fat.
         </p>
       </div>
     </div>
@@ -192,14 +192,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Have You Laid Down for August?</h2>
-                <p>Everybody thinks of August in August. A dairy cattle feed supplements manufacturer in Shiraz's market asks in January. Are the shade roofs running north to south? Are the fans clean? Is there silage for fourteen months, not for ten? And cows that'll be dry in July: is there shade for them too? They get forgotten, and in October they give two litres less for that.</p>
-                <p>Heat takes away the appetite. So the ration needs to be denser, without getting sour: good roughage, less of it, protected fat for the fresh high yielders if the nutritionist's worked it in, more potassium, sodium, magnesium according to the water test. Feed at four in the morning and at nine at night. Water with no queue.</p>
-                <p>Calving in the heat: a calm shaded pen, ketone test, a vet on call.</p>
-                <p>Aflatoxin in maize, bread waste and cottonseed gets into milk. Test, reject.</p>
-                <p>Udder: dry beds, dip, a culture before antibiotics. Our udder item's feed, it doesn't treat anything.</p>
-                <p>Fetch some ice. The coal shed's the ice house, it's January, the uncle's got forty baking trays of water standing outside, and they've frozen. And now down with it? asks the girl. No hurry, he says, it's cold after all. In March he remembers. Forty trays of water. In August he sits there with an empty bowl and his tongue out, that's the high yielder in pen three. So again. The moment it's frozen it goes down, crack, a layer, straw, says the vet, a hand deep, that's what holds it, a layer, straw. Door shut, sack in front, and nobody goes in to look. Nobody. The uncle's sitting on his hands from April to July. On the hottest day the grandmother opens up, just a crack. It's coming up like breath. Everybody gets a bowl, by the slip: the ones who've just had calves a full one, with a spoonful of something extra on top, for ten weeks, the ones in the middle a small one, the dry ones shade. He holds it against his forehead first. The domes are empty now, birds live in them, there's a fridge in every kitchen. One very old man used to break the ice as a boy, at five in the morning, with his father. He was taken there by a grandchild, in July. He put his hand flat on the wall inside, high up. We got as far as here, he said, in the good year.</p>
-                <p>In every layer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the spoonful on top. How high does your ice come?</p>
+                <h2>Preparing Dairy Herds for Hot Summers</h2>
+                <p>Milk lost in August is often decided in spring. A dairy cattle feed supplements manufacturer in Shiraz's market should ask about shade, silage and calving dates several months before the hot season. If many cows calve in July, the farm needs more cooling and closer observation at that time. Shifting some inseminations may ease this pressure in the following year.</p>
+                <p>Cows that are dry in summer also need shade and water. Heat during the last weeks of pregnancy can reduce milk in the next lactation and lead to lighter calves. These cows are easily forgotten because they do not appear in the daily milk record.</p>
+                <p>A hot cow eats less, so each kilogram of feed has to provide more nutrients. The mistake is to add a lot of grain quickly. Good forage, bypass fat for selected cows and a proper level of potassium, sodium and magnesium are safer. Take the water analysis into account before salt is increased.</p>
+                <p>Offer the larger part of the ration in the early morning and late evening. Remove old feed, since silage heats and spoils within hours in summer. If the feed table smells sour at noon, smaller and more frequent portions are needed.</p>
+                <p>Family dairies with five or ten cows can use the same principles at low cost. A roof of straw mats, a full trough and evening feeding help every cow. A measured supplement for the two fresh cows is often wiser than a little for all.</p>
+                <p>Compare summer and winter milk for the same months each year. A smaller difference shows that shade, water and feeding changes were worth the effort. If fertility falls after a hot period, ask the vet to examine cows before buying a breeding product. Eggs damaged by heat may affect conception for several weeks afterwards.</p>
+                <p>Bread waste, cottonseed and maize should be tested for aflatoxin, because part of it can pass into milk. For the udder, dry beds and clean milking are the foundation. Our udder item is a feed supplement, and mastitis needs a veterinarian.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily balance, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for the calving period and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> when silage or pasture changes. Dairy cattle feed supplements help most when the farm has already solved shade, water and forage.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to large and small dairy herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +218,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Shiraz</h2>
-                <p>Silage in tonnes, square metres of shade, water analysis: a dairy cattle feed supplements supplier in Shiraz opens the dome a crack with that. Litres, groups, days in milk.</p>
-                <p>Large herds have their nutritionists. Dairy cattle feed supplements get to them as an analysis sheet, not as a promise.</p>
-                <p>In the coolest room. Fat runs at forty.</p>
-                <p>From the same pit:</p>
+                <p>We ask for calving months, number of dry cows, silage stock and milk per cow. A dairy cattle feed supplements supplier in Shiraz can then plan quantities for the critical weeks and not for the entire year.</p>
+                <p>Milk cooperatives may distribute small measured packs together with a feeding card. Dairy cattle feed supplements become easier to compare when all members record the same figures.</p>
+                <p>Do not leave liquids or fat products in a parked vehicle.</p>
+                <p>Combine with these product groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +230,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might store <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Cooperatives can prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy pack for members</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +241,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Shiraz</h2>
-                <p>First the buyer's legal, bank, insurance and transport advisers, then our own check. Fat source and halal evidence come after. If you need a dairy cattle feed supplements exporter in Shiraz, please don't plan August around us before then.</p>
-                <p>Under the dome: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Brr? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The origin of fats, vitamins and herbs should be part of the first technical request. A dairy cattle feed supplements exporter in Shiraz ought to answer it in writing for each item.</p>
+                <p>Learn how an order is prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export steps</a>.</p>
+                <p>How many cows calve this summer? <a href="../contact-us.php" title="Contact Us">Send us your plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +259,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows need shade most?</span>
+                        <span>Which cows need shade most urgently?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>All, but fresh cows and dry cows in the last weeks first. Both pay it back in milk.</p>
+                        <p>All cows need it. Fresh cows and dry cows in their last weeks should have the best places.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is feeding at night worthwhile?</span>
+                        <span>Is feeding at night worthwhile in summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In heat, yes. They eat more when it's cool, and it stays fresher.</p>
+                        <p>Yes. Cows eat more in cooler hours, and the feed stays fresh for longer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does protected fat help against heat?</span>
+                        <span>Does bypass fat help in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It adds energy without fibre heat, for some cows. A dairy cattle feed supplements supplier in Shiraz should leave the sum to your nutritionist.</p>
+                        <p>It adds energy with little heat from fermentation. A dairy cattle feed supplements supplier in Shiraz should leave the amount to your nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Where does the fat come from?</span>
+                        <span>Can you state where the fat comes from?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We state the source for each item. Contact us as a dairy cattle feed supplements exporter in Shiraz for the sheet.</p>
+                        <p>Ask for the source of each item. Contact us as a dairy cattle feed supplements exporter in Shiraz for the data sheet.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +308,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows need shade most?",
+      "name": "Which cows need shade most urgently?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "All, but fresh cows and dry cows in the last weeks first. Both pay it back in milk."
+        "text": "All cows need it. Fresh cows and dry cows in their last weeks should have the best places."
       }
     },
     {
       "@type": "Question",
-      "name": "Is feeding at night worthwhile?",
+      "name": "Is feeding at night worthwhile in summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In heat, yes. They eat more when it's cool, and it stays fresher."
+        "text": "Yes. Cows eat more in cooler hours, and the feed stays fresh for longer."
       }
     },
     {
       "@type": "Question",
-      "name": "Does protected fat help against heat?",
+      "name": "Does bypass fat help in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It adds energy without fibre heat, for some cows. A dairy cattle feed supplements supplier in Shiraz should leave the sum to your nutritionist."
+        "text": "It adds energy with little heat from fermentation. A dairy cattle feed supplements supplier in Shiraz should leave the amount to your nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "Where does the fat come from?",
+      "name": "Can you state where the fat comes from?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We state the source for each item. Contact us as a dairy cattle feed supplements exporter in Shiraz for the sheet."
+        "text": "Ask for the source of each item. Contact us as a dairy cattle feed supplements exporter in Shiraz for the data sheet."
       }
     }
   ]

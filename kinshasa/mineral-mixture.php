@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Kinshasa | Varah Healthcare";
-  $description = "Mineral mixture from India for Kinshasa traders, goat, sheep, cattle and dairy keepers, ranches and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture for Kinshasa cattle ranches, dairies, goat and sheep farms and importers from Varah Healthcare, India: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Kinshasa,Mineral Mixture supplier in Kinshasa,Mineral Mixture exporter in Kinshasa,Third party manufacturing of mineral mixture in Kinshasa,Private label mineral mixture in Kinshasa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Kinshasa</h1>
-                    <p class="vpro-product-subtitle">Under the Country Lies Half the Periodic Table, and the Goat Licks the Wall</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus and Zinc for Ranch Herds, Goats and Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Copper, cobalt, tin, gold: half the world digs here for what goes into its telephones. Up above, on a sandy plateau, a goat stands in poor grass and scrapes at the plaster with her teeth. She does not want a telephone. For traders, goat, sheep, cattle and dairy keepers, ranches and importers that need a mineral mixture manufacturer in Kinshasa, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Large areas of savanna near Kinshasa grow on sandy soils with limited nutrients. By-products can add useful minerals, but they may also create an imbalance if nobody calculates the ration. For ranches, dairies, goat and sheep farms, traders and importers that need a mineral mixture manufacturer in Kinshasa, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India for ruminant feeding.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For goats, copper-checked sheep, cattle and calves</li>
-                            <li><i class="fas fa-check"></i> For savanna grass, peel, leaves and palm kernel cake</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> The right grams, not the richest ground</li>
+                            <li><i class="fas fa-check"></i> For ranches, dairies, goat and sheep farms</li>
+                            <li><i class="fas fa-check"></i> Calcium 25.5%, phosphorus 12.75%, zinc 9000 mg per kg</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus added</li>
+                            <li><i class="fas fa-check"></i> Retail and farm packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Plateau</h2>
-                    <p class="vpro-science-desc">Take your hat off.</p>
+                    <h2 class="vpro-science-title">Minerals From Different Feed Sources</h2>
+                    <p class="vpro-science-desc">Add all sources before choosing a mixture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Deep Below</h3>
-                                <p>Riches. No goat gets there.</p>
+                                <h3>Pasture</h3>
+                                <p>Phosphorus and other minerals often fall as grass matures.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sand</h3>
-                                <p>Washed out by rain.</p>
+                                <h3>Palm Kernel Cake and Bran</h3>
+                                <p>Both add phosphorus, and palm kernel cake may add copper.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Trough</h3>
-                                <p>Here is where you can act.</p>
+                                <h3>Salt</h3>
+                                <p>It supplies sodium but cannot replace a balanced mixture.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look Down,<br>Look Up, Fill</h2>
+      <h2>Calculate the<br>Monthly Requirement</h2>
       <p>
-        With a small spoon.
+        A clear figure makes ordering easier.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look Down</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          What kind of soil is it?
+          Separate adult cattle, young stock, goats and sheep.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look Up</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          What does the grass hold?
+          Use the suitable daily amount and the number of days.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Add a Reserve</h3>
         <p>
-          Top up what is missing.
+          Allow for delivery time without storing more than shelf life permits.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Rich Ground, Poor Grass</h2>
-                <p>The savanna round the capital grows on sand that's been washed out by the rain for thousands of years. What's in the mines a thousand kilometres away doesn't help this grass. A mineral mixture manufacturer in Kinshasa's market has to say that to people who can't believe it: animals here often lack phosphorus, and frequently zinc and calcium too.</p>
-                <p>Raw ore, coloured stones and battery powder are never feed, whatever's told at the market. They contain substances which poison.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, plus vitamins and lactobacillus. As a guide, adult cattle get 40 to 50 grams a day, goats, sheep and calves 20 to 25. The label counts, and it's for ruminants.</p>
-                <p>Palm kernel cake brings a good amount of phosphorus, and often a lot of copper as well. That's critical for sheep, so add it up before you mix.</p>
-                <p>Give salt separately. In humid air store the bag closed, on wood, with a clip, and take only a week's supply out.</p>
-                <p>Dig for treasure. In a big box of sand somebody's buried shiny things: copper wire, a coin, an old battery, a silver button, and quite near the top, wrapped in a banana leaf, a small bag of grey powder. The children may dig, with spoons, and shout when they've got something. The copper wire! A coin! They lay it all out in front of a goat. She sniffs at the wire, tries the button, spits it out, and looks at them. The battery's taken away at once, that's poison, for goats and for children. Now somebody finds the leaf with the powder and is about to throw it over his shoulder. Stop! Open it. A pinch in some bran, under her nose. She licks the bowl clean and then looks for more under the bowl. General silence. So it's the ugliest find that counts. Now weigh it: how much is a pinch really? Nine grams. She should have twenty or so by the label, that's two good pinches and a little one, so let's have a proper measure. Cut a tin down until it holds exactly this much, level with the rim, and scratch a goat on it. The cow gets a bigger one with a cow. Afterwards you may bury the treasures again for the next lot of children, but not the battery. And the little tin hangs on a nail beside the wall she's been scraping at. In four weeks have a look to see if there are new tooth marks. The copper wire's already been sold, by the way. Someone was quick.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Goats in general: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is the ugly treasure. How many grams does your pinch have?</p>
+                <h2>Balanced Minerals for Pasture and By-Products</h2>
+                <p>The Democratic Republic of the Congo is known for mineral mining, but ore and coloured stone are not animal feed. They may contain lead, arsenic or other harmful substances. A mineral mixture manufacturer in Kinshasa should offer controlled ingredients and a declared composition. Farms must use only products labelled for animals and keep industrial powders away from feed stores.</p>
+                <p>Our formula lists calcium at 25.5%, phosphorus at 12.75% and zinc at 9000 mg per kilogram. Vitamins and lactobacillus are also included. Adult cattle generally receive 40 to 50 grams a day, and calves, sheep and goats receive 20 to 25 grams. An adviser should adjust the plan for small animals, high milk yield or unusual feeds.</p>
+                <p>A ranch with 100 adult cattle would need about 4 to 5 kilograms each day at the general rate. This equals around 120 to 150 kilograms in thirty days. Calculate calves separately and compare real use every week. If much more disappears, check dominant animals, rain damage and whether the mixture has been spilled or stolen.</p>
+                <p>By-products change the balance. Bran contains a high share of phosphorus, and palm kernel cake may add enough copper to concern sheep owners. Calcium, phosphorus and copper should be calculated for the full ration. The same mixture is not automatically right for a ranch cow and a stall-fed sheep.</p>
+                <p>Ranch feeding points should be dry, covered and easy to inspect. Spread the daily amount so that quieter animals can reach it. A free-choice lick may need another formula because intake is difficult to control. Give clean water and separate salt when the ration requires it. Do not add urea without trained supervision.</p>
+                <p>High-yielding dairy cows need special attention in the weeks before calving. A calcium-rich product may be unsuitable for them at that time. Separate dry cows and ask an adviser to set their minerals. Return to the lactation plan after calving, when appetite, milk yield and health can be judged.</p>
+                <p>Ruminant digestion is covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture should be ordered from a calculated requirement and stored so that the last bag remains as dry and traceable as the first. Poultry need a different premix and must not receive this one.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For poor savanna grass and by-product feeds</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Kinshasa</h2>
-                <p>Inform a mineral mixture supplier in Kinshasa about species, numbers, soil, share of palm cake, salt, and the road to the ranch.</p>
-                <p>One-kilo bags are right for town goats, twenty for ranches. Mineral mixture should always be sold sealed and with a measure.</p>
-                <p>Keep dry stock for the rainy months.</p>
-                <p>Other treasures:</p>
+                <p>Ranches can send stock numbers, average weights, by-products and present mineral use. A mineral mixture supplier in Kinshasa can calculate the monthly need and compare it with suitable bag sizes.</p>
+                <p>Small keepers should weigh the daily amount once and mark a clean measuring cup. Mineral mixture is easier to feed correctly when the measure remains with the original bag.</p>
+                <p>Close the inner liner after every use and keep bags on dry boards.</p>
+                <p>Other support for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals at risk, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Traders can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bag with their own mark</a>.</p>
+                <p>Ranch suppliers and mills may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Kinshasa</h2>
-                <p>Levels, culture, species, certificates and label are checked by the importer. If you need a mineral mixture exporter in Kinshasa, give pack, tonnage and delivery area.</p>
-                <p>The way out of the box is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who's got the wire? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for the specification, batch analysis and phosphate source during the first review. If you need a mineral mixture exporter in Kinshasa, the importer should also confirm the acceptable label values and unit format.</p>
+                <p>Packing for the port and inland route is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you need a monthly calculation? <a href="../contact-us.php" title="Contact Us">Send your livestock numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I feed ground-up ore or coloured stone?</span>
+                        <span>Can ground ore or coloured stone be fed as a mineral?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Never. Such material can contain lead, cobalt and other harmful substances. Use only products labelled for animals.</p>
+                        <p>Never. It can contain lead, arsenic and other harmful substances. Use only products made and labelled for animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is palm kernel cake a problem for sheep?</span>
+                        <span>Is palm kernel cake a risk for sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be, because of copper. A mineral mixture supplier in Kinshasa should count all sources before recommending anything.</p>
+                        <p>It can be, because of its copper content. A mineral mixture supplier in Kinshasa should include every feed source in the calculation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I measure without a scale?</span>
+                        <span>How can a daily amount be measured without a scale at home?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weigh once in a shop and mark a tin. Then fill it level each day.</p>
+                        <p>Weigh the correct amount once in a shop and mark a clean cup. Fill it to that mark every day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why does the powder go lumpy?</span>
+                        <span>Why does the powder become lumpy?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Humidity. Close the bag, store it on wood, and take out only a little. Contact us as a mineral mixture exporter in Kinshasa about suitable packs.</p>
+                        <p>Moist air has entered the bag. A mineral mixture exporter in Kinshasa can suggest a liner and pack size suited to your storage.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I feed ground-up ore or coloured stone?",
+      "name": "Can ground ore or coloured stone be fed as a mineral?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Never. Such material can contain lead, cobalt and other harmful substances. Use only products labelled for animals."
+        "text": "Never. It can contain lead, arsenic and other harmful substances. Use only products made and labelled for animals."
       }
     },
     {
       "@type": "Question",
-      "name": "Is palm kernel cake a problem for sheep?",
+      "name": "Is palm kernel cake a risk for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be, because of copper. A mineral mixture supplier in Kinshasa should count all sources before recommending anything."
+        "text": "It can be, because of its copper content. A mineral mixture supplier in Kinshasa should include every feed source in the calculation."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I measure without a scale?",
+      "name": "How can a daily amount be measured without a scale at home?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weigh once in a shop and mark a tin. Then fill it level each day."
+        "text": "Weigh the correct amount once in a shop and mark a clean cup. Fill it to that mark every day."
       }
     },
     {
       "@type": "Question",
-      "name": "Why does the powder go lumpy?",
+      "name": "Why does the powder become lumpy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Humidity. Close the bag, store it on wood, and take out only a little. Contact us as a mineral mixture exporter in Kinshasa about suitable packs."
+        "text": "Moist air has entered the bag. A mineral mixture exporter in Kinshasa can suggest a liner and pack size suited to your storage."
       }
     }
   ]

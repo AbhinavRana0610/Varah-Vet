@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Kathmandu | Varah";
-  $description = "Dairy cattle feed supplements from India for Kathmandu dairies, buffalo keepers, milk co-ops, vets and importers from Varah Healthcare: energy, udder.";
+  $description = "Dairy cattle feed supplements from India for Kathmandu dairies, buffalo keepers, cooperatives and importers. Varah Healthcare offers energy and calcium.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Kathmandu,Dairy Cattle Feed Supplements supplier in Kathmandu,Dairy Cattle Feed Supplements exporter in Kathmandu,Third party manufacturing of dairy cattle feed supplements in Kathmandu,Private label dairy cattle feed supplements in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">The King of Yoghurts Sits in a Clay Bowl and Will Not Be Hurried</p>
+                    <p class="vpro-product-subtitle">Nutrition for Crossbred Cows and Buffaloes From Calving to Drying Off</p>
 
                     <div class="vpro-product-features">
-                        <p>In the old potters' town they sell it by the bowl: thick, sweetish, with a skin on top. The warm milk was poured into clay, covered with a blanket, and left alone overnight. Whoever lifts the blanket to look gets soup. For dairies, buffalo keepers, milk co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Nepal's milk supply comes from both buffaloes and cows, often on farms with only a few animals. Each species has its own breeding pattern, milk composition and response to heat. For dairies, buffalo keepers, milk cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Jersey and Holstein crosses, hill cows and buffaloes</li>
-                            <li><i class="fas fa-check"></i> For terrace farms, city-edge dairies and co-operatives</li>
+                            <li><i class="fas fa-check"></i> For Jersey and Holstein crosses, local cows and buffaloes</li>
+                            <li><i class="fas fa-check"></i> For hill farms, peri-urban dairies and cooperatives</li>
                             <li><i class="fas fa-check"></i> For calving, early milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> Good milk, clean bowl, peace</li>
+                            <li><i class="fas fa-check"></i> Suitable products grouped by purpose and label species</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Blanket</h2>
-                    <p class="vpro-science-desc">Do not look.</p>
+                    <h2 class="vpro-science-title">Where Cows and Buffaloes Differ</h2>
+                    <p class="vpro-science-desc">One routine cannot cover every animal.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>From fodder. As good as it is.</p>
+                                <h3>Heat Signs</h3>
+                                <p>Buffaloes often show heat quietly, especially during hot months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Clay</h3>
-                                <p>The shed: dry, clean, airy.</p>
+                                <h3>Milk Solids</h3>
+                                <p>Buffalo milk contains more fat, so energy needs per litre are higher.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spoonful</h3>
-                                <p>A culture. Or a supplement.</p>
+                                <h3>Cooling</h3>
+                                <p>Both need shade and water, while buffaloes benefit from wetting or a wallow.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warm,<br>Pour, Cover</h2>
+      <h2>Prepare Fodder<br>for the Dry Months</h2>
       <p>
-        Until morning.
+        The plan should be ready before winter.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warm</h3>
+        <h3>Step 1: Grow</h3>
         <p>
-          Prepare her before calving.
+          Sow oats, berseem or another recommended winter fodder.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pour</h3>
+        <h3>Step 2: Save</h3>
         <p>
-          Raise feed step by step.
+          Store straw, hay or silage where rain cannot reach it.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cover</h3>
+        <h3>Step 3: Share</h3>
         <p>
-          Keep the routine unbroken.
+          Give the best portions to fresh and high-yielding animals.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>It Sets If You Leave It Alone</h2>
-                <p>Half the milk here comes from buffaloes, and it's fat, white and in demand. The other half comes from crossbred cows on small farms. A dairy cattle feed supplements manufacturer in Kathmandu's market must keep the two apart. A buffalo comes in heat quietly, often at night and in the cool months, and many a service is missed for the simple reason that nobody was looking.</p>
-                <p>From December to May green fodder is scarce. Rice straw fills the belly, but there isn't much in it. Oats and berseem on winter fields, tree fodder from the terrace edge, and straw treated on an adviser's instructions carry a herd through better than a bottle does.</p>
-                <p>Concentrate goes by milk. Bought mash varies, so smell it and look at it, and feel for lumps. Mouldy lots in the monsoon aren't worth the discount.</p>
-                <p>Bypass fat and energy drinks can help some fresh animals, when a vet or nutritionist sees the reason. They won't replace the missing bundle of grass.</p>
-                <p>In cold sheds with a wet floor, udders suffer first. Dry them, use a cloth per animal, milk with dry hands, and strip the first jets into a dark cup. Flakes mean a vet. Our udder product contains no antibiotic.</p>
-                <p>Set some yoghurt, and a cow alongside it. In the evening the family warms the milk, stirs in the spoonful, pours it into a clay bowl and wraps it in the thickest blanket. Next to it lies a slip of paper with the feeding times: six o'clock, noon, five, and a bit of straw at nine. That's the cow's blanket. The rule for both is, nobody lifts it. All night long somebody comes creeping. The grandson wants to know if it's firm yet. An uncle thinks that a little sugar could go in after all. And in the shed? At seven somebody gives a bucket of rice water in addition, because it was left over, and at two the neighbour throws in cabbage leaves, half of them rotten. Mark each of these good deeds on the slip with a cross. In the morning you unwrap the bowl. If it's set, there's a skin on it and the spoon stands upright. If it was shaken three times, it's runny. Then look at the slip: seven crosses. How's her dung? Runny too. Well then. For the next fourteen days the blanket stays on, for both of them, the same amounts at the same times, and what's left over from lunch goes to the hens. If after that something's still lacking, stir in one spoonful, with a purpose and a last day. Then eat the yoghurt. It really is the king. The uncle's allowed sugar on his, but only in his own bowl.</p>
-                <p>Calving is dealt with at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, the rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the spoonful. Who lifted the blanket?</p>
+                <h2>Improving Milk Production in Nepalese Herds</h2>
+                <p>Families often notice falling milk before they notice weight loss. A dairy cattle feed supplements manufacturer in Kathmandu's market should therefore ask for the full ration, body condition and calving date. Rice straw can fill the rumen without supplying enough protein. Green fodder, legumes and measured concentrate need to be planned before a powder is added.</p>
+                <p>The months before the monsoon are difficult for many hill farms. Oats and berseem can help where winter land and moisture are available. Fodder trees add protein and minerals, although leaves should come from known safe species. Straw treatment may be possible under technical guidance. Water has to remain available even when springs begin to run low.</p>
+                <p>A buffalo that is not seen in heat may still be cycling. Observe quietly during cool hours and record bellowing, mucus, behaviour and service dates. Poor body condition or a uterine problem can also delay breeding. A technician should examine repeat cases before a uterine or breeding supplement becomes part of the plan.</p>
+                <p>Purchased concentrate varies between batches. Check smell, moisture, foreign material and the information on the bag. Divide the daily amount into two or more meals and link it to milk yield. Protected fat may support selected cows or buffaloes with high energy needs, but it is unnecessary when forage and basic concentrate are still inadequate.</p>
+                <p>Clean milking begins with a dry animal and dry hands. Wash only when needed, use a separate cloth and examine the first drops in a dark cup. Swelling, clots or fever call for veterinary treatment. The udder product supports nutrition. It is not intended to cure mastitis, and the withdrawal period of any medicine must still be observed.</p>
+                <p>City-edge dairies also have to manage drainage and dung in limited space. Wet floors increase lameness and udder infection. Secure rubber or dry bedding, a clear drain and room to stand comfortably can protect production. These improvements should be compared with the monthly cost of supplements when a farm sets its budget.</p>
+                <p>For daily balance read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for rumen adaptation <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be chosen separately for cows and buffaloes, using the label and the actual stage of production.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to cows and buffaloes in small herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Kathmandu</h2>
-                <p>Co-operatives give a dairy cattle feed supplements supplier in Kathmandu the number of members, the share of buffaloes, the calving months and the fat test results.</p>
-                <p>One product for one season can be explained at the collecting centre. Dairy cattle feed supplements by the dozen can't.</p>
-                <p>Think of pack sizes for a single animal.</p>
-                <p>More in clay bowls:</p>
+                <p>Milk cooperatives can provide the share of cows and buffaloes, average yield and seasonal fodder. A dairy cattle feed supplements supplier in Kathmandu can use this information to plan separate product groups.</p>
+                <p>Collection centres are good places to display dose tables. Dairy cattle feed supplements should be handed to farmers with an explanation of species, stage and stopping date.</p>
+                <p>Check the seals of liquid packs again after transport on hill roads.</p>
+                <p>Connected products for milk producers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals near calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the full range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-operatives can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own name</a>.</p>
+                <p>Cooperatives may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a member pack with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Kathmandu</h2>
-                <p>The Nepali importer clears registration, claims and label. If you need a dairy cattle feed supplements exporter in Kathmandu, write how many cows and how many buffaloes there are.</p>
-                <p>The steps are set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did it set? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should ask how energy products, liquids and minerals are classified. If you need a dairy cattle feed supplements exporter in Kathmandu, include the target species for every item in your request.</p>
+                <p>Documents and dispatch are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you supply cow or buffalo farms? <a href="../contact-us.php" title="Contact Us">Tell us your needs</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is my buffalo not seen in heat?</span>
+                        <span>Why is heat difficult to detect in buffaloes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Signs are weak and often come at night. Watch early and late, keep records and ask the vet for a check.</p>
+                        <p>Their signs can be weak and may occur at night. Observe during cool hours, keep dates and arrange an examination for repeat cases.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What can I feed from December to May?</span>
+                        <span>What fodder can help between winter and the monsoon?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Oats, berseem, tree fodder, hay and treated straw, planned in autumn. Your livestock office can advise.</p>
+                        <p>Oats, berseem, safe tree leaves, hay and conserved fodder can help. Local livestock advisers can recommend crops for the altitude and available water.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do cows and buffaloes get the same amount?</span>
+                        <span>Should cows and buffaloes receive the same dose?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not automatically. A dairy cattle feed supplements supplier in Kathmandu should go by label, weight, milk and ration.</p>
+                        <p>Not without checking the label. A dairy cattle feed supplements supplier in Kathmandu should consider species, weight, milk yield and the rest of the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a trial with a few animals sensible?</span>
+                        <span>How can a farm assess a new product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with a similar group for comparison. Contact us as a dairy cattle feed supplements exporter in Kathmandu for composition and directions.</p>
+                        <p>Compare similar animals and keep all other feeding unchanged. Contact us as a dairy cattle feed supplements exporter in Kathmandu for composition and directions.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is my buffalo not seen in heat?",
+      "name": "Why is heat difficult to detect in buffaloes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Signs are weak and often come at night. Watch early and late, keep records and ask the vet for a check."
+        "text": "Their signs can be weak and may occur at night. Observe during cool hours, keep dates and arrange an examination for repeat cases."
       }
     },
     {
       "@type": "Question",
-      "name": "What can I feed from December to May?",
+      "name": "What fodder can help between winter and the monsoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oats, berseem, tree fodder, hay and treated straw, planned in autumn. Your livestock office can advise."
+        "text": "Oats, berseem, safe tree leaves, hay and conserved fodder can help. Local livestock advisers can recommend crops for the altitude and available water."
       }
     },
     {
       "@type": "Question",
-      "name": "Do cows and buffaloes get the same amount?",
+      "name": "Should cows and buffaloes receive the same dose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not automatically. A dairy cattle feed supplements supplier in Kathmandu should go by label, weight, milk and ration."
+        "text": "Not without checking the label. A dairy cattle feed supplements supplier in Kathmandu should consider species, weight, milk yield and the rest of the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a trial with a few animals sensible?",
+      "name": "How can a farm assess a new product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with a similar group for comparison. Contact us as a dairy cattle feed supplements exporter in Kathmandu for composition and directions."
+        "text": "Compare similar animals and keep all other feeding unchanged. Contact us as a dairy cattle feed supplements exporter in Kathmandu for composition and directions."
       }
     }
   ]

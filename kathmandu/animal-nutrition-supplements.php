@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Kathmandu | Varah";
-  $description = "Animal nutrition supplements from India for Kathmandu vets, agrovets, farms and importers from Varah Healthcare: iron, liver, vitamins, energy support.";
+  $description = "Animal nutrition supplements from India for Kathmandu vets, agrovet shops and importers. Varah Healthcare offers iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Kathmandu,Animal Nutrition Supplements supplier in Kathmandu,Animal Nutrition Supplements exporter in Kathmandu,Third party manufacturing of animal nutrition supplements in Kathmandu,Private label animal nutrition supplements in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">Strike the Singing Bowl Once, and Then Hear How Long It Lasts</p>
+                    <p class="vpro-product-subtitle">Recovery Support After Parasites, Calving, Illness or Fodder Shortage</p>
 
                     <div class="vpro-product-features">
-                        <p>In the lanes round the great stupa bronze bowls stand by the hundred. The seller sets one on your palm, taps it with a wooden mallet, and holds up a finger: listen. A sound one hums for a minute. One with a crack says clack. For vets, agrovets, farms and importers that need an animal nutrition supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Liver fluke, worms, difficult calving and dry-season hunger can all leave an animal thin and weak. A recovery product has value only after the real cause has been treated. For vets, technicians, agrovet shops and importers that need an animal nutrition supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary clinics, technicians and agrovets</li>
+                            <li><i class="fas fa-check"></i> For clinics, veterinary technicians and agrovet shops</li>
                             <li><i class="fas fa-check"></i> For cattle, buffaloes, goats, sheep and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After flukes, worms, calving or a hard winter</li>
-                            <li><i class="fas fa-check"></i> Find the crack before you polish</li>
+                            <li><i class="fas fa-check"></i> For recovery after a confirmed health problem</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Palm</h2>
-                    <p class="vpro-science-desc">Hold it flat.</p>
+                    <h2 class="vpro-science-title">Clues That Point to Parasites</h2>
+                    <p class="vpro-science-desc">A dung test helps confirm the next step.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>A Long Hum</h3>
-                                <p>Healthy. Leave it in peace.</p>
+                                <h3>Bottle Jaw</h3>
+                                <p>Soft swelling below the jaw may follow fluke, worms or protein loss.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>A Short Hum</h3>
-                                <p>Tired. Look at feed and worms.</p>
+                                <h3>Pale Eyelids</h3>
+                                <p>Blood loss is possible and needs prompt assessment.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Clack</h3>
-                                <p>A crack. Call the vet.</p>
+                                <h3>Slow Weight Loss</h3>
+                                <p>Wet grazing and repeated poor appetite can point to liver fluke.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Listen, Mend</h2>
+      <h2>Connect Treatment<br>With Recovery</h2>
       <p>
-        Only one at a time.
+        Both parts should be written on one plan.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Examine the animal.
+          Take dung or blood samples when the technician recommends them.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Clear</h3>
         <p>
-          Let the test speak.
+          Give the correct parasite treatment at the advised dose.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Treat, then support.
+          Improve fodder and support the animal for a fixed period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Polish Does Not Close a Crack</h2>
-                <p>Liver fluke is an old acquaintance on wet terraces. An animal gets thin, has a bottle jaw, gives less, and at the counter somebody asks for a liver tonic. An animal nutrition supplements manufacturer in Kathmandu's market does have a liver product. But first of all a dung sample belongs under the microscope and the right drug in the animal, on the vet's advice. A tonic poured over living flukes is polish on a crack.</p>
-                <p>After treatment it's different. Then liver support, iron for real anaemia, vitamins and energy can go along with the recovery, for as many days as the label allows.</p>
-                <p>Cut fodder from dry ground rather than from the wet edge of the paddy, or dry it first. That breaks the fluke's path and costs only a detour.</p>
-                <p>Yaks and their crosses, up where the air gets thin, aren't on our labels. Please don't guess, ask a vet with experience of them.</p>
-                <p>Rabies from dogs and jackals does occur. An animal that bellows, drools and can't swallow mustn't have anybody's hand in its mouth. Keep away and report it, and see a doctor at once after any contact.</p>
-                <p>Tap the bowls. Put seven of them in a row, or glasses with different amounts of water, and pair each with an animal in the shed. Somebody strikes, everybody shuts their eyes and puts a hand down when they can't hear anything any longer. The red cow: long. The old buffalo: long, deep, somebody's getting goose pimples. The spotted goat: over at once. What's the matter with her? Go across, all of you. Under the eye she's as pale as paper, below her jaw there's something soft hanging. That's no tired bowl, that's clack. So she goes on to the list for the technician, tomorrow, with a pinch of fresh dung in a clean bag, labelled. The young heifer had a short hum too, but she's got pink eyelids and a loose coat, and was dewormed in the spring. Perhaps she's simply had too little, as she stands at the end of the row, and the old one always eats her share. Move her. Do it again two weeks later. The heifer hums. The goat's been treated, is getting something for her blood for twelve days, and has got as far as a cautious bong. Write the seconds down, next to the date. It isn't science, and no vet will put it in a report. But everyone who's done it once will look at eyelids from then on, and no one wants to buy polish any more. Put the big bowl on the windowsill afterwards. Visitors always strike it, and the dog howls along.</p>
-                <p>Sound animals need <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements lengthen the hum when the crack is closed. Shh. How long?</p>
+                <h2>From Diagnosis to Safe Recovery Feeding</h2>
+                <p>Requests for a liver tonic are common when buffaloes lose weight. An animal nutrition supplements manufacturer in Kathmandu's market should first ask whether the animal grazes wet land or eats grass cut near paddies. These places can carry liver fluke. A tonic cannot kill the parasite. Testing and an effective medicine have to come before recovery support.</p>
+                <p>The source of fodder matters after treatment as well. Cut grass from drier ground where possible and follow local advice on drying fodder. Keep drinking water away from the marshy edge used by snails. Without these changes, an animal may become infected again while the owner continues to pay for vitamins and liver products.</p>
+                <p>Goats can lose blood quickly to stomach worms during warm, wet months. Check eyelids and dung, then treat according to the technician's advice. Iron may help when anaemia is confirmed, but it is not a dewormer. Weigh animals before treatment, because guessed doses can fail and increase resistance. Moving kids to a clean, raised floor and rotating the browsing area also lowers the number of new worms they pick up.</p>
+                <p>After calving, some cows and buffaloes refuse feed because of fever, pain, low calcium or infection of the uterus. Give no liquid by mouth to an animal that cannot swallow or stand normally. Energy support may help during recovery if a veterinarian has identified the need and the rumen is still working.</p>
+                <p>The dry season creates another type of weakness. Thin animals without fever may simply have received too little digestible feed for months. Build up good fodder gradually and divide concentrate into small meals. Vitamins can fill a suspected gap, although energy and protein are needed to replace lost muscle and fat.</p>
+                <p>Rabies must be considered when an animal cannot swallow, drools, behaves strangely or attacks. Do not examine its mouth. Keep everyone away, contact the authorities and seek immediate medical advice after any bite or saliva contact. Mouth blisters, skin nodules and sudden deaths also belong with veterinary services.</p>
+                <p>Regular care of healthy stock can include <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. When recovery is complete, animal nutrition supplements should be finished and the case note kept with the treatment record for later reference.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Kathmandu</h2>
-                <p>Clinics should tell an animal nutrition supplements supplier in Kathmandu the altitude, species, common parasites and which recovery cases they see month by month.</p>
-                <p>Agrovets who send dung samples on before they sell have more loyal customers. Animal nutrition supplements then go to the right shed.</p>
-                <p>Store them dry in the monsoon and frost-free in winter.</p>
-                <p>More bronze:</p>
+                <p>Clinics can list the products they need by species and diagnosis. An animal nutrition supplements supplier in Kathmandu can provide formula data so that technicians compare content instead of names.</p>
+                <p>Remote shops should agree on a referral contact before stocking recovery items. Animal nutrition supplements cannot replace an examination when an owner is unsure what is wrong.</p>
+                <p>Arrange iron, vitamin and energy products separately to prevent selection errors.</p>
+                <p>Products to consider once stock is healthy:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows and buffaloes in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Veterinary groups may like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small line of their own</a>.</p>
+                <p>Clinics can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">branded recovery products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Kathmandu</h2>
-                <p>Whether something counts as feed or as medicine is settled by the importer with the authority. If you need an animal nutrition supplements exporter in Kathmandu, name the product and the species.</p>
-                <p>It continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Which one said clack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Oral supplements and veterinary medicines may be reviewed under different rules. If you need an animal nutrition supplements exporter in Kathmandu, let the importer check formula, species and claims for every item.</p>
+                <p>Preparation of an order is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export information page</a>.</p>
+                <p>Would your clinic like composition sheets? <a href="../contact-us.php" title="Contact Us">Request product data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does a liver tonic kill flukes?</span>
+                        <span>Can a liver supplement kill flukes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Flukes need a drug prescribed after a test. A tonic may support the animal afterwards.</p>
+                        <p>No. A suitable medicine is needed after diagnosis. Nutritional support may be considered while the animal recovers.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a swelling under the jaw mean?</span>
+                        <span>What may cause swelling under the jaw?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often anaemia or low protein from worms or flukes. An animal nutrition supplements supplier in Kathmandu should send you to a vet first.</p>
+                        <p>Low protein or anaemia from flukes or worms is common. An animal nutrition supplements supplier in Kathmandu should advise testing before selling a tonic.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can yaks have these products?</span>
+                        <span>Are these products suitable for yaks and their crosses?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not unless the label names them. Ask a vet who knows yaks.</p>
+                        <p>Use them only where the label names the animal or a veterinarian gives directions. A cattle dose should not simply be transferred to them.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long is a course?</span>
+                        <span>How long should supplementary feeding continue?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As long as the label or vet says. Contact us as an animal nutrition supplements exporter in Kathmandu for product sheets.</p>
+                        <p>The label or veterinarian sets the course. Contact us as an animal nutrition supplements exporter in Kathmandu for directions and composition sheets.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does a liver tonic kill flukes?",
+      "name": "Can a liver supplement kill flukes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Flukes need a drug prescribed after a test. A tonic may support the animal afterwards."
+        "text": "No. A suitable medicine is needed after diagnosis. Nutritional support may be considered while the animal recovers."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a swelling under the jaw mean?",
+      "name": "What may cause swelling under the jaw?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often anaemia or low protein from worms or flukes. An animal nutrition supplements supplier in Kathmandu should send you to a vet first."
+        "text": "Low protein or anaemia from flukes or worms is common. An animal nutrition supplements supplier in Kathmandu should advise testing before selling a tonic."
       }
     },
     {
       "@type": "Question",
-      "name": "Can yaks have these products?",
+      "name": "Are these products suitable for yaks and their crosses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not unless the label names them. Ask a vet who knows yaks."
+        "text": "Use them only where the label names the animal or a veterinarian gives directions. A cattle dose should not simply be transferred to them."
       }
     },
     {
       "@type": "Question",
-      "name": "How long is a course?",
+      "name": "How long should supplementary feeding continue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As long as the label or vet says. Contact us as an animal nutrition supplements exporter in Kathmandu for product sheets."
+        "text": "The label or veterinarian sets the course. Contact us as an animal nutrition supplements exporter in Kathmandu for directions and composition sheets."
       }
     }
   ]

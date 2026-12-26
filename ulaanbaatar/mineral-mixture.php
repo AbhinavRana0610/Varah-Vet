@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Ulaanbaatar | Varah";
-  $description = "Mineral mixture from India for Ulaanbaatar herders' co-ops, dairy, sheep and goat farms, feed mills and importers from Varah Healthcare: phosphorus.";
+  $description = "Mineral mixture from India for Ulaanbaatar cooperatives, dairies, sheep and goat farms. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Ulaanbaatar,Mineral Mixture supplier in Ulaanbaatar,Mineral Mixture exporter in Ulaanbaatar,Third party manufacturing of mineral mixture in Ulaanbaatar,Private label mineral mixture in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">On the Passes There Are Heaps of Stones as High as a House, and Every Traveller Puts One More On, Walks Round Three Times, and Drives On</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins to Complement Winter Pasture and Bran</p>
 
                     <div class="vpro-product-features">
-                        <p>Blue scarves in the wind, a crutch, a steering wheel. Nobody built it. A lorry driver stops, picks up a stone, a small one, the big ones have gone. Click. Three times round, the engine's running. In a thousand years it's come to this. If one day somebody had tipped out a lorryload it would only be a lorryload of stones. For herders' co-ops, dairy, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Ulaanbaatar, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Dry steppe grass can carry animals for months, but its mineral and vitamin value is far lower in late winter than in summer. Housed cows face other gaps, depending on hay, silage and bran. For herder cooperatives, dairy, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Ulaanbaatar, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins in a ruminant product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For winter grass, hay, straw, bran, silage and summer range</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One stone each time you pass</li>
+                            <li><i class="fas fa-check"></i> For winter grass, hay, straw, silage and bran</li>
+                            <li><i class="fas fa-check"></i> With vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> A daily product measured by group and body size</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Pass, Engine Running</h2>
-                    <p class="vpro-science-desc">Click.</p>
+                    <h2 class="vpro-science-title">Mineral Sources in Mongolian Rations</h2>
+                    <p class="vpro-science-desc">Each source covers only part of the need.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>One Stone</h3>
-                                <p>A day's dose. By itself it's nothing.</p>
+                                <h3>Natural Soda and Salt</h3>
+                                <p>Supply sodium but usually little phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Heap</h3>
-                                <p>A season. Bones, wool, lambs, milk.</p>
+                                <h3>Wheat Bran</h3>
+                                <p>Provides phosphorus and little calcium, so balance is important.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lorryload</h3>
-                                <p>A sack once a year. That isn't a heap.</p>
+                                <h3>Late Winter Grass</h3>
+                                <p>May be poor in phosphorus, protein and vitamin A precursors.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stop,<br>Place, Go On</h2>
+      <h2>Feed Minerals<br>to a Large Flock</h2>
       <p>
-        Three times round.
+        Give timid animals the same chance.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stop</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Give it where they pass by anyway.
+          Mix the group amount evenly into bran at the winter camp.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Place</h3>
+        <h3>Step 2: Spread</h3>
         <p>
-          A small measured amount per head.
+          Use long troughs or a clean surface with space for every head.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go On</h3>
+        <h3>Step 3: Weigh</h3>
         <p>
-          And the same again next time, all winter.
+          Compare monthly use with the number of animals fed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Stones by Spring?</h2>
-                <p>Summer grass here is rich, you can smell it. In winter it's still standing there, yellow, dry, and all that was good in it has blown away: phosphorus, vitamin A, protein. A mineral mixture manufacturer in Ulaanbaatar's market counts from November to May, that's a hundred and eighty stones.</p>
-                <p>Herders have always driven to the soda lakes, animals lick there. That gives sodium and some other things, but hardly any phosphorus. Regions differ, with selenium and iodine too: white muscle disease in lambs, thick necks, weak births. Ask the vet, have blood tested, don't dose by hearsay, as too much selenium's a poison.</p>
-                <p>In our mixture: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep.</p>
-                <p>How does that get into four hundred sheep? With bran, in long troughs or on a clean tarpaulin, in the evening at the winter camp, thinly spread so that each gets a place. Or in fixed shares with salt, under a roof, and weigh what's gone.</p>
-                <p>Sheep: copper. Horses, camels, yaks: only a vet. Hens: no.</p>
-                <p>Click. The uncle's standing on the hill behind the house, he'd like a heap like that as well. He's ordered a lorry. Rrrumms. Finished! He walks round it three times, he's puffing. The sheep, that's the nephew in a fur hat, looks at it, takes one lick and leaves. Up to the shed with it, says the grandmother, all except this one here. She holds out a single stone to him, it's yellow. The vet's seen to it that it's the right one, she had blood from three of them. It goes into the bran in the evening, on a long sheet, the girl's spread it as thin as jam. The next evening again. In January there's a snowstorm, nobody wants to go out. He goes out. He's got his hood tied up, one stone. Click. In May they come round the corner, thin, but on straight legs, each with something woolly beside it. He's counting on the wall: a hundred and eighty strokes. That is a heap. An old woman had crossed the pass every summer since she was a child, always in the same direction. Now she was in a car, her great-grandson was driving. She had him stop. That one's mine, she said. How do you know? She laid the new one next to it. It was the first one I ever had to lift with both hands.</p>
-                <p>First green: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a stone each evening. How many strokes are on your wall?</p>
+                <h2>Closing Mineral Gaps From November to May</h2>
+                <p>Animals often travel to natural salt or soda sources, and herders know how strongly they are attracted to them. A mineral mixture manufacturer in Ulaanbaatar's market should explain the limits of that practice. These sources provide sodium and vary by location. They rarely solve a phosphorus shortage and may add too much of some other minerals.</p>
+                <p>Our standard analysis shows 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, with vitamins and lactobacillus. The usual guide is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. An adviser can adjust this after reviewing bran, concentrate and local forage.</p>
+                <p>For 400 sheep, the guide equals 8 to 10 kilograms a day, or 240 to 300 kilograms over 30 days. Such a quantity needs dry transport and an even feeding method. If the budget is limited, tests and body condition can help decide whether pregnant and growing animals should receive priority.</p>
+                <p>Selenium and iodine need separate attention in some areas. Stiff lambs, enlarged throats or many weak births should lead to veterinary tests. These elements are not among the listed main values of our mixture. Extra selenium must never be guessed, since an overdose can be fatal, and local blood results are more useful than general advice.</p>
+                <p>Copper adds another check for sheep. Ask for the batch analysis and include every mineral lick, compound feed and water source in the calculation. The mixture is made for ruminants, and its daily guide covers cattle, calves, sheep and goats. In a mixed herd, animals of other species need their own feeding plan from a veterinarian.</p>
+                <p>Protect minerals from wind and wet snow. A clean trough beside a shelter works better than small heaps on the ground. Spread the feed so that strong animals cannot take the whole supply. When temperatures rise suddenly, check bags for condensation and open no more than the amount needed that day.</p>
+                <p>The first green feed raises other questions, which are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale or weak animals need examination and possibly <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, while milking cows can use <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture is most useful when it is started before reserves are exhausted.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For winter grass, hay, bran, silage and range</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Ulaanbaatar</h2>
-                <p>Which region, how many head, how many days till grass? A mineral mixture supplier in Ulaanbaatar counts stones with that. Species, blood tests.</p>
-                <p>Co-ops can drop off a winter's supply with the hay lorry. Mineral mixture for four hundred ewes is a pallet and a half, not a mountain.</p>
-                <p>Dry, shut, it can stand frost.</p>
-                <p>On the same pass:</p>
+                <p>Send flock size, winter feed, location and any soil, forage or blood results. A mineral mixture supplier in Ulaanbaatar can estimate the order and discuss whether a custom ratio should be considered.</p>
+                <p>Cooperatives may prefer stronger small bags for family use, while feed mills may need larger packs. Mineral mixture should reach both users with the same clear analysis and batch number.</p>
+                <p>Do not store bags directly on frozen ground or beside a stove.</p>
+                <p>Combine mineral planning with these categories:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might pile up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Regional organisations can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Ulaanbaatar</h2>
-                <p>Dry, heavy, frost-proof: the best item for a long railway journey. If you need a mineral mixture exporter in Ulaanbaatar, a full container's nearly always the cheaper way.</p>
-                <p>Over the pass: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Click? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral sources, vitamins and live bacteria may all be included in the import review. If you need a mineral mixture exporter in Ulaanbaatar, request the specification early and compare it with local test results.</p>
+                <p>Order preparation continues on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How large is the flock you want to supply? <a href="../contact-us.php" title="Contact Us">Send us the numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Aren't the soda lakes enough?</span>
+                        <span>Are natural salt and soda sources sufficient?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They give sodium and a few other things, hardly any phosphorus. In winter that's what's usually short.</p>
+                        <p>They mainly provide sodium and differ by site. Phosphorus, calcium and trace minerals should be checked separately in the winter diet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I feed it to a large flock?</span>
+                        <span>How can minerals be given to several hundred sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In bran, spread thinly in long troughs, so all get a place at once. Weigh the amount for the whole flock.</p>
+                        <p>Mix the weighed amount into bran and use enough trough length. All animals should eat at the same time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My lambs have white muscle disease. Can the mixture help?</span>
+                        <span>Can this mixture treat white muscle disease?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>See a vet for selenium and vitamin E. A mineral mixture supplier in Ulaanbaatar shouldn't dose selenium on suspicion.</p>
+                        <p>No. A mineral mixture supplier in Ulaanbaatar should refer affected lambs to a vet for selenium and vitamin E assessment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for four hundred ewes over winter?</span>
+                        <span>What quantity would 400 ewes use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 240 to 300 kilos a month by the general guide. Contact us as a mineral mixture exporter in Ulaanbaatar.</p>
+                        <p>The general guide gives about 240 to 300 kg. Contact us as a mineral mixture exporter in Ulaanbaatar to plan packs for the full feeding period.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Aren't the soda lakes enough?",
+      "name": "Are natural salt and soda sources sufficient?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They give sodium and a few other things, hardly any phosphorus. In winter that's what's usually short."
+        "text": "They mainly provide sodium and differ by site. Phosphorus, calcium and trace minerals should be checked separately in the winter diet."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I feed it to a large flock?",
+      "name": "How can minerals be given to several hundred sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In bran, spread thinly in long troughs, so all get a place at once. Weigh the amount for the whole flock."
+        "text": "Mix the weighed amount into bran and use enough trough length. All animals should eat at the same time."
       }
     },
     {
       "@type": "Question",
-      "name": "My lambs have white muscle disease. Can the mixture help?",
+      "name": "Can this mixture treat white muscle disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "See a vet for selenium and vitamin E. A mineral mixture supplier in Ulaanbaatar shouldn't dose selenium on suspicion."
+        "text": "No. A mineral mixture supplier in Ulaanbaatar should refer affected lambs to a vet for selenium and vitamin E assessment."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for four hundred ewes over winter?",
+      "name": "What quantity would 400 ewes use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 240 to 300 kilos a month by the general guide. Contact us as a mineral mixture exporter in Ulaanbaatar."
+        "text": "The general guide gives about 240 to 300 kg. Contact us as a mineral mixture exporter in Ulaanbaatar to plan packs for the full feeding period."
       }
     }
   ]

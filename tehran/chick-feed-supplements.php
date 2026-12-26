@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Tehran | Varah Healthcare";
-  $description = "Chick feed supplements from India for Tehran hatcheries, broiler growers, egg farms, yards and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Tehran hatcheries, broiler growers and egg farms. Varah Healthcare offers early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Tehran,Chick Feed Supplements supplier in Tehran,Chick Feed Supplements exporter in Tehran,Third party manufacturing of chick feed supplements in Tehran,Private label chick feed supplements in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">Two Weeks Before the New Year Every Family Lays Wheat on a Plate, Damp, With a Cloth on Top, and by the Holiday It Must Be a Little Green Lawn With a Ribbon Round It</p>
+                    <p class="vpro-product-subtitle">Early Support for Chicks Raised in Dry Air and at Higher Altitude</p>
 
                     <div class="vpro-product-features">
-                        <p>Too wet and it goes mouldy. Too dry and nothing comes. By the radiator, but not on it. Grandmother lifts a corner of the cloth: tiny white noses. She puts it back at once. Every morning a few drops from her fingertips. On the tenth day it's standing there, thick as a brush, and she turns the plate so that it won't lean towards the window. For hatcheries, broiler growers, egg farms, yards and importers that need a chick feed manufacturer in Tehran, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Heated houses on the Iranian plateau can become very dry in winter, and young chicks lose water faster than their keepers notice. Humidity deserves the same attention as temperature. For hatcheries, broiler growers, egg farms and importers that need a chick feed manufacturer in Tehran, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and yards</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and village hens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, broiler growers and pullet rearers</li>
+                            <li><i class="fas fa-check"></i> Vitamins dissolved fresh each day</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support after a finding</li>
+                            <li><i class="fas fa-check"></i> Course ends on the labelled day</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With One Corner of the Cloth Up</h2>
-                    <p class="vpro-science-desc">Little white noses.</p>
+                    <h2 class="vpro-science-title">Reading Chick Distribution</h2>
+                    <p class="vpro-science-desc">Look at the whole house from the door.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Radiator</h3>
-                                <p>Close by, not on top. Warmth all round.</p>
+                                <h3>Even Spread</h3>
+                                <p>Heat, light and air are probably right.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drops</h3>
-                                <p>Water: fresh, little and often, clean.</p>
+                                <h3>Empty Ring Under the Heater</h3>
+                                <p>The centre is too hot, so lower the setting.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Turning</h3>
-                                <p>Look every day. If they lean, shift it.</p>
+                                <h3>All on One Side</h3>
+                                <p>A draught, cold wall or dark corner needs correction.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Cover, Turn</h2>
+      <h2>Daily Checks<br>in Week One</h2>
       <p>
-        Fourteen days.
+        Ten minutes in the morning and evening.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Climate</h3>
         <p>
-          Spread them evenly, not in a heap.
+          Measure temperature and humidity at floor level.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cover</h3>
+        <h3>Step 2: Birds</h3>
         <p>
-          Keep out draughts, but let in air.
+          Check legs, crops, droppings and activity.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Equipment</h3>
         <p>
-          Adjust heat and space each morning.
+          Clean drinkers, adjust height and remove wet litter.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Leaning Towards the Window?</h2>
-                <p>On a plate you can see at a glance if something's not right. A chick feed manufacturer in Tehran's market wants you to look at the house from above like that. Evenly spread: good. All to one side: there's a draught, or it's cold there. A hole round the heater: too hot. A crowd at the wall: they're looking for something, water perhaps.</p>
-                <p>Thirty-two to thirty-three degrees at the floor on day one, humidity about sixty per cent. In the dry air up here it's often twenty, and they dry out like wheat on a radiator. Damp the paths, more drinkers, look at their feet: are they shrivelled?</p>
-                <p>But nothing standing in the wet. Litter dry, crumbles on paper, air without stinging.</p>
-                <p>Vitamins for some days from arrival, by the label, not in the same water as a vaccine. Liver and kidney support if a vet's found something.</p>
-                <p>A quarter less crowding helps more than a bottle.</p>
-                <p>Vaccines by plan. Bird flu's been about there, so report deaths.</p>
-                <p>Up with the corner! On a tray lie nineteen yellow bobbles, the uncle's watering them. With the watering can! Stop, they're swimming! Fingertips, says the grandmother. She flicks, one, two. He's put the tray on the radiator, so it goes faster. It's sizzling. Next to it! He moves it into the window, since they like to look out. There's a draught. All nineteen are hanging over to the left. The girl turns the tray round. She measures at the bottom, where their feet are, and she hangs up a wet towel, as the air's like in a biscuit tin. The vet flicks something into the water for four mornings, by the slip. That's enough. Now leave them alone. The uncle's sitting in front of it. May I lift the cloth? No. Now? He lifts it. Little noses. On the fourteenth day it's one single thick yellow lawn. The nephew ties a ribbon round it, they walk off with it at once. In an office block a caretaker had laid some wheat, in a saucer, he lived there alone, in the boiler room. He was called away for a week. When he came back he thought it would've dried up. It was as thick as a brush, and turned straight. There was a list hanging there. Every floor had written itself down, by the morning, up to the director.</p>
-                <p>When they're up: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Which way are yours leaning?</p>
+                <h2>Protecting Young Chicks From Dehydration</h2>
+                <p>Many brooding guides mention 32 to 33 degrees and stop there. A chick feed manufacturer in Tehran's market should also ask about humidity. Around 60 percent is suitable in the first days. In a heated house on a cold, dry day the reading may be far lower. Chicks then dry out, their legs look wrinkled and growth becomes uneven.</p>
+                <p>Dampening the paths, using a mister or adding drinkers can help. Litter must stay dry at the same time, since wet litter releases ammonia and damages feet. A cheap hygrometer at bird height is one of the best investments in the house.</p>
+                <p>Altitude adds another factor. The air contains less oxygen on the plateau, and broilers that grow very fast in cold, stale houses may later develop fluid in the abdomen. Fresh air from the first day reduces this risk. Heating costs tempt some growers to close every inlet, and that saving can be expensive.</p>
+                <p>Chicks travelling from a distant hatchery need water immediately. Offer starter crumbs on paper close to the drinkers and use bright light for the first day. By the following morning almost every crop should be filled with a soft mixture of feed and water.</p>
+                <p>Vitamins can support the first few days or a period of stress. Mix only what the birds will drink within the time given on the label. Do not combine the solution with a vaccine or medicine unless the veterinarian has approved it.</p>
+                <p>Liver or kidney products are chosen after a post-mortem has shown a reason. Visceral gout, for instance, may be connected with water shortage, excess calcium or a virus. The cause decides the next step.</p>
+                <p>Farmers who rear several flocks a year should keep the first-week figures of each one. Compare humidity, seven-day weight, water use and losses. A chick that weighs about four times its arrival weight on day seven has usually started well, although the breed guide gives the exact target. If one flock falls behind, the notes show whether the hatchery, the season or the house was different. That comparison is more useful than changing the vitamin product each time, and it gives the veterinarian something concrete to work with. Share the figures with the hatchery too.</p>
+                <p>Growing birds continue under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and amino acids for broilers are described under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins are a short addition to complete starter, clean water and a well-managed climate.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Tehran</h2>
-                <p>Send a photo from above. A chick feed supplier in Tehran sees more there than in ten figures. Number, breed, humidity, water.</p>
-                <p>Hatcheries might put a hygrometer in with a big order. Chick feed vitamins are the smaller present.</p>
-                <p>Dry, dark, shut.</p>
-                <p>On the same plate:</p>
+                <p>Please state chick type, number, house altitude and heating system. A chick feed supplier in Tehran can suggest a pack that covers one placement without leftovers.</p>
+                <p>Hatcheries can include a humidity guide with each delivery. Chick feed products alone will not correct dry air, and growers should know that.</p>
+                <p>Prepare vitamin water in clean plastic containers.</p>
+                <p>Products for growing birds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Hatcheries might tie <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ribbon of their own</a> round it.</p>
+                <p>Hatcheries can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a starter pack in their colours</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Tehran</h2>
-                <p>If you want a chick feed exporter in Tehran, have law, sanctions, payment, insurance and transport checked by your advisers first. We check our side. Then registration, and gelatine or carriers for the halal question.</p>
-                <p>With a ribbon: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Little noses? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Stability at warm temperatures is important for vitamins. If you are comparing a chick feed exporter in Tehran with other sources, ask for storage limits, expiry policy and the full composition.</p>
+                <p>Packing for hot routes is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export requirements</a>.</p>
+                <p>What humidity do you measure? <a href="../contact-us.php" title="Contact Us">Share it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How damp should the air be?</span>
+                        <span>What humidity do chicks need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About sixty per cent in the first days, then fifty to sixty. In dry regions measure it.</p>
+                        <p>About 60 percent in the first days and 50 to 60 percent afterwards. Measure it at bird height, above all in dry regions.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can I tell they're drying out?</span>
+                        <span>How is dehydration recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Shrivelled legs, dull eyes, crowding at drinkers. More water points, damper air, a vet if it goes on.</p>
+                        <p>By wrinkled legs, dull eyes and crowding at drinkers. Add water points, raise humidity and ask a vet if it continues.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can vitamins go in with a vaccine?</span>
+                        <span>Can vitamins be mixed with a vaccine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not in the same water. A chick feed supplier in Tehran should tell you to ask the vet about the gap.</p>
+                        <p>Not in the same water. A chick feed supplier in Tehran should refer you to the vet for the correct interval.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which size do you offer?</span>
+                        <span>Which pack is best for one course?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sachets by litres can be planned. Contact us as a chick feed exporter in Tehran.</p>
+                        <p>One that matches the expected water intake. Contact us as a chick feed exporter in Tehran with the number of chicks.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How damp should the air be?",
+      "name": "What humidity do chicks need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About sixty per cent in the first days, then fifty to sixty. In dry regions measure it."
+        "text": "About 60 percent in the first days and 50 to 60 percent afterwards. Measure it at bird height, above all in dry regions."
       }
     },
     {
       "@type": "Question",
-      "name": "How can I tell they're drying out?",
+      "name": "How is dehydration recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shrivelled legs, dull eyes, crowding at drinkers. More water points, damper air, a vet if it goes on."
+        "text": "By wrinkled legs, dull eyes and crowding at drinkers. Add water points, raise humidity and ask a vet if it continues."
       }
     },
     {
       "@type": "Question",
-      "name": "Can vitamins go in with a vaccine?",
+      "name": "Can vitamins be mixed with a vaccine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not in the same water. A chick feed supplier in Tehran should tell you to ask the vet about the gap."
+        "text": "Not in the same water. A chick feed supplier in Tehran should refer you to the vet for the correct interval."
       }
     },
     {
       "@type": "Question",
-      "name": "Which size do you offer?",
+      "name": "Which pack is best for one course?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sachets by litres can be planned. Contact us as a chick feed exporter in Tehran."
+        "text": "One that matches the expected water intake. Contact us as a chick feed exporter in Tehran with the number of chicks."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in San Salvador | Varah";
-  $description = "Calcium liquid from India for San Salvador egg farms, dairies, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for San Salvador egg farms, dairies, vets and importers: Varah Healthcare supplies Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in San Salvador,Calcium Liquid supplier in San Salvador,Calcium Liquid exporter in San Salvador,Third party manufacturing of calcium liquid in San Salvador,Private label calcium liquid in San Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in San Salvador</h1>
-                    <p class="vpro-product-subtitle">Under the Ash Lay a Village With Its Supper Still in the Bowls, and in the Field There Were Holes in the Shape of Maize Plants</p>
+                    <p class="vpro-product-subtitle">Calcium Support for Laying Hens and Selected High-Yielding Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Fourteen hundred years ago, one evening. They'd run, all of them it seems. The pots stayed, the beds, a duck on its string. A digger hit a wall by accident. Out in the field there were strange hollows in the hardened ash. Someone had an idea, and poured in plaster. He let it set, scraped off the ash, and there stood a row of maize, white, with cobs. For egg farms, dairies, vets, wholesalers and importers that need a calcium liquid manufacturer in San Salvador, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg farms in El Salvador lose income when shells become thin or crack during hot weather. Dairy farms have a different concern, the older or high-producing cow that struggles to maintain blood calcium after calving. For egg farms, dairies, vets, shops and importers that need a calcium liquid manufacturer in San Salvador, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> It only fills a hole that is there</li>
+                            <li><i class="fas fa-check"></i> Used only where calcium support is needed</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Knees in the Ash</h2>
-                    <p class="vpro-science-desc">Careful, a hollow.</p>
+                    <h2 class="vpro-science-title">Why Shells Become Thin</h2>
+                    <p class="vpro-science-desc">Low calcium is one of several causes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hollow</h3>
-                                <p>A real gap. Find its shape first.</p>
+                                <h3>Heat</h3>
+                                <p>Hens eat less feed and lose carbon dioxide through panting.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Plaster</h3>
-                                <p>Calcium. Poured in at the right time.</p>
+                                <h3>Age</h3>
+                                <p>Older hens lay larger eggs with less shell strength.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Maize</h3>
-                                <p>The hen, the cow. They stood before.</p>
+                                <h3>Disease or Feed</h3>
+                                <p>Infections, stale premix and fine limestone can weaken shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Probe,<br>Pour, Clear</h2>
+      <h2>Investigate Before<br>Using a Liquid</h2>
       <p>
-        With a brush.
+        Numbers show where to look.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Probe</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Look for the gap before you pour.
+          Record cracked and soft eggs by house and age group.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pour</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Give the amount that fits it.
+          Check feed calcium, phosphorus, grit size and water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Clear</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Then take away, and see it stand.
+          Correct the main fault and set a short period for support.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There Really a Hole?</h2>
-                <p>If you pour plaster on solid ground you've got a puddle. A calcium liquid manufacturer in San Salvador's market sees a good many puddles: a bottle in the drinking water, week in, week out, and the shells are thin all the same. Then the hole's a different shape. Heat, they're not eating. Old feed, D3 gone. Bronchitis, that wrinkles the egg. Hens of ninety weeks. No coarse grit in the afternoon.</p>
-                <p>Probe first: how many cracked, since when, which house, which age? If it's the grit, buy grit, two to four millimetres.</p>
-                <p>The liquid's for a gap in time: a hot week, a few days after illness or a change of feed. If hens are on the label.</p>
-                <p>Cows: with dual-purpose cattle giving eight litres it's rare that one goes down from this. If she's thin and down in April she's starving. For good milkers the vet names the ones at risk, by mouth, standing, swallowing, by the label. Lying and cold: vet, vein.</p>
-                <p>Calcium Gold's got 6000 mg calcium in 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari, Jivanti. Registration and the plants are the importer's to clear.</p>
-                <p>Pour. The flower bed's covered with flour, a hand deep, that's the ash, and the uncle's coming with a bucket of plaster, a full one. Where does it go? Everywhere! Splosh. When it's set they've got a white lid with his footprint in it. Break it up. The girl kneels down with a paintbrush, she's brushing, blowing. There. Quite a small hole, round. A torch: it goes down, it gets wider, there's a bend in it. That's four in the afternoon, says the vet, look, that's exactly where the grit's missing. And that one? Deeper, narrow: a cow, her fourth, twenty-five litres, she calves tomorrow. Those two. The grandmother's got a milk jug with a thin spout. Into the one some, slowly, tomorrow once more. Into the other a handful of grit goes, and that every day. Wait. Now brush. There's a hen standing there, white, from comb to toe. And next to it a cow with a tail. The uncle's touching his own foot. Among the houses there was one without a kitchen, with a wide bench in front, painted red. It belonged to the shaman, a woman, they think, because of the things people had left for her. On the bench somebody had been sitting. There's a dent. The archaeologist never poured anything into that. He'd put his hand on it, he said, and it was the right height.</p>
-                <p>For four o'clock: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For cows: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid needs a hollow. What shape's yours?</p>
+                <h2>Calcium Use on Egg Farms and Dairies</h2>
+                <p>Adding calcium to the water week after week may cost money without improving a single egg. A calcium liquid manufacturer in San Salvador's market should ask when the problem began, how old the hens are and whether feed intake has changed. A sudden loss of shell quality usually has a different cause from a slow decline towards the end of lay.</p>
+                <p>Shell formation takes place largely at night, when the hen is not eating. Coarse limestone particles of about two to four millimetres stay longer in the digestive tract and release calcium during those hours. Offering part of it in the afternoon is a common approach. Your nutritionist should include it in the total calcium level of the feed.</p>
+                <p>Heat has a double effect. Hens take in less feed and pant, which changes the acid balance of the blood and limits shell formation. Cool water, moving air and early feeding are the first measures. A liquid with hens named on the label can support a hot week or a short recovery period.</p>
+                <p>Most dual-purpose cows with a moderate yield do not need calcium at every calving. Specialised cows in their third or later lactation carry more risk. A veterinarian can select them from yield, history and condition. The close-up ration should be corrected first, because prevention starts several weeks before the calf arrives.</p>
+                <p>A thin cow that collapses in April may be suffering from hunger, injury, blood parasites or another illness. Calcium in her mouth can be dangerous. Any cow that is down, very cold or unable to swallow needs a veterinarian. Turn her onto her breastbone, provide shade and keep fluids away from her mouth.</p>
+                <p>There are two strengths. Calcium Gold contains 6000 mg calcium in 100 ml and Calcium Xtrapower contains 3000 mg. Each one also has phosphorus, vitamin D3, vitamin B12, Shatavari and Jivanti. The importer should have both labels checked if both versions will be sold, since dose and species directions must remain clear.</p>
+                <p>Egg producers can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, while cow owners should read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid is helpful when there is a real calcium gap and the animal can use it safely.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in San Salvador</h2>
-                <p>How many cracked in a hundred, since which week, in which house? With that a calcium liquid supplier in San Salvador brushes away the ash. For cows litres and calvings.</p>
-                <p>Egg farms use canisters, vets use half litres. Calcium liquid for wholesalers is best ordered as a small mix of both.</p>
-                <p>Cool, dark, shut.</p>
-                <p>In the same field:</p>
+                <p>Report flock age, percentage of cracked eggs, feed intake and grit size. A calcium liquid supplier in San Salvador can then judge whether liquid support fits the situation.</p>
+                <p>For cows, send yield, lactation number and earlier cases of milk fever. Calcium liquid for dairies and egg farms should be ordered with the correct species directions.</p>
+                <p>Shake if the label requires it, and close the container after each use.</p>
+                <p>Other nutrition for hens and cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can cast <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Egg and dairy suppliers can choose <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in San Salvador</h2>
-                <p>Shatavari, Jivanti, class, registration, Spanish directions: importer. If you need a calcium liquid exporter in San Salvador, ask the ministry about the plants straight away.</p>
-                <p>Under the next layer: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A hollow? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids should be tested for leaks and protected from strong heat on the road. A buyer who needs a calcium liquid exporter in San Salvador should name the preferred strength, container size, yearly litres and importer.</p>
+                <p>Related documents are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Send your shell or calving records for a product discussion. <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Shells stay thin although I give calcium. Why?</span>
+                        <span>Why are shells still thin after giving calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at heat, feed age, D3, illness, hen age and grit size. Ask a vet before giving more.</p>
+                        <p>Heat, hen age, disease, vitamin D3, feed age or grit size may be responsible. Find the cause before increasing the dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My thin cow is down in April. Will a bottle help?</span>
+                        <span>Can calcium help a thin cow that is down in the dry season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Probably not. She needs feed, water and a vet. A calcium liquid supplier in San Salvador should say so.</p>
+                        <p>She needs a veterinarian first. A calcium liquid supplier in San Salvador should advise you to give nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many cracked eggs are normal?</span>
+                        <span>What share of cracked eggs is a warning?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A few in a hundred, more with old hens. A sudden rise is the thing to look into.</p>
+                        <p>Compare with your own normal level and flock age. A sudden rise is more important than one fixed percentage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I order both strengths?</span>
+                        <span>Can both strengths be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, if both are registered. Contact us as a calcium liquid exporter in San Salvador for data.</p>
+                        <p>Yes, if the importer has cleared both products. Contact us as a calcium liquid exporter in San Salvador for composition and pack data.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Shells stay thin although I give calcium. Why?",
+      "name": "Why are shells still thin after giving calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at heat, feed age, D3, illness, hen age and grit size. Ask a vet before giving more."
+        "text": "Heat, hen age, disease, vitamin D3, feed age or grit size may be responsible. Find the cause before increasing the dose."
       }
     },
     {
       "@type": "Question",
-      "name": "My thin cow is down in April. Will a bottle help?",
+      "name": "Can calcium help a thin cow that is down in the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Probably not. She needs feed, water and a vet. A calcium liquid supplier in San Salvador should say so."
+        "text": "She needs a veterinarian first. A calcium liquid supplier in San Salvador should advise you to give nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "How many cracked eggs are normal?",
+      "name": "What share of cracked eggs is a warning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A few in a hundred, more with old hens. A sudden rise is the thing to look into."
+        "text": "Compare with your own normal level and flock age. A sudden rise is more important than one fixed percentage."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I order both strengths?",
+      "name": "Can both strengths be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, if both are registered. Contact us as a calcium liquid exporter in San Salvador for data."
+        "text": "Yes, if the importer has cleared both products. Contact us as a calcium liquid exporter in San Salvador for composition and pack data."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Tehran | Varah";
-  $description = "Dairy cattle feed supplements from India for Tehran dairy units, co-ops, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements from India for Tehran dairy units, cooperatives and vets. Varah Healthcare offers energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Tehran,Dairy Cattle Feed Supplements supplier in Tehran,Dairy Cattle Feed Supplements exporter in Tehran,Third party manufacturing of dairy cattle feed supplements in Tehran,Private label dairy cattle feed supplements in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">In the Saffron Ice Cream There Are Pieces of Frozen Cream, and Anyone Who's Been Given a Scoop Without Any Looks Into the Neighbour's</p>
+                    <p class="vpro-product-subtitle">Ration Support for High-Yielding Holstein Herds and Family Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Yellow as a taxi, rose water, pistachios, squashed between two wafers. You bite in and it stretches, and then: crack. A bit of cream, cold, white, as big as a fingernail. They're not evenly spread. One boy had five in his, his sister none. He thought about it for a long time. Then he pushed one over with his tongue. For dairy units, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Tehran, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>The dairy units around Tehran and on the neighbouring plains range from family farms to large Holstein herds with their own nutritionists. High yields leave little room for errors in fibre, starch or cooling. For dairy units, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Tehran, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large dairies, family units, co-ops and heifer farms</li>
-                            <li><i class="fas fa-check"></i> For maize silage, lucerne, barley, by-products and concentrate</li>
-                            <li><i class="fas fa-check"></i> For fresh cows, solids, heat, breeding and dry cows</li>
-                            <li><i class="fas fa-check"></i> Is there any cream in it?</li>
+                            <li><i class="fas fa-check"></i> For large units, cooperatives and family herds</li>
+                            <li><i class="fas fa-check"></i> Nutrient values for ration software</li>
+                            <li><i class="fas fa-check"></i> Bypass fat, calcium and breeding support</li>
+                            <li><i class="fas fa-check"></i> Used by stage and never for the whole herd at once</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between Two Wafers</h2>
-                    <p class="vpro-science-desc">Crack.</p>
+                    <h2 class="vpro-science-title">Three Numbers Worth Following</h2>
+                    <p class="vpro-science-desc">They show problems before the tank does.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Yellow</h3>
-                                <p>Litres. That's what everybody looks at.</p>
+                                <h3>Cud Chewing</h3>
+                                <p>Around seven of ten resting cows should be chewing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The White Bits</h3>
-                                <p>Fat. They come from fibre, not colour.</p>
+                                <h3>Milk Fat to Protein</h3>
+                                <p>A sudden shift may point to acidosis or to lost body reserves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Neighbour's</h3>
-                                <p>Compare groups, not one single cow.</p>
+                                <h3>Feed Left Over</h3>
+                                <p>A small, even remainder shows that all cows could eat enough.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bite,<br>Count, Share</h2>
+      <h2>Adjusting<br>a High-Yield Ration</h2>
       <p>
-        It's dripping.
+        Work through the points in this order.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bite</h3>
+        <h3>Step 1: Fibre</h3>
         <p>
-          Test milk by group, every month.
+          Measure particle length and look for sorting at the feed table.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Starch</h3>
         <p>
-          See who's low on fat, and since when.
+          Check the amount, grinding and number of feedings.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Share</h3>
+        <h3>Step 3: Additions</h3>
         <p>
-          Mend the ration for that group.
+          Choose a supplement for the cows and weeks that need it.
         </p>
       </div>
     </div>
@@ -192,14 +192,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Got None in Theirs?</h2>
-                <p>The tank says 3.0 and the dairy pays less. A dairy cattle feed supplements manufacturer in Tehran's market gets asked for something that raises fat. First to the trough: how long's the silage chopped? Do they sort it out? How much barley, how finely ground, in one go or spread out? Of ten cows lying down seven should be chewing.</p>
-                <p>In summer it sinks everywhere. Fans, sprinklers over the feeding table, shade, water at the exit of the parlour, feed at night. Buffer on the nutritionist's advice. That brings more than any tin.</p>
-                <p>For cows with forty litres a protected fat can fill up energy in the first weeks, worked out, three to four hundred grams, not on top of an acid rumen.</p>
-                <p>Dry cows: a group of their own, straw in the ration, no lucerne by the forkful. Ketosis: test on day five to ten.</p>
-                <p>Udder: dip, order of milking, liners, a culture before treating. Our udder product's a feed, no cure.</p>
-                <p>Crack! In the yard there's a tub, the uncle's stirring, he's got a yellow moustache. He's tasting. More saffron! It's already as yellow as an egg yolk. The cow, that's the nephew in a spotted sheet, licks at it: there's nothing in there. No cream! The uncle tips in more yellow. Still none. Where does cream come from? asks the girl. From the fridge, he says. From the straw, says the grandmother, and throws him an armful, chew. He's chewing. Not so short, the vet's holding a stalk up to her finger: that long. And the barley not in one heap, in four. Oh, and it's hot. Fan! The aunt flaps the tablecloth. After two weeks they bite in. Crack. One bit. For the cow with the most yellow there's a tin besides, a ladle each time, nine weeks, it's been worked out. Crack, crack. The uncle's counting his, he's got four. The nephew's got six. He's putting them in a row along the edge of his plate, like teeth. A man had been selling ice cream from the same freezer for fifty years. Whenever a child came with too few coins he'd dig about at the bottom for a long time. It's nearly all gone, he'd grumble, just leftovers. The children got home and couldn't make it out. In the leftovers there was more cream than anywhere.</p>
-                <p>In the ration daily: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New ration: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are nine weeks, worked out. How long's your straw?</p>
+                <h2>Feeding Large Herds Without Losing Rumen Health</h2>
+                <p>A low fat test costs money every day, and the usual request is for a product that will raise it. A dairy cattle feed supplements manufacturer in Tehran's market should look at the feed table before offering one. Silage chopped too short, finely ground barley, large grain meals and sorting are more frequent reasons. A particle separator gives a useful answer within minutes.</p>
+                <p>Fresh cows need special attention. In the first weeks they produce more energy in milk than they can eat. Test for ketosis between day five and day ten, and watch cows that were too fat at calving. Bypass fat can raise energy density without more starch, but it should be added gradually and never to a rumen that is already acidic.</p>
+                <p>Milk quality begins with the grain store. When cows eat feed that contains aflatoxin B1, a related toxin called aflatoxin M1 can pass into the milk. Test maize, cottonseed and stored bread. A binder may reduce absorption of some toxins, although it cannot make contaminated feed acceptable.</p>
+                <p>Summer on the plains is hot and dry. Fans together with sprinklers at the feed table cool cows well under these conditions, provided the floor can drain. Add shade over the waiting yard and offer water at the parlour exit. Move part of the feeding to the night, when cows are willing to eat.</p>
+                <p>Keep dry cows in their own group with controlled energy and limited potassium. The last three weeks before calving need a calculated ration. This period decides much of what happens in the following two months.</p>
+                <p>Keep milk, health and feed records of each group for at least one full season. They show whether a change in the ration helped or only happened at the same time as cooler weather.</p>
+                <p>Udder health depends on clean stalls, a calm milking routine, well-maintained machines and treatment based on a milk culture. Our udder supplement is a nutritional product and cannot treat mastitis.</p>
+                <p>Daily minerals are explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving cases under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and changes of ration under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements bring the clearest result when a nutritionist sets the group, the dose and the final day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to high-yield and family units</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +218,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Tehran</h2>
-                <p>Fat, protein, litres by group, chop length: a dairy cattle feed supplements supplier in Tehran counts the white bits with those. Then barn temperature.</p>
-                <p>Large units have their own nutritionist, so let the two of us talk to each other. Dairy cattle feed supplements get a line in the ration and an end date.</p>
-                <p>In the shade, cool, shut.</p>
-                <p>From the same tub:</p>
+                <p>Attach the current ration, silage analysis, average yield and days in milk of each group. A dairy cattle feed supplements supplier in Tehran can use this to provide values that fit your calculation.</p>
+                <p>Cooperatives may collect the needs of many small herds in one order. Dairy cattle feed supplements for those members should be packed in units that are easy to divide without weighing.</p>
+                <p>Allow only trained staff to add concentrated products to the mixer.</p>
+                <p>Items often planned with this group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +230,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might stir up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Dairy companies can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs for their contracted farms</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +241,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Tehran</h2>
-                <p>Your advisers clear law, sanctions, payment and carriage, we clear our own side, and the authority asks for the source of the fat and halal evidence. If you need a dairy cattle feed supplements exporter in Tehran, it goes in that order.</p>
-                <p>With wafers: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some energy products contain fats of a defined origin, and the authority may ask about it. If you need a dairy cattle feed supplements exporter in Tehran, request the origin statement together with the composition.</p>
+                <p>Order preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Do you want to compare a ration? <a href="../contact-us.php" title="Contact Us">Send it here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +259,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why's my milk fat low?</span>
+                        <span>What causes low milk fat in large herds?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often too little long fibre, too much barley at once, sorting, or heat. Look at the trough first.</p>
+                        <p>Common causes are short fibre, too much rapidly fermented starch, sorting and heat stress. Inspect the feed table first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do in July?</span>
+                        <span>How can cows be cooled in a dry summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Shade, fans, water on the cows and in troughs, feed at night, and changes with the nutritionist.</p>
+                        <p>Use shade, fans and sprinklers with good drainage, plenty of drinking water and more feeding at night.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will your fat raise the tank's figure?</span>
+                        <span>Will a fat product increase the milk test?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We don't promise that. A dairy cattle feed supplements supplier in Tehran should ask about fibre.</p>
+                        <p>We make no such promise. A dairy cattle feed supplements supplier in Tehran should ask about fibre and starch before recommending fat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you work with our nutritionist?</span>
+                        <span>Can you work with our nutritionist?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Gladly, with analyses and doses. Contact us as a dairy cattle feed supplements exporter in Tehran.</p>
+                        <p>Yes, we can share composition and suggested use. Contact us as a dairy cattle feed supplements exporter in Tehran with the questions.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +308,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why's my milk fat low?",
+      "name": "What causes low milk fat in large herds?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often too little long fibre, too much barley at once, sorting, or heat. Look at the trough first."
+        "text": "Common causes are short fibre, too much rapidly fermented starch, sorting and heat stress. Inspect the feed table first."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do in July?",
+      "name": "How can cows be cooled in a dry summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shade, fans, water on the cows and in troughs, feed at night, and changes with the nutritionist."
+        "text": "Use shade, fans and sprinklers with good drainage, plenty of drinking water and more feeding at night."
       }
     },
     {
       "@type": "Question",
-      "name": "Will your fat raise the tank's figure?",
+      "name": "Will a fat product increase the milk test?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't promise that. A dairy cattle feed supplements supplier in Tehran should ask about fibre."
+        "text": "We make no such promise. A dairy cattle feed supplements supplier in Tehran should ask about fibre and starch before recommending fat."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with our nutritionist?",
+      "name": "Can you work with our nutritionist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gladly, with analyses and doses. Contact us as a dairy cattle feed supplements exporter in Tehran."
+        "text": "Yes, we can share composition and suggested use. Contact us as a dairy cattle feed supplements exporter in Tehran with the questions."
       }
     }
   ]

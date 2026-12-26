@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Afghanistan | Varah Healthcare";
-  $description = "Calcium liquid from India for Afghanistan dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Afghanistan dairy farms, egg farms, vets and dealers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Afghanistan,Calcium Liquid supplier in Afghanistan,Calcium Liquid exporter in Afghanistan,Third party manufacturing of calcium liquid in Afghanistan,Private label calcium liquid in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">At New Year the Boys Have a Fight With Coloured Boiled Eggs, Tip Against Tip, Tock, One Cracks and the Winner Gets It, and Every One of Them Has a Method for Finding the Hardest</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Crossbred Dairy Cows and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Tap it on your front teeth, that's the best way, it's got to sound high. One lad swears by eggs from a black hen. One's got a wooden one in his pocket, he's found out after three rounds and there's trouble. In the evening they've all eaten nine and feel ill. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Afghanistan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is uncommon in local cows with low yields, but it can appear in well-fed crossbred cows after several calvings. Laying hens have their own calcium problem, mainly in hot weather and at an older age. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Afghanistan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Tip against tip</li>
+                            <li><i class="fas fa-check"></i> For short use in selected animals</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Square With an Egg in Your Fist</h2>
-                    <p class="vpro-science-desc">Tock.</p>
+                    <h2 class="vpro-science-title">Calcium Needs by Type of Animal</h2>
+                    <p class="vpro-science-desc">The reason for use is not the same.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The High Note</h3>
-                                <p>A hard shell. It comes from lime and evening.</p>
+                                <h3>Local Cow</h3>
+                                <p>Usually needs good fodder and daily minerals, not a calcium drench.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crack</h3>
-                                <p>Heat, age, illness, or lack. Find out which.</p>
+                                <h3>Crossbred Dairy Cow</h3>
+                                <p>May need oral support around calving if she is older or gives much milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wooden One</h3>
-                                <p>A miracle cure. It gets found out.</p>
+                                <h3>Laying Hen</h3>
+                                <p>Needs coarse calcium in feed every day and a liquid only for special periods.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Look, Dose</h2>
+      <h2>Check, Dose<br>and Watch</h2>
       <p>
-        On your front teeth.
+        Work slowly and keep the label at hand.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Check shells, and check cows before calving.
+          Confirm that the cow can stand, look around and swallow.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Dose</h3>
         <p>
-          See who's really at risk, with a vet.
+          Measure the amount on the label and give it in small portions.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dose</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Give what's on the label, then stop.
+          Look at appetite, standing, ears and dung over the next hours.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Does Yours Sound?</h2>
-                <p>With hens it's quick to hear. Thin shells in July, soft ones, some cracked. The first remedy's in a dish: limestone or shells, coarse as lentils, from the afternoon on, for the shell's made at night. The second's shade and cool water. After that perhaps a liquid for some days, if hens are named on it. A calcium liquid manufacturer in Afghanistan's market says it in that order.</p>
-                <p>With cows it's rarer. A local one with four litres after calving, on straw and a bit of lucerne, hardly ever goes down with milk fever. A crossbred near the town with fifteen litres, fourth calf, fat, may. If a vet says so she gets one dose once she's calved and standing and swallowing, another by the label.</p>
-                <p>Before that, in the last three weeks, go easy on the lucerne, it's full of calcium and that makes her body lazy.</p>
-                <p>If she's lying cold with her head on her side: nothing in her mouth, she'd choke. A vet, a drip, a blanket.</p>
-                <p>Calcium Gold contains 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti.</p>
-                <p>Buyers look into the law, payment and transport with their own advisers first. For halal evidence ask per item.</p>
-                <p>Tock. On the square there's a final. The uncle's got eleven eggs in his turban cloth, he's soaked them in something, he won't say what. The hen, that's the nephew in a feather hat, is standing by, proud and worried, for they're his. Crack. Crack. Crack. Eleven times. The uncle's got egg in his beard. Poor quality! he says to the nephew, who gets quite small. The grandmother cups her hand round the last one and holds it to her teeth. Dull. What do you give him in the evening? Nothing, says the uncle, it's dark. That's when he's making them! The girl puts a little dish out, coarse white grit, at four o'clock. The tank gets a mat over it. For five days there's something in the water that the vet's worked out, then no more. At the next round the nephew's egg has got a voice like a small bell. Tock. The mayor's cracks. An old man used to come every New Year with one egg only, a plain brown one, and lose in the first round. The boys loved him for it. Once he'd lent his jacket to one of them, it was cold. The boy put his hand in the pocket, and there was another egg there, hard, small, he tapped it on his teeth: it sounded like glass. He looked over at the old man. He was just holding out his brown one to a five-year-old.</p>
-                <p>Each evening: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows. Calcium liquid's for a few days or hours. Does it sound high?</p>
+                <h2>Calcium Support for Cows and Hens</h2>
+                <p>The first question is whether the animal belongs to a risk group. A calcium liquid manufacturer in Afghanistan's market should not recommend the product for every calving. Older crossbred cows, fat cows and those with earlier milk fever deserve attention. For a village cow with four litres, the same money is normally better spent on lucerne hay or bran.</p>
+                <p>Lucerne is excellent for milk but should be limited in the final three weeks before calving where the cow is at risk. It supplies a lot of calcium, so her body is less prepared to release its own reserves. Grass hay or good straw with a suitable concentrate can replace part of it. Ask a veterinarian for the correct plan.</p>
+                <p>Some farms are many hours from a clinic. Discuss the calving season with the field unit beforehand and note who can come at night. Keep straw, a rope halter, blankets and clean water ready. Preparation of this kind makes a difference when a cow becomes weak in cold weather.</p>
+                <p>Never pour liquid into a cow that is lying down and drowsy or that does not swallow. It can enter her lungs. Prop her upright on her chest, protect her from snow, wind or sun and call for veterinary help. Calcium injected into the vein too quickly can stop the heart, so only trained people should do it.</p>
+                <p>Hens build shells mostly at night. Coarse limestone or clean shell pieces offered in the afternoon stay in the gizzard and release calcium slowly. Provide shade and cool water in summer, and check age and disease. If a liquid is used, laying hens must be named on the label and the course should be short.</p>
+                <p>Two strengths are available. Calcium Gold has 6000 mg calcium in each 100 ml, and Calcium Xtrapower has 3000 mg. Vitamin D3, vitamin B12, phosphorus and the herbs Shatavari and Jivanti complete both formulas. Sizes run from 500 ml to 20 litres, and small bottles are more practical for single cows.</p>
+                <p>Feeding plans for milk cows are under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, daily minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and layer nutrition under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has its place in the hours or days around a known need, while fodder and minerals work throughout the year.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Afghanistan</h2>
-                <p>Age of the hens, what lime, when, how hot: a calcium liquid supplier in Afghanistan taps that on its teeth. For cows breed, litres, calvings.</p>
-                <p>Dealers might hang a bag of coarse grit beside the bottle. Calcium liquid sells more honestly next to that.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>On the same square:</p>
+                <p>Say whether the product is meant for crossbred cows, for layers or for both. A calcium liquid supplier in Afghanistan should then check the label directions and help estimate how many bottles are needed each season.</p>
+                <p>Veterinary dealers can train customers before calving begins. Calcium liquid is safest when owners already know how to hold the head and when they must stop.</p>
+                <p>Keep bottles from freezing and out of strong sunlight.</p>
+                <p>Products connected with milk and eggs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Dealers might colour <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Cooperatives can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Afghanistan</h2>
-                <p>Bottles freeze in the mountains and burst. If you need a calcium liquid exporter in Afghanistan, plan it for the warm months, and only once your side and ours have finished checking.</p>
-                <p>In the pocket: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles need separators, sealed caps and strong cartons for a long overland journey. A calcium liquid exporter in Afghanistan should arrange transport of liquids outside the coldest weeks where possible, after the buyer's legal checks.</p>
+                <p>Further packing advice is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you supply dairy cows or laying hens? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My eggs have thin shells. What's first?</span>
+                        <span>What is the first step for thin eggshells?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Coarse limestone or shell in the afternoon, shade, cool water. Then look at age and illness.</p>
+                        <p>Offer coarse limestone or shell in the afternoon, with shade and cool water. Then check hen age and illness.</p>
                     </div>
                 </div>
 
@@ -285,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely. They give little milk. Good feed and minerals matter more.</p>
+                        <p>Rarely, because they give little milk. Good fodder and daily minerals matter more.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down and cold. May I pour some in?</span>
+                        <span>Can a cow that is lying down be drenched?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Afghanistan has to say: call a vet, she could choke.</p>
+                        <p>No. A calcium liquid supplier in Afghanistan has to warn that she could choke. Call a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Afghanistan.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Afghanistan and state the number of cows or hens.</p>
                     </div>
                 </div>
             </div>
@@ -320,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My eggs have thin shells. What's first?",
+      "name": "What is the first step for thin eggshells?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coarse limestone or shell in the afternoon, shade, cool water. Then look at age and illness."
+        "text": "Offer coarse limestone or shell in the afternoon, with shade and cool water. Then check hen age and illness."
       }
     },
     {
@@ -331,23 +330,23 @@
       "name": "Do local cows need calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely. They give little milk. Good feed and minerals matter more."
+        "text": "Rarely, because they give little milk. Good fodder and daily minerals matter more."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down and cold. May I pour some in?",
+      "name": "Can a cow that is lying down be drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Afghanistan has to say: call a vet, she could choke."
+        "text": "No. A calcium liquid supplier in Afghanistan has to warn that she could choke. Call a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Afghanistan."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Afghanistan and state the number of cows or hens."
       }
     }
   ]

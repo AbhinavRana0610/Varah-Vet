@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Thimphu | Varah";
-  $description = "Livestock feed supplement range from India for Thimphu cattle, sheep, goat and dairy keepers, co-ops, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Thimphu cattle, sheep and goat keepers, cooperatives and importers, supplied by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Thimphu,Livestock Feed Supplements supplier in Thimphu,Livestock Feed Supplements exporter in Thimphu,Third party manufacturing of livestock feed supplements in Thimphu,Private label livestock feed supplements in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">In Autumn the Black-Necked Cranes Come Over the Mountains, and People Swear They Fly Three Times Round the Monastery Before They Land in the Valley</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Grazing and Housed Animals</p>
 
                     <div class="vpro-product-features">
-                        <p>Four hundred of them, grey, with legs like umbrellas. First you hear them. Then round once, slowly, over the roofs. Is it still the same place? Round twice. For their sake the valley's put its power cables under the ground, so that nobody gets caught on one. Round three times. And only then do they let their feet down. For cattle, sheep, goat and dairy keepers, co-ops, vets and importers that need a livestock feed supplement manufacturer in Thimphu, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Many Bhutanese herds move with the season or change from forest and hill grazing to crop residues near the house. Each move brings new fodder, water, temperature and parasites. For cattle, sheep, goat and dairy keepers, cooperatives, vets and importers that need a livestock feed supplement manufacturer in Thimphu, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hill cattle, crossbreds, sheep, goats, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For high pasture, forest grazing, straw, silage, turnip and concentrate</li>
-                            <li><i class="fas fa-check"></i> For moving up, moving down, turnout, housing and new arrivals</li>
-                            <li><i class="fas fa-check"></i> Three times round first</li>
+                            <li><i class="fas fa-check"></i> For hill cattle, dairy crosses, sheep, goats and young stock</li>
+                            <li><i class="fas fa-check"></i> For grazing, straw, silage, turnips and concentrate</li>
+                            <li><i class="fas fa-check"></i> For seasonal movement, housing and newly purchased animals</li>
+                            <li><i class="fas fa-check"></i> Rumen and stress support used for a planned period</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With Your Head Back</h2>
-                    <p class="vpro-science-desc">Here they come.</p>
+                    <h2 class="vpro-science-title">Risks When Animals Move</h2>
+                    <p class="vpro-science-desc">Check the new place before the herd arrives.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Round</h3>
-                                <p>Look at the new feed. Just a mouthful.</p>
+                                <h3>Plants</h3>
+                                <p>Hungry cattle may eat bracken, rhododendron or young oak leaves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Round</h3>
-                                <p>Half old, half new, for some days.</p>
+                                <h3>Fodder</h3>
+                                <p>Sudden access to turnips or lush grass can disturb digestion.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Landing</h3>
-                                <p>Now it's the new one, and rest.</p>
+                                <h3>Parasites</h3>
+                                <p>Ticks, leeches, worms and flukes vary with altitude and moisture.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Circle,<br>Lower, Land</h2>
+      <h2>Adapt Animals<br>to New Feed</h2>
       <p>
-        Feet down.
+        Use familiar roughage throughout the change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Circle</h3>
+        <h3>Step 1: Fill</h3>
         <p>
-          Show the new thing in tiny portions.
+          Offer hay or straw before animals enter fresh pasture.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lower</h3>
+        <h3>Step 2: Combine</h3>
         <p>
-          Take a little of the old one away daily.
+          Mix old and new feeds for ten to fourteen days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Land</h3>
+        <h3>Step 3: Inspect</h3>
         <p>
-          Settle, and change nothing else that week.
+          Check dung, appetite, ticks and feet every evening.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Rounds Have You Flown?</h2>
-                <p>Herds here still move with the seasons, up in May, down in October, and each time the menu's another one. A livestock feed supplement manufacturer in Thimphu's market would like three rounds before landing. The first: hay in their bellies when they set foot on spring grass, and only an hour. The second: a week half and half. The third: now stay out.</p>
-                <p>Down in the valley it's rice stubble, turnip leaves, straw. Turnips as well: a few, then more, chopped so that nothing gets stuck. A crossbred from a farm in the plain needs still longer: other air, other water, other ticks. Three weeks apart, vaccinated, with fodder it knows.</p>
-                <p>Before the high pasture: anthrax and blackquarter vaccine, a month ahead, by the livestock centre's plan. Leeches, ticks. In the forest bracken and rhododendron, so hungry animals mustn't go in there.</p>
-                <p>On those days yeast, enzymes, herbs may fly alongside, by the label. For mild bloat a 100 ml bottle, on advice. If one can't breathe, a vet.</p>
-                <p>Yaks and horses: no doses on our labels.</p>
-                <p>Here he comes! From the shed roof the uncle's jumping, with a blanket as wings, straight into the turnip patch. Splat. He's landed. His tummy hurts. Round three times first! calls the grandmother. Well then, back up, he's flying, that is to say he's running round the house with his arms out. The bull, that's the nephew in a brown jumper, is running after him. First time round: the girl's standing at the corner and holds something green under his nose. One mouthful. Keep flying! Second time round: half a handful, and half hay. There's a rope across the way, she takes that down, so that nobody gets caught in it. The vet puts a pinch into his mouth from the third day to the twelfth, she's got it on her hand in biro. Third time round. They're panting. Feet down. The turnips are chopped as small as dice. He's standing there on his thin legs. Nothing's rumbling. When the cables were still up in the air a crane had once flown into one of them. It couldn't fly any more. Its mate went off with the others in spring, over the pass, he had to. In autumn they came back. Four hundred were circling, three times, that's how it goes. One came straight down.</p>
-                <p>On every round: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from the third day to the twelfth. Which round are you on?</p>
+                <h2>Seasonal Feeding in Bhutan's Valleys</h2>
+                <p>Movement plans should include feed for the first two weeks at the new site. A livestock feed supplement manufacturer in Thimphu's market can support that plan only when it knows what animals were eating before. Rumen microbes need time to adapt. Yeast, enzymes or herbs may assist during the change, provided roughage and water are always available.</p>
+                <p>Poisonous plants are a serious risk when grazing is short. Rhododendron, bracken and some oak leaves can harm animals, particularly those driven through forest while hungry. Feed them before the journey and avoid known patches. Vomiting, drooling, bloody urine, constipation or weakness calls for veterinary help and removal from the pasture.</p>
+                <p>Turnips are useful winter fodder, but they contain much water and little long fibre. Feed hay first, chop large roots to lower the danger of choking and increase the amount slowly. Discard rotten pieces. Straw alongside turnips supplies fibre, although a protein source may still be needed for growing or milking animals.</p>
+                <p>Animals bought from warmer plains require careful settling. Keep them apart for about three weeks, check vaccination and parasites, and offer fodder they recognise. Extra shelter is important when they arrive in cold weather. A stress product may be used if its label fits, but coughing, fever or refusal to eat needs diagnosis.</p>
+                <p>Bloat can follow hungry grazing on wet legumes or a sudden rise in concentrate. Our 100 ml bloat product may suit a mild case on professional advice. A tight left side with breathing difficulty is life-threatening. Contact a vet at once and do not spend time trying one home remedy after another.</p>
+                <p>Sheep in the high valleys need a separate copper assessment when a mineral or compound feed is introduced. Iron and bone supplements should also match age and diagnosis. Mark every open pack with the intended species. Keep cattle, sheep and poultry products on separate shelves in the farm shop.</p>
+                <p>Daily balance is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery after parasites under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and support for cows in milk under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Plan a livestock feed supplement for the adjustment period, then stop when eating and rumination have returned to normal.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Thimphu</h2>
-                <p>From what height to what height, and which day? A livestock feed supplement supplier in Thimphu wants to know that. Weight, head, vaccines.</p>
-                <p>Herders' groups pass through the same villages each year. A livestock feed supplement in a light bag could be waiting for them there.</p>
-                <p>Dry, yeast cool.</p>
-                <p>In the same flight:</p>
+                <p>Useful enquiries describe the old site, the new site, fodder at both places and the date of movement. A livestock feed supplement supplier in Thimphu can use them to decide which support has a purpose.</p>
+                <p>Carrying distance should influence pack size for remote herders. Each livestock feed supplement needs directions that remain readable when stored in a bag or simple shelter.</p>
+                <p>Protect yeast from excessive heat and seal the pack after every use.</p>
+                <p>Support for other ages and conditions:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Co-ops might circle <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Livestock cooperatives may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own seasonal feed product</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Thimphu</h2>
-                <p>Up in May means ordered in February, since live cultures may have questions of their own to answer at the authority. If you need a livestock feed supplement exporter in Thimphu, count three rounds back.</p>
-                <p>Over the mountains: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Feet down? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, enzymes and live cultures should be listed separately in the import file. If you need a livestock feed supplement exporter in Thimphu, ask which source and strain information the authority expects.</p>
+                <p>A complete order outline is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Is your group preparing for a seasonal move? <a href="../contact-us.php" title="Contact Us">Send the feeding plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I get animals used to turnips?</span>
+                        <span>How should cattle be introduced to turnips?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A few at first, chopped, after hay, then a little more daily over about ten days.</p>
+                        <p>Feed dry roughage first, chop large roots and begin with a small amount. Increase it over about ten to fourteen days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I'm buying a cow from the plains. What do I do?</span>
+                        <span>What care does a newly purchased cow need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep her apart for three weeks, vet check, vaccines, tick control, fodder she knows, shade and water.</p>
+                        <p>Separate her for about three weeks and arrange a health check. Provide familiar fodder, clean water and protection from cold and ticks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it help against bracken?</span>
+                        <span>Can a supplement protect against bracken?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Thimphu should tell you to keep hungry animals away from it.</p>
+                        <p>No. A livestock feed supplement supplier in Thimphu should advise farmers to feed hungry animals first and keep them away from the plant.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there light packs?</span>
+                        <span>Can lightweight packs be arranged?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned for carrying. Contact us as a livestock feed supplement exporter in Thimphu.</p>
+                        <p>Pack options can be reviewed with your order. Contact us as a livestock feed supplement exporter in Thimphu and explain how goods reach the farms.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I get animals used to turnips?",
+      "name": "How should cattle be introduced to turnips?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A few at first, chopped, after hay, then a little more daily over about ten days."
+        "text": "Feed dry roughage first, chop large roots and begin with a small amount. Increase it over about ten to fourteen days."
       }
     },
     {
       "@type": "Question",
-      "name": "I'm buying a cow from the plains. What do I do?",
+      "name": "What care does a newly purchased cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep her apart for three weeks, vet check, vaccines, tick control, fodder she knows, shade and water."
+        "text": "Separate her for about three weeks and arrange a health check. Provide familiar fodder, clean water and protection from cold and ticks."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it help against bracken?",
+      "name": "Can a supplement protect against bracken?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Thimphu should tell you to keep hungry animals away from it."
+        "text": "No. A livestock feed supplement supplier in Thimphu should advise farmers to feed hungry animals first and keep them away from the plant."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there light packs?",
+      "name": "Can lightweight packs be arranged?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned for carrying. Contact us as a livestock feed supplement exporter in Thimphu."
+        "text": "Pack options can be reviewed with your order. Contact us as a livestock feed supplement exporter in Thimphu and explain how goods reach the farms."
       }
     }
   ]

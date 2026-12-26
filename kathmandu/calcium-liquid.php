@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Kathmandu | Varah Healthcare";
-  $description = "Calcium liquid from India for Kathmandu dairies, buffalo keepers, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Kathmandu dairies, buffalo keepers, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Kathmandu,Calcium Liquid supplier in Kathmandu,Calcium Liquid exporter in Kathmandu,Third party manufacturing of calcium liquid in Kathmandu,Private label calcium liquid in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">The Butter Lamp Burns Through the Night, Not Through the Year</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Crossbred Cows, Buffaloes and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>A thousand small flames in brass cups. A monk goes along the rows, straightens a wick, refills one, lets another go out because it has done its service. Nobody would think of heating the house with them. For dairies, buffalo keepers, vets, layer farms and importers that need a calcium liquid manufacturer in Kathmandu, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A crossbred cow or good buffalo may be the main source of cash for a family in Nepal, so weakness after calving needs a quick and correct response. Calcium support is useful for selected animals, not for every birth. For dairies, buffalo keepers, vets, layer farms and importers that need a calcium liquid manufacturer in Kathmandu, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows and buffaloes a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Light it for a reason, and let it go out</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows and buffaloes on veterinary advice</li>
+                            <li><i class="fas fa-check"></i> For layers where the label includes them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml, with vitamin D3 and B12</li>
+                            <li><i class="fas fa-check"></i> From 500 ml bottles to 20 litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Lamps</h2>
-                    <p class="vpro-science-desc">Sleeves up.</p>
+                    <h2 class="vpro-science-title">Recognise Trouble After Calving</h2>
+                    <p class="vpro-science-desc">A few minutes of observation can save time.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wick</h3>
-                                <p>A cow at risk, known by name.</p>
+                                <h3>Early Change</h3>
+                                <p>She stops eating, trembles, seems restless or walks stiffly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Butter</h3>
-                                <p>The bottle, in measured doses.</p>
+                                <h3>Serious Sign</h3>
+                                <p>She sits with a bent neck, becomes dull or cannot rise.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dark</h3>
-                                <p>Two nights around calving.</p>
+                                <h3>Immediate Action</h3>
+                                <p>Call a vet, support her on the chest and give nothing by mouth if she is down.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Trim,<br>Light, Watch</h2>
+      <h2>Plan for Animals<br>in Remote Villages</h2>
       <p>
-        Quietly.
+        Help may take time to arrive.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Trim</h3>
+        <h3>Step 1: Before Birth</h3>
         <p>
-          Plan the dry weeks.
+          Save the technician's number and prepare transport directions.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Light</h3>
+        <h3>Step 2: At Birth</h3>
         <p>
-          Give by label, if she stands.
+          Provide clean ground, water and enough room to stand.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Afterwards</h3>
         <p>
-          Eats, chews, passes dung?
+          Watch closely for the first two to three days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Lamps Need Lighting?</h2>
-                <p>Not every calving needs a lamp. A small hill cow with three litres for the calf and the household gets through it on her own. Good Jersey crosses are the ones to watch, as this breed is known for milk fever, and so are buffaloes with plenty of milk and all those that went down last year. A calcium liquid manufacturer in Kathmandu's market would like to see those names on a list, and not the whole shed.</p>
-                <p>The liquid's for animals that can stand and swallow. Hold the head level, put it in the cheek pouch, small amounts with breaks. The label says how much, how often and when to stop.</p>
-                <p>Is she lying there with cold ears, her neck twisted to one side, not reacting? Send somebody running for the vet or technician. Meanwhile keep her on her breastbone with straw sacks on either side, cover her up, and give nothing by mouth. If it's a long way, ring beforehand, so that they bring the right thing with them.</p>
-                <p>The butter for this lamp is made two months earlier: good fodder, not too fat, minerals on advice, a bit of walking every day.</p>
-                <p>Layers with thin shells: look at age, cold, disease, coarse limestone, and then at the label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Light the lamps. Place on a tray as many small cups as there are animals due to calve this winter, each with a name on it. Around the tray sit all those who might be in the shed on such a night. Now the wicks: into every cup of an animal at risk goes one, and somebody has to say why. Maili, because she's a Jersey, in her fifth, and lay there last year. Wick in. The black buffalo, twelve litres. Wick in. The little brown one? She's sweet, says the youngest. That's no reason, the cup remains empty. In the end there are two wicks among nine cups. Light those two and switch off the electricity. How much can you see? Enough for two people. Now practise in this light, for there'll be a power cut on that night: where's the bottle, who can read the label, where's the vet's number, and who'll hold her head? Something falls over. Do it again. When it works, somebody writes the day next to the two names, and next to that a second one, on which the lamp's to be put out. That date is as important as the first. A lamp that goes on burning by day only makes soot. The seven empty cups go back to the kitchen. The youngest has put some rice in the brown one's, just to be on the safe side.</p>
-                <p>By day it's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is lit for a night or two. How many wicks have you got?</p>
+                <h2>Careful Calcium Use for Cows and Buffaloes</h2>
+                <p>Risk differs from one animal to another. A calcium liquid manufacturer in Kathmandu's market should ask about breed, number of calvings, previous milk fever and expected yield. Jersey crosses and older high-producing cows need closer attention. Buffaloes can be affected as well, but not every weak buffalo has a calcium shortage.</p>
+                <p>Prevention starts well before birth. Keep the animal in moderate condition, encourage safe movement and use a balanced dry ration. Large quantities of calcium-rich feed or minerals shortly before calving may be unsuitable. Tree leaves and legumes should therefore be included when an adviser calculates the diet. Sudden feed changes should be avoided at the same time.</p>
+                <p>Oral calcium can be considered when the animal is standing or resting upright, alert and swallowing normally. Follow the label or veterinary instruction for timing and amount. Place small portions inside the cheek and allow her to swallow. Never pull the tongue or tip the head high, because this increases the risk of choking.</p>
+                <p>A cow or buffalo that is flat, cold and unresponsive needs a veterinarian immediately. While waiting, place straw-filled sacks on both sides to keep her on the chest and protect her from weather. Do not try home drenches. An injection into the vein can cause heart trouble if it is given incorrectly.</p>
+                <p>Layer farms should separate short-term calcium support from daily shell nutrition. Look at the main feed, calcium particles, vitamin D3, bird age, light and disease. Cold weather and heat can both reduce feed intake. Where hens appear on the label, a brief course can support the flock while these conditions are corrected.</p>
+                <p>Per 100 ml, the calcium content is 6000 mg in Calcium Gold and 3000 mg in Calcium Xtrapower. Each formula also has phosphorus, Shatavari and Jivanti. Buyers should give this information to the importer for ingredient and label checks. The stronger product is not automatically the better choice for every case.</p>
+                <p>Daily support is covered by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while shell questions continue under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A small, dated supply of calcium liquid is useful only when the farm also knows which signs require emergency care.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Kathmandu</h2>
-                <p>A calcium liquid supplier in Kathmandu should hear from you about breeds, milk, calving months, and how far away the nearest technician is.</p>
-                <p>Hill shops sell half litres rather than cans. Calcium liquid in glass or in thin plastic doesn't survive the bus ride, so ask about the bottle too.</p>
-                <p>Keep it from freezing on high farms.</p>
-                <p>In daylight:</p>
+                <p>Agrovets can note how many crossbred cows and buffaloes calve in their area each month. A calcium liquid supplier in Kathmandu can help translate that pattern into bottle sizes and stock levels.</p>
+                <p>Technicians on motorcycles may prefer compact leakproof packs. Calcium liquid for larger dairies can be supplied in containers when measuring and storage are well controlled.</p>
+                <p>Keep bottles out of direct sun in shop windows.</p>
+                <p>Related choices for milk and egg farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows and buffaloes in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Co-operatives could consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles printed with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Kathmandu</h2>
-                <p>Herbs, vitamins, species and claims are checked by the importer. If you need a calcium liquid exporter in Kathmandu, tell us strength, size and season.</p>
-                <p>The way there's on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who holds her head? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Seals and cartons should withstand rough roads, changes in altitude and temperature. If you need a calcium liquid exporter in Kathmandu, request pack samples and test them on a normal delivery route.</p>
+                <p>Learn about document checks on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you want to compare the two strengths? <a href="../contact-us.php" title="Contact Us">Ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Are Jersey crosses at higher risk of milk fever?</span>
+                        <span>Which cows have a higher risk of milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, Jerseys are known for it, above all older ones with high yields. Ask your vet for a plan.</p>
+                        <p>Older, high-yielding cows and Jersey crosses need closer watching, particularly when they have had milk fever before.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can buffaloes get milk fever as well?</span>
+                        <span>Can buffaloes develop milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, though less often than high-yielding cows. A calcium liquid supplier in Kathmandu should ask about yield and history.</p>
+                        <p>Yes. A calcium liquid supplier in Kathmandu should ask about yield, history and symptoms, while a veterinarian confirms the condition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if the vet is hours away?</span>
+                        <span>What if veterinary help is several hours away?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring at once, prop her up, keep her warm and dry, and give nothing by mouth if she is lying dull.</p>
+                        <p>Call immediately and follow telephone advice. Keep the animal upright and sheltered, and do not pour fluids into its mouth if it is down or dull.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strength should we stock?</span>
+                        <span>Which strength should an agrovet stock?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on label, species and advice. Contact us as a calcium liquid exporter in Kathmandu to compare the two.</p>
+                        <p>The choice depends on species, label, customer need and veterinary advice. Contact us as a calcium liquid exporter in Kathmandu to compare both formulas.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Are Jersey crosses at higher risk of milk fever?",
+      "name": "Which cows have a higher risk of milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, Jerseys are known for it, above all older ones with high yields. Ask your vet for a plan."
+        "text": "Older, high-yielding cows and Jersey crosses need closer watching, particularly when they have had milk fever before."
       }
     },
     {
       "@type": "Question",
-      "name": "Can buffaloes get milk fever as well?",
+      "name": "Can buffaloes develop milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, though less often than high-yielding cows. A calcium liquid supplier in Kathmandu should ask about yield and history."
+        "text": "Yes. A calcium liquid supplier in Kathmandu should ask about yield, history and symptoms, while a veterinarian confirms the condition."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the vet is hours away?",
+      "name": "What if veterinary help is several hours away?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring at once, prop her up, keep her warm and dry, and give nothing by mouth if she is lying dull."
+        "text": "Call immediately and follow telephone advice. Keep the animal upright and sheltered, and do not pour fluids into its mouth if it is down or dull."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strength should we stock?",
+      "name": "Which strength should an agrovet stock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on label, species and advice. Contact us as a calcium liquid exporter in Kathmandu to compare the two."
+        "text": "The choice depends on species, label, customer need and veterinary advice. Contact us as a calcium liquid exporter in Kathmandu to compare both formulas."
       }
     }
   ]

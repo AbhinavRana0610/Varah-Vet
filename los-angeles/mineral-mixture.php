@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Los Angeles | Varah";
-  $description = "Mineral mixture from India for Los Angeles importers, mills, dairies, ranches, goat and sheep farms and feed stores from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Los Angeles importers and California cattle, goat and sheep farms. Varah Healthcare lists calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Los Angeles,Mineral Mixture supplier in Los Angeles,Mineral Mixture exporter in Los Angeles,Third party manufacturing of mineral mixture in Los Angeles,Private label mineral mixture in Los Angeles";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Los Angeles</h1>
-                    <p class="vpro-product-subtitle">One Man Built Three Towers Out of Broken Plates, in His Yard, for 33 Years</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Range Stock and Calculated Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>He was a tile setter. After work he bent steel by the railway line, wrapped it in wire and mortar, and pressed in whatever the neighbourhood children brought him: green bottles, shells, a teapot spout. No plan, no scaffolding. The tallest is thirty metres high and has stood through every earthquake. For mills, dairies, ranches, goat and sheep farms, feed stores and importers that need a mineral mixture manufacturer in Los Angeles, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Minerals are difficult to choose by region alone. A California dairy cow on alfalfa may receive ample calcium, while a beef cow on dry hill pasture may lack phosphorus and trace elements. Importers, mills and farms seeking a mineral mixture manufacturer in Los Angeles can compare the calcium, phosphorus, zinc, vitamin and lactobacillus formula made by VARAH HEALTHCARE in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For alfalfa, dry range, silage and by-products</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One small piece, pressed in every day</li>
+                            <li><i class="fas fa-check"></i> Custom ratios considered at agreed volumes</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Back Yard</h2>
-                    <p class="vpro-science-desc">Bring your broken cups.</p>
+                    <h2 class="vpro-science-title">How Common Feeds Affect Balance</h2>
+                    <p class="vpro-science-desc">Read the feed analysis before the mineral label.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Steel</h3>
-                                <p>Calcium and phosphorus: bone.</p>
+                                <h3>Alfalfa</h3>
+                                <p>High in calcium and modest in phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mortar</h3>
-                                <p>Energy and protein hold it.</p>
+                                <h3>Almond Hulls</h3>
+                                <p>Useful energy, but low in several minerals and in protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pieces</h3>
-                                <p>Zinc and others, pressed in.</p>
+                                <h3>Distillers Grains</h3>
+                                <p>Rich in phosphorus and often high in sulfur.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bend,<br>Press, Climb</h2>
+      <h2>From Analysis<br>to Daily Use</h2>
       <p>
-        After work.
+        A mineral program needs numbers.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bend</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          Get the main ration right.
+          Add nutrients from forage, concentrate, by-products and water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Press</h3>
+        <h3>Step 2: Choose</h3>
         <p>
-          Add small things daily.
+          Select a formula that fills the remaining gap.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Feed Daily</h3>
         <p>
-          Look at it from higher up.
+          Use a marked measure and note missed or excess feeding.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Thirty-Three Years, One Shard at a Time</h2>
-                <p>What's impressive about these towers isn't the shards, it's that he went out there again on the ten-thousandth evening. A mineral mixture manufacturer in Los Angeles's market would say it's the same with the scoop. A cow's bones, hooves and fertility are built in daily portions, and nobody notices the day that's missing until much later.</p>
-                <p>The steel here's often lopsided. Alfalfa brings plenty of calcium and little phosphorus, almond hulls hardly any of either, distillers' grains much phosphorus and sulphur. So the frame has to be calculated before the bright pieces go on.</p>
-                <p>Our mixture: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. In general 40 to 50 grams a day for adult cattle, 20 to 25 for calves, sheep and goats. In the US the label needs a guaranteed analysis, the culture has to be an accepted one, and the importer checks both.</p>
-                <p>Dry range in summer is short of phosphorus, copper, zinc and often selenium. How much selenium may be added is limited by federal rules, so add up all sources.</p>
-                <p>Copper for sheep: always check. Bagged goat minerals aren't for them.</p>
-                <p>Build a tower. In the middle of the yard stands a broom in a bucket of sand, and next to it lies a pile of broken crockery, there's always some. On the first evening you wrap wire round the bottom and press in one shard, with a dab of plaster. One. The children want to do it all at once. No. Tomorrow. On the second evening somebody forgets. On the third there are two missing, one says, can't we just put two in? Try it! Two on top of each other, they slip, the plaster's too wet, both fall off. So one again. By the end of the month there are twenty-six pieces on it, blue, white, one with a rose, and four gaps, and each gap's on a Sunday. What happens on Sundays? Everyone sleeps in, and the boy who feeds hasn't been told about the scoop. Ah. So that wasn't a story about crockery at all. Hang the scoop on a nail, with a line round it that says 45 grams, put the boy's name beside it, and leave the broom standing there where everybody can see it. After a year look at the hooves, the calving dates, and the empty bags. The tile setter gave his plot to a neighbour one day, when he was finished, and moved away. The city wanted to pull them down as unsafe. They put a crane on it and pulled. The crane bent.</p>
-                <p>Milkers are at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, range and pen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's one shard every evening. Who does Sundays?</p>
+                <h2>Matching Minerals to California Feeds</h2>
+                <p>A cow does not show every mineral shortage quickly. Poor hoof quality, delayed breeding or weak growth may develop over months. When speaking with a mineral mixture manufacturer in Los Angeles's distribution network, provide a forage analysis and the full ration if possible. This makes it easier to see whether calcium, phosphorus or a trace mineral really needs correction.</p>
+                <p>Each kilogram of our mixture has 9000 mg zinc. It also provides 25.5% calcium and 12.75% phosphorus, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day. Calves, sheep and goats receive 20 to 25 grams. A nutritionist should adjust use when other fortified feeds are present.</p>
+                <p>Cows eating large amounts of alfalfa seldom need a calcium-rich supplement in midlactation. Those on dry grass or grain-based diets may have another requirement. Dry cows close to calving also need special planning, since additional calcium can work against a transition program. One bag should not be used automatically for every group, even when the farm would like to keep a single product in store.</p>
+                <p>Annual range is low in phosphorus and vitamin A during the dry season. Copper, zinc and selenium may be short in some districts, although soils differ widely. Selenium has a narrow safety margin and is limited in American feed. Test the diet or animals before adding another source, and count selenium from feed, mineral, boluses and injections together.</p>
+                <p>Free-choice feeders save labor, but some animals eat too much and others very little. Measure use each week and divide it by head and days. Our mixture is described for daily measured feeding. Discuss free-choice use in advance, because salt level, weather protection and formula may need to change.</p>
+                <p>Sheep require protection from copper. Keep them away from goat and cattle minerals, and check the complete analysis of every product. Goats can need more copper, but the amount should follow testing. Laying hens and chicks need their own balanced feed and should not receive this ruminant mixture.</p>
+                <p>Mineral feeding connects with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk production, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for pasture change and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> around calving. A mineral mixture can support bones, fertility and general nutrition when the missing nutrients are known and the correct daily amount is actually eaten.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For alfalfa, range, silage and by-product diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Los Angeles</h2>
-                <p>How many shards are missing, and in which feeds? A mineral mixture supplier in Los Angeles calculates that from forage tests, tags of all products and head count.</p>
-                <p>Mills have calcium in abundance with alfalfa and may ask for a different ratio. Mineral mixture to your own specification needs a minimum volume.</p>
-                <p>On the range put it under a roof, near water, and move it.</p>
-                <p>From the pile:</p>
+                <p>Send forage and water results with species, weight and production stage. A mineral mixture supplier in Los Angeles can use them to compare the standard product with a custom formula.</p>
+                <p>Farm stores may prefer 1 to 5 kg packs, while dairies often want larger units. Mineral mixture for every customer needs the same readable directions, copper warning and lot code.</p>
+                <p>Close bags after use and keep moisture out of the scoop.</p>
+                <p>Related feeding products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Feed stores might build <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own rose on it</a>.</p>
+                <p>Dairy suppliers can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Los Angeles</h2>
-                <p>Guarantees, culture, selenium, species, state tag: that's the importer's scaffolding. If you need a mineral mixture exporter in Los Angeles, ask us for the lot analysis first.</p>
-                <p>From the top you can see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where are your four gaps? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Source, purity and particle size of mineral salts should be reviewed along with the bacterial culture. If you require a mineral mixture exporter in Los Angeles, tell us which limits and test methods your quality team uses.</p>
+                <p>Order documents are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare your feed analysis, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is easier on the range but uneven. Track how much disappears per head.</p>
+                        <p>It is easier on range but less even. Track weekly use per head and compare it with the target.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As an agreed formula with enough volume. Contact us as a mineral mixture exporter in Los Angeles with your ration.</p>
+                        <p>Yes, as an agreed formula with enough volume. Contact us as a mineral mixture exporter in Los Angeles with your ration.</p>
                     </div>
                 </div>
             </div>
@@ -330,7 +330,7 @@
       "name": "Is free choice as good as a daily scoop?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is easier on the range but uneven. Track how much disappears per head."
+        "text": "It is easier on range but less even. Track weekly use per head and compare it with the target."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Can you change the calcium to phosphorus ratio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As an agreed formula with enough volume. Contact us as a mineral mixture exporter in Los Angeles with your ration."
+        "text": "Yes, as an agreed formula with enough volume. Contact us as a mineral mixture exporter in Los Angeles with your ration."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Shanghai | Varah";
-  $description = "Dairy cattle feed supplements supplier in Shanghai: Varah Healthcare, India, offers energy, calcium and udder items for dairies, mills and vets.";
+  $description = "Dairy cattle feed supplements supplier in Shanghai: Varah Healthcare, India, offers energy, calcium, udder and breeding support for farms and importers.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Shanghai,Dairy Cattle Feed Supplements supplier in Shanghai,Dairy Cattle Feed Supplements exporter in Shanghai,Third party manufacturing of dairy cattle feed supplements in Shanghai,Private label dairy cattle feed supplements in Shanghai";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Shanghai</h1>
-                    <p class="vpro-product-subtitle">How Does the Soup Get Into the Dumpling? It Goes In as Jelly, Cold and Firm, and Melts in the Steam, and Then Mind Your Shirt</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Cows Facing Long, Humid Summers and Wet By-Products</p>
 
                     <div class="vpro-product-features">
-                        <p>Eighteen pleats, a little hole at the top, a skin you can see the light through. He lifts it by its topknot, with chopsticks, on to a spoon. Bites a tiny hole. Waits. Sucks. That's the locals. At the next table there's a gentleman who's put the whole thing into his mouth at once, and now he's got tears in his eyes and soup on his tie. For dairies, farm groups, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Shanghai, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>From late spring to early autumn, dairy cows in the Yangtze delta deal with warm nights, high humidity and little chance to cool down. Intake falls at the time when fresh cows need energy most. For dairy farms, farm groups, veterinarians and importers that need a dairy cattle feed supplements manufacturer in Shanghai, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large housed herds, family dairies and rearing farms</li>
-                            <li><i class="fas fa-check"></i> For maize silage, lucerne, wild rye, cottonseed and mixed rations</li>
-                            <li><i class="fas fa-check"></i> For transition, heat, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> First a small hole. Then wait</li>
+                            <li><i class="fas fa-check"></i> For housed herds, family dairies and heifer farms</li>
+                            <li><i class="fas fa-check"></i> For maize silage, hay, straw, brewers grains and concentrate</li>
+                            <li><i class="fas fa-check"></i> For heat stress, transition, breeding and dry cows</li>
+                            <li><i class="fas fa-check"></i> Selected with the herd nutritionist</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Bamboo Steamer</h2>
-                    <p class="vpro-science-desc">Careful, hot.</p>
+                    <h2 class="vpro-science-title">Signs of Heat Load in the Barn</h2>
+                    <p class="vpro-science-desc">Act when the first two appear.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Jelly</h3>
-                                <p>Body fat. Firm, stored, harmless as yet.</p>
+                                <h3>Fast Breathing</h3>
+                                <p>More than 60 breaths a minute at rest shows that the cow is struggling.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Steam</h3>
-                                <p>Calving. Now it all melts at once.</p>
+                                <h3>Standing Cows</h3>
+                                <p>They stand to lose heat, which reduces rest and strains the feet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Skin</h3>
-                                <p>The liver. Thin, and it has to hold.</p>
+                                <h3>Lower Intake</h3>
+                                <p>Feed left at midday often appears before the drop in milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pleat,<br>Steam, Sip</h2>
+      <h2>Prepare the Herd<br>Before June</h2>
       <p>
-        Eighteen times.
+        Work done in spring protects autumn fertility.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pleat</h3>
+        <h3>Step 1: Service</h3>
         <p>
-          Keep dry cows neither fat nor thin.
+          Clean fans, nozzles and water troughs before the plum rains.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Steam</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          Watch eating closely in week one.
+          Ask the nutritionist for a summer ration with more nutrients per kilogram.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sip</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Let reserves flow slowly, not all at once.
+          Check breathing, refusals and lying time during the hottest hours.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Much Jelly Is in There?</h2>
-                <p>A cow that's dried off fat has got a lot of soup inside. A dairy cattle feed supplements manufacturer in Shanghai's market sees what happens: she calves, she eats little, the fat melts, all of it floods into the liver, and the skin tears. Ketosis, a displaced stomach, no heat. That was decided three months before.</p>
-                <p>So the pleats: condition score three to three and a quarter at dry-off, a bulky ration without surplus energy, space at the trough, three weeks of close-up feeding. In week one look at the rumen every day, test for ketones.</p>
-                <p>Protected fat's a good thing for energy in early milk, though not in a cow that's already swimming in her own. The nutritionist decides that per group.</p>
-                <p>Summers by the Yangtze are damp, thirty-five degrees: fans, soaking, cool water, feed at night, more salt minerals as worked out.</p>
-                <p>Aflatoxin in cottonseed and maize gets into the milk, and the dairies test. Discard bad lots.</p>
-                <p>Udder: culture, dry-off plan, a vet. Our udder item's feed, no treatment.</p>
-                <p>Bite. In the steamer sit eleven dumplings, the uncle's made them. He likes a lot of soup, so he's put in twice as much jelly. They look like footballs. Lid on. After three minutes it goes pfff, pfff, pfff, and down at the bottom there's a lake. What was that? Those were the ones that had got too fat, says the vet. Start again. The girl weighs: so much jelly, not a gram over. The nephew does the pleats, he counts out loud, by sixteen his fingers are in a knot. Now into the steam, and nobody leaves the room. The first seven minutes are what counts. They hold. The grandmother lifts one on to a spoon and bites a small hole in it. Wait, she says, it's hot. Slowly. The uncle can't wait, he's got soup up his sleeve. For the best two there's a bit of ginger on top, seventy days long, that's on the packet, the others get theirs without. One old cook taught pleating in the backyard of a restaurant. If someone managed eighteen he'd nod. If someone managed twenty-two he'd shake his head. Why? It's more, isn't it? He held the thing up to the light. You were thinking about the pleats, he said.</p>
-                <p>In the filling: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the ginger. How fat were they at dry-off?</p>
+                <h2>Keeping Cows Productive in a Hot, Wet Climate</h2>
+                <p>Temperature alone does not describe the strain on a cow. At 30 degrees with very humid air she has great difficulty giving off heat, and warm nights leave no time for recovery. A dairy farm looking for a dairy cattle feed supplements manufacturer in Shanghai should therefore begin with fans, soaking cycles, shade and cool water. Only then can added energy or minerals show an effect.</p>
+                <p>When intake falls, the ration has to deliver more in each kilogram. Many farms respond with extra grain, but this can disturb the rumen when hot cows already chew less. Good-quality fibre, protected fat in a calculated amount and suitable sodium and potassium levels are common alternatives. The nutritionist should set the limits, because dry and fresh cows differ.</p>
+                <p>Brewers grains, soya residue and other wet by-products are inexpensive sources of protein. In summer they can spoil within a day or two. Buy small loads, cover them, use the oldest part first and throw away anything slimy or mouldy. Mycotoxins in cottonseed or maize are also a concern for milk quality, so ask suppliers for test results.</p>
+                <p>Overweight cows at drying off are at high risk after calving. They eat less, break down body fat and can develop fatty liver, ketosis or a displaced stomach. An additional energy product does not solve this. The correction starts in late lactation and in the dry period, with controlled energy, enough bulk and space for every cow at the feed fence.</p>
+                <p>Wet floors soften hooves and carry germs to the udder. Scrape alleys often, keep beds dry and use footbaths as advised. Lameness reduces visits to the trough and may look like a feeding fault. High cell counts require milk cultures and veterinary advice, since a nutritional udder product has no effect on an existing infection.</p>
+                <p>Conception rates usually remain low for some weeks after the heat has passed. Improve heat detection, give cows access to a cooled waiting area and ask the veterinarian to examine animals that do not cycle. Breeding support can follow when body condition and the basic ration are correct.</p>
+                <p>Compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily supply, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows at calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support. Dairy cattle feed supplements work best in a barn where cows can stay cool, lie dry and eat at any hour.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to large and small dairy herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Shanghai</h2>
-                <p>Condition at dry-off, ketosis rate, milk per group: a dairy cattle feed supplements supplier in Shanghai holds those up to the light. Ration and head after it.</p>
-                <p>Farm groups test in one barn against another. Dairy cattle feed supplements should face that, with a clear plan for how you'll measure.</p>
-                <p>Below twenty-five degrees. Fat melts.</p>
-                <p>In the next steamer:</p>
+                <p>Please send herd size, barn type, daily ration, milk yield and the months in which production falls. A dairy cattle feed supplements supplier in Shanghai can then separate heat problems from feeding gaps.</p>
+                <p>Groups with several farms can start in the hottest barn. Dairy cattle feed supplements should be compared under the same cooling conditions, or the result will be misleading.</p>
+                <p>Keep fat powders sealed, cool and away from strong smells.</p>
+                <p>Products used through the lactation:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Groups could fold <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Farm groups can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy products with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Shanghai</h2>
-                <p>Catalogue, registration, fat source, Chinese label: importer and agent. If you need a dairy cattle feed supplements exporter in Shanghai, have the energy item looked at apart from the herbal ones.</p>
-                <p>Still hot: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Small hole? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A nutritional product for cows needs clear origin data for fat, vitamins and plant ingredients. When you ask a dairy cattle feed supplements exporter in Shanghai for a quotation, include the declarations requested by your importer.</p>
+                <p>Details on papers and packing are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Preparing for the next summer? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise fatty liver risk?</span>
+                        <span>Which cows are at risk of fatty liver?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fat cows at dry-off, little appetite after calving, high ketones. Ask a vet for a blood profile.</p>
+                        <p>Mainly cows that are overweight at drying off and eat little after calving. A veterinarian can confirm it with blood tests.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can fat supplements make it worse?</span>
+                        <span>Can fat supplements correct ketosis in overweight cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In over-fat cows they don't solve it. The dry period has to change first.</p>
+                        <p>No. Affected cows need treatment, and the feeding of late-lactation and dry cows has to be changed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which cows should get energy?</span>
+                        <span>Which cows may need additional energy?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly fresh high yielders in good condition. A dairy cattle feed supplements supplier in Shanghai should decide it with your nutritionist.</p>
+                        <p>Mostly high yielders in early lactation. A dairy cattle feed supplements supplier in Shanghai should decide this together with your nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you support a farm comparison?</span>
+                        <span>Do you provide data for a farm comparison?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With data sheets and batch analysis, yes. Contact us as a dairy cattle feed supplements exporter in Shanghai.</p>
+                        <p>Yes, data sheets and batch analysis. Contact us as a dairy cattle feed supplements exporter in Shanghai and describe the planned groups.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I recognise fatty liver risk?",
+      "name": "Which cows are at risk of fatty liver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fat cows at dry-off, little appetite after calving, high ketones. Ask a vet for a blood profile."
+        "text": "Mainly cows that are overweight at drying off and eat little after calving. A veterinarian can confirm it with blood tests."
       }
     },
     {
       "@type": "Question",
-      "name": "Can fat supplements make it worse?",
+      "name": "Can fat supplements correct ketosis in overweight cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In over-fat cows they don't solve it. The dry period has to change first."
+        "text": "No. Affected cows need treatment, and the feeding of late-lactation and dry cows has to be changed."
       }
     },
     {
       "@type": "Question",
-      "name": "Which cows should get energy?",
+      "name": "Which cows may need additional energy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly fresh high yielders in good condition. A dairy cattle feed supplements supplier in Shanghai should decide it with your nutritionist."
+        "text": "Mostly high yielders in early lactation. A dairy cattle feed supplements supplier in Shanghai should decide this together with your nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you support a farm comparison?",
+      "name": "Do you provide data for a farm comparison?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With data sheets and batch analysis, yes. Contact us as a dairy cattle feed supplements exporter in Shanghai."
+        "text": "Yes, data sheets and batch analysis. Contact us as a dairy cattle feed supplements exporter in Shanghai and describe the planned groups."
       }
     }
   ]

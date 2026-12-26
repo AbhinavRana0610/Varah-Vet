@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Shiraz | Varah";
-  $description = "Growth promoter supplements from India for Shiraz broiler farms, calf rearers, feed mills, vets and importers from Varah Healthcare: a poultry liquid.";
+  $description = "Growth promoter supplements from India for Shiraz broiler farms and calf rearers. Varah Healthcare offers a poultry liquid and herbal Calf Expert.";
   $keyword = "Growth Promoter Supplements manufacturer in Shiraz,Growth Promoter Supplements supplier in Shiraz,Growth Promoter Supplements exporter in Shiraz,Third party manufacturing of growth promoter supplements in Shiraz,Private label growth promoter supplements in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">In the House of Strength They Swing Wooden Clubs in a Sunken Ring, to a Drum, and the Heaviest Pair Is Handed to You Only When You Can Bow</p>
+                    <p class="vpro-product-subtitle">Nutritional Support for Broilers and Calves Through Cold and Hot Seasons</p>
 
                     <div class="vpro-product-features">
-                        <p>You go in through a low door, so you've got to bend down. An eight-sided pit, a dome over it. Above it sits a man with a drum and a bell, he recites, he sets the pace. The boys have got small clubs, the men big ones, they go round behind the shoulders like the sails of a mill. Nobody shows off. The youngest goes in first, the best last. For broiler farms, calf rearers, feed mills, vets and importers that need a growth promoter supplements manufacturer in Shiraz, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Growth slows when chicks are chilled, broilers pant or calves drink warm water in full sun. Correcting these conditions brings a more reliable result than adding nutrients to a stressed animal. For broiler farms, calf rearers, feed mills and importers that need a growth promoter supplements manufacturer in Shiraz, VARAH HEALTHCARE offers a poultry liquid and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Small clubs first</li>
+                            <li><i class="fas fa-check"></i> Poultry liquid based on soya protein hydrolysate</li>
+                            <li><i class="fas fa-check"></i> Calf Expert with herbs, vitamins and minerals</li>
+                            <li><i class="fas fa-check"></i> Neither formula lists antibiotics or hormones</li>
+                            <li><i class="fas fa-check"></i> Use planned by age, season and label</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Rim of the Pit</h2>
-                    <p class="vpro-science-desc">Bend down.</p>
+                    <h2 class="vpro-science-title">Growth Targets by Season</h2>
+                    <p class="vpro-science-desc">The same curve may not suit January and July.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Low Door</h3>
-                                <p>The start. Colostrum, warmth, water.</p>
+                                <h3>Hot Months</h3>
+                                <p>Lower stocking density and cooler feeding hours help broilers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drum</h3>
-                                <p>A steady beat: feed, light, weighing.</p>
+                                <h3>Cold Months</h3>
+                                <p>Calves need more energy, dry straw and shelter from wind.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Heavy Pair</h3>
-                                <p>Dense feed. Only for those ready.</p>
+                                <h3>Season Change</h3>
+                                <p>Large day and night differences increase breathing problems.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bow,<br>Swing, Add</h2>
+      <h2>Check Three Areas<br>Before Supplementing</h2>
       <p>
-        To the drum.
+        Correct the weakest one first.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bow</h3>
+        <h3>Step 1: Environment</h3>
         <p>
-          Take the first days very seriously.
+          Temperature, air, space, litter and shade.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Swing</h3>
+        <h3>Step 2: Nutrition</h3>
         <p>
-          Keep a rhythm the body can follow.
+          Milk or feed amount, quality, water and access.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Add</h3>
+        <h3>Step 3: Health</h3>
         <p>
-          Increase only when it goes smoothly.
+          Vaccination, parasites, droppings and previous illness.
         </p>
       </div>
     </div>
@@ -198,15 +198,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Setting the Pace?</h2>
-                <p>There's always one who grabs for the big ones on his first evening. A growth promoter supplements manufacturer in Shiraz's market knows what comes of that: finisher feed for calves of six weeks, broilers on full energy at thirty-eight degrees. First it's impressive, then something in the shoulder goes crack.</p>
-                <p>The drum beats evenly. Calves: colostrum within two hours, milk twice at the same time, same temperature, clean teat, water, starter, shade. Weaning by what's eaten. Weigh or tape every month. In heat calves need more water than you'd believe.</p>
-                <p>Broilers: warm litter, full crops, dark hours, in summer lighter flocks and less energy in the feed at midday.</p>
-                <p>For the small clubs, that's to say the early days, there's a poultry liquid: soya protein hydrolysate, amino acids, vitamins, for some days by the label. And there's Calf Expert, herbal, with vitamins and minerals, 500 ml, 1 litre, only for calves.</p>
-                <p>No antibiotic, no hormone on either list. The importer clears name, class, plants, halal evidence for the protein. Before that the buyer clears law, sanctions, bank, insurance, transport, and we clear our side.</p>
-                <p>Lambs, kids, foals: no.</p>
-                <p>Swing. In the sandpit stand the uncle and the nephew, stripped to the waist, on the edge sits the girl with a saucepan as a drum. There are skittles there, small ones, and two baseball bats as big as legs. The uncle takes the bats. Dum, goes the saucepan. He swings, the bat swings him, he's turning like a top, he's sitting in the lavender with stars. Bow, says the grandmother. What? Bow first, then take the small ones. He mutters, he bows. Dum. Dum. That's boring. Dum. After a week they're going round by themselves, he's not thinking any more. The vet's holding out a glass to the nephew, something's in it for the first twelve days, to the line, then no more. Every Friday she measures his arm with a tape. A finger. Another finger. In the seventh week the girl pushes the next pair over with her foot, they're a bit longer. Nobody says anything. The bats are leaning on the fence. By autumn it's still the fence that's got them. One old champion came every morning until he was ninety, and at the end he only swung the children's ones. A tourist took a photo of him and wondered: hadn't he been the strongest in the country? The drummer had seen it. He struck the bell, once, as they do when a master steps in. The old man bowed to the boy next to him, and began.</p>
-                <p>The small clubs: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are for twelve days, to the line. Have you bowed?</p>
+                <h2>Growing Calves and Broilers in a Changeable Climate</h2>
+                <p>Growing animals react quickly to weather. A growth promoter supplements manufacturer in Shiraz's market should therefore ask for the season as well as the age and weight. In extreme heat, a dense feed can increase heat production and make broilers pant even more. Growing them slightly slower may reduce losses.</p>
+                <p>Broiler farms can plan fewer birds per square metre for summer placements. Feed in cooler hours and test ventilation at full load before the birds reach their final weeks. Compare the profit of the whole flock and not only the average weight of the survivors.</p>
+                <p>Our poultry liquid supplies soya protein hydrolysate, amino acids and vitamins. It may be useful in early growth or after a short fall in intake, as the label permits. It is not a cooling product and should not be given simply because the weather is hot.</p>
+                <p>For calves, the first two hours after birth are important. Give clean colostrum, treat the navel and place the calf in a dry pen. Feed milk at regular times and offer water from the first days. In summer, refill buckets often, because calves drink poorly from warm and dirty water.</p>
+                <p>Calf Expert combines herbs with vitamins and minerals and is filled in 500 ml and 1 litre bottles. It can accompany a sound rearing plan when used as labelled. A calf with fever, cough or scours needs a veterinarian and, where advised, fluids before any supplement.</p>
+                <p>After weaning, change feed over two to three weeks. A calf that suddenly receives a rich fattening ration may develop acidosis or bloat. Use a weighing tape every month and compare animals of the same age.</p>
+                <p>Set a review point for every course. Weigh a sample before the first dose and again after the last one, and note temperature, feed intake and illness. A result from one mild month cannot be transferred to a very hot one, so compare flocks or calf groups from similar weather before making a decision.</p>
+                <p>The importer should check the category, protein source and product name before a label is prepared. The term growth promoter can be misunderstood, so the species and nutritional purpose need to stand beside it.</p>
+                <p>Early poultry care is found under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and later flock care under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calves on solid feed can continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements suit animals that are healthy, comfortable and already eating a balanced diet.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -224,10 +225,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Shiraz</h2>
-                <p>Milk times, starter in grams, monthly girth: a growth promoter supplements supplier in Shiraz listens to the beat first. For birds day-seven weight and heat.</p>
-                <p>Suppliers get asked for big clubs. Growth promoter supplements are small ones, and they ought to say so.</p>
-                <p>Two shelves. Never the same crate.</p>
-                <p>In the same ring:</p>
+                <p>Your enquiry should mention species, age, month, present weight and housing. A growth promoter supplements supplier in Shiraz can then say whether one of the two products is suitable or whether management comes first.</p>
+                <p>Feed mills that serve both markets need two clear product descriptions. Growth promoter supplements for poultry must never be repacked for calves.</p>
+                <p>Use separate measuring cups for each liquid.</p>
+                <p>Support for other growth stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -236,7 +237,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>The approved name steps in through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills may introduce <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product with a neutral local name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +248,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Shiraz</h2>
-                <p>The low door comes first here as well: law, bank, insurance, carriage, on your side, and then our own check. If you need a growth promoter supplements exporter in Shiraz, bow, and ask about one item.</p>
-                <p>To the drum: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Dum? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Soya source, herbs, vitamins and claims are typical review points. If you need a growth promoter supplements exporter in Shiraz, ask for written information on each and keep the calf and poultry files apart.</p>
+                <p>General conditions are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export steps</a>.</p>
+                <p>Which season causes the slowest growth? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +266,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When do calves get dense feed?</span>
+                        <span>When can calves receive a richer feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When they're eating starter well and are weaned, and then step by step over two weeks.</p>
+                        <p>After weaning, once they eat starter well. Change step by step over two to three weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should broilers grow slower in summer?</span>
+                        <span>Should broilers grow more slowly in summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often it's safer: fewer birds, less energy at noon, more air. Work it out with an adviser.</p>
+                        <p>It is often safer in very hot houses. Plan density, feed and ventilation with your adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Where does the protein come from?</span>
+                        <span>What is the protein source of the poultry liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From soya, by the formula. A growth promoter supplements supplier in Shiraz should put it in writing, with evidence as available.</p>
+                        <p>It is a soya protein hydrolysate. A growth promoter supplements supplier in Shiraz should confirm the source in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are both items in one file?</span>
+                        <span>Can both products be registered in one file?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, two. Contact us as a growth promoter supplements exporter in Shiraz once the first checks are through.</p>
+                        <p>They are separate products for different species. Contact us as a growth promoter supplements exporter in Shiraz for two composition sheets.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +315,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When do calves get dense feed?",
+      "name": "When can calves receive a richer feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When they're eating starter well and are weaned, and then step by step over two weeks."
+        "text": "After weaning, once they eat starter well. Change step by step over two to three weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Should broilers grow slower in summer?",
+      "name": "Should broilers grow more slowly in summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often it's safer: fewer birds, less energy at noon, more air. Work it out with an adviser."
+        "text": "It is often safer in very hot houses. Plan density, feed and ventilation with your adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "Where does the protein come from?",
+      "name": "What is the protein source of the poultry liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From soya, by the formula. A growth promoter supplements supplier in Shiraz should put it in writing, with evidence as available."
+        "text": "It is a soya protein hydrolysate. A growth promoter supplements supplier in Shiraz should confirm the source in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Are both items in one file?",
+      "name": "Can both products be registered in one file?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, two. Contact us as a growth promoter supplements exporter in Shiraz once the first checks are through."
+        "text": "They are separate products for different species. Contact us as a growth promoter supplements exporter in Shiraz for two composition sheets."
       }
     }
   ]

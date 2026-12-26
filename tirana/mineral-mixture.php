@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Tirana | Varah Healthcare";
-  $description = "Mineral mixture from India for Tirana dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Tirana cattle, sheep and goat farms, shops and feed mills. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Tirana,Mineral Mixture supplier in Tirana,Mineral Mixture exporter in Tirana,Third party manufacturing of mineral mixture in Tirana,Private label mineral mixture in Tirana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Tirana</h1>
-                    <p class="vpro-product-subtitle">In the Northern Mountains the Women Wore a Skirt Like a Bell, Made of Seventeen Narrow Strips of Felt, and There Are Hardly Any Hands Left That Know How to Join Them</p>
+                    <p class="vpro-product-subtitle">Reading the Label and Calculating the Dose for Cattle, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Black wool, trodden for hours until it's as thick as a finger. Strips, each as wide as a hand, sewn together all round, one after the other, and suddenly it stands up by itself. It swings when she walks. If one strip's left out it hangs like a sack. You wouldn't see which one, just that something's not right. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Tirana, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral bags sold in the same shop can look similar and still contain very different amounts of calcium, phosphorus, zinc and salt. Buyers around Tirana need figures that can be compared and a dose they can calculate. For farms, shops, feed mills and importers that need a mineral mixture manufacturer in Tirana, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For mountain hay, scrub, lucerne, maize silage, bran and stubble</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> No strip left out</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves and goats, and for sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg</li>
+                            <li><i class="fas fa-check"></i> With added vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Bell-Shaped Skirt</h2>
-                    <p class="vpro-science-desc">It stands by itself.</p>
+                    <h2 class="vpro-science-title">Three Figures to Compare First</h2>
+                    <p class="vpro-science-desc">Look at these before price and packaging.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Felt</h3>
-                                <p>Fodder. It has to be thick and good.</p>
+                                <h3>Calcium and Phosphorus</h3>
+                                <p>Their ratio must fit the forage and not only the animal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Strips</h3>
-                                <p>Minerals. Narrow, many, side by side.</p>
+                                <h3>Zinc and Copper</h3>
+                                <p>Check units, species limits and other sources in the ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gap</h3>
-                                <p>One's missing, and it all hangs badly.</p>
+                                <h3>Daily Amount</h3>
+                                <p>A cheap bag can be expensive if the dose is high.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Count, Sew</h2>
+      <h2>From Bag Label<br>to Daily Dose</h2>
       <p>
-        All round.
+        Use a kitchen scale once.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Convert</h3>
         <p>
-          Look at what the fodder brings already.
+          Turn grams per animal into grams for the whole group.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Measure</h3>
         <p>
-          Find which strip isn't there.
+          Find out how much the scoop holds when level.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sew</h3>
+        <h3>Step 3: Distribute</h3>
         <p>
-          Add it daily, in the right width.
+          Mix into feed so that every animal receives its share.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Strip's Missing?</h2>
-                <p>Lucerne's one broad strip: calcium. On the coast there's plenty of that, and next to it there's a hole, phosphorus. A mineral mixture manufacturer in Tirana's market lays it all out beside each other. Mountain hay: phosphorus, zinc, selenium short, copper varying. Bran brings phosphorus and no calcium. Maize silage: little of anything. So with lucerne you'd need a different width from the one with maize silage, and that's worked out from a feed test.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide for adult cattle: 40 to 50 grams daily. For calves, goats, sheep: 20 to 25. The total of zinc and copper from everything may be limited by law, so the importer and the nutritionist add it up.</p>
-                <p>Salt separately, always there. Daily, in something damp. In the mountains a covered trough by the hut.</p>
-                <p>Sheep: copper, every single time. Dry cows close to calving: a mixture of their own. Donkeys, horses, pigs, hens: no.</p>
-                <p>You'll notice a missing strip by rough coats, bones being gnawed, cows that aren't in calf after three tries, weak lambs. Then a blood sample, and don't guess.</p>
-                <p>Count! The aunt's standing on the table, the uncle's sewing her a skirt. He's got a big needle. It's hanging down on the left like a wet sail. It's meant to swing! he says. She turns round. Flop. How many have you got? asks the grandmother. He counts: sixteen. Or eighteen. The girl lays it on the grass, one strip next to another, with a stone on each. That broad one's in there twice, that's from the lucerne. There, between the fifth and the sixth, there's a gap you can put your hand through. The vet's got the hay test: that's exactly the one, she says, yellow, two fingers wide, and a thin one of the grey stuff. The uncle would like to do a big patch of gold. No. The cow, that's the nephew in a brown jumper, gets it from her each evening in a handful of bran, stitch by stitch. For the sheep out of another basket, without the red thread. After six weeks: turn. It stands! It swings! The aunt won't get off the table. In a museum there was one in a glass case, and beside it the sign said that the art had died out. An old visitor was standing in front of it for a long time. She called the attendant. The eleventh's upside down, she said. How would you know that? he asked. She held her hands up to the glass, all the fingers bent.</p>
-                <p>First grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's sewn on every evening. Have you counted yours?</p>
+                <h2>Clear Mineral Advice for Farms and Shops</h2>
+                <p>One kilogram of our mixture lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, with vitamins and lactobacillus. A shop comparing this with another mineral mixture manufacturer in Tirana's market should convert all labels to the same units. Percent, grams per kilogram and milligrams per kilogram are easily confused, and a missing dose makes any comparison worthless.</p>
+                <p>The general guide is 40 to 50 grams a day for adult cattle. Calves, sheep and goats receive 20 to 25 grams. Eight cows would therefore use about 320 to 400 grams a day, or roughly ten to twelve kilograms in a month. The calculation shows at once which pack size makes sense.</p>
+                <p>Forage changes the picture. Lucerne supplies much calcium, while maize silage, straw and grain supply little. Cows eating mainly lucerne may need relatively more phosphorus and less calcium than our standard product provides. Test the forage or use reliable feed tables. A custom blend can be discussed when the volume is suitable and the importer agrees.</p>
+                <p>Signs of mineral shortage are not specific. A rough coat, poor fertility, licking of soil or weak growth can also come from parasites, low energy or disease. Blood from several animals and a feed analysis give a sounder basis. Do not give two mineral products together just because the first one shows no quick effect.</p>
+                <p>Copper is the main concern in sheep. It collects in the liver over a long period and may then cause sudden illness. Add up the amount in concentrate, licks, forage and supplement before use. Goats need their own assessment as well, and poultry must not receive a ruminant mineral.</p>
+                <p>Dry cows require a separate plan. A calcium-rich mineral during the last weeks before calving may be unsuitable, so ask a nutritionist for a dry-cow product or an adjusted ration. After calving, higher milk yield increases the need for calcium and phosphorus again.</p>
+                <p>For cows at risk see <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for lactation <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and for feed changes <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A mineral mixture gives lasting value when the label is understood, the scoop is weighed and the remaining feed has been taken into account.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hay, lucerne, silage, scrub and bran</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Tirana</h2>
-                <p>Lucerne or not, how much bran, what's the test say? A mineral mixture supplier in Tirana lays the strips out on the grass. Species, head, coast or mountain.</p>
-                <p>Co-ops could have two mixtures, one for lucerne farms, one for maize. Mineral mixture for sheep in a third colour.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>In the same chest:</p>
+                <p>Shops can send us the labels of mineral products they already sell. A mineral mixture supplier in Tirana can compare nutrient values and daily amounts, so that a new item fills a real gap.</p>
+                <p>Families with two cows and farms with thirty need different bags. Mineral mixture in both sizes should show the same composition and a dose per animal.</p>
+                <p>Close the inner liner after every use and keep the bag dry.</p>
+                <p>Products for the rest of the feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might sew <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Shops and mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Tirana</h2>
-                <p>9000 mg zinc is a figure the authority will want to work out per kilogram of complete ration. We supply every trace element with its form. If you need a mineral mixture exporter in Tirana, start with that table.</p>
-                <p>It's swinging: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Seventeen? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral feeds are checked for zinc, copper, heavy metals and vitamins. Request a recent batch analysis when you speak to a mineral mixture exporter in Tirana's market, and let the importer confirm the limits that apply.</p>
+                <p>Shipping and label steps are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Send us your present mineral label: <a href="../contact-us.php" title="Contact Us">ask for a comparison</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>I feed a lot of lucerne. Which mixture?</span>
+                        <span>Which mixture suits a ration with a lot of lucerne?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>One with more phosphorus and less calcium is often better. Have the ration worked out first.</p>
+                        <p>Often one with more phosphorus and less calcium. Have the whole ration calculated before choosing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I notice a lack?</span>
+                        <span>How is a mineral shortage recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rough coat, bone gnawing, poor fertility, weak young. Blood and feed samples confirm it.</p>
+                        <p>A rough coat, poor fertility or licking may be signs, but they are not proof. Feed and blood tests are more reliable.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May sheep have it?</span>
+                        <span>May sheep receive this mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after a copper check. A mineral mixture supplier in Tirana should show you the figure.</p>
+                        <p>Only after a copper check of the complete diet. A mineral mixture supplier in Tirana should show you the relevant figure.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for eight cows a month?</span>
+                        <span>How much do eight cows need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 10 to 12 kilos by the general guide. Contact us as a mineral mixture exporter in Tirana.</p>
+                        <p>About ten to twelve kilograms by the general guide. Contact us as a mineral mixture exporter in Tirana for suitable packs.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "I feed a lot of lucerne. Which mixture?",
+      "name": "Which mixture suits a ration with a lot of lucerne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One with more phosphorus and less calcium is often better. Have the ration worked out first."
+        "text": "Often one with more phosphorus and less calcium. Have the whole ration calculated before choosing."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I notice a lack?",
+      "name": "How is a mineral shortage recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rough coat, bone gnawing, poor fertility, weak young. Blood and feed samples confirm it."
+        "text": "A rough coat, poor fertility or licking may be signs, but they are not proof. Feed and blood tests are more reliable."
       }
     },
     {
       "@type": "Question",
-      "name": "May sheep have it?",
+      "name": "May sheep receive this mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after a copper check. A mineral mixture supplier in Tirana should show you the figure."
+        "text": "Only after a copper check of the complete diet. A mineral mixture supplier in Tirana should show you the relevant figure."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for eight cows a month?",
+      "name": "How much do eight cows need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 10 to 12 kilos by the general guide. Contact us as a mineral mixture exporter in Tirana."
+        "text": "About ten to twelve kilograms by the general guide. Contact us as a mineral mixture exporter in Tirana for suitable packs."
       }
     }
   ]

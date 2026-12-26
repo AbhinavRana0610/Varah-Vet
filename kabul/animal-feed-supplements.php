@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Kabul | Varah";
-  $description = "Animal feed supplements from India for Kabul importers, traders, cattle, sheep, goat and poultry keepers, made by Varah Healthcare to an agreed order.";
+  $description = "Animal feed supplements from India for Kabul importers, wholesalers, clinics and feed dealers: cattle, sheep, goat and poultry items by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Kabul,Animal feed supplements supplier in Kabul,Animal feed supplements exporter in Kabul,Third party manufacturing of animal feed supplements in Kabul,Private label animal feed supplements in Kabul,Veterinary feed supplements Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">A Kite Needs Wind, a Good String and Somebody Who Holds the Reel</p>
+                    <p class="vpro-product-subtitle">A Practical Range for Kabul Importers, Wholesalers, Clinics and Feed Dealers</p>
 
                     <div class="vpro-product-features">
-                        <p>On clear afternoons the sky above the flat roofs is full of coloured paper. One child flies, another stands behind with the wooden reel and pays out line at the right moment. Without the second one the first is soon looking at a tree. For importers, traders and farms that need an animal feed supplements manufacturer in Kabul, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Kabul is the main trading centre for many farm supplies in Afghanistan. Goods sold in its wholesale markets may end up with a dairy on the edge of the city, a poultry house or a village shop in another province. For importers, wholesalers and feed dealers that need an animal feed supplements manufacturer in Kabul, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For authorised importers and established traders</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, legal checks completed by the buyer first</li>
-                            <li><i class="fas fa-check"></i> Wind, string, reel, and then colour</li>
+                            <li><i class="fas fa-check"></i> Pack sizes chosen for wholesale and retail sale</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Flat Roof</h2>
-                    <p class="vpro-science-desc">Not too near the edge.</p>
+                    <h2 class="vpro-science-title">Three Customer Groups in One Market</h2>
+                    <p class="vpro-science-desc">Each group buys in a different way.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Wind</h3>
-                                <p>Fodder. Without it nothing rises.</p>
+                                <h3>City-Edge Dairies</h3>
+                                <p>They keep a few milk cows and purchase most of their fodder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>String</h3>
-                                <p>Water, health, shelter.</p>
+                                <h3>Poultry Farms</h3>
+                                <p>They buy by the flock and need products at fixed times.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Colour</h3>
-                                <p>A supplement. Light as paper.</p>
+                                <h3>Provincial Shops</h3>
+                                <p>They want small packs, clear pictures and a long shelf life.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Launch, Pay Out</h2>
+      <h2>Build a Range<br>That Moves</h2>
       <p>
-        Watch the wires.
+        Stock less, but know each item well.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Study</h3>
         <p>
-          Which way is the season blowing?
+          Ask shops and clinics which needs come up every month.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Launch</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Start with one species.
+          Take one product for each need and avoid near copies.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pay Out</h3>
+        <h3>Step 3: Explain</h3>
         <p>
-          A little at a time.
+          Give sellers a short sheet with species, dose and limits.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Keeps a Herd in the Air</h2>
-                <p>Most animals here belong to families: two cows behind the house, a flock that spends the summer in the hills, hens in the yard. An animal feed supplements manufacturer in Kabul's market has to think in small packs, plain drawings and long winters. A clever product that nobody can store, measure or read is a kite without a string.</p>
-                <p>Before any talk of goods, the buyer must have their own advisers check whether the business is allowed, including law, sanctions, bank, insurance and transport. We give no advice on it and offer no way around. If the answer is no, there will be no order.</p>
-                <p>If it's yes, the authorised importer clarifies class, papers and label, in Dari and Pashto if required. Halal evidence is requested item by item. We don't claim that the whole range is certified.</p>
-                <p>Winter is the real test. Snow lies for weeks, and what isn't under the roof by November won't be eaten in February. Fodder comes first in the budget, and only then what is in tins.</p>
-                <p>Vets are few in some districts, so note down the number of the nearest one before it's needed. A supplement cures no fever.</p>
-                <p>Fly a kite, all of you together. Take thin paper, two canes and thread, and let each member of the group write one word on the kite that is supposed to make a farm better this year. The colours are soon used up. Then climb on to the roof or go into the yard and try to launch it. No wind. It lies there, very pretty. What's the wind? Somebody says, hay. How much is stored, for how many animals, for how many days? Count it out loud, and with every ten days that are covered somebody waves a big piece of cardboard, so that there's a draught. At sixty days the paper flutters. At a hundred it lifts off. Now the string: is the water free of ice, has the flock been vaccinated, is the roof tight? For each yes the person with the reel gives a metre of line. For each no they hold it, and the kite pulls and dips. You will see how quickly everyone looks at the one with the reel and no longer at the colours. When it's steady up there, read out what is written on it. Mineral mixture, says one corner. Fine, it's flying anyway, now it may shine as well. Finally bring it down slowly and hang it on the wall next to the hay calculation. Don't cut anyone else's string today. There's one tree in the neighbourhood with eleven kites in it, and they've all got a story.</p>
-                <p>Milk cows are looked after at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Use animal feed supplements for colour once the wind is right.</p>
+                <h2>Stocking Supplements for the Capital and the Provinces</h2>
+                <p>A wholesaler in the capital sells to people whom he may never meet again, so the pack has to carry the advice. An animal feed supplements manufacturer in Kabul's market should pay special attention to instructions, measuring spoons and seals. Text in Dari and Pashto, simple drawings and a dose per animal help a buyer who opens the bag in a distant village without anyone to ask.</p>
+                <p>Winter sets the buying calendar. Kabul stands at about 1800 metres, snow is common and fodder becomes expensive after the harvest stocks run down. Dealers should remind customers to secure hay, straw and bran first. Minerals and vitamins can improve a poor ration in small ways, but they cannot feed a hungry animal.</p>
+                <p>Retail shelves often hold many products with similar names. A focused range is easier to manage. One ruminant mineral, one rumen product, one vitamin pack for chicks and one or two items for layers will answer a large part of everyday demand. Track sales for each month and reorder from those figures.</p>
+                <p>Heat, frost and dust all reduce product life. A city store should be dry, shaded and free of rodents, and liquids need protection on freezing nights. Put new deliveries behind older batches. Check the expiry date before goods leave for the provinces, because they may stay on another shelf for several months.</p>
+                <p>Legal checks come before trade. The buyer has to ask independent advisers about the applicable law, sanctions, banking, insurance and transport. The authorised importer then clarifies product class, label language and permits. Halal evidence is requested for each item, and we make no claim for the complete range.</p>
+                <p>Shop staff should know when not to sell. A cow that cannot stand, a flock with sudden deaths or an animal with high fever needs a veterinarian. A printed list of such cases beside the counter protects the customer and also the good name of the dealer.</p>
+                <p>Dealers serving milk producers can compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, those selling to flock owners <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and those with poultry customers <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Select animal feed supplements that your staff can explain in a few clear sentences.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Kabul</h2>
-                <p>In your first letter to an animal feed supplements supplier in Kabul name the importing company, the result of the legal and bank checks, the species and the pack sizes.</p>
-                <p>Traders who supply several provinces should list them. Animal feed supplements for mountain villages have to be lighter and simpler than those for the city.</p>
-                <p>Have the drawing and the dose explained by someone who can't read. If they get it right, print it.</p>
-                <p>Other kites:</p>
+                <p>Tell us which customer groups you serve, the pack sizes they prefer and the quantity you expect in one year. An animal feed supplements supplier in Kabul can turn this into a short list for review by the importer.</p>
+                <p>Wholesale cartons should be easy to divide. If animal feed supplements are sold by the single pack, each one needs full directions and its own batch code.</p>
+                <p>Keep a register of batches sent to each province.</p>
+                <p>Main lines for a wholesale range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Traders with a name of their own can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Established traders may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Kabul</h2>
-                <p>We make and test the goods in India and supply only where law, payment and transport allow it. If you need an animal feed supplements exporter in Kabul, clear those three first.</p>
-                <p>What follows is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many days of hay? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>We produce in India against an agreed order. An animal feed supplements exporter in Kabul will need the importer's details and the buyer's written clearances before a quotation can be completed.</p>
+                <p>Each stage is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which products do your customers ask for? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,17 +268,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if law, sanctions rules, bank, insurer and carrier allow it. The buyer's own advisers must confirm that before we go further.</p>
+                        <p>Only if law, sanctions rules, bank, insurer and carrier allow it. The buyer's own advisers must confirm this before we go further.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should I buy hay or supplements first?</span>
+                        <span>Should farmers buy hay or supplements first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay. An animal feed supplements supplier in Kabul that tells you anything else is not thinking of the winter.</p>
+                        <p>Hay and other fodder. An animal feed supplements supplier in Kabul should explain that minerals cannot replace winter feed.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is everything halal certified?</span>
+                        <span>Is the whole range halal certified?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We make no blanket claim. Contact us as an animal feed supplements exporter in Kabul and ask about the single item.</p>
+                        <p>We make no general claim. Contact us as an animal feed supplements exporter in Kabul and ask about the specific item.</p>
                     </div>
                 </div>
             </div>
@@ -316,15 +316,15 @@
       "name": "Can you supply to Afghanistan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if law, sanctions rules, bank, insurer and carrier allow it. The buyer's own advisers must confirm that before we go further."
+        "text": "Only if law, sanctions rules, bank, insurer and carrier allow it. The buyer's own advisers must confirm this before we go further."
       }
     },
     {
       "@type": "Question",
-      "name": "Should I buy hay or supplements first?",
+      "name": "Should farmers buy hay or supplements first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay. An animal feed supplements supplier in Kabul that tells you anything else is not thinking of the winter."
+        "text": "Hay and other fodder. An animal feed supplements supplier in Kabul should explain that minerals cannot replace winter feed."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Is everything halal certified?",
+      "name": "Is the whole range halal certified?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We make no blanket claim. Contact us as an animal feed supplements exporter in Kabul and ask about the single item."
+        "text": "We make no general claim. Contact us as an animal feed supplements exporter in Kabul and ask about the specific item."
       }
     }
   ]

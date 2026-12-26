@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Kabul | Varah";
-  $description = "Dairy cattle feed supplements from India for Kabul milk keepers, collection centres, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Kabul milk producers, collection centres and importers. Varah Healthcare offers energy and calcium support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Kabul,Dairy Cattle Feed Supplements supplier in Kabul,Dairy Cattle Feed Supplements exporter in Kabul,Third party manufacturing of dairy cattle feed supplements in Kabul,Private label dairy cattle feed supplements in Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">Yoghurt Balls Dry on the Roof So That There Is Milk in January</p>
+                    <p class="vpro-product-subtitle">Winter Feeding, Calving and Breeding Support for City-Edge and Family Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>In summer the women hang sour milk in a cloth, salt it, roll it into white balls and lay them in the sun. They become as hard as pebbles. In winter you rub one in warm water, and summer is back in the bowl. For milk keepers, collection centres, vets and importers that need a dairy cattle feed supplements manufacturer in Kabul, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Fresh milk for Kabul comes from family cows, small dairies around the city and collection from nearby districts. Supply usually drops in the cold months, when green fodder is gone and drinking water freezes. For milk producers, collection centres, vets and importers that need a dairy cattle feed supplements manufacturer in Kabul, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For families with a few cows and for milk centres</li>
                             <li><i class="fas fa-check"></i> For local, crossbred and dairy cows</li>
                             <li><i class="fas fa-check"></i> For winter feeding, calving, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> Whoever plans in June drinks in January</li>
+                            <li><i class="fas fa-check"></i> Directions suited to farms with only a few cows</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Roof</h2>
-                    <p class="vpro-science-desc">Cover it from the birds.</p>
+                    <h2 class="vpro-science-title">Why Milk Falls in the Cold Months</h2>
+                    <p class="vpro-science-desc">Three causes are found on many small farms.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Milk</h3>
-                                <p>From grass, water and calm.</p>
+                                <h3>Poor Roughage</h3>
+                                <p>Wheat straw fills the rumen but supplies little protein or energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Salt</h3>
-                                <p>A little, evenly worked in.</p>
+                                <h3>Too Little Water</h3>
+                                <p>Cows drink less when troughs are icy, and milk drops soon after.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Sun</h3>
-                                <p>Time. It cannot be bought.</p>
+                                <h3>Late Calving Care</h3>
+                                <p>Thin cows recover slowly and are late to come into heat.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Strain,<br>Roll, Store</h2>
+      <h2>Prepare in Summer<br>for Winter Milk</h2>
       <p>
-        Clean hands.
+        Good hay is the first dairy supplement.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Strain</h3>
+        <h3>Step 1: Store</h3>
         <p>
-          Separate the basics from extras.
+          Buy or dry enough lucerne while the price is reasonable.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Roll</h3>
+        <h3>Step 2: Ration</h3>
         <p>
-          Make small, steady portions.
+          Divide the stock by the number of cows and winter weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Store</h3>
+        <h3>Step 3: Add</h3>
         <p>
-          For the lean months.
+          Use minerals or energy support for cows that need them.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Milk Is Made Six Months Earlier</h2>
-                <p>In spring everyone has milk. In February it shows who planned in summer. A dairy cattle feed supplements manufacturer in Kabul's market must therefore talk about lucerne, maize stover and straw before it gets to tins. Is the lucerne cut in bud or only when it's in flower and stalky? Is it dried in the shade so that the leaves stay on? That's the difference between milk and mere survival.</p>
-                <p>A cow giving milk in the cold needs more feed and water that isn't icy. Break the ice, or better, carry lukewarm water in twice a day. She drinks more, eats more, and it shows in the bucket the next day.</p>
-                <p>Cottonseed cake, wheat bran and stale bread are common feeds. Bread is all right in small amounts if it's dry and free of mould. Mouldy bread's for no one.</p>
-                <p>A thin cow doesn't come in heat. After calving, energy support may help beside good lucerne if a vet or adviser suggests it.</p>
-                <p>Clean the udder, dry it, milk with clean hands, and boil the milk before anyone drinks it. Brucellosis passes to people through raw milk. Clots, swelling and fever are for the vet. Our udder product is no antibiotic.</p>
-                <p>Dry some yoghurt. Do it really, on a hot day, for it needs only a cloth, salt and patience. While the whey's dripping, the family sits down beside it and counts the cow's year on the fingers, month by month: when does she calve, when is she served, when does she give most, when does she go dry? With every month someone puts down a small ball on the board. A big one, if there's a lot to eat then, and a tiny one if there's little. April, May, June: beautiful big balls, all in a row. Then it gets thinner. In January there's one like a chickpea, and just there, someone says quietly, she'll be calving. Silence. The whey is dripping. Can we make the January ball bigger? Yes, but only by taking some from the big ones, today. Lucerne from the second cut into the loft and not to the neighbour. The straw under cover. A service date that's six weeks later. Roll again. Now they're a bit more alike, and none is like a chickpea. If you then buy something in a tin, for the weeks round calving, press a small dent into that one ball with your thumb. It's no bigger for it, only you know where to look. After a week they're hard. Keep one on the windowsill the whole winter. If someone asks in June if the second cut could be sold, hold it in your hand before you answer.</p>
-                <p>The calving days are at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the daily pinch at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, a slow stomach at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the dent and not the ball.</p>
+                <h2>Feeding Milk Cows Near Kabul</h2>
+                <p>Land close to the city is limited, so many keepers buy lucerne, straw, bran and cottonseed cake at the market. Quality differs from load to load. A dairy cattle feed supplements manufacturer in Kabul's market should ask what the cow eats before offering a powder. Leafy green hay with a fresh smell is worth more than a larger heap of brown stems, even at a higher price.</p>
+                <p>Lucerne is best cut at the start of flowering and dried with little handling, because most of the protein is in the leaves. Keep some for cows in the first three months after calving. Cows late in lactation can manage with a larger share of straw, provided bran or cake completes the ration.</p>
+                <p>Water has a quick effect in cold weather. A cow giving milk drinks many litres a day and will drink more when the ice is removed and the water is slightly warm. Offer it at least two or three times daily. Restricted water also reduces feed intake, which no supplement can correct.</p>
+                <p>Dry bread is a common feed around the city. It is rich in starch and should be given in small amounts together with roughage. Mouldy bread is dangerous for cattle and must be thrown away. Any change in the amount of bread, bran or cake should be spread across two weeks or longer.</p>
+                <p>Mineral and energy products are most useful for selected cows. A crossbred with high milk yield may lose weight after calving, whereas a local cow with a few litres rarely needs protected fat. Ask an adviser to check body condition, worms and the ration when a cow does not return to heat.</p>
+                <p>Clean milk begins with washed hands, dry teats and a covered bucket. Clots, a hard udder or fever need a veterinarian, as our udder product is a feed supplement and not a treatment. Families should boil milk before drinking it, because brucellosis can pass from cows, sheep and goats to people.</p>
+                <p>Information about daily minerals is under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, care around birth under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and digestive products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements bring the best return when hay, water and shelter have been arranged before the first snow.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small herds and milk centres</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Kabul</h2>
-                <p>A dairy cattle feed supplements supplier in Kabul would ask how many cows, which fodder is in the loft, when calvings fall and which pack a family can afford.</p>
-                <p>Milk centres can order together for their members. Dairy cattle feed supplements should be handed out along with a drawing and a scoop.</p>
-                <p>Say in the same letter that the legal and bank checks are finished.</p>
-                <p>More from the roof:</p>
+                <p>Milk centres can describe the number of member farms, the usual breeds and the feeds sold nearby. A dairy cattle feed supplements supplier in Kabul can then suggest two or three items instead of a full catalogue.</p>
+                <p>A keeper with one cow should not have to buy a pack for twenty. Dairy cattle feed supplements for families need a size that is finished well before the expiry date.</p>
+                <p>Show members how to measure the daily amount with a marked cup.</p>
+                <p>Products dairy customers ask for:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the whole range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk centres may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small packs with their own sign</a>.</p>
+                <p>Collection centres may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Kabul</h2>
-                <p>Law, sanctions, payment and transport are for the buyer's advisers, class and label for the importer. If you need a dairy cattle feed supplements exporter in Kabul, start there.</p>
-                <p>The order of steps is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How big is your January ball? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>An order for dairy products starts with the importer and the buyer's legal checks. A dairy cattle feed supplements exporter in Kabul can prepare ingredient information while labels in the required languages are under review.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for the documents involved.</p>
+                <p>Preparing stock for winter? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,23 +262,23 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Poor roughage, icy water and cold. Better lucerne hay and lukewarm water usually help first.</p>
+                        <p>Poor roughage, icy water and cold are the usual reasons. Leafy hay and water that is not frozen help first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I feed old bread?</span>
+                        <span>Can cows eat old bread?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry and mould-free, in small amounts and with roughage. Never feed mouldy bread.</p>
+                        <p>Dry and mould-free bread is acceptable in small amounts with roughage. Mouldy bread must never be fed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it worth buying a product for one cow?</span>
+                        <span>Is a supplement worthwhile for one cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -288,11 +288,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is raw milk safe?</span>
+                        <span>Can you advise on a sick cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, boil it, since brucellosis can pass to people. Contact us as a dairy cattle feed supplements exporter in Kabul for product questions only, and ask a vet about disease.</p>
+                        <p>No, please call a vet. Contact us as a dairy cattle feed supplements exporter in Kabul for product composition and directions.</p>
                     </div>
                 </div>
             </div>
@@ -310,20 +310,20 @@
       "name": "Why does milk fall so much in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Poor roughage, icy water and cold. Better lucerne hay and lukewarm water usually help first."
+        "text": "Poor roughage, icy water and cold are the usual reasons. Leafy hay and water that is not frozen help first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I feed old bread?",
+      "name": "Can cows eat old bread?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry and mould-free, in small amounts and with roughage. Never feed mouldy bread."
+        "text": "Dry and mould-free bread is acceptable in small amounts with roughage. Mouldy bread must never be fed."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it worth buying a product for one cow?",
+      "name": "Is a supplement worthwhile for one cow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Only for a clear reason. A dairy cattle feed supplements supplier in Kabul should offer a pack that one cow can finish in time."
@@ -331,10 +331,10 @@
     },
     {
       "@type": "Question",
-      "name": "Is raw milk safe?",
+      "name": "Can you advise on a sick cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, boil it, since brucellosis can pass to people. Contact us as a dairy cattle feed supplements exporter in Kabul for product questions only, and ask a vet about disease."
+        "text": "No, please call a vet. Contact us as a dairy cattle feed supplements exporter in Kabul for product composition and directions."
       }
     }
   ]

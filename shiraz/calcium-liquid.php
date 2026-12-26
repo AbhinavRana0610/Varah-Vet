@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Shiraz | Varah Healthcare";
-  $description = "Calcium liquid from India for Shiraz dairies, egg farms, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Shiraz dairies, egg farms, vets and wholesalers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Shiraz,Calcium Liquid supplier in Shiraz,Calcium Liquid exporter in Shiraz,Third party manufacturing of calcium liquid in Shiraz,Private label calcium liquid in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">The Columns Were Put Together From Stone Drums Without Any Mortar, and on Top, Twenty Metres Up, Two Bulls Knelt Back to Back and Held the Roof</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Fresh Cows and Heat-Stressed Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>A forest of them once. Thirteen are still standing in the great hall. The drums fit so closely that you can't get a postcard in between, and the big blocks were held by clamps of iron, set in lead. On top of that the double bull, folded legs, a saddle between the necks for the beam. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Shiraz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium trouble in Fars is seen mainly in older cows that calve during hot weeks and in laying hens that eat too little in the heat. Both groups need better management before a liquid is considered. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Shiraz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A small clamp, in the right joint</li>
+                            <li><i class="fas fa-check"></i> For selected cows on the day of calving</li>
+                            <li><i class="fas fa-check"></i> For labelled laying hens during short periods</li>
+                            <li><i class="fas fa-check"></i> 6000 mg and 3000 mg strengths per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Sizes for a family farm, vet or larger dairy</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between the Columns</h2>
-                    <p class="vpro-science-desc">Got a postcard?</p>
+                    <h2 class="vpro-science-title">Reasons for a Calcium Shortfall</h2>
+                    <p class="vpro-science-desc">The cause differs between cow and hen.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Drums</h3>
-                                <p>Bone. Enormous, stacked and silent.</p>
+                                <h3>Dry-Cow Ration</h3>
+                                <p>Much lucerne before calving disturbs the cow's own calcium release.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Clamp</h3>
-                                <p>Free calcium in the blood. A few grams.</p>
+                                <h3>Hot Weather</h3>
+                                <p>Low feed intake also means low calcium and phosphorus intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bulls</h3>
-                                <p>The milk. It weighs on it all at once.</p>
+                                <h3>Age</h3>
+                                <p>Older cows and older hens adapt less well than young ones.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stack,<br>Clamp, Load</h2>
+      <h2>Act by<br>Condition of the Cow</h2>
       <p>
-        Set in lead.
+        Look first, then decide.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stack</h3>
+        <h3>Step 1: Standing and Alert</h3>
         <p>
-          Feed dry cows for a true, even base.
+          A labelled oral dose may be given if she is on the risk list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Clamp</h3>
+        <h3>Step 2: Unsteady</h3>
         <p>
-          Dose those on the list at calving.
+          Call the vet and prevent a fall on a smooth floor.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Load</h3>
+        <h3>Step 3: Lying Down</h3>
         <p>
-          Let the milk come, and keep watch.
+          Give nothing by mouth and treat it as an emergency.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Taken the Clamps Out?</h2>
-                <p>There's stone enough in her, six or seven kilos of calcium. What's lacking on that one night are a few grams in the blood. A calcium liquid manufacturer in Shiraz's market looks for the thief: fresh lucerne with the dry cows, full of calcium and potassium, till calving day. That way her bones forget how to give. Or salty water with a lot of sodium, that spoils the sums too.</p>
-                <p>So for three weeks a ration of their own: straw, a little silage, magnesium, acidic salts if the nutritionist's worked them out with your water analysis, and urine tested. Shade.</p>
-                <p>Then the clamp for those the vet's marked: third calf and more, high yield, trouble last time. By mouth, standing, swallowing, at calving and again as the label states.</p>
-                <p>If she's lying down no clamp will do. Vet, vein, slowly.</p>
-                <p>With hens the thief's called heat. Panting, eating little, thin shells. Shade, cool water, coarse limestone in the evening, D3, then some days of liquid, if hens are named.</p>
-                <p>Calcium Gold has 6000 mg calcium in 100 ml, Calcium Xtrapower 3000 mg, besides D3, B12, phosphorus, Shatavari, Jivanti. Before anything the buyer's legal, bank, insurance and transport checks, then ours, then the importer's about the plants.</p>
-                <p>Stack them. The uncle's building a column out of cheeses, eleven of them, on the terrace, and on the top there are to be two bulls, that's the nephew and the dog, back to back. How does that hold? By weight! he says. He hasn't mentioned that he was hungry last night. Between the third and fourth there's a bit missing, a small wooden wedge, he'd used it to clean his teeth. Up with the bulls. The dog's got off in time. Eleven cheeses are rolling down the drive. How much was missing? asks the girl. That much. She shows it with two fingers. Once more, straight this time, says the vet, and she lays a spirit level on every single one, for three weeks, she's got the patience. The grandmother's whittled wedges. Not one for each joint, only for the two that've got a chalk mark on. One now, tonight, one tomorrow at noon. Tap, tap. Nephew up. Dog up. The uncle keeps his hands in his pockets, and his mouth shut. One of the heads is lying in the grass, as big as a car, and it's never been lifted back up. Children climb on it. An engineer worked out how heavy it was, how many men, how much rope. He was asked how they'd got it to sit so exactly. He put his palm on the neck, there where the beam had lain. Somebody up there will have said: a bit to the left, he said.</p>
-                <p>The drums: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's two wedges, with a chalk mark. Is one of yours missing?</p>
+                <h2>Calcium Support in Hot Weather</h2>
+                <p>A cow carries several kilograms of calcium in her skeleton, but only a few grams circulate in the blood. A calcium liquid manufacturer in Shiraz's market should explain this difference. At calving, the udder draws calcium faster than the bones and intestine can supply it. The aim is to prepare this supply in time and to bridge the gap in selected animals.</p>
+                <p>Preparation begins about three weeks earlier. Reduce lucerne, use straw or grass hay together with controlled silage and supply enough magnesium. Salty water may influence the mineral balance, so give the analysis to the nutritionist. Dry cows need shade, because heat lowers their intake at the most sensitive time.</p>
+                <p>Make a list of cows due in the next month. Mark those in the third lactation or later, high producers and earlier cases. The vet can decide which cows receive an oral product on the day of calving and when the labelled second dose is given.</p>
+                <p>Pouring liquid into a weak cow is dangerous. If she is lying down, cannot swallow or reacts slowly, it may reach the lungs. Turn her onto her chest, provide shade and call for veterinary treatment immediately. Mark the time when she was found, since this helps the vet.</p>
+                <p>In a laying house, thin shells often follow several hot days. Improve air movement, cool the drinking water and offer coarse limestone in the evening. Check vitamin D3 and the age of the hens. A labelled calcium liquid may then support the flock for a limited number of days.</p>
+                <p>Calcium Gold supplies 6000 mg calcium per 100 ml, while Calcium Xtrapower supplies 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are present in each. The importer has to review the herbal ingredients before sale.</p>
+                <p>Review each season with simple figures. Count calvings, milk fever cases, treated cows and used bottles. If many cows still go down, the dry-cow ration needs attention before more liquid is ordered.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for summer feeding, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily supply after calving and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell quality. Calcium liquid should be ready before the calving season but opened only when there is a clear reason.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Shiraz</h2>
-                <p>Dry-cow ration, water analysis, the names with a chalk mark: a calcium liquid supplier in Shiraz lays the spirit level on those. For hens house temperature and age.</p>
-                <p>Big dairies would use canisters, vets half litres. Calcium liquid's heavy, so compare what the transport costs with what's in it.</p>
-                <p>Under thirty degrees, dark.</p>
-                <p>In the same hall:</p>
+                <p>Tell us how many cows calve between June and September, or how many hens show weak shells. A calcium liquid supplier in Shiraz can discuss both cases separately and estimate the quantity.</p>
+                <p>Wholesalers should store a simple chart that explains the two strengths. Calcium liquid is often bought in a hurry, and a clear chart avoids confusion.</p>
+                <p>Keep stock below the temperature limit stated on the label.</p>
+                <p>Products for cows and laying hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers might set up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a column of their own</a>.</p>
+                <p>Wholesalers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Shiraz</h2>
-                <p>Advisers, bank, insurer, carrier, then our own check, then registration. If you need a calcium liquid exporter in Shiraz, expect each of those joints to take its time.</p>
-                <p>Down the stairs: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Tap, tap? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Heat during transport can weaken labels, caps and vitamins. A calcium liquid exporter in Shiraz should discuss closure tests, carton strength and storage limits before an order is accepted.</p>
+                <p>Read more under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Is your question about cows or hens? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is lucerne bad for dry cows?</span>
+                        <span>Why should lucerne be limited for dry cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Too much calcium and potassium just before calving. After calving it's excellent.</p>
+                        <p>It contains much calcium and potassium. After calving it is a valuable feed for milking cows.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does salty water matter?</span>
+                        <span>Does salty water affect the dry-cow plan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, sodium and sulphate change the dry-cow calculation. Give your nutritionist the analysis.</p>
+                        <p>Yes. Sodium and sulphate change the calculation, so give the water analysis to your nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to a cow that's down?</span>
+                        <span>Can liquid be given to a cow that is lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. She may choke. A calcium liquid supplier in Shiraz should tell you to call a vet.</p>
+                        <p>No, she may inhale it. A calcium liquid supplier in Shiraz should advise an immediate call to the vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What sizes are there?</span>
+                        <span>Which sizes can be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Shiraz after your legal check.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Shiraz and state the number of animals.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is lucerne bad for dry cows?",
+      "name": "Why should lucerne be limited for dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Too much calcium and potassium just before calving. After calving it's excellent."
+        "text": "It contains much calcium and potassium. After calving it is a valuable feed for milking cows."
       }
     },
     {
       "@type": "Question",
-      "name": "Does salty water matter?",
+      "name": "Does salty water affect the dry-cow plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, sodium and sulphate change the dry-cow calculation. Give your nutritionist the analysis."
+        "text": "Yes. Sodium and sulphate change the calculation, so give the water analysis to your nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to a cow that's down?",
+      "name": "Can liquid be given to a cow that is lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. She may choke. A calcium liquid supplier in Shiraz should tell you to call a vet."
+        "text": "No, she may inhale it. A calcium liquid supplier in Shiraz should advise an immediate call to the vet."
       }
     },
     {
       "@type": "Question",
-      "name": "What sizes are there?",
+      "name": "Which sizes can be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Shiraz after your legal check."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Shiraz and state the number of animals."
       }
     }
   ]

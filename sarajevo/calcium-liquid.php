@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Sarajevo | Varah Healthcare";
-  $description = "Calcium liquid from India for Sarajevo dairies, egg farms, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Sarajevo dairies, vets, pharmacies, layer farms and importers. Varah Healthcare supplies Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Sarajevo,Calcium Liquid supplier in Sarajevo,Calcium Liquid exporter in Sarajevo,Third party manufacturing of calcium liquid in Sarajevo,Private label calcium liquid in Sarajevo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Sarajevo</h1>
-                    <p class="vpro-product-subtitle">In the Meadows Stand White Blocks of Limestone From the Middle Ages, With a Man on Them Holding Up a Hand as Big as His Head</p>
+                    <p class="vpro-product-subtitle">Early Recognition of Milk Fever Risk and Correct Use of Oral Calcium</p>
 
                     <div class="vpro-product-features">
-                        <p>Thousands of them, in the grass, among sheep. As big as a trunk, a house, a wardrobe. Horses are carved on them, vines, dancers in a row. And that one man, with his giant right hand raised. A greeting? Stop? No one knows for certain any more. On one there's written, in old letters: I was what you are, and you'll be what I am. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Sarajevo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A cow with low calcium may leave her feed, tremble or stand unsteadily before she goes down. Farmers who recognise these signs can call for help sooner. VARAH HEALTHCARE supplies Calcium Gold and Calcium Xtrapower for selected cows and for hens where permitted by the label. Vets, dairies, pharmacies and importers can enquire when they need a calcium liquid manufacturer in Sarajevo.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A big hand that says: stop and look</li>
+                            <li><i class="fas fa-check"></i> With vitamin D3, B12, phosphorus and two herbs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Wet Grass</h2>
-                    <p class="vpro-science-desc">Who's waving there?</p>
+                    <h2 class="vpro-science-title">Stages of Low Blood Calcium</h2>
+                    <p class="vpro-science-desc">The correct action depends on the stage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Block</h3>
-                                <p>Bone. Heavy, quiet, a store of lime.</p>
+                                <h3>Early Signs</h3>
+                                <p>Less appetite, cool ears, shifting weight or slight trembling.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Raised Hand</h3>
-                                <p>A sign. Cold ears, a stagger.</p>
+                                <h3>Advanced Signs</h3>
+                                <p>Weakness, difficulty in rising and a dull expression.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dancers</h3>
-                                <p>The herd in step. Dry-cow feeding.</p>
+                                <h3>Critical State</h3>
+                                <p>Recumbent, cold or unable to swallow, with danger to life.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stop,<br>Read, Raise</h2>
+      <h2>Observe Cows<br>Around Calving</h2>
       <p>
-        With the right hand.
+        Check them again after a few hours.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stop</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Stand by each cow that is due.
+          Prepare a clean pen and note earlier milk fever cases.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Read</h3>
+        <h3>Step 2: During</h3>
         <p>
-          See ears, legs, appetite, history.
+          Allow quiet calving and get help when progress stops.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Raise</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Dose the marked ones, or call a vet.
+          Check standing, drinking, ears, appetite and placenta.
         </p>
       </div>
     </div>
@@ -204,16 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Got a Hand Up?</h2>
-                <p>There are twelve cows in the barn, and one of them's been waving since noon. She's not finishing her hay, her ears are cold, she's treading from one leg to the other. A calcium liquid manufacturer in Sarajevo's market would like somebody to have seen it at noon, not at midnight, when she's lying there with her neck in an S.</p>
-                <p>The limestone's in her, that's not the problem, she's got to get it out fast enough. For that she needs training three weeks before: no lucerne, no rich silage from slurry meadows, hay, magnesium, not fat. Acidic salts if a nutritionist sets them up, with a urine test.</p>
-                <p>For the ones on the vet's list, old, high-yielding, down last time, there's a dose at calving and again, as the label says. Only standing, only swallowing.</p>
-                <p>If she's down: vet, into the vein, on her chest, not on her side.</p>
-                <p>A ewe that's down before lambing: also a vet. Our liquid isn't labelled for her.</p>
-                <p>Hens: complete feed, coarse grit in the afternoon, D3, light. The liquid some days only, if hens are on it.</p>
-                <p>Calcium Gold's got 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, and D3, B12, phosphorus, Shatavari, Jivanti. The importer asks what category it falls into and whether the plants are listed.</p>
-                <p>Put your hand up. On the meadow stand twelve wardrobes, those are the cows, on each the uncle's drawn a face. He's walking past with a lamp. Good night, good night, good night. He's done in a minute. Number seven's door's a bit open, and something's sticking out: a rubber glove, blown up, five fingers. He says good night to it. Stop! says the girl. She walks back. She puts her hand on the wood. Cold. When's she due? Tonight. How many times before? Four. The vet looks at the list, there's a cross by seven. Is she standing? She's standing. Is she swallowing? She's swallowing. So one now, slowly, chin not too high, and one in the morning, that's all it says. The nephew sits down beside her with a blanket. At two the glove's still up. At four it's a bit lower. At six it's hanging, quite relaxed, and the wardrobe's eating hay. The uncle goes round again, on his own. He stops at every one now. He puts his hand up too, for hello. Shepherds have been leaning against those stones for six hundred years, out of the wind. A professor asked one what he thought the big hand meant. He'd thought about that a lot, he said, he'd had the time. Most likely he was saying: not so fast.</p>
-                <p>The three weeks: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for number seven. Have you been back to look?</p>
+                <h2>Preventing Delays in the Care of Fresh Cows</h2>
+                <p>In a small barn, a cow with cold ears can easily be missed after a long day. A calcium liquid manufacturer in Sarajevo's market should therefore speak about observation as well as dosage. Check the cow soon after calving, several hours later and during the following day. Early changes in appetite or movement are more useful than waiting until she cannot rise.</p>
+                <p>The feeding of dry cows influences the number of cases. Rich haylage or silage from meadows with heavy slurry use may contain much potassium. Lucerne adds potassium and calcium. Hay from a leaner meadow, moderate body condition and sufficient magnesium help the cow to use her own reserves when milk begins to flow.</p>
+                <p>Oral calcium should be reserved for cows named by the vet because of age, yield, weight or history. Read the label before calving begins and place the bottle where it can be found. A person who has never drenched a cow should first be shown the safe method by a vet or experienced helper.</p>
+                <p>Never use a drench when a cow is lying down, confused, coughing or swallowing poorly. The liquid may enter the lungs. Support her on the breastbone, keep her warm and call for urgent veterinary treatment. Intravenous calcium can stop the heart if it is given incorrectly, so it is not a household remedy.</p>
+                <p>Sheep and goats can also suffer low calcium before or after giving birth, but their condition may be confused with pregnancy toxaemia. Do not transfer the cow dose to a ewe or doe. The veterinarian has to diagnose the problem and choose a product and amount for that species.</p>
+                <p>Calcium Xtrapower contains 3000 mg calcium per 100 ml, while Calcium Gold contains twice that amount, 6000 mg. Both list phosphorus, vitamin D3, B12, Shatavari and Jivanti. The local importer confirms the product category, acceptability of the herbs and all wording connected with milk fever.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the months around calving. Laying hens need complete feed, coarse calcium and regular light first, as described under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid can then be used where a specific need and a suitable label exist.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -231,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Sarajevo</h2>
-                <p>Which ones have a cross on the list? A calcium liquid supplier in Sarajevo wants to see that before the price. For hens weeks, light, grit.</p>
-                <p>With small herds one bottle often lasts a year. Calcium liquid should then be bought small, and fresh.</p>
-                <p>Frost-free. In the kitchen, if need be.</p>
-                <p>In the same meadow:</p>
+                <p>Dairies can tell us how many cows have calved more than twice and how many cases occurred last winter. A calcium liquid supplier in Sarajevo can use these numbers to suggest a sensible quantity.</p>
+                <p>Pharmacies should keep an instruction sheet next to the product. When calcium liquid is sold at night or in an emergency, the first question must be whether the cow can stand and swallow.</p>
+                <p>Store above freezing and check the closure before every use.</p>
+                <p>Further information for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -243,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies could carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Pharmacy groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -254,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Sarajevo</h2>
-                <p>Category, plants, what may be claimed about milk fever: all with the importer. If you need a calcium liquid exporter in Sarajevo, ask about Shatavari and Jivanti before anything else.</p>
-                <p>Through the grass: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A hand up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles need protection against leaks, pressure and winter cold on the road. If you are looking for a calcium liquid exporter in Sarajevo, state the pack size and transport month so that suitable cartons can be selected.</p>
+                <p>See the general procedure for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Vets and pharmacies may <a href="../contact-us.php" title="Contact Us">request both composition sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -272,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What signs come before a cow goes down?</span>
+                        <span>What signs appear before a cow goes down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cold ears, leaving feed, shuffling, slight trembling, within a day or so of calving.</p>
+                        <p>Cold ears, poor appetite, trembling, shuffling or an unsteady walk, usually close to calving. Call your vet early.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My ewe's down. May I use it?</span>
+                        <span>May the liquid be used for a ewe that is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It isn't labelled for sheep. Ring a vet now, it's urgent.</p>
+                        <p>No. A ewe that cannot stand needs urgent veterinary diagnosis, and a cow product must not be given on suspicion.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does an open bottle keep?</span>
+                        <span>How long can an open bottle be kept?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>See the label, close it well, keep it cool. A calcium liquid supplier in Sarajevo should sell you the right size.</p>
+                        <p>Follow the period on the label and keep it closed and cool. A calcium liquid supplier in Sarajevo should help you choose a size that is used in time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strength do I want?</span>
+                        <span>Which strength is suitable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Your vet decides by cow and plan. Contact us as a calcium liquid exporter in Sarajevo for both data sheets.</p>
+                        <p>Your vet decides according to the cow and feeding plan. Contact us as a calcium liquid exporter in Sarajevo for information on both products.</p>
                     </div>
                 </div>
             </div>
@@ -321,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What signs come before a cow goes down?",
+      "name": "What signs appear before a cow goes down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cold ears, leaving feed, shuffling, slight trembling, within a day or so of calving."
+        "text": "Cold ears, poor appetite, trembling, shuffling or an unsteady walk, usually close to calving. Call your vet early."
       }
     },
     {
       "@type": "Question",
-      "name": "My ewe's down. May I use it?",
+      "name": "May the liquid be used for a ewe that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It isn't labelled for sheep. Ring a vet now, it's urgent."
+        "text": "No. A ewe that cannot stand needs urgent veterinary diagnosis, and a cow product must not be given on suspicion."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does an open bottle keep?",
+      "name": "How long can an open bottle be kept?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "See the label, close it well, keep it cool. A calcium liquid supplier in Sarajevo should sell you the right size."
+        "text": "Follow the period on the label and keep it closed and cool. A calcium liquid supplier in Sarajevo should help you choose a size that is used in time."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strength do I want?",
+      "name": "Which strength is suitable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your vet decides by cow and plan. Contact us as a calcium liquid exporter in Sarajevo for both data sheets."
+        "text": "Your vet decides according to the cow and feeding plan. Contact us as a calcium liquid exporter in Sarajevo for information on both products."
       }
     }
   ]

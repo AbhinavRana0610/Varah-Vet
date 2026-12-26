@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Astana | Varah Healthcare";
-  $description = "Calcium liquid from India for Astana dairy complexes, family farms, layer houses and importers from Varah Healthcare: Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid supplier in Astana: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for selected dairy cows and labelled layers.";
   $keyword = "Calcium Liquid manufacturer in Astana,Calcium Liquid supplier in Astana,Calcium Liquid exporter in Astana,Third party manufacturing of calcium liquid in Astana,Private label calcium liquid in Astana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Astana</h1>
-                    <p class="vpro-product-subtitle">The Thermometer Has Given Up, the Cow Has Not</p>
+                    <p class="vpro-product-subtitle">Calving Support in Two Strengths With Attention to Frost-Free Storage</p>
 
                     <div class="vpro-product-features">
-                        <p>Outside, the mercury has withdrawn into its bulb and refuses to comment. Inside, by a yellow lamp, a cow has decided on tonight, naturally, and the vet is an hour away on a white road. For dairy complexes, family farms, layer houses and importers that need a calcium liquid manufacturer in Astana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A dairy farm outside Astana may be an hour or more from its veterinarian when a cow calves during a snowstorm. A written plan, a heated store and trained staff reduce the number of urgent decisions. For dairy farms, vets, layer farms, dealers and importers that need a calcium liquid manufacturer in Astana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For fresh dairy cows on the vet's list</li>
-                            <li><i class="fas fa-check"></i> For layers where the label says so</li>
+                            <li><i class="fas fa-check"></i> For layers where the label names them</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg of calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> Kept indoors, never in the unheated shed</li>
+                            <li><i class="fas fa-check"></i> Stored in a heated, frost-free room</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Before the Road Closes</h2>
-                    <p class="vpro-science-desc">Do this at four in the afternoon.</p>
+                    <h2 class="vpro-science-title">Information for the Vet by Telephone</h2>
+                    <p class="vpro-science-desc">Collect it before making the call.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Ring the Vet</h3>
-                                <p>Say who is due and who is at risk.</p>
+                                <h3>Position</h3>
+                                <p>Is she standing, sitting on her chest or lying flat on her side?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Bring the Bottle In</h3>
-                                <p>Room temperature, label readable.</p>
+                                <h3>Behaviour</h3>
+                                <p>Describe alertness, neck position, breathing and ability to swallow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Lay the Straw</h3>
-                                <p>Knee-deep, and then some more.</p>
+                                <h3>History</h3>
+                                <p>Give age, calving time, earlier cases and anything already administered.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Prepare,<br>Receive, Watch On</h2>
+      <h2>Setting Up<br>the Calving Area</h2>
       <p>
-        She will choose the coldest hour.
+        Inspect it at the beginning of every shift.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Prepare</h3>
+        <h3>Step 1: Shelter</h3>
         <p>
-          Lamp, towels, warm water, phone.
+          Use a dry, deeply bedded pen protected from wind.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Receive</h3>
+        <h3>Step 2: Equipment</h3>
         <p>
-          Calf dry and fed with colostrum.
+          Keep light, gloves, warm water and calving tools ready.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch On</h3>
+        <h3>Step 3: Product</h3>
         <p>
-          The cow, until she eats.
+          Check temperature, expiry date and label directions.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fresh Cows in Deep Frost</h2>
-                <p>The colder the night, the more you need a plan made by day. A calcium liquid manufacturer in Astana's market can't know your cows, but your vet can. Have the older, high-yielding ones and those with a history marked, together with product, strength and time. If the marked cow's standing, alert and swallowing, follow the plan. That's the whole of the simple part.</p>
-                <p>The hard part is the cow that isn't. Shivering, staggering, lying with her head on her side: she gets nothing by mouth. Turn her on to her breastbone, pack straw around her, cover her and call. Tell the vet exactly how she's lying. With an hour of road ahead, good words are half of the treatment.</p>
-                <p>A bottle which has been frozen isn't what it was. Contents can separate, and glass or plastic may split. Keep calcium liquid in the house or the heated milk room, and warm it to body temperature only as directed, not on the stove with the soup.</p>
-                <p>In the weeks beforehand look at potassium, calcium and magnesium in hay and concentrate. A dry-cow ration that's been calculated does more than ten bottles. For the house cow with twelve litres, good hay and a calm evening are usually all that's called for.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. Layers with soft shells need a check of coarse lime, age, light and warmth first. A cold hen house uses up feed that was intended for eggs.</p>
-                <p>Rehearse the white road. On a mild afternoon, when nobody's calving, phone the vet and ask for ten minutes. You stand by a healthy cow and describe her; the vet, in their kitchen, with eyes closed, tries to see her. Is she up? Which way is her neck? Are the ears cold, or only your hand? How many breaths? What came out behind, and when? Soon you notice that you're saying she's sort of odd, and that odd isn't in any textbook. Try again. By the end you've found eight sentences that work. Write them on a card, big, and hang it by the lamp, with the vet's number and the name of the neighbour who has the tractor. In January, at thirty-eight below, you'll read out those eight sentences with a hoarse voice, and at the other end someone will see your cow, clear as day, and say what to do till they arrive. She was a patient model during rehearsal. Reward her with a carrot.</p>
-                <p>Afterwards turn to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, for eggs, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Carry the bottle back indoors. The mercury has put out its head again. Minus thirty-one. Practically spring.</p>
+                <h2>Calcium Planning When Help Is Far Away</h2>
+                <p>Decisions made in daylight are better than guesses at midnight. A calcium liquid manufacturer in Astana's market can explain product strength, but the farm vet should identify the cows that may receive it. Mark older cows, high producers, animals with excess condition and those with milk fever in the past. Write the product, amount and conditions for use on the same list.</p>
+                <p>Feed for close-up cows should be tested several weeks earlier. Lucerne can provide much calcium and potassium, while some grass hay may be low in magnesium. The nutritionist decides which forage belongs in this group. A calcium-rich mineral suitable for milking cows may be the wrong choice just before calving.</p>
+                <p>Use oral calcium only when the cow stands steadily, responds to her surroundings and swallows. Bring the bottle to the temperature stated on the label. Give it slowly without lifting the head above its natural line. If she coughs, stop. Staff should record the time and observe her again before the next task.</p>
+                <p>An animal lying flat with a cold body or curved neck is an emergency. Nothing is given by mouth. Support her on her chest if this can be done safely, place dry straw around her and protect her from wind. The vet may give instructions by telephone while travelling, so keep a charged phone in the calving area.</p>
+                <p>Frozen calcium should not be thawed and used on the assumption that it is unchanged. Ingredients may settle, and the bottle may have lost its seal. Mark the affected batch, keep it apart and ask for advice. During severe weather, record the minimum temperature of the store each morning. A simple thermometer with a memory function is sufficient for this.</p>
+                <p>Calcium Gold lists 6000 mg calcium per 100 ml, while Calcium Xtrapower lists 3000 mg. Phosphorus, vitamin D3, B12 and the herbs Shatavari and Jivanti complete both products. For layers, first review coarse calcium in the diet, lighting, age and disease. The label then decides whether the liquid may be used and for how long.</p>
+                <p>More about the herd can be found under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg production is covered by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is best kept for selected cows within a plan that the whole calving team has practised.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Astana</h2>
-                <p>Tell a calcium liquid supplier in Astana how many marked cows will calve between November and March, and whether you have a heated store. Delivery is best in September.</p>
-                <p>Complexes can standardise on one strength so night staff don't have to choose. Calcium liquid in two versions on one shelf needs two colours and a trained eye.</p>
-                <p>Family farms might share a bottle among neighbours, together with the card.</p>
-                <p>When the lamp is out:</p>
+                <p>Tell us the calving months, number of risk cows and distance to your store. A calcium liquid supplier in Astana can help you calculate a seasonal quantity with a modest reserve.</p>
+                <p>Dealers should order before severe frost and confirm heated storage at every branch. Calcium liquid must not wait overnight in an unheated vehicle.</p>
+                <p>Check cartons for leaks as soon as they arrive.</p>
+                <p>Related products for herds and flocks:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For balance in winter rations.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dairy groups may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium pack</a>.</p>
+                <p>Veterinary dealers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Astana</h2>
-                <p>Frost limits, species, herbs and claims all have to be cleared for each strength. If you need a calcium liquid exporter in Astana, contact us in summer. We're serious.</p>
-                <p>The process can be seen at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which eight sentences worked? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Carriers need the exact storage range, carton weight and stacking limit for each bottle size. If you need a calcium liquid exporter in Astana, collect these values before comparing freight offers.</p>
+                <p>Shipment planning is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To plan calving season, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Shiraz | Varah Healthcare";
-  $description = "Mineral mixture from India for Shiraz dairy, sheep, goat and beef farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Shiraz sheep, goat, beef and dairy farms. Varah Healthcare supplies phosphorus, zinc, calcium and vitamins in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Shiraz,Mineral Mixture supplier in Shiraz,Mineral Mixture exporter in Shiraz,Third party manufacturing of mineral mixture in Shiraz,Private label mineral mixture in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">The Blue on the Copper Plate Is Grey Powder When She Paints It On, and Only in the Fire Does It Turn Into the Sky</p>
+                    <p class="vpro-product-subtitle">Phosphorus, Zinc, Calcium and Vitamins for Limestone Range, Stubble and Straw</p>
 
                     <div class="vpro-product-features">
-                        <p>First the smith hammers it out. Then white, dipped, fired. Then she sits down at it, with a brush made of three hairs from a cat, and paints leaves, birds, a thousand tiny strokes, all of it in mousy grey. If you know nothing about it you'd be sorry for her. Cobalt, copper, a bit of iron. Three minutes in the kiln, tongs, out. It ticks while it's cooling. And there it is, so blue that you take a step back. For dairy, sheep, goat and beef farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Shiraz, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Much of the grazing land in Fars lies on limestone. Plants may contain enough calcium there, while phosphorus and available zinc are often low. For sheep, goat, beef and dairy farms, cooperatives, feed mills and importers that need a mineral mixture manufacturer in Shiraz, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins with lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For range, stubble, straw, barley, lucerne and silage</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Grey powder. Wait for it</li>
+                            <li><i class="fas fa-check"></i> For range, stubble, straw and barley diets</li>
+                            <li><i class="fas fa-check"></i> For ewes and goats before mating and lambing</li>
+                            <li><i class="fas fa-check"></i> Copper reviewed before use in sheep</li>
+                            <li><i class="fas fa-check"></i> Packs of 1 to 20 kg for flocks and farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Plate With Three Hairs</h2>
-                    <p class="vpro-science-desc">Is that all?</p>
+                    <h2 class="vpro-science-title">Mineral Supply Through the Grazing Year</h2>
+                    <p class="vpro-science-desc">The gap changes with plant growth.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Copper Plate</h3>
-                                <p>Feed. Hammered out first, broad and plain.</p>
+                                <h3>Green Spring Pasture</h3>
+                                <p>Protein is high, but magnesium and salt may need attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grey Strokes</h3>
-                                <p>Minerals. Tiny, exact, invisible.</p>
+                                <h3>Dry Summer Range</h3>
+                                <p>Phosphorus falls as plants mature and lose leaves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fire</h3>
-                                <p>Time and rumen. Then the shine comes.</p>
+                                <h3>Winter Straw and Barley</h3>
+                                <p>Straw is poor in minerals, and barley brings little calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hammer,<br>Paint, Fire</h2>
+      <h2>Feeding Minerals<br>to a Flock</h2>
       <p>
-        Three hairs.
+        Choose a method that shepherds can repeat.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hammer</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Get fodder and water in order first.
+          Record animals by age and group.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Paint</h3>
+        <h3>Step 2: Carry</h3>
         <p>
-          Add small exact shares each day.
+          Mix the daily amount with ground barley or bran.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fire</h3>
+        <h3>Step 3: Control</h3>
         <p>
-          Give it weeks before you judge.
+          Provide trough space and check whether every ewe comes to eat.
         </p>
       </div>
     </div>
@@ -204,15 +204,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Can You See It Yet?</h2>
-                <p>After three days somebody rings: nothing's happening. A mineral mixture manufacturer in Shiraz's market asks for eight weeks. Coat, heat, lambs, claws, those are things that come out of the kiln late.</p>
-                <p>What's lacking here? The range is on limestone: lots of calcium, little phosphorus, zinc held fast by the lime. Straw and stubble: next to nothing. Lucerne: calcium and more calcium. Barley and bran: phosphorus. If the water's salty the sheep need no more salt, on the contrary. So water and feed analysis first, the co-op can do that for many together.</p>
-                <p>In ours are 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide 40 to 50 grams per day for adult cattle, 20 to 25 for calves, goats and sheep. For cows on a lot of lucerne a formula with less calcium might suit better. Tell us.</p>
-                <p>Sheep: how much copper's in there, and in the water, and in the feed? Hens, donkeys, camels: no.</p>
-                <p>Into feed, or under a roof. Not in the dust.</p>
-                <p>The buyer clears law, sanctions, bank, insurance, transport, we clear our side, and the importer clears culture, fluorine, heavy metals, halal evidence.</p>
-                <p>Paint it. On the table lies the lid of a saucepan, and the uncle's got a wall brush. Blue! he says, and he splashes on the grey stuff till it's dripping. Into the oven, three minutes. Too much, says the vet, that's poisonous even, with some of those. The girl holds the brush with three hairs up to him. He can't even see it. She rules the lid into squares, one for each ewe, in each a stroke, no longer than an eyelash. It takes all evening. How grey it looks, says the nephew. The grandmother puts it in. Nobody's allowed to open it. The uncle's kneeling in front of the oven door. In fact it's not three minutes, says the vet, with sheep it's eight weeks, he's to go to bed. In the ninth he comes into the kitchen one morning. There's something lying on the table and it's ticking. He takes a step back. He sits down on the coal scuttle. That's from the grey stuff? he asks. One of the painters has bad eyes now. She taught her granddaughter, who's quicker, who's got a lamp and a magnifying glass. They sit side by side. Sometimes the old one runs her fingertip over a plate before it's been fired. There's a bird missing its eye, she says. The girl looks through the glass, and it's true.</p>
-                <p>Barley weeks: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Thin ones: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's one stroke per ewe. Is it ticking?</p>
+                <h2>Mineral Planning for Range Flocks and Mixed Farms</h2>
+                <p>Results from minerals appear slowly. A mineral mixture manufacturer in Shiraz's market should tell customers to compare flocks over a season and not over three days. Wool, hoof quality, fertility and lamb strength change after weeks or months. Feed, water and parasites have to stay under control during the same period.</p>
+                <p>Limestone soils can bind zinc and other trace elements, so a plant may grow well and still offer little to the animal. Phosphorus also falls when grass turns dry. A forage test from the actual grazing area is better than a general map, because soils can differ between neighbouring valleys.</p>
+                <p>One kilogram of our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, with vitamins and lactobacillus added. The general guide is 20 to 25 grams a day for sheep, goats and calves and 40 to 50 grams for adult cattle. A flock of 100 ewes would use about 2 to 2.5 kilograms daily.</p>
+                <p>Because range on limestone already supplies calcium, some flocks may need a formula with more phosphorus in relation to calcium. Ask for a custom blend if tests support this. The same question arises for cows that receive much lucerne.</p>
+                <p>The best time to begin is six to eight weeks before mating or lambing. Supplementing only after weak lambs have been born is too late for that season. Rams should be included, with attention to calcium, phosphorus, salt and water when they receive barley.</p>
+                <p>Sheep must not receive excess copper. Add the amounts in mineral, compound feed and water, and ask the vet if a cattle product has been used before. Cows close to calving should follow a separate dry-cow plan, since this mixture is rich in calcium.</p>
+                <p>Store enough for the full planned period before the flock leaves the village. An interrupted supply makes it impossible to judge the result, and a different replacement product may add too much copper or salt.</p>
+                <p>Place feed in clean troughs or on a strip of cloth, never directly on dusty ground. Strong animals eat first, so shy ewes and young goats need their own space.</p>
+                <p>For seasonal feed changes see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for thin animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture supports range animals best when it is offered regularly before the shortage becomes visible.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For range, straw, barley and lucerne diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +231,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Shiraz</h2>
-                <p>Water analysis, lucerne in kilos, copper in everything: a mineral mixture supplier in Shiraz rules the squares with those. Species, head, season.</p>
-                <p>Flocks on the move want bags that a person can lift. Mineral mixture in five-kilo packs goes on any pickup.</p>
-                <p>Dry and shut, in the shade.</p>
-                <p>In the same kiln:</p>
+                <p>Cooperatives can combine forage and water tests from several villages. A mineral mixture supplier in Shiraz can compare the results and discuss whether the standard formula suits most members.</p>
+                <p>Mobile flocks need smaller waterproof packs, while settled farms may use larger bags. Mineral mixture should be labelled with the number of animals that one pack can serve.</p>
+                <p>Keep the bag off the ground, also during transport.</p>
+                <p>Related products for range and farm:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +243,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Cooperatives can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +254,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Shiraz</h2>
-                <p>Dry, durable, simple to describe: if the checks on your side and on ours come out well this would be the one to begin with. If you need a mineral mixture exporter in Shiraz, enclose the water analysis anyway.</p>
-                <p>With tongs: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tick? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Reviewers may ask about fluorine, heavy metals, vitamin levels and the lactobacillus. If you need a mineral mixture exporter in Shiraz, send the official limits together with your forage results.</p>
+                <p>See the necessary checks under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Where does your flock graze? <a href="../contact-us.php" title="Contact Us">Describe the area</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +272,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When will I notice something?</span>
+                        <span>When can results from minerals be expected?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly after six to ten weeks. Write down heat, coat and births so that you can compare.</p>
+                        <p>Usually after several weeks or months. Record condition, fertility, births and hoof quality so that you can compare.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Our cows get a lot of lucerne. Does this suit?</span>
+                        <span>Is the mixture suitable for cows fed much lucerne?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps not, as there's calcium enough. Ask for a sum with less calcium.</p>
+                        <p>Perhaps not, because calcium may already be sufficient. A calculation shows whether a custom formula is better.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is limestone range short of zinc?</span>
+                        <span>Can hens receive this product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often it's there but hard to take up. A mineral mixture supplier in Shiraz should ask for a feed test.</p>
+                        <p>No, it is for ruminants. A mineral mixture supplier in Shiraz should offer poultry products for hens.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a hundred ewes a month?</span>
+                        <span>How much do 100 ewes need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 60 to 75 kilos by the general guide. Contact us as a mineral mixture exporter in Shiraz after your advisers' reply.</p>
+                        <p>About 60 to 75 kg at the general rate. Contact us as a mineral mixture exporter in Shiraz for a calculation based on your feed.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +321,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When will I notice something?",
+      "name": "When can results from minerals be expected?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly after six to ten weeks. Write down heat, coat and births so that you can compare."
+        "text": "Usually after several weeks or months. Record condition, fertility, births and hoof quality so that you can compare."
       }
     },
     {
       "@type": "Question",
-      "name": "Our cows get a lot of lucerne. Does this suit?",
+      "name": "Is the mixture suitable for cows fed much lucerne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps not, as there's calcium enough. Ask for a sum with less calcium."
+        "text": "Perhaps not, because calcium may already be sufficient. A calculation shows whether a custom formula is better."
       }
     },
     {
       "@type": "Question",
-      "name": "Is limestone range short of zinc?",
+      "name": "Can hens receive this product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often it's there but hard to take up. A mineral mixture supplier in Shiraz should ask for a feed test."
+        "text": "No, it is for ruminants. A mineral mixture supplier in Shiraz should offer poultry products for hens."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a hundred ewes a month?",
+      "name": "How much do 100 ewes need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 60 to 75 kilos by the general guide. Contact us as a mineral mixture exporter in Shiraz after your advisers' reply."
+        "text": "About 60 to 75 kg at the general rate. Contact us as a mineral mixture exporter in Shiraz for a calculation based on your feed."
       }
     }
   ]

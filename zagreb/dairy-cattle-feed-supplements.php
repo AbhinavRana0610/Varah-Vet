@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Zagreb | Varah";
-  $description = "Dairy cattle feed supplements from India for Zagreb dairy farms, co-ops, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements from India for Zagreb dairies, co-ops, vets and importers. Varah Healthcare offers energy, calcium, udder and herd support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Zagreb,Dairy Cattle Feed Supplements supplier in Zagreb,Dairy Cattle Feed Supplements exporter in Zagreb,Third party manufacturing of dairy cattle feed supplements in Zagreb,Private label dairy cattle feed supplements in Zagreb";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Zagreb</h1>
-                    <p class="vpro-product-subtitle">Sixteen Lakes Lie One Above Another in the Forest, and the Walls Between Them Weren't Built by Anybody, Moss Did That, Lime Settles on It, a Centimetre a Year, and It's Still Growing</p>
+                    <p class="vpro-product-subtitle">Transition, Energy, Udder and Fertility Support for Croatian Dairy Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Turquoise, green, gray, depending on the light. Water runs over, falls, collects, runs over. The moss dies underneath and turns to stone, on top it goes on being green. If somebody walks on it with boots it breaks, that's fifty years gone. So there are wooden footbridges. Nobody hears it growing. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Zagreb, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Croatian milk comes from family farms with Simmental or Holstein cows as well as from larger units on the northern and eastern plains. Hot summers, changing silage quality and transition disorders affect them all. For co-ops, dairies, vets and importers in search of a dairy cattle feed supplements manufacturer in Zagreb, VARAH HEALTHCARE has energy, calcium, udder, uterine and breeding support available from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For family dairies, larger herds, co-ops and cheese makers</li>
-                            <li><i class="fas fa-check"></i> For maize silage, haylage, lucerne, hay, beet pulp and cereals</li>
-                            <li><i class="fas fa-check"></i> For transition, breeding, solids, heat and dry cows</li>
-                            <li><i class="fas fa-check"></i> A centimetre a year</li>
+                            <li><i class="fas fa-check"></i> For maize silage, haylage, lucerne, hay and cereals</li>
+                            <li><i class="fas fa-check"></i> For transition, breeding, milk solids and heat</li>
+                            <li><i class="fas fa-check"></i> Assessed with twelve months of herd records</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On a Footbridge Over Turquoise</h2>
-                    <p class="vpro-science-desc">It's growing.</p>
+                    <h2 class="vpro-science-title">Records That Reveal the Problem</h2>
+                    <p class="vpro-science-desc">Read several figures together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Moss</h3>
-                                <p>Daily work. Soft, green, never finished.</p>
+                                <h3>Fat and Protein</h3>
+                                <p>A low fat to protein ratio may point to acidosis, a high early ratio to energy shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lime</h3>
-                                <p>What settles from it: health, fertility, fat.</p>
+                                <h3>Cell Count</h3>
+                                <p>Rising values call for milk cultures and a check of milking routine.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Boot</h3>
-                                <p>A sudden change. It breaks years of that.</p>
+                                <h3>Days Open</h3>
+                                <p>A long interval can result from weak heat detection, poor condition or uterine disease.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Flow,<br>Settle, Build</h2>
+      <h2>One Improvement<br>at a Time</h2>
       <p>
-        Stay on the planks.
+        Allow enough time to see the effect.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Flow</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Keep feed, water and routine steady.
+          Choose the weakest point from the last twelve months.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Settle</h3>
+        <h3>Step 2: Change</h3>
         <p>
-          Let results collect over months.
+          Correct feed, comfort or routine for the affected group.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Build</h3>
+        <h3>Step 3: Verify</h3>
         <p>
-          Add one careful thing on a sound base.
+          Compare results after a defined number of weeks before the next step.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Settled Since Last Year?</h2>
-                <p>New ration on Monday, new adviser on Thursday, new powder by the following week. That's boots. A dairy cattle feed supplements manufacturer in Zagreb's market would like to see figures over twelve months: fat to protein, cells, days open, feet, how many are in their fourth lactation. What's growing, what's crumbling?</p>
-                <p>Then one thing. Mostly it's silage: chopped too short, heating at the face, so it's got to be cut off faster, two metres a week in summer. Or space at the trough, sixty-five to seventy-five centimetres each. Or heat, since on the plain there are weeks over thirty-two degrees now, shade, fans, water in two places.</p>
-                <p>Dry cows: sixty days, straw in the ration, the last three weeks a mix of their own.</p>
-                <p>On that wall you can put a stone: protected fat for good cows losing flesh in the first eight weeks, if the ration adviser works it out. We don't promise litres.</p>
-                <p>Udder: dip, dry clean cloth, own order for the infected ones, culture. Ours for the udder's a feed, it heals nothing, and the label mustn't say so either.</p>
-                <p>It's growing! whispers the girl. She's lying on her tummy on the footbridge behind the shed. Below there's a little wall of moss, with milk behind it. The uncle can't see anything. A centimetre a year! He's in a hurry, he's got eleven bricks and rubber boots, he jumps in. Crack. Everything runs out. The cow, that's the nephew in a black and white sheet, was having a drink, now he's standing in the mud. Out, says the grandmother, on to the planks. They begin again. Hay every day at the same time. Water. Same hands at milking. The girl writes a number in the book each evening, and each evening it's almost the same as yesterday. That's boring, says the uncle. That's the wall, says the grandmother. When he's calved the vet puts a small stone on it, a ladle of something, for eight weeks, then it holds by itself. In the third autumn there's a pool. The nephew's in it up to his knees, turquoise. An old warden had walked the same planks for forty years, every morning. On his last day he took his granddaughter along. He knelt down and laid her hand on a stone, wet, green, it was as high as her hip. When I began here that wasn't there, he said. What wasn't? she asked. He thought about how to say it. You could still see through, he said.</p>
-                <p>In the moss: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are one stone for eight weeks. Who's got boots on at yours?</p>
+                <h2>Steady Improvement in Dairy Nutrition</h2>
+                <p>Frequent changes make a herd difficult to manage. When a new ration, mineral and powder are introduced within two weeks, nobody can tell which of them helped or caused harm. A dairy cattle feed supplements manufacturer in Zagreb's market should therefore look at a year of records and propose one step. Fertility, cell count, age structure and lameness are as informative as litres per day.</p>
+                <p>Silage management offers large gains at low cost. The open face should move forward quickly enough to stay cool, particularly in summer. Warm, musty or mouldy material has to be discarded. Chop length also matters, since silage cut too fine passes the rumen quickly and does little for rumination.</p>
+                <p>On the plains, summer days above 30 degrees are common. Cows breathe faster, stand more and move their meals to the night. Provide shade, moving air and at least two water points for each group, and offer the main ration during the cooler hours. Extra potassium or sodium may be considered in the ration plan, but not without calculation.</p>
+                <p>Plan a dry period of about sixty days and a separate ration for the last three weeks. Chopped straw limits energy, while enough protein and magnesium prepare the cow for calving. Lucerne and other calcium-rich feeds should be restricted for this group. Every fresh cow deserves a daily look at appetite and temperature during the first ten days.</p>
+                <p>Protected fat may help selected cows that lose condition in early lactation. It is worthwhile only when dry matter intake is already good and the adviser has calculated the total fat content. We do not promise extra litres. Milk, condition and fertility should be recorded to decide whether the expense was justified.</p>
+                <p>For mastitis, use clean cloths, teat disinfection, a sensible milking order and treatment according to a culture. Our udder item belongs to feed and makes no medical claim. Uterine and breeding products also have a supporting role only, after a vet has examined cows that remain empty.</p>
+                <p>Daily minerals are discussed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, fresh cows under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and feed changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. When used with patience and records, dairy cattle feed supplements can become a sensible part of long-term herd improvement.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family and larger dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Zagreb</h2>
-                <p>Twelve months of milk recording, silage test, trough space: a dairy cattle feed supplements supplier in Zagreb reads the layers first. Litres, lactations.</p>
-                <p>Advisers can see what's crumbling before the farmer feels it. Dairy cattle feed supplements should follow from their figures.</p>
-                <p>Dry, shut, not in the sun.</p>
-                <p>On the same footbridge:</p>
+                <p>Milk records for a full year, the present ration and one clear question are the best starting point. A dairy cattle feed supplements supplier in Zagreb can respond with a small number of options and their composition.</p>
+                <p>Cheese makers should mention the type of cheese and any feeding rule attached to it. Dairy cattle feed supplements must respect that rule as well as feed law.</p>
+                <p>Keep powders covered and note the batch number in the feed records.</p>
+                <p>Products for connected herd problems:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might let <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a> grow.</p>
+                <p>Dairy groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Zagreb</h2>
-                <p>For protected fat an importer will want to know its source and the processing, with papers. If you need a dairy cattle feed supplements exporter in Zagreb, ask for that along with the sample.</p>
-                <p>Next lake: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>On the planks? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Several dairies can combine their requirements through one importer. If this applies to you and you need a dairy cattle feed supplements exporter in Zagreb, send a joint list with estimated monthly use.</p>
+                <p>Handling and documents are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss herd records or product data, <a href="../contact-us.php" title="Contact Us">send us a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,31 +258,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How fast should I cut into the silage face?</span>
+                        <span>How fast should silage be removed from the face?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About one and a half metres a week in winter, more like two in summer, so that it doesn't heat.</p>
+                        <p>Fast enough to prevent heating, which often means about 1.5 metres a week in winter and more in summer. Your adviser can set the exact rate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which figure shows most?</span>
+                        <span>Which herd figure is most useful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None by itself. Fat to protein, cells, days open and age together, over a year.</p>
+                        <p>No single one. Look at milk solids, cell count, days open and age structure together over a full year.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How soon would I notice a supplement?</span>
+                        <span>How soon can a supplement show an effect?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends, and perhaps not at all. A dairy cattle feed supplements supplier in Zagreb should agree on a time and a figure.</p>
+                        <p>It depends on its purpose, and there may be none if no shortage exists. A dairy cattle feed supplements supplier in Zagreb should agree on a review date.</p>
                     </div>
                 </div>
 
@@ -292,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Zagreb.</p>
+                        <p>Yes, through an importer who is responsible for the goods. Contact us as a dairy cattle feed supplements exporter in Zagreb with the combined volume.</p>
                     </div>
                 </div>
             </div>
@@ -307,26 +307,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How fast should I cut into the silage face?",
+      "name": "How fast should silage be removed from the face?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About one and a half metres a week in winter, more like two in summer, so that it doesn't heat."
+        "text": "Fast enough to prevent heating, which often means about 1.5 metres a week in winter and more in summer. Your adviser can set the exact rate."
       }
     },
     {
       "@type": "Question",
-      "name": "Which figure shows most?",
+      "name": "Which herd figure is most useful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None by itself. Fat to protein, cells, days open and age together, over a year."
+        "text": "No single one. Look at milk solids, cell count, days open and age structure together over a full year."
       }
     },
     {
       "@type": "Question",
-      "name": "How soon would I notice a supplement?",
+      "name": "How soon can a supplement show an effect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends, and perhaps not at all. A dairy cattle feed supplements supplier in Zagreb should agree on a time and a figure."
+        "text": "It depends on its purpose, and there may be none if no shortage exists. A dairy cattle feed supplements supplier in Zagreb should agree on a review date."
       }
     },
     {
@@ -334,7 +334,7 @@
       "name": "Do you supply co-ops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Zagreb."
+        "text": "Yes, through an importer who is responsible for the goods. Contact us as a dairy cattle feed supplements exporter in Zagreb with the combined volume."
       }
     }
   ]

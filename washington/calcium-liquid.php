@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Washington | Varah Healthcare";
-  $description = "Calcium liquid from India for Washington dairy farms, egg farms, vets, feed stores and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Washington area importers, dairies and egg farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Washington,Calcium Liquid supplier in Washington,Calcium Liquid exporter in Washington,Third party manufacturing of calcium liquid in Washington,Private label calcium liquid in Washington";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Washington</h1>
-                    <p class="vpro-product-subtitle">The Pandas at the Zoo Eat Bamboo for Three Hundred and Sixty-Three Days, and on the Two That Are Left the Keepers Sleep on Camp Beds and Nobody Goes Home</p>
+                    <p class="vpro-product-subtitle">Targeted Oral Calcium for At-Risk Cows and Labeled Use in Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Once a year, in spring, for a day, perhaps two, she's ready. Before that and after that she'd box his ears. So they measure, write it down, look at screens. Coffee. At four in the morning somebody says: now. Whoever was having a long weekend has got to wait a year. The rest of the time it's crunching. For dairy farms, egg farms, vets, feed stores and importers that need a calcium liquid manufacturer in Washington, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Dairies in Pennsylvania, Maryland and Virginia include many Jersey and Holstein herds, and calcium demand rises sharply around calving. A small number of cows need close observation during this time. Dairies, egg farms, vets and importers comparing a calcium liquid manufacturer in Washington can review Calcium Gold and Calcium Xtrapower from VARAH HEALTHCARE, India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Two days on a camp bed</li>
+                            <li><i class="fas fa-check"></i> Choose from 500 ml to 20 liter packs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Screen With Coffee</h2>
-                    <p class="vpro-science-desc">Now.</p>
+                    <h2 class="vpro-science-title">Cows That Need Close Watching</h2>
+                    <p class="vpro-science-desc">Review the list before each calving week.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Crunching</h3>
-                                <p>The dry weeks. Plain feed, low calcium.</p>
+                                <h3>Jerseys</h3>
+                                <p>They have a higher risk than many other dairy breeds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Two Days</h3>
-                                <p>Calving. This is what the bottle's for.</p>
+                                <h3>Older Cows</h3>
+                                <p>Risk rises from the third calving onward.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Notebook</h3>
-                                <p>Who, when, which lactation. It tells you.</p>
+                                <h3>Previous Cases</h3>
+                                <p>A cow that had milk fever before needs an individual plan.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Track,<br>Watch, Act</h2>
+      <h2>The First 48 Hours<br>After Calving</h2>
       <p>
-        At four in the morning.
+        Regular observation makes early action possible.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Track</h3>
+        <h3>Step 1: At Calving</h3>
         <p>
-          Write due dates and risks on one sheet.
+          Check whether she stands, responds and swallows normally.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Same Day</h3>
         <p>
-          Be near when she's close to calving.
+          Give an approved oral product only if she is on the plan.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Next Day</h3>
         <p>
-          Give the dose in the hours that count.
+          Recheck appetite, temperature, udder, manure and movement.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Sleeping on the Camp Bed?</h2>
-                <p>A shelf full of bottles is no use if everybody was asleep on the night. A calcium liquid manufacturer in Washington's market asks who's got the watch first. Then for whom: Jerseys, third calvers and up, heavy milkers, those that went down last time. First calf heifers seldom.</p>
-                <p>The hours: she's calved, she's up, she's swallowing. One dose, the next when the label says. After two days the camp bed's folded up.</p>
-                <p>If she's lying flat with cold ears and doesn't look round it's a job for the vet and the vein, slowly. Never tip anything into her mouth, she'll get it in her lungs.</p>
-                <p>The three hundred and sixty-three days decide how often it happens. Alfalfa and well-manured grass hay before calving are poor choices, they're full of potassium. Corn silage, straw, a close-up mineral, enough magnesium, anionic salts with urine tests by the vet.</p>
-                <p>Hens crunch oyster shell, in the late afternoon, all year. The liquid only on certain days by the label.</p>
-                <p>In 100 ml Calcium Gold there are 6000 mg calcium, in Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari, Jivanti. Those two herbs are the first thing your importer has to ask about, as they may not be accepted in feed there.</p>
-                <p>Shh, now! The uncle's in the barn in pajamas, with eleven thermoses, he's been on a camp bed since February. The cow, that's the aunt in a black and white sheet, is due in May. He's shining a light in her face every hour. Now? No. She's crunching. Go home, says the grandmother. The girl hangs up a sheet: date, third calf, Jersey. The vet draws two boxes on it. Till then straw and corn, and not from the alfalfa over there. In May the uncle's exhausted, he's asleep in the bathtub. In the second box, at four in the morning, the girl's sitting on the camp bed. There's a rustle, a sigh, two feet. Now, she whispers into the phone. The aunt's standing, she's swallowing, one bottle, up to the line. At four in the afternoon the other. The uncle comes running, in one slipper. Did I miss it? A keeper had spent thirty springs on that camp bed, and it had come to nothing, year after year. When a cub arrived at last, as big as a stick of butter, it was the young ones who had the shift. They rang him. He came in his pajamas. He didn't go in. He stood in front of the screen for a long time. Go on home, they said kindly. In a minute, he said. She's just washing it.</p>
-                <p>For the rest of the year: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for two days. Is your sheet up?</p>
+                <h2>Calcium Support as Part of Transition Management</h2>
+                <p>Preventing milk fever begins several weeks before birth. A calcium liquid manufacturer in Washington's dairy supply area should ask about close-up forage, magnesium and cow comfort. Heavily manured grass and alfalfa often contain much potassium, which can disturb calcium regulation. Corn silage, straw and tested low-potassium hay may be easier to balance.</p>
+                <p>Some herds use a diet with anionic salts. This should be calculated by a nutritionist and checked through urine pH. Poor mixing or low intake can make the plan ineffective. Extra calcium must not be added simply because calving is near, since it may work against the chosen feeding strategy.</p>
+                <p>Oral calcium can support selected cows once they have calved and are standing. The veterinarian decides which risk groups qualify and whether another dose is needed. Liquids require careful administration, with the head kept fairly level and pauses for swallowing. Read the label again when changing to another strength.</p>
+                <p>Cold ears, weak muscles and inability to rise require emergency care. Prop the cow on her chest with support, protect her from weather and call a veterinarian. Never put a bottle or drench into the mouth of a cow that is down or cannot swallow. Intravenous calcium also needs trained, slow administration.</p>
+                <p>For laying hens, look at the main feed, coarse calcium, phosphorus, vitamin D3 and water. Heat, disease and age can also cause weak shells. Offer oyster shell separately to small flocks. Use calcium liquid only if hens appear on the label, and stop after the stated course.</p>
+                <p>Calcium Xtrapower provides 3000 mg calcium per 100 ml. Calcium Gold provides twice that amount, 6000 mg. Both include vitamin D3, B12 and phosphorus, together with Shatavari and Jivanti. These herbs must be checked by the importer, as they may not be accepted for the intended feed use.</p>
+                <p>Review results after each calving season. Count cases of milk fever, retained placenta and displaced stomach by lactation group, and compare them with earlier records. If clinical cases remain frequent, the close-up ration needs another look before more product is ordered. First-calf heifers seldom develop milk fever, so they are normally left off the oral calcium list.</p>
+                <p>Year-round nutrition is covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while egg quality is discussed with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has a short role around calving or during a labeled layer course, and every use should be entered in the farm record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Washington</h2>
-                <p>Breed, lactation, due dates, what the dry cows eat: a calcium liquid supplier in Washington writes that on the sheet. For hens age, shell.</p>
-                <p>Vets know which herds have the trouble. Calcium liquid belongs in those trucks, a case or two and no more.</p>
-                <p>Cool, dark, not frozen.</p>
-                <p>In the same keepers' room:</p>
+                <p>To prepare a quotation, we need expected calvings, herd breed, present calcium product and preferred container. A calcium liquid supplier in Washington can then compare the two strengths with your protocol.</p>
+                <p>Clinics may keep smaller bottles for individual farms. Calcium liquid in larger packs suits dairies only when staff can measure, close and clean the equipment correctly.</p>
+                <p>Place safety directions on the storage cabinet as well as the bottle.</p>
+                <p>Products for dairy and egg farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might watch over <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Vet suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded calcium product</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Washington</h2>
-                <p>A label that says prevents milk fever is a drug claim there. If you need a calcium liquid exporter in Washington, we'll keep the wording to feeding, and your importer's adviser checks it.</p>
-                <p>By four: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Now? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should study claims, herbs, storage temperature and packaging together. Buyers working with a calcium liquid exporter in Washington should ask for this information before arranging a sample.</p>
+                <p>Freight preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare both products, <a href="../contact-us.php" title="Contact Us">request the data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -291,21 +291,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's flat on her side. The bottle?</span>
+                        <span>Can a cow lying flat be given the bottle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Washington has to say: vet at once, nothing by mouth.</p>
+                        <p>No. A calcium liquid supplier in Washington should tell you to call a veterinarian at once and give nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Washington.</p>
+                        <p>500 ml to 20 liters. Contact us as a calcium liquid exporter in Washington for the pack list.</p>
                     </div>
                 </div>
             </div>
@@ -336,18 +336,18 @@
     },
     {
       "@type": "Question",
-      "name": "She's flat on her side. The bottle?",
+      "name": "Can a cow lying flat be given the bottle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Washington has to say: vet at once, nothing by mouth."
+        "text": "No. A calcium liquid supplier in Washington should tell you to call a veterinarian at once and give nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Washington."
+        "text": "500 ml to 20 liters. Contact us as a calcium liquid exporter in Washington for the pack list."
       }
     }
   ]

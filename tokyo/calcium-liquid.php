@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tokyo | Varah Healthcare";
-  $description = "Calcium liquid from India for Tokyo dairy co-ops, feed companies, egg farms, vets and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Tokyo importers, dairy cooperatives, veterinarians and egg farms. Varah Healthcare offers Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Tokyo,Calcium Liquid supplier in Tokyo,Calcium Liquid exporter in Tokyo,Third party manufacturing of calcium liquid in Tokyo,Private label calcium liquid in Tokyo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tokyo</h1>
-                    <p class="vpro-product-subtitle">Wooden Pagodas Have Stood Through Hundreds of Earthquakes, in the Middle There's a Single Pillar That Doesn't Hold Anything Up, It Just Swings Along</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Older Cows and Layers, Used by Label</p>
 
                     <div class="vpro-product-features">
-                        <p>Five roofs on top of each other, lying loose like hats. When the ground starts to shake the first one sways left, the second right, a snake dance. And in the middle hangs the pillar, thick as three men, and it nudges each roof back again when it goes too far. No more than that. The city's tallest tower has copied it. For dairy co-ops, feed companies, egg farms, vets and importers that need a calcium liquid manufacturer in Tokyo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Herds with many mature cows need a dependable routine for the hours around calving. Even in a small tie-stall barn, one person must know which cow is at risk and what to do at night. For cooperatives, dairy farms, veterinarians, egg farms and importers that need a calcium liquid manufacturer in Tokyo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> For mature cows selected with the veterinarian</li>
+                            <li><i class="fas fa-check"></i> For laying hens when they are named on the label</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A nudge, no more</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, with a batch code on every pack</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Inside the Swaying Pagoda</h2>
-                    <p class="vpro-science-desc">It's coming back.</p>
+                    <h2 class="vpro-science-title">Night Checks Around Calving</h2>
+                    <p class="vpro-science-desc">A short visit can detect trouble early.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Roofs</h3>
-                                <p>Blood, bone, gut. They sway, that's normal.</p>
+                                <h3>Posture</h3>
+                                <p>A normal cow lies on her chest and rises with steady steps.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Quake</h3>
-                                <p>Calving. Suddenly milk needs a great deal.</p>
+                                <h3>Ears and Skin</h3>
+                                <p>Cold ears together with dullness are a warning.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pillar</h3>
-                                <p>A dose. It nudges, it doesn't carry.</p>
+                                <h3>Dung and Appetite</h3>
+                                <p>No dung and no interest in feed need further attention.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Loosen,<br>Sway, Nudge</h2>
+      <h2>Prepare the<br>Calving Area</h2>
       <p>
-        Snake dance.
+        Everything should be ready before labour begins.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Loosen</h3>
+        <h3>Step 1: Space</h3>
         <p>
-          Feed the dry cow so she can adapt.
+          Provide a non-slip, dry place where the cow can turn and rise.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sway</h3>
+        <h3>Step 2: Equipment</h3>
         <p>
-          Expect a dip on day one, and watch it.
+          Keep a lamp, thermometer, clean dosing bottle and record card nearby.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Nudge</h3>
+        <h3>Step 3: Contact</h3>
         <p>
-          Help those that swing too far, briefly.
+          Display the telephone number of the veterinarian on duty.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is She Swaying, or Is She Falling?</h2>
-                <p>After calving calcium drops in nearly every cow. That's swaying, and by the second day she's back. A calcium liquid manufacturer in Tokyo's market doesn't want to nail down what's meant to move. If you give all of them a great deal for days you only teach the body not to help itself.</p>
-                <p>It's about those that go too far: older, thirty litres and more, once down already, too fat. The vet puts them on a list. For them a dose by mouth soon after calving, standing, swallowing, and a second one by the label. That's the nudge.</p>
-                <p>If she's lying there with cold ears, neck bent, the tower's fallen. A drip, a vet, slowly, and soft bedding under her so that muscles don't get crushed.</p>
-                <p>Loosening up happens three weeks beforehand: little potassium, so be careful with some hay, enough magnesium, perhaps acid salts, with urine pH checked by the vet.</p>
-                <p>Hens in the August heat: they pant, that costs shell. Cool water, coarse grit in the evening. The liquid for the days on the label, if hens are named.</p>
-                <p>In 100 ml Calcium Gold has 6000 mg, Calcium Xtrapower 3000 mg. With D3, B12, phosphorus, Shatavari, Jivanti. Whether these herbs are possible in a feed there is what the importer needs to know first.</p>
-                <p>It's wobbling! In the garden the uncle's put five hats on top of each other, on his head. The nephew's drumming on the ground, that's the earthquake. Left, right. The uncle's got nails, he'd like to nail them on! Not into your head, says the grandmother. She hangs a carrot on a string, from above, right down through the middle. It doesn't touch anything. Drum. The bottom hat slides, clack, the carrot nudges it, it's back. Oh! And the second one. The cow, that's the aunt in a black and white sheet, calved an hour ago, she's swaying. That's all right, says the vet, she's got her watch in her hand, that's all right, that's too far: now. A nudge. And one in the evening, it's written down. The other four sway without. The girl's got them on a list, she only looks. On the second day the drumming stops. The hats are straight. The uncle bows, all five fall down. A carpenter was replacing one beam in an old pagoda. Inside, where nobody ever goes, he found a sentence brushed on in ink, thirteen hundred years old, from a colleague. He thought it'd be a prayer. It said: it's late, and I'm not getting this joint quite tight. He ran his thumb over it. It was loose, to this day. He left it like that.</p>
-                <p>The loosening: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a nudge, and one in the evening. Which of yours goes too far?</p>
+                <h2>Oral Calcium for the Right Animal at the Right Time</h2>
+                <p>Blood calcium falls in most cows on the first day of milk production. Young cows usually adjust more easily than those in the third or a later lactation. A farm that contacts a calcium liquid manufacturer in Tokyo should therefore sort its calving list by age and previous illness. The veterinarian can add body condition, yield and present diet to the decision.</p>
+                <p>Dry cow hay needs its own analysis. Imported oat hay, local grass and rice straw contain different amounts of potassium, and one cannot replace another without calculation. High potassium makes calcium release less effective. Magnesium, feed intake and exercise also influence the result. The nutritionist may recommend a special pre-calving diet for herds with repeated cases.</p>
+                <p>Oral liquid belongs to conscious, standing cows. Approach quietly, lift the head only slightly and let her swallow each small amount. The second dose depends on the label and the veterinary plan. Do not add another calcium source at the same time, as the total may become too high and irritate the digestive tract.</p>
+                <p>When a cow cannot stand, her muscles and nerves suffer under her weight. Call the veterinarian without waiting for morning. Place her on soft bedding, turn her carefully with enough helpers and protect her from cold or strong sun. She should receive no liquid by mouth, because her swallowing reflex may be weak.</p>
+                <p>Old layers and hot weather can both lead to thin shells. Begin with feed intake, limestone particle size, drinking water, light and bird health. Hens need most of their shell calcium during the dark hours, so coarse particles in the afternoon feed are useful. A calcium liquid may be added for a limited time if the label permits it.</p>
+                <p>A quantity of 100 ml contains 6000 mg calcium in Calcium Gold and 3000 mg in Calcium Xtrapower. Vitamin D3, B12, phosphorus, Shatavari and Jivanti complete both formulas. The Japanese importer has to examine both herbs, the vitamins and the claims. Sizes range from 500 ml to 20 litres.</p>
+                <p>The first weeks in milk are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, daily ruminant minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and laying hens under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should never be a routine without a name, a reason and a time on the record card.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tokyo</h2>
-                <p>Lactation, litres, condition, potassium in the hay: a calcium liquid supplier in Tokyo watches how it swings. For hens cracks by the hour, age, heat.</p>
-                <p>Co-op vets know their old cows by number. Calcium liquid belongs beside those numbers, and nowhere else.</p>
-                <p>Dark, frost-free, shut.</p>
-                <p>On the same five floors:</p>
+                <p>Tell us the number of cows above the second lactation, expected calvings and preferred bottle size. A calcium liquid supplier in Tokyo can calculate the likely need from this list.</p>
+                <p>Cooperatives can hold a small stock for member farms. Calcium liquid should be issued with a one-page guide that shows when to call the veterinarian instead.</p>
+                <p>Check caps and expiry dates before the calving season.</p>
+                <p>Products for cows and layers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Feed companies might raise <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tokyo</h2>
-                <p>If the herbs aren't possible we can talk about a formula without them, with new samples. If you need a calcium liquid exporter in Tokyo, ask that before anything else.</p>
-                <p>Tier by tier: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Swaying? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Leak resistance, carton strength and storage temperature are part of the specification. When you contact a calcium liquid exporter in Tokyo, please mention whether goods will pass through a cold or a warm region.</p>
+                <p>Loading and documents are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like the composition of both products? <a href="../contact-us.php" title="Contact Us">Request it here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is a dip in calcium normal?</span>
+                        <span>Is a fall in blood calcium normal after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, on the first day in nearly every cow. Only some of them get into trouble, and those need a list.</p>
+                        <p>Yes, a short fall is common. Cows at higher risk should be known in advance and checked more often.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why pay attention to potassium?</span>
+                        <span>Why is potassium important?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A lot of it before calving makes it harder for her to draw on her own calcium. Have the hay analysed.</p>
+                        <p>High intake before calving makes it harder for the cow to use calcium from her bones. Have dry cow hay analysed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to a cow that's down?</span>
+                        <span>Can it be given to a cow that is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Tokyo has to send you to a vet with a drip.</p>
+                        <p>No. A calcium liquid supplier in Tokyo must refer you to a veterinarian for immediate treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which packs are there?</span>
+                        <span>Which pack sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Tokyo.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tokyo to match the size with your calvings.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is a dip in calcium normal?",
+      "name": "Is a fall in blood calcium normal after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on the first day in nearly every cow. Only some of them get into trouble, and those need a list."
+        "text": "Yes, a short fall is common. Cows at higher risk should be known in advance and checked more often."
       }
     },
     {
       "@type": "Question",
-      "name": "Why pay attention to potassium?",
+      "name": "Why is potassium important?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A lot of it before calving makes it harder for her to draw on her own calcium. Have the hay analysed."
+        "text": "High intake before calving makes it harder for the cow to use calcium from her bones. Have dry cow hay analysed."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to a cow that's down?",
+      "name": "Can it be given to a cow that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Tokyo has to send you to a vet with a drip."
+        "text": "No. A calcium liquid supplier in Tokyo must refer you to a veterinarian for immediate treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "Which packs are there?",
+      "name": "Which pack sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Tokyo."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tokyo to match the size with your calvings."
       }
     }
   ]

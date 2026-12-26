@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Brazzaville | Varah Healthcare";
-  $description = "Mineral mixture from India for Brazzaville cattle, goat and sheep keepers, dairies and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Brazzaville cattle ranches, dairies, goat and sheep keepers and importers from Varah Healthcare, India: calcium, phosphorus, zinc.";
   $keyword = "Mineral Mixture manufacturer in Brazzaville,Mineral Mixture supplier in Brazzaville,Mineral Mixture exporter in Brazzaville,Third party manufacturing of mineral mixture in Brazzaville,Private label mineral mixture in Brazzaville";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">Elephants Walk Sixty Kilometres for a Mouthful of Mud</p>
+                    <p class="vpro-product-subtitle">A Measured Mineral Source for Ruminants on Leached, Sandy Soils</p>
 
                     <div class="vpro-product-features">
-                        <p>In a clearing in the north they stand up to their bellies in water, blow bubbles into the ground with their trunks and drink what comes up. It is not thirst. It is minerals. The goat behind the kitchen would come along if she were not tethered. For cattle, goat and sheep keepers, dairies, agrovets and importers that need a mineral mixture manufacturer in Brazzaville, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Heavy rain has washed nutrients from many sandy and acid soils in the region. Grass can look green while supplying too little phosphorus, sodium or zinc for growth and milk. For ranches, dairies, goat and sheep keepers, shops and importers that need a mineral mixture manufacturer in Brazzaville, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a ruminant product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For wet-season grass, cassava leaves, peelings and bran</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> 1 kg packs that are finished before they cake</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats and sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> Calcium 25.5% and phosphorus 12.75%</li>
+                            <li><i class="fas fa-check"></i> 9000 mg zinc per kg, vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs for yards and ranches</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Clearing</h2>
-                    <p class="vpro-science-desc">Quietly. Do not disturb them.</p>
+                    <h2 class="vpro-science-title">From Soil to Animal</h2>
+                    <p class="vpro-science-desc">A shortage can develop at several points.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>They Search</h3>
-                                <p>They lick walls, soil and pots.</p>
+                                <h3>Soil</h3>
+                                <p>Rainfall and acidity influence which minerals remain available to plants.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>They Find</h3>
-                                <p>A little salt, some clay.</p>
+                                <h3>Forage</h3>
+                                <p>Mature tropical grass usually has less phosphorus than young leaves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>They Lack</h3>
-                                <p>What the ground does not hold.</p>
+                                <h3>Animal</h3>
+                                <p>Growth, pregnancy and milk increase the amount required.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Follow,<br>Find, Fill</h2>
+      <h2>Set Up a Mineral<br>Feeding Point</h2>
       <p>
-        The path is trodden already.
+        Every animal should receive its share.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Follow</h3>
+        <h3>Step 1: Choose the Place</h3>
         <p>
-          Watch what they lick.
+          Use a dry, covered trough with room for weaker animals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Find</h3>
+        <h3>Step 2: Give the Amount</h3>
         <p>
-          Ask for advice or a test.
+          Calculate the daily total from the species and number of animals.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Compare Use</h3>
         <p>
-          The gap, in grams, daily.
+          Check whether actual consumption matches the plan each week.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Green Everywhere, Minerals Hardly Anywhere</h2>
-                <p>Rain has been washing these soils for thousands of years, and what's left is beautiful but poor. The grass grows like mad and has little phosphorus, zinc and sodium in it. A mineral mixture manufacturer in Brazzaville's market needn't tell any stories here, the animals tell them themselves: they lick walls, chew bones, look for urine spots. It's a sign, not a diagnosis. A vet or agent should have a look.</p>
-                <p>In a kilogram there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc, plus vitamins and lactobacillus. The general amount for a cow's 40 to 50 grams per day, for a calf, goat or sheep 20 to 25. Dwarf goats weigh little, so let someone convert this by body weight. For six goats a kilo lasts about a week at the full rate, longer at a lower one.</p>
-                <p>Salt isn't the same. It costs little, keeps them drinking, and belongs next to it, in a tin of its own. Clay from the market's a habit, and may contain heavy metals. For animals it isn't a substitute.</p>
-                <p>Humidity's the enemy. Buy small, close it, tin with a lid, dry spoon. If it's turned into a stone, don't break it up and feed it, ask us about the batch.</p>
-                <p>Bones lying about ought to be buried, because they can carry disease. Sheep get the mixture only after a copper check, hens not at all.</p>
-                <p>Follow the trail. Untie the goat for an hour, under supervision, and go along behind her. She doesn't go to the grass. She goes to the wall of the kitchen and licks it, at a very specific place, there's a dent already. What is it? Salt, from the washing-up water. She goes on to where the fire was yesterday and nibbles at the ash. Potassium, calcium, says the agent, who's come along because he doesn't believe it. Next, the spot where the men stand in the evening, and we'll say nothing more about that. Then an old cooking pot, and finally your hand. Sweat. Draw a map. Five clearings, five little stars. The whole family's astonished at how well she knows her way around. Now hang up a wooden box beside the wall, under the roof, with two compartments, salt here, measured feed with minerals there, and every evening the spoon goes in for each goat. After ten days let her loose again and follow her. Kitchen wall: she sniffs, walks past. Ash: no interest. She goes to the hibiscus and eats it, which was never planned. But at least you know now that she's only doing that for pleasure. Somewhere up north an elephant's blowing bubbles.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for goats and herds <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Give mineral mixture daily, with the spoon, under the roof. Sixty kilometres. For a mouthful.</p>
+                <h2>Mineral Planning for Green but Poor Pasture</h2>
+                <p>Animals that lick walls, chew bones or search for salty soil may be short of sodium or phosphorus. The sign is useful but not final proof. A mineral mixture manufacturer in Brazzaville should ask for forage, species, milk yield and present salt use. Where possible, a vet or adviser can add feed or blood tests before a large purchase is made.</p>
+                <p>Each kilogram of the mixture provides 9000 mg zinc, and the calcium and phosphorus levels are 25.5% and 12.75%. Vitamins and lactobacillus are included as well. General daily quantities are 40 to 50 grams for adult cattle and 20 to 25 grams for calves, goats and sheep. The final amount depends on body weight and the full ration, so small goats may need a lower figure.</p>
+                <p>Six goats at the general rate use about 120 to 150 grams a day. A 1 kg pack therefore lasts roughly a week, and a larger group can plan its monthly need in the same way. This simple calculation helps to avoid both underfeeding and unnecessary stock. Record the opening date and compare the empty pack with the expected finish.</p>
+                <p>Salt should be supplied separately unless the full ration already contains enough. It encourages intake, but it does not replace phosphorus, calcium or zinc. Clay sold in markets is also not a dependable animal mineral. Its composition varies, and it can contain unwanted metals. A labelled product with batch analysis is easier to assess.</p>
+                <p>Copper needs attention whenever sheep are included. Palm kernel cake, concentrates and other mixtures may already supply a considerable amount. Compare the complete ration before adding another source. The mixture is intended for ruminants and should not be used in poultry feed, because hens and broilers need a different mineral balance.</p>
+                <p>High-yielding cows require a separate plan for the last weeks before calving. A calcium-rich mineral may be unsuitable at that time, so ask an adviser about the dry-cow ration. In every group, water, protein and energy must also be adequate. Minerals cannot make old, stemmy grass equal to young leafy forage.</p>
+                <p>Humid air can turn an open bag solid. Keep the liner closed, use a dry scoop and store packs above the floor. Combine the plan with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for digestion or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk where needed. A mineral mixture works best as a regular, measured part of the ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For washed-out soils and lush grass</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Brazzaville</h2>
-                <p>Send the map with the little stars to a mineral mixture supplier in Brazzaville, along with number of animals, weight and feed. It's better than many an analysis, though it doesn't replace one.</p>
-                <p>Agrovets could sell a tin and a marked spoon together with the bag. Mineral mixture that stays dry is bought again, and a stone isn't.</p>
-                <p>Order in small, frequent lots.</p>
-                <p>Other clearings:</p>
+                <p>Tell us the species, live weights, number of animals and mineral products already used. A mineral mixture supplier in Brazzaville can estimate the monthly requirement and recommend a pack size.</p>
+                <p>Ranch buyers may prefer 20 kg bags, while shops usually need 1 kg or 5 kg packs. Mineral mixture for retail sale should remain in its original sealed pack.</p>
+                <p>If a bag has become hard, send the batch number and wait for advice before feeding it.</p>
+                <p>Products to combine in a ruminant plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Agrovets may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small mineral pack of their own</a>.</p>
+                <p>Ranch suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded or adjusted mineral formula</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Brazzaville</h2>
-                <p>Minerals, vitamins, live bacteria, species and French text are examined through the importer. If you need a mineral mixture exporter in Brazzaville, mention the smallest pack your customers can afford.</p>
-                <p>The trail goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where does she lick? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may request analysis, origin and the source of the phosphate. If you need a mineral mixture exporter in Brazzaville, ask for these papers when you compare formulas, not after the goods have been packed.</p>
+                <p>Moisture protection during freight is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like a quantity estimate? <a href="../contact-us.php" title="Contact Us">Send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often they are looking for sodium or other minerals. Offer salt and ask a vet or agent what else may be lacking.</p>
+                        <p>They may be looking for sodium or other minerals. Offer salt and ask a vet or livestock agent what else could be missing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is clay from the market a good mineral source?</span>
+                        <span>Is market clay a good mineral source for animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is unreliable and can contain harmful metals. A tested, labelled product is safer for animals.</p>
+                        <p>No. Its composition is unreliable and it can contain harmful metals. A tested, labelled product is safer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I dose dwarf goats?</span>
+                        <span>How is the amount for small goats decided?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By body weight, on advice. A mineral mixture supplier in Brazzaville can help convert the general rate.</p>
+                        <p>By body weight and professional advice. A mineral mixture supplier in Brazzaville can help you compare this with the general rate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if the powder has turned hard?</span>
+                        <span>What should I do if the powder has turned hard?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Moisture got in, so do not feed it before asking. Contact us as a mineral mixture exporter in Brazzaville with the batch number.</p>
+                        <p>Do not feed it before asking, since moisture has entered. A mineral mixture exporter in Brazzaville can check the matter with the batch number.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "Why do goats lick walls and ash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often they are looking for sodium or other minerals. Offer salt and ask a vet or agent what else may be lacking."
+        "text": "They may be looking for sodium or other minerals. Offer salt and ask a vet or livestock agent what else could be missing."
       }
     },
     {
       "@type": "Question",
-      "name": "Is clay from the market a good mineral source?",
+      "name": "Is market clay a good mineral source for animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is unreliable and can contain harmful metals. A tested, labelled product is safer for animals."
+        "text": "No. Its composition is unreliable and it can contain harmful metals. A tested, labelled product is safer."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I dose dwarf goats?",
+      "name": "How is the amount for small goats decided?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By body weight, on advice. A mineral mixture supplier in Brazzaville can help convert the general rate."
+        "text": "By body weight and professional advice. A mineral mixture supplier in Brazzaville can help you compare this with the general rate."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the powder has turned hard?",
+      "name": "What should I do if the powder has turned hard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Moisture got in, so do not feed it before asking. Contact us as a mineral mixture exporter in Brazzaville with the batch number."
+        "text": "Do not feed it before asking, since moisture has entered. A mineral mixture exporter in Brazzaville can check the matter with the batch number."
       }
     }
   ]

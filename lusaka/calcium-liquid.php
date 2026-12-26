@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Lusaka | Varah Healthcare";
-  $description = "Calcium liquid from India for Lusaka layer farms, dairies, vets, agro-dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid supplier in Lusaka: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for laying hens and selected dairy cows.";
   $keyword = "Calcium Liquid manufacturer in Lusaka,Calcium Liquid supplier in Lusaka,Calcium Liquid exporter in Lusaka,Third party manufacturing of calcium liquid in Lusaka,Private label calcium liquid in Lusaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Lusaka</h1>
-                    <p class="vpro-product-subtitle">When the Plain Floods the King Moves House, by Barge, With Drums</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Hot-Season Layers and Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Nobody has to look at a calendar. The river comes over the fields, slowly, and one evening the big drums sound. Next morning a hundred paddlers in red caps push off, and the barge with the black elephant on its roof moves to higher ground. Not too early. Certainly not too late. For layer farms, dairies, vets, agro-dealers and importers that need a calcium liquid manufacturer in Lusaka, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>October heat is a common reason for thin eggshells in Zambia, because hens pant and eat less feed. Dairy cows have their own critical period in the first days after calving. For egg farms, dairies, vets, dealers and importers that need a calcium liquid manufacturer in Lusaka, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Watch the water, then beat the drum</li>
+                            <li><i class="fas fa-check"></i> Bottle and can sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Flood Plain</h2>
-                    <p class="vpro-science-desc">Hold on to your cap.</p>
+                    <h2 class="vpro-science-title">Records That Show When to Act</h2>
+                    <p class="vpro-science-desc">Compare each figure with the usual level on your farm.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Rising</h3>
-                                <p>Signs: thin shells, older cows.</p>
+                                <h3>Cracked Eggs</h3>
+                                <p>Count them per tray and per house every day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drum</h3>
-                                <p>The moment to act. Not before.</p>
+                                <h3>Feed and Water Intake</h3>
+                                <p>A fall in feed often appears before shells become thin.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>High Ground</h3>
-                                <p>Shells and cows steady again.</p>
+                                <h3>Calving List</h3>
+                                <p>Mark older, high-yielding and previously affected cows.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Watch,<br>Drum, Paddle</h2>
+      <h2>Actions During<br>Hot Weather</h2>
       <p>
-        All in time.
+        Cooling comes before any calcium product.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Watch</h3>
+        <h3>Step 1: Cool</h3>
         <p>
-          Count cracks, list calvings.
+          Provide shade, moving air and fresh water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drum</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Start when the sign is there.
+          Offer more feed early and coarse limestone in the afternoon.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Paddle</h3>
+        <h3>Step 3: Assess</h3>
         <p>
-          By the label, to the end.
+          Consider a labelled liquid if shells remain weak.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Beats the Drum at Your Place?</h2>
-                <p>Calcium's a matter of timing. A calcium liquid manufacturer in Lusaka's market would like to know what your water gauge is. For layers it's the cracked eggs per tray, noted every day. For cows it's the calving list with three names underlined.</p>
-                <p>October's the month of thin shells. It's thirty-five degrees and more under the tin, hens pant, eat little and drink warm water. Shade, wind, whitewash, cool drinkers, feed at five in the morning. Coarse lime grit in the afternoon. With all that done, a liquid may bridge some days, as its label says for poultry.</p>
-                <p>If shells were bad in cool June as well, it's age, bronchitis or feed mixed wrongly.</p>
-                <p>With cows it's the high-yielding crossbreds from the third calf on that the vet looks at. Standing and swallowing: by mouth, slowly, per label. Lying, cold, dull: vet, now, and nothing in the mouth.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. In both there are D3, B12, phosphorus, Shatavari and Jivanti. The importer clears class and herbs.</p>
-                <p>Mark the water. A stick in the yard with notches cut in it, and next to it a drum, an old oil tin's fine. One notch is one cracked egg per tray of thirty. The girl who collects the eggs moves a ring of wire up or down every evening. One. One. Two. One. Everybody knows that that's normal, it's the river in its bed. At which notch do we beat the drum? You've got to settle that now, while your feet are dry. At three, says the mother. At ten, says the uncle, who doesn't like moving. You agree on three, two evenings running. In the second week of October the ring's at three. The next evening, three. Boom, boom, boom! Everyone comes running, and everyone's got his paddle, that's been arranged: one wets the roof, one carries water at noon, one shifts feeding to before sunrise, one fetches grit. After four days, look: two and a half. Still too high? Only now does somebody take the bottle, reads out what's on it for hens and how many days, and writes the last day on the stick. In November the rain comes, the ring slides down to one, and the bottle's been put away for a good while. It's also possible to beat the drum in June, just because it sounds so nice. Then everybody's standing about in the boat on dry land. The king's been waiting for his river for hundreds of years. It's never been late, he says. Only people are.</p>
-                <p>Shells go on at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid's a few strokes of the paddle. Where's your ring?</p>
+                <h2>Timely Calcium Support for Layers and Cows</h2>
+                <p>The date on which a problem starts is a valuable clue. A calcium liquid manufacturer in Lusaka's market should ask for egg records from several weeks and not only for the number of cracked eggs today. A change in October suggests heat, while weak shells throughout the cool season may point to age, disease or an incorrect formula.</p>
+                <p>Panting changes the acid balance of the blood and lowers feed intake, so less material is available for the shell. Paint or insulate a hot roof, open the sides and keep water lines shaded. Supply coarse limestone in the afternoon, because the shell is formed mainly during the night. Collect eggs several times a day and store them in a cool place.</p>
+                <p>Check the ration before buying a liquid. Limestone may have been omitted, measured wrongly or replaced with a very fine powder. Too much calcium also causes problems, especially for young birds that are not yet laying. A nutritionist can calculate the right level for age, feed intake and egg production. Weigh limestone separately for every batch of feed.</p>
+                <p>Dairy cows need a separate plan. High-yielding crossbreds and exotic cows are most at risk from the third calving onward. Ask a veterinarian to review the dry-cow ration, because too much calcium or potassium before calving can increase the danger. The plan should be ready several weeks before the due date.</p>
+                <p>Calcium can be given by mouth only to a cow that is standing, alert and swallowing. Pour slowly inside the cheek. A cow that is cold, dull, unsteady or lying down should not be drenched. Call a veterinarian immediately and keep her supported on her chest while you wait.</p>
+                <p>Two strengths are available: 6000 mg per 100 ml in Calcium Gold and 3000 mg in Calcium Xtrapower. Besides calcium, both formulas list phosphorus, vitamin D3, vitamin B12, Shatavari and Jivanti. Hens and cows need different doses, and only species named on the approved label should receive the product.</p>
+                <p>Regular feeding advice is available at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants. Record the start, finish and result whenever calcium liquid is used, and then return to the normal balanced ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Lusaka</h2>
-                <p>Cracks per tray, age of hens, month; or calvings and yields: a calcium liquid supplier in Lusaka asks for one or the other.</p>
-                <p>Dealers should stock up in September, before the heat. Calcium liquid doesn't want to stand in the sun in front of the shop, though.</p>
-                <p>Five litres for farms, half a litre for households.</p>
-                <p>On the barge:</p>
+                <p>Provide the number of layers, daily cracked eggs or the calving list for your cows. A calcium liquid supplier in Lusaka can then estimate volume from the relevant label.</p>
+                <p>Dealers should order before the hottest weeks and store cartons indoors. Calcium liquid displayed in front of a sunny shop may lose quality and develop leaking caps.</p>
+                <p>Larger containers suit farms that can use them within the stated opening period.</p>
+                <p>Related needs for hens and dairy cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Agro chains may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own elephant</a>.</p>
+                <p>Egg and dairy brands may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium pack</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Lusaka</h2>
-                <p>The importer clears permit, species and wording. If you need a calcium liquid exporter in Lusaka, order in winter for October, since the road's long.</p>
-                <p>The barge moors at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who voted for ten? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should clear cattle and poultry directions separately when both are required. If you need a calcium liquid exporter in Lusaka, send the preferred strength, volume and label species.</p>
+                <p>Read about liquids in transit at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing and transport</a>.</p>
+                <p>To prepare for the hot season, <a href="../contact-us.php" title="Contact Us">send your farm figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>One or two in thirty is seen on many farms. What matters is a rise against your own usual figure.</p>
+                        <p>One or two in thirty is seen on many farms. A clear rise above your own usual figure needs attention.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does an open bottle keep?</span>
+                        <span>How long does an opened bottle keep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As stated on it, closed and shaded. Contact us as a calcium liquid exporter in Lusaka for the figure by item.</p>
+                        <p>For the period stated on the label, when closed and shaded. Contact us as a calcium liquid exporter in Lusaka for the details.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "How many cracked eggs are normal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One or two in thirty is seen on many farms. What matters is a rise against your own usual figure."
+        "text": "One or two in thirty is seen on many farms. A clear rise above your own usual figure needs attention."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "How long does an open bottle keep?",
+      "name": "How long does an opened bottle keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As stated on it, closed and shaded. Contact us as a calcium liquid exporter in Lusaka for the figure by item."
+        "text": "For the period stated on the label, when closed and shaded. Contact us as a calcium liquid exporter in Lusaka for the details."
       }
     }
   ]

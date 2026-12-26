@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Kinshasa | Varah Healthcare";
-  $description = "Calcium liquid from India for Kinshasa layer farms, dairies, vets, shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid for Kinshasa layer farms, dairies, veterinary shops and importers from Varah Healthcare, India: Calcium Gold and Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Kinshasa,Calcium Liquid supplier in Kinshasa,Calcium Liquid exporter in Kinshasa,Third party manufacturing of calcium liquid in Kinshasa,Private label calcium liquid in Kinshasa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Kinshasa</h1>
-                    <p class="vpro-product-subtitle">At the Crossroads Stands a Robot, and When It Lifts Its Arm You Stop</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Labelled Use in Layers and Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>It is taller than a man, made of aluminium, with lamps in its chest and sunglasses on. It turns, one arm goes up, a red light, and even the wildest minibus brakes. Then it turns on, and everything flows. It never lets one side go for the whole day. For layer farms, dairies, vets, shops and importers that need a calcium liquid manufacturer in Kinshasa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Fragile eggs are a direct loss for farms that transport them through busy city traffic. Calcium may be part of the answer, but age, heat, disease and feed quality also influence the shell. For layer farms, dairies, veterinary shops and importers that need a calcium liquid manufacturer in Kinshasa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, both with vitamin D3 and B12.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> For dairy cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Green for a while, then red again</li>
+                            <li><i class="fas fa-check"></i> For egg farms, dairies and veterinary shops</li>
+                            <li><i class="fas fa-check"></i> Two strengths with separate directions</li>
+                            <li><i class="fas fa-check"></i> Vitamin D3, B12, phosphorus and herbs included</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Crossroads</h2>
-                    <p class="vpro-science-desc">Look at its chest.</p>
+                    <h2 class="vpro-science-title">Information to Check Before Use</h2>
+                    <p class="vpro-science-desc">A correct dose depends on these details.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Red</h3>
-                                <p>No reason, no bottle.</p>
+                                <h3>Listed Species</h3>
+                                <p>Use the product only for an animal named on its label.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Yellow</h3>
-                                <p>Check cause and label.</p>
+                                <h3>Main Calcium Source</h3>
+                                <p>Know how much calcium the daily feed already contains.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Green</h3>
-                                <p>For the days stated.</p>
+                                <h3>Condition of the Animal</h3>
+                                <p>Never drench an animal that is weak, lying flat or unable to swallow.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stop,<br>Check, Go</h2>
+      <h2>Preparing a<br>Labelled Course</h2>
       <p>
-        No hooting.
+        Accurate measuring protects animals and budget.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stop</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          Find out why first.
+          Use number of birds, water intake or individual cow directions.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Species, dose, duration.
+          Use clean equipment and make only the amount needed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Then switch back to red.
+          Rinse drinkers, record the result and return to normal feeding.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Has a Green Light?</h2>
-                <p>In this city it's mostly layer farms that ask for calcium, as eggs with thin shells don't survive the journey to market. A calcium liquid manufacturer in Kinshasa's market lifts one arm: stop. How old are the hens? How hot is it in the house at two in the afternoon? Is coarse limestone or crushed shell in the feed, in pieces and not as dust? Have they been ill? In most cases one of these four's the reason.</p>
-                <p>If it turns green, meaning that the label names layers and there's a gap which has been checked, then it's given for the stated days in clean, cool water, prepared fresh. After that, red again.</p>
-                <p>Dairy cows are few here, but the good ones are at risk at calving. Standing, swallowing animals can be given it by mouth, slowly, head level, by the label. If one's lying there, cold and dull, it's the vet, at once, and nothing in the mouth.</p>
-                <p>Goats with twins may collapse around kidding too. That can be pregnancy toxaemia or lack of calcium, and only a vet can tell them apart.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Be the robot. Someone gets silver foil round the arms, sunglasses, and three discs in front of the chest: red, yellow, green. They stand in the middle of the yard, and from four directions the others come driving up with a bottle in their hand, making engine noises. The first: thin shells, let me through! The robot turns, creaks, lifts an arm. Red. How old are the hens? Eighty weeks. So it's age, and he has to turn off to the left, towards selling. The second: my cow's calving, let me through! Red. How much milk? Four litres. He may drive home, everything's fine. The third's in a hurry and hoots. Thin shells, thirty weeks old, thirty-eight degrees under the tin roof, lime as fine as flour. Yellow. First raise the roof, give coarse lime, cold water, come back in ten days. He grumbles, but he turns. The fourth comes slowly, almost politely: a cow, eighteen litres, fourth calf, down last year, due on Thursday, the vet's said yes. A click. Green! She drives through, everyone claps, and behind her straight away it's red again. In the evening count: four bottles came, one got through. The other three are still on the shelf, and so is the money. The robot takes its foil off and is sweating terribly. The real one, by the way, was designed by a woman engineer in this town, because human beings at crossroads get too tired. It runs on sunshine.</p>
-                <p>Hens carry on at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid drives on green. What colour is it now?</p>
+                <h2>Shell Quality, Calving and Safe Dosing</h2>
+                <p>Broken eggs should be counted at three places: in the nest, after collection and after delivery. This shows whether the shell is weak or whether handling causes the damage. A calcium liquid manufacturer in Kinshasa cannot solve poor trays, rough roads or late collection with a supplement. Correct packing and frequent collection may save more eggs than an extra course.</p>
+                <p>When the shell is truly weak, review feed intake and the calcium in the recipe. Fine limestone alone may not support shell formation well during the night. Add suitable coarse particles after an adviser has checked the total. Phosphorus and vitamin D also influence calcium use, so more limestone is not always the right correction.</p>
+                <p>Hot houses reduce feed intake. Air movement, shade, cool water and feeding in the morning or evening should therefore be improved together. Infectious bronchitis and other diseases can also change egg shape and shell. A sudden drop in production, coughing or abnormal eggs calls for a vet and suitable tests.</p>
+                <p>Calcium Gold supplies 6000 mg per 100 ml. Calcium Xtrapower supplies 3000 mg for the same volume, so equal bottles do not provide equal calcium. Follow each product's own directions and do not exchange measuring charts. Phosphorus, D3, B12, Shatavari and Jivanti are included in both formulas and need review by the importer.</p>
+                <p>High-yielding cows can develop low blood calcium around calving. Oral support is considered only for selected cows that stand, respond and swallow normally. Give it slowly and follow the vet's plan. A cow lying flat needs urgent examination and nothing by mouth. Intravenous products belong in the hands of a trained professional.</p>
+                <p>Weak goats near kidding are not simply small cows. Pregnancy toxaemia, low calcium, infection and difficult birth can look similar. Call a vet without waiting. Oral calcium may be used only if the diagnosis, the condition of the goat and the product label make it suitable. Avoid copying a cow dose.</p>
+                <p>Flock advice continues under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cow care under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and daily ruminant minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid should have a confirmed purpose, a measured volume and an end date written on the farm record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Kinshasa</h2>
-                <p>For a calcium liquid supplier in Kinshasa the main thing is: hens or cows, how many, age or stage, temperature in the house, and which lime is fed.</p>
-                <p>Shops might hang three coloured discs beside the shelf. Calcium liquid is then sold with a question and not on a shout.</p>
-                <p>Keep bottles in the coolest corner.</p>
-                <p>Also at the crossroads:</p>
+                <p>Egg farms can send hen numbers, age, daily water use and the percentage of broken eggs. A calcium liquid supplier in Kinshasa can compare both strengths and estimate the volume for the labelled course.</p>
+                <p>Veterinary shops should keep separate dose cards for the two products. Calcium liquid of the higher strength must not be sold as if it had the same directions as the other.</p>
+                <p>Close each container after measuring and do not store diluted product.</p>
+                <p>Connected products for eggs and milk:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Traders may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own colours</a>.</p>
+                <p>Egg groups and clinics may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Kinshasa</h2>
-                <p>Vitamins, herbs, species, approval and French text are checked by the importer. If you need a calcium liquid exporter in Kinshasa, name strength, size and customers.</p>
-                <p>Straight ahead is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who hooted? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Transport weight, leak control and outer cartons are important for liquids. If you need a calcium liquid exporter in Kinshasa, decide whether local customers need small bottles, large cans or both before requesting freight costs.</p>
+                <p>Read about cargo preparation under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>Do you want to compare strengths and packs? <a href="../contact-us.php" title="Contact Us">Send your intended use</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do shells break although I give lime?</span>
+                        <span>Why do shells break although limestone is fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may be too fine. Hens need coarse pieces that dissolve slowly at night. Check heat and age as well.</p>
+                        <p>The particles may be too fine, or heat, age, disease and handling may be involved. Check the recipe and count breakage at each stage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long may hens get calcium liquid?</span>
+                        <span>How long may hens receive calcium liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For the days on the label. A calcium liquid supplier in Kinshasa should not suggest permanent use.</p>
+                        <p>For the days stated on the label. A calcium liquid supplier in Kinshasa should not suggest continuous use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>A goat with twins cannot get up. What now?</span>
+                        <span>What should be done if a goat expecting twins cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Call a vet at once. It may be pregnancy toxaemia or a lack of calcium, and both are urgent.</p>
+                        <p>Call a vet at once. Pregnancy toxaemia and low calcium are both possible, and both are urgent.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strength is right for me?</span>
+                        <span>How do I choose between the two strengths?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Compare species and directions on both labels. Contact us as a calcium liquid exporter in Kinshasa for the texts.</p>
+                        <p>Compare species, directions and required calcium. A calcium liquid exporter in Kinshasa can send both labels for review.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do shells break although I give lime?",
+      "name": "Why do shells break although limestone is fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may be too fine. Hens need coarse pieces that dissolve slowly at night. Check heat and age as well."
+        "text": "The particles may be too fine, or heat, age, disease and handling may be involved. Check the recipe and count breakage at each stage."
       }
     },
     {
       "@type": "Question",
-      "name": "How long may hens get calcium liquid?",
+      "name": "How long may hens receive calcium liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the days on the label. A calcium liquid supplier in Kinshasa should not suggest permanent use."
+        "text": "For the days stated on the label. A calcium liquid supplier in Kinshasa should not suggest continuous use."
       }
     },
     {
       "@type": "Question",
-      "name": "A goat with twins cannot get up. What now?",
+      "name": "What should be done if a goat expecting twins cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call a vet at once. It may be pregnancy toxaemia or a lack of calcium, and both are urgent."
+        "text": "Call a vet at once. Pregnancy toxaemia and low calcium are both possible, and both are urgent."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strength is right for me?",
+      "name": "How do I choose between the two strengths?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare species and directions on both labels. Contact us as a calcium liquid exporter in Kinshasa for the texts."
+        "text": "Compare species, directions and required calcium. A calcium liquid exporter in Kinshasa can send both labels for review."
       }
     }
   ]

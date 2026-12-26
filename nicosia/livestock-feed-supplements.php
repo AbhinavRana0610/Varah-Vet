@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Nicosia | Varah";
-  $description = "Livestock feed supplement range from India for Nicosia sheep, goat, cattle and dairy farms, vets, mills and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Nicosia sheep, goat, cattle and dairy farms, vets, mills and importers: rumen, bloat, iron, by Varah.";
   $keyword = "Livestock Feed Supplements manufacturer in Nicosia,Livestock Feed Supplements supplier in Nicosia,Livestock Feed Supplements exporter in Nicosia,Third party manufacturing of livestock feed supplements in Nicosia,Private label livestock feed supplements in Nicosia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Nicosia</h1>
-                    <p class="vpro-product-subtitle">The Lamb Goes in the Clay Oven, the Door Is Sealed With Mud, and Nobody May Look Until Evening</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Sheep, Goats and Cattle in Cyprus</p>
 
                     <div class="vpro-product-features">
-                        <p>Whitewashed, round, like a beehive in the yard. In the morning a fire of olive wood burns down inside, then the meat's pushed in with bay and potatoes. A stone in front of it, wet clay in every crack. Thieves are supposed to have invented it, so no smoke would give them away. For sheep, goat, cattle and dairy farms, vets, mills and importers that need a livestock feed supplement manufacturer in Nicosia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Most ruminants in Cyprus are fed on barley, straw, hay and by-products for a large part of the year, with green grazing limited to the months after the winter rain. Stable rations are therefore especially valuable. For sheep, goat, cattle and dairy farms, vets, mills and importers that need a livestock feed supplement manufacturer in Nicosia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy ewes and does, lambs, kids, cattle and calves</li>
-                            <li><i class="fas fa-check"></i> For barley, straw, hay, stubble, scrub and crop leftovers</li>
-                            <li><i class="fas fa-check"></i> For mating, lambing, dry summers and first green</li>
+                            <li><i class="fas fa-check"></i> For barley, straw, hay, stubble, scrub and by-products</li>
+                            <li><i class="fas fa-check"></i> For mating, lambing, dry summers and fresh winter grass</li>
                             <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Clay Oven</h2>
-                    <p class="vpro-science-desc">Do not open it!</p>
+                    <h2 class="vpro-science-title">Local Feeds and Their Limits</h2>
+                    <p class="vpro-science-desc">Every feed has a place and a maximum.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Embers</h3>
-                                <p>Rumen microbes. Keep them glowing.</p>
+                                <h3>Barley</h3>
+                                <p>Good energy, low calcium. Too much at once causes acidosis.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Clay</h3>
-                                <p>Steady conditions, no draught.</p>
+                                <h3>Citrus Pulp and Potatoes</h3>
+                                <p>Useful when fresh and introduced slowly. Mould and spoilage are the main risks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bay Leaf</h3>
-                                <p>A supplement. One or two.</p>
+                                <h3>Stubble</h3>
+                                <p>Cheap grazing, but short of protein, salt and vitamin A after a few weeks.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Seal, Wait</h2>
+      <h2>Keep the Ration<br>Steady</h2>
       <p>
-        Until evening.
+        The rumen performs best with regular habits.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Fix the Base</h3>
         <p>
-          Start a new feed gradually.
+          Use the same roughage and feeding times every day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Seal</h3>
+        <h3>Step 2: Phase In Changes</h3>
         <p>
-          Then do not change it again.
+          Bring in new feed over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Check the Response</h3>
         <p>
-          Judge after weeks, not hours.
+          Look at cud chewing, dung and milk before the next step.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Keeps Opening the Door?</h2>
-                <p>If you look every half hour it'll never be done. A livestock feed supplement manufacturer in Nicosia's market sees rumens like that: today barley from this lot, tomorrow from the other, then a trailer of oranges because they were cheap, on Sunday nothing until noon. The embers never get going.</p>
-                <p>So decide on a ration and stick with it. Raise barley over two to three weeks, whole for sheep, never on an empty stomach. Bring in citrus pulp, potato leftovers and greens slowly, and look for mould. Straw or hay always before.</p>
-                <p>In summer the flocks walk over stubble. There's salt lacking there, protein, vitamin A. Before mating three weeks of better feed for ewes brings more twins, that's old knowledge.</p>
-                <p>In a changeover that's really necessary, a yeast, enzyme or herbal product might help along for the days on the label, if the strain and the plants are authorised for that species.</p>
-                <p>The 100 ml bottle's for mild bloat, checked by the importer. Gasping: vet. Copper for sheep: always read it first. Vaccinate for clostridia before the feed gets better.</p>
-                <p>Seal the oven. It's the big flowerpot, upside down, with embers underneath, that's to say a warm hot water bottle, and in it there's a raw potato that's supposed to be done by evening. In front of it a door made of mud. Off you go, everybody wait. After ten minutes the nephew scratches a hole. Only to see! Pfff. The vet writes: Monday, different barley. Fill it up again. After twenty minutes the uncle comes along, he's found a crate of oranges, can they still go in? He breaks down half the door. Tuesday. At eleven the aunt opens it as she can't remember if there was any salt in it. At noon it's all cold, and the potato's as hard as at breakfast. So who's going to be the doorman? The grandmother. She takes a chair, sits down in front of it with a stick. Anybody who wants to change something writes it on a slip, and gets told a date, three weeks from now, a little at a time. Oranges? A few, from Thursday, and more on Monday. In exchange she lets something through, as it's the week with the new hay: two bay leaves, a small packet, ten days. She pushes them through a gap no wider than a finger and smears it shut. In the evening somebody knocks the clay off, and the smell goes down the street as far as the bakery. That's how thieves get caught in the end, by the way. Not by the smoke.</p>
-                <p>Grams and salt: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms and lambing: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Cows: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement fits through the gap. Who's sitting outside your door?</p>
+                <h2>Rumen Care on Barley, Straw and By-Products</h2>
+                <p>Frequent small changes disturb the rumen more than many farmers expect. When you ask a livestock feed supplement manufacturer in Nicosia about yeast or enzymes, describe the ration of the past month as well. A cheap load of fruit, a different barley or a missed feed may explain soft dung and lower milk. A product works better after the daily routine has become regular.</p>
+                <p>Whole barley generally suits sheep, because they chew it well and it ferments more slowly than fine meal. Cattle normally need processed grain. In both cases, roughage should be eaten first and large single portions avoided. Trough space is important, since dominant animals can take a dangerous amount while others receive almost nothing.</p>
+                <p>Good feeding before mating improves the chance of twins in many flocks. About three weeks of better energy and protein, combined with a check of body condition, is a common approach. Rams need the same preparation. Minerals and vitamins support this period if a gap has been shown, although they do not replace energy.</p>
+                <p>By-products reduce feed cost when they are fresh and analysed. Citrus pulp contains rapidly fermented carbohydrates, potato waste holds much starch and water, and whey needs a careful introduction. Set a limit for each one with an adviser. Remove any mouldy part before feeding and clean the storage place between loads.</p>
+                <p>Winter grass can cause loose dung or bloat after months of dry feed. Offer straw or hay before grazing and increase the time outside slowly. Mild bloat may be supported with the 100 ml product when a vet advises it. Breathing difficulty or a tightly swollen flank is an emergency.</p>
+                <p>Protection against clostridial disease should be complete before the feed improves. A vet can advise on boosters for ewes and lambs. Copper content must be read on every sack intended for sheep, and iron or liver items should follow a diagnosis.</p>
+                <p>Amounts and mineral balance are explained at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Recovery after worms or lambing belongs to <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and cow herds have <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is a useful addition to a steady ration with enough fibre.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Nicosia</h2>
-                <p>What's changed in the last month? Write it down by date for a livestock feed supplement supplier in Nicosia, that alone often solves half of it.</p>
-                <p>Mills want the strain number, count and stability in heat. A livestock feed supplement for eighty goats needs a pack that's empty before it goes stale.</p>
-                <p>Anyone selling milk for cheese checks with the dairy.</p>
-                <p>More bay leaves:</p>
+                <p>Describe the current ration in kilograms per head and the change you plan. A livestock feed supplement supplier in Nicosia can judge much better from these figures than from the number of animals alone.</p>
+                <p>Mills may want a premix form, and shops may want measured packs. A livestock feed supplement should carry the same species warning in both cases.</p>
+                <p>Arrange stock for mating and lambing periods several weeks in advance.</p>
+                <p>More products for ruminants and poultry:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line for ewes under their own name</a>.</p>
+                <p>Mills can market <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock product under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Nicosia</h2>
-                <p>Strain, enzyme source, plants, species, claim: the importer looks at them in this order. If you need a livestock feed supplement exporter in Nicosia, ask in spring for autumn.</p>
-                <p>Somebody's knocking off the clay at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Have you been peeping? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer must check yeast strains, enzymes and plant materials for each species. When contacting a livestock feed supplement exporter in Nicosia, say whether the product is for sheep, goats, dairy cows or beef cattle.</p>
+                <p>How orders are prepared is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which feed change are you planning? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not. Whole grain is chewed more and is kinder to the rumen.</p>
+                        <p>Usually not. Sheep chew whole grain well, and it ferments more slowly in the rumen.</p>
                     </div>
                 </div>
 
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That must be checked by strain and species. A livestock feed supplement supplier in Nicosia should give you the number.</p>
+                        <p>That must be checked by strain and species. A livestock feed supplement supplier in Nicosia should provide the strain details for the review.</p>
                     </div>
                 </div>
 
@@ -324,7 +324,7 @@
       "name": "Should barley for sheep be crushed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not. Whole grain is chewed more and is kinder to the rumen."
+        "text": "Usually not. Sheep chew whole grain well, and it ferments more slowly in the rumen."
       }
     },
     {
@@ -332,7 +332,7 @@
       "name": "Is your yeast authorised for ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That must be checked by strain and species. A livestock feed supplement supplier in Nicosia should give you the number."
+        "text": "That must be checked by strain and species. A livestock feed supplement supplier in Nicosia should provide the strain details for the review."
       }
     },
     {

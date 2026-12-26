@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements in San Salvador | Varah";
-  $description = "Poultry feed supplements supplier in San Salvador: Varah Healthcare, India, offers toxin, gut, liver, shell and water items for mills, farms and vets.";
+  $description = "Poultry feed supplements supplier in San Salvador: Varah Healthcare, India, offers toxin, gut, liver, shell and vitamin support for mills and farms.";
   $keyword = "Poultry Feed Supplements manufacturer in San Salvador,Poultry Feed Supplements supplier in San Salvador,Poultry Feed Supplements exporter in San Salvador,Third party manufacturing of poultry feed supplements in San Salvador,Private label poultry feed supplements in San Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in San Salvador</h1>
-                    <p class="vpro-product-subtitle">In the Night Before the Procession They Lay Carpets on the Streets Out of Coloured Salt, and by Noon Everything Has Been Walked Over</p>
+                    <p class="vpro-product-subtitle">Accurate Mixing, Toxin Control and Flock Support for Mills and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Whole families on their knees, wooden frames, buckets of blue, violet, yellow. Someone's sieving, someone's spraying a mist so that the wind won't take it. Four metres by nine, a dove, a border of leaves, not one grain over the line. At three in the morning there's coffee. If a dog runs across it a groan goes down the street. For feed mills, layer and broiler farms, vets, wholesalers and importers that need a poultry feed supplements manufacturer in San Salvador, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Every hen depends on a small daily portion of feed to supply all her nutrients. If a premix is badly mixed, some birds receive too much and others almost nothing. For feed mills, egg farms, broiler growers, shops and importers that need a poultry feed supplements manufacturer in San Salvador, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler farms and shops</li>
                             <li><i class="fas fa-check"></i> For imported maize, soya, sorghum, bran and oils</li>
                             <li><i class="fas fa-check"></i> For toxins, heat, gut, liver, shells, litter and water</li>
-                            <li><i class="fas fa-check"></i> An even layer, up to the edge</li>
+                            <li><i class="fas fa-check"></i> Inclusion rates stated for even mixing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Knees at Three</h2>
-                    <p class="vpro-science-desc">Who's got the sieve?</p>
+                    <h2 class="vpro-science-title">Weak Points in Farm Mixing</h2>
+                    <p class="vpro-science-desc">They are easy to test and correct.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Even Layer</h3>
-                                <p>Mixing. The same in every handful.</p>
+                                <h3>Weighing</h3>
+                                <p>A small scale is needed for vitamins, salt and other low-dose items.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Border</h3>
-                                <p>Dose. Not one grain beyond the line.</p>
+                                <h3>Mixing Time</h3>
+                                <p>Too little time leaves gaps, and overfilling prevents movement.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dog</h3>
-                                <p>A mistake. It goes across everything.</p>
+                                <h3>Raw Materials</h3>
+                                <p>Damp or mouldy maize cannot be repaired by careful blending.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sieve,<br>Lay, Mist</h2>
+      <h2>Mix Small Amounts<br>in Stages</h2>
       <p>
-        Up to the edge.
+        This method spreads the premix evenly.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sieve</h3>
+        <h3>Step 1: First Blend</h3>
         <p>
-          Test and clean raw materials.
+          Combine the additive with one kilogram of fine carrier.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lay</h3>
+        <h3>Step 2: Second Blend</h3>
         <p>
-          Mix small parts in evenly, in steps.
+          Work this into ten kilograms of the main feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mist</h3>
+        <h3>Step 3: Full Batch</h3>
         <p>
-          Protect it from damp, dust, waste.
+          Add it to the mixer and run for the tested time.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Even Up to the Edge?</h2>
-                <p>A hen eats a hundred and ten grams a day, and that's got to have everything in it. A poultry feed supplements manufacturer in San Salvador's market looks at the mixing for that reason, above all with people who mix for themselves: a shovel, a tarpaulin, two sacks of maize, one of soya, and a handful of premix thrown on top. One hen gets three days' worth and nine get none.</p>
-                <p>In steps: premix with a kilo of bran, this with ten kilos, this with the rest. In the mixer by the clock, not by eye. Send a sample from the top, middle and bottom of the batch.</p>
-                <p>Then what's being mixed: maize, dry, below fourteen per cent, tested for aflatoxin and fumonisin. Bad lots: no. A binder can hold on to part of certain toxins at low levels, if it's evenly mixed in as well.</p>
-                <p>Sheds: heat in March, dust in the north wind, wet litter in September. Air, water, space.</p>
-                <p>Shells: grit at four. Liver, gut, kidneys: after a finding, for days, by the label. Antibiotics: prescription, waiting time.</p>
-                <p>Newcastle, flu: vaccine, gate, report.</p>
-                <p>Lay one. In the driveway there's a frame made of laths, and in it there's going to be a hen, two metres high. The uncle's tipped the bucket of yellow into the middle. That'll spread, he says. It's a heap, and all round it's tarmac. The hen's all yolk. Sieve! says the grandmother. The nephew mixes the red, there's just a cupful, that's the premix, into a bucket of white first. Pink. Then with the rest. Now there's a bit of it in every handful, look. The girl's laying it, a finger thick, right into the corners. The vet picks up a pinch from the comb, one from the belly, one from the claw, and looks at them through a magnifying glass: the same, the same, the same. In the corner there's something greyish, that's maize from the damp sack, out. For the hens that have already had some there's a little box, liver, ten days. At three there's coffee. At five it's done. Then the dog from number nine comes. Everybody's stopped breathing. He's standing at the edge, one paw lifted. He sniffs. It smells of hen. He walks round it. By noon the procession had gone over it, the drums, a thousand shoes. Afterwards men come with brooms and shovels. An old lady always bends down in the same place, and puts a pinch in her handkerchief, blue and yellow and violet, all mixed. She salts with it, she says, till next year.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements belong in every handful. How does your corner look?</p>
+                <h2>Better Poultry Feed From the Mixer to the Hen</h2>
+                <p>A laying hen may eat about 110 grams of feed a day, so a few milligrams of vitamin or mineral have to reach each portion. A poultry feed supplements manufacturer in San Salvador's market should discuss mixing quality before suggesting a higher dose. A good formula loses its value when the premix stays in one part of the batch.</p>
+                <p>Collect samples from the beginning, middle and end of discharge and compare them in a laboratory. The maker's instructions give a starting time, but worn blades and overfilling can change the result. Farms that mix on a floor or tarpaulin should use step-by-step dilution. They should also wear a mask when handling fine powders.</p>
+                <p>Most commercial feed relies on imported maize and soybean meal, supported by sorghum, bran and oil. For safe storage, maize is commonly kept below about 14% moisture. Check the centre of the sack or silo as well as the surface. Musty smell, insects or warmth are reasons to stop using the lot until it has been tested.</p>
+                <p>Aflatoxin and fumonisin affect birds in different ways. A binder may help with specified toxins at low levels if it is evenly distributed. It is not permission to use rotten grain. Keep a dated sample from each delivery so that a later problem can be traced to its source.</p>
+                <p>Climate also changes litter and appetite. During the dry months, dust can irritate the airways. In the rainy season, wet litter raises ammonia and foot problems. Clean water, enough space and correct ventilation should be checked before gut or liver support is selected for a limited period.</p>
+                <p>Household hens deserve reliable advice too. Balanced feed, clean nests, fresh water and vaccination give more value than a shelf of additives. Many households also sell eggs, so medicines must be used with care and withdrawal times observed. Seek veterinary help if several birds become sick at once.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the youngest birds, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for suitable shell support. Poultry feed supplements must be mixed correctly, dated clearly and reviewed with egg or weight records.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in San Salvador</h2>
-                <p>How do you mix, in how many steps, for how many minutes? A poultry feed supplements supplier in San Salvador asks that before moisture, age, number.</p>
-                <p>Mills want a dose in grams per tonne. Poultry feed supplements for people with a shovel want a cup and a drawing.</p>
-                <p>On pallets, away from the wall.</p>
-                <p>In other frames:</p>
+                <p>Tell us the batch size, mixer type, dose per tonne and present premix. A poultry feed supplements supplier in San Salvador can then check whether the additive needs a carrier.</p>
+                <p>Small mills may benefit from pre-weighed bags for one batch. Poultry feed supplements packed this way reduce weighing errors, provided the mill always makes the same batch size.</p>
+                <p>Reserve one clean scoop for additives and store it with the scale.</p>
+                <p>For chicks, layers and broilers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can lay <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a carpet of their own</a>.</p>
+                <p>Mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">premixed packs under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in San Salvador</h2>
-                <p>Class, registration, claims, Spanish label: importer. If you need a poultry feed supplements exporter in San Salvador, name your mixer and your batch size too.</p>
-                <p>Down the street: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Even? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mills should receive the technical sheet before a sample is used in a full batch. To request one from a poultry feed supplements exporter in San Salvador's market, include the mill specification and any registration questions.</p>
+                <p>Later stages appear on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For inclusion rates and pack options, <a href="../contact-us.php" title="Contact Us">speak to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I mix small amounts by hand?</span>
+                        <span>How can a small batch be mixed by hand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In steps: one part with one kilo, that with ten, that with the rest, turning it over several times each time.</p>
+                        <p>Dilute the additive in stages, first in one kilogram, then in ten, then in the full batch. Turn the feed several times at each stage.</p>
                     </div>
                 </div>
 
@@ -279,27 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As its maker says, often a few minutes. Test samples from three places.</p>
+                        <p>Start with the maker's instructions and confirm the time with samples from three points of the batch.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How dry must maize be?</span>
+                        <span>How dry should stored maize be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Below about fourteen per cent for storage. A poultry feed supplements supplier in San Salvador should ask for the reading.</p>
+                        <p>Below about 14% moisture is a common target. A poultry feed supplements supplier in San Salvador should ask for the actual reading.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you state doses per tonne?</span>
+                        <span>Is the dose given per tonne?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, on the data sheet. Contact us as a poultry feed supplements exporter in San Salvador for it.</p>
+                        <p>The product data sheet states the inclusion rate. Contact us as a poultry feed supplements exporter in San Salvador for the item you need.</p>
                     </div>
                 </div>
             </div>
@@ -314,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I mix small amounts by hand?",
+      "name": "How can a small batch be mixed by hand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In steps: one part with one kilo, that with ten, that with the rest, turning it over several times each time."
+        "text": "Dilute the additive in stages, first in one kilogram, then in ten, then in the full batch. Turn the feed several times at each stage."
       }
     },
     {
@@ -325,23 +324,23 @@
       "name": "How long should a mixer run?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As its maker says, often a few minutes. Test samples from three places."
+        "text": "Start with the maker's instructions and confirm the time with samples from three points of the batch."
       }
     },
     {
       "@type": "Question",
-      "name": "How dry must maize be?",
+      "name": "How dry should stored maize be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Below about fourteen per cent for storage. A poultry feed supplements supplier in San Salvador should ask for the reading."
+        "text": "Below about 14% moisture is a common target. A poultry feed supplements supplier in San Salvador should ask for the actual reading."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you state doses per tonne?",
+      "name": "Is the dose given per tonne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on the data sheet. Contact us as a poultry feed supplements exporter in San Salvador for it."
+        "text": "The product data sheet states the inclusion rate. Contact us as a poultry feed supplements exporter in San Salvador for the item you need."
       }
     }
   ]

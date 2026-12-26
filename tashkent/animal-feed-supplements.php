@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Tashkent | Varah";
-  $description = "Animal feed supplements from India for Tashkent importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Tashkent importers, feed mills, dairy, sheep, goat and poultry farms, made to agreed orders by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Tashkent,Animal feed supplements supplier in Tashkent,Animal feed supplements exporter in Tashkent,Third party manufacturing of animal feed supplements in Tashkent,Private label animal feed supplements in Tashkent,Veterinary feed supplements Tashkent";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Tashkent</h1>
-                    <p class="vpro-product-subtitle">The Old Bazaar Lies Under a Blue Dome Like Half a Melon, and Before You Can Buy Anything You Have to Have Tasted It</p>
+                    <p class="vpro-product-subtitle">Supplements for Uzbek Dairies, Feed Mills, Fat-Tailed Sheep and Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>Mountains of raisins, sixty kinds, dried apricots with a stone that's been split and salted. A lady pushes a slice at you, then a walnut, then cream off a finger of bread. You haven't said a word yet. If you want to pay straight away she looks quite sad. First you taste, then you pull a face, then we'll see. For importers, feed mills and farms that need an animal feed supplements manufacturer in Tashkent, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Tashkent is where many feed mills, veterinary wholesalers and importers of Uzbekistan do business. Their customers feed lucerne, cottonseed meal, bran and maize silage in a climate with very hot summers and cold winter nights. For importers, mills and farms that need an animal feed supplements manufacturer in Tashkent, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and veterinary shops</li>
                             <li><i class="fas fa-check"></i> For dairies, fat-tailed sheep, goats, beef and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Taste first, then pull a face</li>
+                            <li><i class="fas fa-check"></i> Composition and batch data ready for comparison</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Blue Dome</h2>
-                    <p class="vpro-science-desc">Here, try.</p>
+                    <h2 class="vpro-science-title">What Local Rations Often Lack</h2>
+                    <p class="vpro-science-desc">Look at the main feed before the product list.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Slice</h3>
-                                <p>A sample. Small, and from the real sack.</p>
+                                <h3>Cottonseed By-Products</h3>
+                                <p>They supply protein or fibre, but contain gossypol and very little vitamin A.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Face</h3>
-                                <p>Your doubts. Say them aloud, that's normal.</p>
+                                <h3>Bran and Barley</h3>
+                                <p>These are rich in phosphorus and low in calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scales</h3>
-                                <p>Price per head per day, not per kilo.</p>
+                                <h3>Dry Hill Pasture</h3>
+                                <p>Protein and minerals fall quickly once the spring growth turns yellow.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Doubt, Weigh</h2>
+      <h2>Compare Products<br>on Facts</h2>
       <p>
-        And one more walnut.
+        Use the same method for each offer.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          Ask for a sample and a composition.
+          Check nutrient amounts per kilogram, species and directions.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Doubt</h3>
+        <h3>Step 2: Convert</h3>
         <p>
-          Have a vet or nutritionist look at it.
+          Work out the cost of the daily dose for one animal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh</h3>
+        <h3>Step 3: Verify</h3>
         <p>
-          Work out what one animal costs a day.
+          Ask for a batch analysis and have the importer review it.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Tried It?</h2>
-                <p>At the bazaar nobody'd buy melons from a photo. With feed people do it by the lorryload. An animal feed supplements manufacturer in Tashkent's market pushes you a slice first: composition per kilo, analysis of a batch, a small pack. You take it to somebody who knows about these things. You pull a face. We answer.</p>
-                <p>And we ask back, as that's part of it. What's in the trough? Cottonseed meal and hulls, lucerne, wheat bran, maize silage, straw, in the hills spring grass that's yellow by June. How many head, how hot, how much water? Often it turns out that with better lucerne you don't need half of what's on the list.</p>
-                <p>What stays: minerals, vitamins for the end of winter, something for the change of feed, some things for poultry in the forty-degree weeks.</p>
-                <p>The importer registers with the veterinary authorities, item by item, with documents, translation, maybe laboratory tests. For customers who ask for it, halal evidence for each item: ask us what there is before you promise anything.</p>
-                <p>Foot-and-mouth, sheep pox, brucellosis: the vet service.</p>
-                <p>Horses, camels, bees: nothing from us.</p>
-                <p>Try it! On the garden table there are eleven bowls, the uncle's a trader, he's got a beard on. Buy! he shouts. The grandmother comes along with a bag. She doesn't say anything. She puts a finger in the first one, she tastes, she pulls a face like a lemon. What's that got in it? He looks under the bowl. Nothing's written there. Next. The second one's sweet, that's the whole secret. The third one makes the nephew sneeze, he's the sheep. At the fourth she stops chewing for a moment. And what does that one cost? He names a sum. She laughs, she goes, she's already by the gate. Per sheep, per day! shouts the girl, who's been doing the sum. The grandmother turns round. The vet's got the slip, it's all on there, she's compared it with what's in the hay, and there really is a gap. A small bag, then. For a month. And a handful of raisins on top, says the grandmother. The raisins are the uncle's supper. He pours them in. An old raisin seller had been tasted from for fifty years, by the same gentleman, each Friday, twenty sorts, he'd never bought a thing. One Friday he didn't come. The next one neither. On the third she packed up a bag, all sixty kinds, one of each, and asked her way from door to door until she'd found him.</p>
-                <p>To try: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements should stand up to a face. What does yours look like?</p>
+                <h2>Selecting Supplements for Uzbekistan From a Tashkent Base</h2>
+                <p>A price per kilogram says little about value. One powder may need 20 grams a day and another 100 grams. An animal feed supplements manufacturer in Tashkent's market should provide composition, dose and a batch analysis so that buyers can compare the cost per animal per day. A feed specialist can then see whether the nutrients fit the ration or repeat what a premix already contains.</p>
+                <p>Feeding differs between customers of the same wholesaler. Modern dairies near the capital use silage, concentrate and high-yielding cows. Household farms keep one or two cows and a few sheep on lucerne, bran and roadside grass. Flocks on dry steppe walk long distances for poor grazing. A sensible range names the group each item is meant for.</p>
+                <p>Improving the main feed often saves more money than buying an extra product. Lucerne cut on time, silage packed firmly and clean, cool water have a direct effect on milk and growth. Supplements are justified where analysis or experience shows a gap, for instance minerals with straw or vitamins after months of stored feed.</p>
+                <p>The importer checks product class, registration, translated documents and label with the competent authority. Laboratory tests may be requested. Where customers require halal evidence, ask us item by item before making any statement, because it cannot be assumed for the full range.</p>
+                <p>Summer storage deserves attention. A metal container in the sun becomes far hotter than the air outside, and vitamins, fats and live cultures suffer first. Use an insulated room, stack goods away from walls and move the oldest batches forward. In winter, protect liquids from freezing.</p>
+                <p>Foot-and-mouth disease, sheep pox and brucellosis are handled by the veterinary service. A supplement cannot protect a herd against them. Retail staff should send customers to a veterinarian when animals have fever, blisters, abortions or sudden weakness, and should not suggest a tonic in place of an examination.</p>
+                <p>For a first comparison, open <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Well-chosen animal feed supplements answer a need in the local ration, have a clear daily cost and come with documents that a specialist can check.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Tashkent</h2>
-                <p>Species, trough, head, importer. An animal feed supplements supplier in Tashkent lays out the bowls once those are clear, not eleven, but two.</p>
-                <p>Shops at the bazaar sell by the handful. Animal feed supplements should stay in the sealed pack, or nobody'll know what they are by the evening.</p>
-                <p>Shade, dry, no open sacks.</p>
-                <p>Under the same dome:</p>
+                <p>Send the target animals, main feeds, approximate numbers and importer. An animal feed supplements supplier in Tashkent can then prepare a comparison based on daily dose and not only on the price of a bag.</p>
+                <p>Wholesalers serving mills and pharmacies need two types of pack. Animal feed supplements for mills are weighed into a mixer, while pharmacy customers measure a few grams at home.</p>
+                <p>Note the opening date and batch code of each bag in use.</p>
+                <p>Compare the main product groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own stall sign: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills and wholesalers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Tashkent</h2>
-                <p>Produced and tested in India, sent by the road your forwarder thinks right. If you need an animal feed supplements exporter in Tashkent, taste two items before you order a container.</p>
-                <p>Out of the side gate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A slice? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We produce and test at our units in India, and the importer manages registration and sale in Uzbekistan. Buyers in need of an animal feed supplements exporter in Tashkent should start with a short list and a clear yearly forecast.</p>
+                <p>The path from review to dispatch is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which rations do your customers use? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I have samples?</span>
+                        <span>Can we receive samples?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, once it's clear how they may be brought in. Your importer asks about that.</p>
+                        <p>Yes, once your importer confirms how samples may be brought in and which documents they need.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I compare prices?</span>
+                        <span>How should prices be compared?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dose times price, per head per day. An animal feed supplements supplier in Tashkent should do that sum with you.</p>
+                        <p>Multiply the daily dose by the price per gram. An animal feed supplements supplier in Tashkent should do this calculation with you.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need first?</span>
+                        <span>What information do you need first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, feed, head, importer. Contact us as an animal feed supplements exporter in Tashkent with them.</p>
+                        <p>Species, main feeds, animal numbers and importer. Contact us as an animal feed supplements exporter in Tashkent with these details.</p>
                     </div>
                 </div>
             </div>
@@ -322,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Can I have samples?",
+      "name": "Can we receive samples?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, once it's clear how they may be brought in. Your importer asks about that."
+        "text": "Yes, once your importer confirms how samples may be brought in and which documents they need."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I compare prices?",
+      "name": "How should prices be compared?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dose times price, per head per day. An animal feed supplements supplier in Tashkent should do that sum with you."
+        "text": "Multiply the daily dose by the price per gram. An animal feed supplements supplier in Tashkent should do this calculation with you."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need first?",
+      "name": "What information do you need first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, feed, head, importer. Contact us as an animal feed supplements exporter in Tashkent with them."
+        "text": "Species, main feeds, animal numbers and importer. Contact us as an animal feed supplements exporter in Tashkent with these details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Afghanistan | Varah";
-  $description = "Mineral mixture from India for Afghanistan cattle, sheep, goat and dairy farms, co-ops, dealers and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Afghanistan cattle, sheep, goat and dairy farms, mills and importers from Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Afghanistan,Mineral Mixture supplier in Afghanistan,Mineral Mixture exporter in Afghanistan,Third party manufacturing of mineral mixture in Afghanistan,Private label mineral mixture in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">In a Mud-Walled Workshop Somebody Melts Quartz and the Ash of a Desert Plant, Throws In a Pinch of Copper, and Blows a Glass That's as Blue as the Sky at Seven in the Evening</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw, Steppe and Valley Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Without the pinch it's a murky green, like a pond. With it, turquoise. Too much and it's black. He's got no scales, he's got his father's hand. The glasses are a bit crooked, there are bubbles in them, each one stands somewhat differently on the table. Hold it up to the window. There. For cattle, sheep, goat and dairy farms, co-ops, dealers and importers that need a mineral mixture manufacturer in Afghanistan, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>After several months on wheat straw, sheep may lose wool, cows may chew wood and lambs may be born small. Poor energy supply is one reason, and missing minerals can be another. For farms, cooperatives, feed mills and importers that need a mineral mixture manufacturer in Afghanistan, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one mixture made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For straw, lucerne, steppe pasture, stubble, bran and cake</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A pinch, and hold it up to the window</li>
+                            <li><i class="fas fa-check"></i> Suitable packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Furnace With a Pinch of Something</h2>
-                    <p class="vpro-science-desc">Blue!</p>
+                    <h2 class="vpro-science-title">Main Mineral Questions by Ration</h2>
+                    <p class="vpro-science-desc">The fodder tells you which value matters most.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Quartz</h3>
-                                <p>Straw and hay. Most of it, and it has to melt.</p>
+                                <h3>Wheat Straw</h3>
+                                <p>Very little phosphorus and sodium, with zinc often low as well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pinch</h3>
-                                <p>Trace minerals. Milligrams that change it all.</p>
+                                <h3>Steppe Grazing</h3>
+                                <p>Minerals fall as plants dry, and intake drops when water is far away.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Black Glass</h3>
-                                <p>Too much. Copper kills sheep like that.</p>
+                                <h3>Lucerne in the Valleys</h3>
+                                <p>Calcium is high, so more phosphorus may be needed for balance.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Melt,<br>Pinch, Hold Up</h2>
+      <h2>Measure a Safe Dose<br>Every Day</h2>
       <p>
-        Your father's hand.
+        Do not feed minerals by handful.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Melt</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Get enough decent roughage into them first.
+          Use a scale once and mark that level on a cup.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pinch</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Weigh the daily amount for each animal.
+          Blend the total for the group into damp bran or chopped feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold Up</h3>
+        <h3>Step 3: Share</h3>
         <p>
-          Look at coat, bones and lambs after months.
+          Give enough trough space for weak animals to eat too.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Colour's Your Glass?</h2>
-                <p>Pond-green, that's a flock in March after four months of wheat straw. Wool coming out in tufts, lambs that are born small, a cow gnawing at a doorpost. A mineral mixture manufacturer in Afghanistan's market asks what's been melted: was there enough, was there any lucerne in it? Straw's got next to no phosphorus, no sodium to speak of and little zinc.</p>
-                <p>Then the pinch. Ours contains 25.5% calcium, 12.75% phosphorus, 9000 mg of zinc a kilogram, vitamins and lactobacillus. A general guide's 40 to 50 grams daily for adult cattle, 20 to 25 for sheep, goats and calves. If much lucerne's fed there's calcium enough, so then something with more phosphorus would be better. Salt from the bazaar comes with it, separately.</p>
-                <p>With your father's hand one sheep gets sixty grams and the next none. So a tin lid with a line, or mixed evenly into damp bran.</p>
-                <p>For fat-tailed sheep first look at the copper in everything together. If it's too much they die yellow, weeks later.</p>
-                <p>Lumps on the throat in some valleys, that's iodine, ask the vet unit about it.</p>
-                <p>Horses, donkeys, camels, hens: no. The buyer has law and transport checked first.</p>
-                <p>Blue! The uncle's standing at the kitchen stove, in the pot there are eleven handfuls out of eleven tins. It's bubbling. It's black. The sheep, that's the nephew in a wool hat, was meant to drink out of it, he's walking backwards, right out of the door. Pour it away, says the grandmother, and not where he grazes! From the beginning. First a full pot of the ordinary stuff: chopped straw, leaves, a scoop of bran. That's the glass. It's green like a pond. Now, says the vet, and holds a spoon over it, she's tapping it with one finger. Not even full. The girl stirs. They look at it against the window. In autumn the nephew's got a new coat, thick, he's walking through the evening light, and the uncle goes and fetches a glass from the shelf to hold beside him. A glassblower had taught his son everything but one thing. The boy's glasses were good, but they weren't that blue. When the old man was ill he asked him: how much is it? The father was looking at the window. It was seven o'clock. As much as that, he said. After his death the son stood at the furnace every evening for a year and looked outside before he put his hand in the tin. Then one day a customer took a glass from the shelf. One of your father's? he asked.</p>
-                <p>In spring: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a spoon that isn't even full. Shall we hold it up?</p>
+                <h2>Mineral Feeding for Household Herds and Large Flocks</h2>
+                <p>Minerals cannot be judged by the colour of the coat alone. A mineral mixture manufacturer in Afghanistan's market should first ask how much feed the animals receive and whether worms have been controlled. When both points are in order, straw-based rations usually leave a gap in phosphorus, sodium and zinc. That is where a balanced product has a clear role.</p>
+                <p>The declared content is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in one kilogram, plus vitamins and lactobacillus. The usual guide for adult cattle is 40 to 50 grams per day. Sheep, goats and calves are given 20 to 25 grams. Fifty sheep therefore need about 30 to 38 kilograms in a month of 30 days.</p>
+                <p>Measuring by hand is unreliable. One sheep may receive three times as much as another, especially if strong animals push forward. Weigh the daily amount once, mark a cup and mix the total evenly into slightly damp feed. Spread it along enough trough space so that all animals can eat at the same time.</p>
+                <p>Irrigated valleys with plenty of lucerne already have a high calcium supply. A formula with a different balance may suit cows there better. In the last weeks before calving, a calcium-rich mineral is often unsuitable. Cooperatives should ask an adviser to review local fodder before one product is ordered for every member.</p>
+                <p>Fat-tailed sheep can be poisoned by copper that has built up over many weeks. Yellow eyes, weakness and dark urine appear late and need urgent veterinary help. Check copper in minerals, concentrate and any licks, and avoid giving a cattle product to sheep without confirmation.</p>
+                <p>Common salt from the market can be offered separately when clean water is available. Remove old bones from grazing areas, because animals short of phosphorus may chew them and risk botulism. Minerals take weeks or months to influence coat, fertility and lambs. Fodder and disease control still have a greater effect.</p>
+                <p>Seasonal feed changes are covered in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, recovery after parasites in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. For most herds, mineral mixture is an inexpensive daily correction that should be measured with care and never fed to poultry.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, lucerne, steppe and bran rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Afghanistan</h2>
-                <p>What have they eaten since November, how do the lambs come, what else has copper in it? A mineral mixture supplier in Afghanistan looks through the glass. Species, head.</p>
-                <p>Co-ops could give out the same lid to everybody. Mineral mixture then gets there evenly, and nobody goes by feel.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>By the same furnace:</p>
+                <p>Useful details are the province, number of cattle, sheep and goats, main fodder and months of feeding. A mineral mixture supplier in Afghanistan can use them to calculate the likely need for one season.</p>
+                <p>Mills may add the product to a concentrate, and villages may buy it in closed packs. Mineral mixture should have a dose for one animal and for a group of fifty.</p>
+                <p>Keep the bag closed, dry and away from cooking areas.</p>
+                <p>Products that support mineral feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might blow <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Regional mills may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a formula for local fodder</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Afghanistan</h2>
-                <p>It's needed most from November to April, so it should be there before the snow. If you need a mineral mixture exporter in Afghanistan, begin your legal and transport checks in spring.</p>
-                <p>With bubbles in: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Blue yet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral origin, batch analysis and evidence for vitamins may be requested before entry. A mineral mixture exporter in Afghanistan should receive these requirements from the importer in one written list, together with the buyer's completed checks.</p>
+                <p>The remaining steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How many animals will be fed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I measure without scales?</span>
+                        <span>How can I measure the dose without scales?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weigh the dose once at the dealer's, mark a tin lid, and then use that.</p>
+                        <p>Weigh it once at a dealer's shop, mark the level on a cup and use that cup every day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How soon do I see something?</span>
+                        <span>How soon do results appear?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Coat and appetite after some weeks to months, lambs the season after. Feed counts for more.</p>
+                        <p>Coat and appetite may change after weeks or months, and lambs only in the next season. Enough feed matters more.</p>
                     </div>
                 </div>
 
@@ -295,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check all copper sources first. A mineral mixture supplier in Afghanistan should ask about that before selling.</p>
+                        <p>Check all copper sources first. A mineral mixture supplier in Afghanistan should ask about them before selling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for fifty sheep a month?</span>
+                        <span>How much do fifty sheep need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 30 to 38 kilos by the general guide. Contact us as a mineral mixture exporter in Afghanistan.</p>
+                        <p>About 30 to 38 kilograms by the general guide. Contact us as a mineral mixture exporter in Afghanistan to plan quantities.</p>
                     </div>
                 </div>
             </div>
@@ -320,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I measure without scales?",
+      "name": "How can I measure the dose without scales?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weigh the dose once at the dealer's, mark a tin lid, and then use that."
+        "text": "Weigh it once at a dealer's shop, mark the level on a cup and use that cup every day."
       }
     },
     {
       "@type": "Question",
-      "name": "How soon do I see something?",
+      "name": "How soon do results appear?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coat and appetite after some weeks to months, lambs the season after. Feed counts for more."
+        "text": "Coat and appetite may change after weeks or months, and lambs only in the next season. Enough feed matters more."
       }
     },
     {
@@ -339,15 +338,15 @@
       "name": "Is it safe for fat-tailed sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check all copper sources first. A mineral mixture supplier in Afghanistan should ask about that before selling."
+        "text": "Check all copper sources first. A mineral mixture supplier in Afghanistan should ask about them before selling."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for fifty sheep a month?",
+      "name": "How much do fifty sheep need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 30 to 38 kilos by the general guide. Contact us as a mineral mixture exporter in Afghanistan."
+        "text": "About 30 to 38 kilograms by the general guide. Contact us as a mineral mixture exporter in Afghanistan to plan quantities."
       }
     }
   ]

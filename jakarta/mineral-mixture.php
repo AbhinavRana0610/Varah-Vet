@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Jakarta | Varah Healthcare";
-  $description = "Mineral mixture from India for Jakarta distributors, dairy co-ops, cattle, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture for Jakarta distributors, feedlots, dairy and goat farms from Varah Healthcare, India: 25.5% calcium, 12.75% phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Jakarta,Mineral Mixture supplier in Jakarta,Mineral Mixture exporter in Jakarta,Third party manufacturing of mineral mixture in Jakarta,Private label mineral mixture in Jakarta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Jakarta</h1>
-                    <p class="vpro-product-subtitle">The Volcano Is Annoying for a Week and Useful for a Century</p>
+                    <p class="vpro-product-subtitle">A Calcium, Phosphorus and Zinc Supplement for Grass, By-Product and Feedlot Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>First there is ash on the washing, on the scooters, in the coffee. People sweep and grumble. Years later the rice stands greener there than anywhere else, and the terraces climb right up to the crater. For dairy co-operatives, cattle, goat and sheep farms, distributors and importers that need a mineral mixture manufacturer in Jakarta, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Distributors in Jakarta sell to regions with very different soils and feeds, from volcanic hills in Java to older, leached soils on other islands. The same mineral advice cannot fit every customer. For distributors, feed companies, cattle and goat farms and importers that need a mineral mixture manufacturer in Jakarta, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a ruminant product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For cut grass, straw, palm kernel and cassava</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Ash is good for rice, not for cows</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats and calves, and for sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> Formula shown in full for ration calculation</li>
+                            <li><i class="fas fa-check"></i> Packs of 1 to 20 kg for farms and shops</li>
+                            <li><i class="fas fa-check"></i> Custom blends open to discussion</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Slope</h2>
-                    <p class="vpro-science-desc">Wear a mask.</p>
+                    <h2 class="vpro-science-title">Mineral Questions by Region</h2>
+                    <p class="vpro-science-desc">Ask where the feed was grown.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Fresh Ash</h3>
-                                <p>Coarse. Harms teeth and gut.</p>
+                                <h3>Volcanic Areas</h3>
+                                <p>Grass can be fairly rich, but high-yielding cows may still need support.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Old Ash</h3>
-                                <p>Good soil, young grass.</p>
+                                <h3>Leached Soils</h3>
+                                <p>Phosphorus and some trace minerals may be low in native pasture.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Far Away</h3>
-                                <p>Old, washed-out red soil.</p>
+                                <h3>Feedlot Rations</h3>
+                                <p>By-products often bring much phosphorus and little calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sweep,<br>Weigh, Feed</h2>
+      <h2>Calculate<br>Before You Feed</h2>
       <p>
-        Every morning.
+        The present ration comes first.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sweep</h3>
+        <h3>Step 1: Collect</h3>
         <p>
-          Clear up the ration first.
+          List forage, by-products, concentrate and existing minerals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Grams per head, not handfuls.
+          Compare supply with the needs of the animal group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Mixed in, for each animal.
+          Feed the required amount daily and review it with each new ration.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Rich Island, Poor Island</h2>
-                <p>One slope is young and generous, and the next island has been rained on for millions of years and has little left. A mineral mixture manufacturer in Jakarta's market mustn't lump them together. On volcanic soils grass may be quite good, on old red or peaty soils phosphorus in particular is often short. Where does the fodder come from? That's the first question, and the postcode of the office is no answer.</p>
-                <p>By-products confuse the account even further. Bran and palm kernel bring plenty of phosphorus and hardly any calcium, cassava brings next to nothing. Dairy concentrate from a mill often has minerals already.</p>
-                <p>Our mixture contains 25.5% calcium and 12.75% phosphorus, 9000 mg zinc per kilogram, with vitamins and lactobacillus. Generally 40 to 50 grams a day go to adult cattle, and 20 to 25 grams to calves, sheep and goats. Label and ration come first.</p>
-                <p>Count copper for sheep, particularly where palm kernel cake is fed. No new mineral before that.</p>
-                <p>After an eruption, wash the grass, give clean water, and keep animals away from thick ash. A mineral product is no treatment for it.</p>
-                <p>Spread some ash. Take cold wood ash, flour and ground coffee, and three plates with a green leaf on each. The first is the farm on the volcano, the second the one on the old red island, the third a feedlot that has never seen any grass. Each group gets a plate and must say what has rained down on it in recent years. The volcano people dust their leaf generously and look pleased. The red islanders hold up an empty plate, washed clean. In the feedlot they have to think: palm kernel, bran, cassava, the premix, and before long the plate is full, with one thing lying ten times on top of another, and calcium isn't among them. Now a dealer comes in, that's you, with a sack, and has exactly one minute for each plate. If you use the same speech three times, you're sent out. For the second plate your sack may be just right, forty to fifty grams, every day, and please show how much that is. For the first perhaps only for the cows giving a lot of milk. For the third you need the recipe before opening your mouth. Ask for it. Afterwards blow gently over all three plates. What flies away was handfuls. What stays put was weighed. Note this on the sack, together with the name of the island. And wipe the table, or you'll be drinking the ash in your coffee tomorrow. People at the foot of the mountain say it isn't too bad. You get used to it, and the rice is excellent.</p>
-                <p>For milk read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for the trough <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture has to match the plate. Where does your grass come from?</p>
+                <h2>Selling and Using Minerals Across Indonesia</h2>
+                <p>National sales teams like a simple message, but minerals depend on local feed. A mineral mixture manufacturer in Jakarta's market should help them to ask three questions: what do the animals eat, where was it grown and which minerals are already included. These answers separate a customer with a clear shortage from one who already uses a complete concentrate.</p>
+                <p>The standard product lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, along with vitamins and lactobacillus. General guidance is 40 to 50 grams per day for adult cattle and 20 to 25 grams for calves, goats and sheep. A nutritionist may change this after calculating the ration.</p>
+                <p>Feedlots should look closely at bran and palm kernel meal. Both can supply considerable phosphorus, while calcium may be too low. An unsuitable balance raises the risk of bladder stones in male animals. The mineral must therefore be chosen for the whole recipe, and limestone alone or another blend may sometimes be the better answer.</p>
+                <p>Sheep farms need a separate check. Copper from palm kernel cake builds up in the liver over time, and signs may appear suddenly. Do not add any mineral until the total has been calculated. Goats and cattle cope better with copper, although their full diet also needs balance.</p>
+                <p>Grazing cattle on outer islands may lose condition in the dry season mainly because grass lacks protein and energy. Minerals cannot supply either. Phosphorus can be valuable where a shortage has been shown, especially when growing pasture is available. Local livestock officers can help with samples and regional experience.</p>
+                <p>Farms near active volcanoes may have ash on grass after an eruption. Provide clean water, wash or replace contaminated forage and move animals if advised. A mineral supplement is no treatment for ash exposure. Dull, coughing or lame animals should be examined.</p>
+                <p>For other needs, compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk herds, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. Mineral mixture is for ruminants and should not be placed in poultry feed. Before calving, ask a vet whether a calcium-rich product is suitable for the cow.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to grass, straw and by-product rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Jakarta</h2>
-                <p>Origin of the fodder, by-products, concentrate label, species and pack size: with these a mineral mixture supplier in Jakarta can say something sensible.</p>
-                <p>Co-operatives with three-cow members should go for one-kilo packs. Mineral mixture from a large sack is hard as rock after the rainy season.</p>
-                <p>Give each member a scoop with a line on it.</p>
-                <p>On other slopes:</p>
+                <p>Regional branches can report forage, by-products, species and average herd size. A mineral mixture supplier in Jakarta can use these details to suggest a standard pack for one area and a different option for another.</p>
+                <p>Shops need a spoon or measure that matches the daily guide. Mineral mixture sold without a measure is easily fed in too small or too large amounts.</p>
+                <p>Keep the bag closed, since damp air can form lumps within days.</p>
+                <p>Other products for ruminant customers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own emblem</a>.</p>
+                <p>Distributors can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Jakarta</h2>
-                <p>Levels, culture, halal evidence, species and label are examined by the importer. If you need a mineral mixture exporter in Jakarta, tell us island, animal and pack.</p>
-                <p>The path down leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which plate is yours? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks mineral sources, heavy metal limits, label values and halal questions. If you need a mineral mixture exporter in Jakarta, ask for the specification and a recent batch analysis at the first stage.</p>
+                <p>Packing and transport are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare the formula with your ration, <a href="../contact-us.php" title="Contact Us">send your feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sometimes less, though high-yielding cows often still do. Let the ration decide.</p>
+                        <p>Sometimes less than elsewhere, but high-yielding cows may still need them. Let a ration calculation decide.</p>
                     </div>
                 </div>
 
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it varies and can burn. A mineral mixture supplier in Jakarta should advise a product with a stated analysis.</p>
+                        <p>No. Its contents vary and it can irritate the mouth. A mineral mixture supplier in Jakarta should recommend a product with a stated analysis.</p>
                     </div>
                 </div>
 
@@ -322,7 +322,7 @@
       "name": "Do animals on volcanic soil need minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sometimes less, though high-yielding cows often still do. Let the ration decide."
+        "text": "Sometimes less than elsewhere, but high-yielding cows may still need them. Let a ration calculation decide."
       }
     },
     {
@@ -330,7 +330,7 @@
       "name": "Is wood ash a mineral feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it varies and can burn. A mineral mixture supplier in Jakarta should advise a product with a stated analysis."
+        "text": "No. Its contents vary and it can irritate the mouth. A mineral mixture supplier in Jakarta should recommend a product with a stated analysis."
       }
     },
     {

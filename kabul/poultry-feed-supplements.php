@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Kabul | Varah";
-  $description = "Poultry feed supplements from India for Kabul feed makers, layer and broiler farms, vets, traders and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Kabul feed makers, broiler and layer farms, vets and traders. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Kabul,Poultry Feed Supplements supplier in Kabul,Poultry Feed Supplements exporter in Kabul,Third party manufacturing of poultry feed supplements in Kabul,Private label poultry feed supplements in Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">On Chicken Street They Sell Carpets, Rings and Not One Chicken</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Vitamin Support for Farms and Feed Makers</p>
 
                     <div class="vpro-product-features">
-                        <p>Visitors have been wondering about it for sixty years. Lapis, sheepskin coats, old samovars, but no hen far and wide. A name is not yet a promise, says the shopkeeper, and offers you a stool. For layer and broiler farms, feed makers, vets, traders and importers that need a poultry feed supplements manufacturer in Kabul, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Broiler and layer farms around Kabul supply the city with chicken and eggs under difficult conditions. Winters are long, fuel is costly and most maize and soya must be brought in. For feed makers, poultry farms, vets, traders and importers that need a poultry feed supplements manufacturer in Kabul, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For broilers, layers and yard hens</li>
                             <li><i class="fas fa-check"></i> For wheat, maize, bran, soya and local mixes</li>
                             <li><i class="fas fa-check"></i> For cold sheds, damp feed, dust and thin shells</li>
-                            <li><i class="fas fa-check"></i> Read the label, not the street sign</li>
+                            <li><i class="fas fa-check"></i> Composition and directions available for review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Shop Sign</h2>
-                    <p class="vpro-science-desc">Look inside too.</p>
+                    <h2 class="vpro-science-title">How to Judge a Product on the Shelf</h2>
+                    <p class="vpro-science-desc">A good label answers these points.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Name</h3>
-                                <p>Strong, super, extra. Says little.</p>
+                                <h3>Contents</h3>
+                                <p>Active ingredients with amounts, not only a long list of names.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Contents</h3>
-                                <p>Substances and amounts.</p>
+                                <h3>Use</h3>
+                                <p>Bird type, dose, number of days and any limits before slaughter or egg sale.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Purpose</h3>
-                                <p>For which bird, against what?</p>
+                                <h3>Traceability</h3>
+                                <p>Maker, batch number, production date and expiry date.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Read,<br>Ask, Compare</h2>
+      <h2>Winter Routine<br>for Poultry Houses</h2>
       <p>
-        Then tea.
+        Air, litter and water need daily work.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Read</h3>
+        <h3>Step 1: Open</h3>
         <p>
-          Contents, dose, date.
+          Keep a small outlet near the roof open for moist air.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Dry</h3>
         <p>
-          What will change, and when?
+          Remove wet litter around drinkers and add fresh material.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Compare</h3>
+        <h3>Step 3: Test</h3>
         <p>
-          Two pens, one difference.
+          Check feed for mould and compare water use with yesterday.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Name Is Not a Promise</h2>
-                <p>In every bazaar there are tins with a golden rooster and a name like a thunderclap. A poultry feed supplements manufacturer in Kabul's market ought to be judged by what comes after the name: contents with amounts, species, dose, days, batch, date. If a pack can't tell you that, leave it with the carpets.</p>
-                <p>In winter sheds are sealed with plastic, and it's warm, damp and stinging in there. Birds then cough and their eyes water. Open a slit at the top, change wet litter, and heat a little more instead of suffocating a lot.</p>
-                <p>Feed is often bought in small amounts and stored in the kitchen or in the yard. Mould comes with melting snow. A toxin binder can reduce certain risks, but it doesn't turn grey maize yellow again.</p>
-                <p>Anyone mixing their own ration needs a scale and a formula. Wheat and bran without protein give you feathers and few eggs.</p>
-                <p>For thin shells: age, light, crushed limestone. Antibiotics only through the vet, with the days before slaughter and egg sale. Newcastle disease is prevented by vaccination, and bird flu must be reported.</p>
-                <p>Walk down the street of names. Fetch every tin and packet that's in the poultry shed, and cover the names with strips of paper, so that only the back can be read. Now set them up along the wall like shops, and let everybody stroll by. They have to say of each what you can buy here. This one? Vitamins A, D3, E, so much per kilo, for layers, five days. Good, a proper shop, its owner's sitting in the door. The next? On the back it says for strength and success. Whose strength? Which success? No one's in. On the third the writing has rubbed off, the date's three years ago, that shop has been boarded up. On the fourth there's a picture of a hen, though in the small print it says for cattle. That's Chicken Street. Everybody laughs, and then not any more, when they realise that it was given to the hens last week. Sort them now: open, closed, wrong street. As a rule three or four remain. Only now do you take the strips off the front and see which names were hiding behind them. The one with the golden rooster's among the closed ones. It often is. For the open shops write a card, with the purpose, the pen it's for, and the first and the last day, and put it in the tin. Throw away the rest properly, not in the stream. On the real street, meanwhile, the shopkeeper has made tea. He's got a cousin who sells hens. In Carpet Lane.</p>
-                <p>The youngest live at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Turn poultry feed supplements round before you buy them. Is anyone in?</p>
+                <h2>Keeping Flocks Healthy Around the City</h2>
+                <p>Bright packs and strong promises are common in the poultry trade. A poultry feed supplements manufacturer in Kabul's market should be judged by facts printed behind the picture. Buyers need the amount of each nutrient, the dose, the species and a batch number. If these are missing, a low price is no advantage, because the seller cannot explain what the birds will receive.</p>
+                <p>Many houses are covered with plastic in winter to save fuel. Damp air and ammonia then build up, and birds cough even without an infection. Leave a protected opening high in the wall or roof so that moist air can leave. Repair leaking drinkers and remove wet patches every day. Heat is wasted when litter stays wet.</p>
+                <p>Feed often travels far and may be stored in several places before use. Smell each bag, look for lumps and measure moisture where possible. Keep sacks on wooden boards away from walls and melting snow. A toxin binder may reduce certain risks in slightly affected feed, but badly moulded grain has to be discarded.</p>
+                <p>Farmers who mix their own ration need a scale and a written formula. Wheat, maize and bran provide energy, while layers and broilers also need soya or another protein source, limestone, salt and a vitamin premix. An adviser should review the recipe before gut, liver or amino acid products are added.</p>
+                <p>Thin shells can have several causes. Hen age, short winter days, disease and lack of coarse calcium are the first ones to check. Lamps with a fixed timetable and limestone in the afternoon may help. A shell product is then used for a limited number of days, only if the label includes layers.</p>
+                <p>Vaccination against Newcastle disease and strict visitor control protect the farm better than a cupboard full of bottles. Sudden deaths or swollen heads need a veterinarian and a report to the authority. Antibiotics are medicines, so they require veterinary advice and a waiting period for eggs and meat.</p>
+                <p>Information on young birds is in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and calcium in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Good poultry feed supplements are easy to check, because contents, dose and duration are written plainly on the pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Kabul</h2>
-                <p>Let a poultry feed supplements supplier in Kabul know bird type, number, feed mix, heating and what is still open on your wall of tins.</p>
-                <p>Feed makers ask about dose per tonne and stability. Poultry feed supplements for small yards need a spoon and a drawing.</p>
-                <p>Add the importer and the result of the buyer's checks.</p>
-                <p>Open shops:</p>
+                <p>Tell us the number of farms you serve, their flock size and whether they buy complete feed or mix it. A poultry feed supplements supplier in Kabul can separate products for mills from those for the drinker.</p>
+                <p>Dealers often sell half a carton to one farm. Poultry feed supplements should therefore have complete information on each inner pack as well as on the outer box.</p>
+                <p>Write down which batch went to which farm.</p>
+                <p>Items for different poultry needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Feed makers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Feed makers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry products in their own bags</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Kabul</h2>
-                <p>The buyer's advisers check law, sanctions, bank and freight, and the importer checks additives, halal needs and claims. If you need a poultry feed supplements exporter in Kabul, bring both.</p>
-                <p>Two doors along is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which shops were boarded up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Importers may need a separate review for binders, enzymes and herbal ingredients. A poultry feed supplements exporter in Kabul can supply composition and batch data for that work, provided the buyer's legal position has been cleared.</p>
+                <p>Read <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for the order of documents.</p>
+                <p>Do you supply mills or farms? <a href="../contact-us.php" title="Contact Us">Tell us more</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can hens have a cattle product?</span>
+                        <span>Can hens receive a cattle product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Contents and doses do not suit them. Use only what names poultry.</p>
+                        <p>No. The contents and doses are not suitable for birds. Use only products that name poultry on the label.</p>
                     </div>
                 </div>
 
@@ -329,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can hens have a cattle product?",
+      "name": "Can hens receive a cattle product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Contents and doses do not suit them. Use only what names poultry."
+        "text": "No. The contents and doses are not suitable for birds. Use only products that name poultry on the label."
       }
     },
     {

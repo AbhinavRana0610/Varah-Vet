@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Jakarta | Varah Healthcare";
-  $description = "Calcium liquid from India for Jakarta milk co-ops, vets, layer farms, distributors and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid for Jakarta clinics, dairy cooperatives and layer farms from Varah Healthcare, India: Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Jakarta,Calcium Liquid supplier in Jakarta,Calcium Liquid exporter in Jakarta,Third party manufacturing of calcium liquid in Jakarta,Private label calcium liquid in Jakarta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Jakarta</h1>
-                    <p class="vpro-product-subtitle">The Flood Gauge at the Sluice Has Four Colours, and People Know Them</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Dairy Cows at Risk and for Layers Where the Label Allows</p>
 
                     <div class="vpro-product-features">
-                        <p>When it pours up in the hills, the number at the sluice is passed on by radio, by phone, by shouting. Green, yellow, orange, red. Hours later the water reaches the city, and those who have listened have already carried the mattress upstairs. For milk co-operatives, vets, layer farms, distributors and importers that need a calcium liquid manufacturer in Jakarta, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever often appears within a day or two of calving, and farms far from a clinic need a plan before it happens. Egg producers face a different calcium question when shells become thin in hot weather. For cooperatives, clinics, layer farms and importers that need a calcium liquid manufacturer in Jakarta, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Listen upstream, then act</li>
+                            <li><i class="fas fa-check"></i> For at-risk dairy cows and labelled layer use</li>
+                            <li><i class="fas fa-check"></i> Calcium Gold with 6000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Calcium Xtrapower with 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> From 500 ml bottles to 20 litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Gauge</h2>
-                    <p class="vpro-science-desc">Read it aloud.</p>
+                    <h2 class="vpro-science-title">Checks Before the Bottle Is Opened</h2>
+                    <p class="vpro-science-desc">Confirm three points for every cow.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Green</h3>
-                                <p>Young cow, no history.</p>
+                                <h3>Standing</h3>
+                                <p>A cow that is down needs a vet and must not be drenched.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Orange</h3>
-                                <p>Older, milky, had it before.</p>
+                                <h3>Swallowing</h3>
+                                <p>Coughing, drooling or a hanging head means nothing by mouth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Red</h3>
-                                <p>Down. Vet, now.</p>
+                                <h3>Risk List</h3>
+                                <p>The vet decides which cows should receive support.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Read,<br>Warn, Carry</h2>
+      <h2>Prepare Before<br>the Calving Date</h2>
       <p>
-        Mattress first.
+        Planning starts at drying off.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Read</h3>
+        <h3>Step 1: Mark</h3>
         <p>
-          Judge each cow before calving.
+          Write age, earlier milk fever and body condition on the cow card.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Warn</h3>
+        <h3>Step 2: Arrange</h3>
         <p>
-          Tell the family and the vet.
+          Keep the chosen liquid, dosing bottle and vet number together.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Carry</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Give by label if on orange.
+          Observe the cow closely for 48 hours after the birth.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Water Comes From Upstream</h2>
-                <p>Milk fever looks sudden, but like a flood it has been on its way for a while. It begins with age, a high yield, condition and the feed of the last weeks. A calcium liquid manufacturer in Jakarta's market is of most use to people who read the gauge early and have the bottle at home before it's needed, since the shop is an hour's drive away and calvings prefer the night.</p>
-                <p>For smallholders with three cows one risk cow a year is a normal figure. Many need none. The co-operative's vet or inseminator can write it on the cow card at drying off.</p>
-                <p>Give it only to a cow who's on her feet and swallows, slowly, a little at a time, with her head level, in the amount on the label. If she lies there with a kinked neck and cold ears, it's red: ring the vet, turn her on to her breastbone, keep the rain off, nothing by mouth.</p>
-                <p>In the dry period she needs grass, some concentrate, minerals to suit the period and exercise if possible. Straw alone for two months is a dam that breaks.</p>
-                <p>In layer farms, look at heat, hen age, disease and coarse lime first when shells are soft. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Paint a flood gauge. Nail a board beside the milking place, as tall as a child, and paint it in four strips, green at the bottom, then yellow, orange and red. Every cow gets a clothes peg with her name on it. Three weeks before calving the family gathers and moves the peg up, question by question. More than three calves? One strip up. A lot of milk last time? Another. Lay down after calving two years ago? Up again. Round as a barrel? The same. Where does she stand now? With most it's green or yellow, and the board has done its duty, you can go and have dinner. With one it's orange. So this evening somebody rings the vet, asks for advice, gets the bottle, reads the label out loud, and hangs a lamp on the hook. No one's in a panic, as the water's still in the hills. When the night comes, they all know what to do, and she's standing there with her calf, licking it, and gets her portion in peace. The next morning the peg moves down a strip, and after two days down to green. And red? At red there's no instruction on the board except for a telephone number, in large figures. It should be painted there before anyone needs it, and not looked for in the drawer with the batteries.</p>
-                <p>Behind the dyke <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> do their work, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Is the calcium liquid at home? What colour is she?</p>
+                <h2>Calcium Planning for Dairy and Layer Customers</h2>
+                <p>Demand for calcium often rises when a farmer already has a cow on the ground, which is too late for a drink. A calcium liquid manufacturer in Jakarta's market should help distributors to explain this. The product is meant for selected cows that stand and swallow normally. Emergency cases need a vet, who may give calcium into the vein under control.</p>
+                <p>Risk can be judged weeks ahead. Third-calf cows and older, animals that give much milk, very fat cows and those with earlier trouble deserve attention. Mark them when they are dried off. The cooperative can then make sure that its vet, inseminator or trained member knows which households expect a calving.</p>
+                <p>Feeding in the last three weeks is the main preventive step. High potassium grass and calcium-rich minerals may reduce the cow's ability to release calcium from her bones. A nutritionist can suggest suitable forage, magnesium and a dry cow mineral. Plain straw alone does not meet her needs either.</p>
+                <p>Correct technique protects the lungs. Keep the head level, place the bottle neck at the side of the mouth and let the cow swallow small amounts. Stop if she coughs or struggles. Never use a hose without training. The labelled amount should not be increased because the cow looks weak.</p>
+                <p>Two strengths are available. Calcium Gold supplies 6000 mg of calcium per 100 ml, whereas Calcium Xtrapower supplies 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are listed in both. Shops should display them separately, because the bottles may be used by people who cannot compare milligrams quickly.</p>
+                <p>Thin eggshells have several possible causes. Heat, hen age, disease, poor limestone, low feed intake and wrong lighting should be checked before a liquid is added. If the chosen product names layers on its label, use the stated amount for a limited time. Record cracked eggs before and after the course.</p>
+                <p>The daily base remains feed, water and suitable minerals. See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, for egg farms, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has its place as a planned aid in a short period of high demand.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Jakarta</h2>
-                <p>A co-operative can tell a calcium liquid supplier in Jakarta how many pegs are on orange per month, and that is the order.</p>
-                <p>Collection points could keep a few bottles for emergencies. Calcium liquid needs to be closer than the nearest town.</p>
-                <p>Protect it from sun on the motorbike as well.</p>
-                <p>On dry ground:</p>
+                <p>Say whether your customers are dairy cooperatives, clinics or layer farms. A calcium liquid supplier in Jakarta can then suggest which strength and container size are practical for them.</p>
+                <p>Clinics often prefer bottles for one animal, while farms with several calvings may use larger packs. Calcium liquid should always be sold with a measuring device and Indonesian directions.</p>
+                <p>Shake as directed, close the cap well and keep containers away from sunlight.</p>
+                <p>Useful with a calcium programme:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Co-operatives may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small bottles under their own label</a>.</p>
+                <p>Distributors may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Jakarta</h2>
-                <p>Herbs, vitamins, halal evidence, species and label are checked by the importer. If you need a calcium liquid exporter in Jakarta, give strength, size and number of bottles.</p>
-                <p>Upstairs you will find <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which colour is most common? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy and sensitive to rough handling, so caps, inner seals and cartons should be approved with the sample. If you need a calcium liquid exporter in Jakarta, state the final province and the customer type.</p>
+                <p>See how liquids are prepared for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare both strengths, <a href="../contact-us.php" title="Contact Us">request the data sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise the red stage?</span>
+                        <span>How do I recognise an emergency?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>She cannot get up, her ears are cold, her neck is bent and she is drowsy. Call the vet and give nothing by mouth.</p>
+                        <p>The cow cannot rise, her ears are cold, her neck is bent or she is drowsy. Call the vet and give nothing by mouth.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Follow the label. A calcium liquid supplier in Jakarta should explain the way it is given for cows and for hens.</p>
+                        <p>Follow the label. A calcium liquid supplier in Jakarta should explain the correct method for cows and for hens.</p>
                     </div>
                 </div>
 
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "How do I recognise the red stage?",
+      "name": "How do I recognise an emergency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "She cannot get up, her ears are cold, her neck is bent and she is drowsy. Call the vet and give nothing by mouth."
+        "text": "The cow cannot rise, her ears are cold, her neck is bent or she is drowsy. Call the vet and give nothing by mouth."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "Can a calcium liquid be mixed into feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the label. A calcium liquid supplier in Jakarta should explain the way it is given for cows and for hens."
+        "text": "Follow the label. A calcium liquid supplier in Jakarta should explain the correct method for cows and for hens."
       }
     },
     {

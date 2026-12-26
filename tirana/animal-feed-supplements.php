@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Tirana | Varah";
-  $description = "Animal feed supplements from India for Tirana importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Tirana importers, shops, mills and farms. Varah Healthcare offers cattle, sheep, goat and poultry lines.";
   $keyword = "Animal feed supplements manufacturer in Tirana,Animal feed supplements supplier in Tirana,Animal feed supplements exporter in Tirana,Third party manufacturing of animal feed supplements in Tirana,Private label animal feed supplements in Tirana,Veterinary feed supplements Tirana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Tirana</h1>
-                    <p class="vpro-product-subtitle">The Big Square's Paved With Stones From Every Corner of the Country, and You Only See That They're All Different Colours When It's Wet</p>
+                    <p class="vpro-product-subtitle">A Practical Supplement Range for Traders, Shops and Lowland Farms Around Tirana</p>
 
                     <div class="vpro-product-features">
-                        <p>In dry weather it's grey. Then somebody turns on a tap hidden among the slabs, water trickles over them, and suddenly there's pink, green, honey, blood red. Every quarry sent a piece. A man from the north is kneeling down, he's looking for his. There, by the lamp post, that's from our mountain! He strokes it like a horse. For importers, feed mills and farms that need an animal feed supplements manufacturer in Tirana, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Tirana is Albania's largest market, and many importers and agricultural traders are based in or near the capital. Dairy cows, poultry, sheep and goats are kept on the surrounding lowland and hills, often on small plots. For traders, veterinary pharmacies, feed mills and farms that need an animal feed supplements manufacturer in Tirana, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For small dairies, mountain flocks, goats, beef and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Make it wet, then look</li>
+                            <li><i class="fas fa-check"></i> For importers, agricultural shops and feed mills</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Compositions and samples for the importer</li>
+                            <li><i class="fas fa-check"></i> Pack sizes discussed before production</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Knees in the Big Square</h2>
-                    <p class="vpro-science-desc">That one's ours!</p>
+                    <h2 class="vpro-science-title">Questions for the Shop Counter</h2>
+                    <p class="vpro-science-desc">Short answers are enough to avoid a wrong sale.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Grey</h3>
-                                <p>From above every farm looks the same.</p>
+                                <h3>The Animal</h3>
+                                <p>Species, age and number come before the name of any product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>A test. Now the colours come out.</p>
+                                <h3>The Present Feed</h3>
+                                <p>Hay, silage, grazing and purchased feed show where a gap may lie.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stone From Home</h3>
-                                <p>The one thing that's lacking right there.</p>
+                                <h3>Signs of Illness</h3>
+                                <p>Fever, sudden weakness or refusal to eat belongs with a veterinarian.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wet,<br>Look, Lay</h2>
+      <h2>Choosing the<br>First Products</h2>
       <p>
-        By the lamp post.
+        Start with everyday needs.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wet</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Test fodder, dung and blood on your farm.
+          Note which feeding questions customers ask during one month.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Find the gap that belongs to your ground.
+          Pick three to five items that answer them without overlap.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lay</h3>
+        <h3>Step 3: Train</h3>
         <p>
-          Fill it with one stone that fits.
+          Teach staff the species, dose and warnings for each item.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Colour's Your Stone?</h2>
-                <p>If the answer's the same for everybody nobody's turned the tap on. An animal feed supplements manufacturer in Tirana's market would first want to know where you are. On the coast there's lucerne, maize, mosquitoes, heat. In the hills three cows, a donkey, hay from a steep meadow. High up in the north and south there are ewes that walk for days. Three farms, three stones.</p>
-                <p>So water over it: a fodder sample, a dung sample, a look in the trough. What comes out isn't always a colour that we sell. Often it's hay that was cut too late, or liver fluke by the stream. We'll say so.</p>
-                <p>If there's phosphorus missing, or something for hens after damp maize, or for ewes ahead of lambing, then we've got one stone for that.</p>
-                <p>The importer clarifies with the food authority and the ministry what has to be registered, which additives are permitted and what the Albanian label has to say. As the rules are moving closer to those of the EU, ask for the state of things today.</p>
-                <p>Blisters, lumps in the skin, many dead at once: report it.</p>
-                <p>Horses, donkeys, pigs, bees: nothing on our labels.</p>
-                <p>Tap on! In the yard the uncle's laid a square, eleven stones, he's painted them all grey, it looks tidier. Which one's for the ewe? asks the grandmother. All of them! She takes the garden hose. The paint's running off, his trousers have gone grey, and there: a red one, a green one, one with spots. The ewe, that's the nephew in a woolly hat, is walking about on them barefoot. He stops on the spotted one. Here, he says, this one's cold. The vet's kneeling down. She's got a bit of paper from the laboratory, that one's not been laid properly, it's wobbling, there's something missing underneath. A handful, there, not more. The girl presses it down with her heel. Now it's firm. And the other ten? They stay as they are, they were all right. The uncle's a bit disappointed, he'd had a whole barrow full. A woman had come back after twenty-six years in another country. She was standing in the square, it was August, dust, everything grey. She'd forgotten which village the stone had come from, she'd forgotten the word for lamp post. A small boy squirted his water pistol, right in front of her feet. Oh, she said. She had to sit down. The boy asked if he should do another one.</p>
-                <p>The usual stones: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements show their colour when it's wet. Which one's wobbling?</p>
+                <h2>Building a Useful Feed Supplement Range in Tirana</h2>
+                <p>Shelf space in a city shop is limited and expensive. A trader who contacts an animal feed supplements manufacturer in Tirana's market does not need every product in the catalogue. A mineral for ruminants, a rumen product, a vitamin item and one or two poultry products cover many ordinary questions. Each should have its own purpose, so that two bottles never compete for the same customer.</p>
+                <p>Farms on the edge of the city work with little land. They cut lucerne or maize where they can, collect grass, buy hay and use purchased concentrate. The ration may change several times in one season. Supplements are most helpful here when the basic feed has been checked first and when the label explains how the amount changes with body weight.</p>
+                <p>Winters on the lowland are mild and wet, while summers are hot and dry. Pasture grows well in spring and again after the autumn rain, but August offers little green feed. Dealers can use this calendar. Mineral and rumen products are discussed before turnout, vitamins towards the end of the dry season and heat support before July.</p>
+                <p>Testing gives better answers than habit. A hay or silage analysis shows energy, protein and minerals. A dung test shows whether worms or fluke are present. Both cost little compared with several months of an unsuitable product. A shop that works with a laboratory and a veterinarian can guide its customers more responsibly.</p>
+                <p>The Albanian importer checks product category, ingredients, registration and label with the competent authority. National rules are being brought closer to those of the European Union, so an older answer may no longer be valid. Varah does not claim approval in Albania, and we ask for written requirements before production.</p>
+                <p>Vehicles and storerooms become very hot in summer. Vitamins, live yeast and liquids suffer when they stand near a window or remain in a parked van. Use a shaded, ventilated room, keep cartons off the floor and check expiry dates every month.</p>
+                <p>For daily ruminant care, start at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Mixed herds can continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flock owners with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are easier to recommend when the shop can say in one sentence what each product is for.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Tirana</h2>
-                <p>Coast, hills or high pasture? An animal feed supplements supplier in Tirana starts at that. Species, head, test, importer.</p>
-                <p>Farm shops in the villages know their ground better than we do. Animal feed supplements should be chosen along with them, not sent to them.</p>
-                <p>Dry, shaded, dated.</p>
-                <p>In the same square:</p>
+                <p>Please tell us whether you import, distribute, mill feed or run a shop, and which animals your customers keep. An animal feed supplements supplier in Tirana can then propose a short range with suitable packs.</p>
+                <p>Smallholders often buy for only three or four animals. Animal feed supplements in modest packs help them finish the product while it is fresh.</p>
+                <p>A clear shelf order by species also reduces mistakes.</p>
+                <p>Groups to consider for your shelves:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a stone of your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Established shops may look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Tirana</h2>
-                <p>It's all produced at one place in India and tested by batch. If you need an animal feed supplements exporter in Tirana, have the importer check class, additives and port rules first.</p>
-                <p>Across the square: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Wet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods come from our production units in India. A registered importer in Albania brings them in and answers for their sale. If you need an animal feed supplements exporter in Tirana, begin with a list of three products and their expected yearly quantity.</p>
+                <p>The path from enquiry to dispatch is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare products for your customers, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there a factory in Albania?</span>
+                        <span>Does Varah have a factory in Albania?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India. An authorised Albanian company has to import them.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I test first?</span>
+                        <span>What should a farm test first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay or silage, dung for worms and fluke, and look at body condition.</p>
+                        <p>Hay or silage for nutrients and dung for parasites. Body condition should be checked at the same time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have one product for everything?</span>
+                        <span>Is there one product for every problem?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal feed supplements supplier in Tirana should look for the one gap on your farm.</p>
+                        <p>No. An animal feed supplements supplier in Tirana should find out which nutrient or stage of life needs support.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quotation?</span>
+                        <span>What is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tirana with those.</p>
+                        <p>Species, product, pack size, yearly volume and importer. Contact us as an animal feed supplements exporter in Tirana with these details.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there a factory in Albania?",
+      "name": "Does Varah have a factory in Albania?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India. An authorised Albanian company has to import them."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I test first?",
+      "name": "What should a farm test first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay or silage, dung for worms and fluke, and look at body condition."
+        "text": "Hay or silage for nutrients and dung for parasites. Body condition should be checked at the same time."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have one product for everything?",
+      "name": "Is there one product for every problem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal feed supplements supplier in Tirana should look for the one gap on your farm."
+        "text": "No. An animal feed supplements supplier in Tirana should find out which nutrient or stage of life needs support."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quotation?",
+      "name": "What is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tirana with those."
+        "text": "Species, product, pack size, yearly volume and importer. Contact us as an animal feed supplements exporter in Tirana with these details."
       }
     }
   ]

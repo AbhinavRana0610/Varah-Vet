@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tegucigalpa | Varah";
-  $description = "Calcium liquid from India for Tegucigalpa dairies, egg farms, vets, shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Tegucigalpa dairies, egg farms, vets, shops and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Tegucigalpa,Calcium Liquid supplier in Tegucigalpa,Calcium Liquid exporter in Tegucigalpa,Third party manufacturing of calcium liquid in Tegucigalpa,Private label calcium liquid in Tegucigalpa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tegucigalpa</h1>
-                    <p class="vpro-product-subtitle">In the South There's a Bridge That Survived the Great Hurricane Without a Scratch, Only the River Had Moved, and Then It Was Standing Next to It</p>
+                    <p class="vpro-product-subtitle">Selected Use of Calcium Gold and Calcium Xtrapower for Cows and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Steel, concrete, brand new, engineers from far away. The storm came and stayed for four days. Afterwards the roads at both ends had gone, and the water had dug itself another bed, two hundred metres on. There it stood, in a field, faultless, over nothing. The best bridge in the world's no use if the river's somewhere else. For dairies, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Tegucigalpa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A cow that cannot stand does not always have milk fever. Injury, tick disease, hunger and rabies are also possible in Honduras, so calcium should follow a careful assessment. For dairies, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Tegucigalpa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> First find out where the river is</li>
+                            <li><i class="fas fa-check"></i> For selected animals after a proper check</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bridge in the Field</h2>
-                    <p class="vpro-science-desc">Where's the water?</p>
+                    <h2 class="vpro-science-title">Clues From the Cow's History</h2>
+                    <p class="vpro-science-desc">The calving date is especially important.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bridge</h3>
-                                <p>The bottle. Strong, well made, tested.</p>
+                                <h3>Calved Recently</h3>
+                                <p>An older, productive cow with cold ears may have low blood calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The River</h3>
-                                <p>The trouble. It isn't always calcium.</p>
+                                <h3>Calved Months Ago</h3>
+                                <p>Look first for injury, hunger, infection or parasites.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Road</h3>
-                                <p>The day and the dose. They lead across.</p>
+                                <h3>Drooling or Odd Behaviour</h3>
+                                <p>Treat rabies as a possibility and keep away from the mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Find,<br>Measure, Cross</h2>
+      <h2>Questions Before<br>Giving a Dose</h2>
       <p>
-        Two hundred metres on.
+        Any doubtful answer needs a veterinarian.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Find</h3>
+        <h3>Step 1: Standing</h3>
         <p>
-          Make sure what's really wrong with her.
+          Is she on her feet and steady enough to remain there?
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Swallowing</h3>
         <p>
-          Breed, age, yield, days since calving.
+          Does she drink, chew and swallow normally?
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cross</h3>
+        <h3>Step 3: Selected</h3>
         <p>
-          Give it only there, by the label.
+          Has a vet placed her on the calcium risk list?
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is the River Still Under It?</h2>
-                <p>A cow's lying down, so calcium, says the neighbour. A calcium liquid manufacturer in Tegucigalpa's market asks when she calved. Yesterday, sixth calf, twenty litres, cold ears? Then the river may be there, and as she's lying down it's a matter for a vet and a vein. Four months ago? Then it's flowing somewhere else: ticks, hunger, a broken leg, phosphorus, rabies. A bottle's standing in a field then.</p>
-                <p>In dual-purpose herds with six litres milk fever's rare. It's more common on the few farms with pure breeds. There a vet makes a list before the calving season. Those on it, standing and swallowing by themselves, get a dose when they've calved, and a second one according to the label.</p>
-                <p>The road there's built three weeks before: no milkers' minerals, no legumes by the armful, shade, a bit of concentrate, not fat.</p>
-                <p>With hens the river's often the grit, the heat, old age, or feed that's been lying about. If it's days of forty degrees the liquid can help for the time on the label, if hens are named.</p>
-                <p>Calcium Gold's got 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. The importer gets the plants cleared for registration.</p>
-                <p>Over there! The uncle's built a bridge, out of the ironing board and four books, for the hen's sake, so she doesn't get her feet wet. Splendid. He's put up a railing. The hen's standing next to it in a puddle. Over you go! he says. The puddle's here, not there. It moved last night, says the girl, the gutter's come down. Now what? The vet's kneeling down, with her finger in it: that's hardly calcium at all, that's just thirst and an old bag of feed. That one over there, though, by the plum tree, who's been standing in the damp since this morning with a calf beside her, number six, cold ears, it's under her. Pick it up! The uncle at one end, the nephew at the other. Set it down. Straight. Once across today, once tomorrow, it's on the railing. She's walking over it, clack, clack. And after that? Then we put the ironing board away, says the grandmother, I need it. They did join up the road with the old bridge later on, with a long embankment. At the opening an old farmer was the first one over, with two cows. A journalist asked him if he'd been missing it. No, he said. He turned round once in the middle and looked down. But I'm glad for the bridge.</p>
-                <p>The road: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for one spot on two days. When did she calve?</p>
+                <h2>Using Calcium Where It Can Help</h2>
+                <p>Milk fever is mainly linked with high milk demand around calving, age and the ration before birth. A calcium liquid manufacturer in Tegucigalpa's market should ask about yield, age, calving date and ration. A dual-purpose cow with a modest yield has a lower risk. A specialised Holstein or Jersey in her fourth lactation deserves closer attention during the first two days.</p>
+                <p>The weeks before calving provide the best chance to lower the risk. Avoid a high-calcium mineral or a large amount of legumes unless a nutritionist recommends them. Keep cows in moderate condition and provide shade, sufficient magnesium and suitable roughage. A change made after the cow has collapsed comes too late to prevent that case.</p>
+                <p>A veterinarian may approve oral calcium for a standing cow at risk. Read the label, measure the dose and let her swallow slowly. Record the time and look again later for appetite, dung and ear temperature. Do not mix the liquid with other remedies in one bottle, since this can change both dose and palatability.</p>
+                <p>If a cow is down, keep her on her breastbone and call for help. A veterinarian may give calcium into a vein, treat another illness or examine her for a fracture. Never lift her with ropes in a way that causes injury. Food, liquid and medicine must stay out of her mouth until swallowing is safe.</p>
+                <p>Thin shells need their own investigation. The feed may contain too little coarse limestone, or it may have lost vitamins in a hot store. Bird age, heat and viral disease also affect the shell. Correct the main ration first. Liquid calcium may support laying hens for a short time if the species and dose appear on the label.</p>
+                <p>Calcium Gold provides 6000 mg calcium per 100 ml. Calcium Xtrapower provides 3000 mg per 100 ml. Phosphorus, vitamin D3, B12 and the herbs Shatavari and Jivanti complete both formulas. Containers range from 500 ml to 20 litres. Choose the strength with professional advice and make sure that staff do not exchange the directions.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the weeks around calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for general daily feeding and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell problems. Calcium liquid is a targeted product, and a correct decision is worth more than a larger dose.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tegucigalpa</h2>
-                <p>When did she calve, how many litres, is she standing? A calcium liquid supplier in Tegucigalpa looks for the river with those three. For hens grit and house temperature.</p>
-                <p>Shops sell it to anyone whose cow's lying down. Calcium liquid would do better with a question on the shelf: calved yesterday?</p>
-                <p>In the shade, tightly shut.</p>
-                <p>On the same road:</p>
+                <p>Provide breed, lactation number, litres and past cases of milk fever. A calcium liquid supplier in Tegucigalpa can discuss quantity after the veterinarian has named the cows at risk.</p>
+                <p>Shops can place a short warning beside calcium liquid: standing and swallowing cows only. The same card should carry the telephone number of a local veterinarian.</p>
+                <p>Egg farms should send feed analysis, grit size and flock age with their enquiry.</p>
+                <p>Pages for calving, milk and eggs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops might build <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dairy groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tegucigalpa</h2>
-                <p>Liquids are heavy and the road from the port climbs. Get a price delivered to your door, not to the quay. If you need a calcium liquid exporter in Tegucigalpa, share the container with dry goods.</p>
-                <p>Across: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where's the river? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks the plants, vitamins, animal species and claims for each strength. When you need a calcium liquid exporter in Tegucigalpa, state the yearly litres, preferred container and route, since liquids require careful packing for mountain roads.</p>
+                <p>Loading and documents are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Ask for composition and container choices. <a href="../contact-us.php" title="Contact Us">Contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My cow's been down for a day, she calved in June. Is it calcium?</span>
+                        <span>Is a cow down months after calving short of calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Unlikely. Ring a vet, there are many other causes, some of them dangerous for you too.</p>
+                        <p>Milk fever is unlikely at that stage. Call a veterinarian, because injury, infection, parasites and other causes must be checked.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do dual-purpose cows get milk fever?</span>
+                        <span>Do dual-purpose cows often get milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely, with little milk. Grass, minerals and shade are enough.</p>
+                        <p>It is less common with low or moderate milk yield. Older and higher-producing cows need more attention.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When does it help hens?</span>
+                        <span>When can liquid calcium help hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For days of great heat or stress, by the label. A calcium liquid supplier in Tegucigalpa should ask about grit first.</p>
+                        <p>For a short period of need, if hens are on the label. A calcium liquid supplier in Tegucigalpa should ask about limestone and feed first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strengths are there?</span>
+                        <span>Which strengths are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>6000 and 3000 mg per 100 ml. Contact us as a calcium liquid exporter in Tegucigalpa.</p>
+                        <p>The two products contain 6000 mg and 3000 mg calcium per 100 ml. Contact us as a calcium liquid exporter in Tegucigalpa for data on both.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My cow's been down for a day, she calved in June. Is it calcium?",
+      "name": "Is a cow down months after calving short of calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Unlikely. Ring a vet, there are many other causes, some of them dangerous for you too."
+        "text": "Milk fever is unlikely at that stage. Call a veterinarian, because injury, infection, parasites and other causes must be checked."
       }
     },
     {
       "@type": "Question",
-      "name": "Do dual-purpose cows get milk fever?",
+      "name": "Do dual-purpose cows often get milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely, with little milk. Grass, minerals and shade are enough."
+        "text": "It is less common with low or moderate milk yield. Older and higher-producing cows need more attention."
       }
     },
     {
       "@type": "Question",
-      "name": "When does it help hens?",
+      "name": "When can liquid calcium help hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For days of great heat or stress, by the label. A calcium liquid supplier in Tegucigalpa should ask about grit first."
+        "text": "For a short period of need, if hens are on the label. A calcium liquid supplier in Tegucigalpa should ask about limestone and feed first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strengths are there?",
+      "name": "Which strengths are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "6000 and 3000 mg per 100 ml. Contact us as a calcium liquid exporter in Tegucigalpa."
+        "text": "The two products contain 6000 mg and 3000 mg calcium per 100 ml. Contact us as a calcium liquid exporter in Tegucigalpa for data on both."
       }
     }
   ]

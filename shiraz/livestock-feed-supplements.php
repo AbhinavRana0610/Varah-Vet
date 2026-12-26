@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Shiraz | Varah";
-  $description = "Livestock feed supplement range from India for Shiraz sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Shiraz sheep, goat and beef farms. Varah Healthcare offers rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Shiraz,Livestock Feed Supplements supplier in Shiraz,Livestock Feed Supplements exporter in Shiraz,Third party manufacturing of livestock feed supplements in Shiraz,Private label livestock feed supplements in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">They Shared Out the Water With a Little Copper Bowl That Had a Hole in It, It Floated in a Big One, Filled Up, Sank, and That Was Your Turn</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Zagros Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>In a hut by the channel sat the keeper of the water, day and night. The little bowl goes under: glug. He puts a pebble down. Fourteen pebbles and your sluice is shut, and your neighbour's opened. No one ever argued with him, since he had no opinion, only pebbles. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Shiraz, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Many flocks in Fars move between warm winter areas and cooler summer pasture, some on foot and others by truck. Feed, water and temperature may change within a single day. For sheep, goat and beef farms, cooperatives, vets and importers that need a livestock feed supplement manufacturer in Shiraz, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For nomad and village flocks, goats, fatteners, calves and dairies</li>
-                            <li><i class="fas fa-check"></i> For range, stubble, straw, barley, lucerne and by-products</li>
-                            <li><i class="fas fa-check"></i> For spring grass, the move, fattening and weaning</li>
-                            <li><i class="fas fa-check"></i> Glug. One pebble</li>
+                            <li><i class="fas fa-check"></i> For migrating flocks and settled farms</li>
+                            <li><i class="fas fa-check"></i> For goats on browse and sheep on stubble</li>
+                            <li><i class="fas fa-check"></i> For travel, turnout, weaning and fattening</li>
+                            <li><i class="fas fa-check"></i> Products that are easy to carry and measure</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Hut of the Water Keeper</h2>
-                    <p class="vpro-science-desc">Don't doze off.</p>
+                    <h2 class="vpro-science-title">Decisions Before a Seasonal Move</h2>
+                    <p class="vpro-science-desc">Prepare the weakest animals first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Little Bowl</h3>
-                                <p>A measured step. Always the same size.</p>
+                                <h3>Fitness</h3>
+                                <p>Lame, sick or near-lambing animals travel separately or stay behind.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pebble</h3>
-                                <p>Your tally. How many days, how much.</p>
+                                <h3>Water Points</h3>
+                                <p>Know where the flock can drink safely on each day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sluice</h3>
-                                <p>The gut. Open it slowly, or it floods.</p>
+                                <h3>Arrival Feed</h3>
+                                <p>Have hay or straw ready before animals enter fresh pasture.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Float,<br>Sink, Count</h2>
+      <h2>During the Move<br>and After Arrival</h2>
       <p>
-        Glug.
+        Keep the feed simple for several days.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Float</h3>
+        <h3>Step 1: On the Way</h3>
         <p>
-          Weigh the first small share.
+          Avoid new feeds, overcrowding and travel in midday heat.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sink</h3>
+        <h3>Step 2: On Arrival</h3>
         <p>
-          Let it be eaten, look at the dung.
+          Offer water, shade and dry roughage before grazing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Count</h3>
+        <h3>Step 3: First Two Weeks</h3>
         <p>
-          Put down a pebble, then go up a step.
+          Lengthen grazing gradually and look for bloat or loose dung.
         </p>
       </div>
     </div>
@@ -198,15 +198,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Pebbles Are Lying There?</h2>
-                <p>In spring a sluice is opened up in the mountains, and it's all green at once. A livestock feed supplement manufacturer in Shiraz's market thinks of the ewes who were eating straw yesterday. Clostridia, bloat, watery dung. A vaccine a month before, straw in the morning, short hours at first.</p>
-                <p>Barley's the second flood. Fattening lambs get a hundred grams on the first day, and another fifty every third day, always with straw, for three weeks. Whoever tips out half a kilo has them lying there in the evening. Keep the sacks shut away: more sheep die of a door that's been left open than of wolves.</p>
-                <p>By-products like tomato pulp, date stones, sugar-beet pulp, pistachio hulls: little, tested, not mouldy. Pistachio hulls easily carry toxins.</p>
-                <p>On the move: water every day if you can, lame ones on the lorry, nothing new to eat on that day.</p>
-                <p>While the pebbles are being laid yeast, enzymes or herbs may help, by the label. For mild bloat 100 ml, on advice. Gasping: vet at once.</p>
-                <p>Bladder stones with rams on barley: calcium, salt, water. Sheep: copper. Camels, donkeys: no.</p>
-                <p>Share it out. In the washtub floats a yoghurt pot with a hole in it, beside it sits the uncle with a bag of pebbles, he's the keeper. The nephew's the lamb, he's standing by the barley. Glug. One pebble, one handful. Glug. Two. It's warm. The uncle's chin sinks. Rrrr. The pot's been lying on the bottom for an hour, and the nephew's got his head in the sack. When they pull him out he's as round as a ball and he's looking inwards. That's the open door, says the vet, she's got her work cut out. The next day two of them are sitting there. The girl's got a knitting needle, she's the mate. Chin, poke. Glug, a pebble, a handful, not a grain over, on that some straw. Glug. From the third pebble till the twelfth the grandmother sprinkles something on it, for his stomach, out of a little tin, then it's shut. At twenty-one the uncle looks at the lamb: firm at the back, shiny at the front. Among the old channels there's one village where they've kept the bowl, though they've had meters for ages. It stands on a shelf in the school. If two children are fighting over the swing the teacher takes it down, and fills up the basin. Glug. They get so interested in watching that they forget whose turn it was.</p>
-                <p>In every bowlful: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After hunger and worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's there from the third pebble till the twelfth. Who's poking you?</p>
+                <h2>Feeding Migrating and Settled Flocks</h2>
+                <p>Traditional movement allows flocks to use pasture at different heights. It also demands strength from every animal. A livestock feed supplement manufacturer in Shiraz's market should ask when the flock leaves, how it travels and what it will eat on arrival. Products for the rumen or for stress are useful only around those dates.</p>
+                <p>Oak woodland and shrubs give goats leaves and young shoots. Such plants may contain tannins that reduce protein digestion when they form most of the diet. Provide grass, hay or another feed beside them and do not keep a hungry flock among fallen acorns for long.</p>
+                <p>Fresh pasture in spring is rich, wet and low in fibre. Feed straw or hay in the morning, start with short grazing and extend it over two to three weeks. Vaccinate against clostridial disease in good time according to the veterinarian's plan.</p>
+                <p>Barley is useful in winter and for fattening. Begin with about 100 grams per head and raise the amount in small steps every few days, always with roughage. If a ewe has eaten a large quantity by accident, remove the grain, offer hay and call the vet before signs become severe.</p>
+                <p>Pistachio hulls, tomato pulp and date by-products need care. They may be wet, mouldy or contaminated. Use only clean material with a known origin and begin with a small share. When quality is doubtful, leave it out.</p>
+                <p>Mild bloat may be treated with the 100 ml product if a vet agrees. An animal that gasps or falls cannot wait. Shepherds should know the nearest veterinary telephone number and have a charged phone during the move.</p>
+                <p>After the move, count the animals and write down losses, lameness and the feed used on arrival.</p>
+                <p>Bone and iron products need a proven reason, such as a mineral shortage or anaemia. Copper has to be checked in all products for sheep.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily needs, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement is most practical when the shepherd can measure it without a scale and knows the last day of use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +225,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Shiraz</h2>
-                <p>What do you use for measuring, and who's counting? A livestock feed supplement supplier in Shiraz lays the first pebble with you. Species, weight, head, feeds.</p>
-                <p>Co-ops could hand out a cup along with the barley. A livestock feed supplement would come with the same cup.</p>
-                <p>Yeast needs it cool. In summer choose something else.</p>
-                <p>By the same channel:</p>
+                <p>Please describe the route by dates, number of sheep and goats, available water and feed at both ends. A livestock feed supplement supplier in Shiraz can use this to calculate packs for the journey.</p>
+                <p>Settled fattening farms should send weights and grain amounts. For them, a livestock feed supplement is planned around the first three weeks on barley.</p>
+                <p>Protect powders from rain with a second waterproof bag.</p>
+                <p>Further help for mixed herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +237,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might measure out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Cooperatives can offer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock pack with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +248,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Shiraz</h2>
-                <p>The buyer's checks come first: law, sanctions, bank, insurance, transport. Ours follow. If you need a livestock feed supplement exporter in Shiraz, choose dry goods that don't mind heat or waiting.</p>
-                <p>To the next sluice: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Glug? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods for seasonal use must be available before the flock leaves. If you want a livestock feed supplement exporter in Shiraz, start the legal and registration checks many months ahead and give the required date.</p>
+                <p>The process is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>When does your next move begin? <a href="../contact-us.php" title="Contact Us">Share the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +266,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I bring lambs on to barley?</span>
+                        <span>How should lambs be introduced to barley?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About a hundred grams at first, fifty more every third day, straw always there, three weeks in all.</p>
+                        <p>Start with about 100 grams a day and increase in small steps for two to three weeks. Roughage must always be available.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are pistachio hulls safe?</span>
+                        <span>Are pistachio hulls safe for sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only dry, tested for toxins and in small shares. When in doubt leave them out.</p>
+                        <p>Only when they are clean, dry, tested and limited to a small share. Leave them out if the quality is uncertain.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>A ewe's broken into the barley. What do I do?</span>
+                        <span>What if a ewe breaks into the barley store?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Take feed away, offer hay, call a vet straight away. A livestock feed supplement supplier in Shiraz has no remedy for that.</p>
+                        <p>Remove all grain, offer hay and call a vet at once. A livestock feed supplement supplier in Shiraz has no replacement for treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for a hundred ewes?</span>
+                        <span>Can a pack be planned for 100 ewes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Shiraz.</p>
+                        <p>Yes, by dose and number of days. Contact us as a livestock feed supplement exporter in Shiraz with your travel plan.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +315,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I bring lambs on to barley?",
+      "name": "How should lambs be introduced to barley?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About a hundred grams at first, fifty more every third day, straw always there, three weeks in all."
+        "text": "Start with about 100 grams a day and increase in small steps for two to three weeks. Roughage must always be available."
       }
     },
     {
       "@type": "Question",
-      "name": "Are pistachio hulls safe?",
+      "name": "Are pistachio hulls safe for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only dry, tested for toxins and in small shares. When in doubt leave them out."
+        "text": "Only when they are clean, dry, tested and limited to a small share. Leave them out if the quality is uncertain."
       }
     },
     {
       "@type": "Question",
-      "name": "A ewe's broken into the barley. What do I do?",
+      "name": "What if a ewe breaks into the barley store?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Take feed away, offer hay, call a vet straight away. A livestock feed supplement supplier in Shiraz has no remedy for that."
+        "text": "Remove all grain, offer hay and call a vet at once. A livestock feed supplement supplier in Shiraz has no replacement for treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for a hundred ewes?",
+      "name": "Can a pack be planned for 100 ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Shiraz."
+        "text": "Yes, by dose and number of days. Contact us as a livestock feed supplement exporter in Shiraz with your travel plan."
       }
     }
   ]

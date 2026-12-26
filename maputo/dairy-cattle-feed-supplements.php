@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Maputo | Varah";
-  $description = "Dairy cattle feed supplements from India for Maputo dairy farms, cooperatives, vets, mills and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements supplier in Maputo: Varah Healthcare, India, offers energy, calcium, udder and breeding support for dairy cows.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Maputo,Dairy Cattle Feed Supplements supplier in Maputo,Dairy Cattle Feed Supplements exporter in Maputo,Third party manufacturing of dairy cattle feed supplements in Maputo,Private label dairy cattle feed supplements in Maputo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Maputo</h1>
-                    <p class="vpro-product-subtitle">Cassava Leaves, Pounded for an Hour, With Groundnuts and Coconut, and Then It Has to Cook</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Dairy Cows in Humid Heat</p>
 
                     <div class="vpro-product-features">
-                        <p>Thump, thump, in the tall wooden mortar. Garlic goes in, a crab as well, and the milk of two coconuts. The green mass has to bubble for a long time, since raw cassava leaves aren't good for anybody. Whoever's in a hurry gets a stomach ache. For dairy farms, cooperatives, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Maputo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Fresh milk production in Mozambique is modest, and a large share of dairy products is imported. Farms that can deliver clean, cool milk near Maputo have a good market, but heat, ticks and poor forage limit yields. For dairies, technicians, shops and importers that need a dairy cattle feed supplements manufacturer in Maputo, VARAH HEALTHCARE offers energy, calcium, udder and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For small crossbred herds and larger dairies</li>
                             <li><i class="fas fa-check"></i> For grass, maize stover, bran, copra and cane tops</li>
                             <li><i class="fas fa-check"></i> For humid heat, calving, breeding and clean cans</li>
-                            <li><i class="fas fa-check"></i> It takes the time it takes</li>
+                            <li><i class="fas fa-check"></i> Gradual introduction over two to three weeks</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Mortar</h2>
-                    <p class="vpro-science-desc">Swap over when you are tired.</p>
+                    <h2 class="vpro-science-title">Factors That Reduce Milk in the Hot Season</h2>
+                    <p class="vpro-science-desc">Improve these before increasing concentrate.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Pound</h3>
-                                <p>Chop forage, or she picks it over.</p>
+                                <h3>Heat Stress</h3>
+                                <p>Cows eat less when nights stay warm and humid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Simmer</h3>
-                                <p>New feed over two weeks.</p>
+                                <h3>Old Forage</h3>
+                                <p>Overgrown elephant grass is woody and poorly digested.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Season</h3>
-                                <p>Last of all, and only a pinch.</p>
+                                <h3>Tick Diseases</h3>
+                                <p>Fever can cause a sudden drop in milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pound,<br>Pour, Simmer</h2>
+      <h2>Steps Toward<br>Steady Milk</h2>
       <p>
-        Who is next?
+        Introduce improvements one after another.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pound</h3>
+        <h3>Step 1: Forage</h3>
         <p>
-          Cut grass young, chop it short.
+          Cut grass young, chop it and offer it through the day.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pour</h3>
+        <h3>Step 2: Concentrate</h3>
         <p>
-          Water without limits.
+          Increase bran and oilcake slowly beside enough fibre.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Simmer</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          Judge after weeks, not days.
+          Add a product that fits the stage of lactation.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>It Has to Simmer</h2>
-                <p>You can't hurry this dish, and you can't hurry a cow. A dairy cattle feed supplements manufacturer in Maputo's market is glad of customers who think in weeks: young elephant grass, chopped as short as a finger, water in the trough round the clock, two weeks for each new feed. After that the pot's looked into.</p>
-                <p>There aren't many dairy cows in the country, and most milk comes in as powder. Whoever produces fresh milk has a market, provided it's cold and clean. A hot can loses its price between farm and town.</p>
-                <p>In the damp heat from November to March yields fall. Shade with a high roof, wind, wet cows down before milking, feed at night. Ticks in this season carry four diseases, so dip by plan, and check gums daily.</p>
-                <p>A crossbred giving twelve litres can live on good grass, bran and a bit of oil cake. If she's thin after calving, energy may be an issue, and calcium at the birth for those at risk, by the vet's plan. Bypass fat belongs in calculated rations of high yielders.</p>
-                <p>Udder: clean hands, dry teats, strip cup, dip. Our udder product's no antibiotic.</p>
-                <p>Cook together. One pounds, one splits coconuts, one stirs, and one's got the wristwatch and is the most important person. After ten minutes the pounder asks, will that do? The watch says no. Fifty more. He pounds, swaps with his sister, she swaps with uncle. All that time you talk about the brown cow. Since when has she been getting bran? Since Monday. How much? All of it at once, a bucketful, because the sack was open. Uncle stops pounding. That's cassava leaf after ten minutes, he says, she'll have had the runs. She has! Everybody looks at the watch. So a table goes up on the wall: day one a mug, day three two mugs, day ten the bucket. The pot's bubbling. Now may we season it? asks the one with the chilli. What are you going to put in, and why? He sniffs, thinks. Salt's missing, he says finally, nothing else. Precisely, and with the brown cow it's the minerals, she's been licking the wall. By the time the food's on the table it's dark, and everyone eats with rice and doesn't say a thing. The watch says it was two hours and ten minutes. In the restaurant by the bay it comes after ten minutes. They've had it on since morning, though.</p>
-                <p>The day of calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, what the wall was missing at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and the bucket of bran at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the pinch at the end. Who's got the watch?</p>
+                <h2>Feeding Crossbred Cows in a Coastal Climate</h2>
+                <p>The value of a dairy product depends on the ration below it. A dairy cattle feed supplements manufacturer in Maputo's market should first ask how much good forage and water each cow receives. Chopped young grass, clean water at all hours and slow feed changes improve intake at modest cost. Supplements can then be chosen for a specific gap.</p>
+                <p>Between November and March, high temperature and humidity make it hard for cows to lose heat. A high, open roof, moving air and wetting before milking are useful measures. Feed offered in the evening and at night is eaten better than feed left in the midday sun. Protect concentrate from moisture so that it does not turn mouldy.</p>
+                <p>Local roughages vary in quality. Elephant grass is best cut at about six to eight weeks. Maize stover, cane tops and copra cake may fill part of the ration, but their protein, fat and fibre differ a great deal. Cassava leaves have to be wilted or dried because fresh ones can release cyanide.</p>
+                <p>Ticks transmit several serious diseases in the region. Regular dipping or spraying, correct dilution and daily observation protect improved cows, which are more vulnerable than local cattle. Pale or yellow gums, dark urine, swollen glands and fever are reasons to call a veterinarian without delay.</p>
+                <p>A crossbred cow giving around twelve litres may do well on good grass with bran and oilcake. Higher yields need a calculated ration, and bypass fat can have a place there. Calcium support should be planned for older or high-producing cows before they calve. Uterine and breeding products follow an examination and do not replace it.</p>
+                <p>Clean milk starts with washed hands, dry teats and a check of the first drops. The udder supplement does not contain an antibiotic and is not intended for treatment. Cool the milk quickly after milking, as it spoils on the way to town when cans stand in the sun.</p>
+                <p>Related information is available under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily feeding and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen health. Dairy cattle feed supplements are most useful on farms that record litres, calving dates and feed, because the effect can then be measured.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small herds and larger dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Maputo</h2>
-                <p>Tell a dairy cattle feed supplements supplier in Maputo what's in the pot: grass and its age, bran, cake, litres, days since calving.</p>
-                <p>Cooperatives have one person who holds the watch, namely the technician. Dairy cattle feed supplements should be handed out by them.</p>
-                <p>In the rainy months keep sacks off the floor.</p>
-                <p>On the same fire:</p>
+                <p>Tell us the number of cows in milk, average litres, forage and concentrate. A dairy cattle feed supplements supplier in Maputo can then separate useful products from those the herd does not need.</p>
+                <p>In a cooperative, a livestock technician is the right person to supervise use. Dairy cattle feed supplements should be handed out with a written amount and a finish date.</p>
+                <p>During the rainy months, store bags on racks and close them after each use.</p>
+                <p>Further products for milk herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies might plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own print</a>.</p>
+                <p>Cooperatives can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Maputo</h2>
-                <p>Class, registration and Portuguese text are settled by the importer. If you need a dairy cattle feed supplements exporter in Maputo, decide on the item with your vet first.</p>
-                <p>The next pot is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Two hours or ten minutes? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Small dairies usually buy through an importer who combines several requests. If you need a dairy cattle feed supplements exporter in Maputo, include the expected quantity of each item and the Portuguese label requirements.</p>
+                <p>Read about dispatch and documents under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To discuss your herd's needs, <a href="../contact-us.php" title="Contact Us">send us the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How quickly may I introduce bran?</span>
+                        <span>How quickly may bran be introduced?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In small steps over about two weeks. A sudden large amount upsets the rumen.</p>
+                        <p>In small steps over two to three weeks. A sudden large amount can upset the rumen.</p>
                     </div>
                 </div>
 
@@ -272,27 +272,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Wilted or dried, in a mixture and in limited amounts. Fresh ones may contain poison. Ask your technician.</p>
+                        <p>Only wilted or dried, in a mixture and in limited amounts, because fresh leaves can be poisonous. Ask your technician.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I cut elephant grass?</span>
+                        <span>When should elephant grass be cut?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Around six to eight weeks, before it gets woody. A dairy cattle feed supplements supplier in Maputo should ask about that.</p>
+                        <p>At around six to eight weeks, before it becomes woody. A dairy cattle feed supplements supplier in Maputo should ask about forage first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you deliver small amounts?</span>
+                        <span>How can several small dairies order together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer who combines orders. Contact us as a dairy cattle feed supplements exporter in Maputo with your needs.</p>
+                        <p>Through one importer who combines their needs in a single order. Contact us as a dairy cattle feed supplements exporter in Maputo with the full list.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How quickly may I introduce bran?",
+      "name": "How quickly may bran be introduced?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In small steps over about two weeks. A sudden large amount upsets the rumen."
+        "text": "In small steps over two to three weeks. A sudden large amount can upset the rumen."
       }
     },
     {
@@ -318,23 +318,23 @@
       "name": "Can cows eat cassava leaves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wilted or dried, in a mixture and in limited amounts. Fresh ones may contain poison. Ask your technician."
+        "text": "Only wilted or dried, in a mixture and in limited amounts, because fresh leaves can be poisonous. Ask your technician."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I cut elephant grass?",
+      "name": "When should elephant grass be cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Around six to eight weeks, before it gets woody. A dairy cattle feed supplements supplier in Maputo should ask about that."
+        "text": "At around six to eight weeks, before it becomes woody. A dairy cattle feed supplements supplier in Maputo should ask about forage first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you deliver small amounts?",
+      "name": "How can several small dairies order together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer who combines orders. Contact us as a dairy cattle feed supplements exporter in Maputo with your needs."
+        "text": "Through one importer who combines their needs in a single order. Contact us as a dairy cattle feed supplements exporter in Maputo with the full list."
       }
     }
   ]

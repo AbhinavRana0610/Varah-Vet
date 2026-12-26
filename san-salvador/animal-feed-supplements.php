@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in San Salvador | Varah";
-  $description = "Animal feed supplements from India for San Salvador importers, feed mills, dairy, beef, goat and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for San Salvador importers, feed mills, co-operatives, cattle, goat and poultry farms, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in San Salvador,Animal feed supplements supplier in San Salvador,Animal feed supplements exporter in San Salvador,Third party manufacturing of animal feed supplements in San Salvador,Private label animal feed supplements in San Salvador,Veterinary feed supplements San Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in San Salvador</h1>
-                    <p class="vpro-product-subtitle">Slap, Slap, Slap Go Her Hands, She Never Looks, She Is Telling a Story, and Out Come Round Filled Corn Cakes, All Alike</p>
+                    <p class="vpro-product-subtitle">Practical Supplement Choices for Small Farms, Dairies and Poultry in El Salvador</p>
 
                     <div class="vpro-product-features">
-                        <p>A lump of dough, a thumb in the middle, beans and cheese in, shut. Then from hand to hand, a little turn each time, till it's flat and nothing's coming out. On the hot plate it goes shhh. Beginners make them too thin, and the filling's on the plate. Or so thick that you bite through dough for ages, and ask politely if there's anything inside. For importers, feed mills and farms that need an animal feed supplements manufacturer in San Salvador, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>El Salvador has many small farms on limited land, a dry season of about six months and a strong demand for eggs, chicken and fresh cheese. Farmers need products that fit modest herds and clear budgets. For importers, feed mills, co-operatives and farm shops that need an animal feed supplements manufacturer in San Salvador, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For dual-purpose cattle, dairies, goats, sheep and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, registration and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Mostly dough, and the filling in the middle</li>
+                            <li><i class="fas fa-check"></i> Chosen according to season, ration and species</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Hot Plate</h2>
-                    <p class="vpro-science-desc">Slap, slap.</p>
+                    <h2 class="vpro-science-title">Feeding Needs Through the Year</h2>
+                    <p class="vpro-science-desc">The calendar explains many problems.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Dough</h3>
-                                <p>Fodder. Far and away the most of it.</p>
+                                <h3>November to April</h3>
+                                <p>Pasture dries out, so protein, phosphorus and vitamin A become scarce.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Filling</h3>
-                                <p>Protein, minerals. They make it good.</p>
+                                <h3>May and June</h3>
+                                <p>New grass is wet and tender, and animals need time to adapt.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hands</h3>
-                                <p>You. A little turn, always the same.</p>
+                                <h3>July to October</h3>
+                                <p>Forage is plentiful, which makes this the time to conserve it.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Fill, Close</h2>
+      <h2>Start With<br>the Basic Ration</h2>
       <p>
-        Without looking.
+        Supplements complete a diet and cannot create one.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Forage</h3>
         <p>
-          Make sure there is enough fodder.
+          Count the silage, stover, cane and green fodder available.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Gap</h3>
         <p>
-          Put the missing part in the middle.
+          Compare energy, protein and minerals with animal needs.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Close</h3>
+        <h3>Step 3: Product</h3>
         <p>
-          Mix it, so none of it falls out.
+          Select the item that fills one confirmed shortage.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There Anything Inside?</h2>
-                <p>A cow in April has a bellyful of dough. An animal feed supplements manufacturer in San Salvador's market hears it said: she's eating all day. Maize stalks, dry grass, cane. That's quite right, and there's nothing in it. No protein, hardly any phosphorus, no vitamin A since December. It's not that she needs a bigger one. She needs a filling.</p>
-                <p>But there's got to be dough. This is a small country with a lot of people, small farms, half a year without rain. So silage from maize or sorghum in November, in bags if need be. Leaves from living fences. Water within reach. Then we can talk about the thumb in the middle.</p>
-                <p>Layers and broilers are the other big thing, on imported maize and soya, in heat.</p>
-                <p>The importer asks at the agriculture ministry: must the product be registered, the manufacturer, which certificates, what has to be in Spanish on the label, what applies to animal ingredients, plants, cultures? We provide composition, specification, an analysis for every batch, and say what we haven't got.</p>
-                <p>Bats and rabies, screwworm in wounds, brucellosis: vet, authority, at once.</p>
-                <p>Pigs, horses, rabbits: not on our labels.</p>
-                <p>Pat one. On the patio table there's a basin of dough, and the uncle's rolled his sleeves up. Slap. He's got the filling between his fingers, on his watch, in his hair. That's the bag you just emptied on the ground in front of them, says the vet, half's blown off. Again. Now he's afraid, he puts in one bean. The nephew bites, chews, bites. Is there something in it? He finds the bean, he's pleased. That's one spoon for eleven cows. Give it here, says the grandmother. A lump, as big as an egg: silage. Thumb in. How much goes in there? The girl's got a list for each cow: bran with something to it, a level scoop of minerals. Close it, properly, so nothing falls out, that's mixing. Slap, turn, slap, turn. She's meanwhile telling them about a cousin with a motorbike. Shhh, on the plate. The uncle's counting along, it's always eleven slaps. She doesn't know anything about that, she says. If she counted it'd go wrong. On Sunday nights the whole country eats them, with your fingers, and a cutlery drawer's never opened. A girl who'd grown up abroad came to visit, and asked for a fork. It went very quiet at the plate. The old woman looked in all the drawers, and really did find one. It had a stamp on it from some airline.</p>
-                <p>Good fillings: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements go in the middle, where your thumb was. How many beans?</p>
+                <h2>Feed Supplements for the Salvadoran Farm Calendar</h2>
+                <p>A cow may spend a whole day eating dry stalks in April and still lose weight. Her rumen is full, but the feed contains too little protein and energy. An animal feed supplements manufacturer in San Salvador's market should explain this difference before recommending minerals or vitamins. Once the basic ration improves, a small and well-chosen supplement can do useful work.</p>
+                <p>Land is limited, so forage has to be produced where every corner counts. Maize or sorghum can be made into silage at the end of the rains, even in bags on a small farm. Leaves from madrecacao and leucaena fences add protein when they are introduced gradually. These reserves reduce the need to buy costly feed in the last dry months.</p>
+                <p>Poultry production follows another pattern. Commercial layers and broilers depend largely on imported maize and soya, while many households keep a few hens in the yard. Mills need consistent additives with technical data. Families need small packs and simple instructions. One importer can serve both groups if the two product lines are kept separate.</p>
+                <p>Import approval should be discussed with the Ministry of Agriculture and Livestock before an order is prepared. The importer checks whether registration is needed, which certificates apply and what must appear in Spanish. Varah Healthcare supplies the formula, specification and batch analysis. If a requested document is not available, we state this in writing.</p>
+                <p>Health emergencies need a direct route to professional help. Screwworm wounds, signs of rabies, abortions in cattle and sudden poultry deaths should be reported and examined. Shops can support customers by displaying the telephone number of a veterinarian. A feed product must never delay that call.</p>
+                <p>Choose pack sizes from real animal numbers. Ten cows using 50 grams of mineral each need 15 kilograms in thirty days. This type of calculation shows whether a farm should buy one large sack or several small packs. It also helps the importer to plan stock without tying up money for too long.</p>
+                <p>Read about <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> to compare the main groups. With good forage and water in place, animal feed supplements can support production at a cost that farmers can calculate.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in San Salvador</h2>
-                <p>What's in the trough in April? An animal feed supplements supplier in San Salvador bites into that one first. Species, head, milk or meat, importer next.</p>
-                <p>Shops in the villages sell by the pound. Animal feed supplements in small bags with the label on save them having to scoop.</p>
-                <p>Dry room, pallet, shut.</p>
-                <p>With other fillings:</p>
+                <p>Describe what the animals eat in April as well as in September. An animal feed supplements supplier in San Salvador will learn more from these two rations than from breed names alone.</p>
+                <p>Co-operatives can collect needs from several members before asking for a quotation. Animal feed supplements then arrive in useful pack sizes, and one training session can serve the whole group.</p>
+                <p>Dust, ants and rain all damage open bags, so provide shops with closed storage.</p>
+                <p>Choose by animal group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>By your own hands, so to speak: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Local companies can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in San Salvador</h2>
-                <p>Made and tested in India, every bit of it, and brought in by a registered importer. If you need an animal feed supplements exporter in San Salvador, have one item registered, and then the second goes faster.</p>
-                <p>Off the plate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Slap? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We are responsible for production, testing and packing in India. The importer is responsible for permission, clearance and local sale. To receive an offer from an animal feed supplements exporter in San Salvador's market, name the item, species, quantity and importer.</p>
+                <p>See the working sequence on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Ask us to compare products with your seasonal ration. <a href="../contact-us.php" title="Contact Us">Send your details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you manufacture in El Salvador?</span>
+                        <span>Is there a Varah Healthcare factory in El Salvador?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Our products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and are supplied through importers.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a supplement enough for the dry season?</span>
+                        <span>Can a supplement carry animals through the dry season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Silage, leaves and water come first. An animal feed supplements supplier in San Salvador should say that before quoting.</p>
+                        <p>Not alone. Silage, fodder and water come first, and an animal feed supplements supplier in San Salvador should say this before quoting.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who registers the product?</span>
+                        <span>Who registers the products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually the importer, with our papers. Nothing is shipped before that.</p>
+                        <p>The importer clarifies registration with the authority and uses our technical documents. Goods should not be shipped before that is settled.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I start?</span>
+                        <span>What should the first enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Write what they eat in April, species, head, importer. Contact us as an animal feed supplements exporter in San Salvador with those.</p>
+                        <p>List the dry-season ration, species, animal numbers and importer. Contact us as an animal feed supplements exporter in San Salvador with these details.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you manufacture in El Salvador?",
+      "name": "Is there a Varah Healthcare factory in El Salvador?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Our products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and are supplied through importers."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a supplement enough for the dry season?",
+      "name": "Can a supplement carry animals through the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Silage, leaves and water come first. An animal feed supplements supplier in San Salvador should say that before quoting."
+        "text": "Not alone. Silage, fodder and water come first, and an animal feed supplements supplier in San Salvador should say this before quoting."
       }
     },
     {
       "@type": "Question",
-      "name": "Who registers the product?",
+      "name": "Who registers the products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually the importer, with our papers. Nothing is shipped before that."
+        "text": "The importer clarifies registration with the authority and uses our technical documents. Goods should not be shipped before that is settled."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I start?",
+      "name": "What should the first enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Write what they eat in April, species, head, importer. Contact us as an animal feed supplements exporter in San Salvador with those."
+        "text": "List the dry-season ration, species, animal numbers and importer. Contact us as an animal feed supplements exporter in San Salvador with these details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Kathmandu | Varah Healthcare";
-  $description = "Mineral mixture from India for Kathmandu agrovets, dairies, buffalo, cattle, goat and sheep keepers and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Kathmandu agrovets, dairies, buffalo, cattle and goat keepers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Kathmandu,Mineral Mixture supplier in Kathmandu,Mineral Mixture exporter in Kathmandu,Third party manufacturing of mineral mixture in Kathmandu,Private label mineral mixture in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">Salt Came Over the Pass on Goats, Each With Two Small Bags</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw, Tree Fodder and Bran Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>For centuries caravans walked from the high salt lakes to the hills, sheep and goats in single file, ten kilos on each back, and went home again with rice. A handful was worth a great deal, and no one spilled any. For agrovets, dairies, buffalo, cattle, goat and sheep keepers and importers that need a mineral mixture manufacturer in Kathmandu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many households already give salt, but salt cannot supply the calcium, phosphorus and zinc needed for growth, bone and milk. The remaining gap depends on whether an animal eats straw, leaves, grass or commercial feed. For agrovets, dairies, livestock keepers and importers that need a mineral mixture manufacturer in Kathmandu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows, buffaloes, calves, goats and sheep by label</li>
-                            <li><i class="fas fa-check"></i> For rice straw, terrace grass, tree fodder and bran</li>
+                            <li><i class="fas fa-check"></i> For cows, buffaloes, calves, goats and sheep according to label</li>
+                            <li><i class="fas fa-check"></i> For rice straw, terrace grass, tree leaves and bran</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Two small bags: salt and mineral</li>
+                            <li><i class="fas fa-check"></i> Packs between 1 and 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Caravan</h2>
-                    <p class="vpro-science-desc">Bells in front.</p>
+                    <h2 class="vpro-science-title">Compare Common Fodders First</h2>
+                    <p class="vpro-science-desc">Different plants leave different gaps.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bag One</h3>
-                                <p>Salt. Everybody knows it.</p>
+                                <h3>Rice Straw</h3>
+                                <p>Low in protein and phosphorus, with limited feeding value on its own.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Bag Two</h3>
-                                <p>Calcium, phosphorus, zinc.</p>
+                                <h3>Tree Leaves</h3>
+                                <p>Often richer in calcium and protein, although quality varies by species.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Way Back</h3>
-                                <p>Milk, calves, firm hooves.</p>
+                                <h3>Commercial Feed</h3>
+                                <p>May already include minerals, so the bag must be read first.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Balance, Walk</h2>
+      <h2>Correct the Dose<br>for Each Animal</h2>
       <p>
-        Ten kilos, no more.
+        A handful is not a reliable measure.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Sort</h3>
         <p>
-          See what the fodder lacks.
+          Separate adult cattle, calves, goats and sheep.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Balance</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Weigh by animal and label.
+          Check how many grams one level scoop holds.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Walk</h3>
+        <h3>Step 3: Mix</h3>
         <p>
-          A little, every single day.
+          Blend the daily amount into bran or concentrate and serve it fresh.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Second Bag</h2>
-                <p>Every household gives salt. The second bag, the one with calcium, phosphorus and zinc, is often missing. A mineral mixture manufacturer in Kathmandu's market needs to explain the difference in one sentence: salt makes her thirsty and helps with sodium, the other bag's for bones, milk, coming in heat and skin.</p>
-                <p>Steep fields are washed out by rain, and the soil's sour in many places. Rice straw contains much silica and little phosphorus. Tree leaves are better, often rich in calcium. That's why a cow on straw needs something different from a goat who eats leaves all day.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. General quantities are 40 to 50 grams a day for adult cattle and 20 to 25 for calves, sheep and goats. The label decides, for buffaloes as well.</p>
-                <p>Commercial feed may already contain minerals. Read the bag before you add any.</p>
-                <p>Check copper with sheep, and leave hens out altogether, they need their own mineral. Goitre in newborn kids, a swelling at the throat, points to iodine, and that has to be discussed with a vet.</p>
-                <p>Load the caravan. Sew two small bags for a goat, or take two socks and tie them together, and lay them across the back of a chair. In the left one goes salt. In the right one the mineral mixture. Each must hold what a cow, two goats and a calf need in one week, and nobody's allowed to guess. So out with the scale. Salt by the adviser's figure. Mineral: fifty times seven for the cow, that's 350 grams, twenty times seven for each of the goats and for the calf as well, that makes 420. Together 770. Pour it in. The chair tips to the right! Everybody's astonished, for up to now only the left bag had been full. Now walk round the house with it, that's the week, and at every corner somebody takes out one day's portion and puts it in the troughs. If there's something left over at the end, a day was forgotten. If the bag's empty on Thursday, somebody was too generous. Look at which it is. Then trade as they used to: on the way back a slip of paper goes into the empty bag for each thing you've noticed since last month. Hoof less brittle. Heat seen on the 14th. Calf's stopped chewing the rope. Or nothing at all, that counts too, and has to be written down. After three months tip the slips on to the table. Is it a good exchange, or did you carry it up the mountain for nothing? The goats of old would've had an opinion on that. They only ever got to carry it, never to lick it.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for goats <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is the second bag. Which way does your chair tip?</p>
+                <h2>Mineral Nutrition on Hill and Plains Farms</h2>
+                <p>Salt and mineral powder are often sold side by side. A mineral mixture manufacturer in Kathmandu's market should explain how their roles differ. Salt supplies sodium and chloride and encourages drinking. A balanced mineral adds calcium, phosphorus and selected trace elements. Many rations need both, but the amounts depend on fodder and any salt already included in the mixture.</p>
+                <p>Steep, acidic land may lose nutrients through rain and erosion. This can affect grass, although no two districts are exactly alike. Tree leaves may provide useful calcium while straw remains low in phosphorus. Plains farms that buy compound feed need another calculation. Forage testing and herd history are better than one national recipe.</p>
+                <p>The current main values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram. Vitamins and lactobacillus are also included. For general planning, use 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats. Buffalo use should follow the label and an adviser's calculation.</p>
+                <p>A household with one adult cow, two goats and one calf can estimate its use easily. At 50 grams for the cow and 20 grams for each other animal, the total is 110 grams a day or 770 grams a week. This example assumes that no mineralised concentrate is supplying the same nutrients.</p>
+                <p>Zinc shortage can contribute to skin and hoof problems, while low phosphorus may affect appetite and fertility. Mange, infection, hunger and poor hoof care can cause similar signs. Ask for an examination before changing the dose. Calves or kids with a swollen throat may have an iodine problem and also need veterinary advice.</p>
+                <p>Check copper before feeding sheep and keep this product away from hens, which need a poultry mineral. Review the ration for cows shortly before calving, because too much calcium may be unsuitable. During the monsoon, close bags quickly and do not feed powder that has become wet or mouldy.</p>
+                <p>Milk production is covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, rumen care under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and the calving period under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture becomes a useful daily habit when each animal receives a measured share suited to its fodder.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, terrace grass and leaf rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Kathmandu</h2>
-                <p>Let a mineral mixture supplier in Kathmandu know the main fodder in summer and in winter, the number of cows, buffaloes and goats, and the feed label.</p>
-                <p>One kilo weighs little on the path and lasts one cow about three weeks. Mineral mixture for the hills should be sold with a scoop.</p>
-                <p>In the monsoon close the bag with a clip each time.</p>
-                <p>Trading goods:</p>
+                <p>Tell us whether customers mainly feed straw, tree leaves or compound feed. A mineral mixture supplier in Kathmandu can help compare the standard analysis with that local ration.</p>
+                <p>Village shops may need small moisture-resistant packs, while cooperatives can handle larger bags. Mineral mixture must not be sold loose without its species, dose and batch information.</p>
+                <p>Keep the scoop dry and store it outside the bag.</p>
+                <p>More support for daily farm feeding:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, cattle and buffaloes.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For animals in milk.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals near calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bag with their own mark</a>.</p>
+                <p>Agrovets and mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Kathmandu</h2>
-                <p>The importer matches levels, culture, species and label to local rules. If you need a mineral mixture exporter in Kathmandu, tell us pack size, volume and district.</p>
-                <p>The caravan moves on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What came back in the bag? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Import checks may include declared minerals, vitamins, bacteria and raw material origin. If you need a mineral mixture exporter in Kathmandu, ask for one complete specification covering these points.</p>
+                <p>Packing and border documents are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like help estimating demand? <a href="../contact-us.php" title="Contact Us">Send animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>I already give salt. Do I still need minerals?</span>
+                        <span>Is mineral powder needed when animals receive salt?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often yes, since salt has no useful phosphorus or zinc. A mineral mixture supplier in Kathmandu should look at your fodder first.</p>
+                        <p>Often it is, because salt does not supply useful phosphorus or zinc. A mineral mixture supplier in Kathmandu should review the fodder and concentrate first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for one cow, two goats and a calf?</span>
+                        <span>How much would one cow, two goats and a calf use?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 770 grams a week at 50 grams for the cow and 20 for each of the others, if the label agrees.</p>
+                        <p>At 50 g for the cow and 20 g for each other animal, they use 770 g in a week. Adjust this for the label and full ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it suitable for buffaloes?</span>
+                        <span>May buffaloes receive the mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Follow the label and the ration, as an adviser recommends. Weight and milk make a difference.</p>
+                        <p>Follow the label and an adviser's calculation. Body weight, milk yield and other mineral sources affect the amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What about kids born with a swollen throat?</span>
+                        <span>What could cause a swollen throat in newborn kids?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That may be a lack of iodine. See a vet, and contact us as a mineral mixture exporter in Kathmandu for the full composition.</p>
+                        <p>Iodine shortage is possible, but a vet should confirm it. Contact us as a mineral mixture exporter in Kathmandu for the current composition.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "I already give salt. Do I still need minerals?",
+      "name": "Is mineral powder needed when animals receive salt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often yes, since salt has no useful phosphorus or zinc. A mineral mixture supplier in Kathmandu should look at your fodder first."
+        "text": "Often it is, because salt does not supply useful phosphorus or zinc. A mineral mixture supplier in Kathmandu should review the fodder and concentrate first."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for one cow, two goats and a calf?",
+      "name": "How much would one cow, two goats and a calf use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 770 grams a week at 50 grams for the cow and 20 for each of the others, if the label agrees."
+        "text": "At 50 g for the cow and 20 g for each other animal, they use 770 g in a week. Adjust this for the label and full ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it suitable for buffaloes?",
+      "name": "May buffaloes receive the mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the label and the ration, as an adviser recommends. Weight and milk make a difference."
+        "text": "Follow the label and an adviser's calculation. Body weight, milk yield and other mineral sources affect the amount."
       }
     },
     {
       "@type": "Question",
-      "name": "What about kids born with a swollen throat?",
+      "name": "What could cause a swollen throat in newborn kids?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That may be a lack of iodine. See a vet, and contact us as a mineral mixture exporter in Kathmandu for the full composition."
+        "text": "Iodine shortage is possible, but a vet should confirm it. Contact us as a mineral mixture exporter in Kathmandu for the current composition."
       }
     }
   ]

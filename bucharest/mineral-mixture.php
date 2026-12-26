@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Bucharest | Varah Healthcare";
-  $description = "Mineral mixture from India for Bucharest farms with cattle, sheep and goats, agri shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Bucharest cattle, sheep and goat farms, shops and importers: calcium, phosphorus and zinc from Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Bucharest,Mineral Mixture supplier in Bucharest,Mineral Mixture exporter in Bucharest,Third party manufacturing of mineral mixture in Bucharest,Private label mineral mixture in Bucharest";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bucharest</h1>
-                    <p class="vpro-product-subtitle">A Big Wheel in a Salt Mine, Turning Under the Earth</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Romanian Cattle, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>In Turda you take the lift down a hundred and twenty metres, and there in a cathedral of salt are a Ferris wheel, rowing boats and people playing table tennis. For cattle this would be paradise, with the walls as the main attraction. For farms with cattle, sheep and goats, shops and importers that need a mineral mixture manufacturer in Bucharest, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Salt is easy to find in Romania, but a salt block supplies mainly sodium and chloride. Cows fed on straw, maize and older hay may also need calcium, phosphorus or trace elements. For cattle, sheep and goat farms, shops and importers that need a mineral mixture manufacturer in Bucharest, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one powder from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For hay, straw, maize silage, alfalfa and bran</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For households and herds without a premix</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For rations with hay, straw, maize and bran</li>
+                            <li><i class="fas fa-check"></i> With vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round on the Big Wheel</h2>
-                    <p class="vpro-science-desc">View from three heights.</p>
+                    <h2 class="vpro-science-title">What Common Feeds Contribute</h2>
+                    <p class="vpro-science-desc">Each feed leaves a different mineral gap.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>At the Bottom</h3>
-                                <p>Salt. Everyone knows it.</p>
+                                <h3>Straw and Maize Stalks</h3>
+                                <p>Low in phosphorus and several trace elements, with limited feeding value.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Halfway Up</h3>
-                                <p>Calcium and phosphorus.</p>
+                                <h3>Lucerne Hay</h3>
+                                <p>Rich in calcium, so extra calcium may not be required.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>At the Top</h3>
-                                <p>Trace elements. Do not look down.</p>
+                                <h3>Wheat Bran and Grain</h3>
+                                <p>A source of phosphorus but very low in calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Go Down,<br>Look, Come Up</h2>
+      <h2>Calculate the<br>Daily Amount</h2>
       <p>
-        It is twelve degrees below.
+        Use grams per animal, not handfuls.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Go Down</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          Into the details of the ration.
+          List every feed, lick and premix with its daily quantity.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Which wall is empty?
+          Check the total against the needs of the animal and legal limits.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Come Up</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          With one figure in grams.
+          Weigh the chosen dose once and mark the scoop.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Salt Is Plentiful. What About the Rest?</h2>
-                <p>No country needs to worry less about salt. Because of this many people think a lump of it in the trough settles the matter. A mineral mixture manufacturer in Bucharest's market likes to add: for sodium, yes. For calcium, phosphorus and zinc you have to go up a bit higher on the wheel. Household cows on straw and maize stalks are often short of several of them, large dairies with a farm mix seldom.</p>
-                <p>What's in it: 25.5% calcium, 12.75% phosphorus, 9000 mg of zinc per kilogram, vitamins, lactobacillus. Our general guide's 40 to 50 grams a day for a cow and 20 to 25 for a calf, goat or sheep. One cow would need about a kilo and a half in a month. A small pack then lasts long enough, and not too long.</p>
-                <p>Before that comes the law: maximum levels for zinc and others in the whole ration, permitted compounds, an authorised strain, Romanian text. The importer has to examine all of these, and it might be that the formula or the amount needs changing.</p>
-                <p>Alfalfa and bran together can cover calcium and phosphorus surprisingly well. In this case leave our bag in the shop.</p>
-                <p>Sheep and copper is a dangerous friendship. Have the entire ration calculated, and don't use cattle minerals on trial. Horses have needs of their own.</p>
-                <p>Take a ride on the wheel. Hang up a bicycle wheel in the feed room so that it turns, and on the spokes peg the labels and names of everything your cow gets: hay, straw, maize meal, bran, salt, pumpkin in autumn. Give it a push. Wherever it stops, the person standing there has to say what's in it. Click, click, bran! Phosphorus, says someone who's been to agricultural college. Click, straw. Er. Stomach filling. Click, salt: sodium, that's the easy one. Click, pumpkin: joy. After eight rounds there's a list on the wall with ticks. Sodium has three, phosphorus two, calcium one with a question mark, because the hay's old, and zinc none. No matter how often you spin it, it never stops at zinc. There isn't any on there! That's what a gap looks like, now even the grandson can see it. Peg a fresh card on, empty, with the amount in grams, and ask the agricultural adviser if this is right. She calculates, corrects the bran, takes away a pumpkin, and says yes, thirty-five are enough. Hang the wheel up in the summer kitchen afterwards. It's good for deciding who's washing up, too. In Turda, meanwhile, all that salt. And not a cow in sight.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for sheep and beef <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Get in with mineral mixture only at the top. Hold tight. It's wobbling a bit.</p>
+                <h2>Matching Minerals to Romanian Rations</h2>
+                <p>A household cow and a cow in a commercial barn rarely need the same mineral. A mineral mixture manufacturer in Bucharest's market should ask whether a premix or compound feed is already in use. Large dairies usually have minerals in their farm mix. Small holdings that rely on hay, straw and maize are more likely to have a gap, but this should still be checked with an adviser.</p>
+                <p>The listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with added vitamins and lactobacillus. A daily amount of 50 grams therefore supplies about 12.8 grams of calcium, 6.4 grams of phosphorus and 450 mg of zinc. These figures can be entered directly into the ration calculation.</p>
+                <p>General guidance is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. It is not a target that must always be reached. If other feeds already provide enough, the adviser may recommend less or no additional mineral. Giving more than required can disturb the balance of other nutrients.</p>
+                <p>Rations with plenty of lucerne need special care. They may contain sufficient calcium, while phosphorus or zinc remains short. In the last weeks before calving, a calcium-rich mineral is often unsuitable for dairy cows. Use a dry cow product or plan recommended by the vet, and return to the normal mineral after calving.</p>
+                <p>Sheep can be poisoned by copper that builds up slowly. Ask for the batch analysis and include all other feeds before giving a mineral to a flock. Goats tolerate more copper than sheep, but their ration should be checked too. The powder is made for ruminants and is not suitable for poultry.</p>
+                <p>The importer must compare zinc, vitamins, the lactobacillus strain and all compounds with EU requirements. Limits apply to the complete ration, so the farm's other feeds matter as well. A custom formula can be discussed if the standard composition does not fit. We make no statement that the present formula is authorised in Romania.</p>
+                <p>Milk producers can also read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, while sheep and beef farms may need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A mineral mixture gives steady value when it closes a calculated gap and reaches every animal in the same amount each day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For household cows and herds without premix</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bucharest</h2>
-                <p>A list of what's on the wheel, with kilos and number of animals, is what a mineral mixture supplier in Bucharest needs. A lab result for the hay would be the cherry on top.</p>
-                <p>Agricultural shops sell to people who own one cow. Mineral mixture for them means a one-kilo pack, a scoop with a mark, and a sentence about sheep.</p>
-                <p>Never recommend it on top of a complete feed without calculating.</p>
-                <p>Other attractions:</p>
+                <p>A mineral mixture supplier in Bucharest can compare your ration with our values if you send feed types, daily kilos, animal weight and any forage analysis.</p>
+                <p>Shops that serve single-cow households may choose small packs with a marked scoop. Mineral mixture labels should also carry a clear warning to check copper before use with sheep.</p>
+                <p>Keep the powder dry and mix it into feed shortly before feeding.</p>
+                <p>Products that complete the ruminant plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Shop chains can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a household mineral of their own</a>.</p>
+                <p>Retail groups can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bucharest</h2>
-                <p>Limits first, then recipe, then sacks. If you need a mineral mixture exporter in Bucharest, enclose the importer's conditions for zinc, strain and text.</p>
-                <p>The way down and up again is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where did the wheel stop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Zinc level, phosphate origin, strain identity and Romanian directions are the main points for the import review. Firms that need a mineral mixture exporter in Bucharest can request a current specification for this purpose.</p>
+                <p>Read more about packing under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Send your ration for comparison. <a href="../contact-us.php" title="Contact Us">Reach us here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is a salt lump enough for one cow?</span>
+                        <span>Is a salt block enough for one cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It supplies sodium and chloride. Whether calcium, phosphorus and zinc are lacking depends on hay, straw and grain.</p>
+                        <p>It supplies sodium and chloride. Whether calcium, phosphorus and zinc are lacking depends on the hay, straw and grain she receives.</p>
                     </div>
                 </div>
 
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Must EU limits be observed at home too?</span>
+                        <span>Do EU limits matter on a small farm?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Limits apply to feed on the market and to your animals' safety. A mineral mixture supplier in Bucharest provides values for the calculation.</p>
+                        <p>Yes, they protect animals and food. A mineral mixture supplier in Bucharest provides the values your adviser needs for the calculation.</p>
                     </div>
                 </div>
 
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is a salt lump enough for one cow?",
+      "name": "Is a salt block enough for one cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It supplies sodium and chloride. Whether calcium, phosphorus and zinc are lacking depends on hay, straw and grain."
+        "text": "It supplies sodium and chloride. Whether calcium, phosphorus and zinc are lacking depends on the hay, straw and grain she receives."
       }
     },
     {
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "Must EU limits be observed at home too?",
+      "name": "Do EU limits matter on a small farm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Limits apply to feed on the market and to your animals' safety. A mineral mixture supplier in Bucharest provides values for the calculation."
+        "text": "Yes, they protect animals and food. A mineral mixture supplier in Bucharest provides the values your adviser needs for the calculation."
       }
     },
     {

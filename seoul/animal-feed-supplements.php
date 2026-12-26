@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Seoul | Varah";
-  $description = "Animal feed supplements from India for Seoul importers, feed mills, Hanwoo, dairy, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Seoul importers, feed mills, cooperatives and Hanwoo, dairy, goat and poultry farms, produced by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Seoul,Animal feed supplements supplier in Seoul,Animal feed supplements exporter in Seoul,Third party manufacturing of animal feed supplements in Seoul,Private label animal feed supplements in Seoul,Veterinary feed supplements Seoul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Seoul</h1>
-                    <p class="vpro-product-subtitle">You Order One Bowl of Soup and Eleven Little Dishes Come With It, Nobody Asked, and When One Is Empty They Fill It Again</p>
+                    <p class="vpro-product-subtitle">Additional Nutrition for Hanwoo, Dairy, Goat and Poultry Farms on Formulated Feed</p>
 
                     <div class="vpro-product-features">
-                        <p>Bean sprouts, spinach, something with radish, tiny fish that look at you. The table's full before you've got your coat off. A foreigner's looking for the bill for all this. There isn't one. But watch how the locals eat: rice, rice, soup, one bite from a dish, rice. No one makes a meal of the small dishes. For importers, feed mills and farms that need an animal feed supplements manufacturer in Seoul, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Korean farms use a high share of compound feed and total mixed rations, prepared by experienced mills and cooperatives. A supplement therefore has to fill one specific gap in a diet that is already calculated. For importers, feed mills, cooperatives and farms that need an animal feed supplements manufacturer in Seoul, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm suppliers</li>
-                            <li><i class="fas fa-check"></i> For Hanwoo, dairies, goats, layers and broilers</li>
-                            <li><i class="fas fa-check"></i> Made in India, registration and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Rice first, then a bite of this</li>
+                            <li><i class="fas fa-check"></i> For importers, cooperatives, feed mills and farm shops</li>
+                            <li><i class="fas fa-check"></i> For Hanwoo, dairy cows, goats, layers and broilers</li>
+                            <li><i class="fas fa-check"></i> Every ingredient disclosed for the importer's check</li>
+                            <li><i class="fas fa-check"></i> Selected after comparing existing feed labels</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Low Table</h2>
-                    <p class="vpro-science-desc">Where's the rice?</p>
+                    <h2 class="vpro-science-title">Three Situations That Create a Gap</h2>
+                    <p class="vpro-science-desc">Outside these, a complete feed often covers the need.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rice</h3>
-                                <p>Straw, hay, compound feed. The meal.</p>
+                                <h3>A New Roughage</h3>
+                                <p>Imported hay and local straw change in fibre, protein and minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Little Dishes</h3>
-                                <p>Supplements. A bite, for a reason.</p>
+                                <h3>A Hard Season</h3>
+                                <p>Cold winters and humid summers alter energy need and appetite.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Refill</h3>
-                                <p>Habit. Look before you say yes.</p>
+                                <h3>A Sensitive Stage</h3>
+                                <p>Calving, weaning, early growth and peak lay leave less room for error.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Taste, Stop</h2>
+      <h2>Read the Labels<br>Before You Buy</h2>
       <p>
-        One bite.
+        Half an hour of comparison can save a season of cost.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Gather</h3>
         <p>
-          Look at what is on the table already.
+          Collect the labels of concentrate, mixed ration, premix and licks.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Taste</h3>
+        <h3>Step 2: Mark</h3>
         <p>
-          Pick the single dish that is missing.
+          Find nutrients that appear twice and those that are missing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stop</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Leave the bowl empty when it is enough.
+          Add a product only for the gap that remains.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Little Dishes Have You Got?</h2>
-                <p>On one shelf in one barn we'd count: a yeast, two vitamins, a clay, a liver thing, a seaweed. Somebody filled them up again each month because the bowl was empty. An animal feed supplements manufacturer in Seoul's market would first ask you to push it all to one side and look at the rice.</p>
-                <p>For Hanwoo that's rice straw and concentrate, for a very long time, and calves that need a good start. In dairies it's a mixed ration, mostly from imported hay, with a nutritionist behind it. Hens and broilers get compound feed from big mills. It's all calculated already. What's missing there is usually little, and often it's nothing.</p>
-                <p>Where there's a gap you can name it: vitamin A in a certain phase, cold, heat in August, a change of roughage because a ship came from somewhere else.</p>
-                <p>The importer checks with the authority: is each ingredient on the permitted list, is the product registered, is the establishment accepted, which quarantine papers, what has to be in Korean on the label. We supply composition, specification, batch analysis. If an ingredient isn't on the list that's the end of it.</p>
-                <p>Foot-and-mouth, bird flu, lumpy skin: disinfect, vaccinate, report.</p>
-                <p>Pigs, dogs, horses: not on our labels.</p>
-                <p>Take a bite. On the kitchen table there are eleven saucers, the uncle's sitting in front of them with two spoons, working his way through. This one's good for the coat! This one's for the horns! The nephew, he's the ox, has got his cheeks full of clay. Where's the rice? asks the grandmother. No room for it, says the uncle. She lifts up the tablecloth by one corner, and all eleven slide on to the bench. Now there's a bowl. A big one. Straw, and what belongs to it. He eats, for a quarter of an hour, nobody speaks. Then the girl holds up the list from the feed mill: that's in there, that's in there, that too. The vet pushes one single saucer back. That one, until March. The uncle looks at the ten others. What about these? She turns them over, one by one, like at cards: finished in May, finished last year, no label, that's furniture polish. In a side street there's a place with four tables. The old woman there knows who leaves what. For one customer she leaves out the little fish, for twenty years now. One day he asked if he might have them after all. She looked at him, sat down, and wanted to know what had happened.</p>
-                <p>One saucer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements don't fill anybody. Which of yours is furniture polish?</p>
+                <h2>Choosing Supplements for Korean Farms</h2>
+                <p>Most farms around the capital and in the provinces buy feed that already contains vitamins and trace elements. A second product with the same content adds cost and may do harm. The first task of an animal feed supplements manufacturer in Seoul's market is therefore to provide a full nutrient list that can be placed beside the present feed. If nothing is missing, the correct advice is to buy nothing.</p>
+                <p>Hanwoo cattle show how different the needs can be within one breed. Breeding cows eat much rice straw, calves need early starter and fattening steers receive concentrate for many months under a precise plan. Vitamins that suit a pregnant cow may disturb the programme of a steer. The species alone is not enough information, so always give the production stage as well.</p>
+                <p>Permission depends on ingredients. The importer checks with the competent authority which feed materials and additives may be used, how the product is classed and which details the Korean label must show. Herbal extracts, live cultures and animal-derived materials need particular attention. We share composition, specification and batch analysis, and we do not claim Korean registration.</p>
+                <p>Roughage is a large part of the import bill for many farms, and its quality is not constant. A new shipment of hay may bring less protein or more potassium than the last. Laboratory analysis of each lot gives the nutritionist a real basis. It also prevents a supplement from being blamed for a change that came with the hay.</p>
+                <p>Seasonal planning works better than quick reactions. In summer, prepare ventilation, water points and night feeding before the rainy season starts. In winter, protect water pipes, provide dry bedding and allow for the additional energy that calves use to stay warm. After that, vitamins, electrolytes or rumen support can be considered for a limited time.</p>
+                <p>Disease control has priority over trade. Foot-and-mouth disease and avian influenza can lead to movement limits, disinfection and vaccination measures ordered by the authorities. Deliveries and farm visits have to respect them. No feed supplement protects a herd or flock from these infections.</p>
+                <p>Continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk production, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for Hanwoo and goats or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for eggs and meat birds. Animal feed supplements are most convincing when their place in the full ration can be shown on one page.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Seoul</h2>
-                <p>What's in the compound feed, what's on your shelf? An animal feed supplements supplier in Seoul asks for both lists. Species, stage, head, importer.</p>
-                <p>Co-ops look after many barns with one formula. Animal feed supplements have to fit into that, not stand beside it.</p>
-                <p>Dry, cool, first in, first out.</p>
-                <p>On the same table:</p>
+                <p>Send photographs of the current feed labels together with species, stage and number of animals. An animal feed supplements supplier in Seoul can then point out overlaps before recommending anything.</p>
+                <p>Cooperatives may collect the needs of many small farms in one order. Animal feed supplements can be packed in units that a single family farm uses within a few weeks.</p>
+                <p>Write the opening date on each pack.</p>
+                <p>Choose by production system:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>A saucer with your own pattern: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Cooperatives with a brand of their own can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label options</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Seoul</h2>
-                <p>We make and test in India, and only there. If you need an animal feed supplements exporter in Seoul, send your importer the ingredient list first, it answers most questions by itself.</p>
-                <p>The next table: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Empty? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Manufacture and testing take place in India, while a Korean importer is responsible for entry and sale. Buyers who require an animal feed supplements exporter in Seoul should first send the ingredient questions raised by this importer.</p>
+                <p>Our order procedure is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Not sure whether a product is needed? <a href="../contact-us.php" title="Contact Us">Share your feed labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is any of it made in Korea?</span>
+                        <span>Are the products made in Korea?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Varah produces them at Pilkhani, Saharanpur, Uttar Pradesh, India, and has no plant or office in Seoul.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can an unlisted ingredient be used?</span>
+                        <span>What happens if an ingredient is not permitted?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Then the formula has to be changed or left alone. The importer decides with the authority.</p>
+                        <p>The formula has to be changed or the product cannot be supplied. The importer clarifies this with the authority.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do compound-fed cattle need supplements?</span>
+                        <span>Do cattle on compound feed need supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often nothing, sometimes one thing. An animal feed supplements supplier in Seoul should compare the lists first.</p>
+                        <p>Often they do not. An animal feed supplements supplier in Seoul should compare the nutrient lists before answering.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I start?</span>
+                        <span>What should the first message contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Send feed label, species, stage, importer. Contact us as an animal feed supplements exporter in Seoul with those.</p>
+                        <p>Feed label, species, stage and importer. Contact us as an animal feed supplements exporter in Seoul with these four details.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is any of it made in Korea?",
+      "name": "Are the products made in Korea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Varah produces them at Pilkhani, Saharanpur, Uttar Pradesh, India, and has no plant or office in Seoul."
       }
     },
     {
       "@type": "Question",
-      "name": "Can an unlisted ingredient be used?",
+      "name": "What happens if an ingredient is not permitted?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Then the formula has to be changed or left alone. The importer decides with the authority."
+        "text": "The formula has to be changed or the product cannot be supplied. The importer clarifies this with the authority."
       }
     },
     {
       "@type": "Question",
-      "name": "Do compound-fed cattle need supplements?",
+      "name": "Do cattle on compound feed need supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often nothing, sometimes one thing. An animal feed supplements supplier in Seoul should compare the lists first."
+        "text": "Often they do not. An animal feed supplements supplier in Seoul should compare the nutrient lists before answering."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I start?",
+      "name": "What should the first message contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Send feed label, species, stage, importer. Contact us as an animal feed supplements exporter in Seoul with those."
+        "text": "Feed label, species, stage and importer. Contact us as an animal feed supplements exporter in Seoul with these four details."
       }
     }
   ]

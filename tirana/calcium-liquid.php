@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tirana | Varah Healthcare";
-  $description = "Calcium liquid from India for Tirana dairies, egg farms, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Tirana dairy farms, veterinary pharmacies and egg farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Tirana,Calcium Liquid supplier in Tirana,Calcium Liquid exporter in Tirana,Third party manufacturing of calcium liquid in Tirana,Private label calcium liquid in Tirana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tirana</h1>
-                    <p class="vpro-product-subtitle">On Every House That's Being Built There's a Teddy Bear Hanging From the Top, Faded, With One Eye, So That Envy Looks at It and Not at the House</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Four floors, still without windows, and up on an iron rod dangles a rabbit in the rain. Or a scarecrow in grandfather's jacket. It's always been done like that, it does no harm. But if you ask the foreman what's holding up the floor he points at something else: at the props, steel ones, one every metre, until the concrete's hard. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tirana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>In a small herd, losing one good cow after calving is a serious setback. Most cases of milk fever can be made less likely by suitable feeding before birth and careful observation afterwards. For dairy farms, veterinary pharmacies, egg producers and importers that need a calcium liquid manufacturer in Tirana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3 and B12.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> For at-risk dairy cows, on veterinary advice</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label includes them</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Teddy bear or prop?</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Building Site, Looking Up</h2>
-                    <p class="vpro-science-desc">Is that a rabbit?</p>
+                    <h2 class="vpro-science-title">Information for the Pharmacy Counter</h2>
+                    <p class="vpro-science-desc">Ask these points before selling calcium.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Teddy Bear</h3>
-                                <p>A bottle for every cow, just in case.</p>
+                                <h3>Date of Calving</h3>
+                                <p>Oral calcium belongs around calving, and timing follows the label.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Prop</h3>
-                                <p>A dose for the right one, at the right time.</p>
+                                <h3>Standing and Swallowing</h3>
+                                <p>If the cow cannot do both, the owner needs a veterinarian and not a bottle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Concrete</h3>
-                                <p>Her own supply. It takes days to set.</p>
+                                <h3>Earlier Cases</h3>
+                                <p>Previous milk fever places her in the risk group.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pour,<br>Prop, Remove</h2>
+      <h2>Feeding Before<br>and After Birth</h2>
       <p>
-        One every metre.
+        Lucerne changes its role within a few days.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pour</h3>
+        <h3>Step 1: Before Calving</h3>
         <p>
-          Lay firm feeding down before calving.
+          Use grass hay, straw or maize silage in a balanced dry-cow ration.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Prop</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Support those at risk on the first day.
+          Provide a clean pen, water and regular observation.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Remove</h3>
+        <h3>Step 3: In Milk</h3>
         <p>
-          Stop when her own supply is carrying.
+          Bring lucerne and concentrate back gradually.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is Yours Hanging, or Is It Holding?</h2>
-                <p>Many people give calcium the way you hang up a teddy bear: to feel better. A calcium liquid manufacturer in Tirana's market asks the foreman. Which floor's in danger? The old cow, fourth calf and up, with twenty litres or more, one who's been down before. The vet writes the list. For those a dose once she's calved, standing and swallowing, and one more by the label. After two, three days her own bones and gut take over, and the prop goes.</p>
-                <p>A heifer or a hill cow with six litres needs no prop. Take the money for hay.</p>
-                <p>If she's down the floor's collapsed. Then neither bear nor prop, only a vet with a drip, slowly, and somebody to hold her head up.</p>
-                <p>The concrete gets mixed three weeks before. Lucerne's full of calcium and potassium, and it's fed a lot here, so for dry cows hay and maize silage instead, with some magnesium. After calving she can have it back.</p>
-                <p>Layers: coarse limestone towards evening, D3, light. The liquid for the few days on the label, if it names hens.</p>
-                <p>Calcium Gold's got 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. Whether these plants are allowed the importer asks.</p>
-                <p>Is that a rabbit? On the shed roof the uncle's hung up eleven teddies, for the cow, against everything. She's lying underneath, that's the nephew in a brown jumper, number five, she calved at noon. She's wobbling. The uncle hangs up a twelfth. The grandmother's looking at the ceiling, she's looking at the cow, she's looking at him. What's holding here? The rabbit? he says, quite quietly. The girl comes with a pole, it's taller than she is. Where to? The vet's knocking: not there, that's new, that one's holding. There! Up against it, turn it, tight. That's one. In the evening one more, she's got it on her slip. And no lucerne to a dry one again, that's how it got soft. Day two: she's knocking. Day three: tock, it's hard. Away with the pole. She's standing. The rabbit's allowed to stay. On one house the bear was still hanging there when the people had been living in it for thirty years. It had no more fur. The son wanted to take it down for the wedding. His mother said nothing, she held the ladder. Up there he saw that somebody had sewn its ear back on, twice, with blue wool. He came down again without it. It does no harm, he said.</p>
-                <p>The concrete: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a prop for two or three days. What's holding at yours?</p>
+                <h2>Reducing Milk Fever in Small Dairy Herds</h2>
+                <p>Milk production needs a large amount of calcium from the first milking. The cow must release part of it from her bones, and this process takes time to start. A pharmacy that works with a calcium liquid manufacturer in Tirana should explain this simply. The bottle can support a selected cow, but preparation during the last weeks of pregnancy has more influence.</p>
+                <p>Lucerne is a common forage on the lowland and very useful in milk. Before calving, however, its calcium and potassium can make adaptation harder. Farmers should not solve this by letting the cow go hungry. Another clean forage and a balanced dry-cow mineral can replace part of the lucerne until she has calved.</p>
+                <p>Not all cows need extra calcium. First-calf heifers have a low risk, and a cow giving modest milk on good hay may manage well. Older, high-producing animals and those with earlier milk fever should be discussed with the veterinarian. Record each dose and the reason for it.</p>
+                <p>Safe administration is essential. The cow should stand quietly with her head only slightly raised. Pour in small portions behind the front teeth at the side of the mouth and wait until she swallows. Coughing means stop. Fluid in the lungs can turn a manageable problem into a fatal one.</p>
+                <p>A cow that is down, cold, bloated or hardly reacting needs a veterinarian without delay. Nothing may be given by mouth. Keep her chest upright, remove other animals and protect her from rain or sun. Intravenous calcium is a veterinary procedure, because incorrect speed or dose can stop the heart.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml, while Calcium Xtrapower contains 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are included in both. In layers, thin shells should first lead to checks of feed, limestone, heat, age and disease. The label decides whether a liquid can be used for hens.</p>
+                <p>Daily supply is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and egg quality under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Sold with the right questions, calcium liquid can help prepared farms without giving anyone a false sense of security.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tirana</h2>
-                <p>How many calves, how many litres, was there lucerne before? A calcium liquid supplier in Tirana knocks on the ceiling with that. For hens cracks, age, lime.</p>
-                <p>Pharmacies often sell hope. Calcium liquid with a list from the vet beside it's something different.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>On the same site:</p>
+                <p>Pharmacies should estimate how many customers keep older dairy cows and when most calvings occur. A calcium liquid supplier in Tirana can then suggest strengths and packs for a sensible stock.</p>
+                <p>Heat in delivery vehicles is a real concern during summer. Calcium liquid should travel in closed cartons, away from direct sun, and be moved into a cool room on arrival.</p>
+                <p>Place the veterinarian's emergency number beside the product.</p>
+                <p>Other items linked to milk and eggs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might put up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Pharmacy groups may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an own-label calcium product</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tirana</h2>
-                <p>A feed for reducing milk fever may have special label rules to follow, so the importer should ask about precisely that purpose. If you need a calcium liquid exporter in Tirana, send the text first and order after.</p>
-                <p>Down the scaffolding: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Rabbit? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks vitamins, plant ingredients, claims and target species for Albania. Ask a calcium liquid exporter in Tirana's market for the full composition of both strengths before deciding which one to register.</p>
+                <p>Shipping preparation is found on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For composition and pack options, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to all of them, just in case?</span>
+                        <span>Should every cow receive calcium as a precaution?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It's of little use and costs money. Let the vet name the cows at risk.</p>
+                        <p>No. Let a veterinarian identify the cows at risk by age, yield and history, and improve feeding before calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is lucerne bad before calving?</span>
+                        <span>Is lucerne unsuitable before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For cows at risk often yes, because of calcium and potassium. Give hay and maize silage then, lucerne afterwards.</p>
+                        <p>Large amounts often are, because of calcium and potassium. Use a balanced dry-cow ration and return to lucerne after calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>The cow's lying down and she's cold. What now?</span>
+                        <span>What should be done if a cow lies down and feels cold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A vet at once, nothing by mouth. A calcium liquid supplier in Tirana can't give a drip.</p>
+                        <p>Call a veterinarian at once and give nothing by mouth. A calcium liquid supplier in Tirana cannot replace emergency treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How's it packed?</span>
+                        <span>Which pack sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tirana.</p>
+                        <p>Sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tirana to discuss the right mix.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I give it to all of them, just in case?",
+      "name": "Should every cow receive calcium as a precaution?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's of little use and costs money. Let the vet name the cows at risk."
+        "text": "No. Let a veterinarian identify the cows at risk by age, yield and history, and improve feeding before calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Is lucerne bad before calving?",
+      "name": "Is lucerne unsuitable before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For cows at risk often yes, because of calcium and potassium. Give hay and maize silage then, lucerne afterwards."
+        "text": "Large amounts often are, because of calcium and potassium. Use a balanced dry-cow ration and return to lucerne after calving."
       }
     },
     {
       "@type": "Question",
-      "name": "The cow's lying down and she's cold. What now?",
+      "name": "What should be done if a cow lies down and feels cold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A vet at once, nothing by mouth. A calcium liquid supplier in Tirana can't give a drip."
+        "text": "Call a veterinarian at once and give nothing by mouth. A calcium liquid supplier in Tirana cannot replace emergency treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "How's it packed?",
+      "name": "Which pack sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tirana."
+        "text": "Sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tirana to discuss the right mix."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Yaoundé | Varah";
-  $description = "Dairy cattle feed supplements from India for Yaoundé dairy farms, projects, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements for Yaoundé dairy farms, projects, vets and importers from Varah Healthcare, India: energy, calcium, udder and breeding.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Yaoundé,Dairy Cattle Feed Supplements supplier in Yaoundé,Dairy Cattle Feed Supplements exporter in Yaoundé,Third party manufacturing of dairy cattle feed supplements in Yaoundé,Private label dairy cattle feed supplements in Yaoundé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Yaoundé</h1>
-                    <p class="vpro-product-subtitle">He Was Thirty-Eight, Had Already Had His Farewell Match, and Was Living on an Island When the Phone Rang, and Then He Scored Four Goals at the World Cup and Danced With the Corner Flag</p>
+                    <p class="vpro-product-subtitle">Better Longevity, Forage Use and Calving Care for Cameroonian Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>They'd laughed at him. An old man! They only sent him on in the second half. But he knew where the ball was going to come down, before it knew itself. Hand on his hip, a wiggle by the flag. All over the world children copied it in their back yards. Nobody asked how old he was any more. For dairy farms, projects, vets and importers that need a dairy cattle feed supplements manufacturer in Yaoundé, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Cameroon has traditional zebu milk herds and smaller farms with improved or crossbred cows, especially where grass and climate are favourable. A cow becomes profitable when she stays healthy for several lactations. For dairy farms, development projects, vets and importers that need a dairy cattle feed supplements manufacturer in Yaoundé, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For small dairies, highland farms, herders selling milk and projects</li>
-                            <li><i class="fas fa-check"></i> For planted grass, silage, maize, cottonseed cake and brewers grains</li>
-                            <li><i class="fas fa-check"></i> For heat, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> In the second half</li>
+                            <li><i class="fas fa-check"></i> For crossbred dairies, zebu herds and projects</li>
+                            <li><i class="fas fa-check"></i> Energy, calcium, udder and fertility support</li>
+                            <li><i class="fas fa-check"></i> Plans adapted to body condition and lactation</li>
+                            <li><i class="fas fa-check"></i> Suitable for review by a vet or nutritionist</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Substitutes' Bench</h2>
-                    <p class="vpro-science-desc">He's too old.</p>
+                    <h2 class="vpro-science-title">Why Productive Cows Leave the Herd Early</h2>
+                    <p class="vpro-science-desc">Knowing the reason helps to set priorities.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Old Striker</h3>
-                                <p>A cow in her fifth lactation. Your best.</p>
+                                <h3>Infertility</h3>
+                                <p>Low energy, infection and heat stress can delay the next calf.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bench</h3>
-                                <p>The dry period. Real rest, sixty days.</p>
+                                <h3>Lameness</h3>
+                                <p>Wet floors and untrimmed hooves reduce feeding and milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Corner Flag</h3>
-                                <p>A calf a year. That's worth a dance.</p>
+                                <h3>Udder Disease</h3>
+                                <p>Poor hygiene and late treatment can damage a quarter permanently.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rest,<br>Warm Up, Score</h2>
+      <h2>Protecting the Next<br>Lactation</h2>
       <p>
-        Hand on your hip.
+        Preparation starts before the present one ends.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rest</h3>
+        <h3>Step 1: Dry Off Correctly</h3>
         <p>
-          Dry her off properly, in good condition.
+          Follow a vet's plan and allow a suitable rest period.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Warm Up</h3>
+        <h3>Step 2: Control Condition</h3>
         <p>
-          Bring her to milking feed step by step.
+          Avoid both weight loss and excess fat before calving.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Score</h3>
+        <h3>Step 3: Observe After Birth</h3>
         <p>
-          Feed the peak, and spare her legs.
+          Check appetite, temperature, milk, dung and discharge.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Sitting on Your Bench?</h2>
-                <p>With a good cow the best years are the fourth to the sixth. Most don't get that far, because of feet, udder, no calf. A dairy cattle feed supplements manufacturer in Yaoundé's market asks how old the oldest one is, and what she gets on the bench.</p>
-                <p>Sixty days dry, shade, grass, no cake to speak of. Two weeks before calving a bit of milking feed. A crossbred with ten, fifteen litres in the highlands can do that for years. An imported one in the damp lowland, with ticks and tsetse flies, hardly ever, ask a vet before you buy one.</p>
-                <p>Grass: Brachiaria, Napier, cut young. Silage for January. Brewers grains fresh. Cottonseed cake in moderation. Water all the time.</p>
-                <p>If an old striker gets thin after calving in spite of a full trough, protected fat may help her through a few weeks, on calculation.</p>
-                <p>Hooves: dry standing, trimmed. Udder: clean cloth, strip cup, dip. The udder item we make is a feed, and heals nothing.</p>
-                <p>He's too old! In the yard it's the final. On the bench sits the cow, that's the nephew in a black and white sheet, with a grey beard glued on, he's in his fifth lactation. The uncle's the trainer, he's only sending on young ones, eleven of them, one's having her first calf and falls over the ball. Nil-nil. He's asleep, that one, says the uncle. He's resting, says the grandmother, that's something else. Sixty days, I've been counting. The girl's massaging his hooves. A little warm-up: a handful, two handfuls, nice and slow. On Saturday he calves. Now! He gets up, he doesn't run, he walks to where the ball's coming down. Fifteen litres. The vet's calling from the touchline: he's giving more than he's eating, a ladle out of this tin, eight weeks, then he can manage by himself. One-nil. Two-nil. He's got one hoof on his hip by the washing pole. The uncle's cut the beard off and stuck it on himself. A little boy had practised that dance back then in front of the television, he was four. Later he had a bakery. One day an old man came in and bought two loaves, tall, white-haired, he paid and went to the door. The baker's hands were covered in flour. He didn't say anything. He put one hand on his hip. The old man looked at him through the glass, from outside. Then he looked left and right. The street was empty. He gave a wiggle.</p>
-                <p>On the bench too: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are eight weeks in the second half. How old's your best?</p>
+                <h2>Feeding for More Lactations per Cow</h2>
+                <p>Buying a replacement cow costs more than keeping a good cow healthy. Farms comparing a dairy cattle feed supplements manufacturer in Yaoundé should therefore begin with their culling records. Note age, last calving, yield and the reason each cow left. If most animals leave because of feet or infertility, an extra feed product will not solve the main problem.</p>
+                <p>Brachiaria, Napier grass and suitable legumes can provide a strong forage base when they are cut young. Conserve surplus growth as silage or hay for drier months, provided weather allows safe work. Silage has to be chopped, compacted and sealed well. Mouldy material should be removed, because it can reduce appetite and cause illness.</p>
+                <p>Cottonseed cake from the north and brewers' grains near urban areas can add protein. Both should be introduced slowly and balanced by an adviser. Fresh grains spoil quickly, while cottonseed cake must be limited according to the full ration. Young calves should not be fed cottonseed products without specialist advice because of gossypol.</p>
+                <p>A dry period of about 60 days is common for dairy cows. Thin animals need special planning, but sudden heavy feeding before birth is risky. A calcium-rich mineral may be unsuitable for high-yielding cows shortly before calving. Good forage, clean water, space and a carefully designed dry-cow ration protect the start of lactation.</p>
+                <p>After birth, raise concentrate gradually as appetite improves. A selected cow with rapid weight loss may receive an energy product when the ration has been checked. Fever, foul discharge, a swollen udder or refusal to eat calls for veterinary examination. Our udder and uterine products give nutritional support and do not treat infection.</p>
+                <p>Humid lowland farms should plan for ticks, tsetse-borne disease and heat. Cooler highland farms may use higher-yielding crosses, but they still need disease control and enough forage. Choose the breed after assessing feed and veterinary services. A smaller herd with regular calving can perform better than a larger herd that is often short of grass.</p>
+                <p>For daily feeding compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Dairy cattle feed supplements give the strongest support when they protect the condition of a cow before her health and fertility begin to decline.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to highland, lowland and small dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Yaoundé</h2>
-                <p>Lactation number, dry days, feet: a dairy cattle feed supplements supplier in Yaoundé looks along the bench first. Then litres and grass.</p>
-                <p>Projects hand out young heifers and forget the old ones. Dairy cattle feed supplements should be kept for those who've earned them.</p>
-                <p>Shaded, dry, shut.</p>
-                <p>In the same team:</p>
+                <p>Please give region, breed type, herd size, milk yield, forage and the main reasons for culling. A dairy cattle feed supplements supplier in Yaoundé can then suggest products that match the production system.</p>
+                <p>Projects should collect the same information before cows are distributed. Dairy cattle feed supplements can be budgeted later, once feed supply, housing and veterinary visits have been arranged.</p>
+                <p>Keep cow records and product directions in the milking area.</p>
+                <p>Products connected with dairy performance:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Projects might send on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Cooperatives may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy range under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Yaoundé</h2>
-                <p>The north-western and Adamawa dairies are a long way from the port, and roads close in the rains. If you need a dairy cattle feed supplements exporter in Yaoundé, let it arrive before June.</p>
-                <p>Extra time: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Too old? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Request separate composition sheets for powders, liquids and herbal items. If you need a dairy cattle feed supplements exporter in Yaoundé, ask the importer to confirm label languages, ingredients and permitted claims for each one.</p>
+                <p>Dispatch planning is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you want support for dry or fresh cows? <a href="../contact-us.php" title="Contact Us">Send the herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long should the dry period be?</span>
+                        <span>How long should the dry period last?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About sixty days, with shade, clean ground and plain feed. Thin cows may need more.</p>
+                        <p>About 60 days is common, with shade, clean ground and a suitable dry-cow ration. A vet can adjust it for an individual cow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why don't my cows get old?</span>
+                        <span>Why do cows leave the herd at a young age?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually feet, udder, ticks or no calf. A vet can go through your culling list with you.</p>
+                        <p>Frequent reasons are infertility, lameness and mastitis. Review culling records with a vet to find the main cause on your farm.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a product for a longer life?</span>
+                        <span>Can a supplement extend the productive life of a cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Yaoundé can only support a cow that's well looked after.</p>
+                        <p>It cannot do so alone. A dairy cattle feed supplements supplier in Yaoundé can support a cow that also receives good feed and health care.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply projects?</span>
+                        <span>Can development projects be supplied?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Yaoundé.</p>
+                        <p>Yes, through an authorised importer. A dairy cattle feed supplements exporter in Yaoundé can prepare data and pack options for the project team.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long should the dry period be?",
+      "name": "How long should the dry period last?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About sixty days, with shade, clean ground and plain feed. Thin cows may need more."
+        "text": "About 60 days is common, with shade, clean ground and a suitable dry-cow ration. A vet can adjust it for an individual cow."
       }
     },
     {
       "@type": "Question",
-      "name": "Why don't my cows get old?",
+      "name": "Why do cows leave the herd at a young age?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually feet, udder, ticks or no calf. A vet can go through your culling list with you."
+        "text": "Frequent reasons are infertility, lameness and mastitis. Review culling records with a vet to find the main cause on your farm."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a product for a longer life?",
+      "name": "Can a supplement extend the productive life of a cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Yaoundé can only support a cow that's well looked after."
+        "text": "It cannot do so alone. A dairy cattle feed supplements supplier in Yaoundé can support a cow that also receives good feed and health care."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply projects?",
+      "name": "Can development projects be supplied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Yaoundé."
+        "text": "Yes, through an authorised importer. A dairy cattle feed supplements exporter in Yaoundé can prepare data and pack options for the project team."
       }
     }
   ]

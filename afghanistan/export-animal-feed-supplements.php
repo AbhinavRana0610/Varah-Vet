@@ -1,5 +1,5 @@
 <?php $page_title = "Export Animal Feed Supplier in Afghanistan | Varah";
-  $description = "Export animal feed supplements from India for Afghanistan importers. Varah Healthcare provides formula data, label drafts, sealed packs and tests.";
+  $description = "Export animal feed supplements from India for Afghanistan importers. Varah Healthcare provides formula data, label drafts, sealed packs and batch tests.";
   $keyword = "Export Animal Feed Supplements manufacturer in Afghanistan,Export Animal Feed Supplements supplier in Afghanistan,Export Animal Feed Supplements exporter in Afghanistan,Third party manufacturing of export animal feed supplements in Afghanistan,Private label export animal feed supplements in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">Two Boys Bowl With a Tennis Ball Wrapped in Sticky Tape, the Wicket's a Stack of Bricks, They Learned It in a Camp Far From Home, and Later One of Them Played at the World Cup</p>
+                    <p class="vpro-product-subtitle">From Legal Review to Batch Papers for a Landlocked Livestock Market</p>
 
                     <div class="vpro-product-features">
-                        <p>With tape on one side it swings. Nobody'd shown them that, they'd worked it out. There were three bats for forty boys. On television they saw how the great ones do it, on a set that ran off a car battery. An umpire they had too, someone's strict little sister. Out is out, she said. For companies that need an export animal feed manufacturer in Afghanistan, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Afghanistan depends on overland transit or air freight for imported goods, and conditions can change at short notice. A reliable order therefore begins with written answers on law, payment, insurance and transport. For importers, feed mills and dealers that need an export animal feed manufacturer in Afghanistan, VARAH HEALTHCARE prepares cattle, livestock and poultry products in India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, dealers and aid buyers</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, dealers and organisations</li>
                             <li><i class="fas fa-check"></i> Law, sanctions, bank and transport checked first by the buyer</li>
-                            <li><i class="fas fa-check"></i> Then permit, label, halal evidence, papers</li>
-                            <li><i class="fas fa-check"></i> Out is out</li>
+                            <li><i class="fas fa-check"></i> Then permits, label, evidence and documents</li>
+                            <li><i class="fas fa-check"></i> No production before all approvals</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of a Stack of Bricks</h2>
-                    <p class="vpro-science-desc">Howzat!</p>
+                    <h2 class="vpro-science-title">Division of Responsibilities</h2>
+                    <p class="vpro-science-desc">Clear roles prevent false expectations.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Umpire</h3>
-                                <p>The law. What they say goes, no arguing.</p>
+                                <h3>Buyer</h3>
+                                <p>Obtains independent advice on law, sanctions, payment and insurance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tape</h3>
-                                <p>Good packing. It makes a plain thing hold.</p>
+                                <h3>Importer</h3>
+                                <p>Handles product class, permits, label approval, customs and sale.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pitch</h3>
-                                <p>The way there. It's uneven, so look first.</p>
+                                <h3>Varah Healthcare</h3>
+                                <p>Makes, tests, codes and packs the agreed goods and prepares batch papers.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Bowl, Field</h2>
+      <h2>Checks, Approval<br>and Dispatch</h2>
       <p>
-        And no shouting.
+        The sequence stays the same for every product.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Get the legal answer before the toss.
+          All parties receive written confirmation that the trade may proceed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bowl</h3>
+        <h3>Step 2: Agree</h3>
         <p>
-          Prepare goods and papers with one text.
+          Formula, sample, label and contract terms are signed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Field</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Let the importer receive and store them.
+          The tested batch is packed and handed over with its documents.
         </p>
       </div>
     </div>
@@ -198,13 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Has the Umpire Nodded?</h2>
-                <p>In this game the umpire comes before the ball. An export animal feed manufacturer in Afghanistan's trade network starts with a question that the buyer has to clear up with advisers of their own: may this be bought, paid for, insured and carried, with these partners, now? Sanctions, banking rules, insurance, transport. We don't advise on that, we don't suggest a way round, and we check separately whether we can accept at all. If one of them says no it's no.</p>
-                <p>If they've nodded it goes on. The importer finds out which ministry's responsible, whether each item needs registering, which certificate they want to see, veterinary, origin, free sale, and which language: Dari, Pashto, both? If proof of halal's wanted that's done item by item, and before production, since a gelatine or a hydrolysate can decide it.</p>
-                <p>The land's got no coast. Goods cross somebody else's, and which way, when, with whom, that's for the buyer's forwarder.</p>
-                <p>What we can do: composition, specification, batch analysis, origin, invoice, packing list. Inner liner, carton, strong tape. Powder rather than bottles in winter. A long best-before date, as waiting's part of it.</p>
-                <p>Howzat! In the yard there's a stack of bricks, in front of it the uncle with a bat as big as a door. He's got eleven balls, he wants to play them all at the same time. The crate, that's the nephew in cardboard, is the next ball. Stop, says a voice. On an upturned bucket sits the girl, very straight, she's got a hat on. Has anybody asked me? The uncle lowers his bat. She opens a notebook. Is he allowed to be bought? That's what the man with the glasses says, he's looked it up for a week. Paid for? Insured? Is somebody driving? Four fingers. At the third she waits a long time, a cat walks across the pitch. All right, she says. Now the grandmother winds tape round the nephew, twice, tight. The vet sticks a sheet on him, the same thing's on it as on his tummy. Bowl! He rolls, he bumps over a stone, he's lying at the wicket, in one piece. A coach had once been given a real ball for his boys, red leather, brand new. They'd passed it round and smelled it. Nobody'd wanted to be the first to bowl with it. It lay in its box on the shelf for two years. When the oldest of them went off to the national team they gave it to him. He sent it back from his first match, with scratches, and a stain of grass. On the box it said: now it works.</p>
-                <p>If the finger's up: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Who's umpire for your export animal feed?</p>
+                <h2>What Buyers Should Settle Before an Order</h2>
+                <p>An export animal feed manufacturer in Afghanistan's trade network cannot decide whether a buyer is allowed to trade. That question belongs to the buyer's qualified advisers. They should examine the goods, all companies and persons involved, the bank, the insurer and the carrier. We carry out a separate check on our side. A negative answer from any party ends the process, and we suggest no other route.</p>
+                <p>After a positive result, the importer asks the competent authority about each product. A mineral powder, a herbal liquid and a vitamin sachet may be treated differently. The importer should request a written list of necessary certificates and find out whether documents must be translated or legalised. Guessing at this stage can delay a complete shipment.</p>
+                <p>Halal evidence is a frequent subject. It has to be requested for the individual product before production begins, because the source of one ingredient or carrier may be decisive. We report what evidence is available and what is not. No halal wording should be printed until the importer has accepted the document.</p>
+                <p>The country has no coast, so goods cross the territory of at least one neighbour when they travel by land. The buyer's forwarder judges which connection is lawful and working at the time. Packing has to match that plan. We need the number of handovers, expected temperatures and any limits on carton weight.</p>
+                <p>Cold mountain sections can freeze liquids, and summer heat can damage vitamins in a parked lorry. Powders in sealed inner bags are less sensitive than bottles during winter. Choose products with enough remaining shelf life, since transit, inspection and distribution to the provinces may each take additional time.</p>
+                <p>The contract should say what happens when a permit is delayed, a border closes or goods are damaged. State the delivery term, insurance, payment conditions and the place where risk changes. We can supply specification, batch analysis, invoice, origin details and packing list for the agreed goods.</p>
+                <p>Products with simple use are often suitable for a first review, for instance <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Each export animal feed order should be checked as a new case, even when the item was accepted before.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Composition and analysis for every item</li>
@@ -222,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Afghanistan</h2>
-                <p>An export animal feed supplier in Afghanistan's trade network waits for the buyer's written result of the checks. Then importer, item, species, volume, pack.</p>
-                <p>Aid buyers have rules of their own for tenders. Export animal feed under those needs their papers as well, so send us the list whole.</p>
-                <p>Tape round it twice.</p>
-                <p>In the same team:</p>
+                <p>Your enquiry should contain the importer, product, species, yearly volume, destination and a summary of completed checks. An export animal feed supplier in Afghanistan's trade network can then state which product data are available.</p>
+                <p>Organisations that distribute goods through field projects should mention this at the beginning. Export animal feed packs for training use may need simpler labels and a different size.</p>
+                <p>Send official requests in their original form with a translation.</p>
+                <p>Product groups for discussion:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and field units.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For small dairies.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your colours on the ball: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills with a known name may also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Afghanistan</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Afghanistan's trade network, we answer for goods and papers as far as dispatch, if the order can be accepted. Permission, payment route, transit, insurance and sale are the buyer's business.</p>
-                <p>No finger, no ball.</p>
-                <p>Howzat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The agreed goods and their batch papers are our part of the work. As an export animal feed exporter in Afghanistan's trade network, we do not decide on permits, customs or border procedures and give no arrival date.</p>
+                <p>Clear written approvals make the following order easier to prepare.</p>
+                <p>Do you have the importer's list? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -263,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can you tell us whether trade's allowed?</span>
+                        <span>Can you tell us whether the trade is allowed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Get legal advice of your own on sanctions, payment, insurance and transport, before you order.</p>
+                        <p>No. Get your own legal advice on sanctions, payment, insurance and transport before you order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which route would you use?</span>
+                        <span>Which transport route do you recommend?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None that we suggest. Your forwarder judges that on the current position.</p>
+                        <p>We do not recommend one. Your forwarder has to judge the lawful and available options at the time of dispatch.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we have halal evidence?</span>
+                        <span>Can we receive halal evidence?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask item by item before ordering. An export animal feed supplier in Afghanistan's trade network should say what it has and what it hasn't.</p>
+                        <p>Ask for each item before ordering. An export animal feed supplier in Afghanistan's trade network should state clearly which documents exist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you do small loads?</span>
+                        <span>Can several products share one load?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps combined, if all's been cleared. Contact us as an export animal feed exporter in Afghanistan's trade network.</p>
+                        <p>Possibly, if every item has been cleared. Contact us as an export animal feed exporter in Afghanistan's trade network with your product list.</p>
                     </div>
                 </div>
             </div>
@@ -312,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can you tell us whether trade's allowed?",
+      "name": "Can you tell us whether the trade is allowed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Get legal advice of your own on sanctions, payment, insurance and transport, before you order."
+        "text": "No. Get your own legal advice on sanctions, payment, insurance and transport before you order."
       }
     },
     {
       "@type": "Question",
-      "name": "Which route would you use?",
+      "name": "Which transport route do you recommend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None that we suggest. Your forwarder judges that on the current position."
+        "text": "We do not recommend one. Your forwarder has to judge the lawful and available options at the time of dispatch."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we have halal evidence?",
+      "name": "Can we receive halal evidence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask item by item before ordering. An export animal feed supplier in Afghanistan's trade network should say what it has and what it hasn't."
+        "text": "Ask for each item before ordering. An export animal feed supplier in Afghanistan's trade network should state clearly which documents exist."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you do small loads?",
+      "name": "Can several products share one load?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps combined, if all's been cleared. Contact us as an export animal feed exporter in Afghanistan's trade network."
+        "text": "Possibly, if every item has been cleared. Contact us as an export animal feed exporter in Afghanistan's trade network with your product list."
       }
     }
   ]

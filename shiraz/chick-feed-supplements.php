@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Shiraz | Varah Healthcare";
-  $description = "Chick feed supplements from India for Shiraz hatcheries, broiler and layer farms, village keepers and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Shiraz hatcheries, poultry farms and village keepers. Varah Healthcare offers early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Shiraz,Chick Feed Supplements supplier in Shiraz,Chick Feed Supplements exporter in Shiraz,Third party manufacturing of chick feed supplements in Shiraz,Private label chick feed supplements in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">On the Longest Night of the Year Nobody Goes to Bed, They Sit Round the Heater With Pomegranates and Watermelon Until It Gets Light</p>
+                    <p class="vpro-product-subtitle">Early Vitamins for Winter Brooding in the Uplands and Summer Arrivals in the South</p>
 
                     <div class="vpro-product-features">
-                        <p>It's one minute longer than last night, that's all. But it's a reason. Grandparents' house, a low table with a quilt over it, a brazier underneath, everybody's feet together. The red seeds go into a bowl, clack, clack, clack, each one had a little room of its own in there. Someone reads aloud. Around four even the children stop talking, but they don't sleep. Then the window goes grey. We've made it, says somebody. For hatcheries, broiler and layer farms, village keepers and importers that need a chick feed manufacturer in Shiraz, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Chicks may arrive in a cold upland house in January or in a hot southern district in July. The first plan needs more heat, while the second needs cool transport and evening placement. For hatcheries, broiler and layer farms, village keepers and importers that need a chick feed manufacturer in Shiraz, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, broiler houses, layer farms and villages</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and local hens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For farm placements and village groups</li>
+                            <li><i class="fas fa-check"></i> Advice separated for winter and summer</li>
+                            <li><i class="fas fa-check"></i> Water-soluble vitamins for the labelled days</li>
+                            <li><i class="fas fa-check"></i> Kidney and liver support only with a clear finding</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Feet Under the Quilt</h2>
-                    <p class="vpro-science-desc">Is it getting light?</p>
+                    <h2 class="vpro-science-title">Two Seasons, Two Starting Plans</h2>
+                    <p class="vpro-science-desc">Prepare the house for the coming weather.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Brazier</h3>
-                                <p>Even warmth, at the height of feet.</p>
+                                <h3>Winter Placement</h3>
+                                <p>Preheat floor and litter, and keep a second heater ready.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seeds</h3>
-                                <p>Each with room of its own. No heaps.</p>
+                                <h3>Summer Placement</h3>
+                                <p>Collect chicks early or late and shade the waiting area.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grey Window</h3>
-                                <p>Morning. Count, look, and breathe out.</p>
+                                <h3>All Year</h3>
+                                <p>Check water quality, light and starter access before arrival.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Gather,<br>Sit Up, Greet</h2>
+      <h2>The First<br>Three Days</h2>
       <p>
-        Till it's light.
+        Short checks at fixed hours work best.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Gather</h3>
+        <h3>Step 1: Day One</h3>
         <p>
-          Warm place, water, crumbs, all ready.
+          Show chicks the water and offer fresh starter on paper.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sit Up</h3>
+        <h3>Step 2: Day Two</h3>
         <p>
-          Stay the first night, or come often.
+          Examine crops, legs and droppings in several places.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Greet</h3>
+        <h3>Step 3: Day Three</h3>
         <p>
-          At dawn feel crops and count.
+          Move feed gradually to the regular feeders.
         </p>
       </div>
     </div>
@@ -198,15 +198,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Staying Up?</h2>
-                <p>The first night's always the longest. A chick feed manufacturer in Shiraz's market would like to have someone stay awake for it. In the uplands it's below zero in January, by day there's sun, that's twenty degrees' difference, and at five in the morning, just when everybody's sleeping, the gas pressure drops.</p>
-                <p>So a second heater. Thirty-two, thirty-three degrees on the litter, measured down there. The chicks spread like seeds on a cloth: not in a heap, not along the wall. A bit of air all the same.</p>
-                <p>In summer it's the reverse, the night's the friend and noon's the enemy. Then they come in the evening, and have cool water.</p>
-                <p>Water with a lot of salt makes wet dung: have it tested, treat it, or fetch other water for the first week. Beaks in, crumbs on paper.</p>
-                <p>The vitamins: for the days on the label, after a journey, made up fresh. A decent starter hardly leaves a gap.</p>
-                <p>Newcastle, bronchitis, flu: vaccines by plan, a gate, report. Coccidia: vet.</p>
-                <p>Stay up. There's a quilt over the coffee table, a hot brick underneath, and on the brick there's a basket with eleven red woollen balls. Feet in! It's nine o'clock. The uncle's telling the one about the bear. By eleven he's told it three times. By one he's asleep, with his mouth open, a seed in it. The brick's getting cooler. Nobody's noticed. Peep, goes it, no: the nephew's doing that, but quite softly, and he's looking at the basket. The girl's got her hand under the quilt already. Tepid! There's a second brick in the oven, says the grandmother, there always is. In with it, wrapped up. The woollen balls had moved together, now they're rolling apart. In a saucer there's water, boiled, with a few drops in it, till the day after tomorrow, says the vet, they'd come from far off. Three o'clock. Half past four, that's the worst. The uncle's awake again, he's cracking pomegranates for all of them, clack, clack, so that they've got something to do. No one's saying anything any more. Then you can make out the window. Then the plum tree. Count, says the girl. Eleven. We've made it. A nurse was on duty that night, on the children's ward, and had brought pomegranates along. At four a boy asked how much longer it'd be. She gave him one half. When you've finished that, she said. He ate the seeds one by one. He was a very sensible boy. It was light by the time he'd got to the middle.</p>
-                <p>When the nights grow shorter: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are till the day after tomorrow. Is there a second brick in the oven?</p>
+                <h2>Placing Chicks in Cold and Hot Months</h2>
+                <p>Season has more influence than the brand of a vitamin. A chick feed manufacturer in Shiraz's market should ask for the placement month and district before suggesting a course. The needs of an upland broiler house in winter have little in common with those of a southern village flock in summer.</p>
+                <p>In winter, begin heating early enough to warm the floor. Around 32 to 33 degrees at chick height is a normal start. The hours before dawn are the most difficult. Visit the house then, since a heater that has gone out can weaken the group before anybody arrives in the morning.</p>
+                <p>In summer, long transport is the greater danger. Chick boxes need moving air and must never stand in the sun or in a closed car. Place the birds in the cool evening. Offer cool, clean water at once and watch for panting. Reduce heat quickly if they spread away from the brooder.</p>
+                <p>Salty water leads to thirst and wet droppings. If the well is unsuitable, use better water during the first week. Vitamin powder should not be used to hide a bad taste. Clean pipes and drinkers before the solution is mixed.</p>
+                <p>Village groups are often reared in a box or a small room. Fifty chicks need more space each week, a safe heat source and dry litter. Never leave coal or gas heaters in a closed room, because carbon monoxide is dangerous for birds and people.</p>
+                <p>Vitamins may support chicks after a difficult journey. Give them for the days on the label and prepare a new mixture daily. Vaccines against Newcastle disease, bronchitis and other infections follow the local veterinary plan and need their own water.</p>
+                <p>Write down arrival time, chick temperature, box losses and the first crop check. These notes help the hatchery to improve transport and show whether evening placement made a difference.</p>
+                <p>Losses above the usual level, swollen joints or bloody droppings need an examination. Take a few fresh dead birds to the laboratory in a cooled, closed bag if your vet advises it. The result shows whether liver or kidney support has a purpose.</p>
+                <p>Continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> after the first stage and compare amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins are a short measure, while warmth, clean water and complete starter are needed every hour.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +225,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Shiraz</h2>
-                <p>The temperature at five in the morning, please. A chick feed supplier in Shiraz sits up with you for that. Water analysis, number, breed.</p>
-                <p>Hatcheries might print the first night on the delivery note. Chick feed vitamins and a list, hour by hour.</p>
-                <p>Dry, dark, not in the sun of a shop window.</p>
-                <p>Round the same table:</p>
+                <p>Write the arrival month, district, number of chicks and water source in your enquiry. A chick feed supplier in Shiraz can adapt the pack size to a farm house or a village box.</p>
+                <p>Dealers who sell chicks at markets can add a simple season card. Chick feed products should be sold with the exact dose for a small drinker.</p>
+                <p>Keep unopened sachets out of direct sunlight.</p>
+                <p>For pullets, broilers and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +237,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Hatcheries might open <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet of their own</a>.</p>
+                <p>Hatcheries may choose <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a welcome pack with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +248,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Shiraz</h2>
-                <p>Buyer's advisers, bank, insurance, carrier, then us, then the authority with carrier substance and halal evidence. If you want a chick feed exporter in Shiraz, sachets weigh little and keep well, provided it's a yes.</p>
-                <p>When it's light: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Clack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Small sachets need strong film and readable print. A chick feed exporter in Shiraz should provide vitamin levels, mixing ratio, usable time after mixing and expiry date for the importer's file.</p>
+                <p>The next stage is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export steps</a>.</p>
+                <p>Is your placement in winter or summer? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +266,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What's the hardest hour?</span>
+                        <span>Which hour is most critical in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually just before dawn, when it's coldest and nobody's looking. Go in then.</p>
+                        <p>Usually the time before dawn, when the house is coldest. Check heater, temperature and chicks at that hour.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My water's salty. Is that bad for chicks?</span>
+                        <span>Is salty water harmful to chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can cause wet droppings and thirst. Have it tested, and use better water in the first week.</p>
+                        <p>It can cause thirst and wet droppings. Test it and use better water during the first week if needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I give vitamins in salty water?</span>
+                        <span>Can vitamins be mixed into salty water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sort out the water first. A chick feed supplier in Shiraz should ask for the analysis.</p>
+                        <p>Improve the water first. A chick feed supplier in Shiraz should ask for an analysis before giving advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What pack sizes are there?</span>
+                        <span>Which pack sizes can be considered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By litres, from sachets up. Contact us as a chick feed exporter in Shiraz after your checks.</p>
+                        <p>Sizes are chosen by litres of drinking water. Contact us as a chick feed exporter in Shiraz with the number of birds.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +315,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What's the hardest hour?",
+      "name": "Which hour is most critical in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually just before dawn, when it's coldest and nobody's looking. Go in then."
+        "text": "Usually the time before dawn, when the house is coldest. Check heater, temperature and chicks at that hour."
       }
     },
     {
       "@type": "Question",
-      "name": "My water's salty. Is that bad for chicks?",
+      "name": "Is salty water harmful to chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can cause wet droppings and thirst. Have it tested, and use better water in the first week."
+        "text": "It can cause thirst and wet droppings. Test it and use better water during the first week if needed."
       }
     },
     {
       "@type": "Question",
-      "name": "May I give vitamins in salty water?",
+      "name": "Can vitamins be mixed into salty water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sort out the water first. A chick feed supplier in Shiraz should ask for the analysis."
+        "text": "Improve the water first. A chick feed supplier in Shiraz should ask for an analysis before giving advice."
       }
     },
     {
       "@type": "Question",
-      "name": "What pack sizes are there?",
+      "name": "Which pack sizes can be considered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By litres, from sachets up. Contact us as a chick feed exporter in Shiraz after your checks."
+        "text": "Sizes are chosen by litres of drinking water. Contact us as a chick feed exporter in Shiraz with the number of birds."
       }
     }
   ]

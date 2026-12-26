@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Lusaka | Varah";
-  $description = "Growth promoter supplements from India for Lusaka broiler growers, calf keepers, agro-dealers and importers from Varah Healthcare: poultry liquid.";
+  $description = "Growth promoter supplements supplier in Lusaka: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert for dairy calves.";
   $keyword = "Growth Promoter Supplements manufacturer in Lusaka,Growth Promoter Supplements supplier in Lusaka,Growth Promoter Supplements exporter in Lusaka,Third party manufacturing of growth promoter supplements in Lusaka,Private label growth promoter supplements in Lusaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Lusaka</h1>
-                    <p class="vpro-product-subtitle">The Maize Should Be Knee-High by Christmas, and Everybody Stands Next to It</p>
+                    <p class="vpro-product-subtitle">Nutritional Support for Poultry and Calves With Growth Checked by Weight</p>
 
                     <div class="vpro-product-features">
-                        <p>In November it rains, in go the seeds, and from then on people measure with their legs. Ankle. Shin. On Christmas Day the family walks out to the field in its best clothes, and grandfather takes up his position in the first row. Up to the knee? Well, nearly. For broiler growers, calf keepers, dealers and importers that need a growth promoter supplements manufacturer in Lusaka, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Before adding a product for growth, a farm should remove the factors that slow it down. Weak feed mixes, crowding, parasites, cold nights and too little milk are common examples. For broiler farms, dairies, dealers and importers that need a growth promoter supplements manufacturer in Lusaka, VARAH HEALTHCARE offers a poultry nutrient liquid and Calf Expert for calves from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Measure on a date, not in a mood</li>
+                            <li><i class="fas fa-check"></i> Progress checked by weighing on fixed days</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the First Row</h2>
-                    <p class="vpro-science-desc">Mind your good shoes.</p>
+                    <h2 class="vpro-science-title">Factors That Hold Back Growth</h2>
+                    <p class="vpro-science-desc">Correct the strongest limitation first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Ankle</h3>
-                                <p>The first week or two.</p>
+                                <h3>Broilers</h3>
+                                <p>Diluted concentrate, crowding, cold, coccidiosis or empty drinkers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Shin</h3>
-                                <p>Halfway. Correct it now.</p>
+                                <h3>Calves</h3>
+                                <p>Ticks, worms, too little milk or dirty feeding buckets.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Knee</h3>
-                                <p>The date you set beforehand.</p>
+                                <h3>Management</h3>
+                                <p>Late feeding, missing records and mixed age groups.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sow,<br>Weed, Stand</h2>
+      <h2>Weighing at<br>Set Intervals</h2>
       <p>
-        Trousers rolled up.
+        A fair sample gives useful figures.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sow</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          Healthy chicks and calves.
+          Weigh before the feed or product is changed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weed</h3>
+        <h3>Step 2: Midpoint</h3>
         <p>
-          Remove what steals growth.
+          Check progress while there is still time to correct a fault.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stand</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Measure on the fixed day.
+          Compare gain, feed used, losses and total cost.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Steals the Growth?</h2>
-                <p>Ask a maize farmer whether he'd rather have weeds out or fertiliser on, if he had to choose, and he'll think for a bit and then say weeds. A growth promoter supplements manufacturer in Lusaka's market thinks along the same lines. Before you add something, pull out what's stealing.</p>
-                <p>With broilers it's weak concentrate mixes, crowding, coccidia, cold nights, hours with no water. With calves ticks, worms, too little milk because everything's sold, dirty buckets.</p>
-                <p>The heading growth promoter's one we've had on the website for a long time. Behind it are a liquid for poultry with soya protein hydrolysate, amino acids and vitamins, and Calf Expert, herbal with vitamins and minerals, for calves, 500 ml or 1 litre. Neither lists an antibiotic or a hormone. The importer says what it may be called here.</p>
-                <p>The liquid won't make up for a one-to-three mix. Calf Expert won't make up for milk.</p>
-                <p>Pigs, goats' kids, lambs and oxen aren't on the labels.</p>
-                <p>Stand beside it. For six weeks there's a post in the broiler house with three lines on it, ankle, shin and knee, and a date for each: day ten, day twenty-one, day thirty-five. On those days everybody comes in clean shirts, that's how it is at Christmas, and ten birds chosen with eyes shut are weighed in a bucket. Day ten: the line says two hundred and fifty grams. The needle's at two hundred. Not quite up to the ankle. Now nobody shouts for a bottle, now they weed! Walk along the rows. What's stealing here? A feeder's hanging too high, the little ones can't reach. There's one. The brazier goes out at three. Two. And in the corner, eleven chicks to a hand's breadth, because it's draughty over there. Three, four. Pull it all out, with the roots. Day twenty-one, clean shirts: line and needle are together. Applause, somebody's brought buns. If you're wondering now whether the liquid would do any good, then tie a ribbon round half the house, label in your hand, and look at the post on day thirty-five, both sides. With the calf it's the same, only the post's higher and the dates are months. Out in the field grandfather's measuring too. It's up to his knee. He's bending his legs slightly, but nobody in the family would ever say so.</p>
-                <p>In good time before that there's <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, then <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for weaned calves <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements come after weeding. What did you pull out?</p>
+                <h2>Removing Growth Limits Before Adding Support</h2>
+                <p>Age alone does not show whether an animal is growing normally. A growth promoter supplements manufacturer in Lusaka's market should ask for weights at set ages. In a broiler house, fence off a small section and weigh every bird inside it. This avoids choosing only heavy birds and gives a fair average.</p>
+                <p>Light broilers at three weeks may have lost time during the first days. Look back at chick weight, crop fill, room temperature and access to water. Then check feed mixing and droppings. If coccidiosis or another disease is found, veterinary treatment comes first and nutritional support follows only when appropriate. Correct the cause in the present batch and write it down for the next one.</p>
+                <p>The poultry product contains soya protein hydrolysate with amino acids and vitamins in liquid form. It can support birds for the limited period on its label. It should not be used to hide a concentrate that has been mixed with too much maize. Correct the ration, clean the drinkers and then review the need. Feed intake and water use should be recorded during the same days.</p>
+                <p>Calves have a different digestive system and another product. Calf Expert is a herbal supplement with vitamins and minerals in 500 ml and 1 litre bottles. It can be used beside colostrum, sufficient milk, starter feed and clean water. A calf that is weak, dehydrated or feverish needs a veterinarian. Follow the label for age and amount, and stop on the stated day.</p>
+                <p>Milk income and calf growth must be planned together. Decide how much each calf receives and when starter becomes available. Clean the bucket after every meal. Ticks and worms should be controlled with products suitable for the animal's age, and the calf should have a dry place to lie during the rains. Calves of different ages are better kept in separate groups.</p>
+                <p>Neither formula lists an antibiotic or a hormone. The importer still has to confirm composition, claims and the use of the words growth promoter in Zambia. Printed directions should state one species clearly. Staff must never suggest that a product for one animal can be used for another without an approved label.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first days of a flock, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for later management and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for weaned cattle. With regular weighing, you can judge growth promoter supplements by the change they bring and stop using anything that does not justify its cost.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Lusaka</h2>
-                <p>Bird or calf, and the figures from your post: a growth promoter supplements supplier in Lusaka needs nothing more for a first opinion.</p>
-                <p>Dealers will be asked about pigs. Growth promoter supplements from us don't cover them, neither the liquid nor the herbal one.</p>
-                <p>Keep the leaflets apart, or someone pours the bird one into a calf.</p>
-                <p>In the next field:</p>
+                <p>Send age, average weight, feed and health history for the birds or calves. A growth promoter supplements supplier in Lusaka can then decide which data sheet applies.</p>
+                <p>Leaflets for the two products should never be exchanged. Growth promoter supplements for poultry belong in the poultry section, and Calf Expert should be displayed with calf-rearing items.</p>
+                <p>Repeat weighing on the same day of each week.</p>
+                <p>Next steps for growing animals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>With <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a> you can choose a better name.</p>
+                <p>A name that suits your market can be planned through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label work</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Lusaka</h2>
-                <p>Heading, contents, claims, permit: the importer walks along all four rows. If you need a growth promoter supplements exporter in Lusaka, say whether it's the liquid, Calf Expert or both.</p>
-                <p>The path between the fields goes to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Up to the knee? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Separate the two products in the permit application and in the order. If you need a growth promoter supplements exporter in Lusaka, provide the proposed trade name so that your importer can check it together with the formula.</p>
+                <p>Continue with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">preparation for export</a>.</p>
+                <p>For the correct data sheet, <a href="../contact-us.php" title="Contact Us">name the species</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,21 +274,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give the liquid to piglets?</span>
+                        <span>Can calves receive the poultry liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, the label is for poultry.</p>
+                        <p>No, its label is for poultry. Calves have a separate product, Calf Expert.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I weigh birds without choosing the best?</span>
+                        <span>How can birds be weighed fairly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fence off a corner and weigh every bird in it. A growth promoter supplements supplier in Lusaka should trust only such figures.</p>
+                        <p>Fence off a corner and weigh every bird in it. A growth promoter supplements supplier in Lusaka can then compare reliable figures.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As the label for calves says, beside enough milk. Contact us as a growth promoter supplements exporter in Lusaka for the text.</p>
+                        <p>As directed on the calf label, beside enough milk. Contact us as a growth promoter supplements exporter in Lusaka for the text.</p>
                     </div>
                 </div>
             </div>
@@ -321,18 +321,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can I give the liquid to piglets?",
+      "name": "Can calves receive the poultry liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, the label is for poultry."
+        "text": "No, its label is for poultry. Calves have a separate product, Calf Expert."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I weigh birds without choosing the best?",
+      "name": "How can birds be weighed fairly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fence off a corner and weigh every bird in it. A growth promoter supplements supplier in Lusaka should trust only such figures."
+        "text": "Fence off a corner and weigh every bird in it. A growth promoter supplements supplier in Lusaka can then compare reliable figures."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "When is Calf Expert used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As the label for calves says, beside enough milk. Contact us as a growth promoter supplements exporter in Lusaka for the text."
+        "text": "As directed on the calf label, beside enough milk. Contact us as a growth promoter supplements exporter in Lusaka for the text."
       }
     }
   ]

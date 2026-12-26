@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Nicosia | Varah Healthcare";
-  $description = "Calcium liquid from India for Nicosia dairy farms, vets, egg producers, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Nicosia dairy farms, vets, egg producers, shops and importers. Varah Healthcare offers Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Nicosia,Calcium Liquid supplier in Nicosia,Calcium Liquid exporter in Nicosia,Third party manufacturing of calcium liquid in Nicosia,Private label calcium liquid in Nicosia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Nicosia</h1>
-                    <p class="vpro-product-subtitle">At the Coffee House a Proper Old Man Needs Four Chairs: One to Sit On, and the Rest for Arms and Legs</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for At-Risk Dairy Cows and, by Label, Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Woven rush seats, turned legs, under a vine. He sits on the first, puts one foot on the rung of the second, one arm over the back of the third, and on the fourth stands the coffee. That's how you get through an afternoon. If a tourist asks, is this one free, there's a long silence. For dairy farms, vets, egg producers, farm shops and importers that need a calcium liquid manufacturer in Nicosia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is far easier to prevent than to treat, and most prevention takes place in the dry cow pen. Oral calcium adds support for certain cows once calving begins. For dairy farms, vets, egg producers, farm shops and importers that need a calcium liquid manufacturer in Nicosia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> One of four chairs, never the only one</li>
+                            <li><i class="fas fa-check"></i> Used beside a proper dry cow ration</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Vine</h2>
-                    <p class="vpro-science-desc">Is this one free?</p>
+                    <h2 class="vpro-science-title">Risk Factors to Record</h2>
+                    <p class="vpro-science-desc">More than one of them deserves extra care.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Seat</h3>
-                                <p>Bone. Everything rests on it.</p>
+                                <h3>Age and Yield</h3>
+                                <p>Risk rises from the third calving and with high milk production.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Foot Chair</h3>
-                                <p>Magnesium, phosphorus, vitamin D.</p>
+                                <h3>Condition</h3>
+                                <p>Overweight cows eat less at calving and have more trouble afterwards.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coffee Chair</h3>
-                                <p>A bottle. For one afternoon.</p>
+                                <h3>Dry Cow Forage</h3>
+                                <p>Legume hay and heavily fertilised crops may contain too much potassium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Prop, Rest</h2>
+      <h2>Three Checks<br>Before Every Dose</h2>
       <p>
-        No rush.
+        If one point is not met, stop and call the vet.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Standing Cow Only</h3>
         <p>
-          Get the dry ration right.
+          A cow that is down must not be drenched.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Prop</h3>
+        <h3>Step 2: Normal Swallowing</h3>
         <p>
-          Support the few at risk.
+          Cold ears, tremor or a twisted neck are warning signs.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rest</h3>
+        <h3>Step 3: Named in the Herd Plan</h3>
         <p>
-          Then take the chair away.
+          Use the product for cows chosen in the herd plan.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is She Sitting On?</h2>
-                <p>If you pull away his main chair the other three won't hold him. A calcium liquid manufacturer in Nicosia's market gets orders for the coffee chair and asks about the first one: what do the cows eat in the last three weeks? If it's a lot of legume hay, a lot of potassium, and no thought given to anions or binders, there'll be milk fever, with a bottle or without.</p>
-                <p>Older cows, high yields, fat ones, those that went down last year: they're on the vet's list. They may be given a liquid by mouth round calving, standing, swallowing, with the interval on the label.</p>
-                <p>If she's lying there with cold ears and her neck in an S the vet comes with an infusion. Nothing goes in her mouth then.</p>
-                <p>Egg producers: in July hens eat less and so take in less lime. Coarse limestone in the afternoon, cool water, feed when it's cool, and look at the age of the flock. A liquid's a help for days, if the poultry label's cleared.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. Whether these two plants are allowed as feed material here must be found out by the importer, first of all.</p>
-                <p>Take a seat. Four chairs in the yard, and the grandfather plays the cow, for he can do that best. He lowers himself, sighs, stretches out. First chair: dry ration. He rocks it. One leg's too short, it's wobbling! The nephew's already running up with a cushion, that's the bottle, and stuffs it behind his back. More comfortable? Yes, he says, but it's still wobbling. Cushion number two. Number three. Now he's sitting on a mountain of cushions on a chair with three and a half legs, and nobody dares to breathe. What does the slip on the leg say? The girl lies down on her stomach and reads: potassium, 3.1. That's the lucerne hay, says the vet, get out the saw. No, not that way, a different hay, oat hay. Swap. Now all four are touching the ground. He takes a deep breath, one cushion after another's pulled out, and he stays as he is. He keeps a single one, though. Why? I'm seventy-nine, he says, I've had five calves and last year I fell off. That's the list, says the vet, she's allowed a cushion, twice, at the time on the label. When he gets up in the evening he puts all four back at the table, neatly. The backs of the chairs are worn smooth in one particular place, and everyone in the village knows whose elbow it was.</p>
-                <p>First chairs: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. For hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a cushion for some. Which leg's too short?</p>
+                <h2>Calcium Planning From Dry Period to First Milk</h2>
+                <p>The ration of the last three weeks deserves most of the attention. A calcium liquid manufacturer in Nicosia can supply bottles, but the herd adviser has to look at potassium, magnesium and total calcium before calving. Cereal hay or straw often suits dry cows better than legume hay. Laboratory testing is useful, since irrigation water and fertiliser can change the mineral content of home-grown forage.</p>
+                <p>Some herds use anionic salts to help the cow release calcium from bone. This method needs a calculated ration, good intake and regular urine pH tests. It should not be started from a leaflet. Where the preparation is simple and forage is low in potassium, a vet may decide that it is unnecessary.</p>
+                <p>On the day of calving, offer fresh water, palatable feed and a dry, shaded place. Listed cows that stand and swallow well can receive oral calcium as directed on the label. Hold the head level or slightly raised, pour in small portions and give her time. Never force the liquid into a cow that resists or coughs.</p>
+                <p>Emergency signs must be known to everyone on the farm. A cow that cannot rise, has cold ears or holds her neck in a curve needs intravenous treatment from a vet. Bring her into a sitting position on her chest if it can be done safely, keep her out of the sun and give nothing by mouth.</p>
+                <p>Hens have a different calcium cycle. They build most of the shell at night and need coarse limestone in the second half of the day. In July they eat less, so the feed may need a higher nutrient density. Shell faults can also come from age, disease or low vitamin D3. A labelled liquid is a short-term addition.</p>
+                <p>Calcium Gold supplies 6000 mg calcium per 100 ml. Calcium Xtrapower supplies half that amount, 3000 mg. The formulas also list vitamin D3, B12, phosphorus, Shatavari and Jivanti. Whether these two plants may be used in feed for the intended species is one of the first questions for the importer.</p>
+                <p>Continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily needs and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shells. Calcium liquid gives the best value when only the right animals receive it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Nicosia</h2>
-                <p>Hay analysis with potassium, number of older cows, cases last year: a calcium liquid supplier in Nicosia would like to see those before a carton's packed.</p>
-                <p>Farm shops sell to goat owners as well. Calcium liquid with a cow label isn't for them, and the shop has to say so.</p>
-                <p>Store it in the coolest corner, for a van in August is an oven.</p>
-                <p>The other chairs:</p>
+                <p>Dairies should state cows calving per month, average age and last year's cases. For egg farms, a calcium liquid supplier in Nicosia needs flock age, shell faults and watering system.</p>
+                <p>Farm shops can place the vet's telephone number on the shelf. Calcium liquid must be sold with the clear advice that a cow lying down needs professional help.</p>
+                <p>Do not store cans in a pump room or vehicle that heats up during the day.</p>
+                <p>Cow and hen feeding beyond calcium:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle in their own name</a>.</p>
+                <p>Practices can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium packs under a private label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Nicosia</h2>
-                <p>Plants, category, species, wording: the importer checks them before there's talk of quantities. If you need a calcium liquid exporter in Nicosia, ask for the full composition of one of the two.</p>
-                <p>Next table: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is this one free? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy, so freight and handling form a visible part of the price. If you need a calcium liquid exporter in Nicosia, compare bottle and can sizes with actual use and confirm the legal status first.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for packing and records.</p>
+                <p>Which cows are on your risk list? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many cows should get a bottle?</span>
+                        <span>How many cows should receive a bottle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only those your vet lists. For most herds that is a minority.</p>
+                        <p>Only those your vet lists. In a well-prepared herd, this is usually a small part of the cows.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can both strengths be registered together?</span>
+                        <span>Can both strengths be reviewed together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer decides whether that is sensible. Write to us as a calcium liquid exporter in Nicosia for both data sheets.</p>
+                        <p>Yes, if the importer finds that practical. Write to us as a calcium liquid exporter in Nicosia for both data sheets.</p>
                     </div>
                 </div>
             </div>
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "How many cows should get a bottle?",
+      "name": "How many cows should receive a bottle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only those your vet lists. For most herds that is a minority."
+        "text": "Only those your vet lists. In a well-prepared herd, this is usually a small part of the cows."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can both strengths be registered together?",
+      "name": "Can both strengths be reviewed together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer decides whether that is sensible. Write to us as a calcium liquid exporter in Nicosia for both data sheets."
+        "text": "Yes, if the importer finds that practical. Write to us as a calcium liquid exporter in Nicosia for both data sheets."
       }
     }
   ]

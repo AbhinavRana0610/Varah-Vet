@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Zagreb | Varah";
-  $description = "Livestock feed supplement range from India for Zagreb cattle, sheep, goat and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Zagreb importers, beef, sheep and goat farms. Varah Healthcare offers rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Zagreb,Livestock Feed Supplements supplier in Zagreb,Livestock Feed Supplements exporter in Zagreb,Third party manufacturing of livestock feed supplements in Zagreb,Private label livestock feed supplements in Zagreb";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Zagreb</h1>
-                    <p class="vpro-product-subtitle">On the Seafront There Are Seven Steps Leading Down Into the Water With Pipes Hidden Under Them, and the Waves Push the Air Through, So the Sea Plays the Organ and Never the Same Thing Twice</p>
+                    <p class="vpro-product-subtitle">Adaptation, Rumen and Stress Support for Beef Cattle, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>You sit on warm stone and hear it under your trousers. A small wave, a low hum. Then two of them, a chord. When a ferry's gone by it bellows for three minutes, out of tune, everyone pulls a face. Then it settles down again. Children go in step by step, first the toes. For cattle, sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Zagreb, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Young cattle bought for fattening often arrive in Slavonia from other regions or countries and must learn to eat a maize-based ration. Sheep and goats on the karst face the opposite challenge: little feed for much of the summer. Producers, traders and importers comparing a livestock feed supplement manufacturer in Zagreb can review the rumen, bloat, iron, bone and stress range of VARAH HEALTHCARE.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For karst pasture, meadows, hay, maize silage, straw and cereals</li>
-                            <li><i class="fas fa-check"></i> For turnout, weaning, fattening, housing and transport</li>
-                            <li><i class="fas fa-check"></i> First the toes</li>
+                            <li><i class="fas fa-check"></i> For beef cattle, sheep, goats, calves and lambs</li>
+                            <li><i class="fas fa-check"></i> For karst pasture, hay, maize silage and cereals</li>
+                            <li><i class="fas fa-check"></i> For arrival, weaning, fattening, turnout and transport</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Warm Stone by the Water</h2>
-                    <p class="vpro-science-desc">Do you hear that?</p>
+                    <h2 class="vpro-science-title">Arrival Plan for Fattening Cattle</h2>
+                    <p class="vpro-science-desc">The first weeks influence the whole period.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Low Hum</h3>
-                                <p>Chewing the cud. Fifty, sixty times a bite.</p>
+                                <h3>Day One</h3>
+                                <p>Provide water, long hay, dry bedding and rest before handling.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seven Steps</h3>
-                                <p>A change in portions. One, stop, the next.</p>
+                                <h3>Weeks One to Three</h3>
+                                <p>Raise concentrate in small steps and check dung every day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ferry</h3>
-                                <p>Too much at once. It bellows for days.</p>
+                                <h3>After Adaptation</h3>
+                                <p>Keep feeding times constant and look for lame or slow animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dip,<br>Listen, Step</h2>
+      <h2>Protect the Rumen<br>During Change</h2>
       <p>
-        Not a ferry.
+        Fibre and patience come first.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dip</h3>
+        <h3>Step 1: Provide Fibre</h3>
         <p>
-          Try them on a small part of the new feed.
+          Offer hay or straw long enough to make cattle chew.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Raise Starch</h3>
         <p>
-          Hear if they chew, look at the dung.
+          Increase cereals or maize in several steps over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step</h3>
+        <h3>Step 3: Read the Signs</h3>
         <p>
-          Go down one more when it hums again.
+          Slow down when chewing, appetite or dung changes.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Sound Like in Your Barn?</h2>
-                <p>Go in at eleven at night and stand there. If two thirds of those lying down are chewing, that's the hum. If it's quiet a ferry's been past. A livestock feed supplement manufacturer in Zagreb's market would like you to listen before you buy anything.</p>
-                <p>What's a ferry? Fattening bulls that have come from the hills on to maize at a trot. Sheep brought in from the bare karst on to a wet clover field. Cows let out for the whole day on the first of May. A calf that's weaned, sold, dehorned and put on the lorry all in one week.</p>
-                <p>Seven steps over two to three weeks. In front of each of them something with structure, hay or straw, longer than two inches, water. Starch spread over the day. Vaccinate lambs against pulpy kidney before the third.</p>
-                <p>On the steps yeast, enzymes or herbs may be a hand rail, by the label, with strains and herbs that the importer's found on the list.</p>
-                <p>In a mild bloat there's a 100 ml bottle, on a vet's advice. When she's tight as a drum and gasping you call them straight away.</p>
-                <p>Copper and sheep: look it up. Donkeys and horses: no.</p>
-                <p>Do you hear that? The uncle's pushed eleven garden hoses under the barn steps, at the bottom there's the duck pond. Hmmm, it goes. Lovely, he says, and now louder! He jumps in with the wheelbarrow. BAAAAH. The bull, that's the nephew in a brown jumper, he's just come down from the hills, falls into the maize with fright, and eats, and eats. At midnight it's quiet. Nobody's chewing. The vet takes the maize away, puts in hay and listens with her stethoscope for a long time. Toes first, says the grandmother in the morning. One handful. Hmmm. There! Next step on Thursday. From the second to the sixth there's a pinch from the tin in it. The girl's got her ear to his tummy, she's conducting with a straw. After three weeks he's in up to his neck, and it's humming like a cathedral. A piano teacher had gone deaf, slowly, first the high ones, then the rest. She'd sold the piano. A former pupil took her to the seaside and sat her down on those steps. What am I supposed to do here? she said, rather loudly. He took her hand and laid it flat on the stone. A wave came. She waited. She moved her fingers a bit apart, the way you do for a chord. F, she said.</p>
-                <p>Under every step: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After parasites: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement goes from step two to six. Is it humming?</p>
+                <h2>Feed Changes in Fattening Units and Grazing Flocks</h2>
+                <p>A resting group gives useful information. When most animals lie calmly and many are chewing cud, the ration is probably being handled well. Few chewing animals, swollen feet or bubbly dung may point to acidosis. Before a sale, a livestock feed supplement manufacturer in Zagreb's market should recommend this simple check, because yeast or enzymes cannot correct a ration without fibre.</p>
+                <p>Newly arrived cattle have often travelled far, mixed with strangers and missed several meals. Give water and hay first. Vaccination and parasite control should follow a plan made with the vet. Concentrate can be increased after appetite has returned. A stress product may accompany this stage when its label includes cattle, but coughing animals need examination.</p>
+                <p>Maize is an effective energy source that ferments rapidly when finely ground. Spread it over several meals or mix it evenly with silage and straw. The complete ration should not allow cattle to pick out grain and leave fibre behind. A sudden increase over a holiday weekend can cause severe illness.</p>
+                <p>Sheep moved from bare pasture to clover, stubble or a rich aftermath need the same care. Limit the first visits and let them eat hay beforehand. Lambs should be protected against clostridial diseases according to veterinary advice. Fast-growing, well-nourished lambs can be affected without warning.</p>
+                <p>Goats prefer leaves and shrubs and often reject dusty or stale feed. Offer several small meals and enough places at the trough. Their needs are not identical to those of sheep, so check directions for each species. Cattle products with added copper should never be passed to sheep.</p>
+                <p>Bloat may result from young legumes, an obstructed gullet or too much concentrate. A 100 ml product can be used for the mild cases described on its label. Marked swelling, distress or laboured breathing requires a vet at once. An animal that cannot swallow must receive nothing by mouth. Remove the other animals from the suspected feed.</p>
+                <p>Further help is available under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can support the adaptation period, while good fibre, gradual increases and observation protect the animals throughout it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Zagreb</h2>
-                <p>Where do they come from, what's at the bottom of the steps, how many days have you got? A livestock feed supplement supplier in Zagreb listens to that. Weight, head.</p>
-                <p>Fattening farms buying from many places should start everyone on hay. A livestock feed supplement comes at step two.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same seafront:</p>
+                <p>For fattening cattle, tell us arrival weight, present ration and planned finishing period. A livestock feed supplement supplier in Zagreb can then calculate the need for the adaptation phase only.</p>
+                <p>For flocks, add pasture type and lambing season. A livestock feed supplement for sheep must be checked for copper, even when it is offered for just a few days.</p>
+                <p>Order enough for one complete group so that products are not mixed halfway.</p>
+                <p>Products for ruminants at other stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might play <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an adaptation product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Zagreb</h2>
-                <p>Live yeast's an additive with a number per strain, per species. If you need a livestock feed supplement exporter in Zagreb, send your importer the strain first, and the poster last.</p>
-                <p>Low notes: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Toes in? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should compare every yeast strain, enzyme and herb with the EU requirements for the intended species. If you need a livestock feed supplement exporter in Zagreb, request that list before discussing pack design.</p>
+                <p>Order stages are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Before new animals arrive, <a href="../contact-us.php" title="Contact Us">tell us your feeding plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How many cows should be chewing?</span>
+                        <span>How many cows should be chewing cud?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Of those lying down about two thirds, at a quiet hour. If it's far fewer look at the ration.</p>
+                        <p>Among cows lying quietly, more than half should be chewing. If far fewer do, check fibre, sorting and grain level.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long should straw be in the mix?</span>
+                        <span>How long should chopped straw be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Roughly three to eight centimetres, so that they don't sort it out but still have to chew.</p>
+                        <p>About three to five centimetres is common in mixed rations, so that animals chew without sorting it out. Your adviser can adjust this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does yeast replace a slow change?</span>
+                        <span>Does yeast replace a slow feed change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Zagreb can offer a hand rail, not a slide.</p>
+                        <p>No. A livestock feed supplement supplier in Zagreb can offer support, but two to three weeks of adaptation are still needed.</p>
                     </div>
                 </div>
 
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Zagreb.</p>
+                        <p>They can be planned with the importer. Contact us as a livestock feed supplement exporter in Zagreb with species and head count.</p>
                     </div>
                 </div>
             </div>
@@ -314,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How many cows should be chewing?",
+      "name": "How many cows should be chewing cud?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Of those lying down about two thirds, at a quiet hour. If it's far fewer look at the ration."
+        "text": "Among cows lying quietly, more than half should be chewing. If far fewer do, check fibre, sorting and grain level."
       }
     },
     {
       "@type": "Question",
-      "name": "How long should straw be in the mix?",
+      "name": "How long should chopped straw be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roughly three to eight centimetres, so that they don't sort it out but still have to chew."
+        "text": "About three to five centimetres is common in mixed rations, so that animals chew without sorting it out. Your adviser can adjust this."
       }
     },
     {
       "@type": "Question",
-      "name": "Does yeast replace a slow change?",
+      "name": "Does yeast replace a slow feed change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Zagreb can offer a hand rail, not a slide."
+        "text": "No. A livestock feed supplement supplier in Zagreb can offer support, but two to three weeks of adaptation are still needed."
       }
     },
     {
@@ -341,7 +340,7 @@
       "name": "Do you have small packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Zagreb."
+        "text": "They can be planned with the importer. Contact us as a livestock feed supplement exporter in Zagreb with species and head count."
       }
     }
   ]

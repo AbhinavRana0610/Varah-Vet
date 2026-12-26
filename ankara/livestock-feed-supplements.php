@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Ankara | Varah";
-  $description = "Livestock feed supplement range from India for Ankara sheep, Angora goat and cattle farms from Varah Healthcare: rumen, bloat, iron, bone and stress.";
+  $description = "Livestock feed supplement range from India for Ankara sheep, Angora goat and beef farms. Varah Healthcare offers rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Ankara,Livestock Feed Supplements supplier in Ankara,Livestock Feed Supplements exporter in Ankara,Third party manufacturing of livestock feed supplements in Ankara,Private label livestock feed supplements in Ankara";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Ankara</h1>
-                    <p class="vpro-product-subtitle">Curls to the Ground and a Will of Iron</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Angora Goats, Sheep and Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>The Angora goat looks as if she had just come from the hairdresser and behaves as if she owned the salon. Beneath all that lustre is an ordinary rumen with ordinary demands. For sheep, goat and cattle farms, dealers and importers that need a livestock feed supplement manufacturer in Ankara, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Central Anatolia is known for hardy fat-tailed sheep and for the Angora goat, whose name comes from the old name of Ankara. These animals live on short pasture, stubble and straw for much of the year. For flock owners, beef farms, vets and importers that need a livestock feed supplement manufacturer in Ankara, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Angora goats, fat-tailed sheep and beef cattle</li>
-                            <li><i class="fas fa-check"></i> For stubble, dry pasture, straw and barley</li>
-                            <li><i class="fas fa-check"></i> For shearing, lambing, drought and transport</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress groups</li>
+                            <li><i class="fas fa-check"></i> For sheep, Angora goats and beef cattle</li>
+                            <li><i class="fas fa-check"></i> For pasture, stubble, straw and grain rations</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
+                            <li><i class="fas fa-check"></i> Species checked on every label</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Price of Beauty</h2>
-                    <p class="vpro-science-desc">She pays it daily.</p>
+                    <h2 class="vpro-science-title">Times When Flocks Need Closer Attention</h2>
+                    <p class="vpro-science-desc">Plan feed and shelter ahead of them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Fibre Grows First</h3>
-                                <p>The coat takes, the body gives.</p>
+                                <h3>After Shearing</h3>
+                                <p>Goats without their fleece lose heat quickly in rain and wind.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cold After Shearing</h3>
-                                <p>Two weeks without a coat.</p>
+                                <h3>On Stubble</h3>
+                                <p>Spilled grain can cause acidosis within hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Thin Beneath Curls</h3>
-                                <p>Use your hand, not your eye.</p>
+                                <h3>In Deep Winter</h3>
+                                <p>Straw alone does not maintain pregnant or growing animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Part the Curls,<br>Feel, Feed</h2>
+      <h2>Moving a Flock<br>to Harvested Fields</h2>
       <p>
-        She will object to the first.
+        Preparation takes less than an hour.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Part the Curls</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Look at skin, lice and wounds.
+          Walk the field and clear heaps of spilled wheat or barley.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Feel</h3>
+        <h3>Step 2: Fill</h3>
         <p>
-          Backbone, ribs, udder, jaw.
+          Give hay and water first, so that animals arrive without hunger.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Limit</h3>
         <p>
-          By condition and by season.
+          Start with a short grazing period and extend it over several days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Sheep, Goats and Cattle on the Steppe</h2>
-                <p>Under mohair a goat can starve in complete elegance. A livestock feed supplement manufacturer in Ankara's market recommends using your fingers before using your purse. Feel the back every month. If she's thin, she needs forage and protein first, for the coat takes its share even when the pantry's empty. Yeast, herbs or minerals can support her once the bowl is filled.</p>
-                <p>After shearing the finest animal on the plateau is naked in April. A cold rain in that week kills more goats than any illness. Keep a dry shed ready, feed more and leave the photographs for later.</p>
-                <p>Stubble after harvest is a feast and a risk. Spilled grain lies in drifts where the combine has turned, and a hungry flock will find it before you do. Give hay first, let them on for a short time and walk ahead to look. Acidosis comes in silence.</p>
-                <p>Lambs on grain for fattening need long fibre, water, vaccination against enterotoxaemia as the vet advises and a ration with enough calcium. A livestock feed supplement can't stop a clot of bacteria that has just been given a banquet.</p>
-                <p>Bloated cattle on young lucerne must be watched like milk on the stove. Mild swelling in a lively animal may suit a labelled product. A tight flank and laboured breath are for the vet, now. In that minute no one should be looking for the instruction leaflet.</p>
-                <p>Open a hairdressing salon. Set out a chair for yourself, a mirror for the visitors and a low stand for the goat, and give every animal a proper appointment, once a month. The hairdresser parts the curls at the shoulder, the loin and the rump, and dictates. Skin clean. Backbone sharp. One louse, no, two. The apprentice writes this on a client card, together with length of lock and mood. Small talk's allowed. Been anywhere nice? By the third appointment the cards speak for themselves. Client seven's locks have a weak point, just there, about the time you ran out of hay in February. The fibre recorded it, as a tree does a dry year. Client twelve is putting on flesh and has become even more unbearable. Hold up the mirror for each of them at the end. Most are satisfied. One of them butted it, on the grounds that there was another goat in there with the same hairstyle.</p>
-                <p>The daily minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, those in need of care at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and the milkers at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give a livestock feed supplement to an animal whose back you've felt. She'll allow it. She'd never admit that she enjoyed it.</p>
+                <h2>Flock and Herd Feeding on the Anatolian Plateau</h2>
+                <p>Shepherds on the plateau make good use of land that cannot grow much else. Their margins are small, and money spent on the wrong product is hard to recover. A livestock feed supplement manufacturer in Ankara's market should begin with the grazing calendar and body condition. From there it becomes clear whether the flock lacks energy, protein, minerals or parasite control.</p>
+                <p>Harvested wheat and barley fields are valuable in summer. They also carry a danger when a combine has left grain behind. Sheep that eat a large amount develop acidosis, become lame or die. Clear the heaps, move the flock on after a short time and keep water available. Animals that stand apart, grind their teeth or have watery dung need immediate veterinary help.</p>
+                <p>Rapid feed changes also favour enterotoxaemia. Vaccination planned with the veterinarian is the most reliable protection, and boosters have to be given on time. A yeast or herbal rumen product may support digestion during a gradual change, but it gives no protection against clostridial toxins.</p>
+                <p>Angora goats are usually shorn in spring, when cold rain can still occur. In the following weeks they need dry shelter, more good forage and a calm routine. Mohair growth depends on protein and energy, while mineral shortages can weaken it. Kidding, shearing and long walks should not fall in the same week if it can be avoided.</p>
+                <p>Straw-based winter rations require a source of protein so that rumen microbes can break down fibre. Oilseed meal or good lucerne hay does this safely. Urea is dangerous in inexperienced hands and must never be given to hungry or very young animals. Beef cattle on barley need long fibre, a slow increase and feeding at regular hours.</p>
+                <p>Bloat is less frequent on dry pasture, yet it can occur on fresh lucerne regrowth. The 100 ml bloat product is intended for mild cases with veterinary guidance. Laboured breathing means that every minute counts and a veterinarian must come. Check copper in every item before it is given to sheep, and give goats only products that name them.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to plan daily supply, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for information on calves. A livestock feed supplement has done its job when the flock has adapted to the new feed and keeps its condition without it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Ankara</h2>
-                <p>Report condition scores for March, July and November. A livestock feed supplement supplier in Ankara sees from three figures whether the problem's drought, winter or an overcrowded trough.</p>
-                <p>Then name the feeds, with barley in kilograms. A livestock feed supplement is planned around grain, and not poured over it.</p>
-                <p>Goat farms should state clearly that they keep goats. Sheep advice will be misunderstood on purpose.</p>
-                <p>Other clients of the salon:</p>
+                <p>Tell us the number of sheep, goats and cattle, the present grazing and the winter feed in store. A livestock feed supplement supplier in Ankara can then suggest products by season.</p>
+                <p>Flocks on the move need light packs that can be opened and closed in the field. A livestock feed supplement for mixing at the barn may come in larger bags.</p>
+                <p>Keep a list of all products used, including licks and medicated items.</p>
+                <p>Useful products beside grazing:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For goats, cattle and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk herds.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers and breeders' groups can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own name</a>.</p>
+                <p>Unions and mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product range for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Ankara</h2>
-                <p>The importer should let live yeast, enzymes and plant extracts be assessed separately in Türkiye. If you need a livestock feed supplement exporter in Ankara, tell us species, trouble and time of year.</p>
-                <p>How we proceed is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did client seven's lock reveal? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Sheep and goat labels must state the species and copper content clearly. Ask any livestock feed supplement exporter in Ankara's market for this information before your importer prepares the Turkish version.</p>
+                <p>More on preparation can be found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning the next grazing season? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I feed goats after shearing?</span>
+                        <span>How should goats be fed after shearing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Raise good forage and energy under advice and give dry shelter for several weeks, as they lose much more heat.</p>
+                        <p>Raise good forage and energy gradually and provide dry shelter for several weeks, because they lose much more heat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is grazing stubble safe for sheep?</span>
+                        <span>Is stubble grazing safe for sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes with care. Remove or avoid grain heaps, fill the flock with hay beforehand and limit the first days.</p>
+                        <p>Yes, with care. Remove grain heaps, feed hay beforehand and keep the first visits short.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Labels must include goats. A livestock feed supplement supplier in Ankara can check species and directions with you.</p>
+                        <p>Goats must be named on the label. A livestock feed supplement supplier in Ankara can check species and directions with you.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a product prevent enterotoxaemia?</span>
+                        <span>Can a supplement prevent enterotoxaemia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Vaccination and feeding management do that. Contact us as a livestock feed supplement exporter in Ankara for rumen support only.</p>
+                        <p>No. Vaccination and careful feeding do that. Contact us as a livestock feed supplement exporter in Ankara for rumen support only.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I feed goats after shearing?",
+      "name": "How should goats be fed after shearing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Raise good forage and energy under advice and give dry shelter for several weeks, as they lose much more heat."
+        "text": "Raise good forage and energy gradually and provide dry shelter for several weeks, because they lose much more heat."
       }
     },
     {
       "@type": "Question",
-      "name": "Is grazing stubble safe for sheep?",
+      "name": "Is stubble grazing safe for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes with care. Remove or avoid grain heaps, fill the flock with hay beforehand and limit the first days."
+        "text": "Yes, with care. Remove grain heaps, feed hay beforehand and keep the first visits short."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Do you have items for Angora goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Labels must include goats. A livestock feed supplement supplier in Ankara can check species and directions with you."
+        "text": "Goats must be named on the label. A livestock feed supplement supplier in Ankara can check species and directions with you."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a product prevent enterotoxaemia?",
+      "name": "Can a supplement prevent enterotoxaemia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Vaccination and feeding management do that. Contact us as a livestock feed supplement exporter in Ankara for rumen support only."
+        "text": "No. Vaccination and careful feeding do that. Contact us as a livestock feed supplement exporter in Ankara for rumen support only."
       }
     }
   ]

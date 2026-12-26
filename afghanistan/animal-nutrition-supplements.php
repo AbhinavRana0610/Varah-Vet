@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Afghanistan | Varah";
-  $description = "Animal nutrition supplements supplier in Afghanistan: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and importers.";
+  $description = "Animal nutrition supplements supplier in Afghanistan: Varah Healthcare, India, offers iron, liver, vitamin and energy products for vets and importers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Afghanistan,Animal Nutrition Supplements supplier in Afghanistan,Animal Nutrition Supplements exporter in Afghanistan,Third party manufacturing of animal nutrition supplements in Afghanistan,Private label animal nutrition supplements in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">The Orchard Man Doesn't Look at the Pomegranates, He Taps Them With His Finger and Listens, a Ripe One Sounds Like Metal, and One That's Rotten Inside Sounds Like Nothing at All</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Winter, Parasites or Lambing</p>
 
                     <div class="vpro-product-features">
-                        <p>Red, shining, as big as a child's head, and inside it's brown. Another's got a brown scar on it and is full of dark juice. Tock. Tack. Tock. He's got his ear quite close. Customers point at the prettiest. He taps, shakes his head, gives them the one with the scar. For vets, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>At the end of winter, many sheep, goats and cattle in Afghanistan are thin and tired. Some are only short of feed, while others carry parasites or an infection. The two groups need different action. For veterinary field units, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For clinics, field units, dealers and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After winter, lambing, parasites, trekking or fever</li>
-                            <li><i class="fas fa-check"></i> Tap first. Tock or tack?</li>
+                            <li><i class="fas fa-check"></i> For use beside treatment, never in place of it</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Orchard With an Ear to the Fruit</h2>
-                    <p class="vpro-science-desc">Tock.</p>
+                    <h2 class="vpro-science-title">Reading the Animal Before Treatment</h2>
+                    <p class="vpro-science-desc">Simple field checks guide the next step.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Skin</h3>
-                                <p>Coat and eyes. It can deceive you.</p>
+                                <h3>Eyelids</h3>
+                                <p>Red is normal. White lining suggests anaemia and calls for a parasite check.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tap</h3>
-                                <p>Temperature, lids, dung, belly, breath.</p>
+                                <h3>Backbone</h3>
+                                <p>A hand on the back reveals thin animals that wool hides from view.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Inside</h3>
-                                <p>The cause. A vet or a laboratory opens it.</p>
+                                <h3>Lower Jaw</h3>
+                                <p>Soft swelling can be a sign of heavy worm or fluke infection.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Open, Feed Up</h2>
+      <h2>Field Steps<br>for Weak Stock</h2>
       <p>
-        Quite close.
+        Treat the group as well as the single animal.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: Sort</h3>
         <p>
-          Examine before anyone reaches for a tin.
+          Separate thin, sick and pregnant animals from the main flock.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Open</h3>
+        <h3>Step 2: Examine</h3>
         <p>
-          Find the cause, and treat that with a vet.
+          Ask the field unit to check for worms, fluke and infection.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed Up</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Support for some days, by the label.
+          Feed the weak group better and add a chosen supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Sound Like?</h2>
-                <p>Belly like a barrel, thin on top: the brother says well fed, the finger says worms, or fluke. An animal nutrition supplements manufacturer in Afghanistan's market would like you to tap. Pull down the lower lid: brick-red, pink, white? White and there's a lump under the jaw, that's parasites that drink blood, and a vet has to decide with what, how much, by weight.</p>
-                <p>Ewes in March, that stand apart and grind their teeth: twin lamb disease, that's hours. Lambs that don't get up: cold, no first milk, or stiff muscles for want of selenium. Fever, scabs, blisters, sudden death: keep away, tell the vet unit, and with ticks and bleeding think of people too, since there's a fever there that jumps across.</p>
-                <p>After that, once the cause is off, something to build them up. Leafy hay, bran mash, warm water. Iron where the lids have shown it, energy after a hard birth, vitamins A and D at the end of winter, liver after fluke. Days, not months.</p>
-                <p>We make feeds and no medicines. If halal evidence matters ask for it for each item.</p>
-                <p>The legal, banking and transport side is looked into by the buyer with advisers before anything's ordered.</p>
-                <p>Tock. Tack. In the yard the uncle's lined up eleven pomegranates, he's polished them, he's going to give the ill sheep the most beautiful one. The sheep, that's the nephew in a wool hat, has got red cheeks painted on. He's shining! says the uncle. The grandmother taps his forehead. Nothing. She taps his belly: blop. That one's rotten inside, she says. The girl lifts his eyelid, it's like paper. The vet's got a small glass, a bit of dung in it, then she counts, her lips are moving, she stops counting. So medicine, exactly by weight, today. The uncle's wiping off the red cheeks. For a week there's hay and warm bran. And then the grandmother goes along the tins, tock, tock, tack. This one. A spoonful a day, for ten days. She taps again on the eleventh: clink. An orchard man had gone deaf in his old age. He went on sitting under the trees at harvest, people brought him the fruit out of politeness. He'd hold each one in both hands for a while, and nod or not nod. The grandson was cutting them open behind his back. He was right every time. How do you do it? the boy wrote on a slate. The old man took the boy's hand and laid it on a big red one. Well, he said, much too loudly. Can't you feel that it wants to be opened?</p>
-                <p>So it sounds better: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come after the tapping. Tock or tack?</p>
+                <h2>Recovery Feeding for Flocks and Herds</h2>
+                <p>A round belly can hide a very thin animal, particularly in a flock that eats straw. An animal nutrition supplements manufacturer in Afghanistan's market should encourage owners to use their hands. Feel the spine and ribs, look at the eyelid and check the dung. These checks take one minute per animal. They help the field unit decide which animals need treatment and which mainly need feed.</p>
+                <p>Blood-feeding worms and liver fluke remove protein and iron from the body. The correct medicine, dose and season have to be chosen by veterinary staff, as underdosing encourages resistance. Iron and liver support can follow for a limited time. If pale animals remain pale, the diagnosis and treatment must be reviewed.</p>
+                <p>Ewes carrying twins are at risk during the last six weeks before lambing. They need more energy just when fodder is lowest. A ewe that stands alone, grinds her teeth or refuses feed should be seen urgently. Give the rest of the group some grain or bran, increased slowly, together with the best hay available.</p>
+                <p>Newborn lambs die mainly from cold, hunger and infection. Dry them, protect them from wind and make sure they drink colostrum within the first hours. Stiff young lambs may have white muscle disease linked to selenium or vitamin E shortage. A veterinarian must confirm it, because too much selenium is poisonous.</p>
+                <p>Several livestock diseases in the country can harm people. Crimean-Congo haemorrhagic fever, anthrax and brucellosis require special caution around ticks, blood, abortions and dead animals. Use gloves, keep children away and do not cut open an animal that died suddenly. Inform the nearest veterinary field unit.</p>
+                <p>Recovery takes longer than the treatment itself. A thin ewe needs weeks of better feed before her condition changes. Use a supplement for the days given on the label and judge progress by the hand on the back. Repeated courses without improvement mean that something has been missed.</p>
+                <p>Animals that have recovered can return to normal feeding with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and poultry keepers can read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are only one stage in a plan that starts with an examination and continues with good fodder.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Afghanistan</h2>
-                <p>Lid colour, belly, dung, what the vet gave: an animal nutrition supplements supplier in Afghanistan has an ear to that. Species, weight.</p>
-                <p>Field workers often are the only ones who tap. Animal nutrition supplements should be picked by them, one by one.</p>
-                <p>Dark, dry, frost-free.</p>
-                <p>In the same orchard:</p>
+                <p>Field units may write with the common conditions in their district, the animals treated and the season of highest demand. An animal nutrition supplements supplier in Afghanistan can then provide composition for a few relevant products.</p>
+                <p>Transport between districts can take long. Animal nutrition supplements with vitamins should therefore be ordered in amounts that reach the farmer well before the expiry date.</p>
+                <p>Use a separate measuring cup for each product.</p>
+                <p>Everyday support after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might grow <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Veterinary organisations may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products carrying their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Afghanistan</h2>
-                <p>Powders put up with frost and long waits better than bottles. If you need an animal nutrition supplements exporter in Afghanistan, start with those, after your legal and transport questions have been answered.</p>
-                <p>Quite close: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Tack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Whether a tonic is treated as feed or as medicine depends on ingredients and wording. An animal nutrition supplements exporter in Afghanistan has to wait for the importer's answer, since a different class can mean a different procedure.</p>
+                <p>Follow the steps on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Which conditions do you see after winter? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I spot anaemia?</span>
+                        <span>How can anaemia be recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Pull down the lower eyelid. White instead of red calls for a vet and a treatment for the cause.</p>
+                        <p>Pull down the lower eyelid. A white lining instead of red calls for a vet and treatment of the cause.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, parasites come first. An animal nutrition supplements supplier in Afghanistan should tell you that before selling it.</p>
+                        <p>No, parasites have to be checked first. An animal nutrition supplements supplier in Afghanistan should explain this before selling it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply field units?</span>
+                        <span>Do you supply veterinary field units?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, after the checks. Contact us as an animal nutrition supplements exporter in Afghanistan.</p>
+                        <p>Through an authorised importer, after the legal checks. Contact us as an animal nutrition supplements exporter in Afghanistan.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I spot anaemia?",
+      "name": "How can anaemia be recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pull down the lower eyelid. White instead of red calls for a vet and a treatment for the cause."
+        "text": "Pull down the lower eyelid. A white lining instead of red calls for a vet and treatment of the cause."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Is iron enough for a pale sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, parasites come first. An animal nutrition supplements supplier in Afghanistan should tell you that before selling it."
+        "text": "No, parasites have to be checked first. An animal nutrition supplements supplier in Afghanistan should explain this before selling it."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply field units?",
+      "name": "Do you supply veterinary field units?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, after the checks. Contact us as an animal nutrition supplements exporter in Afghanistan."
+        "text": "Through an authorised importer, after the legal checks. Contact us as an animal nutrition supplements exporter in Afghanistan."
       }
     }
   ]

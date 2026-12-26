@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Thimphu | Varah Healthcare";
-  $description = "Chick feed supplements from India for Thimphu hatcheries, broiler growers, egg farms, yards and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Thimphu hatcheries, broiler growers, egg farms and village flocks. Varah Healthcare offers early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Thimphu,Chick Feed Supplements supplier in Thimphu,Chick Feed Supplements exporter in Thimphu,Third party manufacturing of chick feed supplements in Thimphu,Private label chick feed supplements in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">For a Bath They Lay River Stones in the Fire Until They Glow, Then They Roll Them Into the Wooden Tub One After Another, and You're Sitting at the Other End</p>
+                    <p class="vpro-product-subtitle">Early Vitamins and Liver Support for Chicks in Cool, High-Altitude Areas</p>
 
                     <div class="vpro-product-features">
-                        <p>Hiss. A cloud. Between you and the stone there's a board with holes in it, so nothing bites you in the calf. The water smells of herbs. It's getting warmer, slowly, from one side. Too hot? You call, and somebody waits with the next one. Too cool? One more! Overhead there are stars and an icy wind, and you're as red as a radish. For hatcheries, broiler growers, egg farms, yards and importers that need a chick feed manufacturer in Thimphu, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Nights in Thimphu can be cold even when the day feels mild, and chicks have little ability to control their own temperature. A reliable heat source must be ready before they arrive. For hatcheries, broiler growers, egg farms, village suppliers and importers that need a chick feed manufacturer in Thimphu, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, broiler sheds, egg farms and yards</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and village hens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, broiler sheds, egg farms and village flocks</li>
+                            <li><i class="fas fa-check"></i> For the first days after hatch, travel or placement</li>
+                            <li><i class="fas fa-check"></i> Measured vitamins for fresh drinking water</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney items used on professional advice</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Tub, Under the Stars</h2>
-                    <p class="vpro-science-desc">One more, please!</p>
+                    <h2 class="vpro-science-title">Arrange the Brooder in Zones</h2>
+                    <p class="vpro-science-desc">Chicks can then choose a comfortable place.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Glowing Stone</h3>
-                                <p>The heater. Strong, on one side only.</p>
+                                <h3>Warm Zone</h3>
+                                <p>Keep the area near the heat source at the breeder's recommended level.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Board With Holes</h3>
-                                <p>A guard, so no one gets too close.</p>
+                                <h3>Cooler Zone</h3>
+                                <p>Leave space where chicks can move away from excess heat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Call</h3>
-                                <p>Their voices. They tell you: more, or less.</p>
+                                <h3>Service Zone</h3>
+                                <p>Spread feed and drinkers so that weak birds do not travel far.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Screen, Listen</h2>
+      <h2>Receive Chicks<br>After a Hill Journey</h2>
       <p>
-        Hiss.
+        Complete these tasks before other farm work.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Unload</h3>
         <p>
-          Warm the shed from the day before.
+          Move the boxes to the warm room without delay or stacking.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Screen</h3>
+        <h3>Step 2: Hydrate</h3>
         <p>
-          Put a guard round stove and lamp.
+          Offer clean lukewarm water and watch every group drink.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Settle</h3>
         <p>
-          Go by their sound, every few hours.
+          Check spread, sound and crop filling during the first evening.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are They Calling for Another Stone?</h2>
-                <p>At two thousand three hundred metres the night's cold, in May too. A chick feed manufacturer in Thimphu's market thinks of the tub: heat at one end, a cool end at the other, and in between everybody chooses their own place. If the entire shed's equally hot they can't get away. If it's equally cold they pile up, and those at the bottom suffocate.</p>
-                <p>Thirty-two to thirty-three degrees at chick height by the source, two to three less with each week. With a wood stove: a guard of mesh, the pipe tight, a flap for air up at the top. Smoke and carbon monoxide kill quietly, them and you.</p>
-                <p>Up here some eggs hatch worse, as the air's thinner and drier. Buy day-olds from a hatchery that knows about it, or have them brought up quickly, by day.</p>
-                <p>Water lukewarm, not from the stream. Crumbs. Full crops at night.</p>
-                <p>The vitamins are for some days after a journey, by the label. Not for whole months.</p>
-                <p>Newcastle vaccine by plan, new birds apart, bird flu gets reported.</p>
-                <p>Hiss! In the yard there's a tub, that's a drawer, nineteen yellow bath guests are sitting in it with nothing on. The uncle's got tongs, he's coming with a stone, glowing. Where to? Right in the middle! STOP. The grandmother puts a board across. Holes in it. Now, at that end. Hiss. It gets warm from the left. Five of them move up close, nine sit in the middle, the rest have got their feet on the edge at the far end and are looking at the stars. Peep, peep, quietly, that means it's right. The uncle's got the next one in the tongs already. Did anybody call? No. He's standing there with it. The vet drips something into their water for four mornings, they'd come over two passes in a box, it's on the slip. At three it's sounding different: PEEP. One more! calls the girl. He comes running in his nightshirt, he's been waiting for that. Hiss. Quiet again. A bath-keeper lived a long way up the valley, he had eleven stones, he knew each of them. One winter his neighbour stopped speaking, she'd lost somebody. He didn't ask anything. He lit the fire, he filled the tub, he went round the corner of the house. He sat there with the tongs, his back to her, half the night. One more? he'd call from time to time. After a long while: yes.</p>
-                <p>When they've dried off: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Who's sitting round the corner with the tongs?</p>
+                <h2>Raising Strong Chicks at Altitude</h2>
+                <p>Chicks may travel along winding roads before they reach a farm. A chick feed manufacturer in Thimphu's market should ask about journey length and night temperature, because both affect the first vitamin decision. Transport boxes need ventilation and protection from rain. The vehicle should not stop for long in sun or cold wind while other deliveries are completed.</p>
+                <p>Around 32 to 34 degrees at bird height is a normal starting range near the heat source. Reduce it step by step as feathers develop. Noise and movement give more information than one wall thermometer. Loud calling and crowding suggest cold, while spread wings and open beaks show that birds are too hot.</p>
+                <p>Wood stoves require special care. Fit a sound chimney, place a guard around hot surfaces and keep litter well away. Fresh air must enter without blowing across the birds. Nobody should sleep in a closed brooder room with a burning stove, since carbon monoxide can build up without a visible sign.</p>
+                <p>Water from a spring or stream may contain bacteria even when it looks clear. Use safe, clean water and wash small drinkers every day. Vitamins should be mixed fresh in the amount printed on the pack. Remaining solution should be discarded, because warm water with nutrients can support bacterial growth.</p>
+                <p>Complete starter feed must be ready on paper and in shallow feeders. Household maize alone does not contain enough balanced amino acids, vitamins or minerals for normal early growth. A supplement cannot correct such a diet. Check several crops in the evening and look again the next day for birds that have not eaten.</p>
+                <p>Buy chicks from a known source and follow a vaccination plan that includes Newcastle disease. New arrivals should have separate equipment and boots. If losses rise, legs swell or droppings contain blood, call a veterinarian and keep fresh samples cool for examination. Do not start several additives on the same day.</p>
+                <p>Continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> when the flock is established. Broiler farms can also read <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acid support. End chick feed vitamins on the planned date and continue the daily checks of heat, water, litter and growth.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Thimphu</h2>
-                <p>How high up, what heating, what does it sound like at three? A chick feed supplier in Thimphu asks for the sound. Number, breed, road.</p>
-                <p>Projects give out pullets to families. Chick feed vitamins in a sachet and a guard for the stove would be a good pair.</p>
-                <p>Dry, dark, shut.</p>
-                <p>In the same tub:</p>
+                <p>Tell us how many chicks you receive, how they are heated and which water containers are used. A chick feed supplier in Thimphu can help avoid opening a pack that is far too large.</p>
+                <p>Village chick sellers can hand over a picture card on warmth and drinking. Chick feed vitamins should be explained at the same time, including the final day of use.</p>
+                <p>Place sachets in a sealed tin during the wet months.</p>
+                <p>Continue with these flock products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Hatcheries might heat <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Chick suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a starter pack under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Thimphu</h2>
-                <p>Sachets weigh nothing and go with the next lorry. If you want a chick feed exporter in Thimphu, have the importer clear them first and gain experience with those.</p>
-                <p>Under the stars: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>One more? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamin content, carrier and intended bird type need review before entry. If you need a chick feed exporter in Thimphu, ask the importer to confirm label wording for small sachets.</p>
+                <p>Read about samples and dispatch on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export information page</a>.</p>
+                <p>Planning to place chicks this season? <a href="../contact-us.php" title="Contact Us">Ask about early vitamins</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I heat safely with wood?</span>
+                        <span>How can a wood stove be used safely near chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A guard round the stove, a tight pipe, fresh air at the top, and never sleep in the same closed room.</p>
+                        <p>Use a sound chimney, a guard and fresh air. Keep litter away, install a carbon monoxide alarm and never sleep in the closed room.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a contented chick sound like?</span>
+                        <span>What do loud calls from chicks indicate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A soft chatter. Loud shrill cheeping means cold, hunger or fright. Silence isn't good either.</p>
+                        <p>They may be cold, hungry, frightened or unable to find water. Check their spread and crops before changing the feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do vitamins make up for a cold night?</span>
+                        <span>Can vitamins repair chilling damage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A chick feed supplier in Thimphu should talk about the stove first.</p>
+                        <p>No. A chick feed supplier in Thimphu should first help the farm review heat, transport and access to starter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are they packed?</span>
+                        <span>Are small packs suitable for village flocks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small sachets by litres can be planned. Contact us as a chick feed exporter in Thimphu.</p>
+                        <p>They can reduce waste when only a few litres are mixed. Contact us as a chick feed exporter in Thimphu to discuss possible pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I heat safely with wood?",
+      "name": "How can a wood stove be used safely near chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A guard round the stove, a tight pipe, fresh air at the top, and never sleep in the same closed room."
+        "text": "Use a sound chimney, a guard and fresh air. Keep litter away, install a carbon monoxide alarm and never sleep in the closed room."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a contented chick sound like?",
+      "name": "What do loud calls from chicks indicate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A soft chatter. Loud shrill cheeping means cold, hunger or fright. Silence isn't good either."
+        "text": "They may be cold, hungry, frightened or unable to find water. Check their spread and crops before changing the feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Do vitamins make up for a cold night?",
+      "name": "Can vitamins repair chilling damage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A chick feed supplier in Thimphu should talk about the stove first."
+        "text": "No. A chick feed supplier in Thimphu should first help the farm review heat, transport and access to starter."
       }
     },
     {
       "@type": "Question",
-      "name": "How are they packed?",
+      "name": "Are small packs suitable for village flocks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small sachets by litres can be planned. Contact us as a chick feed exporter in Thimphu."
+        "text": "They can reduce waste when only a few litres are mixed. Contact us as a chick feed exporter in Thimphu to discuss possible pack sizes."
       }
     }
   ]

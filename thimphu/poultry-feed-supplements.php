@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Thimphu | Varah";
-  $description = "Poultry feed supplements from India for Thimphu feed mills, egg farms, broiler growers, vets, shops and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for Thimphu feed mills, egg farms and broiler growers. Varah Healthcare offers toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Thimphu,Poultry Feed Supplements supplier in Thimphu,Poultry Feed Supplements exporter in Thimphu,Third party manufacturing of poultry feed supplements in Thimphu,Private label poultry feed supplements in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">In September the Roofs of the Whole Valley Are Red, There Are Chillies Drying on Them, and as Soon as One Cloud Turns Up All the Grandmothers Run</p>
+                    <p class="vpro-product-subtitle">Feed Safety, Gut, Liver and Shell Support for Bhutanese Egg and Broiler Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Here chilli isn't a spice, it's the vegetable, with cheese, for breakfast as well. A year's supply is lying on the shingles, turned every morning by hand, two weeks. A drop of rain on it and it goes grey underneath and nobody sees it from the road. So they've all got one eye on the mountain. Cloud! Ladders, baskets, aprons. For feed mills, egg farms, broiler growers, vets, shops and importers that need a poultry feed supplements manufacturer in Thimphu, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms can produce well in Bhutan's hills when grain stays dry, houses remain ventilated and birds receive a balanced feed. Monsoon storage and cold nights are frequent weak points. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Thimphu, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
-                            <li><i class="fas fa-check"></i> For maize, wheat, rice bran, soya, oilcake and buckwheat</li>
-                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, cold, litter and water</li>
-                            <li><i class="fas fa-check"></i> One eye on the cloud</li>
+                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yard flocks</li>
+                            <li><i class="fas fa-check"></i> For maize, wheat, rice bran, soya and oilseed meals</li>
+                            <li><i class="fas fa-check"></i> For grain quality, gut, liver, shells and water</li>
+                            <li><i class="fas fa-check"></i> Used after feed, housing and disease checks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Roof With a Basket</h2>
-                    <p class="vpro-science-desc">Cloud!</p>
+                    <h2 class="vpro-science-title">Keep Maize Safe After Harvest</h2>
+                    <p class="vpro-science-desc">Drying is the first defence against mould toxins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Red</h3>
-                                <p>Dry crops. It has to rustle in your hand.</p>
+                                <h3>Dry</h3>
+                                <p>Bring grain to a safe moisture level before it enters a closed store.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grey Underneath</h3>
-                                <p>Mould. You've got to turn it to see.</p>
+                                <h3>Lift</h3>
+                                <p>Keep sacks off the floor and away from outside walls.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Eye on the Mountain</h3>
-                                <p>Think ahead: rain, roads, stocks.</p>
+                                <h3>Reject</h3>
+                                <p>Remove mouldy lots and never dilute them with sound feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Spread,<br>Turn, Gather</h2>
+      <h2>Look for the Cause<br>of Lower Output</h2>
       <p>
-        It's rustling.
+        Use the last ten days as your reference.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Spread</h3>
+        <h3>Step 1: Trace</h3>
         <p>
-          Dry maize thinly, off the bare soil.
+          Find changes in feed, water, light, weather or visitors.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Examine</h3>
         <p>
-          Look at the underside every single day.
+          Inspect birds, litter, shells and droppings by house.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Gather</h3>
+        <h3>Step 3: Confirm</h3>
         <p>
-          Store it dry, cool, and airy.
+          Use feed tests or veterinary examination before choosing support.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Look Like Underneath?</h2>
-                <p>Maize cobs hang under the eaves here, lovely to look at. A poultry feed supplements manufacturer in Thimphu's market takes one down and breaks it open. Harvest's at the end of the rains, and thirteen per cent moisture's not easy to get to. If it goes into a chest too early it's grey underneath by December, and that's aflatoxin, and with that you've got livers like butter and fewer eggs.</p>
-                <p>So dry it: thin, on mats, turn it, in if there's a cloud. Bite on it: it's got to crack. A meter's better, the co-op could buy one between them. Bought-in feed comes a long way through the monsoon, so look at the date, feel for lumps, put it on boards.</p>
-                <p>In a small measure and for certain toxins a binder can help, after a test. It doesn't make grey red again.</p>
-                <p>At this height layers often have a draught or no air at all: ammonia. Ventilate up at the top, dry litter. Fourteen to sixteen hours of light, water that isn't freezing, coarse grit.</p>
-                <p>If there's been a finding there's something for liver, gut, shell, vitamins, for the days on the label. Drugs with a vet. Bird flu: ring straight away.</p>
-                <p>Cloud! On the shed roof the uncle's lying among the maize and sunning himself, he's red already. It's all red, it's lovely! he calls down. Turn it over! calls the grandmother. He turns over. Not you! He lifts a cob. Grey. He puts it down again quickly, with the red side up. The girl's seen it, she's on the ladder. Those eleven away, into the ground, not to the hens. The rest thinner. Turn. The nephew's got one eye on the mountain, that's his job, he's got a pan and a spoon. A tiny one! Bang bang bang! Aprons, baskets, in with it, in half a minute it's all under cover. It doesn't rain at all. Out again. Bite: crack. The hens who'd got the grey stuff last week have a spoonful in their feed for ten days, the vet's reading it off the pack, that's for the liver. One old woman could no longer climb up on her roof. She didn't say so. She sat down in front of the house and looked at the mountain. When the first cloud came she had her hand on the wall, to get up. There was a rumbling overhead. Four children from next door were on the top, with their school bags still on. They'd been watching her, not the sky.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days, after the red ones are in. Have you turned yours over?</p>
+                <h2>Reliable Poultry Feeding in a Mountain Climate</h2>
+                <p>Maize harvested near the end of the rains may look dry outside while the centre still holds moisture. A poultry feed supplements manufacturer in Thimphu's market should ask how grain is dried, tested and stored. A moisture meter shared by a cooperative is a sensible investment. Purchased feed also needs checking for lumps, odour, damaged seals and age.</p>
+                <p>Aflatoxin can reduce laying, growth and liver health even when mould is not obvious. Laboratory testing gives a stronger basis for action than colour alone. A binder may assist with certain toxins at limited levels, but it cannot restore heavily contaminated grain. Such feed must not be passed to cattle or another species as an easy solution.</p>
+                <p>Cold evenings encourage farmers to close the house. Ammonia and moisture then rise, especially above wet litter. Openings near the roof should remove stale air while birds remain protected from direct wind. A drinker that leaks slowly can undo this work, so inspect water lines and nipples before adding a gut product.</p>
+                <p>Layers require balanced feed, a stable light schedule and coarse calcium. Shells may weaken because of age, disease, low intake or missing vitamin D3. Mark the date of the change and collect several eggs from the same house. This evidence helps separate a feed error from a health problem and prevents random supplementation.</p>
+                <p>High altitude can place extra demand on the heart and lungs of fast-growing broilers. Good air, suitable temperature and a controlled early growth programme matter. Swollen bellies or rising deaths should be examined by a vet. Vitamins and amino acids should not be used to push growth when ventilation is already inadequate.</p>
+                <p>Wild birds, new hens and borrowed equipment can bring infection. Store feed behind a barrier, clean transport crates and separate new arrivals. Newcastle vaccination should follow local veterinary guidance. Unusual deaths or suspected avian influenza must be reported quickly, and birds or eggs should not be moved while advice is pending.</p>
+                <p>For young birds see <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acid support is discussed under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, while <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> may suit hens named on its label. Choose poultry feed supplements for a confirmed purpose, then check whether the original figure has improved.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Thimphu</h2>
-                <p>How damp, since when in store, what's it like at the bottom? A poultry feed supplements supplier in Thimphu lifts a cob for that. Age, number, air.</p>
-                <p>Egg groups could buy a moisture meter together. Poultry feed supplements against toxins would then be needed less.</p>
-                <p>Dry, off the ground, shut.</p>
-                <p>On the same roof:</p>
+                <p>Send bird numbers, housing altitude, main grain, water source and recent output. A poultry feed supplements supplier in Thimphu can then discuss a product in the context of the whole farm.</p>
+                <p>Feed mills may require a heat-stable powder, while yard flocks often need a water product. Poultry feed supplements should never be exchanged between these uses without reading the label.</p>
+                <p>Arrange stock by expiry date and leave an air gap behind the pallets.</p>
+                <p>See products for a specific flock stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might dry <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Egg cooperatives and mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry supplements in their own packs</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Thimphu</h2>
-                <p>Anything that's got to be up here by July should come through in May, before the slopes start slipping. If you need a poultry feed supplements exporter in Thimphu, have the importer clear each item one by one.</p>
-                <p>Into the basket: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Cloud? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every enzyme, binder and herbal item should have a clear composition sheet. If you need a poultry feed supplements exporter in Thimphu, let the importer review these sheets before a commercial order is agreed.</p>
+                <p>Transport and label planning are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Have egg numbers or growth changed? <a href="../contact-us.php" title="Contact Us">Send the flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I check maize without a device?</span>
+                        <span>How can maize moisture be checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Bite on it: it should crack, not give. Break some open, smell it, look at the underside. A meter's surer.</p>
+                        <p>A calibrated moisture meter is the most reliable farm method. Breaking a few kernels can reveal damp centres but gives only a rough guide.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do with mouldy cobs?</span>
+                        <span>What should happen to heavily mouldy maize?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Bury or burn them, don't dilute them and don't feed them to other animals.</p>
+                        <p>Keep it away from all animals and dispose of it under local advice. Mixing it with clean grain can spread the danger.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a binder needed all year?</span>
+                        <span>Should a toxin binder be fed all year?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only when a test suggests it. A poultry feed supplements supplier in Thimphu should first ask how you dry.</p>
+                        <p>Use depends on test results and storage risk. A poultry feed supplements supplier in Thimphu should ask about both before recommending a course.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply small mills?</span>
+                        <span>Can small feed mills place orders?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through the importer, yes. Contact us as a poultry feed supplements exporter in Thimphu.</p>
+                        <p>They can order through an authorised importer. Contact us as a poultry feed supplements exporter in Thimphu with mixing rate and pack requirements.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I check maize without a device?",
+      "name": "How can maize moisture be checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bite on it: it should crack, not give. Break some open, smell it, look at the underside. A meter's surer."
+        "text": "A calibrated moisture meter is the most reliable farm method. Breaking a few kernels can reveal damp centres but gives only a rough guide."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do with mouldy cobs?",
+      "name": "What should happen to heavily mouldy maize?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bury or burn them, don't dilute them and don't feed them to other animals."
+        "text": "Keep it away from all animals and dispose of it under local advice. Mixing it with clean grain can spread the danger."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a binder needed all year?",
+      "name": "Should a toxin binder be fed all year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only when a test suggests it. A poultry feed supplements supplier in Thimphu should first ask how you dry."
+        "text": "Use depends on test results and storage risk. A poultry feed supplements supplier in Thimphu should ask about both before recommending a course."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply small mills?",
+      "name": "Can small feed mills place orders?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through the importer, yes. Contact us as a poultry feed supplements exporter in Thimphu."
+        "text": "They can order through an authorised importer. Contact us as a poultry feed supplements exporter in Thimphu with mixing rate and pack requirements."
       }
     }
   ]

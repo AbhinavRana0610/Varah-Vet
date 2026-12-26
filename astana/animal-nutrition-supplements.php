@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Astana | Varah";
-  $description = "Animal nutrition supplements from India for Astana vets, horse, cattle and sheep farms and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Astana vets, dealers and farms. Varah Healthcare offers iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Astana,Animal Nutrition Supplements supplier in Astana,Animal Nutrition Supplements exporter in Astana,Third party manufacturing of animal nutrition supplements in Astana,Private label animal nutrition supplements in Astana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Astana</h1>
-                    <p class="vpro-product-subtitle">The Horse Knows the Way Home. Ask Him About the Rest.</p>
+                    <p class="vpro-product-subtitle">Vitamin, Iron, Liver and Energy Support for Late Winter and Recovery</p>
 
                     <div class="vpro-product-features">
-                        <p>On the steppe a rider caught in a snowstorm drops the reins and lets the horse decide. It is good advice, except on medical questions, where the horse would like a vet as much as you would. For clinics, studs, farms and importers that need an animal nutrition supplements manufacturer in Astana, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Late winter is a critical time for livestock on the Kazakh steppe. Body reserves are low, stored hay has lost part of its vitamins, and lambing or calving begins before the weather improves. For veterinary practices, farms, dealers and importers that need an animal nutrition supplements manufacturer in Astana, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary practices and equine yards</li>
-                            <li><i class="fas fa-check"></i> For horses, cattle, sheep and goats by label</li>
-                            <li><i class="fas fa-check"></i> For late winter, foaling, lambing and recovery</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, farms and dealers</li>
+                            <li><i class="fas fa-check"></i> For the species printed on each label</li>
+                            <li><i class="fas fa-check"></i> For late winter, lambing and recovery</li>
                             <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immune lines</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Reading Tracks in the Snow</h2>
-                    <p class="vpro-science-desc">Every patient leaves some.</p>
+                    <h2 class="vpro-science-title">Checks Before Giving Support</h2>
+                    <p class="vpro-science-desc">The findings guide the next step.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>One Foot Dragging</h3>
-                                <p>Lame. Since which bend?</p>
+                                <h3>Feed Intake</h3>
+                                <p>Long energy shortage cannot be corrected with vitamins alone.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Many Small Steps</h3>
-                                <p>Weak, or following someone.</p>
+                                <h3>Signs of Disease</h3>
+                                <p>Fever, abortion, cough or sudden death needs official or veterinary action.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>They Stop Here</h3>
-                                <p>So start looking here.</p>
+                                <h3>Ability to Swallow</h3>
+                                <p>Weak animals must not be drenched, because liquid may enter the lungs.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Track,<br>Find, Fetch Help</h2>
+      <h2>Care for<br>Weak Newborns</h2>
       <p>
-        Before it snows again.
+        Act quickly and in the correct order.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Track</h3>
+        <h3>Step 1: Dry</h3>
         <p>
-          When did it begin?
+          Rub the lamb or calf and move it out of the wind.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Find</h3>
+        <h3>Step 2: Warm</h3>
         <p>
-          Shelter, warmth, water, a check.
+          Raise body temperature gently before feeding a very cold newborn.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fetch Help</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          The vet, with facts and location.
+          Give colostrum when it can swallow, or ask a vet about tube feeding.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Keeping Steppe Animals Going Until Spring</h2>
-                <p>February is long here, and it uses up whatever autumn has stored. An animal nutrition supplements manufacturer in Astana's market is most in demand just when fat, hay and patience run low. Vitamins A and E fall in old hay, that much is true. But a thin mare in February has generally been short of calories since November, and calories come in bales.</p>
-                <p>Horses that winter outdoors must scrape through snow for food. In a hard crust or ice they cannot. Watch for it, bring hay and break the ice on water, since eating snow costs heat. A horse product should be named for horses, used for a finding, and should never be a guess based on a cattle label.</p>
-                <p>Lambing and calving start while there's still frost. Dry the newborns, get colostrum in, warm them slowly. A weak lamb needs hands and a lamp before vitamins. If several ewes abort, think of infection, put on gloves and call the service.</p>
-                <p>Anthrax, foot-and-mouth and brucellosis are known in these wide lands. An animal that has died suddenly isn't opened, moved or skinned. Mark the spot, keep dogs away and report. No one's in such a hurry that this could be skipped.</p>
-                <p>Injections freeze, and so do fingers. Oral support products can be easier in the field, provided they're stored above their minimum temperature and the animal can swallow.</p>
-                <p>Read the snow. On a still morning after fresh snowfall let the animals out, keep everybody else in, and after an hour walk the field like a detective. Straight strong lines lead to the water: twenty healthy customers. Here someone has lain down and got up again three times. Here one has walked alongside the group, always a few metres off. And there, by the fence, small yellow holes with blood at the edge, which are worth a phone call. Draw it all on a plan and try to give each track a name before you look at the animals. Then go and check. You were right about the grey mare, wrong about the heifer, and as for the old ram, nobody had suspected a thing. The snow noticed. Do this four times over the winter, and you'll begin to see illness when it is just a line that bends a little. In summer, sadly, the page is blank again. You'll have to rely on your eyes, which by then have had some practice.</p>
-                <p>The strong ones need just <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and hay, cows in milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. End animal nutrition supplements when the vet's plan ends. Then drop the reins. He's been looking towards home for some time.</p>
+                <h2>Nutrition and Recovery at the End of Winter</h2>
+                <p>Weight lost since November cannot be restored by a tonic in February. An animal nutrition supplements manufacturer in Astana's market should ask how much hay each animal has received and whether stronger animals controlled the feeding area. Condition scoring under a thick winter coat has to be done by hand. Thin animals need their own group, shelter and digestible feed before a supplement can contribute.</p>
+                <p>Long-stored hay may be short of vitamins A and E. Late-pregnant females and newborns are the most sensitive groups. A calculation or blood sample shows whether support is useful. If the concentrate is already fortified, repeating the same vitamins through water, powder and injection can cause an excess that is difficult to reverse.</p>
+                <p>Lambing requires organisation as much as nutrition. Prepare small pens, dry straw, clean towels and stored colostrum. Ewes carrying two lambs need extra energy in the last weeks and should be watched for dullness or poor appetite. A ewe that stops eating at this stage may have a dangerous energy or calcium disorder and should be examined promptly.</p>
+                <p>Several abortions in a flock or herd are a warning sign. Brucellosis and other infections can also affect people, so use gloves, isolate the animals and contact the veterinary service. Do not open or move an animal that has died suddenly, since anthrax cannot be excluded by appearance. Keep dogs and people away until instructions arrive.</p>
+                <p>After diagnosed parasites or blood loss, the vet may recommend iron together with better protein intake. Liver support can be discussed when an examination points to liver damage. Energy products are meant for animals that are able to eat and swallow. Each has a separate reason, and using all of them at once makes the response impossible to interpret.</p>
+                <p>Large distances make preparation important. Farms can keep a printed list of warning signs, the vet's number and storage limits beside the products. Any item that froze should be isolated until the supplier confirms whether it can be used. Labels are checked again before treating another species.</p>
+                <p>Once an animal has recovered, continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> according to its group. Animal nutrition supplements should have a clear medical or nutritional finding behind them and a planned last day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Astana</h2>
-                <p>Clinics should set out needs by month, since January and June have little in common. An animal nutrition supplements supplier in Astana can then mark what has to be in stock ahead of the frost.</p>
-                <p>Ask for species, composition, minimum storage temperature and shelf life. Animal nutrition supplements that have been frozen shouldn't be sold with a shrug.</p>
-                <p>Equine yards need separate advice, together with competition rules if the horses race.</p>
-                <p>For tracks that run straight:</p>
+                <p>Practices can describe common late-winter cases and the species involved. An animal nutrition supplements supplier in Astana can answer with a short product list and full directions.</p>
+                <p>Dealers in distant districts should arrange advice by telephone with a veterinarian. Animal nutrition supplements must not become the default response when no examination has taken place.</p>
+                <p>Plan stock for lambing season and review what remains in summer.</p>
+                <p>Products for animals in regular care:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, when advised.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Practices and wholesalers may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range of their own</a>.</p>
+                <p>Clinic groups can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own recovery products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Astana</h2>
-                <p>Have a veterinary specialist look at every item, and the importer at every claim. If you need an animal nutrition supplements exporter in Astana, tell us which species and which month trouble you most.</p>
-                <p>The stages are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Whose track bent a little? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredients, species and intended effect determine how an item is classified. If you need an animal nutrition supplements exporter in Astana, begin with the importer's written view on the feed or veterinary category.</p>
+                <p>You can compare our working steps under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To request late-winter options, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can horses live on snow instead of water?</span>
+                        <span>Is a vitamin product enough for a thin animal in February?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It costs them energy and may not cover their need. Provide unfrozen water whenever you can.</p>
+                        <p>No. Check feed intake, teeth, parasites and disease first. A thin animal needs suitable energy, protein, shelter and water before extra vitamins.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are products safe for racing horses?</span>
+                        <span>Can these products be used for animals in competition?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check every ingredient against the rules. Contact us as an animal nutrition supplements exporter in Astana for full composition.</p>
+                        <p>Check every ingredient against the current rules and use only species named on the label. Contact us as an animal nutrition supplements exporter in Astana for full composition.</p>
                     </div>
                 </div>
             </div>
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can horses live on snow instead of water?",
+      "name": "Is a vitamin product enough for a thin animal in February?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It costs them energy and may not cover their need. Provide unfrozen water whenever you can."
+        "text": "No. Check feed intake, teeth, parasites and disease first. A thin animal needs suitable energy, protein, shelter and water before extra vitamins."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Are products safe for racing horses?",
+      "name": "Can these products be used for animals in competition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check every ingredient against the rules. Contact us as an animal nutrition supplements exporter in Astana for full composition."
+        "text": "Check every ingredient against the current rules and use only species named on the label. Contact us as an animal nutrition supplements exporter in Astana for full composition."
       }
     }
   ]

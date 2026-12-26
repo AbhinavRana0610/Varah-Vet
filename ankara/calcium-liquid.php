@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Ankara | Varah Healthcare";
-  $description = "Calcium liquid from India for Ankara dairies, goat farms, layer houses and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3 and B12.";
+  $description = "Calcium liquid from India for Ankara dairies, vets, egg farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Ankara,Calcium Liquid supplier in Ankara,Calcium Liquid exporter in Ankara,Third party manufacturing of calcium liquid in Ankara,Private label calcium liquid in Ankara";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ankara</h1>
-                    <p class="vpro-product-subtitle">Frost on the Moon, Steam on the Calf</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for At-Risk Dairy Cows, With Advice on Lucerne and Winter Storage</p>
 
                     <div class="vpro-product-features">
-                        <p>At two in the morning on the plateau the cold makes a sound of its own, a kind of creak. In the barn there is another: a wet snort, a small thump, and somebody saying well now, look at you. For dairies, goat farms, layer houses and importers that need a calcium liquid manufacturer in Ankara, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Lucerne hay is a valued dairy feed around Ankara, but it can make the days before calving more difficult when dry cows receive too much of it. Winter adds another challenge, since a cold cow and a cow with low calcium may look similar. For dairies, egg farms, vets and importers that need a calcium liquid manufacturer in Ankara, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For at-risk dairy cows, selected by a vet</li>
-                            <li><i class="fas fa-check"></i> For layers and goats only if so labelled</li>
-                            <li><i class="fas fa-check"></i> Calcium Gold 6000 mg, Xtrapower 3000 mg per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A frost-free shelf and a dated cap</li>
+                            <li><i class="fas fa-check"></i> For cows selected by the veterinarian</li>
+                            <li><i class="fas fa-check"></i> For layers if named on the label</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Store above freezing point</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Things to Dry First</h2>
-                    <p class="vpro-science-desc">In sub-zero barns this is medicine.</p>
+                    <h2 class="vpro-science-title">Cold Cow or Low Calcium</h2>
+                    <p class="vpro-science-desc">Several signs must be read together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Calf</h3>
-                                <p>Rub until it complains.</p>
+                                <h3>Cold but Healthy</h3>
+                                <p>She shivers, yet she eats, stands firmly and reacts normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Teats</h3>
-                                <p>Wet skin chaps in frost.</p>
+                                <h3>Early Milk Fever</h3>
+                                <p>She is restless or unsteady, eats less and has cold ears.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Your Gloves</h3>
-                                <p>You will need your fingers.</p>
+                                <h3>Severe Case</h3>
+                                <p>She lies down, seems sleepy and cannot rise. Call the vet immediately.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dry,<br>Look, Then Think Calcium</h2>
+      <h2>Three Periods<br>Around Calving</h2>
       <p>
-        Not the other way about.
+        Each has its own task.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dry</h3>
+        <h3>Step 1: Three Weeks Before</h3>
         <p>
-          Calf, cow, bedding, hands.
+          Limit lucerne and check magnesium, phosphorus and body condition.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Calving Day</h3>
         <p>
-          Rising, eating, warm, awake?
+          Observe the cow every few hours and offer lukewarm water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Then Think Calcium</h3>
+        <h3>Step 3: Two Days After</h3>
         <p>
-          Is she on the list? Is she able?
+          Watch appetite and movement, as risk remains high.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calving Cows on the Cold Plateau</h2>
-                <p>In deep frost all fresh cows shiver a little, and a shivering cow can be mistaken for a sick one, or a sick one for a shivering one. A calcium liquid manufacturer in Ankara's market would recommend a list that's made in daylight. The vet marks older, high-yielding cows and those with a history. The marked ones are watched, and if they stand, eat and swallow normally they may be given the labelled product as planned.</p>
-                <p>If she trembles, staggers, lies with her head laid back or won't get up, stop everything else. Nothing by mouth. Bring her up on to her breastbone, cover her, put straw around her and ring the vet. Say that it's icy on the hill road as well, for chains take a few minutes.</p>
-                <p>Goats can go down around kidding too, sometimes for want of energy and sometimes of calcium. From outside they look much alike. A Saanen with triplets deserves her own plan with a vet, along with a label that names goats.</p>
-                <p>Straw, barley and lucerne make an awkward dry-cow ration if they are thrown together. Lucerne brings plenty of calcium and potassium before calving, when a restrained approach is often wanted. The nutritionist decides. The bottle on the shelf is no judge.</p>
-                <p>Calcium Gold contains 6000 mg and Calcium Xtrapower 3000 mg in 100 ml. Neither likes the unheated passage. For layers, examine lime grit, age, light and intake first, and then use a labelled liquid for as long as stated.</p>
-                <p>Fill in the hours. Draw a clock face, big as a tea tray, on the barn wall, and stick up a paper hand for the moment of calving. Now write around the edge what ought to have happened by then. Half an hour: calf dry, trying to stand. One hour: cow up, licking, drinking lukewarm water. Two: colostrum in the calf. Six: she's eaten and passed dung. Twelve: afterbirth gone, ears warm, eyes bright. Whoever's on duty moves a peg along the rim as each is ticked off. If the peg falls behind the hand, you know that something's stuck, and at which hour. You needn't be a specialist to read a clock. A sleepy son can do it, and so can an uncle visiting from Çankaya in polished shoes. The vet, on the phone, asks where the peg is. At six and a half, says the uncle, but she hasn't eaten. That's a complete and useful sentence.</p>
-                <p>In later weeks turn to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and with weak shells to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Close the calcium liquid, note the date on the cap and wind the paper hand back to the top. The moon has gone. The calf's asleep, and steaming less.</p>
+                <h2>Calcium Management for Dairies in a Dry, Cold Climate</h2>
+                <p>Lucerne contains plenty of calcium and often much potassium. Before calving this combination can slow down the cow's own calcium release. A farm looking for a calcium liquid manufacturer in Ankara should ask its nutritionist to check the dry-cow ration at the same time. Replacing part of the lucerne with suitable cereal hay, straw or maize silage may remove much of the problem.</p>
+                <p>Oral products are intended for selected cows. Age is the first criterion, because the risk increases from the third calving onwards. High milk yield, previous milk fever and excess body fat are others. Mark these animals in the calving calendar and discuss timing with the veterinarian. Routine dosing of young cows usually brings no visible benefit.</p>
+                <p>Oral calcium is only for a cow that is standing, alert and able to swallow. Use a clean dosing bottle, keep the head in a natural position and pause between swallows. Liquid that enters the lungs can cause fatal pneumonia. If a cow coughs or resists strongly, stop at once and ask for help.</p>
+                <p>In very cold weather, liquid stored in an unheated barn becomes thick or freezes. Keep the current bottle in a room above freezing point and bring it to a mild temperature before use without heating it on a stove. Shake it well. Any bottle that has frozen should be set aside until the storage advice on its label has been checked.</p>
+                <p>Snow may delay the veterinarian on village roads. That is a reason to call early, not a reason to pour more calcium into a weak cow. While waiting, roll her onto her chest, support her with straw bales, keep her out of the wind and make sure that she can breathe freely.</p>
+                <p>Calcium Gold supplies 6000 mg calcium per 100 ml and Calcium Xtrapower 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of both formulas. For laying hens, the feed formula and coarse limestone come first. A liquid can be considered for a limited time when the label includes layers.</p>
+                <p>To plan the whole lactation, compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Egg farms can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Correct dry-cow feeding reduces the number of animals that need calcium liquid, and that is a better result than a larger order.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ankara</h2>
-                <p>Count the marked cows between November and April. A calcium liquid supplier in Ankara can translate that into bottles, with a small reserve for snow days and none for superstition.</p>
-                <p>Dealers should keep stock in the heated part of the shop. Calcium liquid beside the snow shovels may look seasonal, but it's a mistake.</p>
-                <p>Farms with both cows and goats should have two lists and two labels.</p>
-                <p>Later on the dial:</p>
+                <p>Please give the number of cows calving between November and April and the amount of lucerne fed before calving. A calcium liquid supplier in Ankara can then discuss strength and a realistic winter reserve.</p>
+                <p>Dealers should store cartons indoors. Calcium liquid that stands overnight in a cold delivery van may be damaged before it reaches the farm.</p>
+                <p>Write the opening date on each container and close it after use.</p>
+                <p>Other products for the calving plan:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows building up milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For balance in the daily ration.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, as labelled.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying flocks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium bottle</a>.</p>
+                <p>Veterinary wholesalers can choose <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ankara</h2>
-                <p>Species, herbs, amounts and wording should be reviewed for each of the two strengths. If you need a calcium liquid exporter in Ankara, note the frost-free storage you have available as well.</p>
-                <p>The other stages are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where is your peg? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the forwarder about frost protection on the road section between port and plateau. When comparing a calcium liquid exporter in Ankara's market, request details of the bottle, cap, inner seal and carton as well.</p>
+                <p>General shipping information is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Tell us your calving period: <a href="../contact-us.php" title="Contact Us">send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I tell shivering from milk fever?</span>
+                        <span>How can shivering be told apart from milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at rising, appetite, alertness and muscle control together. If she is unsteady, dull or down, call a vet immediately.</p>
+                        <p>Look at appetite, alertness, rising and muscle control. A cow that is unsteady, dull or down needs a veterinarian at once.</p>
                     </div>
                 </div>
 
@@ -284,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not always, but large amounts before calving may complicate calcium balance. Have the ration checked by a nutritionist.</p>
+                        <p>Not in every case, but large amounts before calving can disturb calcium balance. Have the ration checked by a nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What reserve makes sense in winter?</span>
+                        <span>How much should be kept for winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Enough for listed cows and closed roads. A calcium liquid supplier in Ankara can advise by calving dates and shelf life.</p>
+                        <p>Enough for the listed cows and possible road closures. A calcium liquid supplier in Ankara can advise by calving dates and shelf life.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can dairy goats have it?</span>
+                        <span>Can dairy goats receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with goat directions or a vet's order. Contact us as a calcium liquid exporter in Ankara about the exact label.</p>
+                        <p>Only with label directions for goats or a veterinarian's instruction. Contact us as a calcium liquid exporter in Ankara about the exact label.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I tell shivering from milk fever?",
+      "name": "How can shivering be told apart from milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at rising, appetite, alertness and muscle control together. If she is unsteady, dull or down, call a vet immediately."
+        "text": "Look at appetite, alertness, rising and muscle control. A cow that is unsteady, dull or down needs a veterinarian at once."
       }
     },
     {
@@ -330,23 +330,23 @@
       "name": "Is lucerne wrong for dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not always, but large amounts before calving may complicate calcium balance. Have the ration checked by a nutritionist."
+        "text": "Not in every case, but large amounts before calving can disturb calcium balance. Have the ration checked by a nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "What reserve makes sense in winter?",
+      "name": "How much should be kept for winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enough for listed cows and closed roads. A calcium liquid supplier in Ankara can advise by calving dates and shelf life."
+        "text": "Enough for the listed cows and possible road closures. A calcium liquid supplier in Ankara can advise by calving dates and shelf life."
       }
     },
     {
       "@type": "Question",
-      "name": "Can dairy goats have it?",
+      "name": "Can dairy goats receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with goat directions or a vet's order. Contact us as a calcium liquid exporter in Ankara about the exact label."
+        "text": "Only with label directions for goats or a veterinarian's instruction. Contact us as a calcium liquid exporter in Ankara about the exact label."
       }
     }
   ]

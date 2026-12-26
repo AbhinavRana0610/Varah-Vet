@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Ankara | Varah";
-  $description = "Dairy cattle feed supplements from India for Ankara dairies, cooperatives and importers from Varah Healthcare: energy, calcium, udder and breeding care.";
+  $description = "Dairy cattle feed supplements from India for Ankara dairies, co-operatives and importers. Varah Healthcare offers energy, calcium and udder items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Ankara,Dairy Cattle Feed Supplements supplier in Ankara,Dairy Cattle Feed Supplements exporter in Ankara,Third party manufacturing of dairy cattle feed supplements in Ankara,Private label dairy cattle feed supplements in Ankara";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Ankara</h1>
-                    <p class="vpro-product-subtitle">Yoghurt Is a Serious Matter at 900 Metres</p>
+                    <p class="vpro-product-subtitle">Feeding Dairy Herds on Purchased Forage Through Cold Anatolian Winters</p>
 
                     <div class="vpro-product-features">
-                        <p>On the plateau yoghurt is eaten with soup, with dumplings, with rice and, during a crisis, with a spoon while standing up. Somebody has to begin the process at half past four in the morning. For dairies, cooperatives and importers that need a dairy cattle feed supplements manufacturer in Ankara, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farms around Ankara work far from green pasture. Many buy a good part of their hay, silage and beet pulp, so quality and price can change with every delivery. For dairies, co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in Ankara, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India, for use in calculated rations.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For steppe dairies buying much of their feed</li>
-                            <li><i class="fas fa-check"></i> For silage, lucerne, barley, beet pulp and straw</li>
-                            <li><i class="fas fa-check"></i> For dry summers and frozen water pipes</li>
-                            <li><i class="fas fa-check"></i> By stage of lactation and by price per litre</li>
+                            <li><i class="fas fa-check"></i> For dairies that buy most of their forage</li>
+                            <li><i class="fas fa-check"></i> For co-operatives, vets and nutritionists</li>
+                            <li><i class="fas fa-check"></i> Cost per cow and day worked out from the dose</li>
+                            <li><i class="fas fa-check"></i> Choices for dry, fresh and high-yielding cows</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Yoghurt Is Made, Briefly</h2>
-                    <p class="vpro-science-desc">The cow's share is the longest.</p>
+                    <h2 class="vpro-science-title">Buying Forage by Its Real Value</h2>
+                    <p class="vpro-science-desc">Weight alone can be misleading.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Good Milk</h3>
-                                <p>No shortcut has been found.</p>
+                                <h3>Dry Matter</h3>
+                                <p>Wet pulp or silage contains a lot of water, which you also pay to transport.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Right Warmth</h3>
-                                <p>Finger test, passed on by mothers.</p>
+                                <h3>Protein and Fibre</h3>
+                                <p>Leafy lucerne hay and stemmy lucerne hay are two different feeds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Leave It Alone</h3>
-                                <p>Do not lift the lid to look.</p>
+                                <h3>Losses</h3>
+                                <p>Allow for spoiled, frozen or wind-blown material before comparing offers.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warm,<br>Start, Wait</h2>
+      <h2>When a New Load<br>Comes In</h2>
       <p>
-        Fresh cows need the same.
+        Three jobs before it reaches the cows.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warm</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Lukewarm water and dry straw.
+          Take portions from several bales or places in the load.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Start</h3>
+        <h3>Step 2: Recalculate</h3>
         <p>
-          A ration raised step by step.
+          Adjust the ration to the result, not to last month's figures.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Blend</h3>
         <p>
-          Let the rumen thicken its plans.
+          Mix old and new forage for one to two weeks.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Producing Milk in a Dry Land</h2>
-                <p>Where rain is scarce, forage is money. A dairy cattle feed supplements manufacturer in Ankara's market will notice that many farms buy lucerne and silage by the lorry, and that quality differs from one lorry to the next. Test every load of any size and adjust the ration. An additive that was right for Monday's lucerne could be a waste by Thursday, and Thursday's cow won't fill in a complaint form.</p>
-                <p>Beet pulp in the season is cheap, wet and welcome. It brings fermentable fibre and little phosphorus, and it freezes to a block in January. Introduce it gradually and pay for its dry matter only, since the water is available locally.</p>
-                <p>In winter a frozen trough costs more milk than a poor ration. Walk the water points at five in the morning, with a hammer if you need one. In August the same trough is green. Cows drink most right after milking, so let clean water be the first thing they meet.</p>
-                <p>Fresh cows need a calm fortnight. Raise concentrate slowly, watch rumen fill and appetite, and measure temperature as the vet has taught you. Dairy cattle feed supplements for energy may help some cows at that stage, but a cow who is off her feed must first be examined.</p>
-                <p>Look at cost per litre with a cold eye. If a product costs more than the milk it adds, or adds nothing you could measure, thank it and let it go. Sentiment has no fat content.</p>
-                <p>Test the finger. Grandmothers judge the temperature for yoghurt by holding in the little finger and counting. Make use of that talent in the barn. For one week let each person write down, prior to looking at any instrument, what hand and nose tell them: is the water cool or cold, the silage warm or fresh, the cow's ear normal, the air damp? Only then read the thermometer or the meter, and put the true figure beside the guess. On the first day you're wildly wrong, and there's laughter. By Friday you're within two degrees, and you have a farm on which people notice a warm silage face in passing, without a device, with a hand in their pocket. Keep the thermometers for proof. The finger is for speed. Then set a pot of yoghurt with Saturday's milk, close the lid, wrap it in a blanket and don't look. That's the hardest exercise of all, and it's exactly what the fresh cow asked for.</p>
-                <p>For minerals beside straw see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for the calving days <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for a restless rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Add dairy cattle feed supplements like a starter culture: small, exact and at the right temperature.</p>
+                <h2>Stable Rations for Dairies That Buy Their Feed</h2>
+                <p>Changing forage is one of the main reasons for unstable milk yield. A farm that contacts a dairy cattle feed supplements manufacturer in Ankara because milk has dropped should first compare the last two forage deliveries. A lucerne lot with fewer leaves can lower protein intake considerably. If the ration is not corrected, a supplement will be blamed or praised for something it did not cause.</p>
+                <p>Beet pulp is popular in regions with sugar factories. It provides digestible fibre and energy, and cows like it. Pressed pulp ferments well when it is sealed quickly, but it contains little phosphorus. Frozen lumps should be thawed or removed. Compare its price per kilogram of dry matter with barley, maize silage and hay before signing a seasonal contract.</p>
+                <p>Cold is easier for a cow than heat, provided she stays dry and out of the wind. She does need more energy in severe frost. Water is the weak point. Cows drink less when troughs freeze or the water is icy, and feed intake falls soon afterwards. Heated troughs or frequent refilling with water above freezing protect milk yield at little expense.</p>
+                <p>Closed barns save warmth but collect moisture and ammonia. Leave ridge openings free, because clean, cold air harms cows less than wet, stale air. Teats can crack in frost after dipping if they remain wet, so allow a short drying time before the cows go outside. A raised cell count calls for a review of milking routine and bedding.</p>
+                <p>High-yielding cows may not eat enough energy in the first weeks after calving. Regular checks of appetite, rumen fill and ketones reveal who is struggling. Bypass fat or another energy product may then be used for a defined group. The veterinarian should examine any cow with a displaced abomasum, retained placenta, fever or strong-smelling discharge.</p>
+                <p>Express each product in cost per cow per day and compare it with the change in milk, solids and health. Look at the same group for several weeks and note other changes in feed or weather. This method prevents a farm from keeping three products that do the same job.</p>
+                <p>Read about calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, daily trace elements under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and rumen care under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. The best use of dairy cattle feed supplements is in a ration that has been recalculated for the forage actually in the barn.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to purchased-forage dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Ankara</h2>
-                <p>Send analyses for the last three loads of forage, and not just the best. A dairy cattle feed supplements supplier in Ankara can learn from the spread between them how steady the ration really is.</p>
-                <p>Then state litres, solids, days in milk and price per litre. Dairy cattle feed supplements must pay their way at your price and not at the one in the newspaper.</p>
-                <p>Cooperatives might test an item on two similar farms and compare after eight weeks.</p>
-                <p>Under the same blanket:</p>
+                <p>Please provide the current ration, forage analysis, yield and stage of lactation. A dairy cattle feed supplements supplier in Ankara can use these figures to state the daily dose and the quantity needed per month.</p>
+                <p>Co-operatives often collect orders from many small farms. Dairy cattle feed supplements should then be divided into clearly labelled units for each member, with one contact person for questions.</p>
+                <p>Protect liquid products from frost and keep bags of fat away from heat.</p>
+                <p>Supporting products for dairy herds:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in purchased rations.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For older cows after calving.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and feed changes.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves that fit the label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all species together.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies with suppliers of their own can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded pack</a>.</p>
+                <p>Co-operatives may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a member product with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Ankara</h2>
-                <p>India has its own strong feelings about curd, and we shall not reopen the matter here. If you need a dairy cattle feed supplements exporter in Ankara, send forage analyses, one target and the importer's documents list.</p>
-                <p>You can see the procedure at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did anybody lift the lid? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for composition, origin of raw materials, shelf life and pack options in writing. A dairy cattle feed supplements exporter in Ankara's market should answer these points before a sample is judged by the herd nutritionist.</p>
+                <p>The papers for shipping are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Let us see the ration you feed now: <a href="../contact-us.php" title="Contact Us">send it here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How can I judge wet beet pulp by price?</span>
+                        <span>How should wet beet pulp be compared by price?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Compare the cost per kilogram of dry matter, not per tonne delivered, and allow for losses from freezing or spoilage.</p>
+                        <p>Work out the cost per kilogram of dry matter. Include transport and expected losses from freezing or spoilage.</p>
                     </div>
                 </div>
 
@@ -272,27 +272,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ideally each large lot, because quality changes. Use the results to adjust the ration before adding products.</p>
+                        <p>Test every large lot, because quality varies. Adjust the ration to the result before adding any product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you show the cost per cow?</span>
+                        <span>Can the cost per cow be shown?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, once dose and pack are agreed. A dairy cattle feed supplements supplier in Ankara should express it per day and per litre.</p>
+                        <p>Yes, once dose and pack are agreed. A dairy cattle feed supplements supplier in Ankara should state it per cow and day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What comes before energy supplements in fresh cows?</span>
+                        <span>What comes before an energy supplement in fresh cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Examination, water, forage and a careful step-up. Contact us as a dairy cattle feed supplements exporter in Ankara after that.</p>
+                        <p>A health check, water, good forage and gradual concentrate. Contact us as a dairy cattle feed supplements exporter in Ankara after that.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How can I judge wet beet pulp by price?",
+      "name": "How should wet beet pulp be compared by price?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare the cost per kilogram of dry matter, not per tonne delivered, and allow for losses from freezing or spoilage."
+        "text": "Work out the cost per kilogram of dry matter. Include transport and expected losses from freezing or spoilage."
       }
     },
     {
@@ -318,23 +318,23 @@
       "name": "How often should purchased forage be tested?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ideally each large lot, because quality changes. Use the results to adjust the ration before adding products."
+        "text": "Test every large lot, because quality varies. Adjust the ration to the result before adding any product."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you show the cost per cow?",
+      "name": "Can the cost per cow be shown?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, once dose and pack are agreed. A dairy cattle feed supplements supplier in Ankara should express it per day and per litre."
+        "text": "Yes, once dose and pack are agreed. A dairy cattle feed supplements supplier in Ankara should state it per cow and day."
       }
     },
     {
       "@type": "Question",
-      "name": "What comes before energy supplements in fresh cows?",
+      "name": "What comes before an energy supplement in fresh cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Examination, water, forage and a careful step-up. Contact us as a dairy cattle feed supplements exporter in Ankara after that."
+        "text": "A health check, water, good forage and gradual concentrate. Contact us as a dairy cattle feed supplements exporter in Ankara after that."
       }
     }
   ]

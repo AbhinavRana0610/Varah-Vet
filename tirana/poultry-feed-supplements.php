@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Tirana | Varah";
-  $description = "Poultry feed supplements from India for Tirana feed mills, layer and broiler farms, vets, pharmacies and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for Tirana egg farms, broiler growers and feed mills. Varah Healthcare offers gut, liver, toxin and water support.";
   $keyword = "Poultry Feed Supplements manufacturer in Tirana,Poultry Feed Supplements supplier in Tirana,Poultry Feed Supplements exporter in Tirana,Third party manufacturing of poultry feed supplements in Tirana,Private label poultry feed supplements in Tirana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Tirana</h1>
-                    <p class="vpro-product-subtitle">Along Every Road There's a Car Wash, Then Another Car Wash, Then a Hose Hanging Out of a Tree, and There Isn't a Dirty Car in the Whole Country</p>
+                    <p class="vpro-product-subtitle">Clean Water, Sound Feed and Support Products for Poultry Farms Near Tirana</p>
 
                     <div class="vpro-product-features">
-                        <p>A tap, a bucket, a boy in wellingtons, a sign painted by hand. Dust, potholes, goats, and through the middle drives a car like a mirror. It's twenty years old. Foam's running down the road. Under it as well, sir? Of course under it! And the wheels? The wheels twice. Only when it's dripping and gleaming can one go and visit one's mother. For feed mills, layer and broiler farms, vets, pharmacies and importers that need a poultry feed supplements manufacturer in Tirana, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms close to Tirana can deliver eggs and meat fresh to the city, but they also face hot summers, purchased feed and water of varying quality. Problems in the drinking line are easy to miss. For egg farms, broiler growers, feed mills, vets and importers that need a poultry feed supplements manufacturer in Tirana, VARAH HEALTHCARE offers toxin, gut, liver, shell and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
-                            <li><i class="fas fa-check"></i> For maize, wheat, soya, sunflower meal and bran</li>
-                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, litter, water and hygiene</li>
-                            <li><i class="fas fa-check"></i> The wheels twice</li>
+                            <li><i class="fas fa-check"></i> For egg farms, broiler growers and feed mills</li>
+                            <li><i class="fas fa-check"></i> For smaller flocks with suitable packs</li>
+                            <li><i class="fas fa-check"></i> Products for feed or drinking water</li>
+                            <li><i class="fas fa-check"></i> Water hygiene considered before dosing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Hose Out of the Tree</h2>
-                    <p class="vpro-science-desc">Under it as well?</p>
+                    <h2 class="vpro-science-title">What to Check in the Water Line</h2>
+                    <p class="vpro-science-desc">Clear water at the tank proves very little.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bonnet</h3>
-                                <p>What visitors see. That's always clean.</p>
+                                <h3>Slime</h3>
+                                <p>Open the end of a line and feel the inner wall for a slippery film.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Underside</h3>
-                                <p>Pipes, silo, fan, drinkers. Look there.</p>
+                                <h3>Flow</h3>
+                                <p>Compare the first and last nipple, since blocked filters reduce supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wheels</h3>
-                                <p>What comes in from outside. Wash that twice.</p>
+                                <h3>Temperature</h3>
+                                <p>Water in roof pipes may become too warm for birds in July.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Soak,<br>Scrub, Rinse</h2>
+      <h2>Cleaning the<br>Poultry House</h2>
       <p>
-        Wellingtons on.
+        Skipping one step weakens the next.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Soak</h3>
+        <h3>Step 1: Remove</h3>
         <p>
-          Loosen the dirt, or it's just moved about.
+          Take out litter, dust, feed and loose equipment.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Scrub</h3>
+        <h3>Step 2: Wash</h3>
         <p>
-          Soap first, then disinfect on clean ground.
+          Soak, use detergent, rinse and let every surface dry.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rinse</h3>
+        <h3>Step 3: Disinfect</h3>
         <p>
-          Rinse, dry, and give it an empty rest.
+          Apply the correct dilution and leave time before restocking.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Washed Underneath?</h2>
-                <p>The house has been swept, the powder's been bought, and the drinking pipe's slimy inside. A poultry feed supplements manufacturer in Tirana's market lies down on the ground and looks. Unscrew a nipple, run your finger round it. Take a torch into the silo: is there a crust up on the wall? When did the feed lorry last have its wheels washed, and what farm was it at before that?</p>
-                <p>Between flocks: litter out, soak, soap, rinse, dry, then disinfect, then a fortnight empty. Disinfectant on muck's money down the drain. Flush the pipes with a cleaner that's meant for them.</p>
-                <p>In front of the door boots that stay there, a tub, hands. Wild birds and visitors out. That's worth more against flu and Newcastle than anything in a sack.</p>
-                <p>Maize: dry to below fourteen per cent, test for aflatoxin and fumonisin. A binder can hold part of certain toxins, as long as they're low.</p>
-                <p>If a finding calls for it there's support for liver, gut, shell, vitamins, for the days on the label. Coarse grit in the evening. Drugs from a vet.</p>
-                <p>The wheels twice! In the yard there's a car wash, the uncle's got wellingtons and a hose, he's soaping the henhouse. The front! It's gleaming, you can see your face in it. Finished! And underneath? asks the grandmother. Nobody ever looks there. She's looking. She's got her torch between her teeth. Out she comes with something on her finger, it's green, it's pulling threads. That's what they've been drinking. The uncle goes the same colour. Soak it, says the girl, she's unscrewing pipes, there are eleven of them. Scrub. Rinse. The barrel as well, up at the top, there's a crust. The nephew's the feed lorry, he comes roaring in, brrrm. Stop! Wheels! He lifts one foot, he lifts the other one. And once again. The hens have got tummies from all this, for ten days there's a spoonful in the feed for them, the vet's reading from the pack. Now they're drinking. It sparkles. A boy had washed cars at a bend in the road for years, with a hose from a tree. One day an old man stopped with a tractor, more rust than anything else. He was taking it to be scrapped, he said. Then it doesn't need it, said the boy. The old man stayed in his seat. The boy looked at him. He turned on the water. The wheels twice.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days, through clean pipes. What's on your finger?</p>
+                <h2>Healthy Flocks From Clean Water and Good Feed</h2>
+                <p>Chickens usually drink about twice as much water as they eat in feed, and considerably more in heat. Contaminated water can therefore affect a whole flock in one day. Before a farm contacts a poultry feed supplements manufacturer in Tirana, it should test the source and inspect the lines. Hardness and acidity are also important when a soluble product is planned.</p>
+                <p>Slime grows when sugary, vitamin or herbal products remain in pipes. Use a cleaner made for drinking systems between flocks, follow its contact time and rinse thoroughly. Flush again after every water-based supplement. Vaccines given in water require special preparation, because disinfectant residues can destroy them.</p>
+                <p>Feed must be protected as carefully as water. Bags should stand on pallets, away from walls and rodents. Bulk bins need to be emptied and checked for crusts. If grain or finished feed smells musty, stop using it and arrange a test. A toxin binder has limited uses and does not turn mouldy feed into safe feed.</p>
+                <p>Laying hens suffer when nights stay hot. They eat less, and shells become thinner after several days. Move meals to cooler hours, provide strong airflow and keep pipes shaded. Coarse calcium should be available in the afternoon. Shell or vitamin support may then be considered according to bird age, feed formula and label.</p>
+                <p>Loose droppings can result from heat, salt, infection, parasites or feed changes. Medicines should not be chosen by looking at colour alone. A post-mortem and laboratory test guide the veterinarian. Gut and liver products belong to a planned recovery period, with attention to egg and meat withdrawal times for any medicine used.</p>
+                <p>Farms near busy roads and markets have many contacts. Restrict visitors, use boots that stay in the house and never share crates without cleaning and disinfection. Unusual deaths, sudden loss of egg production or swollen heads must be reported to the veterinary service. No supplement protects birds from avian influenza.</p>
+                <p>Start with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for young birds. Amino acid support is described under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and layers may be covered by <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> if the label allows. Poultry feed supplements give clearer results when water, feed and hygiene have been corrected first.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Tirana</h2>
-                <p>When were the pipes last flushed, what's the test say about the maize? A poultry feed supplements supplier in Tirana crawls under there with you. Age, number, litter.</p>
-                <p>Dealers drive from farm to farm. Poultry feed supplements should come out of a car whose wheels have been washed.</p>
-                <p>Dry, clean, dated.</p>
-                <p>At the same bend:</p>
+                <p>Please share flock size, bird type, water test, feed source and present problem. A poultry feed supplements supplier in Tirana can then discuss a product for the mixer or for the dosing pump.</p>
+                <p>Smaller farms may use a tank instead of a pump. Poultry feed supplements for them should state the amount for 10, 50 and 100 litres, where the approved label permits.</p>
+                <p>Discard mixed water after the time given in the directions.</p>
+                <p>Products for different ages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might polish <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills may arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Tirana</h2>
-                <p>Binders and enzymes count as additives in many rulebooks, and not all may claim to act against toxins. The importer asks about claim and dose. If you need a poultry feed supplements exporter in Tirana, start with that wording.</p>
-                <p>Gleaming: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Underneath? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enzymes, binders, acids and vitamins need separate checks for permitted use. Send the complete composition from the poultry feed supplements exporter in Tirana's market to your specialist, including carriers.</p>
+                <p>Read about packing on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Let us know your bird type and water system: <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>In what order do I clean?</span>
+                        <span>In which order should a poultry house be cleaned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Muck out, soak, soap, rinse, dry, disinfect, leave empty. Disinfecting dirt does nothing.</p>
+                        <p>Remove litter, soak, wash with detergent, rinse, dry and disinfect. Leave the house empty for the planned time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I clean drinking pipes?</span>
+                        <span>How are drinking lines cleaned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With a cleaner meant for them, between flocks, leave it in, flush well. Afterwards look inside one nipple.</p>
+                        <p>Use a suitable cleaner between flocks, keep to its contact time and rinse well. Open one end to check the result.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will a gut product make up for dirty water?</span>
+                        <span>Can a gut product make up for dirty water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A poultry feed supplements supplier in Tirana should ask to see your finger.</p>
+                        <p>No. A poultry feed supplements supplier in Tirana should ask for a water test before suggesting anything.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for yards?</span>
+                        <span>Are there packs for small flocks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Smaller packs can be planned. Contact us as a poultry feed supplements exporter in Tirana.</p>
+                        <p>Smaller packs can be discussed. Contact us as a poultry feed supplements exporter in Tirana with bird numbers and water volume.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In what order do I clean?",
+      "name": "In which order should a poultry house be cleaned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Muck out, soak, soap, rinse, dry, disinfect, leave empty. Disinfecting dirt does nothing."
+        "text": "Remove litter, soak, wash with detergent, rinse, dry and disinfect. Leave the house empty for the planned time."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I clean drinking pipes?",
+      "name": "How are drinking lines cleaned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a cleaner meant for them, between flocks, leave it in, flush well. Afterwards look inside one nipple."
+        "text": "Use a suitable cleaner between flocks, keep to its contact time and rinse well. Open one end to check the result."
       }
     },
     {
       "@type": "Question",
-      "name": "Will a gut product make up for dirty water?",
+      "name": "Can a gut product make up for dirty water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A poultry feed supplements supplier in Tirana should ask to see your finger."
+        "text": "No. A poultry feed supplements supplier in Tirana should ask for a water test before suggesting anything."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for yards?",
+      "name": "Are there packs for small flocks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Smaller packs can be planned. Contact us as a poultry feed supplements exporter in Tirana."
+        "text": "Smaller packs can be discussed. Contact us as a poultry feed supplements exporter in Tirana with bird numbers and water volume."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Tashkent | Varah Healthcare";
-  $description = "Mineral mixture from India for Tashkent dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Tashkent dairy, beef, sheep and goat farms, mills and importers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Tashkent,Mineral Mixture supplier in Tashkent,Mineral Mixture exporter in Tashkent,Third party manufacturing of mineral mixture in Tashkent,Private label mineral mixture in Tashkent";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Tashkent</h1>
-                    <p class="vpro-product-subtitle">In Spring the Women Stir One Pot for a Whole Night, Wheat Shoots and Flour, and There Are Seven Pebbles in It so That Nothing Burns at the Bottom</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins to Balance Bran, Hulls and Lucerne</p>
 
                     <div class="vpro-product-features">
-                        <p>A cauldron in the yard, a fire, twenty neighbours with a paddle taller than they are. Someone sings, someone's asleep on someone's shoulder. The brew's brown and sweet, with no sugar in it, only shoots. Down there the stones are rolling, clack, clack, they do the scraping where no paddle reaches. In the morning everybody gets a bowl. If you find a stone in yours you can make a wish. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Tashkent, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Household herds, fattening yards and commercial dairies in Uzbekistan use very different combinations of bran, lucerne, cottonseed products and straw. The mineral gap changes with each of them. For farms, cooperatives, feed mills and importers that need a mineral mixture manufacturer in Tashkent, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For hulls, cottonseed meal, bran, lucerne, straw and pasture</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Without the pebbles it burns at the bottom</li>
+                            <li><i class="fas fa-check"></i> Ready mixture and custom blends for mills</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Cauldron at Four in the Morning</h2>
-                    <p class="vpro-science-desc">Clack, clack.</p>
+                    <h2 class="vpro-science-title">Calcium and Phosphorus in Common Feeds</h2>
+                    <p class="vpro-science-desc">Combine feeds before choosing a mineral.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Brew</h3>
-                                <p>Fodder. Plenty of it, and it does the work.</p>
+                                <h3>Bran or Cottonseed Meal</h3>
+                                <p>Phosphorus is high and calcium is low.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pebbles</h3>
-                                <p>Minerals. Small, and they stop it sticking.</p>
+                                <h3>Lucerne</h3>
+                                <p>Calcium is high and phosphorus is usually moderate or low.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Paddle</h3>
-                                <p>Every day. All night, somebody's turn.</p>
+                                <h3>Straw or Hulls</h3>
+                                <p>Both minerals are low, and vitamin A is almost absent.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Drop In, Stir</h2>
+      <h2>Balance the Ration<br>in Three Steps</h2>
       <p>
-        Clack.
+        One product cannot suit every farm.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Get good forage in the pot first.
+          Write down the kilograms of each feed per animal per day.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drop In</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Add the minerals that are missing.
+          Compare calcium, phosphorus and zinc with the animal's need.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stir</h3>
+        <h3>Step 3: Supply</h3>
         <p>
-          Keep going daily, winter and summer.
+          Feed the missing amount daily and review it when feeds change.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Sticking at the Bottom?</h2>
-                <p>A cow that doesn't come on heat, a ewe with limp lambs, claws like old wood: it's burning at the bottom. A mineral mixture manufacturer in Tashkent's market looks into the pot. Cottonseed meal and bran: lots of phosphorus, hardly any calcium. Lucerne: the other way round. Straw and hulls: neither, and no vitamin A either. So a yard with hulls and bran needs calcium above all, and one with lucerne and straw needs phosphorus.</p>
-                <p>Zinc, copper, iodine and selenium are low in places, that's known here for goitre too. Salty wells don't make up for that.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, vitamins, lactobacillus. General guide 40 to 50 grams daily for adult cattle, 20 to 25 for calves, goats and sheep. If iodine or selenium matters to you ask for the analysis, don't take it for granted.</p>
-                <p>Fattening rams on bran and barley: too much phosphorus, too little calcium, that makes stones in the bladder. Get the ration worked out.</p>
-                <p>Sheep: copper. Dry cows: a separate mixture. Hens, horses, camels: no.</p>
-                <p>The importer registers it and asks about the culture, heavy metals, halal evidence.</p>
-                <p>Clack. In the yard the bathtub's on the fire, the uncle's stirring, he's got the first shift. He's left the stones out: in food, how disgusting! At eleven it smells a bit. At one it smells a lot. He's scraping, he's sweating, at the bottom it's black. The cow, that's the nephew with a bowl, sniffs at it and goes off to lick the wall. Tip it out. Again, says the grandmother, and this time with. The girl's washed them, there are seven, on a cloth. The vet picks: that big white one, since there's bran in it. That one for the coat. That little blue one, just that one, no more. This grey one here can stay out, there's enough of that. Plop, plop. It clacks. They take turns, two hours each. No one falls asleep, well, the uncle does, standing up, and he goes on stirring. By morning it's brown and smooth, not a speck. The cow licks the bowl clean, she's found something: clack, between her teeth. Wish for something! He wishes for another bowl. An old woman had been stirring with them for seventy springs. She'd found a stone nearly every year. They were all in a jar on her windowsill, and nobody'd ever dared to ask what she'd wished for. Her granddaughter did. She poured them out on the table and counted. That we'd be doing it again next year, she said. It's always worked.</p>
-                <p>Fattening and pasture: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture rolls along at the bottom, every day. Can you hear it clacking?</p>
+                <h2>Mineral Balance on Dairies, Yards and Household Farms</h2>
+                <p>The same symptoms can come from opposite rations. A mineral mixture manufacturer in Tashkent's market should ask for the feed list before naming a dose. Farms using much bran need more calcium, while a ration of lucerne and straw may need phosphorus. Infertility, rough hair and weak hooves can also follow disease, low energy or poor housing, so minerals are only one part of the check.</p>
+                <p>Per kilogram, the mixture lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, together with vitamins and lactobacillus. As a general guide, an adult animal of a cattle herd receives 40 to 50 grams a day, while calves, goats and sheep receive 20 to 25 grams. The batch label gives the binding directions.</p>
+                <p>Fattening rams and bulls on bran and barley have a special risk. A surplus of phosphorus with little calcium favours bladder stones. Adding a standard mineral without calculation may not correct the ratio, and extra limestone could be more suitable. Ask a nutritionist to calculate the complete ration, including salt and water.</p>
+                <p>Iodine and selenium can be low in some parts of Central Asia. Our main declared values are calcium, phosphorus and zinc, so ask for the full current analysis if another trace element is important. Testing by a veterinarian is necessary before extra selenium is used, because the safe range is narrow.</p>
+                <p>Dry cows close to calving should not automatically receive the milking herd's mineral. A high calcium intake at that time can be unhelpful. Sheep need protection from copper, and hens need a different balance altogether. Clear labels on feed bins prevent products from being used for the wrong animals.</p>
+                <p>Mills need to know bulk density, particle size and the source of phosphorus. Mix the product evenly and take samples from several bags of finished feed. The lactobacillus and vitamins call for sensible storage and may lose value during hot processing. Discuss the method before adding the product to pellets.</p>
+                <p>Pages with related advice are <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for fattening, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. The right mineral mixture depends on the complete ration and should be recalculated whenever bran, lucerne or silage changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hulls, bran, lucerne, straw and pasture</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Tashkent</h2>
-                <p>Bran or lucerne, hulls or hay? A mineral mixture supplier in Tashkent picks the stones with that. Species, head, water test.</p>
-                <p>Co-ops have yards with bran and yards with lucerne. Mineral mixture for both needs two columns on the sheet, better still two products.</p>
-                <p>Dry, shut, in the shade.</p>
-                <p>Round the same fire:</p>
+                <p>Send the daily ration in kilograms, animal weight, stage and number. A mineral mixture supplier in Tashkent can compare this with the declared values and explain whether the standard product or a custom blend is closer.</p>
+                <p>Cooperatives may split a large delivery among members. Mineral mixture should stay in its original closed pack, so that label, code and expiry date remain with the product.</p>
+                <p>Use a dry scoop and never store the bag beside a water tank.</p>
+                <p>Products related to ration balance:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might stir <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pot of their own</a>.</p>
+                <p>Mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product for their region</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Tashkent</h2>
-                <p>It's dry, it keeps, it's used in small amounts: the best goods for a long road. If you need a mineral mixture exporter in Tashkent, let us have a feed test and we'll say if this formula's the right one.</p>
-                <p>Still warm: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Clack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask about phosphorus origin, heavy metals, the bacterial culture and halal evidence. A mineral mixture exporter in Tashkent should receive those questions in one list, so that available documents can be checked together.</p>
+                <p>The way to an order is outlined in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Can you send us your daily ration? <a href="../contact-us.php" title="Contact Us">Use the contact page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My rams can't pass water. Why?</span>
+                        <span>What if a ram cannot pass urine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps bladder stones, from too much phosphorus and too little calcium. That's an emergency: vet.</p>
+                        <p>Call a vet immediately. Bladder stones are possible, and the ration of the whole group should be checked.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there iodine in your mixture?</span>
+                        <span>Does the mixture contain iodine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for the current analysis. A mineral mixture supplier in Tashkent shouldn't guess.</p>
+                        <p>Ask for the current analysis. A mineral mixture supplier in Tashkent should answer from the batch data and not from memory.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I feed mainly bran. What's lacking?</span>
+                        <span>What is missing when animals eat mainly bran?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Calcium first of all. Have the ration worked out before you choose a mineral.</p>
+                        <p>Calcium is usually the first concern. Have the full ration calculated before you choose a mineral.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for fifty ewes a month?</span>
+                        <span>How much do fifty ewes need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 30 to 38 kilos by the general guide. Contact us as a mineral mixture exporter in Tashkent.</p>
+                        <p>About 30 to 38 kilograms by the general guide. Contact us as a mineral mixture exporter in Tashkent to plan the quantity.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My rams can't pass water. Why?",
+      "name": "What if a ram cannot pass urine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps bladder stones, from too much phosphorus and too little calcium. That's an emergency: vet."
+        "text": "Call a vet immediately. Bladder stones are possible, and the ration of the whole group should be checked."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there iodine in your mixture?",
+      "name": "Does the mixture contain iodine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for the current analysis. A mineral mixture supplier in Tashkent shouldn't guess."
+        "text": "Ask for the current analysis. A mineral mixture supplier in Tashkent should answer from the batch data and not from memory."
       }
     },
     {
       "@type": "Question",
-      "name": "I feed mainly bran. What's lacking?",
+      "name": "What is missing when animals eat mainly bran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Calcium first of all. Have the ration worked out before you choose a mineral."
+        "text": "Calcium is usually the first concern. Have the full ration calculated before you choose a mineral."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for fifty ewes a month?",
+      "name": "How much do fifty ewes need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 30 to 38 kilos by the general guide. Contact us as a mineral mixture exporter in Tashkent."
+        "text": "About 30 to 38 kilograms by the general guide. Contact us as a mineral mixture exporter in Tashkent to plan the quantity."
       }
     }
   ]

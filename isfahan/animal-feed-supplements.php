@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Isfahan | Varah";
-  $description = "Animal feed supplements from India for Isfahan importers, feed firms, dairy, sheep, goat and poultry farms, made by Varah Healthcare to an agreed order.";
+  $description = "Animal feed supplements from India for Isfahan feed companies, dairies, flock owners and poultry farms, made by Varah Healthcare to an agreed order.";
   $keyword = "Animal feed supplements manufacturer in Isfahan,Animal feed supplements supplier in Isfahan,Animal feed supplements exporter in Isfahan,Third party manufacturing of animal feed supplements in Isfahan,Private label animal feed supplements in Isfahan,Veterinary feed supplements Isfahan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Isfahan</h1>
-                    <p class="vpro-product-subtitle">A Carpet Begins at the Bottom Edge, One Knot After the Other</p>
+                    <p class="vpro-product-subtitle">Supplements for Housed Dairies, Dryland Flocks and Poultry Farms in Central Iran</p>
 
                     <div class="vpro-product-features">
-                        <p>The weaver sits in front of bare threads and a pattern on squared paper. Red, red, blue, cut, beat down. After a month there is a hand's breadth of garden. No one starts with the flower in the middle. For importers, feed firms and farms that need an animal feed supplements manufacturer in Isfahan, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Isfahan lies on a dry plateau where water is limited and every hectare of fodder has to be planned. Large housed dairies, family flocks and poultry farms work under the same pressure to waste nothing. For importers, feed companies and farms that need an animal feed supplements manufacturer in Isfahan, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For authorised importers and feed companies</li>
-                            <li><i class="fas fa-check"></i> For dairy cows, sheep, goats and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, legal checks completed by the buyer first</li>
-                            <li><i class="fas fa-check"></i> Knot by knot, from the bottom</li>
+                            <li><i class="fas fa-check"></i> For feed companies, dairies, flocks and poultry farms</li>
+                            <li><i class="fas fa-check"></i> Cattle, sheep, goat and poultry lines</li>
+                            <li><i class="fas fa-check"></i> Selected by ration, water quality and season</li>
+                            <li><i class="fas fa-check"></i> Agreed specification for each order</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Loom</h2>
-                    <p class="vpro-science-desc">Sit up straight.</p>
+                    <h2 class="vpro-science-title">Conditions on the Central Plateau</h2>
+                    <p class="vpro-science-desc">They affect feed value and storage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Warp</h3>
-                                <p>Feed, water, shelter. Tight.</p>
+                                <h3>Limited Water</h3>
+                                <p>Fodder area shrinks in dry years, and more feed is bought from elsewhere.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pattern</h3>
-                                <p>A plan on squared paper.</p>
+                                <h3>Wide Temperature Range</h3>
+                                <p>Hot days and cool nights affect intake, housing and stored liquids.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knot</h3>
-                                <p>One product, in one place.</p>
+                                <h3>Hard or Salty Wells</h3>
+                                <p>Water quality can influence appetite and the use of soluble products.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stretch,<br>Tie, Beat</h2>
+      <h2>Decide With<br>Farm Figures</h2>
       <p>
-        Scissors to the right.
+        Three records are enough for a first discussion.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stretch</h3>
+        <h3>Step 1: Ration</h3>
         <p>
-          Put the basics in order.
+          List each feed in kilograms per animal and day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tie</h3>
+        <h3>Step 2: Water</h3>
         <p>
-          Place a single supplement.
+          Add a recent analysis with salt, hardness and nitrate.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Beat</h3>
+        <h3>Step 3: Performance</h3>
         <p>
-          Hold on to it, day after day.
+          Give milk, weight gain, eggs or lambing results.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Pattern Before the Wool</h2>
-                <p>Around the city lies dry land with large modern dairies, family flocks of sheep and poultry houses along the main roads. Water is counted there, and so is feed. An animal feed supplements manufacturer in Isfahan's market has to respect that people do the sums before they buy, and it should be able to say in which square of the pattern a product belongs.</p>
-                <p>Before the wool comes the law. The buyer needs to have checked by their own advisers whether the trade is permitted, including sanctions, bank, insurance and transport. We do not advise on such questions and propose no way round them. If the answer is no, we stop.</p>
-                <p>If it is yes, the authorised importer confirms class, registration and Persian label text. Where halal evidence is needed, please ask for it item by item, stating the ingredient concerned. We do not claim that the range as a whole is certified.</p>
-                <p>Dry air is kind to powders, and summer heat is not. Keep cartons in the shade, away from tin roofs, and liquids in the coolest room there is.</p>
-                <p>Supplements are not medicines. Fever, abortions, lameness that spreads or sudden deaths are for the vet and the authority.</p>
-                <p>Weave a year. Take a sheet of squared paper, with twelve rows for the months, beginning at the bottom, and a column for each group of animals: fresh cows, dry cows, ewes, lambs, layers. Now fill in squares with coloured pencils. Brown is roughage, blue is water, green is grazing or fresh fodder, and red is anything bought in a tin. The rule in the workshop is that nobody picks up the red pencil until the brown and the blue have been coloured in. It takes a while, and there'll be some muttering. In the seventh row blue runs short, since the well was low in July, and everybody knows it although no one had drawn it before. In the second row, for the ewes, brown is missing just when they are carrying twins. These are holes in the carpet. Mend them with brown and blue as far as you can. Only then does somebody take the red pencil and set down a knot here and there, small and exact, with a word beside it: minerals, vitamins, rumen. Step back. A good carpet has little red, and it glows for that reason. If the whole sheet's red, you've bought a tablecloth. Hang it in the office, and next year begin a new one right below it. After five years you will see a pattern which no adviser could have drawn for you, as it's made of your own mornings. And leave in one small mistake. They say weavers always do.</p>
-                <p>Milk farms go on with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, bird houses with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Tie your animal feed supplements where the pattern asks for them.</p>
+                <h2>Making Every Kilogram of Feed Count</h2>
+                <p>When fodder is scarce, the value of a supplement depends on what it helps the animal to use. An animal feed supplements manufacturer in Isfahan's market should be able to explain which nutrient is added, how much of it reaches one animal per day and which part of the ration was short. If this cannot be answered, the money is better spent on forage.</p>
+                <p>Fodder choice changes with the water supply. Farms that once relied on lucerne may use barley silage, sorghum or straw when irrigation is reduced. These feeds contain less calcium and often less protein. The mineral and protein plan has to follow, otherwise the saving in water is lost through lower milk or slower growth.</p>
+                <p>Dry air helps to keep powders free-flowing, but summer heat damages vitamins and live ingredients. A shaded store with insulated walls is better than a metal shed. Liquids should stand in the coolest room, away from winter frost as well as summer sun.</p>
+                <p>A larger farm can test a new product on one group and leave a similar group unchanged. Compare both for several weeks under the same feeding and weather. A small farm can compare its own records before and after, although seasonal effects then need caution.</p>
+                <p>Buying by the season also reduces waste. Dairies can plan for summer heat and the main calving months, flocks for mating and late pregnancy, and poultry farms for each placement. Write these dates on one calendar and order only what will be used before the packs expire.</p>
+                <p>The authorised importer confirms product class, registration, ingredients and Persian label text with the competent authority. Halal requirements should be raised item by item, together with the ingredient concerned. We do not describe the range as certified, approved or registered in Iran.</p>
+                <p>Fever, abortions, spreading lameness and sudden deaths are veterinary cases. No product from a feed range should be used to wait and see in such a situation.</p>
+                <p>Milk producers can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, sheep and goat owners with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and poultry farms with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements work well in dry regions when they correct a known shortage and nothing is given out of habit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Isfahan</h2>
-                <p>A first letter to an animal feed supplements supplier in Isfahan names the importing company, the outcome of its legal and banking checks, the species and the quantity.</p>
-                <p>Feed companies should separate what their premix already contains. Animal feed supplements that repeat it are knots on top of knots.</p>
-                <p>Let a farmer read the Persian directions before printing.</p>
-                <p>More colours of wool:</p>
+                <p>Describe your farm or customer group, the usual ration and the problem that repeats each year. An animal feed supplements supplier in Isfahan can then recommend one or two products for closer review.</p>
+                <p>Feed companies that serve both dairies and flocks should separate the two in their order. Animal feed supplements for cattle are not automatically safe for sheep.</p>
+                <p>Mark each pallet with its arrival date and use the oldest first.</p>
+                <p>Choose a group to read further:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Firms with their own brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Feed companies can find brand options under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packing</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Isfahan</h2>
-                <p>We manufacture and test in India, and we supply only where law, payment and transport allow. If you need an animal feed supplements exporter in Isfahan, settle these questions first.</p>
-                <p>The order of the steps is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which square was empty? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>The buyer's advisers check whether the trade can take place before we discuss production. When you contact an animal feed supplements exporter in Isfahan, mention the importer and the present stage of that review.</p>
+                <p>The full list of preliminary questions is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have a ration sheet ready? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +269,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if law, sanctions rules, bank, insurer and carrier permit it. The buyer's own advisers have to check this before anything else.</p>
+                        <p>Only when the buyer's own advisers have confirmed law, sanctions, banking, insurance and transport, and after our separate review.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a halal certificate for the whole range?</span>
+                        <span>Is the whole range halal certified?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We make no such general claim. Ask about each item and its ingredients, and your importer will compare that with the requirement.</p>
+                        <p>We make no such statement. Ask about each item and its ingredients, so that your importer can compare the reply with local rules.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Where is production located?</span>
+                        <span>Where are the products made?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Isfahan that sells our goods does so as a buyer, not as our plant.</p>
+                        <p>At Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Isfahan would buy them through the authorised importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How should I begin?</span>
+                        <span>How should an enquiry begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With the checks, then species, product and pack. After that contact us as an animal feed supplements exporter in Isfahan.</p>
+                        <p>With the preliminary checks, then species, product and pack size. Contact us as an animal feed supplements exporter in Isfahan with this information.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +317,31 @@
       "name": "Can you supply to Iran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if law, sanctions rules, bank, insurer and carrier permit it. The buyer's own advisers have to check this before anything else."
+        "text": "Only when the buyer's own advisers have confirmed law, sanctions, banking, insurance and transport, and after our separate review."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a halal certificate for the whole range?",
+      "name": "Is the whole range halal certified?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We make no such general claim. Ask about each item and its ingredients, and your importer will compare that with the requirement."
+        "text": "We make no such statement. Ask about each item and its ingredients, so that your importer can compare the reply with local rules."
       }
     },
     {
       "@type": "Question",
-      "name": "Where is production located?",
+      "name": "Where are the products made?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Isfahan that sells our goods does so as a buyer, not as our plant."
+        "text": "At Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Isfahan would buy them through the authorised importer."
       }
     },
     {
       "@type": "Question",
-      "name": "How should I begin?",
+      "name": "How should an enquiry begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the checks, then species, product and pack. After that contact us as an animal feed supplements exporter in Isfahan."
+        "text": "With the preliminary checks, then species, product and pack size. Contact us as an animal feed supplements exporter in Isfahan with this information."
       }
     }
   ]

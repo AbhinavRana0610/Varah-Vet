@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Tokyo | Varah";
-  $description = "Animal feed supplements from India for Tokyo importers, feed companies, dairy, beef and poultry suppliers, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Tokyo importers, trading houses, feed companies and Japanese dairy, beef and poultry farms, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Tokyo,Animal feed supplements supplier in Tokyo,Animal feed supplements exporter in Tokyo,Third party manufacturing of animal feed supplements in Tokyo,Private label animal feed supplements in Tokyo,Veterinary feed supplements Tokyo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Tokyo</h1>
-                    <p class="vpro-product-subtitle">In the Restaurant Window Stands Every Dish Made of Wax, the Noodles Are Hanging in Mid-Air From a Floating Fork, and It Looks Better Than Lunch</p>
+                    <p class="vpro-product-subtitle">Documented Products for Trading Houses, Feed Companies and Farms Across Japan</p>
 
                     <div class="vpro-product-features">
-                        <p>Shiny egg, beer with foam that's been standing there since spring. In one quarter there are shops that sell nothing else: plastic lettuce, sushi by the metre. It's honest, really: that's how big it is, that's what's in it. You point, you go in, and the real one comes, and it's exactly like that. Only you can eat it. For importers, feed companies and farm suppliers that need an animal feed supplements manufacturer in Tokyo, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Tokyo is where many import and purchasing decisions for Japanese agriculture are made, although the animals are kept in Kanto, Hokkaido, Tohoku and Kyushu. Buyers look for complete data, neat packs and a product that performs one task reliably. For trading houses, feed companies and farms that need an animal feed supplements manufacturer in Tokyo, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, trading houses, feed mills and co-ops</li>
-                            <li><i class="fas fa-check"></i> For dairies, beef units, layers, broilers, goats and sheep</li>
-                            <li><i class="fas fa-check"></i> Made in India, additives checked by the importer</li>
-                            <li><i class="fas fa-check"></i> What's in the window is what's in the bag</li>
+                            <li><i class="fas fa-check"></i> For importers, trading houses, feed companies and cooperatives</li>
+                            <li><i class="fas fa-check"></i> For dairy cows, beef cattle, goats, sheep, layers and broilers</li>
+                            <li><i class="fas fa-check"></i> Additives and materials reviewed item by item by the importer</li>
+                            <li><i class="fas fa-check"></i> Specification, batch analysis and label draft for each product</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Window</h2>
-                    <p class="vpro-science-desc">It isn't moving.</p>
+                    <h2 class="vpro-science-title">Regions With Different Requirements</h2>
+                    <p class="vpro-science-desc">One product list cannot suit every prefecture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wax</h3>
-                                <p>A brochure. Lovely, and it feeds no one.</p>
+                                <h3>Hokkaido</h3>
+                                <p>Large dairies use grass and maize silage through a long, snowy winter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Real Bowl</h3>
-                                <p>Analysis and sample. You can test those.</p>
+                                <h3>Kanto</h3>
+                                <p>Dairies and egg farms near the cities depend more on purchased feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fork in Mid-Air</h3>
-                                <p>A claim with nothing holding it up.</p>
+                                <h3>Kyushu</h3>
+                                <p>Beef calves and broilers are raised in a warm and humid climate.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Point,<br>Compare, Taste</h2>
+      <h2>Assess a Product<br>in Three Rounds</h2>
       <p>
-        Exactly like that?
+        Stop early if one round gives a clear no.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Point</h3>
+        <h3>Step 1: Regulatory Round</h3>
         <p>
-          Name the one item you'd like to see.
+          The importer reviews additives, materials, claims and labelling.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Compare</h3>
+        <h3>Step 2: Technical Round</h3>
         <p>
-          Hold data sheet and sample side by side.
+          A nutritionist compares the contents with the present ration.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Taste</h3>
+        <h3>Step 3: Practical Round</h3>
         <p>
-          Have it tested before you decide.
+          Users judge the measure, smell, solubility and closure of the sample.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is That Wax?</h2>
-                <p>We've only got words here, and words are wax. An animal feed supplements manufacturer in Tokyo's market would therefore like you to ask for the real bowl: composition down to carriers, specification with tolerances, a batch analysis, a sample. If they don't agree with each other don't come in.</p>
-                <p>The country's well supplied, and has got strict rules. Feed additives have to be designated, with a fixed purpose, species and amounts. Importers of feed notify the ministry. For materials from animals there are tight limits. It may well be that one of our formulas has to be altered for that, or that it can't be brought in at all. We'd rather hear that first than last.</p>
-                <p>What gets asked for? Something for cows in the wet heat of August, for bones and hooves on bought-in fodder, for hens in summer, for calves. What we offer is a normal feed for that, no medicine.</p>
-                <p>If you've a nutritionist they'll do the sum with the total: fodder, concentrate, supplement. Often there's nothing missing any more.</p>
-                <p>Horses, pigs, fish, pets: nothing on our labels.</p>
-                <p>Order, please! In the garage window there are eleven dishes, the uncle made them, out of candles. A steak for the cow. A shiny trough. She's pressing her nose against the pane, that's the nephew in a black and white sheet. That one! He points. The uncle brings it, on a tray. Crunch. That's a candle. It looked so good, says the uncle. The grandmother clears out the window. In goes a bowl with a real spoonful of real powder in it. It's beige. It doesn't glitter at all. A little card: what, how much, out of which batch. The girl's reading it out, the vet's holding the laboratory slip next to it: agrees, agrees, that one doesn't, so off to the kitchen again. She crosses out ten dishes. Those he doesn't need, she's done the sum with his hay. Now point. The bowl comes. It's exactly like that. He eats. An old man had been making wax food for sixty years. His rice looked wetter than rice. One evening his wife was ill, and he'd got to cook, for the first time. It was burnt on one side, raw on the other, in a slanting heap. She sat up in bed and looked at it for quite a while. Now that, she said, is the first real one you've ever made me.</p>
-                <p>In the window: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. With animal feed supplements ask for the bowl. What would you like to taste?</p>
+                <h2>Selecting Feed Supplements for the Japanese Market</h2>
+                <p>A good technical file opens more doors than a long catalogue. When a trading house speaks to an animal feed supplements manufacturer in Tokyo, it usually needs composition, origin of raw materials, production flow, analysis method, shelf life and a sample. We prepare this information for the individual product. If a figure is not available, we say so, because an estimate would only cause questions later.</p>
+                <p>Feed additives in Japan have to be designated for use, with conditions on purpose, species and amount. Some ingredients in a foreign formula may not meet these conditions. The importer compares every item with the current rules and decides if the formula can be used, changed or should be dropped. Our products are not presented as approved there.</p>
+                <p>Climate differs widely from north to south. Snow and frozen pipes concern farms in Hokkaido, while summer heat and typhoons trouble the south and the Kanto plain. A liquid that needs frost protection in one region may need cooling in another. Include the final destination and season in the enquiry, not only the port.</p>
+                <p>Farm labour is limited, and many owners work with little outside help. A product that requires five steps every morning will soon be forgotten. Level scoops, clear dosing tables and packs of a weight that one person can lift make correct use more likely. These details should be tested before the first commercial batch.</p>
+                <p>Most livestock already receive formulated feed. The nutritionist should therefore place the supplement in the calculation and look for overlapping vitamins, zinc, copper or phosphorus. A gap may exist during heat, calving, early growth or a change of roughage. In other cases the best result of the review is a decision not to buy.</p>
+                <p>Unusual disease signs must be handled as such. Blisters, lumps in the skin, sudden bird deaths or several animals with high fever require immediate contact with a veterinarian and the local animal health authority. Feed products have no role in confirming or controlling these diseases.</p>
+                <p>Dairy buyers can proceed to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef farms to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and egg or broiler companies to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements should be easy to document, simple to use and justified by the complete ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Tokyo</h2>
-                <p>Data sheet, sample, analysis: an animal feed supplements supplier in Tokyo puts all three on the counter. Then species, volume, importer.</p>
-                <p>Trading houses work with long questionnaires. Good. With animal feed supplements we fill in what we know, and write not available where it isn't.</p>
-                <p>Dry, cool, dated.</p>
-                <p>From the same kitchen:</p>
+                <p>List the item, animal, region, planned volume and importer in your message. An animal feed supplements supplier in Tokyo can then send the matching data sheet and avoid a general brochure.</p>
+                <p>Trading houses often work with several cooperatives. Animal feed supplements for them should share one specification, while pack size and instructions may follow the needs of each group.</p>
+                <p>Arrange sample entry with the importer in advance.</p>
+                <p>Product groups with data sheets:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own card beside it: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Companies planning their own range can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label manufacturing</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Tokyo</h2>
-                <p>It's made at one place in India and tested by batch. If you need an animal feed supplements exporter in Tokyo, have the importer hold each additive against the list first.</p>
-                <p>Come in: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Exactly like that? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Varah makes and tests the products in India. The Japanese importer takes care of notification, inspection and sale. For an offer from an animal feed supplements exporter in Tokyo, both the intended product name and the target species are needed.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export steps</a> for the order of documents.</p>
+                <p>Which data sheet do you need? <a href="../contact-us.php" title="Contact Us">Request it from us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you produce in Japan?</span>
+                        <span>Do you have production in Japan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India. Varah has no plant or office in Tokyo.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can all your products be imported?</span>
+                        <span>Can every product be imported into Japan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We can't say that across the board. Additives, claims and materials are checked item by item by the importer.</p>
+                        <p>We cannot say that in general. The importer has to check additives, materials and claims for each item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we have a sample?</span>
+                        <span>Can a sample be provided?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by arrangement. An animal feed supplements supplier in Tokyo should clear with the importer how samples may enter.</p>
+                        <p>Yes, by arrangement. An animal feed supplements supplier in Tokyo should first ask the importer how samples may enter the country.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quotation?</span>
+                        <span>Which details are needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tokyo with those.</p>
+                        <p>Species, product, volume and importer. Contact us as an animal feed supplements exporter in Tokyo with this information.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you produce in Japan?",
+      "name": "Do you have production in Japan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India. Varah has no plant or office in Tokyo."
       }
     },
     {
       "@type": "Question",
-      "name": "Can all your products be imported?",
+      "name": "Can every product be imported into Japan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can't say that across the board. Additives, claims and materials are checked item by item by the importer."
+        "text": "We cannot say that in general. The importer has to check additives, materials and claims for each item."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we have a sample?",
+      "name": "Can a sample be provided?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by arrangement. An animal feed supplements supplier in Tokyo should clear with the importer how samples may enter."
+        "text": "Yes, by arrangement. An animal feed supplements supplier in Tokyo should first ask the importer how samples may enter the country."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quotation?",
+      "name": "Which details are needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tokyo with those."
+        "text": "Species, product, volume and importer. Contact us as an animal feed supplements exporter in Tokyo with this information."
       }
     }
   ]

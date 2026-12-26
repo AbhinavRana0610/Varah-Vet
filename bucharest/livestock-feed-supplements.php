@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Bucharest | Varah";
-  $description = "Livestock feed supplement range from India for Bucharest shops, sheep, goat and cattle farms, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Bucharest shops, sheep, goat and cattle farms, vets and importers, made by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Bucharest,Livestock Feed Supplements supplier in Bucharest,Livestock Feed Supplements exporter in Bucharest,Third party manufacturing of livestock feed supplements in Bucharest,Private label livestock feed supplements in Bucharest";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Bucharest</h1>
-                    <p class="vpro-product-subtitle">Three Shepherds, One Talking Ewe, and a Poem Every Child Knows</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron and Stress Support for Sheep, Goats and Beef Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>In the old ballad the ewe Miorița warns her shepherd that the other two mean him harm. She has been speaking for centuries and is still quoted at weddings. Real ewes talk as well, only more quietly and mostly about hay. For sheep, goat and cattle farms, shops, vets and importers that need a livestock feed supplement manufacturer in Bucharest, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Romania has one of the larger sheep flocks in the European Union, with animals kept on hill pasture, lowland stubble and winter hay. Each change of feed places new demands on the rumen. For sheep, goat and cattle farms, shops, vets and importers that need a livestock feed supplement manufacturer in Bucharest, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Țurcană, Tsigai and Merino flocks, goats and beef</li>
-                            <li><i class="fas fa-check"></i> For mountain pasture, stubble, hay, maize and straw</li>
-                            <li><i class="fas fa-check"></i> For long walks, lambing and hot summers</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and mixed farms</li>
+                            <li><i class="fas fa-check"></i> Planned for pasture, stubble, hay and maize</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
+                            <li><i class="fas fa-check"></i> Species and copper details checked before use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Ewe Says</h2>
-                    <p class="vpro-science-desc">If you kneel down to listen.</p>
+                    <h2 class="vpro-science-title">The Flock's Feeding Year</h2>
+                    <p class="vpro-science-desc">Risk changes with the season.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Quietly</h3>
-                                <p>My feet hurt.</p>
+                                <h3>Summer Pasture</h3>
+                                <p>Heat, water supply and parasites need more attention than extra feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>More Quietly</h3>
-                                <p>There are two in here.</p>
+                                <h3>Autumn Stubble</h3>
+                                <p>Fallen maize cobs can cause fatal acidosis in sheep and goats.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>With Her Eyes</h3>
-                                <p>This hay is from last year.</p>
+                                <h3>Winter Housing</h3>
+                                <p>Hay quality, air and trough space decide how ewes reach lambing.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Kneel,<br>Listen, Act</h2>
+      <h2>Changing Feed<br>Without Losses</h2>
       <p>
-        Take your hat off.
+        Allow two to three weeks for each major change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Kneel</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          At the height of her back.
+          Feed hay first and check that vaccinations are current.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Hands count as ears.
+          Raise grain or fresh forage in small steps.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Before she has to say it twice.
+          Look for dull animals, loose dung and swollen left sides daily.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Flocks That Walk and Barns That Wait</h2>
-                <p>Some flocks still move between plain and mountain, with donkeys, dogs and a shepherd in a coat that can stand up by itself. Others live on stubble and in the barn. A livestock feed supplement manufacturer in Bucharest's market needs to ask first where they are at the moment. A rumen product with yeast, enzymes and herbs could be of interest when feed changes, if it's lawful for the species. On good summer grass it isn't.</p>
-                <p>Stubble after the maize harvest is treacherous: whole cobs. A sheep that finds ten of them can be dead by evening. Collect them, limit the hours, fill bellies with hay beforehand, and discuss vaccination with the vet.</p>
-                <p>Heat at thirty-eight degrees: graze at night, water at noon, shade that's really shade. Rams become infertile from heat, and in autumn nobody knows why.</p>
-                <p>Before lambing: energy. Two lambs leave little room in the belly for hay, so small, good portions. Feel along the spine from January on.</p>
-                <p>Notifiable diseases come up in the region again and again, such as sheep and goat plague, sheep pox and bluetongue. Movement papers, quarantine, reports. A livestock feed supplement doesn't cross any borders for you, and doesn't close any either.</p>
-                <p>Let the ewe speak. In the evening sit down in a circle in the pen, three people, like in the ballad but with better intentions. One chooses a ewe and puts both hands on her, eyes closed, and lends her a voice. I'm Miorița, says the shepherd with a hoarse throat, and I tell you: my back's as sharp as a knife, and it's only January. There are two of them in here, I think, and they're kicking. The hay you gave me today was brown and tasted of cellar. I left it. You thought I wasn't hungry. The second one takes over a foot. Between my claws it smells, on the left, since the rain. The third looks into her eye. I'm pale. Then there's quiet, the kind there is in church. No one had ordered a poem, and there it was. Now what's to be done, for in the original version the shepherd does nothing at all, he only makes arrangements for his funeral, and that's considered noble. We aren't noble. Tomorrow the good hay comes down from the loft for the forty with the sharp backs. The foot gets trimmed, the pale ones get a dung test. And somebody rings up about the yeast, for the change to grain. The ewe has got up and is walking off. She's said everything. She would've liked to have the donkey's hay, by the way. That was between the lines.</p>
-                <p>For minerals <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Ask a livestock feed supplement only for what a ewe has asked you for. On a foothill below, at the mouth of paradise. How did it go on again?</p>
+                <h2>Rumen Care From Hill Pasture to Winter Barn</h2>
+                <p>The same ewe may graze mountain grass in August, maize stubble in October and hay in January. A livestock feed supplement manufacturer in Bucharest's market should ask about this calendar before recommending a product. Rumen support with yeast, enzymes or herbs may be considered around a planned change. It has little purpose while healthy animals graze good mixed pasture.</p>
+                <p>Maize stubble needs careful control. A hungry sheep can eat enough cobs in a short time to develop severe acidosis. Collect fallen cobs, fill the animals with hay and limit the first grazing hours. Discuss vaccination against clostridial disease with the vet. An animal that stands apart, grinds its teeth or has a swollen belly needs help at once.</p>
+                <p>High summer temperatures affect breeding as well as growth. Rams may have reduced fertility for several weeks after severe heat. Shade, clean water and grazing in the cooler hours are the main protection. Have rams examined before mating, and do not depend on a tonic to correct a problem that began weeks earlier.</p>
+                <p>Ewes with twins have high energy needs in the last six weeks of pregnancy, while the space for feed becomes smaller. Offer the best hay and small, regular amounts of concentrate. Feel the spine and ribs to divide thin and fat ewes. Dullness, weakness or loss of appetite before lambing must be seen by a vet.</p>
+                <p>Bloat can develop on young lucerne or after a sudden change of feed. The 100 ml bloat product may support mild cases when a veterinarian agrees. An animal with a tight, swollen left flank and difficult breathing is an emergency. Call the vet immediately and do not wait to see whether a bottle works.</p>
+                <p>Sheep are sensitive to copper. Check the total from concentrate, mineral, lick and forage before adding any product. Keep cattle and sheep items on separate shelves and store the original labels. Suspected contagious disease must be reported to the veterinary authority, and animals should not be moved while an answer is pending.</p>
+                <p>For daily minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak animals after diagnosis <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and for milking cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is most useful for a known period of change, with a planned start, amount and finish.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Bucharest</h2>
-                <p>Shepherds, tell a livestock feed supplement supplier in Bucharest where the flock is in October, December and March. Those are three rations, and possibly one product.</p>
-                <p>Shops need sheep and cattle items separately, with copper stated. A livestock feed supplement with the wrong picture has already cost whole flocks.</p>
-                <p>Have stock ready before the return from the mountains.</p>
-                <p>In the same circle:</p>
+                <p>A livestock feed supplement supplier in Bucharest will need the species, number of animals, present feed and next feed. Tell us also where the flock spends autumn and winter.</p>
+                <p>Shops should not sell one product for every ruminant. A livestock feed supplement intended for cattle must be checked for copper before it is considered for sheep.</p>
+                <p>Arrange stock before flocks return from summer grazing.</p>
+                <p>Products for grazing and housed animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Wholesalers can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock pack with their mark</a>.</p>
+                <p>Wholesalers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant range under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Bucharest</h2>
-                <p>Which yeast, which enzyme, for which species: the importer compares that with the EU register. If you need a livestock feed supplement exporter in Bucharest, write sheep in the subject line if it's sheep.</p>
-                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for what's next.</p>
-                <p>What did she say? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and herbs need an individual check for the species concerned. If you need a livestock feed supplement exporter in Bucharest, state clearly whether the enquiry is for sheep, goats or cattle.</p>
+                <p>The next steps appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Describe your feeding calendar. <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do travelling flocks need rumen products?</span>
+                        <span>Do moving flocks need rumen products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly at feed changes, not on good grass. A livestock feed supplement supplier in Bucharest can plan around your calendar.</p>
+                        <p>Mostly at planned feed changes, not on good grass. A livestock feed supplement supplier in Bucharest can compare products with your feeding calendar.</p>
                     </div>
                 </div>
 
@@ -329,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "Do travelling flocks need rumen products?",
+      "name": "Do moving flocks need rumen products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly at feed changes, not on good grass. A livestock feed supplement supplier in Bucharest can plan around your calendar."
+        "text": "Mostly at planned feed changes, not on good grass. A livestock feed supplement supplier in Bucharest can compare products with your feeding calendar."
       }
     },
     {

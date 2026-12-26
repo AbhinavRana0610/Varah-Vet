@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Kathmandu | Varah";
-  $description = "Livestock feed supplement range from India for Kathmandu goat, cattle and buffalo keepers, agrovets, vets and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range from India for Kathmandu goat, cattle and buffalo keepers, agrovet shops and importers, made by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Kathmandu,Livestock Feed Supplements supplier in Kathmandu,Livestock Feed Supplements exporter in Kathmandu,Third party manufacturing of livestock feed supplements in Kathmandu,Private label livestock feed supplements in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">For the Festival They Build a Swing of Bamboo Taller Than the House</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Goats, Cattle and Buffaloes</p>
 
                     <div class="vpro-product-features">
-                        <p>Four green bamboo poles, tied together at the top, a rope of grass, and the whole village queues up. Once a year everyone should have left the ground, says grandmother, and she goes first. The young men test each knot beforehand. For goat, cattle and buffalo keepers, agrovets, vets and importers that need a livestock feed supplement manufacturer in Kathmandu, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Goats browse terrace edges, buffaloes eat straw and cut grass, and cattle may receive whatever fodder the season provides. Their digestion is tested most when dry feed gives way to fresh monsoon growth. For farmers, agrovet shops, vets and importers that need a livestock feed supplement manufacturer in Kathmandu, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hill goats, buffaloes, cattle and sheep</li>
-                            <li><i class="fas fa-check"></i> For tree fodder, rice straw, maize stover and terrace grass</li>
-                            <li><i class="fas fa-check"></i> For the monsoon, winter, transport and feed changes</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For hill goats, cattle, buffaloes and sheep</li>
+                            <li><i class="fas fa-check"></i> For tree leaves, straw, maize residues and monsoon grass</li>
+                            <li><i class="fas fa-check"></i> For feed changes, transport, wet weather and winter</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress categories</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Swing</h2>
-                    <p class="vpro-science-desc">Hold on tight.</p>
+                    <h2 class="vpro-science-title">Seasonal Concerns for Small Farms</h2>
+                    <p class="vpro-science-desc">Most can be reduced with early planning.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Four Poles</h3>
-                                <p>Fodder, water, shed, health.</p>
+                                <h3>Monsoon</h3>
+                                <p>Wet grass, worms and foot problems increase.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knot</h3>
-                                <p>A steady routine.</p>
+                                <h3>Festival Trade</h3>
+                                <p>Animals travel, mix and meet new infections before sale.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Push</h3>
-                                <p>A supplement. Gentle, brief.</p>
+                                <h3>Dry Season</h3>
+                                <p>Low-quality roughage reduces rumen activity and body weight.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tie,<br>Test, Push</h2>
+      <h2>Settle New Goats<br>Without Haste</h2>
       <p>
-        Grandmother first.
+        Do not mix them with the home herd at once.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tie</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Secure the basics.
+          Provide shade, clean water and familiar dry fodder.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Separate</h3>
         <p>
-          Hang some weight on it.
+          Watch for cough, sores, fever and diarrhoea for two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Push</h3>
+        <h3>Step 3: Join</h3>
         <p>
-          Support a real need.
+          Introduce healthy animals after vaccination and parasite checks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Check the Knots First</h2>
-                <p>Twice a year feeding swings from one side to the other. In June it goes from dry leaves to grass full of water, in November back again to straw. Stomachs that have to go along with that too quickly end up with scours, bloat or simply no appetite. A livestock feed supplement manufacturer in Kathmandu's market can offer yeast, enzymes and herbs for such weeks. Two weeks of mixing old and new is the rope they hang on.</p>
-                <p>Tree fodder is the hill farmer's treasure. Not every leaf is harmless, some are bitter, some are poisonous when they're wilted, so stick to species that are known and mix them. A few trees more on the terrace edge are worth more than a full shelf.</p>
-                <p>Before the autumn festival goats are bought, driven and crammed together in lorries. Whoever keeps some at home should separate the new ones for two or three weeks. PPR loves crowds. Vaccinate in time.</p>
-                <p>In the monsoon worms, leeches and foot rot come out. Raised slatted floors, dry sleeping places, and cutting hooves help every day.</p>
-                <p>With a tight left flank and gasping it's a job for the vet, straight away. The 100 ml bottle's for mild bloat by its label. Copper has to be checked for sheep.</p>
-                <p>Build the swing. Four poles are enough, or four broom handles and a chair for the seat. On each pole there's a card: fodder, water, shed, health. Before you tie them together, everybody has to test one, by leaning on it with their full weight. Fodder holds. Water, well, it comes from the spring, but in March there's only a trickle, and you can hear it creak. Put a support under it: a barrel under the gutter, that's agreed on the spot. Shed: the floor's wet at the back on the right. Creak. Health: vaccinated, dewormed, there's a card, it holds. Now tie. One of you pulls on the rope and sits a sack of rice on the seat, nobody goes up before the sack does. It swings, the poles bend, nothing cracks. Only then does the first goat come on, as a drawing please, she'd eat the rope. And now someone may push. A little, from behind, at the right moment. That's what a supplement does, it gives a nudge if everything's swinging already. If you push when it's standing crooked, everybody lies in a heap. If you push all the time, someone's going to be sick. So push for a week or two, and then step back with your arms crossed and watch. After the festival the swing's taken down again, since bamboo rots. The supporting barrel stays where it is. Grandmother asks why it can't stay up until spring. She's been on it eleven times.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is a gentle push. Which pole creaked?</p>
+                <h2>Better Digestion on Mixed Hill Farms</h2>
+                <p>The first monsoon grass is green but low in dry matter. A livestock feed supplement manufacturer in Kathmandu's market should advise farmers to offer straw or dry leaves before cutting large loads for hungry animals. Change the ration over ten to fourteen days. A yeast or enzyme product may support this period if roughage and water are in place.</p>
+                <p>Fodder trees are a dependable resource on many terraces. Their value depends on species, season and age of leaves. Feed a mixture of known safe types and avoid sudden large amounts of one unfamiliar leaf. Tannins can reduce protein use, and a few plants are poisonous, especially when their leaves have wilted.</p>
+                <p>Goat movement rises before major festivals. Crowded transport brings stress and may spread diseases such as PPR. Buy from a responsible source, check vaccination and give new animals their own area. Stress support may help a healthy goat settle after travel, but fever, discharge or mouth sores need a technician.</p>
+                <p>Wet floors cause more loss than many owners realise. Raised slatted housing, regular hoof care and dry resting places protect goats through the rains. Move dung away from the shed and keep feed off the ground. These steps lower exposure to worms and coccidia before any nutritional product is considered.</p>
+                <p>Buffaloes and cattle on straw need nitrogen and energy for active rumen microbes. Small amounts of green legume, bran or oilseed meal can improve the diet when balanced correctly. Urea treatment requires trained advice because mistakes are dangerous. No herb or enzyme can turn untreated straw into a complete feed.</p>
+                <p>A swollen left flank may indicate bloat. The 100 ml product can support a mild case according to its label and professional advice. Breathing trouble, collapse or rapid swelling is an emergency. Sheep need separate copper checks before they receive a product designed mainly for cattle or goats.</p>
+                <p>Regular minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, products for weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and dairy support under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give each livestock feed supplement a start date, a reason and a final day, especially in a mixed herd.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Kathmandu</h2>
-                <p>A livestock feed supplement supplier in Kathmandu can use this: species, numbers, altitude, fodder in June and in November, and which pole creaks.</p>
-                <p>Agrovets stock up before the monsoon and before the festival. A livestock feed supplement that's stuck behind a landslide helps nobody.</p>
-                <p>Have the goat line on the label pointed out to you.</p>
-                <p>More rope:</p>
+                <p>Agrovets should mention the animals, normal fodder and season behind each request. A livestock feed supplement supplier in Kathmandu can use this background to suggest rumen, stress or mineral options.</p>
+                <p>A pack for goat keepers needs a smaller dose guide than one for buffaloes. Each livestock feed supplement should show both species and body weight where the formula permits them.</p>
+                <p>Discard powder that has become wet, even when it smells normal.</p>
+                <p>Feeding support for the whole farm:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, buffalo and goat minerals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows and buffaloes in milk.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Goat co-operatives might enjoy <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small pack of their own</a>.</p>
+                <p>Farm suppliers can prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat or rumen product under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Kathmandu</h2>
-                <p>Strains, herbs, species and label text are matched to Nepali rules by the importer. If you need a livestock feed supplement exporter in Kathmandu, describe your year.</p>
-                <p>Swing over to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did the sack hold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbal ingredients, live yeast and enzymes require clear names and quantities. If you need a livestock feed supplement exporter in Kathmandu, send any authority questions with the first product enquiry.</p>
+                <p>See how papers and packing are prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which seasonal problem do your customers face? <a href="../contact-us.php" title="Contact Us">Share it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do goats scour at the start of the monsoon?</span>
+                        <span>Why do goats develop diarrhoea at the start of the rains?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From sudden wet grass, worms or infection. Mix in dry feed, change slowly and have dung tested.</p>
+                        <p>Sudden wet feed, worms and infection are possible causes. Offer dry roughage, change feed gradually and test dung if signs continue.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are all fodder tree leaves safe?</span>
+                        <span>Can every tree leaf be used as fodder?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Use known species, mix them, and ask your livestock office about doubtful ones.</p>
+                        <p>No. Feed only known safe species and mix them. Ask a livestock adviser about unfamiliar or wilted leaves.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long should I use a rumen product?</span>
+                        <span>How long should rumen support continue?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For the days on the label, during a change. A livestock feed supplement supplier in Kathmandu should not suggest year-round use without reason.</p>
+                        <p>A livestock feed supplement supplier in Kathmandu should follow the label and link the course to a feed change. Continuous use needs a clear reason.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is the bloat bottle enough in an emergency?</span>
+                        <span>Is a bloat product enough when breathing is difficult?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, severe bloat needs a vet at once. Contact us as a livestock feed supplement exporter in Kathmandu for its proper use.</p>
+                        <p>No, call a vet immediately. Contact us as a livestock feed supplement exporter in Kathmandu for the correct use in milder cases.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do goats scour at the start of the monsoon?",
+      "name": "Why do goats develop diarrhoea at the start of the rains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From sudden wet grass, worms or infection. Mix in dry feed, change slowly and have dung tested."
+        "text": "Sudden wet feed, worms and infection are possible causes. Offer dry roughage, change feed gradually and test dung if signs continue."
       }
     },
     {
       "@type": "Question",
-      "name": "Are all fodder tree leaves safe?",
+      "name": "Can every tree leaf be used as fodder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Use known species, mix them, and ask your livestock office about doubtful ones."
+        "text": "No. Feed only known safe species and mix them. Ask a livestock adviser about unfamiliar or wilted leaves."
       }
     },
     {
       "@type": "Question",
-      "name": "How long should I use a rumen product?",
+      "name": "How long should rumen support continue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the days on the label, during a change. A livestock feed supplement supplier in Kathmandu should not suggest year-round use without reason."
+        "text": "A livestock feed supplement supplier in Kathmandu should follow the label and link the course to a feed change. Continuous use needs a clear reason."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the bloat bottle enough in an emergency?",
+      "name": "Is a bloat product enough when breathing is difficult?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, severe bloat needs a vet at once. Contact us as a livestock feed supplement exporter in Kathmandu for its proper use."
+        "text": "No, call a vet immediately. Contact us as a livestock feed supplement exporter in Kathmandu for the correct use in milder cases."
       }
     }
   ]

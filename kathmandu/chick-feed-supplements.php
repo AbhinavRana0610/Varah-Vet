@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Kathmandu | Varah Healthcare";
-  $description = "Chick feed supplements from India for Kathmandu hatcheries, broiler and layer farms, agrovets, vets and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Kathmandu hatcheries, broiler and layer farms, agrovet shops and importers. Varah Healthcare offers early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Kathmandu,Chick Feed Supplements supplier in Kathmandu,Chick Feed Supplements exporter in Kathmandu,Third party manufacturing of chick feed supplements in Kathmandu,Private label chick feed supplements in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">Twenty Folds in a Dumpling, and the Steam Shows Which One Leaks</p>
+                    <p class="vpro-product-subtitle">Early Vitamins, Liver and Kidney Support for Broiler and Layer Chicks</p>
 
                     <div class="vpro-product-features">
-                        <p>A circle of dough on the palm, a spoonful of filling, and then thumb and finger go round, fold by fold, until there is a tiny purse. Those who are practised need four seconds. Those who are not have an open dumpling in the steamer, and the broth is gone. For hatcheries, broiler and layer farms, agrovets and importers that need a chick feed manufacturer in Kathmandu, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Chicks supplied to hill farms may travel for hours from warmer districts before they reach a cold shed. The change in temperature and the delay in drinking can weaken them quickly. For hatcheries, broiler and layer farms, agrovet shops and importers that need a chick feed manufacturer in Kathmandu, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, broiler sheds and terrace households</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and local hens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, commercial sheds and household flocks</li>
+                            <li><i class="fas fa-check"></i> For broilers, layers and local chicks</li>
+                            <li><i class="fas fa-check"></i> Vitamins for a limited course in clean water</li>
+                            <li><i class="fas fa-check"></i> Used with complete starter and safe brooding</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Steamer</h2>
-                    <p class="vpro-science-desc">Lid on, not too tight.</p>
+                    <h2 class="vpro-science-title">Prepare for the Chicks' Arrival</h2>
+                    <p class="vpro-science-desc">These jobs belong before the delivery call.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Dough</h3>
-                                <p>A shed without gaps.</p>
+                                <h3>Heat</h3>
+                                <p>Warm the litter and check that every heater is stable.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Filling</h3>
-                                <p>Heat, water, starter.</p>
+                                <h3>Water</h3>
+                                <p>Clean drinkers and fill them with safe lukewarm water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dip</h3>
-                                <p>Vitamins. On the side.</p>
+                                <h3>Feed</h3>
+                                <p>Place fresh starter on paper and in shallow trays.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Fold, Steam</h2>
+      <h2>Unload and Observe<br>the New Flock</h2>
       <p>
-        Four seconds each.
+        The first two hours are important.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Set up everything beforehand.
+          Check living, weak and dead chicks with the driver.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fold</h3>
+        <h3>Step 2: Guide</h3>
         <p>
-          Close the gaps, one by one.
+          Show a few chicks the water by dipping their beaks lightly.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Steam</h3>
+        <h3>Step 3: Listen</h3>
         <p>
-          Even warmth, some air.
+          Watch their spread and sound, then adjust heat or air.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is the Broth Running Out?</h2>
-                <p>Winter nights in the valley go down to freezing, and many broiler sheds are bamboo with plastic sheeting. Warmth gets out through each gap like broth through a badly folded dumpling. A chick feed manufacturer in Kathmandu's market would point at the gaps first. After that a vitamin product may support the chicks for a few days after their journey, dissolved in clean water as the label says.</p>
-                <p>Folded too tightly isn't good either. Sheds that are sealed completely, with a coal or sawdust stove inside, fill with fumes, and chicks and people alike have died of that. A flue to the outside and a slit at the top have to be there.</p>
-                <p>Chicks often come up from the plains, hours on winding roads. Have the water ready, lukewarm, and dip a few beaks. Starter goes on paper, not in a deep trough that they can't look over.</p>
-                <p>In the monsoon litter's never dry for long. Turn it, take out wet patches, put in fresh husks. Coccidiosis doesn't wait until Saturday.</p>
-                <p>The vaccination plan is made by the vet, for Newcastle, Gumboro and whatever else is going round. Bird flu has occurred in the region. If many die suddenly, close the gate and report it.</p>
-                <p>Fold dumplings with the brooder crew. Everybody gets ten circles of dough. On the inside of each, before the filling, a word's pressed in with a toothpick: door, window, sheet, floor, roof, stove, water, feed, bedding, night. Now fill and fold. Twenty folds, no cheating. Into the steamer, lid on, eight minutes, and in the meantime you go out into the brooder with an incense stick and hold it against the walls. Where does the smoke suddenly move sideways? By the door, down at the bottom, at chick height. By the sheet, at the back on the left, where the goat was. Close it up. Come back in, take off the lid. Some of them are standing plump in a row, others have burst, and the juice has gone. Fish out a burst one and unfold it: which word's on it? Night. Everybody goes quiet. Who actually looks in at three in the morning? Er. So it's the night that leaks, and not the wall. Draw up a list, two names for each night, for the first ten. The dip's on the table too, red, hot, delicious. That's what the vitamins are. With a good dumpling it's a feast. If you pour it over a burst one you've got dip with dough. Eat up. The one with stove on it had an odd taste of coal, someone says. That's pure imagination, but they go and check the pipe all the same.</p>
-                <p>Later they go to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and broilers have a look at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Clear away the chick feed vitamins on the last day on the label. Which one burst?</p>
+                <h2>Brooding Through Winter Cold and Monsoon Damp</h2>
+                <p>Many small sheds use plastic sheets, bamboo or brick, and each building loses heat differently. A chick feed manufacturer in Kathmandu's market should ask for floor temperature, not only room temperature. Begin near 32 to 34 degrees at chick level and lower it gradually under the breeder's guide. Birds should spread evenly without piling or panting.</p>
+                <p>Cold evenings tempt growers to seal the whole shed. Fumes from fuel, moisture and ammonia then remain inside. Use a heater with a safe chimney and leave a controlled opening near the top. Test for floor draughts with a light strip of paper. Open flames and smouldering material should not be used close to litter.</p>
+                <p>The rainy season creates the opposite problem. Humid air keeps litter wet, especially under leaking drinkers. Remove caked patches, add dry husk and turn clean litter regularly. Wet bedding raises the risk of coccidiosis and foot lesions. A vitamin in the water cannot make up for a damp floor.</p>
+                <p>On arrival, chicks need warmth and water before they are disturbed further. Starter should be offered at the same time or soon afterwards. Check crops during the evening and again after 24 hours. Those that stay empty need easier access to feed and drinkers, not simply a stronger dose of vitamins. Keep lights bright enough on the first day for every chick to find both, and place extra drinkers near the edges of the group.</p>
+                <p>A short labelled vitamin course may follow transport or another brief stress. Mix it with clean water that contains no substance the label tells you to avoid. Prepare a fresh batch each day. Commercial starter already includes vitamins, so extend the course only when a veterinarian has a clear reason.</p>
+                <p>Vaccination against Newcastle disease, Gumboro disease and other local risks should be planned with a technician. Keep vaccine cold and prevent disinfectant from entering its water. High losses, bloody droppings or breathing noise need diagnosis. If avian influenza is suspected, stop all movement and inform the authorities at once.</p>
+                <p>Older flocks can move to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, with broiler nutrition discussed under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. A record of temperature, crop fill and losses will show whether chick feed vitamins and good brooding gave the flock a sound start.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Kathmandu</h2>
-                <p>Tell a chick feed supplier in Kathmandu the altitude, number of chicks, travel time from the hatchery, type of stove and starter.</p>
-                <p>Agrovets should have small sachets for a hundred birds. Chick feed vitamins in kilo tins get damp before the third hatch.</p>
-                <p>Prepare as much as they drink in a day, and no more.</p>
-                <p>More from the steamer:</p>
+                <p>Growers can state chick source, travel hours, batch size and shed type. A chick feed supplier in Kathmandu can then recommend a pack based on litres of drinking water used.</p>
+                <p>Agrovet shops could provide a day-old checklist with every order. Chick feed vitamins should be sold together with clear advice on mixing, stopping and calling a technician.</p>
+                <p>Do not store opened sachets inside the warm brooder.</p>
+                <p>Support after the brooding period:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, cattle and buffaloes.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Hatcheries can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sachets with their name on</a>.</p>
+                <p>Hatcheries can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">branded packs for chick customers</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Kathmandu</h2>
-                <p>The importer clears vitamin levels, species and directions. If you want a chick feed exporter in Kathmandu, tell us how many chicks arrive per week.</p>
-                <p>The recipe goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Who's looking in at three? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Small packs need an exact match between composition, dose and printed net weight. If you need a chick feed exporter in Kathmandu, ask the importer to review these points for each sachet size.</p>
+                <p>Information on orders is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you supply chicks or run a farm? <a href="../contact-us.php" title="Contact Us">Tell us which</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I find draughts in the shed?</span>
+                        <span>How can a grower find a draught at floor level?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With an incense stick held at chick height along walls and doors, away from anything that burns easily.</p>
+                        <p>Hold a light paper strip near chick height along doors and walls. Its movement shows where cold air is entering.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I use a coal stove?</span>
+                        <span>Can solid fuel be used to heat a shed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with a tight pipe leading outside and an opening for fresh air. Fumes can kill birds and people.</p>
+                        <p>Only with a sound chimney, fire protection and fresh air. An alarm for carbon monoxide gives added protection to birds and people.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do chicks need straight after a long journey?</span>
+                        <span>What should chicks receive after a long trip?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Warmth, lukewarm water, then feed. A chick feed supplier in Kathmandu may add a vitamin product for some days.</p>
+                        <p>Warmth, clean lukewarm water and starter come first. A chick feed supplier in Kathmandu may then suggest a short vitamin course.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sachets be made for small flocks?</span>
+                        <span>Are sachets available for small flocks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on item and volume. Contact us as a chick feed exporter in Kathmandu for available sizes.</p>
+                        <p>This depends on product and order volume. Contact us as a chick feed exporter in Kathmandu with the number of chicks and litres used daily.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I find draughts in the shed?",
+      "name": "How can a grower find a draught at floor level?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With an incense stick held at chick height along walls and doors, away from anything that burns easily."
+        "text": "Hold a light paper strip near chick height along doors and walls. Its movement shows where cold air is entering."
       }
     },
     {
       "@type": "Question",
-      "name": "May I use a coal stove?",
+      "name": "Can solid fuel be used to heat a shed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with a tight pipe leading outside and an opening for fresh air. Fumes can kill birds and people."
+        "text": "Only with a sound chimney, fire protection and fresh air. An alarm for carbon monoxide gives added protection to birds and people."
       }
     },
     {
       "@type": "Question",
-      "name": "What do chicks need straight after a long journey?",
+      "name": "What should chicks receive after a long trip?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Warmth, lukewarm water, then feed. A chick feed supplier in Kathmandu may add a vitamin product for some days."
+        "text": "Warmth, clean lukewarm water and starter come first. A chick feed supplier in Kathmandu may then suggest a short vitamin course."
       }
     },
     {
       "@type": "Question",
-      "name": "Can sachets be made for small flocks?",
+      "name": "Are sachets available for small flocks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on item and volume. Contact us as a chick feed exporter in Kathmandu for available sizes."
+        "text": "This depends on product and order volume. Contact us as a chick feed exporter in Kathmandu with the number of chicks and litres used daily."
       }
     }
   ]

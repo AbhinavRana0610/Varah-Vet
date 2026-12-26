@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Shanghai | Varah";
-  $description = "Livestock feed supplement range from India for Shanghai beef, dairy, sheep and goat farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Shanghai distributors, sheep, goat and beef farms from Varah Healthcare, India: rumen, bloat, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Shanghai,Livestock Feed Supplements supplier in Shanghai,Livestock Feed Supplements exporter in Shanghai,Third party manufacturing of livestock feed supplements in Shanghai,Private label livestock feed supplements in Shanghai";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Shanghai</h1>
-                    <p class="vpro-product-subtitle">The Bridge to the Tea House Has Nine Bends, Because Evil Spirits Can Only Walk Straight Ahead, and So Do Hurried Tourists</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Animals Housed All Year</p>
 
                     <div class="vpro-product-features">
-                        <p>You can see the tea house, it's thirty metres off. But the bridge goes to the left. Then to the right. Then back almost to where you were. Carp underneath, red, fat, mouths open. At each corner you see something else: a roof, a willow, somebody's grandmother with an ice cream. If you're in a hurry you bump into all of them. No ghost's ever made it across. For beef, dairy, sheep and goat farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Shanghai, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep and goats in the Yangtze delta are often kept indoors throughout the year, with straw, crop residues and purchased concentrate brought to the pen. Beef cattle arrive from other provinces for finishing. For farms, distributors, veterinarians and importers that need a livestock feed supplement manufacturer in Shanghai, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For beef finishers, dairies, sheep, goats and calves</li>
-                            <li><i class="fas fa-check"></i> For straw, silage, wild rye, cottonseed, distillers' grains and concentrate</li>
-                            <li><i class="fas fa-check"></i> For arrival, step-up rations, weaning and new raw materials</li>
-                            <li><i class="fas fa-check"></i> Nine bends, and no short cuts</li>
+                            <li><i class="fas fa-check"></i> For sheep houses, goat farms and beef finishers</li>
+                            <li><i class="fas fa-check"></i> For rice straw, wheat straw, vines, silage and concentrate</li>
+                            <li><i class="fas fa-check"></i> For housing stress, weaning and new raw materials</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Third Corner</h2>
-                    <p class="vpro-science-desc">Not straight on!</p>
+                    <h2 class="vpro-science-title">Check the House as Well as the Feed</h2>
+                    <p class="vpro-science-desc">Housed animals depend on both.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bends</h3>
-                                <p>Steps. Nine of them, some days each.</p>
+                                <h3>Air</h3>
+                                <p>Strong ammonia at animal height means the manure pit or vents need work.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Carp</h3>
-                                <p>Microbes. They want feeding every day.</p>
+                                <h3>Floor</h3>
+                                <p>Wet slats and sharp gaps lead to foot problems.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spirit</h3>
-                                <p>Acid. It comes when you go straight.</p>
+                                <h3>Trough Space</h3>
+                                <p>All animals should be able to eat at the same time.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Turn,<br>Pause, Turn</h2>
+      <h2>Bring a New Feed<br>Into the Ration</h2>
       <p>
-        Look at the carp.
+        Treat every new load as a change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Turn</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Move one step up in the ration.
+          Look, smell and test for mould, moisture and foreign material.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pause</h3>
+        <h3>Step 2: Blend</h3>
         <p>
-          Stay till dung and appetite are firm.
+          Mix with the previous feed and raise the share over days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Only then go round the next corner.
+          Follow dung, chewing, leftovers and animals that stay back.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are You Going Straight Across?</h2>
-                <p>The cattle came by lorry on Monday, they paid for them by weight, so on Tuesday they get the finishing ration. A livestock feed supplement manufacturer in Shanghai's market sees a splash. They haven't drunk for two days, their stomach's asleep, and now there are six kilos of maize.</p>
-                <p>First corner: water, electrolytes, good hay, two or three days. Second: a little concentrate. So on, in two to three weeks up to the full ration, always with long fibre in it. At each one look at the dung. Is it loose, with grains in it? Then stay where you are.</p>
-                <p>New raw materials, that's a corner as well: distillers' grains with a lot of sulphur, cottonseed with gossypol, rapeseed. Have them analysed, in limits. Cottonseed isn't for calves and lambs.</p>
-                <p>In the time of the bends yeast, enzymes or herbs may help, as labelled, if they're in the catalogue. For mild bloat there are 100 ml, on advice. Gasping: vet at once.</p>
-                <p>Finishing lambs: clostridial vaccine, bladder stones, copper. Horses, camels, pigs: no.</p>
-                <p>Across. Over the pond in the garden there's a plank, straight, the uncle's laid it. The tea's on the other side. Hup! He runs. In the middle it bends. Plop. There's a carp on his hat. That was Tuesday, says the vet. So now they build it properly, nine little pieces, left, right, left. That'll take for ever! says the uncle, dripping. At every corner there's a number and a bowl. At number one there's only water in it, and hay. He's to stay there. He's looking across at the teapot. The girl looks at him from behind: firm? Good, next. At number three there's a bit of maize. At number four he's got a rumbling tummy, so he stays there another day, and the nephew sits down with him and counts fish. Something's been sprinkled into the bowls from two to seven, a pinch, from a tin with a lid. After that not any more. At nine the grandmother's sitting there. She's poured the tea just now. It's got exactly the right temperature. Had you come straight across, she says, it'd have been too hot. There's a photo from old times, on which the bridge is empty. The photographer had waited for that from four in the morning. At half past five somebody came after all, an old man with a bird cage. He went round every corner, though there was nobody there he'd have had to get out of the way of. The bird likes it, he said.</p>
-                <p>On every plank: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After arrival: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's in the bowls from two to seven. Which corner are you at?</p>
+                <h2>Feeding Housed Sheep, Goats and Beef Cattle</h2>
+                <p>An indoor sheep cannot select its own diet or walk to better grass. Everything it receives has been chosen by the keeper. A farm that wants a livestock feed supplement manufacturer in Shanghai to help should start by weighing one day's feed for one pen: straw, vines, silage, concentrate and leftovers. This picture shows whether energy, protein, fibre or minerals are missing.</p>
+                <p>Rice straw fills the rumen but supplies little protein and is slow to digest because of its silica and fibre. Soya residue, good hay or a balanced concentrate can provide the missing nutrients. Chopping helps intake, although very fine material reduces chewing. Yeast, enzymes and rumen herbs may support digestion once nitrogen and energy are available to the microbes.</p>
+                <p>By-products need individual limits. Rapeseed and cottonseed meals contain natural substances that restrict their use, particularly for young stock. Distillers grains add sulphur and phosphorus. Wet residues spoil in a warm shed. Buy feeds with known origin, keep a sample of each load and change the ration sheet when a source changes.</p>
+                <p>Goats and sheep share a building but not all their needs. Sheep are more sensitive to copper, and goats waste feed that has been walked on. Hang racks at a suitable height, keep species in separate pens and read every label for both. Finishing lambs on much concentrate also need the right calcium to phosphorus ratio, salt and constant water.</p>
+                <p>Cattle that arrive after a long journey should drink, rest and eat hay before they see concentrate. The step to the finishing ration takes two to three weeks. Loose dung with undigested grains means that the rise is too fast or the grain is poorly processed. Stay at the same level until the group is stable again.</p>
+                <p>Bloat can appear when animals gorge on wet legumes or fine concentrate. A veterinarian may advise the 100 ml bloat product for a mild case that is still alert and swallowing. Laboured breathing, collapse or a drum-tight flank requires emergency help. Afterwards, find out which feed or feeding time caused the problem.</p>
+                <p>Daily mineral needs are covered under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovering animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is a sensible purchase when the house, the feed table and the water supply are already in order.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, goats and sheep</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Shanghai</h2>
-                <p>How many steps, how many days each? A livestock feed supplement supplier in Shanghai draws the bridge with you. Weight on arrival, distance, raw materials.</p>
-                <p>Finishers buy a hundred head at a time. A livestock feed supplement measured per lorryload makes sense for them.</p>
-                <p>Cool store for yeast.</p>
-                <p>By the same pond:</p>
+                <p>Send the species, number, housing type, feed quantities and the main concern. A livestock feed supplement supplier in Shanghai can decide with you whether rumen, bone or stress support fits.</p>
+                <p>Dealers often serve owners with a few dozen sheep. A livestock feed supplement for these farms should have a small measure and directions per head.</p>
+                <p>Close bags after each feeding, especially in the rainy season.</p>
+                <p>Products for housed ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills could build <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bridge of their own</a>.</p>
+                <p>Distributors can build <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sheep and goat line under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Shanghai</h2>
-                <p>Strain, enzyme activity, plants: each one searched for in the catalogue by the importer. If you need a livestock feed supplement exporter in Shanghai, tell us which corner gives you trouble.</p>
-                <p>Round the next one: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Plop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and plant materials will be examined separately in China. If you need a livestock feed supplement exporter in Shanghai, ask for strain names, plant parts and carriers with the first data sheet.</p>
+                <p>The preparation of an order is shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Planning a new pen or ration? <a href="../contact-us.php" title="Contact Us">Tell us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water, electrolytes, hay, quiet, thermometer. Concentrate from the third day, in small amounts.</p>
+                        <p>Clean water, hay, rest and a health check. Introduce concentrate in small amounts over the following days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Grains in the dung: what does that mean?</span>
+                        <span>What do whole grains in the dung mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Too much, too fast, or not crushed enough. Stay on that step, or go back one.</p>
+                        <p>The grain may be poorly processed or the amount raised too quickly. Hold the ration level and check processing and fibre.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can lambs have cottonseed?</span>
+                        <span>Can lambs eat cottonseed products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, or only as a specialist says. A livestock feed supplement supplier in Shanghai should warn you about gossypol.</p>
+                        <p>Avoid them for young lambs unless a nutritionist sets a limit. A livestock feed supplement supplier in Shanghai should mention gossypol.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for a hundred head?</span>
+                        <span>Is a pack for one hundred animals possible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Shanghai.</p>
+                        <p>Yes, it can be planned from dose and days. Contact us as a livestock feed supplement exporter in Shanghai with these figures.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "What do cattle need on arrival?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water, electrolytes, hay, quiet, thermometer. Concentrate from the third day, in small amounts."
+        "text": "Clean water, hay, rest and a health check. Introduce concentrate in small amounts over the following days."
       }
     },
     {
       "@type": "Question",
-      "name": "Grains in the dung: what does that mean?",
+      "name": "What do whole grains in the dung mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Too much, too fast, or not crushed enough. Stay on that step, or go back one."
+        "text": "The grain may be poorly processed or the amount raised too quickly. Hold the ration level and check processing and fibre."
       }
     },
     {
       "@type": "Question",
-      "name": "Can lambs have cottonseed?",
+      "name": "Can lambs eat cottonseed products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, or only as a specialist says. A livestock feed supplement supplier in Shanghai should warn you about gossypol."
+        "text": "Avoid them for young lambs unless a nutritionist sets a limit. A livestock feed supplement supplier in Shanghai should mention gossypol."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for a hundred head?",
+      "name": "Is a pack for one hundred animals possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Shanghai."
+        "text": "Yes, it can be planned from dose and days. Contact us as a livestock feed supplement exporter in Shanghai with these figures."
       }
     }
   ]

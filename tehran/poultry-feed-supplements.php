@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Tehran | Varah";
-  $description = "Poultry feed supplements from India for Tehran feed mills, layer and broiler farms, vets, pharmacies and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for Tehran feed mills and poultry farms. Varah Healthcare offers toxin, gut, liver, shell and vitamin support.";
   $keyword = "Poultry Feed Supplements manufacturer in Tehran,Poultry Feed Supplements supplier in Tehran,Poultry Feed Supplements exporter in Tehran,Third party manufacturing of poultry feed supplements in Tehran,Private label poultry feed supplements in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">Ten Kilos of Parsley, Coriander, Chives and Fenugreek Are Lying on a Sheet on the Floor, and All the Women, Children and Visitors Sit Round It and Pick</p>
+                    <p class="vpro-product-subtitle">Grain Quality, Toxin Control, Gut and Shell Support for Mills and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A hill, green, wet, it smells of earth. Everyone's got a little heap in front of them. Yellow leaf, away. Grass, away. A snail! Hands work, mouths talk, who's engaged, who isn't any more. Two hours for a stew. The cousin who only wanted to say hello has been sitting there since three. No one's ever said thank you to a stalk that was thrown out. For feed mills, layer and broiler farms, vets, pharmacies and importers that need a poultry feed supplements manufacturer in Tehran, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Iran's poultry sector depends on large quantities of maize and soybean meal, much of it transported over long distances. Quality can change between the port, the silo and the feeder. For feed mills, layer and broiler farms, vets and importers that need a poultry feed supplements manufacturer in Tehran, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
-                            <li><i class="fas fa-check"></i> For maize, soya, wheat, barley and meals</li>
-                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, heat, litter and water</li>
-                            <li><i class="fas fa-check"></i> A snail! Away with it</li>
+                            <li><i class="fas fa-check"></i> For feed mills, broiler farms and layer farms</li>
+                            <li><i class="fas fa-check"></i> Toxin products selected from test results</li>
+                            <li><i class="fas fa-check"></i> Gut, liver, shell and vitamin options</li>
+                            <li><i class="fas fa-check"></i> Inclusion rates stated for the mixer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Sheet, Cross-Legged</h2>
-                    <p class="vpro-science-desc">Yellow leaf, away.</p>
+                    <h2 class="vpro-science-title">Control Points for Maize</h2>
+                    <p class="vpro-science-desc">Problems are cheaper to solve before mixing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Green Hill</h3>
-                                <p>A load. From the top it's all lovely.</p>
+                                <h3>Intake</h3>
+                                <p>Sample at least ten places and check moisture, smell and insects.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Little Heap</h3>
-                                <p>Your sample. Take it apart by hand.</p>
+                                <h3>Cleaning</h3>
+                                <p>Sieving removes dust and broken kernels, where toxins often collect.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Snail</h3>
-                                <p>Mould, weevils, stones, glass. There's one.</p>
+                                <h3>Storage</h3>
+                                <p>Empty, brush and dry the silo between deliveries.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heap,<br>Pick, Wash</h2>
+      <h2>From Test Result<br>to Feed Decision</h2>
       <p>
-        And who's engaged?
+        The laboratory report comes before the binder.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heap</h3>
+        <h3>Step 1: Accept</h3>
         <p>
-          Take shares from all over the load.
+          Use sound grain within the permitted limits.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pick</h3>
+        <h3>Step 2: Restrict</h3>
         <p>
-          Look, smell and test before milling.
+          Keep doubtful lots away from chicks, breeders and layers.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wash</h3>
+        <h3>Step 3: Reject</h3>
         <p>
-          Clean silo, line and trough as well.
+          Do not blend mouldy or heavily contaminated grain.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Doing the Picking at Yours?</h2>
-                <p>Maize comes a long way, by ship, over a port at forty-five degrees and seventy per cent damp. A poultry feed supplements manufacturer in Tehran's market says: sit down round the sheet. Ten places, moisture, broken grains, weevils, smell, temperature inside. A quick test for aflatoxin, one for others. Then decide: use it, use less and for older birds, or away with it.</p>
-                <p>Broken grains and dust are where most toxin sits, so a sieve takes a lot out before any powder's needed.</p>
-                <p>What's left over at low levels a binder can catch, for certain toxins and in part. It's the washing water, not the picking.</p>
-                <p>Silos: empty them, brush them out, let them dry, between every load. Crusts on the wall feed the next one.</p>
-                <p>In July: feed early and late, fans, water below twenty-five degrees. Shells: coarse limestone in the afternoon.</p>
-                <p>With a finding there's something for liver, gut, shell or vitamins, for the days on the label. Antibiotics with a vet. Flu, Newcastle: plan and report.</p>
-                <p>Sit down! In the living room there's a bed sheet with a mountain of maize on it. The uncle only wanted to fetch his hat. Sit. He gets a heap. He's looking at it: all yellow, all fine, finished! He's getting up. The grandmother pulls him down by his jacket. He picks up one grain. Yellow. He turns it over. Green on the back! Away. The nephew's got a weevil, it's running, he's following it under the sofa. The aunt's sieving, dust is flying, the cat's sneezing. All that? That's the worst of it, says the vet, into the bin, not into the feed. Now the news: who's engaged? Hands, mouths. After two hours there are four hills, good, all right for the older ones, dust, and one with a snail. The girl brushes out the barrel. For the hens that had some last week a spoonful for ten days, for the liver, the vet's got the slip. The uncle's still sitting there. Nobody's holding on to him any more. He's just hearing how it went on with the dentist. One autumn a neighbour came, she hadn't been out since the funeral. Nobody made any fuss. They pushed a heap across to her. She picked. After an hour she said: there's a lot of grass in there this year. That's what I say, said the grandmother. Somebody poured her a tea.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are the ten days after picking. Is your barrel brushed out?</p>
+                <h2>Protecting Feed From the Port to the Poultry House</h2>
+                <p>A binder is often requested by brand name before the toxin is known. A poultry feed supplements manufacturer in Tehran's market should ask for a test report first. Products differ in how well they act against aflatoxin, fumonisin, zearalenone or other toxins. No single one covers every type equally, and the inclusion rate must follow the label and local limits.</p>
+                <p>Sampling decides whether a test is meaningful. Toxins are spread unevenly, so one handful from the top of a truck proves little. Combine many small samples, mix them and send a portion to the laboratory. Keep the rest sealed for a repeat test.</p>
+                <p>Pellet quality also affects performance. Too many fines in the feeder reduce intake, and very fine grinding can disturb the gizzard. Mills should check particle size, conditioning temperature and the stability of vitamins and enzymes under heat.</p>
+                <p>Summer afternoons can push intake down sharply. Feed early in the morning and late in the evening, keep water cool and increase air speed over the birds. Vitamins or electrolytes may support a short hot spell. They do not replace ventilation.</p>
+                <p>Winter creates the opposite problem. Houses are closed to save fuel, ammonia rises and respiratory disease spreads. Keep a minimum air exchange at all times and repair wet areas around drinkers. A liver or gut product cannot compensate for poor air.</p>
+                <p>Set up a small quality file for every delivery of raw material. It should contain the supplier, date, moisture, test result, silo number and the feed batches in which the material was used. If intake or egg output drops, the mill can trace the change to a delivery quickly. The file also shows which origins cause repeated trouble. Buyers can use that information in their next price negotiation, and the nutritionist can adjust the formula before the birds are affected. Keep it for at least one full production cycle.</p>
+                <p>Newcastle disease and avian influenza require a vaccination and biosecurity plan from a veterinarian under official rules. Restrict visitors, disinfect vehicles and report high losses quickly. Antibiotics are used only on prescription, with full withdrawal periods.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first days, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for layers where the label allows. Poultry feed supplements show their value when feed, air and water have already been measured.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Tehran</h2>
-                <p>Where's the maize from, how damp, how much dust, what did the test show? A poultry feed supplements supplier in Tehran sits down on the floor with you. Age, number.</p>
-                <p>Mills could put in a sieve ahead of the mill. Poultry feed supplements against toxins would have less to do.</p>
-                <p>Dry, off the floor, cool.</p>
-                <p>Round the same sheet:</p>
+                <p>Mills should mention tonnes per month, mixer type, pelleting temperature and main ingredients. A poultry feed supplements supplier in Tehran can then check whether a powder will remain stable and flow well.</p>
+                <p>Independent farms may want water-soluble formats that need no mixer. Poultry feed supplements for the drinking line should first be tested with the farm's own water.</p>
+                <p>Record the batch code in the mixing report.</p>
+                <p>Additional options for poultry:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might pick out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a premix line with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Tehran</h2>
-                <p>Law, sanctions, bank, insurance, transport: have your advisers sort that heap first. We sort ours. If you need a poultry feed supplements exporter in Tehran, registration and halal evidence follow for each item.</p>
-                <p>Into the pot: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A snail? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Clay, yeast cell wall, enzymes and organic acids belong to different ingredient groups. If you need a poultry feed supplements exporter in Tehran, ask the importer which groups are permitted and at what level.</p>
+                <p>The order process is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Do you have a toxin report? <a href="../contact-us.php" title="Contact Us">Send us the results</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does sieving really help?</span>
+                        <span>Is it useful to sieve maize?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, a good part of many toxins sits in broken grains and dust. It's no substitute for a test, though.</p>
+                        <p>Yes. Dust and broken kernels often hold much of the toxin. Sieving helps, but a laboratory test is still necessary.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How often do we clean the silo?</span>
+                        <span>How often should a silo be cleaned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Between loads, empty, brushed and dry. In damp weather look inside in between as well.</p>
+                        <p>Between deliveries, when it is empty. Brush the walls, remove crusts and let it dry before refilling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which binder's the best?</span>
+                        <span>Which toxin binder is best?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on the toxin and level. A poultry feed supplements supplier in Tehran should ask for your test results.</p>
+                        <p>That depends on the toxin and its level. A poultry feed supplements supplier in Tehran should ask for your test report.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply mills?</span>
+                        <span>Can feed mills order from Varah?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only through an importer and once the legal checks are done. Contact us as a poultry feed supplements exporter in Tehran.</p>
+                        <p>Yes, through an authorised importer after the required checks. Contact us as a poultry feed supplements exporter in Tehran.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does sieving really help?",
+      "name": "Is it useful to sieve maize?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, a good part of many toxins sits in broken grains and dust. It's no substitute for a test, though."
+        "text": "Yes. Dust and broken kernels often hold much of the toxin. Sieving helps, but a laboratory test is still necessary."
       }
     },
     {
       "@type": "Question",
-      "name": "How often do we clean the silo?",
+      "name": "How often should a silo be cleaned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Between loads, empty, brushed and dry. In damp weather look inside in between as well."
+        "text": "Between deliveries, when it is empty. Brush the walls, remove crusts and let it dry before refilling."
       }
     },
     {
       "@type": "Question",
-      "name": "Which binder's the best?",
+      "name": "Which toxin binder is best?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the toxin and level. A poultry feed supplements supplier in Tehran should ask for your test results."
+        "text": "That depends on the toxin and its level. A poultry feed supplements supplier in Tehran should ask for your test report."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply mills?",
+      "name": "Can feed mills order from Varah?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only through an importer and once the legal checks are done. Contact us as a poultry feed supplements exporter in Tehran."
+        "text": "Yes, through an authorised importer after the required checks. Contact us as a poultry feed supplements exporter in Tehran."
       }
     }
   ]

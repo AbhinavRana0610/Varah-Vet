@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Ankara | Varah Healthcare";
-  $description = "Mineral mixture from India for Ankara dairy cows, beef cattle, goats and checked sheep from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture from India for Ankara dairies, sheep and goat farms and feed mills. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Ankara,Mineral Mixture supplier in Ankara,Mineral Mixture exporter in Ankara,Third party manufacturing of mineral mixture in Ankara,Private label mineral mixture in Ankara";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Ankara</h1>
-                    <p class="vpro-product-subtitle">Under the Wheat a Salt Lake, Under the Cow a Question</p>
+                    <p class="vpro-product-subtitle">Mineral Planning for Lucerne, Straw and Grain Rations on Lime-Rich Soils</p>
 
                     <div class="vpro-product-features">
-                        <p>South of the city the great salt lake lies white and flat to the horizon, enough to season every soup until the end of the world. In phosphorus and zinc it is less generous. For dairies, beef, goat and sheep farms, dealers and importers that need a mineral mixture manufacturer in Ankara, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many soils in central Anatolia are rich in lime and low in available zinc. Crops grown on them can carry this imbalance into the feed trough, while lucerne supplies calcium in generous amounts. For dairies, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Ankara, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one product from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats and calves on dry-land feeds</li>
-                            <li><i class="fas fa-check"></i> For straw, barley, stubble, lucerne and beet pulp</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For sheep when the copper sum allows</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves and goats, and for sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> For lucerne, straw and grain rations</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kg</li>
+                            <li><i class="fas fa-check"></i> Custom blends discussed for suitable volumes</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Lake Offers</h2>
-                    <p class="vpro-science-desc">Read the small print.</p>
+                    <h2 class="vpro-science-title">Minerals in Typical Plateau Rations</h2>
+                    <p class="vpro-science-desc">The main feed decides what is missing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Sodium</h3>
-                                <p>As much as you like.</p>
+                                <h3>Lucerne-Rich</h3>
+                                <p>Calcium is plentiful, so phosphorus, zinc and total balance need checking.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Chlorine</h3>
-                                <p>It comes with the first.</p>
+                                <h3>Straw-Based</h3>
+                                <p>Phosphorus, sodium, trace elements and vitamins are usually low.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Others</h3>
-                                <p>Please enquire elsewhere.</p>
+                                <h3>Grain-Rich</h3>
+                                <p>Phosphorus is high, and calcium has to be added in most cases.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Salt Aside,<br>Sum Up, Scoop</h2>
+      <h2>Calculate the<br>Mineral Balance</h2>
       <p>
-        A level scoop. Not a hill.
+        Supply and need are compared on one sheet.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Salt Aside</h3>
+        <h3>Step 1: Supply</h3>
         <p>
-          Count it, but do not confuse it.
+          Add minerals from forage, grain, premix, licks and water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sum Up</h3>
+        <h3>Step 2: Requirement</h3>
         <p>
-          What do feeds bring, in grams?
+          Compare them with species, age, pregnancy and milk yield.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Scoop</h3>
+        <h3>Step 3: Correction</h3>
         <p>
-          The difference, every day.
+          Choose a product for the shortage and avoid what is in surplus.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals for Dry-Land Rations</h2>
-                <p>On the steppe every ration has two faces. Straw and barley are short of calcium, lucerne has more than enough, and beet pulp brings hardly any phosphorus. A mineral mixture manufacturer in Ankara's market can't recommend an amount till somebody says which face is looking out of the trough. Write down the kilos of each feed, and the answer will usually be a good deal more modest than the fear.</p>
-                <p>The figures for ours: 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc in a kilogram, and also vitamins and lactobacillus. By our general guide a cow receives 40 to 50 grams daily, a calf, goat or sheep 20 to 25. A herd of twenty cows would need 24 to 30 kilograms a month, provided that no premix is doing the job already.</p>
-                <p>Fattening lambs and bulls on barley want extra calcium rather than extra phosphorus, because of urinary stones. Our mixture has both, so have a nutritionist calculate. Sheep add their copper rule. Two questions, one visit, no regrets.</p>
-                <p>Mohair and wool need sulphur and protein, zinc plays a part in skin, and good fibre isn't grown out of a tin. If curls lose their shine, look at the back, the lice and the hay as well.</p>
-                <p>Dry air is kind to powders, and the thaw is not. In March meltwater creeps under doors. Raise the bags, close them properly and keep a scoop which nobody borrows for cement.</p>
-                <p>Boil it down. Do as the salt makers do, and see what stays in the pan. Take a large shallow tray and write upon slips of paper everything people have said on minerals in your shed: she needs it for milk, my father never gave it, the red one's better, it is in the feed already, zinc is for hooves, goats don't need any. Lay the slips in the tray and let the sun do its work, the sun here being a patient person with a laboratory report. Whatever can't be proven evaporates. The red one's better: gone. My father never gave it: gone, although respectfully. After an hour three crystals are glittering at the bottom. Straw lacks calcium. The premix covers half. Fifty grams is too much, twenty-five would do. Scrape them together and put them in a matchbox. This is your mineral programme. It weighs almost nothing and will last for the winter. The lake has worked on the same principle for ages, and people come from everywhere to be photographed standing in it.</p>
-                <p>Milk herds read further at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and those with calving cows at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Give mineral mixture level, daily and from a dry bag. The soup can have the rest of the salt.</p>
+                <h2>Matching Minerals to Central Anatolian Rations</h2>
+                <p>The same mixture cannot be ideal for every farm. A dairy that feeds eight kilograms of lucerne has a different starting point from a flock on barley straw. For that reason a mineral mixture manufacturer in Ankara's market should request the ration before recommending a dose. Where calcium is already high, a blend with less calcium and more phosphorus may be a better choice.</p>
+                <p>Zinc deserves attention in this region. It supports skin, hooves, fertility and immunity. High calcium levels in the diet can reduce its absorption, which means that a ration may look sufficient on paper and still fall short. Forage tests and blood samples help to decide. Our mixture provides 9000 mg zinc per kilogram, so the importer must also check the total zinc in the finished ration.</p>
+                <p>The other listed values are 25.5% calcium and 12.75% phosphorus, with added vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep and goats 20 to 25 grams. A nutritionist may lower or raise these amounts after counting all other sources.</p>
+                <p>Copper needs separate treatment in sheep and goats. Too little during pregnancy can cause swayback in newborn lambs, while too much damages the liver of adult sheep. Neither risk can be seen by looking at the pasture. Have feed or blood tested first and never combine several copper sources.</p>
+                <p>Mohair and wool reflect the whole diet. Protein and energy come first, followed by zinc, sulphur and other elements. A mineral product will not improve fibre if goats are thin, cold or heavily infested with parasites. Record fleece weight and body condition together for a more honest picture.</p>
+                <p>Salt is often forgotten because it is cheap. Cattle and sheep on dry feed need sodium every day, and rock salt or a block can supply it when clean water is freely available. Some well water contains a lot of salt or sulphate, so a water test may explain poor intake or loose dung.</p>
+                <p>High-yielding cows have further needs, described under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Grazing flocks should also see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A mineral mixture chosen after adding up all feeds is safer and usually cheaper than several overlapping products.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For dry-land forage and grain rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Ankara</h2>
-                <p>Send us your three crystals, plus the kilos of straw, barley, lucerne and pulp. A mineral mixture supplier in Ankara can tell from them whether you need a bag, half a bag or a better scoop.</p>
-                <p>Dealers should list which premixes and salt blocks they already sell. Mineral mixture sold on top without a sum will come back as a reproach.</p>
-                <p>Order before the thaw or after it. In between, even good roads turn into opinions.</p>
-                <p>Not found in the lake:</p>
+                <p>Send kilograms of each feed, the premix label and available laboratory results. A mineral mixture supplier in Ankara can then compare our values with your ration and discuss changes.</p>
+                <p>Twenty adult cows need about one kilogram a day by the general guide. Mineral mixture for this herd can be bought in larger bags, but opened bags should be finished within a few weeks.</p>
+                <p>Keep it out of reach of poultry, which require a completely different mineral balance.</p>
+                <p>Products to consider with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and beef.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For older dairy cows at calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives and dealers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag of their own</a>.</p>
+                <p>Feed mills can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own regional mineral product</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Ankara</h2>
-                <p>Limits for trace elements, vitamins and bacteria in Türkiye are the importer's to confirm, species by species. If you need a mineral mixture exporter in Ankara, attach a typical winter ration.</p>
-                <p>The next pages are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was left in the pan? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Total zinc, copper, selenium and vitamin D in the finished feed are subject to limits. Let your specialist check them before you place an order with a mineral mixture exporter in Ankara's feed trade.</p>
+                <p>Information on bags, pallets and papers is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you want a comparison with your premix? <a href="../contact-us.php" title="Contact Us">Send us its label</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Our cows get a lot of lucerne. Is calcium still needed?</span>
+                        <span>Is extra calcium needed when cows eat a lot of lucerne?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps not much. Lucerne is rich in calcium, so check phosphorus, zinc and the total before adding a mixture.</p>
+                        <p>Often only a little. Check phosphorus, zinc and the total calcium of the ration before choosing a mixture.</p>
                     </div>
                 </div>
 
@@ -284,17 +284,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if a shortage limits it. Protein, energy, parasites and cold stress are just as important for fibre.</p>
+                        <p>Only if a shortage limits it. Protein, energy, parasites and cold stress are equally important for fibre.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What pack is right for twenty cows?</span>
+                        <span>What pack suits a herd of twenty cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Larger bags, used up within weeks. A mineral mixture supplier in Ankara can plan it after the premix has been counted.</p>
+                        <p>Larger bags that are used within weeks. A mineral mixture supplier in Ankara can plan this after the premix has been counted.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes for sodium, if water is available. Contact us as a mineral mixture exporter in Ankara and include the block in your list.</p>
+                        <p>Yes, as a source of sodium with clean water nearby. Contact us as a mineral mixture exporter in Ankara and mention the block.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Our cows get a lot of lucerne. Is calcium still needed?",
+      "name": "Is extra calcium needed when cows eat a lot of lucerne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps not much. Lucerne is rich in calcium, so check phosphorus, zinc and the total before adding a mixture."
+        "text": "Often only a little. Check phosphorus, zinc and the total calcium of the ration before choosing a mixture."
       }
     },
     {
@@ -330,15 +330,15 @@
       "name": "Can minerals improve mohair?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if a shortage limits it. Protein, energy, parasites and cold stress are just as important for fibre."
+        "text": "Only if a shortage limits it. Protein, energy, parasites and cold stress are equally important for fibre."
       }
     },
     {
       "@type": "Question",
-      "name": "What pack is right for twenty cows?",
+      "name": "What pack suits a herd of twenty cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Larger bags, used up within weeks. A mineral mixture supplier in Ankara can plan it after the premix has been counted."
+        "text": "Larger bags that are used within weeks. A mineral mixture supplier in Ankara can plan this after the premix has been counted."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Is a salt block still useful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes for sodium, if water is available. Contact us as a mineral mixture exporter in Ankara and include the block in your list."
+        "text": "Yes, as a source of sodium with clean water nearby. Contact us as a mineral mixture exporter in Ankara and mention the block."
       }
     }
   ]

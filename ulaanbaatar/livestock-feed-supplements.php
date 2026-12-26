@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement in Ulaanbaatar | Varah";
-  $description = "Livestock feed supplement supplier in Ulaanbaatar: Varah Healthcare, India, offers rumen, bloat, iron and stress items for sheep, goats and cattle.";
+  $description = "Livestock feed supplement supplier in Ulaanbaatar: Varah Healthcare, India, offers rumen, bloat, iron, bone and stress support for sheep, goats and cattle.";
   $keyword = "Livestock Feed Supplements manufacturer in Ulaanbaatar,Livestock Feed Supplements supplier in Ulaanbaatar,Livestock Feed Supplements exporter in Ulaanbaatar,Third party manufacturing of livestock feed supplements in Ulaanbaatar,Private label livestock feed supplements in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">Four Times a Year the Family Packs Up and Moves, Not Because It's Fun, but Because a Meadow Needs a Rest Before Anyone Has Noticed That It's Tired</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Steppe Herds and Fattening Units</p>
 
                     <div class="vpro-product-features">
-                        <p>A chest, a stove, a baby, a television, two lorries. Behind them the flock, a dog, a boy on a horse, he's asleep. Where the tent stood there's a pale ring in the grass. Grandfather's the one who decides when. He pulls out a stalk, chews on it, looks at the sky. The day after tomorrow, he says. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Steppe livestock face large seasonal changes, from rich summer grazing to dry standing grass and, in difficult years, emergency feed. Every change has to respect the condition of the animal and its rumen. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For flocks on the steppe, goats, beef, dairies, lambs and calves</li>
-                            <li><i class="fas fa-check"></i> For dead winter grass, first green, hay, bran and grain</li>
-                            <li><i class="fas fa-check"></i> For moving camp, spring, fattening, transport and hard winters</li>
-                            <li><i class="fas fa-check"></i> The day after tomorrow</li>
+                            <li><i class="fas fa-check"></i> For steppe flocks, cashmere goats, beef and dairy cattle</li>
+                            <li><i class="fas fa-check"></i> For winter grass, hay, bran, grain and first spring growth</li>
+                            <li><i class="fas fa-check"></i> For camp moves, fattening, weaning and transport</li>
+                            <li><i class="fas fa-check"></i> Support planned beside forage and never in place of it</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Stalk Between Your Teeth</h2>
-                    <p class="vpro-science-desc">It's getting tired.</p>
+                    <h2 class="vpro-science-title">Critical Points in the Grazing Year</h2>
+                    <p class="vpro-science-desc">Prepare before animals become weak.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pale Ring</h3>
-                                <p>Used ground. Leave before it's bare.</p>
+                                <h3>Early Autumn</h3>
+                                <p>Check body condition and decide which animals should enter winter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lorry</h3>
-                                <p>A change of feed. Pack for it in time.</p>
+                                <h3>Deep Winter</h3>
+                                <p>Give hay or bran first to pregnant, young and thin animals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Winter Camp</h3>
-                                <p>Hay, dung blocks, walls. Kept untouched.</p>
+                                <h3>First Green Growth</h3>
+                                <p>Limit walking and continue dry feed until pasture is truly sufficient.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Pack, Move</h2>
+      <h2>Introduce Grain<br>With Great Care</h2>
       <p>
-        He's asleep on his horse.
+        Hungry animals need a slow schedule.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: Begin</h3>
         <p>
-          Judge grass and body condition monthly.
+          Give about 100 g of grain per sheep, always with roughage.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pack</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Prepare feed before the change comes.
+          Raise the amount every few days if dung stays firm.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move</h3>
+        <h3>Step 3: Control</h3>
         <p>
-          Shift them slowly, and rest on arrival.
+          Separate strong animals so that they cannot eat two shares.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Are You Packing Up?</h2>
-                <p>If you only leave when there's nothing left you arrive with skeletons. A livestock feed supplement manufacturer in Ulaanbaatar's market would like to talk in August about March. How many head? What condition are they in, a hand on the back tells you. How much hay per ewe: twenty kilos, thirty, more after a dry summer? Which ones go before winter, while they've still got fat on them?</p>
-                <p>The worst change is the last one: April, dead grass, and then a green shimmer. They run after it all day and use up their final reserves. So hay or bran in the morning, short distances, for ten to fourteen days.</p>
-                <p>If a hard winter's cut you off and somebody's bringing grain: a hundred grams, not a kilo. More have died of the first full bucket than of the last hungry night.</p>
-                <p>Before the lorry journey: water, hay, rest, dry bedding. Vaccines a month before, against pulpy kidney too, and against the diseases the authority names.</p>
-                <p>For those days yeast, enzymes, herbs may come along, by the label. With mild bloat the 100 ml bottle, on advice, kept warm. If she's gasping a vet.</p>
-                <p>Sheep: copper. Horses, camels, yaks: no dose.</p>
-                <p>The day after tomorrow! says the grandmother, with a stalk in her mouth. But it's so nice here, says the uncle. He's just hung up his hammock. The flock, that's the nephew and eleven cushions, is chewing on the last blades. Now! he shouts, and throws everything on the wheelbarrow, off he goes at a run. On the other side of the fence it's green, as green as peas, and the nephew's straight into it. By evening he's lying there with his legs in the air. The vet's got the small bottle under her coat, it's warm, for his size, up, walk. Again. This time they've packed on the first stalk. Chest, stove, hay on top, so you can get at it first. Slowly. On arrival: hay. Then one hour of green. From the third day to the twelfth there's something in the bran, it's written on the lorry in chalk. A little girl had asked her grandfather how the meadow knows that they're coming back. He got down off his horse. He took a stone and put it in the middle of the pale ring, where the stove had been. In spring she jumped off the lorry and ran on ahead. There were three flowers next to it.</p>
-                <p>On every lorry: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After winter: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from the third day to the twelfth. What does your stalk taste of?</p>
+                <h2>Rumen Care From Autumn to Green Pasture</h2>
+                <p>The best time to prepare for March is late summer. A livestock feed supplement manufacturer in Ulaanbaatar's market should ask about pasture, hay and body condition while decisions can still be made. Feel along the backbone and short ribs, because a thick coat hides weight loss. Thin animals should be examined early and fed separately where possible.</p>
+                <p>Natural hay is limited, so it should go to the animals that need it most. Pregnant ewes, first-winter young stock and weak goats often come before adult males. Bran can add protein and phosphorus when used in measured amounts. A yeast or enzyme product may support digestion of this ration, but it cannot provide missing feed.</p>
+                <p>Emergency grain can save animals or kill them, depending on how it is introduced. A bucket placed before hungry sheep may cause severe acidosis within hours. Start with roughly 100 grams a head, spread it along a clean surface and provide hay as well. Families receiving emergency supplies need this instruction together with the feed.</p>
+                <p>The first green shoots create another danger. Animals walk long distances to reach very small amounts of grass and lose the last of their energy. Offer hay before grazing and choose a sheltered area close to camp. Loose dung is common during the change, although fever or blood requires an examination.</p>
+                <p>Bloat may occur on young legumes or when grain is badly managed. A mild case can be considered for the 100 ml bloat product if the label and veterinarian agree. Tight swelling with laboured breathing is an emergency. Keep liquids in a warm place, since a frozen bottle is of no use at that moment.</p>
+                <p>Transport and weaning reduce feed intake for several days. Provide water, familiar hay and rest before a long journey, and avoid mixing weak animals with strong ones. Vaccination against clostridial disease has to be completed in advance on veterinary advice. Check copper in every product used for sheep.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, spring weakness under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should support a prepared change over a set number of days, followed by a check of appetite and dung.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Ulaanbaatar</h2>
-                <p>How many, how fat, how much hay, when's the move? A livestock feed supplement supplier in Ulaanbaatar chews on that in August. Weight, vaccines.</p>
-                <p>Co-ops can lay in emergency stocks before there's any emergency. A livestock feed supplement belongs with the hay there, and a slip saying a hundred grams.</p>
-                <p>Dry, yeast cool, liquids in the warm.</p>
-                <p>On the same lorry:</p>
+                <p>Tell us the main species, camp or housing system, available feed and expected problem. A livestock feed supplement supplier in Ulaanbaatar can suggest whether a powder or a liquid is more practical.</p>
+                <p>Cooperatives can deliver goods before winter routes become difficult. Each livestock feed supplement should be divided by household with a dose sheet inside the pack.</p>
+                <p>Keep animal products away from human food in a shared store.</p>
+                <p>Other products used through the season:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might load <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills may create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a winter livestock product for their region</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Ulaanbaatar</h2>
-                <p>Yeast's alive and it's a long way, so ask about shelf life on arrival and not at departure. If you need a livestock feed supplement exporter in Ulaanbaatar, we'll work it out by month.</p>
-                <p>To the summer camp: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>The day after tomorrow? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast and enzymes need checks on source, class and storage. If you need a livestock feed supplement exporter in Ulaanbaatar, let the importer review those details before choosing winter dispatch.</p>
+                <p>More information is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Are you preparing a cooperative order? <a href="../contact-us.php" title="Contact Us">Discuss it with our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I give grain in a hard winter?</span>
+                        <span>How is grain introduced to hungry sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From about a hundred grams per sheep, with hay, a little more every few days. Never a full bucket at once.</p>
+                        <p>Start near 100 g per head with hay and raise it slowly every few days. Never allow free access to a full trough.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I judge condition through wool?</span>
+                        <span>How can condition be checked under a thick coat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With your hand on the backbone behind the ribs. Sharp means thin. Do it monthly.</p>
+                        <p>Press the hand along the backbone and short ribs. Sharp bones show that the animal is thin, even when the wool looks full.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it replace hay?</span>
+                        <span>Can a supplement replace hay in a severe winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Ulaanbaatar must say plainly that it's no feed for a hard winter.</p>
+                        <p>No. A livestock feed supplement supplier in Ulaanbaatar must state clearly that forage and energy remain the first need.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small tough bags?</span>
+                        <span>Can smaller packs be prepared for herders?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned for lorry and saddle. Contact us as a livestock feed supplement exporter in Ulaanbaatar.</p>
+                        <p>Pack size can be discussed with the order. Contact us as a livestock feed supplement exporter in Ulaanbaatar and describe how goods will be distributed.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I give grain in a hard winter?",
+      "name": "How is grain introduced to hungry sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From about a hundred grams per sheep, with hay, a little more every few days. Never a full bucket at once."
+        "text": "Start near 100 g per head with hay and raise it slowly every few days. Never allow free access to a full trough."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I judge condition through wool?",
+      "name": "How can condition be checked under a thick coat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With your hand on the backbone behind the ribs. Sharp means thin. Do it monthly."
+        "text": "Press the hand along the backbone and short ribs. Sharp bones show that the animal is thin, even when the wool looks full."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it replace hay?",
+      "name": "Can a supplement replace hay in a severe winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Ulaanbaatar must say plainly that it's no feed for a hard winter."
+        "text": "No. A livestock feed supplement supplier in Ulaanbaatar must state clearly that forage and energy remain the first need."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small tough bags?",
+      "name": "Can smaller packs be prepared for herders?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned for lorry and saddle. Contact us as a livestock feed supplement exporter in Ulaanbaatar."
+        "text": "Pack size can be discussed with the order. Contact us as a livestock feed supplement exporter in Ulaanbaatar and describe how goods will be distributed."
       }
     }
   ]

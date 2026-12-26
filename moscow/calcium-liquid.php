@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Moscow | Varah Healthcare";
-  $description = "Calcium liquid from India for Moscow dairy complexes, vets, layer farms, suppliers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Moscow: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for at-risk dairy cows and labelled layers.";
   $keyword = "Calcium Liquid manufacturer in Moscow,Calcium Liquid supplier in Moscow,Calcium Liquid exporter in Moscow,Third party manufacturing of calcium liquid in Moscow,Private label calcium liquid in Moscow";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Moscow</h1>
-                    <p class="vpro-product-subtitle">One Dancer Stands on the Tip of Her Toe, and Behind the Curtain Someone Holds a Glass of Water</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for At-Risk Dairy Cows and Labelled Use in Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Thirty-two turns on one leg. The hall's holding its breath, six balconies of red and gold. All her weight's on a surface as big as a coin. Nobody sees the woman in the wings with a towel, a bucket of ice, and her eyes on the ankle. She's been doing it for thirty years. For dairy complexes, vets, layer farms, suppliers and importers that need a calcium liquid manufacturer in Moscow, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On a large dairy, several cows may calve in one night, and staff need to know in advance which of them require extra attention. A risk list prepared with the veterinarian is the starting point for sensible use of oral calcium. For dairy complexes, vets, layer farms, suppliers and importers that need a calcium liquid manufacturer in Moscow, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Help from the wings, not on the stage</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml bottles to 20 litre cans</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Behind the Curtain</h2>
-                    <p class="vpro-science-desc">Not so loud.</p>
+                    <h2 class="vpro-science-title">Assessing a Fresh Cow</h2>
+                    <p class="vpro-science-desc">Three observations take less than a minute.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rehearsal</h3>
-                                <p>Dry weeks. Everything is won here.</p>
+                                <h3>Standing</h3>
+                                <p>She rises without help and shifts weight evenly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Solo</h3>
-                                <p>Calving. She does it herself.</p>
+                                <h3>Swallowing</h3>
+                                <p>She chews, drinks and controls her tongue normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wings</h3>
-                                <p>You, the bottle, the vet's number.</p>
+                                <h3>Temperature of the Ears</h3>
+                                <p>Cold ears with dullness are a reason to call the vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rehearse,<br>Watch, Hand</h2>
+      <h2>Working With<br>a Risk List</h2>
       <p>
-        From the left side.
+        Update it every week during calving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rehearse</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Three weeks of the right diet.
+          Use age, yield, body condition and earlier milk fever.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          See her stand, eat, drink.
+          Offer the labelled dose only to standing cows that can swallow.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hand</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Give what the label says, then go.
+          Compare cases each month and correct the dry-cow ration.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Is Standing in the Wings?</h2>
-                <p>On the evening itself you can't teach anyone to dance. A calcium liquid manufacturer in Moscow's market says so honestly, although it's got the bucket of ice for sale: calving's decided in the rehearsal room. A diet for close-up cows with little potassium, enough magnesium, or with anionic salts and urine samples. Space at the bunk. Not fat.</p>
-                <p>A bottle's for the ones whose ankle you know about. Third lactation and up, a lot of milk, lame, down once before: the vet's got them on a list. She gets her dose by mouth when she's standing and swallowing, at the times printed.</p>
-                <p>If she falls it's no longer the wardrobe mistress's business. Lying, cold ears, head turned to her side: vet, infusion, and her mouth stays empty.</p>
-                <p>First-calf heifers dance without a net and hardly ever need one.</p>
-                <p>Layers: age, lime grit in the evening, D3 in the feed, bronchitis, cages. Then by the poultry label. Calcium Gold's got 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, along with D3, B12, phosphorus, Shatavari and Jivanti. Whether these herbs are accepted is a question for the importer.</p>
-                <p>Stand in the wings. The curtain's a sheet over the barn passage, on stage there's the cow, that's the aunt in slippers, up on her toes, wobbling dreadfully. Everybody else wants to help her. The nephew runs on, in the middle of the solo, with a bottle. Music off! What's he doing there? She was wobbling, he says. She's on her second calf, she's thin, she's eating, that's how they wobble. Off! Next cow. The uncle, seven calves, a paunch, and you can see from his face that his left knee isn't up to it. Now it gets serious in the wings. Who's got the list? He's on it. Bottle ready? Label read? At his first turn, while he's still standing, somebody comes in from the left, gives him it slowly at the side of his mouth, out again. He's going on turning. Ten hours later the second one, it's in the book. And what if he falls? Then nobody runs on with a bottle, everyone knows by now. One stays with him, puts straw at his back so that he's upright. One's already on the phone. Curtain. The aunt takes a bow, though nobody'd asked her to. In the real house roses get thrown at the end, the heavy ones with thorns. The woman in the wings picks them up, puts them in the bucket where the ice was, and goes home by the last train.</p>
-                <p>Rehearsals are at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, the corps of hens is at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid stands in the wings. Whose ankle worries you?</p>
+                <h2>Oral Calcium Within a Herd Health Plan</h2>
+                <p>Calcium problems start before the calf arrives. A calcium liquid manufacturer in Moscow's market sells a supporting product, and it should say openly that the close-up ration has the greater effect. Forage with low potassium, enough magnesium and controlled energy prepares the cow for the first milking. Clean space at the feed bunk keeps her eating until the last day.</p>
+                <p>Farms that use anionic salts need to monitor them. Urine pH from several close-up cows shows whether the diet has the intended effect. Too little gives no benefit, and too much reduces appetite. Calcium supplements used after calving should be coordinated with this programme by the nutritionist and veterinarian.</p>
+                <p>Older cows are the usual candidates for a bottle. First-calf heifers rarely develop milk fever, and a heifer that cannot rise may have nerve damage, an injury or infection. Treating her for low calcium without an examination wastes time. The same applies to any cow that goes down several days after calving.</p>
+                <p>Administration deserves training. Hold the head in a natural position, place the nozzle in the cheek and allow the cow to swallow between small portions. Never force liquid into a struggling animal. A cow lying flat, staggering or unable to swallow gets nothing by mouth. She needs a veterinarian and protection from cold and pressure injuries.</p>
+                <p>Veterinarians may give calcium by infusion in severe cases, slowly and while listening to the heart. Subclinical shortage is less visible. It may show up as lower feed intake, retained afterbirth or more displaced stomachs in a group. Blood samples taken soon after calving can reveal whether this is a herd problem.</p>
+                <p>The label values are easy to compare. In 100 ml, Calcium Gold provides 6000 mg of calcium and Calcium Xtrapower provides 3000 mg. Each also contains vitamin D3, vitamin B12, phosphorus, Shatavari and Jivanti. Importers should request the plant names and quantities for the authority. For laying hens, use the liquid only where the label covers them and after checking the calcium in the feed.</p>
+                <p>Preventive feeding is covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and laying flocks under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should be reserved for named animals within a plan that is reviewed after every calving season.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Moscow</h2>
-                <p>The cast list, please: calvings a month, how many of them on the vet's list, close-up ration. That's how a calcium liquid supplier in Moscow finds the right pack.</p>
-                <p>Big complexes take 20 litres. Calcium liquid on its way through January has to stay above the temperature on the label.</p>
-                <p>Write cow or hen on the shelf, nice and big.</p>
-                <p>The rest of the company:</p>
+                <p>Tell us how many cows calve each month and how many are in their third lactation or later. A calcium liquid supplier in Moscow can translate this into a realistic quantity.</p>
+                <p>Complexes often choose cans, but a can needs a clean measuring jug and a tight cap. Calcium liquid sold in 500 ml bottles is easier for small farms and visiting vets.</p>
+                <p>Place the storage temperature on the shelf where every shift can read it.</p>
+                <p>Product pages for the dry and fresh cow:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Veterinary groups might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own name</a>.</p>
+                <p>Farm suppliers may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calving product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Moscow</h2>
-                <p>The order of events: your lawyers on law and sanctions, then bank and carrier, then registration by the importer. If you need a calcium liquid exporter in Moscow, talk to us about frost as well.</p>
-                <p>The next act is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who ran on to the stage? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A liquid shipped in winter may require heated transport from the first loading point to the final store. If you need a calcium liquid exporter in Moscow, ask your carrier to confirm this in writing.</p>
+                <p>More on documents is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For label values and packs, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Tashkent | Varah";
-  $description = "Livestock feed supplement range from India for Tashkent sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Tashkent sheep, goat and beef farms, mills and vets. Varah Healthcare offers rumen, bloat and iron support.";
   $keyword = "Livestock Feed Supplements manufacturer in Tashkent,Livestock Feed Supplements supplier in Tashkent,Livestock Feed Supplements exporter in Tashkent,Third party manufacturing of livestock feed supplements in Tashkent,Private label livestock feed supplements in Tashkent";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Tashkent</h1>
-                    <p class="vpro-product-subtitle">The Rice Dish Is Cooked in a Cauldron as Big as a Bathtub, in Layers, and Whoever Stirs It Before It's Done Gets Chased Out of the Kitchen</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Sheep, Goats and Beef Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>Meat, onions, a mountain of yellow carrots in matchsticks. Water. Then the rice on top, as level as snow. Now hands off. He pokes holes in it with the handle of the ladle, for the steam, he puts a dish over it, a cloth. Sixty men are standing round with nothing to do. At noon he lifts the dish. By one it's all gone. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tashkent, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Fat-tailed sheep, goats and beef cattle in Uzbekistan move between short spring pasture, stubble and fattening yards. Cheap by-products are available, but they need safe limits. For farms, fattening yards, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tashkent, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For fat-tailed sheep, goats, beef, dairies, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For spring pasture, stubble, cottonseed hulls, lucerne, bran and barley</li>
                             <li><i class="fas fa-check"></i> For the drive to the hills, fattening, weaning and winter</li>
-                            <li><i class="fas fa-check"></i> In layers, and don't stir</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Big Cauldron</h2>
-                    <p class="vpro-science-desc">Hands off!</p>
+                    <h2 class="vpro-science-title">Feeds That Need Careful Limits</h2>
+                    <p class="vpro-science-desc">Low price does not mean unlimited use.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bottom Layer</h3>
-                                <p>Fibre. First, broad, slow. It carries the rest.</p>
+                                <h3>Cottonseed Hulls and Meal</h3>
+                                <p>Gossypol can harm young animals and breeding males when intake is high.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rice</h3>
-                                <p>Grain. On top, last, and never in a heap.</p>
+                                <h3>Barley and Wheat</h3>
+                                <p>Too much starch at once leads to acidosis and lameness.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Holes</h3>
-                                <p>Room for the gas. Cud makes them.</p>
+                                <h3>Fresh Lucerne</h3>
+                                <p>Wet, young growth can cause bloat in hungry animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Layer,<br>Pierce, Cover</h2>
+      <h2>Set the Order<br>of Feeding</h2>
       <p>
-        At noon.
+        A steady routine protects the rumen.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Layer</h3>
+        <h3>Step 1: Roughage First</h3>
         <p>
-          Forage first, then meal, grain last.
+          Offer hay, straw or hulls at the beginning of the day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pierce</h3>
+        <h3>Step 2: Meals Next</h3>
         <p>
-          Give time to chew between meals.
+          Give bran and protein feed when animals have filled up.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cover</h3>
+        <h3>Step 3: Grain Last</h3>
         <p>
-          Leave it alone, and don't keep changing.
+          Divide grain into two or three portions and raise it slowly.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Been Stirring?</h2>
-                <p>In the fattening yard one of them shovels barley in first, since they like that best. A livestock feed supplement manufacturer in Tashkent's market sees the cauldron upside down. Hulls or straw at the bottom of the day, an hour later the bran, then the barley, in three helpings and not in one. And from a hundred grams to a pound takes three weeks.</p>
-                <p>Cottonseed hulls and meal fill them up and are cheap, but gossypol builds up, in rams, lambs, calves: get a limit worked out, and vitamin A along with it, as there's none in there.</p>
-                <p>March: the hills turn green overnight. Hay in the morning before they go up, two hours, then four. Vaccines for enterotoxaemia a month before. June: it's all yellow, stubble next, watch out for spilt wheat.</p>
-                <p>Lucerne wet with dew: foam. If one's blown up on the left and still walking about there's the 100 ml bottle, on advice. If it's gasping: vet, now.</p>
-                <p>In the days of layering yeast, enzymes or herbs may help, by the label.</p>
-                <p>Ram lambs on barley: bladder stones, so lime, salt, water. Copper: look at each label. Horses, camels: no.</p>
-                <p>Don't stir! In the yard there's the bathtub on bricks, the uncle's the cook, he's got a towel round his neck and an oar. In goes the barley. The hay on top. He stirs. It's a grey porridge, it goes blup. The nephew's the ram, he's eating it up, he's lying on his back, all four legs up. Out! The grandmother's got the oar. The uncle's got to stand on the other side of the fence. She starts again: hay at the bottom, a hand deep. Then we wait, says she, till he's chewed. The bran like a carpet. The vet's strewing something over it, only on that layer, from day two till day ten, it's on the packet. Now the barley, two handfuls, levelled off, no peak. The girl's poking holes in with the oar. Dish on it. At noon the ram's lying on his tummy, he's chewing, with his eyes shut. At one the tub's as empty as if it had been washed. One cook had stood at the cauldron for fifty years, and his hands shook in the end, he couldn't get the rice level any more. His apprentice saw it. He went and stood in front of the sixty, asked them about the football, till the old man was done. Then he turned round and lifted the dish. Level as snow, he said.</p>
-                <p>In every layer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's on one layer, from day two till day ten. What's at the bottom of yours?</p>
+                <h2>Safe Fattening and Grazing in the Tashkent Trade Area</h2>
+                <p>In a fattening yard, the feeding order can matter as much as the recipe. A livestock feed supplement manufacturer in Tashkent's market should ask whether animals receive roughage before grain. Barley given first to hungry sheep ferments quickly. Start with around 100 grams per head and reach the planned amount over about three weeks, while watching dung, appetite and walking.</p>
+                <p>Cottonseed products are common and useful, but gossypol builds up in the body. Lambs, calves and breeding rams need stricter limits than adult cows. Ask a nutritionist to calculate the total from hulls, meal and whole seed. Vitamin A should be reviewed as well, since these feeds provide almost none.</p>
+                <p>Spring pasture in the hills is short and rich. Animals should eat hay before going out and stay for about two hours at first. Longer grazing can follow step by step. Vaccines against enterotoxaemia have to be completed early enough to work, as the veterinary plan states. By June, dry pasture may need protein and minerals.</p>
+                <p>Stubble gives cheap feed after harvest, but spilled wheat can be dangerous. Walk the field first and keep hungry flocks away from piles of grain. Provide water nearby, especially in hot weather. A rumen product may support a planned change, though it cannot make a large grain meal safe.</p>
+                <p>Fattening rams and young bulls need calcium to balance bran and barley. Without it, bladder stones can form. Clean water and salt are equally important. An animal that strains, kicks at its belly or passes only drops of urine needs a veterinarian immediately, because delay can be fatal.</p>
+                <p>The 100 ml bloat product may help in a mild case under its label and with advice. If breathing is difficult or the left side is very tight, call for emergency help. Copper must be checked in every mineral and concentrate given to sheep, including products bought for cattle.</p>
+                <p>Daily balance is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should be linked to a clear event such as weaning, transport or the first days on a new ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Tashkent</h2>
-                <p>What goes in first, how many times a day, how many weeks? A livestock feed supplement supplier in Tashkent lifts the dish with that. Weight, head, hulls.</p>
-                <p>Fatteners buy before the feast day, all of them at once. A livestock feed supplement's wanted three weeks earlier, along with patience.</p>
-                <p>Dry, in the shade, yeast in the cool.</p>
-                <p>In the same cauldron:</p>
+                <p>Fattening yards should send the starting weight, feeding period, daily ration and cottonseed share. A livestock feed supplement supplier in Tashkent can check these points before suggesting a rumen, bone or iron product.</p>
+                <p>Mills may add an item directly to a concentrate. In that case, the livestock feed supplement needs a rate per tonne and proof that it mixes evenly, not only a household dose.</p>
+                <p>Keep cattle and sheep concentrates in separate, labelled bins.</p>
+                <p>Further products for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might cook <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can design <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a fattening line under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Tashkent</h2>
-                <p>Live yeast doesn't like weeks at forty degrees, so ask for guaranteed counts at the end, not at the start. If you need a livestock feed supplement exporter in Tashkent, have it on the way in autumn.</p>
-                <p>By noon: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Done? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast needs suitable temperatures, and herbal powders need clear identification. A livestock feed supplement exporter in Tashkent should agree on test methods, storage and transport months with the importer.</p>
+                <p>The full order process is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>What is in your fattening ration? <a href="../contact-us.php" title="Contact Us">Send us the list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>In what order do I feed?</span>
+                        <span>In which order should feeds be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Coarse forage first, then bran and meal, grain last and in small helpings.</p>
+                        <p>Roughage first, then bran and protein meal, and grain last in small portions. Water should always be available.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much cottonseed may fattening sheep have?</span>
+                        <span>How much cottonseed can fattening sheep receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on the gossypol. Ask a nutritionist, and keep breeding rams off it.</p>
+                        <p>It depends on gossypol content and age. Ask a nutritionist for a limit, especially for lambs and breeding rams.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long until full barley?</span>
+                        <span>How long does it take to reach full grain feeding?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About three weeks. A livestock feed supplement supplier in Tashkent can't make that shorter.</p>
+                        <p>About three weeks. A livestock feed supplement supplier in Tashkent cannot safely shorten this period.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for a hundred sheep?</span>
+                        <span>Is there a pack for one hundred sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Tashkent.</p>
+                        <p>The size can be planned from dose and days. Contact us as a livestock feed supplement exporter in Tashkent with both figures.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In what order do I feed?",
+      "name": "In which order should feeds be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coarse forage first, then bran and meal, grain last and in small helpings."
+        "text": "Roughage first, then bran and protein meal, and grain last in small portions. Water should always be available."
       }
     },
     {
       "@type": "Question",
-      "name": "How much cottonseed may fattening sheep have?",
+      "name": "How much cottonseed can fattening sheep receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the gossypol. Ask a nutritionist, and keep breeding rams off it."
+        "text": "It depends on gossypol content and age. Ask a nutritionist for a limit, especially for lambs and breeding rams."
       }
     },
     {
       "@type": "Question",
-      "name": "How long until full barley?",
+      "name": "How long does it take to reach full grain feeding?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About three weeks. A livestock feed supplement supplier in Tashkent can't make that shorter."
+        "text": "About three weeks. A livestock feed supplement supplier in Tashkent cannot safely shorten this period."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for a hundred sheep?",
+      "name": "Is there a pack for one hundred sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Tashkent."
+        "text": "The size can be planned from dose and days. Contact us as a livestock feed supplement exporter in Tashkent with both figures."
       }
     }
   ]

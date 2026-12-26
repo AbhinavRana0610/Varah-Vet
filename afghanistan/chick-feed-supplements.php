@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Afghanistan | Varah Healthcare";
-  $description = "Chick feed supplements from India for Afghanistan hatcheries, broiler growers, egg farms, village flocks and importers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplements from India for Afghanistan hatcheries, broiler growers, egg farms and village flocks. Varah Healthcare offers early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Afghanistan,Chick Feed Supplements supplier in Afghanistan,Chick Feed Supplements exporter in Afghanistan,Third party manufacturing of chick feed supplements in Afghanistan,Private label chick feed supplements in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">Old Men Go for a Walk With a Quail Up Their Sleeve, It Sits There in the Dark and Warm, Only Its Head Looks Out, and Drinks Its Tea Out of the Saucer With Them</p>
+                    <p class="vpro-product-subtitle">Early Vitamins for Hatcheries, Broiler Farms and Village Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>He's holding his arm a bit bent, as if he'd hurt himself. In the tea house he puts his cuff on the table and a small brown head comes out. It's had two grains of millet and a drop of water. How old? Three weeks. In the night he gets up and sees if it's breathing. For hatcheries, broiler growers, egg farms, village flocks and importers that need a chick feed manufacturer in Afghanistan, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Spring days on the Afghan plateau can be mild while the nights still bring frost. For young chicks, this difference is dangerous unless the brooder is dry, warm and watched after dark. For hatcheries, broiler growers, egg farms, village programmes and importers that need a chick feed manufacturer in Afghanistan, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and village hens</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and local chicks</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Tea House With a Bent Arm</h2>
-                    <p class="vpro-science-desc">Is it breathing?</p>
+                    <h2 class="vpro-science-title">Brooding at Different Scales</h2>
+                    <p class="vpro-science-desc">The needs are equal, but the equipment is not.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sleeve</h3>
-                                <p>Warm, dark, no draught. That's a brooder.</p>
+                                <h3>Household</h3>
+                                <p>Ten to fifty chicks need a dry box or corner, a safe heat source and starter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Two Grains</h3>
-                                <p>Starter. Little, fine, and often.</p>
+                                <h3>Small Farm</h3>
+                                <p>A few hundred need round guards, several drinkers and a thermometer.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Saucer</h3>
-                                <p>Shallow water, so that none of them drowns.</p>
+                                <h3>Commercial House</h3>
+                                <p>Large flocks need reserve power, records and planned ventilation.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warm,<br>Water, Look</h2>
+      <h2>Daily Care<br>in Week One</h2>
       <p>
-        Your arm a bit bent.
+        Repeat the same round morning and night.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warm</h3>
+        <h3>Step 1: Heat</h3>
         <p>
-          Heat the corner before you fetch them.
+          Read the temperature at chick level and watch how birds spread.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: Drinkers</h3>
         <p>
-          Offer shallow, clean, lukewarm water.
+          Wash them, refill with clean water and remove wet litter.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Get up at night, and count breaths.
+          Offer fresh starter often and keep it free of droppings.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's It Like in Your Sleeve?</h2>
-                <p>With one chick a sleeve will do. With two hundred it's a corner of the house, with a mat round it, straw chopped short, and heat above. In March on the high plateau there's frost at night and twenty degrees at noon. A chick feed manufacturer in Afghanistan's market says: thirty-two to thirty-three degrees at their backs, in the first week, at four in the morning too, then two or three less each week.</p>
-                <p>What with? Often there's no power. A clay stove or a gas ring in the next room with a pipe, never charcoal in the same one, it's killed whole families. Hot-water bottles, a layer of sawdust, fewer chicks if you can't manage it.</p>
-                <p>Water in something shallow with little stones in. Starter with protein, not just crushed wheat. After a day feel crops.</p>
-                <p>After the journey vitamins in their water for some days, by the label. Then clean. If they're dying look for the reason with the vet unit, and leave antibiotics alone.</p>
-                <p>Newcastle: for village hens that's the most important thing there is, drops in the eye.</p>
-                <p>Buyers look into law, bank and transport with their own advisers.</p>
-                <p>Is it breathing? The uncle's got nineteen chicks and eleven sleeves, that's to say he's put on every coat in the house. He's peeping all over. He can't sit, he can't lie down, he can't scratch himself, one's looking out of his collar. In the tea house he orders nineteen saucers. Home with you, says the grandmother. She's put up a mat behind the stove wall, warm, dark, no draught. The girl laid her hand on the floor before that and counted to thirty. One after another out of the sleeves. In a flat bowl there are pebbles, in between them water, with something the vet's stirred in, for four mornings. Two grains, then two more. That night there's a creak. He's lying on his tummy by the mat, his arm stretched out, his hand's under the edge, palm up. There are three sitting in it. An old man had carried a quail with him for six years. When it died he went on holding his arm like that, a bit bent, he didn't even notice. His friends in the tea house didn't mention it. One of them always pushed a saucer over to him with a drop in it, as usual. In spring a boy sat down with them, he'd found a chick on the road, and he didn't know what to do. The old man looked at it for a while. He held out his cuff.</p>
-                <p>When they've outgrown the sleeve: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Who gets up at yours?</p>
+                <h2>Giving Chicks a Sound Start</h2>
+                <p>Many losses during the first week are caused by cold, thirst or poor feed. A chick feed manufacturer in Afghanistan's market should name these causes openly, because vitamins do not correct them. Keep the area under the heater at about 32 to 33 degrees in the first days. Lower it gradually each week and let the behaviour of the birds confirm the reading.</p>
+                <p>Power is not dependable everywhere. A stove or gas heater must have a pipe that carries fumes outside. Charcoal burning inside a closed room has caused deaths among people and must not be used. Good insulation, dry sawdust or chopped straw and a smaller brooding space reduce the fuel needed at night.</p>
+                <p>Set shallow drinkers with small clean stones so that weak chicks cannot drown. Water should be fresh and slightly warm on arrival. In mountain areas, pipes can freeze before morning. Keep one covered container indoors as a reserve, and wash drinkers every day because slime grows quickly.</p>
+                <p>A chick needs starter with enough protein, minerals and vitamins. Crushed wheat fills the crop but does not build muscle or feathers. If a village has no complete starter, a cooperative can buy it together. Check the crop on the day after arrival. It should feel full and soft in nearly all birds.</p>
+                <p>A vitamin course may be given for some days after transport, vaccination stress or a cold night, if the label permits. Mix a new solution each day. Afterwards, birds should return to plain water. Do not add antibiotics on suspicion. Ask the field unit to examine dead birds and find the reason.</p>
+                <p>Newcastle vaccination is one of the most effective measures for village hens. The programme has to be repeated at the times given by veterinary staff, and vaccine must stay cool until it is used. Keep new birds apart for at least two weeks and wash hands after handling chicks.</p>
+                <p>Growing birds can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> or, for broilers, the poultry liquid described in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins remain a short aid for the start, together with heat, clean water and complete starter.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Afghanistan</h2>
-                <p>What do you heat with, how cold's the night, how many? A chick feed supplier in Afghanistan reaches up the sleeve for that. Breed, vaccines.</p>
-                <p>Projects that give hens to families could give the mat and the bowl as well. Chick feed vitamins are a small sachet in that parcel.</p>
-                <p>Dry, dark, shut.</p>
-                <p>In the same coat:</p>
+                <p>Inform us about the number of chicks, purpose of the birds and type of drinker. A chick feed supplier in Afghanistan can then check whether a small sachet or a larger pack is more suitable.</p>
+                <p>Village programmes need training before products are delivered. Chick feed vitamins should come with a drawing that shows the correct water volume for one sachet.</p>
+                <p>Store starter on a raised board and close the bag after use.</p>
+                <p>Next products for poultry keepers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Hatcheries might raise <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Hatcheries may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a chick product under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Afghanistan</h2>
-                <p>Powder in small sachets, enough for one bowl: that travels lightly and doesn't freeze. If you want a chick feed exporter in Afghanistan, have legality, payment and transport checked on your side first.</p>
-                <p>In the saucer: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Breathing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamin content must still be correct after a long journey. A chick feed exporter in Afghanistan should discuss heat, remaining shelf life and carton size with the importer when the legal checks have been completed.</p>
+                <p>Read more under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Are you planning spring chicks? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I heat without electricity?</span>
+                        <span>How can chicks be heated without electricity?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With a stove or gas that has a flue, or hot-water bottles, well insulated. Never open charcoal in the room.</p>
+                        <p>Use a stove or gas heater with a flue, or hot-water bottles in a well-insulated space. Never burn charcoal in the room.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What's the most important vaccine for village hens?</span>
+                        <span>Which vaccine matters most for village hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually Newcastle, repeated by plan. Ask your veterinary field unit.</p>
+                        <p>Usually Newcastle disease vaccine, repeated by plan. Ask your veterinary field unit for the dates.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are vitamins a must?</span>
+                        <span>Are vitamins always necessary?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A chick feed supplier in Afghanistan suggests them for some days after stress, warmth comes first.</p>
+                        <p>No. A chick feed supplier in Afghanistan should suggest them for a few days after stress, once warmth and starter are right.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there small sachets?</span>
+                        <span>Can small sachets be supplied?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a chick feed exporter in Afghanistan.</p>
+                        <p>They can be planned with the order. Contact us as a chick feed exporter in Afghanistan with the flock size.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I heat without electricity?",
+      "name": "How can chicks be heated without electricity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a stove or gas that has a flue, or hot-water bottles, well insulated. Never open charcoal in the room."
+        "text": "Use a stove or gas heater with a flue, or hot-water bottles in a well-insulated space. Never burn charcoal in the room."
       }
     },
     {
       "@type": "Question",
-      "name": "What's the most important vaccine for village hens?",
+      "name": "Which vaccine matters most for village hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually Newcastle, repeated by plan. Ask your veterinary field unit."
+        "text": "Usually Newcastle disease vaccine, repeated by plan. Ask your veterinary field unit for the dates."
       }
     },
     {
       "@type": "Question",
-      "name": "Are vitamins a must?",
+      "name": "Are vitamins always necessary?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A chick feed supplier in Afghanistan suggests them for some days after stress, warmth comes first."
+        "text": "No. A chick feed supplier in Afghanistan should suggest them for a few days after stress, once warmth and starter are right."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there small sachets?",
+      "name": "Can small sachets be supplied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a chick feed exporter in Afghanistan."
+        "text": "They can be planned with the order. Contact us as a chick feed exporter in Afghanistan with the flock size."
       }
     }
   ]

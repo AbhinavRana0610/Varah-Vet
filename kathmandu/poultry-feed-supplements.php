@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Kathmandu | Varah";
-  $description = "Poultry feed supplements from India for Kathmandu feed mills, layer and broiler farms, agrovets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Kathmandu broiler and layer farms, feed mills and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Kathmandu,Poultry Feed Supplements supplier in Kathmandu,Poultry Feed Supplements exporter in Kathmandu,Third party manufacturing of poultry feed supplements in Kathmandu,Private label poultry feed supplements in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">Turn the Prayer Wheels Clockwise, and Do Not Leave One Out</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Nepal's Broiler and Egg Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A hundred copper drums in a row around the white dome. An old woman walks past in the early morning, her hand touches one after the other, and behind her they go on humming. If she misses one, she goes back. For layer and broiler farms, mills, agrovets, vets and importers that need a poultry feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Commercial poultry production in Nepal ranges from farms around the capital to large clusters in districts such as Chitwan. Heat, monsoon moisture, winter ventilation and ingredient quality affect all of them in different ways. For farms, feed mills, agrovets and importers that need a poultry feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For broilers, layers and local birds</li>
-                            <li><i class="fas fa-check"></i> For maize, rice bran, soya and mustard cake</li>
-                            <li><i class="fas fa-check"></i> For monsoon feed, cold sheds, wet litter and thin shells</li>
-                            <li><i class="fas fa-check"></i> Every day, all the way round</li>
+                            <li><i class="fas fa-check"></i> For broilers, layers, breeders where labelled and local birds</li>
+                            <li><i class="fas fa-check"></i> For maize, rice bran, soya and oilseed meal diets</li>
+                            <li><i class="fas fa-check"></i> For mould risk, wet litter, liver care and shell quality</li>
+                            <li><i class="fas fa-check"></i> Powders and liquids for feed or drinking water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Along the Row</h2>
-                    <p class="vpro-science-desc">With the right hand.</p>
+                    <h2 class="vpro-science-title">Daily Checks That Reveal Problems</h2>
+                    <p class="vpro-science-desc">Use the same order on every round.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Morning Wheels</h3>
-                                <p>Water, feed, dead birds, air.</p>
+                                <h3>At the Drinker</h3>
+                                <p>Look for leaks, slime, low flow and unusual water use.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Noon Wheels</h3>
-                                <p>Litter, light, temperature.</p>
+                                <h3>On the Litter</h3>
+                                <p>Check moisture, smell, droppings and feather condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Last Wheel</h3>
-                                <p>A product, if one is needed.</p>
+                                <h3>Among the Birds</h3>
+                                <p>Listen for breathing noise and look for uneven growth or weakness.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Touch,<br>Turn, Go On</h2>
+      <h2>Control Feed Quality<br>in the Wet Season</h2>
       <p>
-        Always clockwise.
+        Inspection starts before unloading.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Touch</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Look at each point.
+          Take grain or feed from several bags and depths.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Measure</h3>
         <p>
-          Put it right at once.
+          Check moisture and send doubtful lots for toxin testing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go On</h3>
+        <h3>Step 3: Separate</h3>
         <p>
-          Then do the next.
+          Keep rejected feed away from sound stock and animals.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Daily Round</h2>
-                <p>There aren't any secrets in a good poultry house, only a round that somebody makes every day in the same order. A poultry feed supplements manufacturer in Kathmandu's market comes at the very end of the row, once all the other wheels are humming. If the drinkers have been leaking since Monday, a gut product is a wheel turned in the wrong direction.</p>
-                <p>Maize and soya often come from the south, through heat and rain. In the monsoon a warm sack is a bad sign. Test for moisture, store on pallets away from the wall, and send back what smells musty. A binder may lower certain toxin risks. Rotten feed remains rotten.</p>
-                <p>Mustard cake is cheap, but too much of it lowers appetite and can give brown eggs a taint. A nutritionist sets the limit.</p>
-                <p>In winter there's thick air behind plastic sheets. Squat down at bird height. If your eyes water, theirs do too, only all day long.</p>
-                <p>Thin shells can be due to age, cold, illness, or a lack of coarse lime. Antibiotics only on a vet's prescription, observing withdrawal days, and for layers with particular care. Report bird flu suspicion at once.</p>
-                <p>Walk the round. Hang twelve tins from strings in a row along the shed's outside wall, each filled with pebbles so that they rattle. On each one is a word: water, feeder, litter, air, warmth, light, dead birds, eggs, shells, rats, gate, book. In the morning the person on duty goes past and turns each tin, but only when he's done what's on it. The rest of the family are having tea in the kitchen and can hear it: rattle, rattle, rattle, pause. What's the pause? That's litter, he's shovelling. Rattle. Good. If there's a sound missing, everybody at the table looks up. Eleven, says the aunt, it was only eleven. Which one did you leave out? The book. It's always the book. Back he goes. After a week you've all got the melody in your ears, and one morning somebody says that the pause at shells was longer today. So it was. Nine cracked ones, yesterday three. Only now hang up a thirteenth tin, with nothing written on it yet. For a day you think about what belongs there. Lime? A vet? A product with a name, a pen and a last day? Write it on in chalk, for chalk can be wiped off again. In four weeks the tin's either empty or it's proved itself. The old woman at the stupa doesn't count her wheels, by the way. She only notices when one's silent.</p>
-                <p>The youngest are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements hang at the end of the row. Which tin was silent today?</p>
+                <h2>Poultry Management From the Hills to the Terai</h2>
+                <p>Feed usually takes the largest share of poultry costs, so small quality losses matter. A poultry feed supplements manufacturer in Kathmandu's market should begin with moisture, energy, protein and storage. Maize that is warm, soft or musty may be spoiling. Poor grain cannot be corrected by a colour, flavour or vitamin added at the farm.</p>
+                <p>Toxin tests are most useful after a proper sample has been taken. Mould can occur in one part of a load and be absent in another. A suitable binder may lower exposure to certain toxins when levels are limited. Heavily contaminated material should be rejected and must not be mixed with clean feed to hide it.</p>
+                <p>Oilseed meals can reduce ration cost, although each has limits. Mustard cake contains substances that may reduce intake at high levels and may affect egg quality. Rice bran can become rancid. A nutritionist should calculate energy, fibre, amino acids and inclusion rates before a mill changes its main ingredients.</p>
+                <p>Terai farms need shade, fast air movement and cool drinking water during hot weather. Feed can be offered in cooler hours. Valley and hill farms face damp, stale winter air when curtains stay closed. Match the ventilation to the season and check ammonia at bird height. A gut product should not be used to hide wet litter.</p>
+                <p>Shells become weak for several reasons, including age, disease, heat, low feed intake and poor calcium supply. Coarse calcium late in the day helps many layers form shells at night. Liver or vitamin support may be considered after the feed and birds have been examined. Record cracks and egg weight to judge the outcome.</p>
+                <p>Antibiotics must be used only under veterinary direction and with the full egg and meat withdrawal period. Supplements should not be mixed with medicines without advice. Restrict visitors, clean vehicles and crates, and report suspected avian influenza. Farms that share equipment need a written cleaning routine.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for early care, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for broiler amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for hens named on its label. Poultry feed supplements belong in a programme based on tests, records and regular observation.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Kathmandu</h2>
-                <p>For a poultry feed supplements supplier in Kathmandu note bird type, age, number, altitude, feed maker, and which tin is missing from your round.</p>
-                <p>Mills ask about rate, stability and heat in processing. Poultry feed supplements for small sheds need a measuring spoon that matches one sack.</p>
-                <p>Avoid opening large tins in the monsoon.</p>
-                <p>Further along the wall:</p>
+                <p>Mills can send tonnage, main formula and mixing process, while farms can send bird age and house records. A poultry feed supplements supplier in Kathmandu will need different data for each buyer.</p>
+                <p>Agrovets should ask whether the customer has a feed mixer or uses drinking water. Poultry feed supplements for one route may not dissolve or spread evenly in the other.</p>
+                <p>Check pallets after heavy rain and move damp bags away immediately.</p>
+                <p>Select products by age and purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, cattle and buffaloes.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry item of their own</a> developed.</p>
+                <p>Feed mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Kathmandu</h2>
-                <p>Additives, species, claims and registration are for the importer to settle in Nepal. If you need a poultry feed supplements exporter in Kathmandu, send feed label and round.</p>
-                <p>Go on clockwise to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many did the aunt count? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mixing rate and claims should appear on the specification used for import review. If you need a poultry feed supplements exporter in Kathmandu, add yearly tonnage and bird type to the enquiry.</p>
+                <p>The page on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> explains documents, labels and loading.</p>
+                <p>Do you need support for feed, gut or shells? <a href="../contact-us.php" title="Contact Us">Send the farm facts</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise damp maize?</span>
+                        <span>How can damp maize be recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It feels warm or soft, clumps and smells musty. A moisture meter is more reliable than the nose.</p>
+                        <p>Clumps, warmth, softness and musty odour are warnings. A moisture meter and laboratory test give more dependable information.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can layers eat mustard cake?</span>
+                        <span>May mustard cake be used for layers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In limited amounts set by a nutritionist, since too much affects appetite and egg taste.</p>
+                        <p>A nutritionist can set a limited level. Too much may lower intake and affect the flavour of eggs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I need a toxin binder in every season?</span>
+                        <span>Is a toxin binder necessary in every month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not necessarily. A poultry feed supplements supplier in Kathmandu should ask about storage, moisture and test results.</p>
+                        <p>Not always. A poultry feed supplements supplier in Kathmandu should ask for moisture, storage details and test results before advising a course.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you deliver to feed mills?</span>
+                        <span>Can feed mills receive larger packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an authorised importer. Contact us as a poultry feed supplements exporter in Kathmandu with tonnage and purpose.</p>
+                        <p>Pack options depend on the item. Contact us as a poultry feed supplements exporter in Kathmandu through your authorised importer with tonnage and mixing rate.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I recognise damp maize?",
+      "name": "How can damp maize be recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It feels warm or soft, clumps and smells musty. A moisture meter is more reliable than the nose."
+        "text": "Clumps, warmth, softness and musty odour are warnings. A moisture meter and laboratory test give more dependable information."
       }
     },
     {
       "@type": "Question",
-      "name": "Can layers eat mustard cake?",
+      "name": "May mustard cake be used for layers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In limited amounts set by a nutritionist, since too much affects appetite and egg taste."
+        "text": "A nutritionist can set a limited level. Too much may lower intake and affect the flavour of eggs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I need a toxin binder in every season?",
+      "name": "Is a toxin binder necessary in every month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not necessarily. A poultry feed supplements supplier in Kathmandu should ask about storage, moisture and test results."
+        "text": "Not always. A poultry feed supplements supplier in Kathmandu should ask for moisture, storage details and test results before advising a course."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you deliver to feed mills?",
+      "name": "Can feed mills receive larger packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an authorised importer. Contact us as a poultry feed supplements exporter in Kathmandu with tonnage and purpose."
+        "text": "Pack options depend on the item. Contact us as a poultry feed supplements exporter in Kathmandu through your authorised importer with tonnage and mixing rate."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Shanghai | Varah Healthcare";
-  $description = "Calcium liquid from India for Shanghai dairies, egg farms, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Shanghai dairies, veterinarians, egg farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Shanghai,Calcium Liquid supplier in Shanghai,Calcium Liquid exporter in Shanghai,Third party manufacturing of calcium liquid in Shanghai,Private label calcium liquid in Shanghai";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Shanghai</h1>
-                    <p class="vpro-product-subtitle">Right at the Top of the Tower Hangs a Weight of a Thousand Tonnes, and When a Typhoon Pushes, It Swings the Other Way</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Cows at Calving and Hens in Humid Heat</p>
 
                     <div class="vpro-product-features">
-                        <p>Six hundred and thirty-two metres, twisted like a towel. Up there, behind glass, on twelve steel ropes, there's an eye as big as a house. On normal days it does nothing at all. People take photos of it. Then the wind comes, the whole tower wants to go left, and the eye, quite slowly, goes right. In the restaurant below it the wine's hardly moving. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Shanghai, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calving in hot, humid weather is demanding. A cow that already eats too little has to supply calcium for the first milk within hours. Hens face a similar shortage when feed intake falls during summer. For dairies, veterinarians, egg farms and importers that need a calcium liquid manufacturer in Shanghai, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> For cows that a veterinarian considers at risk</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows it</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> On normal days it does nothing</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, stored cool and closed</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Hundred and Twenty-Fifth Floor</h2>
-                    <p class="vpro-science-desc">Is it swaying?</p>
+                    <h2 class="vpro-science-title">Before You Give an Oral Liquid</h2>
+                    <p class="vpro-science-desc">All three conditions must be met.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Foundations</h3>
-                                <p>The dry weeks. Deep, and unseen.</p>
+                                <h3>She Stands</h3>
+                                <p>A cow that is down must be examined by a veterinarian.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Typhoon</h3>
-                                <p>Calving. The date is known roughly.</p>
+                                <h3>She Swallows</h3>
+                                <p>Weak swallowing may allow liquid to enter the lungs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Weight</h3>
-                                <p>A dose that pushes back, briefly.</p>
+                                <h3>She Is on the List</h3>
+                                <p>Age, history and yield show which cows may need support.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pile,<br>Forecast, Counter</h2>
+      <h2>Organise Calving<br>in Hot Weather</h2>
       <p>
-        To the other side.
+        Cool cows eat and recover better.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pile</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Lay a proper dry-cow foundation.
+          Provide a dry pen with shade, moving air and fresh water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Forecast</h3>
+        <h3>Step 2: Assist</h3>
         <p>
-          List who is likely to sway.
+          Observe progress and call for help when labour stops.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Counter</h3>
+        <h3>Step 3: Follow Up</h3>
         <p>
-          Dose those at calving, as labelled.
+          Check appetite, temperature and milk several times on day one.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Your Tower Standing On?</h2>
-                <p>On mud, that's the truth, the entire city is. That's why there are nine hundred and eighty piles under there, eighty metres down. A calcium liquid manufacturer in Shanghai's market would like to talk about the piles: a close-up ration with little potassium, acidic salts from the nutritionist, magnesium, urine at the right pH, lying places, not overcrowded. A weight at the top of a tower with no piles is only a heavier fall.</p>
-                <p>Then the forecast. On a farm with three thousand cows that's a computer list: from the third lactation, yield, last time's trouble. Those get a dose by mouth, standing, swallowing, at calving and later once more, by the label, as the vet's laid down.</p>
-                <p>Those that are lying, cold, with an S in the neck are past any weight. Vet, vein, slowly.</p>
-                <p>Hens: complete feed, coarse limestone, D3. In a damp heatwave cool water first, then some days of liquid, if hens are on the label.</p>
-                <p>Calcium Gold's got 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari, Jivanti. Both plants need a clear answer from the importer's agent before anything else happens.</p>
-                <p>Build it. The tower's made of tins, thirty-two of them, on the lawn, the uncle's standing next to it on a ladder, he's got a grapefruit on a string up there, that's the weight. Typhoon! calls the nephew, he's got the garden hose. It bends, the grapefruit swings, everything's lying in the lavender. More weight! says the uncle, and fetches a melon. The girl's looking at the ground. It's soft there, there's a mole. Piles! says the vet. Eleven broomsticks, right down, three weeks long, one each day and two on Sundays. A board on top. Now the tins. The grandmother sniffs at the air: tonight, she says, round about two. They hang up the grapefruit. The hose. It leans to the left. The grapefruit considers it, and goes to the right, once, twice. Then it's still. All thirty-two are standing. The next day at noon there's another small gust, for that it hangs there a bit longer, then it's taken down and eaten. The uncle would've liked to leave it up there for good. An engineer who'd worked it all out used to go up on stormy nights, in his own time. A guard asked him whether he was afraid. No, no, he said, he just liked watching it. All day long people do things, he said, and that thing there waits. And then it does exactly the right one.</p>
-                <p>Piles: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the grapefruit, for one night and a noon. Who's swaying?</p>
+                <h2>Using Oral Calcium With Clear Limits</h2>
+                <p>Nearly every mature cow has lower blood calcium for a day or so after calving. Most recover through their own regulation, while some become weak or ill. A dairy in contact with a calcium liquid manufacturer in Shanghai should ask how to find the second group. Lactation number, earlier milk fever, body condition and yield give a practical list that the veterinarian can approve.</p>
+                <p>Prevention begins about three weeks before calving. Forage with high potassium, such as heavily manured grass, makes it harder for the cow to release calcium from bone. Magnesium supply also matters. The nutritionist may choose low-potassium forage or acidifying salts with urine tests. A bottle after calving cannot repair a dry cow ration that works against her.</p>
+                <p>Heat adds a complication. Cows that pant and drink heavily eat less dry feed, so their mineral intake falls with it. Give close-up cows the coolest place in the barn, not the oldest corner. Fresh water should be available beside the calving pen, because a cow may drink a large amount soon after the birth.</p>
+                <p>Method is as important as product. Hold the head level, give small portions and allow her to swallow between them. Stop when she coughs. A cow with a bent neck, cold skin or no strength to rise needs an intravenous treatment by a veterinarian. Farm staff should not try to solve that case with an oral product.</p>
+                <p>Egg farms see thin shells when hens eat less in hot weeks. Cooler drinking water, air speed, evening feeding and coarse limestone should be checked first. Liquid calcium can be considered for a short course if hens appear on the label. Clean the pipes afterwards, since minerals and vitamins can leave deposits.</p>
+                <p>The two products differ in strength. Calcium Gold provides 6000 mg and Calcium Xtrapower 3000 mg calcium in every 100 ml. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of both. Whether these two herbs may be used in feed products in China is a question the importer must settle before any order.</p>
+                <p>Continue the plan with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the calculated daily supply and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid should be ready in the calving area, with the instructions and the veterinarian's number beside it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Shanghai</h2>
-                <p>Urine pH, milk fever rate, the list: a calcium liquid supplier in Shanghai looks at the foundations by that. For hens age, shell strength, heat.</p>
-                <p>Farm groups count by the hundred calvings. Calcium liquid in larger canisters then needs a dosing gun and someone who's been shown how.</p>
-                <p>Under twenty-five degrees, dark, shut.</p>
-                <p>In the same tower:</p>
+                <p>Useful information includes herd size, calvings in summer, dry cow forage and cases of milk fever. A calcium liquid supplier in Shanghai can then advise on strength, bottle size and quantity.</p>
+                <p>Veterinary shops should ask the condition of the cow before a sale. Calcium liquid is unsuitable for an animal that cannot rise, and the customer needs help quickly.</p>
+                <p>Avoid stacking full cans near a sunny wall.</p>
+                <p>Other support for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers might hang up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a weight of their own</a>.</p>
+                <p>Dairy suppliers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Shanghai</h2>
-                <p>Without a yes to the plants there's no registration for this formula: importer, agent. If you need a calcium liquid exporter in Shanghai, ask also about a version without them.</p>
-                <p>One floor down: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Swaying? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles and cans should pass a leak check and travel upright in strong cartons. When requesting an offer from a calcium liquid exporter in Shanghai, state the pack size, monthly demand and storage temperature.</p>
+                <p>Transport protection is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you want to plan for summer calvings? <a href="../contact-us.php" title="Contact Us">Send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on the dry-cow feeding. The better it is, the shorter the list.</p>
+                        <p>There is no fixed figure. It depends on age, history and dry cow feeding, and the veterinarian should set the list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can staff give it?</span>
+                        <span>Can farm staff give the liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, once they've been trained. She must stand and swallow, or it gets into the lungs.</p>
+                        <p>Yes, after training and by the label. The cow must stand, be alert and swallow without difficulty.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Our milk fever rate is ten per cent. Will this fix it?</span>
+                        <span>Will it solve frequent milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at the close-up ration first. A calcium liquid supplier in Shanghai should send you to your nutritionist.</p>
+                        <p>Not alone. A calcium liquid supplier in Shanghai should first refer you to the close-up ration and your nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have canisters?</span>
+                        <span>Are larger cans available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Up to 20 litres. Contact us as a calcium liquid exporter in Shanghai once the ingredients have been checked.</p>
+                        <p>Yes, up to 20 litres. Contact us as a calcium liquid exporter in Shanghai after your importer has reviewed the ingredients.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "What share of cows needs a dose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on the dry-cow feeding. The better it is, the shorter the list."
+        "text": "There is no fixed figure. It depends on age, history and dry cow feeding, and the veterinarian should set the list."
       }
     },
     {
       "@type": "Question",
-      "name": "Can staff give it?",
+      "name": "Can farm staff give the liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, once they've been trained. She must stand and swallow, or it gets into the lungs."
+        "text": "Yes, after training and by the label. The cow must stand, be alert and swallow without difficulty."
       }
     },
     {
       "@type": "Question",
-      "name": "Our milk fever rate is ten per cent. Will this fix it?",
+      "name": "Will it solve frequent milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at the close-up ration first. A calcium liquid supplier in Shanghai should send you to your nutritionist."
+        "text": "Not alone. A calcium liquid supplier in Shanghai should first refer you to the close-up ration and your nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have canisters?",
+      "name": "Are larger cans available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Up to 20 litres. Contact us as a calcium liquid exporter in Shanghai once the ingredients have been checked."
+        "text": "Yes, up to 20 litres. Contact us as a calcium liquid exporter in Shanghai after your importer has reviewed the ingredients."
       }
     }
   ]

@@ -1,5 +1,5 @@
-<?php $page_title = "Animal Nutrition Supplements in Sarajevo | Varah";
-  $description = "Animal nutrition supplements supplier in Sarajevo: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and wholesalers.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Sarajevo | Varah";
+  $description = "Animal nutrition supplements from India for Sarajevo veterinary stations, co-ops and importers. Varah Healthcare offers iron, liver and vitamin products.";
   $keyword = "Animal Nutrition Supplements manufacturer in Sarajevo,Animal Nutrition Supplements supplier in Sarajevo,Animal Nutrition Supplements exporter in Sarajevo,Third party manufacturing of animal nutrition supplements in Sarajevo,Private label animal nutrition supplements in Sarajevo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Sarajevo</h1>
-                    <p class="vpro-product-subtitle">At the End of a Long Avenue a Whole River Comes Out From Under a Mountain, Just Like That, From Nothing, and Ready to Swim In</p>
+                    <p class="vpro-product-subtitle">Recovery Support After Winter, Parasites, Lambing and Veterinary Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>Three thousand trees, planes and chestnuts, dead straight, horse carriages. You walk for an hour. Then there's a rock, moss, and at the foot of that it's gushing out, dozens of holes, green, clear, seven degrees. Swans. After a hundred metres it's wide enough for a bridge. Where does it come from? It fell as snow, up there, a long time ago, on the other side. For vets, wholesalers, farm pharmacies and importers that need an animal nutrition supplements manufacturer in Sarajevo, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A weak ewe or thin cow in March often shows the result of problems that began in autumn. Liver fluke, worms, poor teeth or low-quality hay may all play a part. Veterinary stations, wholesalers, co-ops and pharmacies looking for an animal nutrition supplements manufacturer in Sarajevo can receive iron, liver, vitamin, energy and immunity products from VARAH HEALTHCARE in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary stations, wholesalers, co-ops and pharmacies</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After fluke, worms, long winters, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> It started on the other side of the hill</li>
+                            <li><i class="fas fa-check"></i> After fluke, worms, winter, lambing or transport</li>
+                            <li><i class="fas fa-check"></i> Used after diagnosis and for a limited time</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Foot of the Rock</h2>
-                    <p class="vpro-science-desc">Where's that from?</p>
+                    <h2 class="vpro-science-title">Causes That Begin in Autumn</h2>
+                    <p class="vpro-science-desc">Early checks prevent losses in spring.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Spring</h3>
-                                <p>What you see today. Thin, pale, dull.</p>
+                                <h3>Wet Grazing</h3>
+                                <p>Animals can pick up liver fluke near streams, springs and marshy ground.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mountain</h3>
-                                <p>The weeks between. Nothing showed.</p>
+                                <h3>Poor Teeth</h3>
+                                <p>Older ewes with missing or worn teeth cannot use coarse hay well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Snow</h3>
-                                <p>What happened back in autumn.</p>
+                                <h3>Unseen Twins</h3>
+                                <p>Ewes carrying two or three lambs need better feed in late pregnancy.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Trace,<br>Clear, Feed</h2>
+      <h2>Work Backwards<br>From the Symptoms</h2>
       <p>
-        An hour's walk.
+        History helps the vet to find the cause.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Trace</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          Think back months, and take samples.
+          When did condition fall, and which feed or pasture was used then?
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Clear</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Have a vet treat the real cause.
+          Use dung, blood or slaughter findings as the vet advises.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Plan</h3>
         <p>
-          Then help it to flow again.
+          Combine treatment, better feed and a fixed supplement period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Fell in October?</h2>
-                <p>In March a ewe's lying there and can't get up. An animal nutrition supplements manufacturer in Sarajevo's market gets the call in March, but the snow fell in October: liver fluke from the wet meadow by the stream, teeth, a third lamb that nobody counted. If you're only looking at the spring you'll pour vitamins into it.</p>
-                <p>So first back over the hill. Dung samples, a look at the liver at slaughter, blood for selenium and copper. Lambs with stiff legs: selenium, perhaps. Scan ewes, and feed twins more from the last six weeks. A vet picks the fluke drug and its date. Waiting times: milk!</p>
-                <p>Several aborting: could be brucellosis. Gloves, no raw milk, no new cheese, report. People catch it too.</p>
-                <p>Then, for some weeks, something to help it on its way: iron with anaemia that's been proven, vitamins at the end of winter, energy before lambing, liver support on advice. By the label, with an end date.</p>
-                <p>Feed or medicine, wording, languages, which list: importer.</p>
-                <p>Follow it. From under the garden wall there's a puddle, brown, with bubbles. The uncle's pouring clear water into it, bucket after bucket, so that it looks nicer. It doesn't. Where's that from? asks the girl. From here, he says. She climbs over. He, with the bucket, after her. Behind the wall there's the neighbour's bed, behind that a slope, behind that the old bathtub, the drain's blocked up with October's leaves. Half a year ago! says the uncle. The vet's got rubber gloves up to the elbow. Schlupp. It's running off. Now what about the puddle? Now you wait, says the grandmother, it's got a long way to go through the hill. They sit down on the bench. The nephew puts a drop of something in it at the bottom, for fifteen days, by the line, since the moss has suffered. On the third day it's yellow. On the ninth it's got a frog. On the fifteenth you can see the uncle in it, very clearly, and he straightens his cap. In winter, when it's minus fifteen, it steams there, because it's got the same seven degrees as always. The coachmen water their horses at it. One of them says he's emptied his cup into it every morning for forty years, just the last drop, as a greeting. To whom? Whoever's sent it, he said, and nodded at the mountain.</p>
-                <p>For next October: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements go in at the bottom, for fifteen days. What's blocking up your bathtub?</p>
+                <h2>Finding the Cause of Poor Condition</h2>
+                <p>Spring weakness cannot be understood by looking only at the current ration. An animal nutrition supplements manufacturer in Sarajevo's market should encourage buyers to ask about autumn pasture, parasite control and hay. If fluke or worms remain untreated, a vitamin product may briefly raise expectations but will not remove the reason for the weight loss.</p>
+                <p>The veterinarian selects the product and date for fluke treatment according to season and test result. Milk and meat withholding periods have to be observed. Good hay, protein and minerals help the animal to recover afterwards. Liver support may be added if the vet considers it suitable and the total ration has been checked.</p>
+                <p>Ewes should be sorted before the last six weeks of pregnancy. Where scanning is not available, use body condition and age to form groups. Offer palatable hay and small meals of concentrate. A ewe that will not rise may have pregnancy toxaemia or low calcium and needs a vet immediately, since time strongly affects her chances.</p>
+                <p>Muscle weakness in lambs can be linked with selenium shortage, which is known in parts of the Balkans. Joint infection and other diseases may produce similar signs. Blood tests allow the vet to choose a safe dose. Do not combine injections, boluses and enriched feeds without adding up their selenium content.</p>
+                <p>By late winter, stored hay has lost much of its vitamin A and E value. A short vitamin supply can be useful for pregnant and young animals when the rest of the feed does not cover their needs. Continuous high dosing is not better, because fat-soluble vitamins can accumulate in the body.</p>
+                <p>Several abortions in a flock or herd require special caution. Keep people away from birth material, wear gloves and call the veterinary service. Brucellosis can spread to humans through infected material and raw milk. No supplement should be offered as a response to such an event.</p>
+                <p>Later, continue with regular feeding through <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are most helpful when the original cause has been removed and the animal has enough good feed to rebuild its strength.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Sarajevo</h2>
-                <p>What was going on in autumn? An animal nutrition supplements supplier in Sarajevo takes a walk back with you. Species, weight, lambing date, results.</p>
-                <p>Veterinary stations look after whole valleys. Animal nutrition supplements ought to stand there with a note: first sample, then bottle.</p>
-                <p>Frost-free and dark.</p>
-                <p>Down the same river:</p>
+                <p>Tell us which species and cases are most frequent in your area. An animal nutrition supplements supplier in Sarajevo can prepare a short comparison of iron, liver, energy and vitamin items for your veterinarians.</p>
+                <p>Pharmacies should ask a few questions before each sale: species, age, pregnancy and present treatment. Animal nutrition supplements may be unsuitable when similar ingredients are already being used.</p>
+                <p>Leave products in their original containers with the full label.</p>
+                <p>Daily feeds and supplements after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might tap <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a spring of their own</a>.</p>
+                <p>Veterinary wholesalers can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own product label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Sarajevo</h2>
-                <p>Class, herbs, wording, both alphabets where they're needed: importer. If you need an animal nutrition supplements exporter in Sarajevo, choose one winter item and one lambing item.</p>
-                <p>Along the avenue: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Seven degrees? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks whether each item is handled as feed or needs another procedure. If you need an animal nutrition supplements exporter in Sarajevo, please send any official form or language requirement with your enquiry.</p>
+                <p>Read how documents are prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For product sheets and pack sizes, <a href="../contact-us.php" title="Contact Us">contact our team in India</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>A ewe's down before lambing. Can a drink help?</span>
+                        <span>A ewe cannot stand before lambing. Can a drench help?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Don't wait. It may be twin-lamb disease or low calcium, and a vet has to tell which.</p>
+                        <p>Do not wait or pour anything into her mouth. Call a vet, because pregnancy toxaemia and low calcium need different treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I treat for fluke?</span>
+                        <span>When are animals treated for liver fluke?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly in autumn and winter, by tests. The vet names drug and date.</p>
+                        <p>The vet decides by season, pasture and tests, often in autumn or winter. Follow the medicine's withholding period.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do lambs need selenium?</span>
+                        <span>Do lambs need extra selenium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if it's lacking, and in exact doses. An animal nutrition supplements supplier in Sarajevo should ask for blood results.</p>
+                        <p>Only when a shortage is likely or confirmed. An animal nutrition supplements supplier in Sarajevo should refer you to a vet for the dose.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes. Contact us as an animal nutrition supplements exporter in Sarajevo.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Sarajevo with the products and volumes required.</p>
                     </div>
                 </div>
             </div>
@@ -313,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "A ewe's down before lambing. Can a drink help?",
+      "name": "A ewe cannot stand before lambing. Can a drench help?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Don't wait. It may be twin-lamb disease or low calcium, and a vet has to tell which."
+        "text": "Do not wait or pour anything into her mouth. Call a vet, because pregnancy toxaemia and low calcium need different treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I treat for fluke?",
+      "name": "When are animals treated for liver fluke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly in autumn and winter, by tests. The vet names drug and date."
+        "text": "The vet decides by season, pasture and tests, often in autumn or winter. Follow the medicine's withholding period."
       }
     },
     {
       "@type": "Question",
-      "name": "Do lambs need selenium?",
+      "name": "Do lambs need extra selenium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if it's lacking, and in exact doses. An animal nutrition supplements supplier in Sarajevo should ask for blood results."
+        "text": "Only when a shortage is likely or confirmed. An animal nutrition supplements supplier in Sarajevo should refer you to a vet for the dose."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Do you supply veterinary stations?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes. Contact us as an animal nutrition supplements exporter in Sarajevo."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Sarajevo with the products and volumes required."
       }
     }
   ]

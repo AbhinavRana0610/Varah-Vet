@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Tehran | Varah";
-  $description = "Animal nutrition supplements from India for Tehran vets, wholesalers, pharmacies and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Tehran vets, pharmacies and wholesalers. Varah Healthcare offers iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Tehran,Animal Nutrition Supplements supplier in Tehran,Animal Nutrition Supplements exporter in Tehran,Third party manufacturing of animal nutrition supplements in Tehran,Private label animal nutrition supplements in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">Another Biscuit? No Thank You. Do Take One! No, Really. Please! And Only on the Third No Can You Tell Whether Somebody's Hungry</p>
+                    <p class="vpro-product-subtitle">Recovery Products for Clinics, Veterinary Wholesalers and Livestock Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Two men are standing at a door. After you. No, after you. I couldn't possibly. A queue's forming behind them. The taxi driver says it's nothing, it's an honour, and then he does want the fare after all. It's courtesy, a dance, everyone knows the steps. Only a foreigner believed the first no and went home hungry. For vets, wholesalers, pharmacies and importers that need an animal nutrition supplements manufacturer in Tehran, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Cattle and sheep hide illness well, so a problem is often several days old when it becomes visible. Early observation, a proper diagnosis and correct treatment come first, and nutritional support follows. For vets, pharmacies, wholesalers and importers that need an animal nutrition supplements manufacturer in Tehran, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary pharmacies, wholesalers, clinics and dairies</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After parasites, heat, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Ask three times</li>
+                            <li><i class="fas fa-check"></i> For veterinary wholesalers, pharmacies and clinics</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity lines</li>
+                            <li><i class="fas fa-check"></i> For use after an examination</li>
+                            <li><i class="fas fa-check"></i> Separate directions for each named species</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Door, After You</h2>
-                    <p class="vpro-science-desc">No, really.</p>
+                    <h2 class="vpro-science-title">Early Signs in the Group</h2>
+                    <p class="vpro-science-desc">Look for the animal that behaves differently.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The First No</h3>
-                                <p>She looks fine. That's just politeness.</p>
+                                <h3>Last to the Feed</h3>
+                                <p>Slow or missing appetite is often the first visible change.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Second</h3>
-                                <p>She's eating, only more slowly than usual.</p>
+                                <h3>Fast Breathing</h3>
+                                <p>More than about 60 breaths a minute at rest suggests heat stress or illness.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Third</h3>
-                                <p>Thermometer, lids, dung. Now you know.</p>
+                                <h3>Drooping Ears</h3>
+                                <p>Take the temperature the same day and separate the animal.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Insist, Believe</h2>
+      <h2>A Clear Path<br>for Weak Animals</h2>
       <p>
-        I couldn't possibly.
+        Each step has a responsible person.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Stock Worker</h3>
         <p>
-          Look at her while she's at rest.
+          Notices the change and records number, time and signs.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Insist</h3>
+        <h3>Step 2: Veterinarian</h3>
         <p>
-          Measure, press, listen, count breaths.
+          Examines, takes samples and decides on treatment.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Believe</h3>
+        <h3>Step 3: Farm Manager</h3>
         <p>
-          Act on findings, not on manners.
+          Organises feed, water, rest and a suitable supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is She Just Being Polite?</h2>
-                <p>Sheep and cows are the politest creatures there are. An animal nutrition supplements manufacturer in Tehran's market wants you to know that. They hide it. In the wild whoever limps gets eaten. So she's standing there with the others, chewing: I'm fine, thank you, I couldn't possibly. When she finally lies down it's Thursday, and it began on Sunday.</p>
-                <p>So insist. Who's last to the trough? Who's got their ears down? Temperature, breaths a minute, lids, udder, dung, stomach sounds. On the plain in summer more than sixty breaths mean heat. Pale lids: worms, fluke, ticks. Several with blisters or fever: stand still, ring the authority.</p>
-                <p>Then the vet treats, to the end of the course. And afterwards somebody might really be hungry: iron with proven anaemia, vitamins, energy round lambing, liver support. For the days on the label.</p>
-                <p>Law and sanctions, bank and transport are for your advisers first, then the question of registration, as a feed or as a medicine. Animal-based ingredients and halal evidence item by item.</p>
-                <p>Drips, vaccines, antibiotics: not from us.</p>
-                <p>After you! In the doorway stand the uncle and the neighbour, they've been there since eleven. In between a sheep would like to get through, that's the nephew in a fur hat. How are you? asks the uncle politely. Fine, thank you, says the sheep. Splendid! He's turning back to the neighbour. Ask again, says the grandmother. How are you, really? Oh, can't complain. He's swaying a bit. Again! The girl's kneeling down in front of him, she's got a thermometer, she isn't being polite at all. Forty and a half. Well, says the sheep, and now his lip's trembling, since you ask. My tummy. Since Sunday. The vet pushes both men aside. She looks under his lids, white as paper, she gives him something for that, five days, all of it. After that he's sitting under a blanket. Some soup? No, thank you. Do! No, really. She holds the spoon still, there's a small red drop in it, twelve days, it says so on the slip. He opens his mouth. In the doorway it's gone quiet. After you, says the neighbour. An old lady on the third floor always said she'd just eaten. The student from next door had believed it for a year. Then one evening he said it was a pity, he'd cooked far too much, it would only go bad. She said no. He said please. She said no. He was still standing there. She stepped aside, and there were already two plates on the table.</p>
-                <p>So it needn't come to that: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come after the third question. How many times have you asked?</p>
+                <h2>Choosing the Right Support After Treatment</h2>
+                <p>A veterinary wholesaler needs products that can be explained in one sentence. An animal nutrition supplements manufacturer in Tehran's market should define the purpose, species, dose and course of each item so that pharmacies can advise correctly. A bottle described as good for everything creates confusion and usually ends in wrong use.</p>
+                <p>Iron belongs to animals with confirmed anaemia or a clear risk of it. Worms, liver fluke, lice and ticks can all cause blood loss or damage red cells. If the parasite is still there, iron alone will not bring lasting improvement. Too much iron can also be harmful, so the labelled amount must be respected.</p>
+                <p>Vitamin A is often low when animals have eaten old straw and grain for months without green feed. Vitamin E and selenium are linked with muscle problems in young lambs and calves. Selenium has a narrow safety range, and its use should be based on tests and veterinary advice.</p>
+                <p>Energy products suit cows in the first weeks after calving and ewes in late pregnancy, when intake cannot follow demand. A ewe that is already dull, blind or lying down requires urgent treatment. The better plan is to scan or observe the flock early and feed twin-bearing ewes separately.</p>
+                <p>Several animals with blisters, high fever, abortions or sudden deaths may indicate a notifiable disease. Stop all movement, separate the group and call the veterinary service. Protective clothing matters, because some infections also affect people.</p>
+                <p>Healthy farms still benefit from a recovery area. A dry pen with shade, clean water and good hay near the main group allows weak animals to eat without competition. Many recover faster there than with any additive given in a crowded yard.</p>
+                <p>Keep a treatment book for the whole herd. It should show the animal number, diagnosis, medicine, withdrawal period, supplement and last day of use. When a similar case appears, the veterinarian can see at once what was tried and how the animal responded.</p>
+                <p>Long-term needs are covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, digestive changes by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flocks by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are meant for a defined recovery period and should end when the animal eats and moves normally.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Tehran</h2>
-                <p>Temperature, breaths, lids, since when: an animal nutrition supplements supplier in Tehran asks it three times. Species, weight, treatment.</p>
-                <p>Pharmacies hear it's just a bit off its food. Animal nutrition supplements shouldn't go over the counter on the first answer.</p>
-                <p>Dark, cool, dry.</p>
-                <p>Do take one:</p>
+                <p>Pharmacies and wholesalers can send a list of the categories they wish to fill. An animal nutrition supplements supplier in Tehran can answer with one suitable item per category and its data sheet.</p>
+                <p>Training material is useful for shop staff. Animal nutrition supplements are sold more responsibly when the staff know which signs require a veterinarian.</p>
+                <p>Return leaking or unlabelled bottles to quarantine, not to the shelf.</p>
+                <p>Products for regular feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might offer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Wholesalers can also develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a clinic range under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Tehran</h2>
-                <p>Even with feeds, don't assume an exemption: have it confirmed for your case in writing, by your own advisers. If you need an animal nutrition supplements exporter in Tehran, we'll look at our side only after that.</p>
-                <p>After you: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Really? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Whether an item is treated as feed or as medicine depends on its ingredients and claims. Before you select an animal nutrition supplements exporter in Tehran, let the importer clarify that category for every product.</p>
+                <p>See which papers can be prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which category is missing on your shelf? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I spot illness early?</span>
+                        <span>How can illness be noticed early?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Who comes last, who breathes fast, who stands apart. Then take her temperature, the same day.</p>
+                        <p>Watch for animals that come late to feed, stand apart, breathe quickly or carry their ears low. Take the temperature the same day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many breaths are too many in summer?</span>
+                        <span>How many breaths per minute are too many in summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For a resting cow above about sixty a minute points to heat stress. Shade, water, wind, and a vet if she's ill.</p>
+                        <p>More than about 60 in a resting cow points to heat stress. Provide shade, air and water, and call a vet if she is ill.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give iron on the off chance?</span>
+                        <span>Can iron be given as a precaution?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Tehran should want to see proof of anaemia first.</p>
+                        <p>Not without a reason. An animal nutrition supplements supplier in Tehran should ask for proof of anaemia or a known risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply clinics?</span>
+                        <span>Do you supply clinics directly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only through an importer and after all legal checks. Contact us as an animal nutrition supplements exporter in Tehran.</p>
+                        <p>Supply goes through an authorised importer. Contact us as an animal nutrition supplements exporter in Tehran for product data.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I spot illness early?",
+      "name": "How can illness be noticed early?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Who comes last, who breathes fast, who stands apart. Then take her temperature, the same day."
+        "text": "Watch for animals that come late to feed, stand apart, breathe quickly or carry their ears low. Take the temperature the same day."
       }
     },
     {
       "@type": "Question",
-      "name": "How many breaths are too many in summer?",
+      "name": "How many breaths per minute are too many in summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For a resting cow above about sixty a minute points to heat stress. Shade, water, wind, and a vet if she's ill."
+        "text": "More than about 60 in a resting cow points to heat stress. Provide shade, air and water, and call a vet if she is ill."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give iron on the off chance?",
+      "name": "Can iron be given as a precaution?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Tehran should want to see proof of anaemia first."
+        "text": "Not without a reason. An animal nutrition supplements supplier in Tehran should ask for proof of anaemia or a known risk."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply clinics?",
+      "name": "Do you supply clinics directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only through an importer and after all legal checks. Contact us as an animal nutrition supplements exporter in Tehran."
+        "text": "Supply goes through an authorised importer. Contact us as an animal nutrition supplements exporter in Tehran for product data."
       }
     }
   ]

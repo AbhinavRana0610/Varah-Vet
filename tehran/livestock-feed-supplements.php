@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Tehran | Varah";
-  $description = "Livestock feed supplement range from India for Tehran sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Tehran fattening farms, feed mills and vets. Varah Healthcare offers rumen, bloat and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Tehran,Livestock Feed Supplements supplier in Tehran,Livestock Feed Supplements exporter in Tehran,Third party manufacturing of livestock feed supplements in Tehran,Private label livestock feed supplements in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">On the Thirteenth Day of the New Year the Entire City Has to Go Out on the Grass, Every Single Person, Since Staying Indoors Brings Bad Luck</p>
+                    <p class="vpro-product-subtitle">Digestive and Mineral Support for Fattening Units, Sheep Flocks and Feedlots</p>
 
                     <div class="vpro-product-features">
-                        <p>By nine there isn't a parking space on any verge. Carpets, samovars, footballs, an uncle with a mandolin. On the traffic island in the middle of the motorway somebody's grilling. Young people tie two blades of grass together and wish for something. By evening the green's flat, everyone's sunburnt, and somebody's eaten too much and is lying behind the car. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tehran, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Fattening lambs and young bulls are important businesses on the plains near Tehran, where barley, straw and by-products are brought together from many regions. The rumen needs time to adapt to each new load. For fattening farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tehran, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For flocks on range, goats, fattening units, dairies, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For spring range, stubble, straw, barley, silage and by-products</li>
-                            <li><i class="fas fa-check"></i> For turnout, migration, fattening, housing and drought</li>
-                            <li><i class="fas fa-check"></i> Everybody out, but not all day</li>
+                            <li><i class="fas fa-check"></i> For lamb and beef fattening units</li>
+                            <li><i class="fas fa-check"></i> For sheep and goats going to spring grazing</li>
+                            <li><i class="fas fa-check"></i> For step-by-step ration changes</li>
+                            <li><i class="fas fa-check"></i> Separate copper check for sheep</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Traffic Island With a Carpet</h2>
-                    <p class="vpro-science-desc">It's green!</p>
+                    <h2 class="vpro-science-title">Main Risks in Fattening</h2>
+                    <p class="vpro-science-desc">All three can be reduced by management.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rush</h3>
-                                <p>First green. All of them, all at once.</p>
+                                <h3>Acidosis</h3>
+                                <p>Too much barley in one meal lowers rumen pH and stops appetite.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Basket From Home</h3>
-                                <p>Hay and straw. Take it with you.</p>
+                                <h3>Urinary Stones</h3>
+                                <p>Male animals on grain need the right calcium, salt and water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The One Behind the Car</h3>
-                                <p>Bloat, or a tummy ache. Look for him.</p>
+                                <h3>Arrival Stress</h3>
+                                <p>New animals come tired, thirsty and exposed to unfamiliar germs.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pack,<br>Spread, Go Home</h2>
+      <h2>The First<br>Three Weeks</h2>
       <p>
-        Before sunburn.
+        A slow start prevents losses later.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pack</h3>
+        <h3>Step 1: Days 1 to 3</h3>
         <p>
-          Feed dry before they see any green.
+          Rest, clean water, good hay and a health check.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Spread</h3>
+        <h3>Step 2: Weeks 1 to 2</h3>
         <p>
-          Let them out by the hour, in groups.
+          Introduce barley in small portions, divided through the day.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go Home</h3>
+        <h3>Step 3: Week 3</h3>
         <p>
-          Bring them back early, and count them.
+          Reach the planned ration only if dung and appetite are normal.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Lying Behind the Car?</h2>
-                <p>All winter straw and barley, and one morning in Farvardin it's green up to the horizon. A livestock feed supplement manufacturer in Tehran's market would like you to take a basket along: straw in the morning, an hour outside, back. Next day two. For ten days or so. Whoever stays out from dawn on the very first day has watery dung, bloat or a dead lamb from pulpy kidney.</p>
-                <p>The vaccine against that's given a month before. Ticks wake up at the same time, so do worms.</p>
-                <p>Fattening lambs are the other picnic: barley. From a hundred grams a day up, in three weeks, half straw at first, in several meals. Clean water, or there'll be stones in the rams: calcium to phosphorus two to one, salt.</p>
-                <p>In drought years there's stubble, by-products, sometimes mouldy bread. No mould. Bread like grain, in small amounts.</p>
-                <p>For the days of change yeast, enzymes, herbs may help, according to the label. With mild bloat a 100 ml bottle, on advice. If one's gasping a vet, at once.</p>
-                <p>Sheep: watch copper. Horses, camels: nothing.</p>
-                <p>Everybody out! The uncle's got the carpet, the samovar, eleven cushions, he's running ahead. The nephew's a lamb with a fur hat on, he's been indoors since December, he sees green and he's off. Rip, rip, rip. The basket! calls the grandmother. She's got straw in there, cut up small, like sandwiches. First one of these. He's chewing, his eyes are on the meadow. The girl turns over an hourglass. Out! When it's run through she whistles. What, already? Everybody else is still outside! Everybody else, says the vet, and she points behind a car. There's the uncle. He's got his belt undone. He's been out since six, he's had the lot. She's got the small bottle with her for him, for his size, on her say-so, and he's to walk up and down. With the lamb there's something in the trough from today till the tenth day, a pinch in the bran. Tomorrow two hourglasses. In the evening they roll up the carpet. A bus driver was on duty that day, every year, someone has to be. He drove all the others out, and he sat in his cab by the motorway, on tarmac. One little girl ran back again from the meadow. She'd got two blades of grass in her fist, a bit squashed. She'd kept one end free. You've got to pull here, she said.</p>
-                <p>In every basket: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from today till the tenth day. Have you packed straw?</p>
+                <h2>Safe Adaptation to Barley and By-Products</h2>
+                <p>Newly bought lambs often arrive hungry and are offered barley straight away. That is the most dangerous moment of the whole fattening period. A livestock feed supplement manufacturer in Tehran's market should supply an adaptation plan with the product. Begin with about 100 grams of grain per lamb each day, keep roughage in front of them and raise the amount over three weeks.</p>
+                <p>Live yeast can help the rumen use lactic acid and digest fibre, and enzymes may support the breakdown of coarse feed. Their effect is modest. They work beside a proper schedule and cannot protect an animal that breaks into the grain store.</p>
+                <p>By-products keep costs under control when quality is checked. Beet pulp and wheat bran are useful, but bran is rich in phosphorus. Dry bread behaves like finely ground grain and should be limited. Anything with mould, a sour smell or foreign material must be discarded.</p>
+                <p>Rams and bull calves may develop stones that block the urinary tract. A calcium to phosphorus ratio of about two to one, salt in the ration and constant clean water lower the risk. An animal that strains, kicks at its belly and passes no urine needs a veterinarian immediately.</p>
+                <p>In spring some flocks move from winter straw to green pasture. Offer dry feed every morning and extend grazing step by step over two to three weeks. Vaccination against enterotoxaemia should be complete before the change, on the advice of a vet.</p>
+                <p>Watch the left flank for swelling. A slight case can be treated with a labelled bloat product if a veterinarian agrees. If breathing is laboured, the animal needs emergency care without any delay.</p>
+                <p>Weigh a sample of each group on arrival, after three weeks and before sale. Divide the feed used by the weight gained. This figure shows more than appearance, and it allows a fair comparison between groups with and without a supplement.</p>
+                <p>Mineral values are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery after parasites under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should accompany the adaptation period and then be reviewed against weight gain and health.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Tehran</h2>
-                <p>What did they eat all winter, and when's it turning green up there? A livestock feed supplement supplier in Tehran asks that. Weight, head, route.</p>
-                <p>Shepherds' co-ops order together before the new year. A livestock feed supplement should be in the basket by then, not at the motorway exit.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same carpet:</p>
+                <p>We need arrival weight, target weight, number per group and the planned ration. A livestock feed supplement supplier in Tehran can use these to estimate the quantity for the first three weeks.</p>
+                <p>Feed mills may add a product to compound feed, provided the mixing rate is suitable. A livestock feed supplement containing live yeast should not pass through high pelleting temperatures without technical advice.</p>
+                <p>Separate feeds for sheep from those for cattle in the store.</p>
+                <p>For other parts of the operation:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might unroll <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a fattening product for their customers</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Tehran</h2>
-                <p>Law, sanctions, bank and transport: your advisers. Our own side: us, separately. Then yeast, enzymes and herbs one by one with the authority. If you need a livestock feed supplement exporter in Tehran, begin in summer for spring.</p>
-                <p>On the verge: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Everybody out? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast is a biological ingredient, and the authority may request details of the strain. Before contacting a livestock feed supplement exporter in Tehran, ask the importer what information is needed for yeast, enzymes and herbs.</p>
+                <p>The sequence of checks is shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Is a new group arriving? <a href="../contact-us.php" title="Contact Us">Send the plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long do I take for turnout?</span>
+                        <span>How long should the change to spring grazing take?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About ten days, from one hour upwards, with straw or hay every morning beforehand.</p>
+                        <p>About two to three weeks. Start with one hour a day and give straw or hay every morning before the flock goes out.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I prevent stones in fattening rams?</span>
+                        <span>How can urinary stones be prevented in fattening rams?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Calcium to phosphorus about two to one, salt, plenty of clean water, and not barley alone.</p>
+                        <p>Keep calcium to phosphorus near two to one, add salt, provide clean water and do not feed barley alone.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I feed old bread?</span>
+                        <span>May dry bread be fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only without mould and in small amounts. A livestock feed supplement supplier in Tehran should warn you about acidosis.</p>
+                        <p>Only without mould and in limited amounts. A livestock feed supplement supplier in Tehran should warn you about acidosis.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for flocks?</span>
+                        <span>Are larger packs available for fattening farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned by head and days. Contact us as a livestock feed supplement exporter in Tehran.</p>
+                        <p>They can be discussed by head and days. Contact us as a livestock feed supplement exporter in Tehran with your group size.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long do I take for turnout?",
+      "name": "How long should the change to spring grazing take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About ten days, from one hour upwards, with straw or hay every morning beforehand."
+        "text": "About two to three weeks. Start with one hour a day and give straw or hay every morning before the flock goes out."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I prevent stones in fattening rams?",
+      "name": "How can urinary stones be prevented in fattening rams?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Calcium to phosphorus about two to one, salt, plenty of clean water, and not barley alone."
+        "text": "Keep calcium to phosphorus near two to one, add salt, provide clean water and do not feed barley alone."
       }
     },
     {
       "@type": "Question",
-      "name": "May I feed old bread?",
+      "name": "May dry bread be fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only without mould and in small amounts. A livestock feed supplement supplier in Tehran should warn you about acidosis."
+        "text": "Only without mould and in limited amounts. A livestock feed supplement supplier in Tehran should warn you about acidosis."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for flocks?",
+      "name": "Are larger packs available for fattening farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned by head and days. Contact us as a livestock feed supplement exporter in Tehran."
+        "text": "They can be discussed by head and days. Contact us as a livestock feed supplement exporter in Tehran with your group size."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Harare | Varah Healthcare";
-  $description = "Mineral mixture from India for Harare agro-dealers, ranches, dairy, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture supplier in Harare: Varah Healthcare, India, offers calcium, phosphorus, zinc and vitamins for cattle, goats and sheep on dry veld.";
   $keyword = "Mineral Mixture manufacturer in Harare,Mineral Mixture supplier in Harare,Mineral Mixture exporter in Harare,Third party manufacturing of mineral mixture in Harare,Private label mineral mixture in Harare";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Harare</h1>
-                    <p class="vpro-product-subtitle">From Space You Can See the Great Dyke, a Seam Full of Metals</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle on Sandveld and Red Soils</p>
 
                     <div class="vpro-product-features">
-                        <p>A long dark line of hills runs through the country, over five hundred kilometres, packed with chrome and platinum. Next to it lies pale granite sand, which has almost nothing. The cattle graze on both and have never been told. For ranches, dairies, goat and sheep farms, dealers and importers that need a mineral mixture manufacturer in Harare, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Zimbabwe is rich in mined minerals, but grass on granite sand often contains little phosphorus, especially when it is dry. Red clay soils usually grow better pasture, although quality still falls in winter. For ranches, dairies, dealers and importers that need a mineral mixture manufacturer in Harare, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a mixture made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and sheep by label</li>
                             <li><i class="fas fa-check"></i> For sandveld, red soils, stover and hay</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Riches in the rock, none in the grass</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg for farms and dealers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Geologist's Walk</h2>
-                    <p class="vpro-science-desc">Bring a hammer.</p>
+                    <h2 class="vpro-science-title">Soil, Season and Mineral Supply</h2>
+                    <p class="vpro-science-desc">Local tests are more reliable than general maps.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Dyke</h3>
-                                <p>Heavy metals, odd plants.</p>
+                                <h3>Granite Sandveld</h3>
+                                <p>Forage is often low in phosphorus and several trace minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Red Clay</h3>
-                                <p>Better grass, still seasonal.</p>
+                                <h3>Red Clay Areas</h3>
+                                <p>Pasture is generally better but declines in the dry months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Granite Sand</h3>
-                                <p>Sweeps clean. Feeds little.</p>
+                                <h3>Crop Residues</h3>
+                                <p>Maize stover provides bulk with modest mineral content.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sample,<br>Compare, Feed</h2>
+      <h2>Feeding Minerals<br>Accurately</h2>
       <p>
-        No dynamite.
+        Regular small amounts work better than occasional large ones.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sample</h3>
+        <h3>Step 1: Assess</h3>
         <p>
-          Grass, or at least a good look.
+          Review soil, forage, licks and signs in the herd.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Compare</h3>
+        <h3>Step 2: Combine</h3>
         <p>
-          With what the lick contains.
+          Mix the daily amount into meal, bran or chopped feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Protect</h3>
         <p>
-          Measured, and every day.
+          Use a covered trough and remove wet leftovers.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Rich Rock, Poor Grass</h2>
-                <p>A country can be famous for its minerals and still have cows that chew old bones. What lies in the rock is not automatically in the grass, and in the dry months the grass gives up most of its phosphorus too. A mineral mixture manufacturer in Harare's market begins there. Cattle that eat bones may pick up botulism from them, so remove carcasses and bones, and talk to a vet about vaccination and phosphorus.</p>
-                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. As a general guide adult cattle receive 40 to 50 grams a day, and calves, sheep and goats 20 to 25 grams. The label and the ration have the last word.</p>
-                <p>It is meant to be mixed into feed. As an open lick it would be eaten by the bold and missed by the shy, and rain would turn it into soup. If you want to feed it on the veld, plan a covered trough and a suitable carrier with an adviser.</p>
-                <p>It is no protein lick, and it contains no answer to an empty rumen. In August many herds need protein first.</p>
-                <p>Sheep keepers have to add up the copper in everything they feed before a new mineral is introduced.</p>
-                <p>Go prospecting on your own farm. Give every member of the family a small bag and an hour, and send each to a different corner: the sandy camp, the vlei, the hill, the kraal, the feed store. They are to bring back a handful of soil, a handful of whatever grows there, and one thing that an animal has licked, chewed or gnawed. Empty the bags in rows on a sheet. From the sandy camp there is grey sand, wire grass and a bone with tooth marks. From the kraal, a piece of brick. From the feed store, two mineral bags, half used, both open, one from last year. Now you are the mining company, and have to report where the deposit is. It isn't in the sand. It isn't in the grass, which crumbles between the fingers like old paper. The only rich seam on this farm is in those two bags, and it was closed off in the store, while out there somebody was gnawing on a skeleton. Silence round the sheet, usually. Then do the arithmetic: animals times fifty grams times days until the rains. Does the seam last? Who mines it each morning, with which cup, and into which trough? Write it on the brick, so that it is not lost, and lay it by the feed store door. Bury the bone deep, with lime.</p>
-                <p>Milk herds see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, rumen and stress <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is only a treasure once it has left the store. Who has the cup?</p>
+                <h2>Correcting Mineral Gaps in Cattle, Goats and Sheep</h2>
+                <p>Cattle that search for old bones may lack phosphorus. A mineral mixture manufacturer in Harare's market should explain the health risk as well as the feeding answer. Bones can contain the toxin that causes botulism, so collect and dispose of them safely. Ask a veterinarian about vaccination and testing in areas where this behaviour is common.</p>
+                <p>The declared values are 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc in each kilogram, with vitamins and lactobacillus. As general guidance, adult cattle receive 40 to 50 grams a day, while calves, goats and sheep receive 20 to 25 grams. The product label and total ration remain the final reference.</p>
+                <p>For a herd of fifty cows at 50 grams each, daily use is 2.5 kg. That equals 75 kg over thirty days. Such a calculation helps a farm to order for the dry season and lets a dealer check whether customers are feeding the correct amount or finishing a bag far too early.</p>
+                <p>This product is designed to be mixed into feed. When it is placed in an open trough as a loose lick, bold animals may eat too much and others very little. Rain also spoils it. Anyone who wants to feed it on the veld should plan a covered trough and suitable carrier with an adviser.</p>
+                <p>Minerals do not provide the protein that cattle lack in August and September. A herd on old grass needs both to be considered. Oilcake, legume hay or a safe protein lick may be necessary for rumen microbes, while the mineral product covers a separate part of the ration.</p>
+                <p>Special groups need extra care. Dry cows close to calving should not automatically receive a calcium-rich product. Sheep are sensitive to copper, so add up the amount from all feeds before use. Poultry require their own balanced premix and must not be fed this ruminant mixture.</p>
+                <p>Rumen support is covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and animals after illness under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. With forage results, a correct dose and a dry trough, a mineral mixture can meet a clearly defined need in the herd.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to veld, stover and hay rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Harare</h2>
-                <p>A mineral mixture supplier in Harare should hear about soil type, season, number of animals, existing licks and how the product would be fed.</p>
-                <p>Rural dealers can offer smaller buckets with a cup. Mineral mixture in a twenty-kilo pack needs a dry store and a herd large enough to finish it.</p>
-                <p>Compare phosphorus per kilogram, not just the price per bag.</p>
-                <p>Along the same seam:</p>
+                <p>Tell us about soil type, present lick, animal numbers and feeding method. A mineral mixture supplier in Harare can use this information to calculate quantity and pack size.</p>
+                <p>Small farms should buy only what they can use while it is dry and fresh. Mineral mixture in 20 kg packs suits larger herds, and 1 kg or medium packs are easier for a few goats.</p>
+                <p>Compare the phosphorus supplied per day as well as the price per bag.</p>
+                <p>Feed products to use with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Farm groups may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bucket under their own brand</a>.</p>
+                <p>Ranch suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional mineral formula and label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Harare</h2>
-                <p>Mineral levels, live culture, species and label are checked by the importer under local rules. If you need a mineral mixture exporter in Harare, state herd type and pack size.</p>
-                <p>The next seam is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did you find gnawed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask for mineral sources, heavy metal results and full composition. If you need a mineral mixture exporter in Harare, send this list first so that we can confirm which data are available.</p>
+                <p>Continue with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export requirements</a> for transport and permits.</p>
+                <p>To calculate your seasonal need, <a href="../contact-us.php" title="Contact Us">send herd and feed details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it be put out as a lick?</span>
+                        <span>Can the mixture be offered as a lick?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is designed for mixing into feed. Ask an adviser before you use it with a carrier in a covered trough.</p>
+                        <p>It is designed for mixing into feed. Ask an adviser before using it with a carrier in a covered trough.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Follow the sheep line on the label and count all copper sources. Contact us as a mineral mixture exporter in Harare for the full analysis.</p>
+                        <p>Follow the directions for sheep on the label and count all copper sources. Contact us as a mineral mixture exporter in Harare for the full analysis.</p>
                     </div>
                 </div>
             </div>
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can it be put out as a lick?",
+      "name": "Can the mixture be offered as a lick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is designed for mixing into feed. Ask an adviser before you use it with a carrier in a covered trough."
+        "text": "It is designed for mixing into feed. Ask an adviser before using it with a carrier in a covered trough."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Is it safe for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the sheep line on the label and count all copper sources. Contact us as a mineral mixture exporter in Harare for the full analysis."
+        "text": "Follow the directions for sheep on the label and count all copper sources. Contact us as a mineral mixture exporter in Harare for the full analysis."
       }
     }
   ]

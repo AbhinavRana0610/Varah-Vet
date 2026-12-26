@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Canberra | Varah";
-  $description = "Livestock feed supplement range from India for Canberra rural stores, sheep, beef and goat farms, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Canberra sheep, beef and goat farms and vets by Varah Healthcare: rumen, bloat, iron and bone support.";
   $keyword = "Livestock Feed Supplements manufacturer in Canberra,Livestock Feed Supplements supplier in Canberra,Livestock Feed Supplements exporter in Canberra,Third party manufacturing of livestock feed supplements in Canberra,Private label livestock feed supplements in Canberra";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Canberra</h1>
-                    <p class="vpro-product-subtitle">The Dog Does the Work, the Bloke Does the Whistling</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Merino, Beef and Goat Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A kelpie runs across the backs of three hundred sheep as if they were a carpet. At the gate stands someone with his hands in his pockets, whistling twice. Ask him who is in charge here and he will nod at the dog. For sheep, beef and goat farms, stores, vets and importers that need a livestock feed supplement manufacturer in Canberra, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Tableland farms move stock between native pasture, improved clover paddocks, cereal stubble and drought rations in the course of a year. The rumen needs time to follow each change. For sheep, beef and goat farms, stores, vets and importers that need a livestock feed supplement manufacturer in Canberra, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Merino, crossbreds, Angus, Hereford and rangeland goats</li>
+                            <li><i class="fas fa-check"></i> For Merino, crossbred, Angus, Hereford and goat herds</li>
                             <li><i class="fas fa-check"></i> For native grass, clover, stubble, hay and grain</li>
-                            <li><i class="fas fa-check"></i> For drought feeding, weaning, trucking and wet winters</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For drought feeding, weaning and transport</li>
+                            <li><i class="fas fa-check"></i> Separate rumen, bloat, iron, bone and stress items</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Signals</h2>
-                    <p class="vpro-science-desc">Two short, one long.</p>
+                    <h2 class="vpro-science-title">Where Problems Usually Begin</h2>
+                    <p class="vpro-science-desc">Plan ahead for these three periods.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Come By</h3>
-                                <p>Round to the left: water.</p>
+                                <h3>Drought Rations</h3>
+                                <p>Hungry sheep can overeat grain within hours of the first feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Away</h3>
-                                <p>Round to the right: feed.</p>
+                                <h3>Spring Clover</h3>
+                                <p>Fresh, wet legume growth can cause sudden bloat in cattle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>That'll Do</h3>
-                                <p>Enough. Stop pouring.</p>
+                                <h3>Weaning</h3>
+                                <p>Young stock lose intake and become more open to worms and disease.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cast,<br>Lift, Drive</h2>
+      <h2>Change Feed<br>Without Setbacks</h2>
       <p>
-        Quietly behind the mob.
+        Keep a written schedule at the feed store.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cast</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Go wide. See the whole mob.
+          Vaccinate as advised, check water and provide hay before the change.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lift</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Move them gently on to new feed.
+          Raise the new feed in small, equal steps over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drive</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          At their pace, not yours.
+          Watch dung, appetite and shy feeders before the next step.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Working Wide, Moving Slowly</h2>
-                <p>A good dog goes out wide so that nobody panics. New feed should be brought in the same way. A livestock feed supplement manufacturer in Canberra's market has yeast, enzymes and rumen herbs to offer, assuming the importer obtains clearance for live organisms and plants. What it can't offer is a way of putting ewes on to barley in three days. In a drought grain poisoning kills more than hunger does. Start with fifty grams, go up slowly, feed hay with it, trail it out far enough that the shy ones get some.</p>
-                <p>Confinement feeding saves paddocks and soil. It calls for clean water, space at the trough, a plan for shy feeders, and somebody who looks every day. The supplement's further down that list.</p>
-                <p>Clover in spring means bloat in cattle, and in ewes other problems as well. Hay, timing, vet-recommended prevention. For mild cases our 100 ml bottle as labelled, if it's permitted here. Real distress: vet.</p>
-                <p>Stubble's got spilt grain in heaps and mouldy lupins now and then. Look first, then open the gate.</p>
-                <p>Trucking: rested, watered beforehand, not overfull, fit to load. A stress product doesn't make an unfit beast fit. Copper for sheep only by test, since here you find both, too little and too much, sometimes in adjacent paddocks.</p>
-                <p>Whistle up a ration. The kelpie has the day off, so the family's standing in for her. One's the dog, four are the mob, one's got the whistle, and at the far end of the yard there's a trough with barley, that's to say with jelly babies. Task: the mob's to arrive at the trough calmly, over fourteen steps. The dog's twelve and has watched too much television. She races off, barking, straight through the middle, and four sheep hurl themselves on the jelly babies. After ninety seconds one's lying on her back groaning. That's day three, says the grandfather drily, with four hundred grams. Second go. The whistle: come by. The dog goes round in a wide arc, all the way along the fence, and stops. The mob lifts its heads. One step. They get one jelly baby each and a handful of popcorn, that's the hay. Two steps. The smallest one, a shy feeder, stays standing at the back and doesn't get any, so the dog turns round, that's what makes her good, and brings her up on the other side, where there's a second trough. After fourteen steps they're all standing there, chewing, and nobody's groaning. That'll do, says the grandfather. The real kelpie's been lying in the shade with her chin on her paws, and has seen everything. For a first attempt, her tail seems to say, it was all right.</p>
-                <p>For minerals <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for poor doers <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for dairies <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement walks at heel. That'll do, girl.</p>
+                <h2>Rumen Care on Tableland Properties</h2>
+                <p>Most feeding accidents happen when people are short of time. A livestock feed supplement manufacturer in Canberra's market should explain the feeding plan before it describes yeast, enzymes or herbs. Sheep commonly begin with about 50 grams of grain per head and move up slowly over at least two weeks, with hay available. No additive allows that period to be skipped.</p>
+                <p>Containment feeding protects paddocks when rain fails. It also places many animals in a small area, so water flow, trough space, shade and drainage have to be right from the first day. Some sheep refuse to eat or are pushed away. Draft them off early and feed them separately. Grain diets also need calcium, which is often supplied as limestone.</p>
+                <p>Bloat can kill cattle quickly on lush clover or lucerne. Do not turn hungry animals into such paddocks, offer hay beforehand and inspect them often. Our 100 ml bloat product may be used for a mild case as the label and veterinarian direct. An animal with a tight left side and difficult breathing is an emergency.</p>
+                <p>Phalaris is a valuable tableland grass, but new shoots after a dry spell can cause staggers or sudden death. Farms with a history of trouble should ask an adviser about cobalt and grazing management. Hungry sheep should not go straight on to fresh regrowth. A general rumen product does not remove this risk.</p>
+                <p>Stubble gives useful feed after harvest, though its value falls once the spilled grain has been eaten. Check for grain piles, mouldy lupins and green summer weeds before opening the gate. Move stock before ground cover is lost, both for their condition and for the soil. Straw alone will not maintain growing or pregnant animals.</p>
+                <p>Only animals that are fit to travel should be loaded. Rest, water, quiet handling and the right loading density reduce stress far more than any product. Some of our stress items may support intake after arrival when used as labelled. Sheep must not receive cattle products containing copper unless their full mineral supply has been checked.</p>
+                <p>For daily minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for animals in recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milking cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should support a feeding change that has already been planned, and it can stop when dung, intake and behaviour are normal.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Canberra</h2>
-                <p>Tell a livestock feed supplement supplier in Canberra what's in the paddock, what's in the silo, and how many days of adaptation you've allowed. Fewer than fourteen, and we'll start there.</p>
-                <p>Stores should have grain feeding tables ready before the drought. A livestock feed supplement sells well in dry times, good advice even better.</p>
-                <p>Label for species in big letters: sheep aren't small cattle.</p>
-                <p>Others in the yard:</p>
+                <p>Describe the present feed, the new feed and the number of days available for the change. A livestock feed supplement supplier in Canberra may advise more days before suggesting any product.</p>
+                <p>Grain tables should be printed and ready before a dry season begins. A livestock feed supplement sold together with such a table is more likely to be used safely.</p>
+                <p>Store live yeast within its stated temperature and mark packs clearly by species.</p>
+                <p>Useful pages for mixed grazing farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Rural groups might develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock product with their brand</a>.</p>
+                <p>Regional feed businesses can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock or herd product of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Canberra</h2>
-                <p>Live yeast, enzymes and herbs all have to be declared and assessed before they travel. If you need a livestock feed supplement exporter in Canberra, start with species and ingredient questions.</p>
-                <p>The long paddock continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who played the dog? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and plant powders need individual declarations. If you need a livestock feed supplement exporter in Canberra, we can send the strain, source and carrier details for the importer to assess.</p>
+                <p>Further information is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To review a planned ration change, <a href="../contact-us.php" title="Contact Us">send us the outline</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

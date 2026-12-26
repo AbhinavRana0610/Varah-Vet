@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Canberra | Varah Healthcare";
-  $description = "Mineral mixture from India for Canberra cattle, goat and sheep farms, rural stores and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Canberra cattle, goat and sheep farms, rural stores and importers from Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Canberra,Mineral Mixture supplier in Canberra,Mineral Mixture exporter in Canberra,Third party manufacturing of mineral mixture in Canberra,Private label mineral mixture in Canberra";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Canberra</h1>
-                    <p class="vpro-product-subtitle">Some of the Oldest Soil on Earth, and It Shows</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Hand-Fed Stock on Tableland Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Elsewhere volcanoes and glaciers have freshly ploughed the ground. Here it has been lying in the sun for hundreds of millions of years while the rain carried off whatever was not bolted down. It is beautiful, it is red, and it has got very little left to give. For cattle, goat and sheep farms, stores and importers that need a mineral mixture manufacturer in Canberra, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many soils around the capital are old, acid and naturally low in phosphorus, and some districts are also short of selenium or other trace elements. Needs can differ between two paddocks on one farm. For cattle, goat and sheep farms, stores and importers that need a mineral mixture manufacturer in Canberra, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For native pasture, clover, hay, stubble and grain</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus, to be declared for entry</li>
-                            <li><i class="fas fa-check"></i> 1 to 20 kg, for hand feeding and small herds</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus, declared for import</li>
+                            <li><i class="fas fa-check"></i> Packs of 1 to 20 kg for hand feeding</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Is Left?</h2>
-                    <p class="vpro-science-desc">Dig a little.</p>
+                    <h2 class="vpro-science-title">Minerals to Check Locally</h2>
+                    <p class="vpro-science-desc">A general product does not cover every shortage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
                                 <h3>Phosphorus</h3>
-                                <p>Hardly any, in many places.</p>
+                                <p>Low in many unfertilised soils, with the effect depending on pasture and stock class.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cobalt, Selenium</h3>
-                                <p>Patchy. Test it.</p>
+                                <h3>Selenium</h3>
+                                <p>Shortage occurs in parts of the tablelands and can affect lambs and calves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Red Dust</h3>
-                                <p>Heaps. In your tea as well.</p>
+                                <h3>Magnesium</h3>
+                                <p>Older cows on short winter grass or cereals may need a special source.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dig,<br>Send Off, Read</h2>
+      <h2>Sample, Compare<br>and Feed</h2>
       <p>
-        The lab is open.
+        Laboratory results should come before the order.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dig</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Soil, plants, blood, liver.
+          Choose soil, plant, blood or liver tests with your adviser.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Send Off</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          With paddock names on.
+          Add up minerals from pasture, grain, licks and fertiliser.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Read</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Before opening any bag.
+          Weigh the daily amount and check that every animal gets a share.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Old Ground, Exact Answers</h2>
-                <p>Whole regions here only became farmland after somebody found out that a few grams of copper, cobalt or molybdenum per hectare were missing. In such a country a mineral mixture manufacturer in Canberra's market can't come along with general talk. What's lacking differs from ridge to creek. Soil and tissue tests, blood or liver samples from the vet, the ration on paper. Then compare: local licks, fertiliser, injections, and lastly an imported product, if it's been permitted.</p>
-                <p>Ours contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram plus vitamins and lactobacillus. As a general guide a cow gets 40 to 50 grams a day, a calf, goat or sheep 20 to 25. It fits hand-fed animals on hay and grain, goats and house cows for example. For ten thousand hectares it isn't meant.</p>
-                <p>Grain-fed sheep in confinement need calcium, that's known, usually as cheap limestone. Do the sums: often that's sufficient.</p>
-                <p>The bacteria and vitamins and their carriers must be declared to the biosecurity authority. If that's a hurdle, a simpler formula could be discussed.</p>
-                <p>Sheep and copper: in one district they're short of it, in the next they die of it, particularly where they graze certain clovers or heliotrope. Never add any without liver values.</p>
-                <p>Dig a hole. Everybody who has got something to say about minerals takes a spade and goes to the back paddock, at half past ten, with a hat on. One spit deep, that's twenty centimetres, that's roughly how far the story goes in which people occur. A bit of humus, roots, a bottle top from the days of the grandfather. Two spits: yellowish, hard, no worms. The spade rings. Three spits, now you're further back than the pyramids, and it's red, and there's nothing in it except red. Everyone's leaning on their handles and sweating. So that's what the grass grows out of, says the youngest. And that's what the cow eats. And we drink the milk. Nobody's put it so simply before. They fill two bags for the laboratory, one from the top, one from the middle, and write Back Paddock on it and not dirt, like last time. On the way home they talk about phosphorus as others do about cricket. Three weeks later the results are pinned to the fridge. Low, low, very low, all right, low. The adviser draws a plan: fertiliser for the clover, a lick for the cattle, made in town, and for the three goats in the house yard, on hay, a measured spoon of something with zinc. That could be ours. It's not much of a sale for a hole that size. The bottle top's on the windowsill. It still reads Tooth.</p>
-                <p>For milkers see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for mobs <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Only add mineral mixture where the letter from the lab says low. Fill in the hole, would you? The dog's fallen in.</p>
+                <h2>Mineral Decisions for Old and Acid Soils</h2>
+                <p>A mineral program should answer a local question. A mineral mixture manufacturer in Canberra's market cannot know whether a farm lacks phosphorus, selenium or nothing at all until samples have been tested. Fertiliser history, soil type and earlier health problems all help. A veterinarian or agronomist can choose the right test, because blood, liver, plant and soil results answer different questions.</p>
+                <p>The listed composition is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep and goats 20 to 25 grams. Compare these amounts with the complete diet before starting, particularly if other licks are in use.</p>
+                <p>This format is best suited to animals that are fed by hand. House cows, small beef herds, goats on hay and penned stock can receive a weighed amount every day. On large grazing areas, a local loose lick or fertiliser program is often more practical. A supplier who admits this will keep more customers than one who promises to suit everybody.</p>
+                <p>Selenium shortage may cause stiffness and weakness in young lambs and calves. It is confirmed by testing and corrected with a measured product under advice, since the gap between a useful dose and a harmful one is small. We do not list selenium as a main value, so our mixture should not be chosen for this purpose.</p>
+                <p>Sheep need particular care with copper. Some farms have too little, while others have a build-up, especially where certain clovers or liver-damaging weeds are eaten. Read every label and add the supply from pellets, licks and drenches. Never guess. Liver samples collected at slaughter can give a useful picture of the flock at low cost.</p>
+                <p>Grain-fed sheep and cattle usually need extra calcium, and ground limestone may be the cheapest source. A complete mixture makes sense when phosphorus, zinc or vitamins are also short. For cows near calving, the balance is different again, and a high calcium supply shortly before birth may be unsuitable. Ask a nutritionist to check that group separately.</p>
+                <p>Milking herds can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing mobs with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows at risk after calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture gives fair value when a test has shown the need and the daily amount is measured.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hand-fed ruminants with a tested gap</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Canberra</h2>
-                <p>Test results, ration, species and weight are what a mineral mixture supplier in Canberra has to see. If local lick does the job, it wins, on freight alone.</p>
-                <p>Stores could offer sampling bags free of charge. Mineral mixture gets sold afterwards to the right people, and they'll come back.</p>
-                <p>Ask for a version without live bacteria if entry's simpler that way, and have it assessed anew.</p>
-                <p>Further digging:</p>
+                <p>Laboratory results, species, body weight and the full ration are the best starting information. A mineral mixture supplier in Canberra can compare them with our listed values and say where the product falls short.</p>
+                <p>Small packs suit owners with a few goats or a house cow. Mineral mixture should be kept in its original bag, with the scoop inside and the batch code readable.</p>
+                <p>Put troughs under cover, because damp powder forms lumps and is refused.</p>
+                <p>Further pages for grazing and housed stock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, sheep and goats.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Store groups can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a hand-feeding mineral of their own</a>.</p>
+                <p>Stores can look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a hand-feeding mineral under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Canberra</h2>
-                <p>Each component's assessed before entry, and labels are checked for ruminant rules. If you need a mineral mixture exporter in Canberra, have the importer send us the list of questions.</p>
-                <p>The deeper layers are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did you find at three spits? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Phosphate source, vitamin carrier and bacterial strain should be on the importer's list of questions. If you need a mineral mixture exporter in Canberra, we can discuss a version without live bacteria where entry conditions require it.</p>
+                <p>The route from India is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare your test results with our formula, <a href="../contact-us.php" title="Contact Us">send them to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly. It suits hand-fed stock. Contact us as a mineral mixture exporter in Canberra if you supply small herds or goats.</p>
+                        <p>It is better suited to hand-fed stock. Contact us as a mineral mixture exporter in Canberra if you supply small herds or goats.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "Is it meant for large stations?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly. It suits hand-fed stock. Contact us as a mineral mixture exporter in Canberra if you supply small herds or goats."
+        "text": "It is better suited to hand-fed stock. Contact us as a mineral mixture exporter in Canberra if you supply small herds or goats."
       }
     }
   ]

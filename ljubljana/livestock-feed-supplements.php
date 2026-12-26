@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Ljubljana | Varah";
-  $description = "Livestock feed supplement range from India for Ljubljana importers, suckler, sheep and goat farms, shops and vets from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range from India for Ljubljana importers, suckler, sheep and goat farms. Varah Healthcare offers rumen and iron support.";
   $keyword = "Livestock Feed Supplements manufacturer in Ljubljana,Livestock Feed Supplements supplier in Ljubljana,Livestock Feed Supplements exporter in Ljubljana,Third party manufacturing of livestock feed supplements in Ljubljana,Private label livestock feed supplements in Ljubljana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Ljubljana</h1>
-                    <p class="vpro-product-subtitle">Hay Dries on a Rack With a Roof, and the Wind Does the Work</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Suckler Herds, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>They stand in every valley like huge ladders with hats on: two posts, twelve rails, shingles on top. The grass is hung up while it's still damp, bar by bar, from the bottom to the top. Then you go home, and the wind stays. For suckler, sheep and goat farms, shops, vets, mills and importers that need a livestock feed supplement manufacturer in Ljubljana, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Suckler cows, sheep and goats keep large areas of Slovenian hillside and karst pasture open. Their feed changes sharply between winter hay, spring grass, mountain grazing and autumn housing. Farms, shops, vets and importers in search of a livestock feed supplement manufacturer in Ljubljana can obtain rumen, bloat, iron, bone and stress support from VARAH HEALTHCARE, produced at Saharanpur in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For suckler cows, young stock, sheep and goats</li>
-                            <li><i class="fas fa-check"></i> For hay, haylage, steep meadows and forest edge</li>
-                            <li><i class="fas fa-check"></i> For turnout, alp, housing, lambing and transport</li>
+                            <li><i class="fas fa-check"></i> For hay, haylage, steep meadows and karst pasture</li>
+                            <li><i class="fas fa-check"></i> For turnout, mountain grazing, lambing and housing</li>
                             <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Hay Rack</h2>
-                    <p class="vpro-science-desc">Watch your head.</p>
+                    <h2 class="vpro-science-title">Seasonal Changes on Grassland Farms</h2>
+                    <p class="vpro-science-desc">Every move has its own nutritional risk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rails</h3>
-                                <p>One feed after another, in order.</p>
+                                <h3>April and May</h3>
+                                <p>Lush grass is low in fibre and can reduce magnesium supply to suckler cows.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Roof</h3>
-                                <p>Keep it dry. Half the battle.</p>
+                                <h3>Summer</h3>
+                                <p>Animals on mountain pasture need healthy feet, water, salt and tick control.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wind</h3>
-                                <p>Time. It costs nothing.</p>
+                                <h3>Late Autumn</h3>
+                                <p>Return to hay or silage and shared housing favour coughs and parasites.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hang,<br>Air, Fetch</h2>
+      <h2>Spread Changes<br>Over Several Weeks</h2>
       <p>
-        Bottom rail first.
+        One new factor at a time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hang</h3>
+        <h3>Step 1: Schedule</h3>
         <p>
-          Bring in good forage.
+          Write turnout, weaning, transport and treatments on one calendar.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Air</h3>
+        <h3>Step 2: Separate</h3>
         <p>
-          Give the rumen time.
+          Leave several days between events that cause stress.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fetch</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Take what is ready.
+          Use a rumen or stress product only during the planned period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Let the Wind Do Some of It</h2>
-                <p>The hay rack's a patient invention for a rainy country. You don't fight the weather, you hang things up out of its way. A livestock feed supplement manufacturer in Ljubljana's market would like rumens to be treated like that too: hang new feed on the bottom rail, a bit more each day, and leave the microbes to it. Yeast, enzymes and herbs may help in such weeks, if the importer has cleared strains and plants.</p>
-                <p>In April the wet green's tempting. Hay beforehand, two hours to start with, and magnesium for sucklers with calves on the vet's plan, since grass staggers strike within hours.</p>
-                <p>Moving up to the alp's a change of feed, of weather and of company all at once. Feet, vaccinations, horn flies, and only sound animals go up.</p>
-                <p>Sheep and goats in the rain get worms and foot rot. Look at eyelids and hooves, don't treat everything, rotate the pasture.</p>
-                <p>Bloat with gasping's one for the vet. The 100 ml bottle's for mild cases, if the label and local clearance permit it. Copper and sheep: always check. Bluetongue: vaccinate as advised, report suspicion.</p>
-                <p>Hang things up. Between two apple trees you stretch five lines, one above the other, and put the washing basket full of slips beside them. On the slips is everything that's going to change this spring: grass instead of hay, new paddock, bull in, calves tagged, concentrate off, lorry on the 12th of May. Normally it all happens in one week. That's a heap of wet grass on the ground, it's getting warm inside, smell it. Now hang it up, bottom line first, one slip per line and week. Grass, two hours. A week of wind. Then the new paddock. Then the calves. By the third line someone complains that the bull can't wait. All right, he's hung up higher, but then the lorry has to be moved. You ring the haulier. He's got a gap on the 26th, no problem at all, it's just that nobody had ever asked him. On the fourth line, next to grass all day, there's room for a clothes peg: that's a rumen product, if one's wanted, for ten days. Pegs hold on, they don't dry anything. Go home and leave the wind to it. In June, when it's all dry, take it down and see what fell off anyway. Usually it's a sock. The old people know from the sound of the shingles when it's going to rain. The young ones have an app, and the hay's getting wet just as it always did.</p>
-                <p>For grams there's <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for the weak <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's a peg on the line. What's hanging on the bottom rail?</p>
+                <h2>Rumen Care on Meadows, Karst and Mountain Pasture</h2>
+                <p>Rumen microbes need about two to three weeks to adjust to a new ration. A livestock feed supplement manufacturer in Ljubljana's market can offer yeast, enzymes or herbs for that period, but none of them replaces time. Feed hay in the morning, let animals graze for a short period and extend it each day. Loose dung and falling rumination are signs to slow down.</p>
+                <p>Suckler cows with young calves are most exposed to grass staggers in cool, wet spring weather. Magnesium has to be supplied every day because the body cannot store enough of it for quick use. Ask the vet for a suitable plan before turnout. A cow that staggers, trembles or goes into convulsions needs emergency treatment.</p>
+                <p>Only sound animals should be taken to mountain pasture. Trim hooves in good time, examine new purchases, update vaccinations and leave thin or lame stock near the farm. Transport and mixing with other herds are stressful enough. Travel shortly after a sudden change of feed should be avoided.</p>
+                <p>Wet summers encourage foot rot and stomach worms in sheep and goats. Checking eyelid colour, body condition and faecal samples helps to select the animals that need treatment. Treating the entire flock by routine encourages resistant worms. Pasture rotation and dry standing areas support the same goal.</p>
+                <p>Bloat develops quickly on young clover and after hungry animals break into feed stores. The 100 ml product is only for the situations described on its label. A swollen left side together with difficult breathing is life-threatening and requires a vet immediately. Prevention with roughage and restricted access is always the better course.</p>
+                <p>Karst flocks may have to manage with dry vegetation and little water in late summer. Energy and protein can then be more limiting than trace elements. Before adding a mineral or tonic, compare grazing pressure, water supply and condition of the ewes. Reducing stocking or feeding hay may be the correct answer.</p>
+                <p>Daily mineral supply is described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery support under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should accompany a well-planned change and end when dung, appetite and rumination are normal.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Ljubljana</h2>
-                <p>Your five lines, with dates and species, are the best enclosure for a letter to a livestock feed supplement supplier in Ljubljana.</p>
-                <p>Shops in alpine valleys sell in April and October. A livestock feed supplement that's cleared in July waits for a year.</p>
-                <p>Name the strain you're allowed to use, if you know it.</p>
-                <p>On the other rails:</p>
+                <p>List the species, head count, grazing area and next feed change. A livestock feed supplement supplier in Ljubljana can calculate the amount from dose and days instead of guessing by pack size.</p>
+                <p>Shops should store cattle and sheep products separately. Each livestock feed supplement sold for sheep needs a copper check and a label that clearly includes the species.</p>
+                <p>Avoid heat for yeast products and moisture for every powder.</p>
+                <p>Other products for grassland farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Grazing associations could discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an alpine pack</a>.</p>
+                <p>Mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded line for ruminants</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Ljubljana</h2>
-                <p>Each micro-organism, enzyme and herb in it is looked up by the importer before he says yes. If you need a livestock feed supplement exporter in Ljubljana, ask for the list in good time before spring.</p>
-                <p>The next rack is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What fell off? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbal ingredients and microbial strains require exact identification for the importer's review. If your company needs a livestock feed supplement exporter in Ljubljana, we can send this information with the draft specification.</p>
+                <p>See how orders are prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>With your turnout or housing dates, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I prevent grass staggers in sucklers?</span>
+                        <span>How can grass staggers be avoided in suckler cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With magnesium on the vet's plan, hay beforehand and no stress. Treatment is an emergency for the vet.</p>
+                        <p>Supply magnesium daily as your vet advises, feed hay before grazing and avoid stress. A cow with convulsions is an emergency.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which animals should not go up to the alp?</span>
+                        <span>Which animals should not go to mountain pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Lame, thin, untested or freshly bought ones. Give them time or keep them below.</p>
+                        <p>Lame, thin, sick or recently purchased animals. Give them time to recover or keep them near the farm.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may support it, but the two weeks remain. A livestock feed supplement supplier in Ljubljana should not shorten them.</p>
+                        <p>It may support the change, but two to three weeks are still needed. A livestock feed supplement supplier in Ljubljana should not advise less.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should I deworm all sheep before turnout?</span>
+                        <span>Should all sheep be dewormed before turnout?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Test first and treat by result. Contact us as a livestock feed supplement exporter in Ljubljana about feed products only.</p>
+                        <p>Test first and treat according to the result and veterinary advice. Contact us as a livestock feed supplement exporter in Ljubljana about nutritional products only.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I prevent grass staggers in sucklers?",
+      "name": "How can grass staggers be avoided in suckler cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With magnesium on the vet's plan, hay beforehand and no stress. Treatment is an emergency for the vet."
+        "text": "Supply magnesium daily as your vet advises, feed hay before grazing and avoid stress. A cow with convulsions is an emergency."
       }
     },
     {
       "@type": "Question",
-      "name": "Which animals should not go up to the alp?",
+      "name": "Which animals should not go to mountain pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lame, thin, untested or freshly bought ones. Give them time or keep them below."
+        "text": "Lame, thin, sick or recently purchased animals. Give them time to recover or keep them near the farm."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Does a rumen product speed up the change to grass?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may support it, but the two weeks remain. A livestock feed supplement supplier in Ljubljana should not shorten them."
+        "text": "It may support the change, but two to three weeks are still needed. A livestock feed supplement supplier in Ljubljana should not advise less."
       }
     },
     {
       "@type": "Question",
-      "name": "Should I deworm all sheep before turnout?",
+      "name": "Should all sheep be dewormed before turnout?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Test first and treat by result. Contact us as a livestock feed supplement exporter in Ljubljana about feed products only."
+        "text": "Test first and treat according to the result and veterinary advice. Contact us as a livestock feed supplement exporter in Ljubljana about nutritional products only."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Astana | Varah";
-  $description = "Dairy cattle feed supplements from India for Astana dairy complexes, family farms and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements supplier in Astana: Varah Healthcare, India, offers energy, calcium, udder and breeding support for winter herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Astana,Dairy Cattle Feed Supplements supplier in Astana,Dairy Cattle Feed Supplements exporter in Astana,Third party manufacturing of dairy cattle feed supplements in Astana,Private label dairy cattle feed supplements in Astana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Astana</h1>
-                    <p class="vpro-product-subtitle">Tea With Milk, and Then Seven More</p>
+                    <p class="vpro-product-subtitle">Winter Feeding, Calving and Fertility Support for Kazakh Dairy Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A guest here is given tea with milk, and the cup is filled only halfway, so that somebody has the pleasure of filling it again. Eight refills are normal. The cow is doing her sums. For dairy complexes, family farms and importers that need a dairy cattle feed supplements manufacturer in Astana, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy cows in northern Kazakhstan depend on conserved forage for a large part of the year, and some farms work with imported breeding stock that has to adapt to the climate. A sound barn and a tested ration come before any additive. For dairy farms, household cow owners, vets and importers that need a dairy cattle feed supplements manufacturer in Astana, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For large barns and single house cows</li>
                             <li><i class="fas fa-check"></i> For hay, haylage, silage, barley and oilcake</li>
                             <li><i class="fas fa-check"></i> For winters indoors and short bright summers</li>
-                            <li><i class="fas fa-check"></i> Matched to stage, forage and litres</li>
+                            <li><i class="fas fa-check"></i> Matched to forage tests and lactation stage</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Why the Cup Is Half Full</h2>
-                    <p class="vpro-science-desc">There is a theory of feeding in it.</p>
+                    <h2 class="vpro-science-title">Winter Barn Priorities</h2>
+                    <p class="vpro-science-desc">These protect intake more than any product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>It Stays Hot</h3>
-                                <p>Fresh feed, small and often.</p>
+                                <h3>Unfrozen Water</h3>
+                                <p>Heated or circulating drinkers must supply every cow throughout the night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Someone Pays Attention</h3>
-                                <p>The one who pours sees everything.</p>
+                                <h3>Controlled Air</h3>
+                                <p>A high outlet removes moisture while side walls stop wind at cow level.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>There Is More</h3>
-                                <p>Never let the trough say no.</p>
+                                <h3>Regular Feed Delivery</h3>
+                                <p>Feed within reach at all hours supports steady rumination.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pour,<br>Look, Pour Again</h2>
+      <h2>Settling Imported<br>Heifers</h2>
       <p>
-        Hospitality for ruminants.
+        Adaptation takes patience and good records.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pour</h3>
+        <h3>Step 1: Receive</h3>
         <p>
-          Feed at fixed hours.
+          Provide rest, water, familiar hay and a clean quarantine area.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          Who came, who hung back?
+          Introduce local forage and concentrate over two to three weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour Again</h3>
+        <h3>Step 3: Prepare</h3>
         <p>
-          Push up before they have to ask.
+          Review body condition and minerals well before first calving.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Milk Production Through a Long Winter</h2>
-                <p>For six months the barn is the whole world, and forage put up in seven hectic weeks has to hold it together. A dairy cattle feed supplements manufacturer in Astana's market begins with that hay. Was it cut at flowering or in despair? Test it. If energy or protein is short, correct the ration, and only then look at whether a fat, yeast or mineral product closes a measured gap.</p>
-                <p>Closing up a barn against the cold is tempting, and wrong if you do it totally. Cows produce heat and water by the bucket. Keep the ridge open and stop draughts low down. If there's frost inside on the roof, the lungs already know about it.</p>
-                <p>Imported heifers come with high expectations and thin coats. Give them time to get used to things, soft bedding, tested water and a ration that rises in steps. Dairy cattle feed supplements can't shorten homesickness, but regular feeding does.</p>
-                <p>Teats chap in icy air. Dry them well, use suitable dips and don't send wet udders into the wind. Clean, dry bedding and correct milking prevent more mastitis than any powder, although an udder product might accompany a vet's plan.</p>
-                <p>In spring the pasture comes all at once. Introduce it over two weeks, with hay in the morning. A rumen that's lived on silage since October can't simply be told that it's May.</p>
-                <p>Pour tea for the herd. Appoint a host for a day, somebody with patience, and give them a stool, a pot of tea and the feeding passage. Whenever a cow comes to the trough, a stroke goes down beside her number. Whenever she arrives and finds nothing within reach, a drop of milk goes into the host's cup. By evening look at the cup. If the tea's still dark, the barn is well run. If it's as pale as a morning in January, then guests were sent away hungry all day long, mostly young ones, mostly by the old ones at the far end. Push the feed up twice more, take out one bully, and pour again next week. The colour of the tea is read out at the staff meeting. It's an unusual indicator, but everybody understands it, right up to the director. And whoever was host may drink the result. That sharpens the eye wonderfully.</p>
-                <p>Steady minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, risky calvings at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen changes at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Offer dairy cattle feed supplements half a cup at a time, and watch. The kettle is on. Of course it is.</p>
+                <h2>Stable Milk Yield Under Severe Winter Conditions</h2>
+                <p>Forage quality differs widely because rainfall and harvest conditions change from year to year. A dairy cattle feed supplements manufacturer in Astana's market should ask for hay, haylage and silage results before talking about fat or yeast. If hay was cut after flowering, protein and energy may both be low. Better forage allocation can solve part of the problem by reserving the best lots for fresh cows.</p>
+                <p>Extra energy is needed to maintain body temperature in extreme cold, especially if a cow is thin, dirty or exposed to wind. Increase the diet in measured steps. Protected fat may help a high-yield group when fibre is adequate. A sudden rise in barley creates the danger of acidosis, and feeding more grain does not compensate for frozen drinkers.</p>
+                <p>Water deserves daily testing by eye and hand. Check the far end of each line in the early morning, when freezing is most likely. Milk falls quickly if cows cannot drink after milking. Where wells are salty, a laboratory analysis is needed too, because dissolved minerals affect intake and must be included in the ration.</p>
+                <p>Imported heifers may have a higher genetic potential than the farm's feed can support in the first year. Pushing for immediate yield can lead to weight loss, disease and poor fertility. Group them separately, observe feeding behaviour and let the veterinarian plan vaccinations and quarantine. Supplements can follow the ration, but they do not replace adaptation.</p>
+                <p>Cold, dry wind causes teat skin to crack. Dry teats completely before cows leave the parlour and discuss a winter dip with the vet. Mastitis requires testing and suitable treatment. The udder product we supply is a feed supplement, so it should not be presented to staff as an alternative to this procedure.</p>
+                <p>Fertility work becomes harder in short daylight. Use lamps long enough to allow proper observation, keep passages free from ice and record every sign of heat. Thin cows and cows with uterine disease need an examination. A breeding or uterine supplement should be tied to that finding and stopped at the agreed date.</p>
+                <p>For daily minerals open <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for forage changes <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be selected for one group at a time and assessed with milk, condition and health records.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to long housed winters</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Astana</h2>
-                <p>Complexes should send forage analyses, groups, litres and water temperature. A dairy cattle feed supplements supplier in Astana can calculate per cow and per day, and then per winter.</p>
-                <p>Family farms can send a photo of the hay and a description of the cow. Dairy cattle feed supplements for one cow ought to come in one small pack, not on a pallet.</p>
-                <p>Fix delivery for autumn, and keep a month in hand for blizzards.</p>
-                <p>Served with the tea:</p>
+                <p>We need the breed, stage, average yield and main forages of the herd. A dairy cattle feed supplements supplier in Astana can then send values that your nutritionist can place in the winter ration.</p>
+                <p>Owners of one or two cows should describe the daily amount of hay, grain and milk. Dairy cattle feed supplements for household use need small sealed packs and an exact measure.</p>
+                <p>Reserve heated shelf space before ordering liquid items.</p>
+                <p>Continue with these dairy topics:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in hay rations.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders after calving, on advice.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and pasture turnout.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all kinds of stock.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairy groups may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
+                <p>Milk companies may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-label supplements for their farmers</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Astana</h2>
-                <p>India's tea is milky too, and we are prepared to discuss that at length. If you need a dairy cattle feed supplements exporter in Astana, attach the hay test and the importer's conditions.</p>
-                <p>Everything else is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What colour was the tea? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer examines ingredient origin, additive category and claims for products given to milking cows. If you need a dairy cattle feed supplements exporter in Astana, ask for these data before choosing transport.</p>
+                <p>Further steps are shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To discuss a winter ration, <a href="../contact-us.php" title="Contact Us">send your forage results</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Over about two weeks, starting with short grazing after hay. Watch dung, milk and bloat signs each day.</p>
+                        <p>Over two to three weeks, starting with short grazing after hay. Watch dung, milk and signs of bloat every day.</p>
                     </div>
                 </div>
 
@@ -310,7 +310,7 @@
       "name": "How should cows be moved to spring pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Over about two weeks, starting with short grazing after hay. Watch dung, milk and bloat signs each day."
+        "text": "Over two to three weeks, starting with short grazing after hay. Watch dung, milk and signs of bloat every day."
       }
     },
     {

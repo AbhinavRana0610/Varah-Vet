@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Kabul | Varah";
-  $description = "Animal nutrition supplements from India for Kabul vets, medicine traders, farms and importers from Varah Healthcare: iron, liver, vitamins and energy.";
+  $description = "Animal nutrition supplements from India for Kabul clinics, veterinary shops, farms and importers. Varah Healthcare offers iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Kabul,Animal Nutrition Supplements supplier in Kabul,Animal Nutrition Supplements exporter in Kabul,Third party manufacturing of animal nutrition supplements in Kabul,Private label animal nutrition supplements in Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">The First Cup Is Sweet, and Nobody Talks Business Before the Third</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Clinics and Veterinary Shops</p>
 
                     <div class="vpro-product-features">
-                        <p>Green tea with cardamom, a dish of almonds and raisins, a cushion at your back. You ask after the family, the road, the snow. Only when the glass has been turned over does someone mention why they came. For vets, traders, farms and importers that need an animal nutrition supplements manufacturer in Kabul, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Veterinary shops in Kabul receive owners who describe a sick animal that is still at home, sometimes many hours away. The seller has to decide whether a supplement is suitable or whether the animal needs an examination first. For clinics, veterinary shops, farms and importers that need an animal nutrition supplements manufacturer in Kabul, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary field units, clinics and traders</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, donkeys and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After illness, worms, a hard winter or lambing</li>
-                            <li><i class="fas fa-check"></i> Three cups before the bottle</li>
+                            <li><i class="fas fa-check"></i> For clinics, field units and veterinary shops</li>
+                            <li><i class="fas fa-check"></i> For the species named on each label</li>
+                            <li><i class="fas fa-check"></i> After illness, worms, a hard winter or birth</li>
+                            <li><i class="fas fa-check"></i> Simple directions for the person at the counter</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Samovar</h2>
-                    <p class="vpro-science-desc">Sit, please.</p>
+                    <h2 class="vpro-science-title">Questions Every Seller Should Ask</h2>
+                    <p class="vpro-science-desc">The answers show whether a sale is right.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Cup</h3>
-                                <p>How long, how many, what signs?</p>
+                                <h3>Animal</h3>
+                                <p>Species, age, weight and whether it is pregnant or in milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Cup</h3>
-                                <p>What does the vet say?</p>
+                                <h3>Duration</h3>
+                                <p>Sudden illness needs a vet. Slow weight loss calls for a dung test.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Cup</h3>
-                                <p>Now, perhaps, a product.</p>
+                                <h3>Number Affected</h3>
+                                <p>Several sick animals may point to infection, poisoning or lack of feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Listen, Pour</h2>
+      <h2>From Shop Counter<br>to Safe Use</h2>
       <p>
-        No hurry.
+        A short routine for each customer.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Refer</h3>
         <p>
-          Take time with the animal.
+          Send urgent and unclear cases to a veterinarian.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Match</h3>
         <p>
-          To breath, belly and owner.
+          Choose a product for recovery only after treatment is under way.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: Instruct</h3>
         <p>
-          The label's amount, no more.
+          Write the daily amount and the last day of use on the pack.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Ask Before You Pour</h2>
-                <p>When somebody has walked for two hours with a sick goat to the bazaar, he doesn't want to go home with empty hands. An animal nutrition supplements manufacturer in Kabul's market knows this scene and still has to say: first the questions. Has it got a fever? Is it coughing, does it have scours, how are the others? If a vet or trained field worker is within reach, they should see the animal before anything is poured.</p>
-                <p>After treatment, support is useful. Iron after heavy worms or loss of blood, liver care after flukes, vitamins and energy at the end of a lean winter while the new grass is still short. Always for a set number of days.</p>
-                <p>At the end of winter whole flocks are weak, and the cause is an empty loft. Then fodder helps, even if only a little, given to the pregnant and the young first.</p>
-                <p>Donkeys carry what others only talk about. Look at back, hooves and teeth, and let them rest. Give them only things that have equines on the label.</p>
-                <p>Anthrax, brucellosis and Congo fever can kill people as well. Don't open an animal that died suddenly, wear gloves when dealing with ticks and births, and report it.</p>
-                <p>Drink three cups. Put a carpet in the shop or clinic, a teapot and three glasses, and take turns at being the customer with the goat. The rule for the seller is that hands stay on the glass until the third cup has been drunk. During the first one he may only ask how it began. The customer tells him about the snow, a cousin, the price of straw, and somewhere in the middle, in a subordinate clause, that all the kids have scours. There it is. Anybody who had jumped up and gone to the shelf would've missed that. During the second cup he asks what has already been given. A powder from the neighbour, red. How much? A handful. And another thing, white, meant for people. Now the seller puts down his glass and has to breathe deeply, since that also belongs to the answer. With the third cup they decide together: the kids go to the vet, today, with the two bags in their pocket so the vet can see them. The goat herself is thin but well, and she gets something for ten days, with ten lines on a slip of paper, one of which is crossed out every day. She'd have got that without tea too, but then nobody would have asked about the kids. Turn your glasses over. How long did it take? A quarter of an hour. In that time the shop next door sold four bottles, and tomorrow three of those people will be back and complain. The tea has gone cold. Pour out a fourth, for each other.</p>
-                <p>Healthy animals need <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements come after the third cup. Have an almond.</p>
+                <h2>Responsible Sale of Recovery Supplements</h2>
+                <p>A customer who has travelled far may expect to leave with a bottle in any case. An animal nutrition supplements manufacturer in Kabul's market should support sellers who sometimes say no. When the animal has fever, breathing trouble, bloody diarrhoea or cannot stand, a tonic wastes valuable time. A phone number for a clinic or veterinary field unit is then the most useful thing to hand over.</p>
+                <p>Late winter is the weakest season for many flocks. Animals come through several months of straw in poor condition, and ewes are close to lambing. Here the cause is usually lack of feed. Bran, good hay or a suitable cake for pregnant and young stock will do more than vitamins given on an empty stomach.</p>
+                <p>After worms, fluke or blood loss, iron and liver support can help during recovery. The parasite has to be treated first, with a product and dose chosen by weight. Pale eyelids that do not improve within the time set by the veterinarian call for another examination, because the first treatment may not have worked.</p>
+                <p>Human vitamins should not be given to animals without veterinary advice. Strength, added ingredients and dose are different. The same rule applies to injections bought without a diagnosis. Shops should keep supplements, medicines and disinfectants on separate shelves, so that a similar bottle is not taken by mistake.</p>
+                <p>Personal safety belongs in every conversation. Anthrax, brucellosis and Crimean-Congo haemorrhagic fever can infect people. Nobody should open or eat an animal that died suddenly. Gloves are needed for births, abortions and tick removal, and suspicious deaths have to be reported to the veterinary service.</p>
+                <p>Vitamin products lose strength when they stand in a sunny window. Store them in a cool, dark place and sell the oldest suitable batch first. Do not accept opened packs back into stock. A simple list with product, batch and customer helps if a question comes later.</p>
+                <p>Once an animal is eating normally, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> may support its regular ration. Animal nutrition supplements should end on the date that was agreed when treatment began.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Kabul</h2>
-                <p>Field units can tell an animal nutrition supplements supplier in Kabul about species, common recovery cases, travel distances and the language of the leaflet.</p>
-                <p>Traders should keep animal products apart from medicines for people. Animal nutrition supplements look alike to someone in a hurry.</p>
-                <p>Protect liquids from frost and vitamins from summer heat.</p>
-                <p>On the tray:</p>
+                <p>Veterinary shops can send us their usual requests, preferred bottle sizes and yearly volume. An animal nutrition supplements supplier in Kabul can help them choose a few products with different purposes, so that staff do not confuse them.</p>
+                <p>Clinics may prefer to review composition first. Animal nutrition supplements should always be compared with any vitamins or minerals that the animal already receives.</p>
+                <p>Keep the directions with the bottle until the last dose.</p>
+                <p>Products for the regular ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Veterinary groups might consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
+                <p>Clinics can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Kabul</h2>
-                <p>The importer asks if an item is feed or medicine, and the buyer's advisers whether it may be traded. If you need an animal nutrition supplements exporter in Kabul, bring both answers along.</p>
-                <p>After tea there's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>What came out in the second cup? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some formulas may be classed as veterinary products instead of feed. The importer has to settle that question. An animal nutrition supplements exporter in Kabul should wait for this decision and for the buyer's legal clearance.</p>
+                <p>More information is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Want to review a composition? <a href="../contact-us.php" title="Contact Us">Ask us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My flock is weak in March. What helps?</span>
+                        <span>What helps a flock that is weak in March?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fodder first, for pregnant and young animals before the rest. An animal nutrition supplements supplier in Kabul should not sell bottles against hunger.</p>
+                        <p>Feed for pregnant and young animals first. An animal nutrition supplements supplier in Kabul should not sell bottles in place of fodder.</p>
                     </div>
                 </div>
 
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "My flock is weak in March. What helps?",
+      "name": "What helps a flock that is weak in March?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fodder first, for pregnant and young animals before the rest. An animal nutrition supplements supplier in Kabul should not sell bottles against hunger."
+        "text": "Feed for pregnant and young animals first. An animal nutrition supplements supplier in Kabul should not sell bottles in place of fodder."
       }
     },
     {

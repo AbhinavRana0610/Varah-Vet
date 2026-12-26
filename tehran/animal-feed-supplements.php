@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Tehran | Varah";
-  $description = "Animal feed supplements from India for Tehran importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Tehran importers, feed mills and farm groups. Varah Healthcare makes cattle, sheep, goat and poultry products.";
   $keyword = "Animal feed supplements manufacturer in Tehran,Animal feed supplements supplier in Tehran,Animal feed supplements exporter in Tehran,Third party manufacturing of animal feed supplements in Tehran,Private label animal feed supplements in Tehran,Veterinary feed supplements Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">One Street Runs From the Railway Station Right Up to the Foot of the Mountains, With Plane Trees All the Way, and the First Question Is Where You Want to Get Off</p>
+                    <p class="vpro-product-subtitle">A Supplement Range for Tehran Importers, Feed Mills and Commercial Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Down there it's hot and smells of iron, up there somebody's selling boiled broad beans and there's snow above your head. In between lie eighteen kilometres, thousands of trees, bookshops, shoe shops, a park. A bus goes the whole way. An old man's sitting at the front and tells everyone who gets on what comes next, whether they ask or not. For importers, feed mills and farms that need an animal feed supplements manufacturer in Tehran, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Purchasing decisions for many Iranian feed businesses are made in Tehran, although the feed is used across a country with cold plateaus, dry plains and humid northern lowlands. For importers, feed mills and farm groups that need an animal feed supplements manufacturer in Tehran, VARAH HEALTHCARE makes cattle, sheep, goat and poultry supplements at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For dairies, mountain sheep, goats, beef and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, legal checks first, by the buyer</li>
-                            <li><i class="fas fa-check"></i> Know your stop</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, farm groups and vets</li>
+                            <li><i class="fas fa-check"></i> Cattle, sheep, goat and poultry products</li>
+                            <li><i class="fas fa-check"></i> Technical data for your nutritionist</li>
+                            <li><i class="fas fa-check"></i> Formula and pack agreed before production</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Front of the Bus</h2>
-                    <p class="vpro-science-desc">Next stop: water.</p>
+                    <h2 class="vpro-science-title">Information That Shapes the Selection</h2>
+                    <p class="vpro-science-desc">A purchasing office and a farm manager both need these facts.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Station</h3>
-                                <p>Feed and water. Everybody starts here.</p>
+                                <h3>Production System</h3>
+                                <p>A dairy with several hundred cows needs bulk packs and exact nutrient values.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stops</h3>
-                                <p>Protein, energy, minerals, health, housing.</p>
+                                <h3>Main Feeds</h3>
+                                <p>Maize silage, lucerne, barley, straw and oilseed meals each leave different gaps.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Snow at the Top</h3>
-                                <p>A supplement. Some have to go that far.</p>
+                                <h3>Region of Use</h3>
+                                <p>A product for the dry plateau may need other storage advice than one for the north.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Board,<br>Ride, Alight</h2>
+      <h2>How Buyers Can<br>Compare Offers</h2>
       <p>
-        Hold on tight.
+        Use the same questions for every manufacturer.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Board</h3>
+        <h3>Step 1: Contents</h3>
         <p>
-          Begin with what they're eating today.
+          Compare nutrient amounts per kilogram and not only ingredient names.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ride</h3>
+        <h3>Step 2: Daily Cost</h3>
         <p>
-          Go through each need in its order.
+          Divide the price of a pack by the number of daily portions.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Alight</h3>
+        <h3>Step 3: Evidence</h3>
         <p>
-          Get off where something's really missing.
+          Ask for the batch analysis, specification and storage conditions.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Are You Getting Off?</h2>
-                <p>Most people want to go right up to the top. An animal feed supplements manufacturer in Tehran's market asks at each stop first. Water: how salty is it, how deep is the well? Fodder: maize silage, lucerne, straw, and how much of it's straw? Protein: soya's dear, cottonseed, rapeseed. Shade: thirty-eight degrees on the plain in July.</p>
-                <p>On the way things get sorted out by themselves. One farm gets off at the water already, another at worms. For a third there's still a gap at the end: phosphorus on dry range, vitamins in winter, something for the liver after a doubtful load of maize.</p>
-                <p>Then we've got something, one item, and we'd like you to be able to say in one sentence what it's for.</p>
-                <p>Before that, though: your side has law, sanctions, bank, insurance and transport checked by its own advisers. We check separately whether we may and can supply. Only then does the veterinary organisation come into it, with registration, papers and a label in Persian. Halal evidence has to be asked for item by item.</p>
-                <p>Horses, camels, fish and bees: nothing on our labels.</p>
-                <p>All aboard! In the garden there are eleven chairs, one behind the other, the uncle's at the wheel, that's a pan lid. The sheep, that's the nephew in a fur hat, is sitting by the window with a ticket. To the top! he calls. Next stop, says the grandmother, water. She holds up a glass. The nephew tastes it: eugh, salty. Two people get off, they've got to see to the well. Next stop: straw. The girl's reading off the bale: nothing in it. The aunt gets off with a fork. Next stop: worms. The vet looks into the hat, in the hat it's all right. On we go. The uncle's making the noise of the engine, he's running out of breath, it's uphill. Next stop, says the vet, and she's counting on her fingers, phosphorus. The nephew puts his hand up. Me! She gives him a small bag, there's a number on it, how much a day, till when. And the snow? he asks. There's nothing up there for you, says the grandmother. There's a man selling beans. They ride up all the same, just like that. A widow took that bus every Thursday, from one end to the other, forty years long. She never got off up there. She looked out at the trees. The driver, he was the third by now, once asked her why. My husband planted them, she said. From here, and she pointed, to there.</p>
-                <p>A few stops: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are near the end of the line. Which stop's yours?</p>
+                <h2>Selecting Supplements for Different Farm Types</h2>
+                <p>Large farms rarely buy a supplement because of its name. Their nutritionist wants numbers that can be entered into a ration program. An animal feed supplements manufacturer in Tehran's market should therefore send the composition first and the brochure second. Percent, milligrams per kilogram and international units have to be written clearly, since a misplaced decimal can change a dose tenfold.</p>
+                <p>Smaller farms need the same accuracy in a simpler form. A scoop size, the number of animals served by one pack and a clear warning about unsuitable species are more useful than a long technical page. One product may need two instruction sheets for these two groups of customers.</p>
+                <p>Water should be examined early. Wells in dry districts can be high in salt, and this affects both intake and the amount of salt that may be added to feed. A simple water analysis can explain poor appetite that no powder would correct.</p>
+                <p>Feed costs lead some farms to use by-products such as bran, beet pulp, cottonseed meal or dry bread. Each has a place when it is clean and limited to a sensible amount. Mouldy material must be rejected. When a cheaper feed enters the ration, minerals, protein and energy should be recalculated on the same day.</p>
+                <p>The importer is responsible for registration, permitted ingredients, the Persian label and any claim made to customers. The competent authority decides whether a product may be sold. We provide data for that review and make no statement about approval. If halal evidence is required, ask about each item separately.</p>
+                <p>Stock planning belongs to the purchase as well. Compare remaining shelf life with expected monthly sales, and rotate goods by batch. A slow product with a short date can cost more than it earns.</p>
+                <p>Review the choice twice a year. Forage quality, herd size and market prices change, and a product that was useful in winter may have no purpose in summer. Remove items that nobody can justify with a record.</p>
+                <p>Ruminant keepers will find daily minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and digestive support under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while bird products are listed under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements should answer one question that has been confirmed by a test, a record or a veterinarian.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Tehran</h2>
-                <p>Water, fodder, protein, health: an animal feed supplements supplier in Tehran calls the stops out loud. Then species, head, importer, and the state of the legal checks.</p>
-                <p>Dealers might hang up a map of the line in the shop. Animal feed supplements come after the worms there.</p>
-                <p>Dry, shaded, dated.</p>
-                <p>Along the same street:</p>
+                <p>Your first message can be short: company, importer, species, intended product and yearly quantity. With that, an animal feed supplements supplier in Tehran is able to propose a formula sheet for each item.</p>
+                <p>Groups with several farms may prefer one specification for all locations. Animal feed supplements bought this way are easier to test, store and compare.</p>
+                <p>Keep a sealed reference sample from every delivery.</p>
+                <p>Continue with a product group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own name on the bus: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>If a brand of your own is planned, read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Tehran</h2>
-                <p>Everything's made at one place in India and tested by batch. If you need an animal feed supplements exporter in Tehran, the lawyer's the first stop, the bank the second, and we come after them.</p>
-                <p>Further up: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Getting off? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We manufacture in India, and the authorised importer manages everything required inside Iran. Before you choose an animal feed supplements exporter in Tehran, prepare a list of the documents your authority and your bank will ask for.</p>
+                <p>The preliminary checks are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like a formula sheet? <a href="../contact-us.php" title="Contact Us">Contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is anything made in Iran?</span>
+                        <span>Are any products made in Iran?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Every item is manufactured at Pilkhani, Saharanpur, Uttar Pradesh, India. We have no plant or branch in Tehran.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you definitely supply?</span>
+                        <span>Can you confirm supply in advance?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We can't promise that beforehand. Your advisers check law, sanctions, bank and transport, and we check our side separately.</p>
+                        <p>No. Your advisers must first check the legal, banking and transport position, and we review each enquiry separately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Where do I begin with feeding?</span>
+                        <span>Where should a farm begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With water and fodder. An animal feed supplements supplier in Tehran should only come in at a gap that's been shown.</p>
+                        <p>With water and forage analysis. An animal feed supplements supplier in Tehran should suggest a product only for a gap that has been shown.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What goes in the first letter?</span>
+                        <span>What should the first enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tehran with those.</p>
+                        <p>Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Tehran with these details.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is anything made in Iran?",
+      "name": "Are any products made in Iran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Every item is manufactured at Pilkhani, Saharanpur, Uttar Pradesh, India. We have no plant or branch in Tehran."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you definitely supply?",
+      "name": "Can you confirm supply in advance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can't promise that beforehand. Your advisers check law, sanctions, bank and transport, and we check our side separately."
+        "text": "No. Your advisers must first check the legal, banking and transport position, and we review each enquiry separately."
       }
     },
     {
       "@type": "Question",
-      "name": "Where do I begin with feeding?",
+      "name": "Where should a farm begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With water and fodder. An animal feed supplements supplier in Tehran should only come in at a gap that's been shown."
+        "text": "With water and forage analysis. An animal feed supplements supplier in Tehran should suggest a product only for a gap that has been shown."
       }
     },
     {
       "@type": "Question",
-      "name": "What goes in the first letter?",
+      "name": "What should the first enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tehran with those."
+        "text": "Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Tehran with these details."
       }
     }
   ]

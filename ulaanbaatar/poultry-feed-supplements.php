@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements in Ulaanbaatar | Varah";
-  $description = "Poultry feed supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers toxin, gut, liver and shell items for feed mills and egg farms.";
+  $description = "Poultry feed supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers toxin, gut, liver and shell support for layer farms and feed mills.";
   $keyword = "Poultry Feed Supplements manufacturer in Ulaanbaatar,Poultry Feed Supplements supplier in Ulaanbaatar,Poultry Feed Supplements exporter in Ulaanbaatar,Third party manufacturing of poultry feed supplements in Ulaanbaatar,Private label poultry feed supplements in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">Children Play With the Ankle Bones of Sheep, a Bone Has Four Sides, They're Called Horse, Camel, Sheep and Goat, and It Always Falls on the One You Weren't Thinking Of</p>
+                    <p class="vpro-product-subtitle">Feed, Gut, Liver, Shell and Water Support for Enclosed Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A leather pouch, rattle, out on to the felt. Horse! That's lucky. Goat, oh dear. Grandmother's got a hundred of them, polished by a hundred years of hands. You flick, you count, you race them. A little boy only ever looks at the top. His sister picks one up and turns it round: there are three more here, she says. For feed mills, layer and broiler farms, vets, shops and importers that need a poultry feed supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms near Ulaanbaatar operate as enclosed systems for much of the year. Birds depend fully on heating, lighting, treated water and feed ingredients that may have travelled a long distance. For feed mills, layer and broiler farms, vets and importers that need a poultry feed supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills, egg farms, heated broiler houses and yards</li>
-                            <li><i class="fas fa-check"></i> For wheat, bran, imported maize, soya and meals</li>
-                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, dry air, litter and water</li>
-                            <li><i class="fas fa-check"></i> There are three more sides</li>
+                            <li><i class="fas fa-check"></i> For feed mills, egg farms, heated broiler houses and small flocks</li>
+                            <li><i class="fas fa-check"></i> For wheat, bran, maize, soya and other meal-based diets</li>
+                            <li><i class="fas fa-check"></i> For feed quality, gut, liver, shell and water needs</li>
+                            <li><i class="fas fa-check"></i> Products selected after house and feed checks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Felt With a Handful of Bones</h2>
-                    <p class="vpro-science-desc">Goat, oh dear.</p>
+                    <h2 class="vpro-science-title">Areas to Check When Egg Numbers Fall</h2>
+                    <p class="vpro-science-desc">A change in feed is only one possibility.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Horse</h3>
-                                <p>Feed: date, damp, mould, change of load.</p>
+                                <h3>Light</h3>
+                                <p>Confirm hours, intensity and every power interruption.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Camel</h3>
-                                <p>Water and air: frozen, dusty, stale, dry.</p>
+                                <h3>Water</h3>
+                                <p>Look for frozen sections, low pressure and very cold supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Sheep and Goat</h3>
-                                <p>Light and health. They're at the bottom.</p>
+                                <h3>Air and Health</h3>
+                                <p>Measure ammonia and dust, then check parasites and disease with a vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Throw,<br>Turn, Read</h2>
+      <h2>Test One Change<br>at a Time</h2>
       <p>
-        Rattle.
+        Keep one comparable house unchanged if possible.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Throw</h3>
+        <h3>Step 1: Baseline</h3>
         <p>
-          Say what you see: eggs, deaths, dung.
+          Write down eggs, feed, water and deaths for one week.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Change</h3>
         <p>
-          Look at feed, air, light and health in turn.
+          Correct a single fault or use one suitable product.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Read</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          Act on the side that shows a fault.
+          Review the same figures after the agreed period.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Turned It Over?</h2>
-                <p>Fewer eggs in December. Top side: must be the feed, so some powder. A poultry feed supplements manufacturer in Ulaanbaatar's market picks up the bone. Horse: is it a new load, how long was it on the railway, is there ice in it or was there water? Test for toxins, the maize comes from far off. Camel: is the pipe at the north wall frozen in the mornings? Is it stinging, since somebody's shut the flap to save coal? Is the air down to fifteen per cent, are they coughing from dust?</p>
-                <p>Sheep: light, fourteen to sixteen hours, also when the power's off? Goat: worms, mites, bronchitis, Newcastle. A vet opens three.</p>
-                <p>Usually it's the camel.</p>
-                <p>When you know which side it is there's something for it: a binder for part of certain toxins, support for liver, gut, shell, vitamins, for the days on the label. One at a time, and one house left without.</p>
-                <p>Shells: lime in coarse grains before lights-out, D3, as no hen sees the sun here for months.</p>
-                <p>Drugs from a vet. Bird flu gets reported.</p>
-                <p>Rattle! On the carpet lies the uncle on his stomach, he's thrown: eleven bones, eleven hens. They aren't laying. Horse! he shouts, the feed! He's off to the shop. The girl gets hold of his foot. She takes one of the bones and turns it. Camel. She goes outside, to the henhouse, she puts her tongue to the pipe, no, she doesn't do that, the grandmother's got her by the collar, she puts her hand to it. Ice. They haven't had anything to drink since four in the morning. Straw round it, a rag, a small lamp. Another one, turn: sheep. The bulb's gone. Another: goat, nothing, all well. And the horse, says the vet, let's look at that too, since we're at it: that sack at the bottom's got a grey corner, away with it, and ten days a little something for the liver for those who've had some of it, by the pack. The uncle's lying there again, he's turning each one over, he's got his tongue between his teeth. On Friday there's an egg on the carpet. It hasn't got a top. An old man used to play with his grandson every evening, and he always lost. Ha, horse again! the boy would call out. Only as a grown man did he turn over the old one, the darkest, in the pouch. There was a tiny nick filed in it, on the goat's side. It couldn't fall any other way than horse. His grandfather had always lent him that one.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days, for one side. What's underneath yours?</p>
+                <h2>Managing Flocks Through Heating Season</h2>
+                <p>A winter fall in egg production has several common causes. A poultry feed supplements manufacturer in Ulaanbaatar's market should ask for house records before naming a powder. Short days, a power failure, blocked water or poor ventilation can reduce laying quickly. A new feed delivery may be responsible as well, so the date of every change should be recorded.</p>
+                <p>Maize and protein meals can spend weeks in transport and storage. Moisture, broken grain or condensation inside a wagon creates conditions for mould. Take several samples from each delivery and test loads that smell stale or contain clumps. A toxin binder has limits and must not be used to make spoiled feed acceptable.</p>
+                <p>Heating costs encourage farms to close air openings. Ammonia then irritates eyes and lungs, while damp litter causes foot and gut problems. Balanced heating and ventilation protect both birds and workers. If the house smells strong at floor level, correct the air before adding a gut or liver product.</p>
+                <p>Laying hens in closed buildings receive no useful sunlight, so vitamin D3 has to come from their feed. Check the declared level before using another vitamin. Coarse calcium supports shell formation during the dark period. Hens also need steady phosphorus, enough feed and a lighting schedule that does not change suddenly.</p>
+                <p>Water lines along outside walls are vulnerable to ice. Insulation, circulation and safe heating cables can reduce the risk when installed correctly. Check the last drinker early in the morning. Before adding a supplement, clean the line and test solubility in the farm's own water, because minerals can cause deposits.</p>
+                <p>New birds, transport crates and visitors can introduce disease. Follow an all-in and all-out system where possible, change boots and keep a vaccination record. Sudden illness or high losses should be reported and examined. Red mites also deserve attention, since they hide in warm equipment and weaken hens at night.</p>
+                <p>Young birds need the advice under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Broiler growers can compare <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and layer farms can review <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> where hens are named. Poultry feed supplements are easier to evaluate when only one product is introduced and the main ration stays constant.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Ulaanbaatar</h2>
-                <p>Feed, water, air, light, health, please in that order. A poultry feed supplements supplier in Ulaanbaatar turns each of them over. Age, number, house.</p>
-                <p>Feed for the entire winter's often bought in one go. Poultry feed supplements against toxins only make sense if somebody samples that heap in January too.</p>
-                <p>Dry, off the ground, liquids in the warm.</p>
-                <p>In the same pouch:</p>
+                <p>Provide the house temperature, bird age, feed ingredients, water source and recent production. A poultry feed supplements supplier in Ulaanbaatar can then discuss a feed or water product with a defined purpose.</p>
+                <p>Mills need information on particle size, heat stability and mixing rate. Poultry feed supplements for direct farm use require simpler measures and a clear course length.</p>
+                <p>Store the product in a dry inner room away from heaters and outside walls.</p>
+                <p>Select a related flock category:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might polish <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry items in branded packs</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Ulaanbaatar</h2>
-                <p>Powders all year, drinking-water products only in the warm half. If you need a poultry feed supplements exporter in Ulaanbaatar, sort your list by that first.</p>
-                <p>In the pouch: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Horse? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should review binders, enzymes, vitamins and herbs separately. If you need a poultry feed supplements exporter in Ulaanbaatar, supply the bird type and proposed claims together with the product request.</p>
+                <p>The route from formula to dispatch is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Would you like to review a flock problem? <a href="../contact-us.php" title="Contact Us">Send the farm data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Eggs drop every December. Why?</span>
+                        <span>Why may egg numbers fall every December?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often light, frozen pipes or stale air, sometimes feed. Check all four sides before buying.</p>
+                        <p>Light loss, cold water, poor air, disease and feed changes are common reasons. Compare farm records before choosing a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I stop pipes freezing?</span>
+                        <span>How can water pipes be protected from frost?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Insulate, let water circulate, a heat cable by an electrician, and check at five in the morning.</p>
+                        <p>Use insulation, circulation and correctly installed heating cable. Check the coldest section early each morning.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do hens without sun need D3?</span>
+                        <span>Do indoor hens need vitamin D3?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, usually it's in the layer feed. A poultry feed supplements supplier in Ulaanbaatar should ask for the feed label first.</p>
+                        <p>Yes, their feed normally supplies it. A poultry feed supplements supplier in Ulaanbaatar should read the feed label before suggesting more.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply egg farms directly?</span>
+                        <span>Can farms buy products from India directly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as a poultry feed supplements exporter in Ulaanbaatar.</p>
+                        <p>Supply should pass through an authorised importer. Contact us as a poultry feed supplements exporter in Ulaanbaatar for composition and pack data.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Eggs drop every December. Why?",
+      "name": "Why may egg numbers fall every December?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often light, frozen pipes or stale air, sometimes feed. Check all four sides before buying."
+        "text": "Light loss, cold water, poor air, disease and feed changes are common reasons. Compare farm records before choosing a product."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I stop pipes freezing?",
+      "name": "How can water pipes be protected from frost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Insulate, let water circulate, a heat cable by an electrician, and check at five in the morning."
+        "text": "Use insulation, circulation and correctly installed heating cable. Check the coldest section early each morning."
       }
     },
     {
       "@type": "Question",
-      "name": "Do hens without sun need D3?",
+      "name": "Do indoor hens need vitamin D3?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, usually it's in the layer feed. A poultry feed supplements supplier in Ulaanbaatar should ask for the feed label first."
+        "text": "Yes, their feed normally supplies it. A poultry feed supplements supplier in Ulaanbaatar should read the feed label before suggesting more."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply egg farms directly?",
+      "name": "Can farms buy products from India directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as a poultry feed supplements exporter in Ulaanbaatar."
+        "text": "Supply should pass through an authorised importer. Contact us as a poultry feed supplements exporter in Ulaanbaatar for composition and pack data."
       }
     }
   ]

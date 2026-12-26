@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Lusaka | Varah";
-  $description = "Poultry feed supplements from India for Lusaka feed mills, broiler and layer farms, agro-dealers, vets and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements supplier in Lusaka: Varah Healthcare, India, offers toxin, gut, liver, shell and vitamin support for mills and farms.";
   $keyword = "Poultry Feed Supplements manufacturer in Lusaka,Poultry Feed Supplements supplier in Lusaka,Poultry Feed Supplements exporter in Lusaka,Third party manufacturing of poultry feed supplements in Lusaka,Private label poultry feed supplements in Lusaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Lusaka</h1>
-                    <p class="vpro-product-subtitle">In the Tomato Box the Big Red Ones Are on Top, So Dig Your Arm In</p>
+                    <p class="vpro-product-subtitle">Grain Quality, Gut, Heat and Shell Support for Broilers, Layers and Feed Mills</p>
 
                     <div class="vpro-product-features">
-                        <p>At the great market the boxes stand in towers, and each one gleams on top. The woman who buys for her restaurant smiles, says good morning, and pushes her hand in right to the bottom. She brings up something green, something soft. Now they can start talking about the price. For feed mills, broiler and layer farms, dealers, vets and importers that need a poultry feed supplements manufacturer in Lusaka, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Maize is the largest ingredient in most Zambian poultry feed, and its condition affects the whole flock. Good grain at the top of a truck may hide damp or mouldy grain below. For broiler growers, layer farms, mills, dealers and importers that need a poultry feed supplements manufacturer in Lusaka, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For broiler growers, layer farms and mills</li>
                             <li><i class="fas fa-check"></i> For maize, soya, sunflower and concentrate mixes</li>
-                            <li><i class="fas fa-check"></i> For toxins, coccidia, heat, litter and shells</li>
-                            <li><i class="fas fa-check"></i> Arm in, right to the bottom</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, gut, liver, heat and shell support</li>
+                            <li><i class="fas fa-check"></i> Support chosen after feed and flock checks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Market Tower</h2>
-                    <p class="vpro-science-desc">Good morning, madam.</p>
+                    <h2 class="vpro-science-title">Maize Checks at Delivery</h2>
+                    <p class="vpro-science-desc">Reject or separate doubtful grain before unloading everything.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Top</h3>
-                                <p>What they show you.</p>
+                                <h3>Sampling</h3>
+                                <p>Take grain from at least five places and several depths.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Middle</h3>
-                                <p>What you usually get.</p>
+                                <h3>Inspection</h3>
+                                <p>Measure moisture and check smell, colour, insects and mould.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bottom</h3>
-                                <p>What makes hens ill.</p>
+                                <h3>Testing</h3>
+                                <p>Use a toxin test for larger lots or suspicious samples.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Greet,<br>Dig, Talk</h2>
+      <h2>Preparing Feed<br>on the Farm</h2>
       <p>
-        Sleeve rolled up.
+        Small mixing errors can affect hundreds of birds.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Greet</h3>
+        <h3>Step 1: Ratio</h3>
         <p>
-          Ask for date and origin.
+          Follow the concentrate label and weigh the maize.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dig</h3>
+        <h3>Step 2: Mixing</h3>
         <p>
-          Sample from five depths.
+          Use enough time and clean equipment for an even blend.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Talk</h3>
+        <h3>Step 3: Storage</h3>
         <p>
-          Then agree on a price.
+          Keep feed dry, raised and protected from rodents.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Lies at the Bottom</h2>
-                <p>Maize is bought by the lorry load here, and at the top it's golden. A poultry feed supplements manufacturer in Lusaka's market asks for an arm: samples from five places, a moisture meter, a nose, and for large lots a toxin test. A hundred kilos of grain with aflatoxin in it cost more than the sale was worth.</p>
-                <p>A toxin binder may lower one part of the risk. It doesn't make green maize red.</p>
-                <p>Many growers mix concentrate and maize by themselves. If the sack says one to two, and you make it one to three because money's short, the birds go short of protein. No powder catches up with that.</p>
-                <p>Coccidia in the wet months: dry litter, not too crowded, the right drug through the vet if there's blood in the droppings. Vitamins only accompany that.</p>
-                <p>Shells in October: heat first, coarse lime, then the label. Antibiotics with a prescription and a waiting time, or your customers eat them too. Newcastle and bird flu suspicion: report it.</p>
-                <p>Dig in. On the ground stand five boxes, covered with a cloth, and each has something nice on top. Whoever's brave puts his arm in up to the shoulder, without looking, and says what he feels. Box one: maize, nice and hard, hard, and then at the bottom it's warm and clumps together. Out with the hand, sniff it, ugh. Box two's concentrate, and it runs through your fingers like it should, and down below there's the label: made in March, use within three months. What's today? Box three: litter from the house. On top dry and light. Underneath a cake, as wet as a sponge. Now you know where the ammonia comes from. Box four: the drinking water tank, there's a real shriek at that, for the wall's slimy. In the fifth there's a leather wallet. It's been empty at the bottom for some time, although a few notes are sticking out nicely at the top. There's a bit of a silence. All right then: from which box is the money running away fastest? The litter and the tank cost only work. Do that this afternoon. The maize gets sorted, spread out and tested, and the next lot's bought with a rolled-up sleeve. If after that there's something left which a product's really meant for, gut support after a treatment, for example, it'll get its days. At the market the tomato seller has long since stopped being offended. He keeps a box ready behind the stall for ladies with long arms.</p>
-                <p>The smallest are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, bottles for hens at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements also have a bottom, so read the back. What did you bring up?</p>
+                <h2>Better Poultry Results Through Reliable Feed</h2>
+                <p>The cheapest maize can become the most expensive part of production. A poultry feed supplements manufacturer in Lusaka's market should ask how grain is sampled, dried and stored. Aflatoxin may reduce growth, damage the liver and lower egg output without killing birds immediately. A moisture meter and a simple sampling plan are sensible investments for regular buyers.</p>
+                <p>Toxin binders have a limited purpose. They can bind certain toxins in the gut when used at the correct rate. They do not make visibly mouldy maize safe, and they are not equally effective against every toxin. Keep suspect grain away from all animals and ask for professional advice on disposal. Keep a sample of each delivery until the flock has been sold.</p>
+                <p>Growers often mix a commercial concentrate with their own maize. When maize is increased to save money, protein, amino acids and vitamins fall below the planned level. A supplement in the drinker cannot fully replace them. Compare the cost of a kilogram of live weight instead of looking only at the price of a feed bag.</p>
+                <p>Coccidiosis is more likely in wet, crowded houses during the rains. Repair drinkers, remove damp litter and keep young birds away from older groups. Blood in the droppings needs a veterinarian and the correct medicine. Vitamins or gut support may accompany recovery, but they do not control the parasite.</p>
+                <p>From September to November, hens and broilers suffer in low, hot houses. Provide shade, high side openings and cool water, and avoid work with the birds at midday. Vitamins and electrolytes can be used for a short time as directed. Layers also need coarse limestone and sufficient feed during cooler hours. Check the birds again in the evening, when they should return to the feeders.</p>
+                <p>Medicines must be prescribed for the disease and stopped in time before eggs or birds are sold. Keep records of treatment, batch and withdrawal days. Report suspected Newcastle disease or avian influenza. Do not move live birds, manure or used egg trays from the farm while a serious disease is being investigated.</p>
+                <p>Young chicks are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and calcium for layers under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Reliable maize, the right mixing ratio and healthy housing allow poultry feed supplements to do the specific job for which they were bought.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Lusaka</h2>
-                <p>What did your arm bring up? A poultry feed supplements supplier in Lusaka needs that rather than a complaint in general, plus bird, age, number and mixing ratio.</p>
-                <p>Mills send rate, tonnage and their latest analysis. Poultry feed supplements for back-yard growers come in packs for a hundred birds.</p>
-                <p>Dealers may open one pack for show, so that customers can put a hand in.</p>
-                <p>More boxes:</p>
+                <p>Mills can provide their formula, grain analysis and monthly tonnage. A poultry feed supplements supplier in Lusaka can then prepare information on inclusion rate, carrier and bag size.</p>
+                <p>Backyard growers usually need a dose for about a hundred birds. Poultry feed supplements in small units should state the amount per litre or per bag of finished feed.</p>
+                <p>Use only one new product at a time and record the result.</p>
+                <p>More support for chicks, broilers and layers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills are welcome to discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range under their name</a>.</p>
+                <p>Commercial mills can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded poultry line</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Lusaka</h2>
-                <p>Permit, class, species, claims: the importer digs down to the bottom there. If you need a poultry feed supplements exporter in Lusaka, we'll put the analysis on top and at the bottom.</p>
-                <p>The next tower's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Was it slimy? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Feed premixes and drinking-water products may follow different approval routes. If you need a poultry feed supplements exporter in Lusaka, tell the importer how each product will be used on the farm or in the mill.</p>
+                <p>Information for importers continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export requirements</a>.</p>
+                <p>For technical data, <a href="../contact-us.php" title="Contact Us">send flock and feed details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I sample a lorry of maize?</span>
+                        <span>How should a truckload of maize be sampled?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From at least five places and different depths, mixed together, then moisture, look, smell and a toxin test.</p>
+                        <p>From at least five places and different depths. Mix the samples, then check moisture, appearance, smell and toxins.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I stretch concentrate with more maize?</span>
+                        <span>May concentrate be stretched with extra maize?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, the birds then lack protein and vitamins. Follow the ratio on the bag.</p>
+                        <p>No, birds then receive too little protein and vitamins. Follow the ratio on the bag.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Blood in the droppings: which product?</span>
+                        <span>Which product treats blood in the droppings?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None from us. That is for a vet. A poultry feed supplements supplier in Lusaka may offer support afterwards.</p>
+                        <p>None in our range. A vet must diagnose it. A poultry feed supplements supplier in Lusaka may offer support afterwards.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you sell packs for a hundred birds?</span>
+                        <span>Are packs for a hundred birds available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be agreed through an importer. Contact us as a poultry feed supplements exporter in Lusaka with your volume.</p>
+                        <p>They can be discussed through an importer. Contact us as a poultry feed supplements exporter in Lusaka with your yearly volume.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I sample a lorry of maize?",
+      "name": "How should a truckload of maize be sampled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From at least five places and different depths, mixed together, then moisture, look, smell and a toxin test."
+        "text": "From at least five places and different depths. Mix the samples, then check moisture, appearance, smell and toxins."
       }
     },
     {
       "@type": "Question",
-      "name": "May I stretch concentrate with more maize?",
+      "name": "May concentrate be stretched with extra maize?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, the birds then lack protein and vitamins. Follow the ratio on the bag."
+        "text": "No, birds then receive too little protein and vitamins. Follow the ratio on the bag."
       }
     },
     {
       "@type": "Question",
-      "name": "Blood in the droppings: which product?",
+      "name": "Which product treats blood in the droppings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None from us. That is for a vet. A poultry feed supplements supplier in Lusaka may offer support afterwards."
+        "text": "None in our range. A vet must diagnose it. A poultry feed supplements supplier in Lusaka may offer support afterwards."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you sell packs for a hundred birds?",
+      "name": "Are packs for a hundred birds available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be agreed through an importer. Contact us as a poultry feed supplements exporter in Lusaka with your volume."
+        "text": "They can be discussed through an importer. Contact us as a poultry feed supplements exporter in Lusaka with your yearly volume."
       }
     }
   ]

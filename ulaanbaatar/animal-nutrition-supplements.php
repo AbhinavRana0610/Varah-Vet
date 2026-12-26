@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Ulaanbaatar | Varah";
-  $description = "Animal nutrition supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and importers.";
+  $description = "Animal nutrition supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and wholesalers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Ulaanbaatar,Animal Nutrition Supplements supplier in Ulaanbaatar,Animal Nutrition Supplements exporter in Ulaanbaatar,Third party manufacturing of animal nutrition supplements in Ulaanbaatar,Private label animal nutrition supplements in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">A Man Sits Down, Opens His Mouth, and Two Notes Come Out at the Same Time, One as Deep as a Lorry and Above It a Thin One Like a Flute</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Spring Recovery on Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>You look round for the second man. There isn't one. Down in his chest it's growling, and over the top something's whistling a tune, about a river, about a horse. They say they learnt it from the wind on the mountains. Beginners hear only the growling. After a while you notice the flute, and from then on you can't not hear it. For vets, wholesalers, pharmacies and importers that need an animal nutrition supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Spring is the weakest time of year for many Mongolian herds. Body reserves are low, birth and milk production increase demand, and green pasture has not yet grown. For vets, wholesalers, animal health shops and importers that need an animal nutrition supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary shops, wholesalers, clinics and co-ops</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After winter, parasites, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> There's a second note in there</li>
+                            <li><i class="fas fa-check"></i> For veterinary shops, wholesalers, clinics and cooperatives</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry according to label</li>
+                            <li><i class="fas fa-check"></i> For recovery after winter, parasites, birth or transport</li>
+                            <li><i class="fas fa-check"></i> Small packs available for discussion with distributors</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Hat Off, Eyes Shut</h2>
-                    <p class="vpro-science-desc">Where's the other one?</p>
+                    <h2 class="vpro-science-title">Separate Hunger From Disease</h2>
+                    <p class="vpro-science-desc">Thin animals do not all have the same problem.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Growl</h3>
-                                <p>Hunger. After winter you hear it in them all.</p>
+                                <h3>Whole Group Thin</h3>
+                                <p>Poor winter feed is likely, although parasites still need to be checked.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Flute</h3>
-                                <p>Illness. Thin, high, easily missed.</p>
+                                <h3>Some Animals Coughing</h3>
+                                <p>Lungworm, pneumonia or another infection may be present.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ear</h3>
-                                <p>A thermometer, a test. That tells them apart.</p>
+                                <h3>Wool Loss and Itching</h3>
+                                <p>Mange or lice require a veterinary treatment plan for the group.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hush,<br>Hear, Answer</h2>
+      <h2>Refeed Weak<br>Animals Safely</h2>
       <p>
-        It's growling.
+        A slow return to feed protects the rumen.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hush</h3>
+        <h3>Step 1: Days One to Three</h3>
         <p>
-          Stand still and watch for ten minutes.
+          Give good hay in small portions and offer lukewarm water.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hear</h3>
+        <h3>Step 2: First Week</h3>
         <p>
-          Look for the illness behind the hunger.
+          Add a little bran if dung and appetite remain normal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Answer</h3>
+        <h3>Step 3: Following Weeks</h3>
         <p>
-          Give each note its own answer.
+          Increase energy in steps and use support only for the advised period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do You Hear the Second Note?</h2>
-                <p>In April they're all thin, that's the growl, nobody's surprised. An animal nutrition supplements manufacturer in Ulaanbaatar's market would like you to shut your eyes. In that flock of four hundred thin ones there are thirty that are also coughing. Eleven that are scratching, wool's hanging off them in rags. Seven that have aborted. Those are other notes, and hay won't silence them.</p>
-                <p>Coughing: lungworm, pneumonia. Scratching: scab, it gets dipped or injected, all of them, on a vet's plan. Abortion: gloves, bury the lot, keep the women and children away, send a sample. Brucellosis is common here, and people carry it for years. Sores on the mouth and fever in many: sheep plague, foot-and-mouth, ring.</p>
-                <p>For the first note there's feed: hay, bran, a little grain, slowly, after the hungry months, or they'll die of the meal.</p>
-                <p>And then there may be something beside it, on advice, for the days on the label: vitamin A and E after winter, energy for ewes with twins, iron with proven anaemia, liver support.</p>
-                <p>What's a feed, what's a drug, the importer asks the authority.</p>
-                <p>Hush! On the grass lies the sheep, that's the nephew in a fur hat, his tummy's growling. Rrrrr. Hungry! says the uncle, and he's off to fetch something. Eleven rolls. Wait, says the grandmother, sit down. She puts her finger to her lips. Rrrrr. Rrrrr. The uncle hears growling. The girl shuts her eyes. There's something above it, she says, quite thin. Peeep. The vet lays an ear on him, she moves it, there, on the right, at the back: that isn't his tummy, that's in his lungs. It's whistling. He gets something against that, two days apart. And the rolls? One. In pieces. Not eleven, he hasn't had anything since Tuesday. After a week it's only growling. After two there's a spoonful of the yellow stuff in his bran, ten days, till the grass comes. Then he's quiet. The uncle's got his ear on him, he's worried: there's nothing there any more! He's asleep, says the grandmother. A singer had a throat operation, and the deep note was gone. He sat in front of his tent, and he didn't try any more. His old teacher came riding up, he'd heard. He got down, he sat next to him, for a long time he didn't say a word. Then he began, deep, just the growl, on one breath, and kept it there, and looked at him from the side. After a while there was something thin above it.</p>
-                <p>So it only growls: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are ten days of yellow. Have you shut your eyes?</p>
+                <h2>Restoring Condition After Winter</h2>
+                <p>Herders expect some weight loss by April, which makes disease easy to overlook. An animal nutrition supplements manufacturer in Ulaanbaatar's market should encourage an examination of the few animals that look worse than the rest. Cough, diarrhoea, skin damage or abortion cannot be explained by hunger alone. Each sign needs a separate decision, and several may need laboratory samples.</p>
+                <p>Starved animals must not receive a large grain meal. The rumen has lost much of its ability to handle starch, and sudden feeding can kill. Offer palatable hay first, followed by modest amounts of bran and gradual energy increases over two to three weeks. Water should be close by, because weak sheep will not walk far.</p>
+                <p>Dry winter pasture contains very little vitamin A precursor, and vitamin E can also be low. Pregnant and newborn stock are the most exposed. A vitamin course may be useful when feed history or veterinary findings support it. More than one vitamin product at a time can cause excess, so compare the labels before starting.</p>
+                <p>White muscle disease in lambs or kids is linked to selenium and vitamin E. It may appear as stiffness, weakness or sudden death. A veterinarian should confirm it and choose the correct treatment, because selenium has a narrow safe range. A general tonic is not suitable for guessing at this condition.</p>
+                <p>Pale eyelids may come from worms, blood-sucking lice, injury or poor feeding. Iron support is relevant only when anaemia has been found and the cause is being treated. Liver products need a similar reason. Keep a record of the animal, signs, product and finish date so that the veterinarian can see what has already been given.</p>
+                <p>Abortions deserve strict precautions. Keep pregnant women and children away, wear gloves and store milk separately until advice is received. The animal health service can arrange sampling and safe disposal. Mouth sores with fever in several animals also require an immediate report, together with a stop on movement and visits between camps.</p>
+                <p>Animals that have recovered can return to regular support from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Poultry keepers should use <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> as their next reference. Animal nutrition supplements are intended for a limited recovery stage and should not become a permanent part of every ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Ulaanbaatar</h2>
-                <p>How many are thin, how many are thin and something else? An animal nutrition supplements supplier in Ulaanbaatar listens for that. Species, weight, treatment.</p>
-                <p>Shops in the provinces often see a herder only twice a year. Animal nutrition supplements for April have to be sold in October, with a clear slip.</p>
-                <p>Liquids frost-free, the rest dry.</p>
-                <p>In the same song:</p>
+                <p>Animal health shops can send a list of common cases by month and species. An animal nutrition supplements supplier in Ulaanbaatar can then help to keep the first range small and easy to explain.</p>
+                <p>Districts far from a clinic need durable packs and exact measures. Animal nutrition supplements should carry the veterinarian's telephone number beside the shop's own details whenever possible.</p>
+                <p>Store liquids at room temperature and check expiry dates before spring demand begins.</p>
+                <p>Products for normal feeding after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a voice of their own</a>.</p>
+                <p>Wholesalers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded recovery range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Ulaanbaatar</h2>
-                <p>Powders and tablets stand the cold and the jolting better than bottles do. If you need an animal nutrition supplements exporter in Ulaanbaatar, ask us which form each item comes in.</p>
-                <p>Over the steppe: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Rrrrr? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should confirm whether each formula is treated as feed or as a veterinary product. If you need an animal nutrition supplements exporter in Ulaanbaatar, request composition and draft claims before planning sales.</p>
+                <p>Preparation for transport is covered in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>Which species do your customers keep? <a href="../contact-us.php" title="Contact Us">Tell our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I feed starved sheep again?</span>
+                        <span>How should starved sheep be fed again?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Little by little: hay, small amounts of bran, water. A big grain meal can kill them.</p>
+                        <p>Begin with small portions of good hay and water. Add bran slowly after a few days and avoid large grain meals, which can be fatal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Ewes are aborting. What protects my family?</span>
+                        <span>How can a family stay safe when animals abort?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Gloves, no bare hands, bury or burn it, boil milk, keep pregnant women away, and call the vet.</p>
+                        <p>Wear gloves, keep children and pregnant women away, boil milk and call the veterinary service. Dispose of birth material only as instructed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do vitamins help against scab?</span>
+                        <span>Do vitamins treat mange or lice?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Ulaanbaatar should send you for a proper dip or injection.</p>
+                        <p>No. An animal nutrition supplements supplier in Ulaanbaatar should direct the owner to a veterinarian for effective treatment of the whole group.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which form suits long distances?</span>
+                        <span>Which product form travels well?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often powder, in small tough packs. Contact us as an animal nutrition supplements exporter in Ulaanbaatar.</p>
+                        <p>Dry powder in a strong pack is often practical. Contact us as an animal nutrition supplements exporter in Ulaanbaatar to compare forms and storage limits.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I feed starved sheep again?",
+      "name": "How should starved sheep be fed again?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Little by little: hay, small amounts of bran, water. A big grain meal can kill them."
+        "text": "Begin with small portions of good hay and water. Add bran slowly after a few days and avoid large grain meals, which can be fatal."
       }
     },
     {
       "@type": "Question",
-      "name": "Ewes are aborting. What protects my family?",
+      "name": "How can a family stay safe when animals abort?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gloves, no bare hands, bury or burn it, boil milk, keep pregnant women away, and call the vet."
+        "text": "Wear gloves, keep children and pregnant women away, boil milk and call the veterinary service. Dispose of birth material only as instructed."
       }
     },
     {
       "@type": "Question",
-      "name": "Do vitamins help against scab?",
+      "name": "Do vitamins treat mange or lice?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Ulaanbaatar should send you for a proper dip or injection."
+        "text": "No. An animal nutrition supplements supplier in Ulaanbaatar should direct the owner to a veterinarian for effective treatment of the whole group."
       }
     },
     {
       "@type": "Question",
-      "name": "Which form suits long distances?",
+      "name": "Which product form travels well?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often powder, in small tough packs. Contact us as an animal nutrition supplements exporter in Ulaanbaatar."
+        "text": "Dry powder in a strong pack is often practical. Contact us as an animal nutrition supplements exporter in Ulaanbaatar to compare forms and storage limits."
       }
     }
   ]

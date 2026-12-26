@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Sarajevo | Varah";
-  $description = "Livestock feed supplement range from India for Sarajevo sheep, beef, dairy and goat farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Sarajevo importers, sheep, goat and beef farms. Varah Healthcare offers rumen, bloat, iron and bone support.";
   $keyword = "Livestock Feed Supplements manufacturer in Sarajevo,Livestock Feed Supplements supplier in Sarajevo,Livestock Feed Supplements exporter in Sarajevo,Third party manufacturing of livestock feed supplements in Sarajevo,Private label livestock feed supplements in Sarajevo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Sarajevo</h1>
-                    <p class="vpro-product-subtitle">Up in the Forest Lies the Old Bobsleigh Run, Painted All Over, With Beeches Above It, and You Can Walk Down Through Every Bend</p>
+                    <p class="vpro-product-subtitle">Support for Turnout, Mountain Grazing, Winter Housing and Lamb Fattening</p>
 
                     <div class="vpro-product-features">
-                        <p>A concrete snake, thirteen curves. It was made for eighty miles an hour. Now there are children in it, dogs, somebody with a pram. In the bends the wall goes up as high as a house, and you see why: anyone who came in too fast went up there. The good ones didn't steer much. They leaned over early, a little, all four at the same time. For sheep, beef, dairy and goat farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Sarajevo, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Pramenka sheep, suckler cattle and goats use the high pastures of Bosnia and Herzegovina in summer and depend on stored feed in winter. Each move changes diet, exercise and disease pressure. VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress products to farms, co-ops, vets and importers who are interested in a livestock feed supplement manufacturer in Sarajevo.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mountain flocks, beef, dairies, goats, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For summer pasture, hay, haylage, maize, bran and concentrate</li>
-                            <li><i class="fas fa-check"></i> For spring turnout, the walk up, housing, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> Lean over early, and only a little</li>
+                            <li><i class="fas fa-check"></i> For mountain flocks, beef cattle, goats, calves and lambs</li>
+                            <li><i class="fas fa-check"></i> For pasture, hay, haylage, maize and concentrate</li>
+                            <li><i class="fas fa-check"></i> For turnout, mountain grazing, housing and weaning</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Fourth Bend</h2>
-                    <p class="vpro-science-desc">Lean!</p>
+                    <h2 class="vpro-science-title">Health Checks Before Each Seasonal Move</h2>
+                    <p class="vpro-science-desc">Early work leaves time for treatment and recovery.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bend</h3>
-                                <p>A change of feed. It is coming, see it.</p>
+                                <h3>Before Spring Grass</h3>
+                                <p>Check condition, magnesium supply and clostridial vaccination.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The High Wall</h3>
-                                <p>Acid, bloat, scour. If you were too fast.</p>
+                                <h3>Before the High Pasture</h3>
+                                <p>Trim feet, treat lameness and plan water and resting places.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Four</h3>
-                                <p>Bacteria. They have to lean together.</p>
+                                <h3>Before Winter Housing</h3>
+                                <p>Test for fluke and worms, then prepare dry and airy pens.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>See,<br>Lean, Glide</h2>
+      <h2>Move Animals<br>Without Sudden Stress</h2>
       <p>
-        Before the bend.
+        Feed, group and place should not all change at once.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: See</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Mark the changes in your calendar.
+          Begin feed adaptation and health checks two to four weeks before.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lean</h3>
+        <h3>Step 2: Transfer</h3>
         <p>
-          Begin two weeks ahead, in small steps.
+          Travel calmly, with rest and water, and leave weak animals behind.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Glide</h3>
+        <h3>Step 3: Settle</h3>
         <p>
-          Hold it steady on the straight.
+          Offer familiar forage first and observe the group for several days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Fast Are You Going Into It?</h2>
-                <p>There are four bends in the year here. A livestock feed supplement manufacturer in Sarajevo's market would paint them on the barn door: out in April, up to the high pastures in June, down in October, in for the winter in November. On each straight little goes wrong. In the bends you find the ones with blown-up bellies.</p>
-                <p>April: hay in the morning, two hours outside, the next day three. Magnesium. Clostridia vaccine a month before. June: long walk, water on the way, feet trimmed beforehand. October: tests for fluke and worms, no frozen or mouldy stuff. November: from grass to hay and maize in two weeks, windows open, or they'll cough.</p>
-                <p>Fattening lambs: maize a bit at a time, a hundred grams, more every third day.</p>
-                <p>In those two weeks before and in the bend yeast, enzymes or herbs may be useful, in line with the label. For mild bloat 100 ml, on advice. When she's gasping: vet, straight away.</p>
-                <p>Sheep: copper. Horses that carry timber: no.</p>
-                <p>Get in. It's the old bathtub, on four roller skates, at the top of the drive. The uncle's in front, he's steering, with a saucepan lid. Behind him the girl, the nephew, and the vet's got the brake. Down there's the gate, and to the left there's a bend. Faster! calls the uncle. It rattles. The bend's coming, he does nothing, he does nothing, now! He tears the lid round. They're up on the bank, they're in the raspberries. Everyone out. That was the first of April, says the vet, with raspberry on her nose, from hay to clover overnight. Up again. This time there's a line on the tarmac, a long way ahead of the bend. LEAN, the girl's written there. The grandmother's standing next to it with a flag. At the line: a bit to the left, all four at the same time. The nephew's got a bag on his lap, he strews something out of it from the line to the end of the bend, then it's shut. Whoosh. They glide past the raspberries. They glide through the gate. They glide into the neighbour's garage, since they haven't practised the brake. In the old days there were some who trained with their eyes closed, on a kitchen chair, for the curves. One of them still goes for a walk up there. He goes down on foot, slowly, along the bottom. In the bends, people say, he leans over.</p>
-                <p>All year: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke and worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from the line to the end of the bend. When's your next one?</p>
+                <h2>Preparing Animals for Each Season</h2>
+                <p>Most difficulties on extensive farms occur when animals move from one system to another. Between those periods, good pasture or hay may be enough. A livestock feed supplement manufacturer in Sarajevo's market can support the transition with yeast, enzymes, herbs or minerals, but product use should begin in time. Starting after animals already have severe diarrhoea is too late.</p>
+                <p>In spring, feed hay before opening the gate and allow only short grazing at first. Extend the period over about two weeks or longer. Suckler cows need special attention to magnesium during cold, wet weather. Sudden twitching, falling or convulsions indicate an emergency that requires immediate veterinary treatment.</p>
+                <p>The journey to high pasture is hard on sheep with sore feet and on newly bought cattle. Trim feet well in advance so that small injuries can heal. Water, shade and resting points should be known before departure. Provide salt on the pasture and check animals regularly for injuries, ticks and weight loss.</p>
+                <p>In autumn, test for liver fluke and worms before deciding on treatment. Avoid grazing frozen plants or feeding mouldy leftovers. Once animals enter the barn, change from grass to hay, haylage or maize step by step. Fresh air is necessary even in winter, because damp pens favour pneumonia.</p>
+                <p>Lambs for fattening should learn to eat concentrate slowly. Start with a small amount beside good hay and raise it every few days. Check that every lamb reaches the trough. Vaccination, clean water and an appropriate calcium to phosphorus balance are important, particularly for male lambs that may develop urinary stones.</p>
+                <p>The 100 ml bloat item may be used in the mild situations described on its label. It cannot replace a stomach tube or veterinary intervention. Rapid swelling, staggering or gasping calls for emergency help. Separate storage of cattle and sheep products is also necessary because added copper can poison sheep.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for year-round planning, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after parasites or illness and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk production. A livestock feed supplement should have a clear period around one seasonal move and should be stopped when the animals have adapted.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Sarajevo</h2>
-                <p>Your four dates, please. A livestock feed supplement supplier in Sarajevo paints the lines with you. Species, weight, head, altitude.</p>
-                <p>Pharmacies could put a calendar on the counter. A livestock feed supplement's in demand four times a year, not all year.</p>
-                <p>Dry, frost-free, yeast in the cool.</p>
-                <p>In the same sledge:</p>
+                <p>Send the move dates, species, number of animals and feed before and after the change. A livestock feed supplement supplier in Sarajevo can calculate the required quantity for that period.</p>
+                <p>Flocks in remote areas need compact packs that can be transported safely. Any livestock feed supplement used on high pasture should also have directions that do not require special equipment.</p>
+                <p>Do not store live yeast in a hot vehicle or beside a stove.</p>
+                <p>Products for ruminants throughout the year:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might steer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-ops can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a seasonal range for members</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Sarajevo</h2>
-                <p>Yeast strain by its listed name, enzymes, herbs one by one: importer. If you need a livestock feed supplement exporter in Sarajevo, count back from April, in months rather than weeks.</p>
-                <p>Down the next straight: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Lean? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every herb, microorganism and enzyme has to be named in the import file. If you need a livestock feed supplement exporter in Sarajevo, ask for these details together with the permitted species and storage range.</p>
+                <p>Further preparation is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Before the next seasonal move, <a href="../contact-us.php" title="Contact Us">send us your questions</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I turn out in spring?</span>
+                        <span>How should animals be turned out in spring?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay first, two hours on the first day, a bit longer every day for two weeks.</p>
+                        <p>Give hay first and allow short grazing on the first day. Extend it gradually over two to three weeks while checking dung.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do before the walk to the high pasture?</span>
+                        <span>What should be done before the walk to high pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Trim feet, vaccinate, check lame ones, plan water and rests. Not with a full belly of clover.</p>
+                        <p>Trim feet early, complete vaccinations, separate lame animals and plan water and rest along the route.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give the product all year?</span>
+                        <span>Can the product be used all year?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It's meant for changes. A livestock feed supplement supplier in Sarajevo should tell you when to stop.</p>
+                        <p>It is mainly intended for feed changes. A livestock feed supplement supplier in Sarajevo should advise when to begin and when to stop.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for eighty sheep?</span>
+                        <span>Is there a pack suitable for eighty sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by dose and days. Contact us as a livestock feed supplement exporter in Sarajevo.</p>
+                        <p>The amount depends on dose, days and copper suitability. Contact us as a livestock feed supplement exporter in Sarajevo with the flock details.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I turn out in spring?",
+      "name": "How should animals be turned out in spring?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay first, two hours on the first day, a bit longer every day for two weeks."
+        "text": "Give hay first and allow short grazing on the first day. Extend it gradually over two to three weeks while checking dung."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do before the walk to the high pasture?",
+      "name": "What should be done before the walk to high pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trim feet, vaccinate, check lame ones, plan water and rests. Not with a full belly of clover."
+        "text": "Trim feet early, complete vaccinations, separate lame animals and plan water and rest along the route."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give the product all year?",
+      "name": "Can the product be used all year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's meant for changes. A livestock feed supplement supplier in Sarajevo should tell you when to stop."
+        "text": "It is mainly intended for feed changes. A livestock feed supplement supplier in Sarajevo should advise when to begin and when to stop."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for eighty sheep?",
+      "name": "Is there a pack suitable for eighty sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by dose and days. Contact us as a livestock feed supplement exporter in Sarajevo."
+        "text": "The amount depends on dose, days and copper suitability. Contact us as a livestock feed supplement exporter in Sarajevo with the flock details."
       }
     }
   ]

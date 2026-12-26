@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Thimphu | Varah";
-  $description = "Dairy cattle feed supplements from India for Thimphu dairy groups, milk units, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Thimphu milk groups, small dairies, vets and importers. Varah Healthcare offers energy and calcium support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Thimphu,Dairy Cattle Feed Supplements supplier in Thimphu,Dairy Cattle Feed Supplements exporter in Thimphu,Third party manufacturing of dairy cattle feed supplements in Thimphu,Private label dairy cattle feed supplements in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">On Strings Beside the Road Hang Little White Cubes That Look Like Stones, They're Cheese, and Anyone Who Starts One at Breakfast Is Still at It at Noon</p>
+                    <p class="vpro-product-subtitle">Milk, Calving, Udder and Breeding Support for Crossbred and Local Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>You bite on it. Nothing. You bite harder. Your tooth says no. The old man on the bench is laughing: not biting, wait. Into your cheek with it, talk, walk, drive over a pass. After an hour it gives in at one corner, it tastes of smoke and milk. Tourists put it in their bags as a souvenir. Drivers do two valleys on one piece. For dairy groups, milk units, vets and importers that need a dairy cattle feed supplements manufacturer in Thimphu, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy groups around Thimphu often work with only a few cows per family, so one empty cow or one lost calf has a large effect on income. Good results begin with fodder that lasts through winter. For milk groups, small dairies, vets and importers that need a dairy cattle feed supplements manufacturer in Thimphu, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For farmers' milk groups, small units, cheese and butter makers</li>
-                            <li><i class="fas fa-check"></i> For hill pasture, straw, fodder trees, silage, turnip and concentrate</li>
-                            <li><i class="fas fa-check"></i> For winter milk, calving, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Chewing takes time</li>
+                            <li><i class="fas fa-check"></i> For farmer milk groups, small dairies and cheese makers</li>
+                            <li><i class="fas fa-check"></i> For pasture, straw, fodder trees, silage, turnips and concentrate</li>
+                            <li><i class="fas fa-check"></i> For winter milk, calving, breeding and the dry period</li>
+                            <li><i class="fas fa-check"></i> Support selected by yield instead of breed name alone</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bench by the Road</h2>
-                    <p class="vpro-science-desc">Not biting. Wait.</p>
+                    <h2 class="vpro-science-title">Read the Cow Through Her Rumination</h2>
+                    <p class="vpro-science-desc">Watch the group when it is resting.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Cube</h3>
-                                <p>Fibre. She's got to work on it for hours.</p>
+                                <h3>Chewing Well</h3>
+                                <p>More than half of the resting cows should be ruminating.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cheek</h3>
-                                <p>Cud. Fifty chews and more for each ball.</p>
+                                <h3>Little Chewing</h3>
+                                <p>The ration may contain too much fine feed or too little long fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Two Valleys</h3>
-                                <p>A whole winter. That's how far it must last.</p>
+                                <h3>No Appetite</h3>
+                                <p>Look for fever, pain, calving trouble or spoiled feed and call a vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Start,<br>Chew, Keep On</h2>
+      <h2>Store Summer<br>Fodder for Winter</h2>
       <p>
-        It gives in at one corner.
+        Rainy season growth can support dry season milk.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Start</h3>
+        <h3>Step 1: Cut</h3>
         <p>
-          Look at how long she lies and chews.
+          Harvest grass before it becomes tall and woody.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Chew</h3>
+        <h3>Step 2: Preserve</h3>
         <p>
-          Give long fibre before bran and flour.
+          Pack silage tightly in a pit or bag, or dry hay under cover.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Keep On</h3>
+        <h3>Step 3: Allocate</h3>
         <p>
-          Hold the same routine right through winter.
+          Reserve the best roughage for fresh and milking cows.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is Anybody Chewing in Your Shed?</h2>
-                <p>Go in at noon and count. A dairy cattle feed supplements manufacturer in Thimphu's market would like to see six out of ten lying cows with something in their cheeks. If they're all just looking at you there's either nothing to chew, or it's too fine: bran, flour, kitchen scraps.</p>
-                <p>In the hills it's more often the first. So in the rains, when it's all growing over your head, cut grass and put it in bags or a pit, maize stalks chopped, hay on racks under the roof, willow and fodder fig for February. For a crossbred with ten litres then come two, three kilos of concentrate, in two goes.</p>
-                <p>Protected fat's only for the few who give more than twenty. We'll tell you if it isn't worth it.</p>
-                <p>Repeat breeders are common in spring: thin, no phosphorus, heat not seen. Look at eight in the evening, for half an hour.</p>
-                <p>Udder: a warm cloth, first squirts in a cup, dip. Our udder item's a feed and no medicine. Cheese milk: brucellosis tests.</p>
-                <p>Chew! On the bench sit three of them, the uncle, the cow, that's the nephew in a brown jumper, and the grandmother. Each has got a white cube. The uncle bites: crack, that was the tooth. He eats a bowl of flour, it's quicker. The nephew's got his in his cheek. He's lying in the straw, his eyes half shut, he's working. Left, right. The girl's counting: fifty-one, fifty-two. Gulp. The next. There's a whole string of them hanging under the roof, she'd cut them in August, in the rain, everybody had laughed. The vet's got a small tin, just for the big one with the white forehead, she's had her calf now and there's not enough in the string for that. A spoon with the bran, sixty days. For the other four she shuts the lid. Two brothers had fallen out over a field, and they hadn't said a word for years. On the bus over the pass there was one seat left, next to each other. Neither looked. Four hours. After the second bend the elder one felt in his pocket, he broke a string in two. You can't talk with one of those in your cheek, that's the good thing about it. By the time they got to the top they were both chewing on the same side.</p>
-                <p>In the bran daily: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. First green: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are sixty days for the one with the white forehead. How many are chewing?</p>
+                <h2>Better Milk From Limited Hill Fodder</h2>
+                <p>A Jersey cross on green summer fodder may look very different by the end of winter. A dairy cattle feed supplements manufacturer in Thimphu's market should compare the two rations before suggesting an energy or breeding product. Body condition is a practical guide. A cow that loses weight for months needs more digestible roughage and protein as well as minerals.</p>
+                <p>Concentrate should follow milk yield and forage quality. For a moderate producer, two or three kilograms may be enough, divided between morning and evening. Larger single feeds can disturb the rumen. Farmers can weigh one full measuring tin once and mark it, which prevents the ration from changing each time another family member feeds the cow.</p>
+                <p>Protected fat is meant for cows with a real energy shortage at higher yield. On a small farm with moderate milk, the money may be better used for silage sheets, legume fodder or a feed test. We advise buyers to calculate the benefit first. A supplement that costs more than the extra milk can return is not good nutrition.</p>
+                <p>Repeat breeding may follow weight loss, missed heat, infection or low phosphorus. Watch cows quietly in the evening and early morning, and keep a calendar of heat and service. A veterinarian should examine cows with discharge or repeated failure. Uterine and breeding supplements can support a plan, although they cannot correct wrong timing.</p>
+                <p>Milk hygiene protects the income of the whole group. Clean teats, strip the first milk into a cup, use a suitable dip and cool milk quickly. Our udder supplement supports nutrition and is not a medicine for mastitis. Cheese and butter makers should also use milk from tested herds and follow veterinary advice on brucellosis.</p>
+                <p>Wet floors, steep paths and poorly trimmed feet reduce the time cows spend eating. A dry standing area with secure footing can improve comfort at low cost. In winter, let animals drink water that is not close to freezing. In the warmer south, shade and tick control may matter more than extra energy.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to plan daily minerals, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows after calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> when feed changes. Dairy cattle feed supplements should be recorded cow by cow, because averages hide problems in a very small herd.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to hill dairies and milk groups</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Thimphu</h2>
-                <p>How many chew, what's hanging under the roof, how many litres in February? A dairy cattle feed supplements supplier in Thimphu sits down on the bench for that. Breed.</p>
-                <p>Milk groups have a cooler and a book already. Dairy cattle feed supplements for the two or three high yielders can be put down in it.</p>
-                <p>Dry, not by the stove.</p>
-                <p>On the same string:</p>
+                <p>Milk groups can send yield, number of cows, calving months and available fodder. A dairy cattle feed supplements supplier in Thimphu can then separate common mineral needs from products for one or two special cases.</p>
+                <p>One village store may serve many households. Dairy cattle feed supplements in modest packs, with the same scoop for all members, are easier to use correctly.</p>
+                <p>Record the opening date and keep liquid bottles away from cooking heat.</p>
+                <p>Products for each part of the herd cycle:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk groups might thread <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Milk groups can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded pack for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Thimphu</h2>
-                <p>Fat products don't like a hot lorry in the plain, so load in the evening and take them up quickly. If you need a dairy cattle feed supplements exporter in Thimphu, order before the monsoon breaks up the road, or after.</p>
-                <p>Two valleys: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Still chewing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>One authorised importer may coordinate orders for several groups. If you need a dairy cattle feed supplements exporter in Thimphu, state which pack sizes can be moved safely to member villages.</p>
+                <p>Paperwork is covered separately under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Would your milk group like product details? <a href="../contact-us.php" title="Contact Us">Send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How many cows ought to be chewing?</span>
+                        <span>How many resting cows should be chewing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Of those lying down more than half, better six or seven in ten. If it's fewer look at the fibre.</p>
+                        <p>As a practical guide, more than half should be ruminating. If far fewer are chewing, check long fibre, illness and heat stress.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What can I store for February?</span>
+                        <span>Which fodder can be saved for February?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Grass silage in bags, hay under a roof, chopped maize stalks, turnips. Begin in the rains.</p>
+                        <p>Grass silage, dry hay, maize stalks, oats and turnips are useful options. Preparation has to begin during the growing season.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I need protected fat?</span>
+                        <span>Is protected fat needed at ten litres of milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With ten litres hardly. A dairy cattle feed supplements supplier in Thimphu should say so honestly.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Thimphu should first look at roughage, protein and body condition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can several groups order together?</span>
+                        <span>Can several milk groups buy together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through one importer. Contact us as a dairy cattle feed supplements exporter in Thimphu.</p>
+                        <p>Yes, through one authorised importer. Contact us as a dairy cattle feed supplements exporter in Thimphu with a combined quantity and delivery plan.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How many cows ought to be chewing?",
+      "name": "How many resting cows should be chewing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Of those lying down more than half, better six or seven in ten. If it's fewer look at the fibre."
+        "text": "As a practical guide, more than half should be ruminating. If far fewer are chewing, check long fibre, illness and heat stress."
       }
     },
     {
       "@type": "Question",
-      "name": "What can I store for February?",
+      "name": "Which fodder can be saved for February?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Grass silage in bags, hay under a roof, chopped maize stalks, turnips. Begin in the rains."
+        "text": "Grass silage, dry hay, maize stalks, oats and turnips are useful options. Preparation has to begin during the growing season."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I need protected fat?",
+      "name": "Is protected fat needed at ten litres of milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With ten litres hardly. A dairy cattle feed supplements supplier in Thimphu should say so honestly."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Thimphu should first look at roughage, protein and body condition."
       }
     },
     {
       "@type": "Question",
-      "name": "Can several groups order together?",
+      "name": "Can several milk groups buy together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through one importer. Contact us as a dairy cattle feed supplements exporter in Thimphu."
+        "text": "Yes, through one authorised importer. Contact us as a dairy cattle feed supplements exporter in Thimphu with a combined quantity and delivery plan."
       }
     }
   ]

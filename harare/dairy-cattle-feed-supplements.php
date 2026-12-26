@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Harare | Varah";
-  $description = "Dairy cattle feed supplements from India for Harare milk producers, co-ops, vets and importers from Varah Healthcare: energy, calcium and udder care.";
+  $description = "Dairy cattle feed supplements supplier in Harare: Varah Healthcare, India, offers energy, calcium, udder and breeding items for highveld dairies.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Harare,Dairy Cattle Feed Supplements supplier in Harare,Dairy Cattle Feed Supplements exporter in Harare,Third party manufacturing of dairy cattle feed supplements in Harare,Private label dairy cattle feed supplements in Harare";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Harare</h1>
-                    <p class="vpro-product-subtitle">Granite Boulders Balance on Each Other and Nobody Dares Sneeze</p>
+                    <p class="vpro-product-subtitle">Transition, Milk, Udder and Breeding Support for Highveld Dairy Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>South-east of the city stand towers of rock, three or four boulders high, that look as if a child had stacked them before lunch. They were once printed on the banknotes. They have not moved in living memory, because the weight sits exactly where it should. For milk producers, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Harare, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>The highveld around Harare has a moderate climate for dairy cows, but the feed supply is highly seasonal. Maize silage, hay and dairy meal have to carry the herd until pasture returns. For commercial dairies, milk groups, vets and importers that need a dairy cattle feed supplements manufacturer in Harare, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For commercial dairies and small milk groups</li>
                             <li><i class="fas fa-check"></i> For Holstein, Jersey and crossbred cows</li>
                             <li><i class="fas fa-check"></i> For calving, peak milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> The biggest stone goes at the bottom</li>
+                            <li><i class="fas fa-check"></i> Used beside silage, hay and measured dairy meal</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Stones High</h2>
-                    <p class="vpro-science-desc">Step back, please.</p>
+                    <h2 class="vpro-science-title">Feed Priorities for a Dairy Herd</h2>
+                    <p class="vpro-science-desc">Money is best spent in this order.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bottom</h3>
-                                <p>Silage, hay, grazing, water.</p>
+                                <h3>Forage</h3>
+                                <p>Enough silage, hay and grazing with clean water at all times.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Middle</h3>
-                                <p>Dairy meal, by litres.</p>
+                                <h3>Dairy Meal</h3>
+                                <p>A weighed amount based on litres, stage and condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Top</h3>
-                                <p>A supplement. Light, well placed.</p>
+                                <h3>Supplement</h3>
+                                <p>A product for a specific need that the ration does not cover.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Level, Leave</h2>
+      <h2>Reviewing the Herd<br>Every Month</h2>
       <p>
-        Hands away.
+        A regular check reveals problems early.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Secure roughage for the year.
+          Record milk, meal, silage depth and cow condition.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Level</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Match meal to milk.
+          Look at fresh, mid-lactation and dry cows separately.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Leave</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Change nothing for two weeks.
+          Change one part of the ration and watch the response.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Weight Must Sit Right</h2>
-                <p>A dairy cow in the highveld has a pleasant climate and an expensive appetite. Maize silage from one season has to last until the next, and hay cut too late is little more than bedding. A dairy cattle feed supplements manufacturer in Harare's market should ask first about the size of the silage pit, because it is the bottom stone. When it is too small, all that is stacked on top begins to lean about September.</p>
-                <p>Meal is the second stone. Weigh it, and give it by litres and stage and not by affection. A cow that receives too much at once sours her rumen, goes off her feed and becomes lame weeks later, when nobody remembers the sack.</p>
-                <p>Fresh cows need energy. Bypass fat may help in a planned ration under advice, while a cow that has calved too fat needs a better dry period next year.</p>
-                <p>Ticks matter to milk as well. A regular dipping or spraying plan from a vet guards against diseases that can take a cow in days. Watch the withdrawal period for milk after every treatment.</p>
-                <p>For udders it is clean hands, dry teats, a dip and a healthy distance from mud. Our product is a feed supplement and no antibiotic.</p>
-                <p>In power cuts the milking time slips and the milk warms up. Have a plan for both, since no powder can cool a tank.</p>
-                <p>Balance your herd on the kitchen table. Go out and collect stones: one as big as a loaf, one like a fist, and one like an egg. The loaf is your roughage, and before it may be put down somebody must say how many tonnes are in the pit and how many cows eat from it for how many days. If the numbers do not reach the next harvest, exchange the loaf for a smaller stone. Now the fist, for the dairy meal. Does it sit? It will wobble if it is wider than what lies beneath, which is what happens in a year of poor silage when people try to make up for it with sacks. At last the egg, for the supplement. It is remarkable how easily it stays up there when the two others are right, and how it rolls off at once when they are not, straight on to somebody's foot. Try it both ways, so that everyone has seen it. Then leave the tower on the windowsill and allow nobody to add to it without explaining which stone they mean. On the day the pit is measured again, in the middle of the dry season, take the tower down and rebuild it with the new figures. If it stands, go and look at the cows. If it falls, buy hay now, while there is still some for sale.</p>
-                <p>Look up <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for each day, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for a tired rumen. Dairy cattle feed supplements are the egg on top. Nobody sneeze.</p>
+                <h2>Managing Milk Production Through the Dry Months</h2>
+                <p>The silage pit is the best place to begin a discussion about milk. A dairy cattle feed supplements manufacturer in Harare's market should know how many tonnes are stored and how many cows depend on them. Multiply daily intake by cows and days, then allow for losses. If the result shows a gap in September, no additive will close it.</p>
+                <p>Dairy meal must be weighed. A large amount given in one meal can cause acidosis, followed by poor appetite and lameness weeks later. Raise the quantity in steps after calving, divide it between milkings and make sure that cows eat enough long fibre. Change the recipe gradually whenever a new maize or oilcake delivery arrives. Check the scoop with a scale once a month.</p>
+                <p>Fresh cows need energy before they can eat enough to meet their milk yield. Bypass fat may help selected cows in a ration calculated by an adviser. Animals that calve in fat condition often eat poorly and lose weight fast. Prevention starts in late lactation, long before the dry period begins.</p>
+                <p>Ticks can carry diseases that kill a productive cow within days. Dipping or spraying should follow a veterinary plan and the instructions for the chemical in use. Observe the withdrawal period for milk after every treatment. A nutrition product cannot protect cows from theileriosis or any other tick-borne infection.</p>
+                <p>Udder health depends on calm milking, clean hands, dry teats and an effective teat dip. Keep the area around gates and troughs free of deep mud in the rainy season. Our udder product adds nutritional support only. Clots, swelling or fever call for a milk sample and treatment chosen by a veterinarian.</p>
+                <p>Breeding results show how well earlier feeding worked. Record heats, services and pregnancy checks, and examine cows that have not cycled by the expected date. Minerals may help where a shortage has been confirmed. Uterine infections, cysts and poor heat detection require different solutions, so a diagnosis comes before any supplement.</p>
+                <p>Dairies can combine this page with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk near calving and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration. Calves from birth to weaning are covered by <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Dairy cattle feed supplements should earn their place through records of milk, health and fertility.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to commercial and small-scale herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Harare</h2>
-                <p>To compare options with a dairy cattle feed supplements supplier in Harare, send tonnes of silage, number of cows, average litres and the meal label.</p>
-                <p>Milk groups can order together for the season. Dairy cattle feed supplements bought jointly should still be stored and recorded farm by farm.</p>
-                <p>Check dates on arrival and turn the stock.</p>
-                <p>More stones to choose from:</p>
+                <p>Useful details are herd size, average yield, silage stock and the analysis of your dairy meal. A dairy cattle feed supplements supplier in Harare can then compare the product with nutrients already supplied.</p>
+                <p>Small milk groups may combine their orders for the season. Dairy cattle feed supplements bought together should still be recorded and stored at each farm.</p>
+                <p>Check expiry dates on arrival and keep opened bags closed.</p>
+                <p>Products for each stage of the herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For an overview of the range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk groups may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy pack in their own name</a>.</p>
+                <p>Milk groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy range with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Harare</h2>
-                <p>Registration, permitted claims and label belong to the importer's work. If you need a dairy cattle feed supplements exporter in Harare, begin with herd size and calving pattern.</p>
-                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for the stages.</p>
-                <p>Did the egg stay up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A dairy importer should check ingredient origin, label claims and storage needs before signing an order. If you need a dairy cattle feed supplements exporter in Harare, tell us which products are for transition, early milk or breeding.</p>
+                <p>The order route is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare products with your ration, <a href="../contact-us.php" title="Contact Us">send us the figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -283,7 +282,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. That takes tick control and a vet's plan. A dairy cattle feed supplements supplier in Harare can only support nutrition.</p>
+                        <p>No. That requires tick control and a veterinary plan. A dairy cattle feed supplements supplier in Harare can only support nutrition.</p>
                     </div>
                 </div>
 
@@ -327,7 +326,7 @@
       "name": "Will a supplement protect against tick diseases?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. That takes tick control and a vet's plan. A dairy cattle feed supplements supplier in Harare can only support nutrition."
+        "text": "No. That requires tick control and a veterinary plan. A dairy cattle feed supplements supplier in Harare can only support nutrition."
       }
     },
     {

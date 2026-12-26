@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Brazzaville | Varah Healthcare";
-  $description = "Calcium liquid from India for Brazzaville layer farms, small dairies, vets and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3.";
+  $description = "Calcium liquid for Brazzaville layer farms, small dairies, vets and importers from Varah Healthcare, India: Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Brazzaville,Calcium Liquid supplier in Brazzaville,Calcium Liquid exporter in Brazzaville,Third party manufacturing of calcium liquid in Brazzaville,Private label calcium liquid in Brazzaville";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">The Rapids Roar All Night, and Nobody Hears Them Any More</p>
+                    <p class="vpro-product-subtitle">Short-Term Calcium Support for Layer Flocks and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Below the city the river throws itself over the rocks, with a thunder that visitors cannot sleep through. The locals only wake up when it goes quiet. Anyone who stands by a cow in labour ought to have ears like that. For layer farms, small dairies, vets and importers that need a calcium liquid manufacturer in Brazzaville, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Layer farms are the most likely users of calcium liquid around Brazzaville, since dairy herds are few. Thin shells lead to losses during packing and transport, but the reason must be found before a product is added. For layer farms, dairies, vets and importers that need a calcium liquid manufacturer in Brazzaville, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For layer farms, where the label allows it</li>
-                            <li><i class="fas fa-check"></i> For the few dairy cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> Bottles for one course, not for one year</li>
+                            <li><i class="fas fa-check"></i> For layers and cows named on the label</li>
+                            <li><i class="fas fa-check"></i> Calcium Gold: 6000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Calcium Xtrapower: 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Is Different Tonight?</h2>
-                    <p class="vpro-science-desc">Listen for the gap.</p>
+                    <h2 class="vpro-science-title">Why Eggshells Become Thin</h2>
+                    <p class="vpro-science-desc">More than one cause may be present.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>In the Henhouse</h3>
-                                <p>Too quiet, or too many soft eggs.</p>
+                                <h3>Low Intake</h3>
+                                <p>Hot hens eat less feed and therefore receive less calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Pen</h3>
-                                <p>She has stopped getting up.</p>
+                                <h3>Unsuitable Limestone</h3>
+                                <p>Fine powder passes quickly, while coarse pieces last longer in the gizzard.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In Your Head</h3>
-                                <p>Something is off. Go and look.</p>
+                                <h3>Age or Disease</h3>
+                                <p>Older hens and some infections also produce poor shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Notice,<br>Check, Use</h2>
+      <h2>Correcting a<br>Shell Problem</h2>
       <p>
-        In that order.
+        Begin with the daily feed.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Notice</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          A change in the usual noise.
+          Record cracked, soft and normal eggs for several days.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Cause, animal and label.
+          Check calcium level, particle size, feed intake and cool water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Use</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          If it fits, for the stated days.
+          Use the liquid for the labelled period if a gap remains.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Mostly Eggs, Sometimes a Cow</h2>
-                <p>There are more hens than dairy cows here, so let's start there. A calcium liquid manufacturer in Brazzaville's market gets asked about it when shells become thin. The most frequent causes are too little lime in home-made feed, lime as fine as flour, birds that hardly eat for the heat, old hens, or an infection. Snail or oyster shells, crushed coarsely, from a clean source, offered in the late afternoon, solve a lot. The liquid can assist for some days if hens are on the label.</p>
-                <p>Mix it in water that's cool and clean, in the amount given, for one day at a time. Rinse the drinkers afterwards. If soft eggs continue after the course, it's a vet's turn and not a second bottle's.</p>
-                <p>For cows: only those with plenty of milk, usually older ones, that a vet has listed. She must be standing, alert and swallowing. A cow with four litres who's lying down after calving is more likely to be weak, injured or ill. Pouring anything into her is dangerous. Chest down, shade, water in reach, and fetch help.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. Both have vitamin D3, B12, phosphorus, Shatavari and Jivanti in them. Keep them in the shade in the coolest room, tightly closed.</p>
-                <p>It's no treatment for lameness, no tonic for goats, and nothing for people, which does get asked now and then.</p>
-                <p>Listen to the rapids. On Monday evening sit down behind the henhouse, close your eyes, and learn the noise by heart: scratching, murmuring, the clank of the feeder, someone quarrelling over a perch. Five minutes. On Tuesday the same, and on Wednesday. You'll be bored, that's the purpose. On Thursday, though, something's missing. What is it? The clank. They aren't at the feeder. You open your eyes and go in: thirty-three degrees at half past six, and the feed trough's almost full. There it is, the reason for the thin shells you've been turning over in your hand since Sunday! They aren't eating, so they aren't taking in any lime either. So feed tomorrow at five in the morning and then again in the evening once it's cooled down, with shell grit on top and wet sacks on the sunny side. Listen again on Friday: clank, clank, clank. After ten days collect twenty eggs and press them gently between two fingers. Nineteen hold. If it had been only twelve, that's when you'd have reached for the bottle, by the label, and to the day. The river's roaring, by the way. You hadn't heard it all week. You'd been listening to something else.</p>
-                <p>For general health of layers see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid goes back into the shade. Shh. What's that? Nothing. All as usual.</p>
+                <h2>Using Calcium Where It Is Needed</h2>
+                <p>A calcium liquid manufacturer in Brazzaville will often hear about broken eggs before it hears about cows. The first questions should be the age of the hens, daily feed intake, limestone type and house temperature. If the feed contains too little calcium, correct the recipe. The liquid is a short addition and is not intended to supply the full daily requirement of a flock.</p>
+                <p>Most of the shell is formed during the night. Coarse limestone or clean, crushed oyster or snail shell offered in the late afternoon remains available during these hours. The material must be free from sand, salt and contamination. An adviser should calculate the amount, because too much calcium can reduce appetite and disturb the use of other minerals.</p>
+                <p>For a course in drinking water, measure how much the flock drinks in a normal day. Mix the labelled dose in clean water, offer it fresh and rinse the system afterwards. Do not combine it with other water products unless the label permits it. If soft eggs continue, a vet should examine the flock for infection and other causes.</p>
+                <p>Dairy cows require a different decision. Those most at risk of milk fever are generally older animals with good yield or a previous case. A vet should name them before calving. Oral liquid may be used according to the label when the fresh cow is standing, alert and swallowing. A low-yielding cow does not need it as a routine tonic.</p>
+                <p>If a cow cannot stand, has cold ears or appears dull, keep her on her chest and call a vet. Nothing should be given by mouth while swallowing is doubtful. Weakness may also result from difficult calving, injury, infection or lack of energy. Waiting to see whether a bottle works can cost valuable time.</p>
+                <p>Calcium Gold and Calcium Xtrapower also contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. The higher calcium level is not automatically the better choice, since species, label dose and purpose have to match. Store containers closed and shaded, and use older batches first. These animal products are not for human use.</p>
+                <p>For wider flock support see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and for cows compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid gives useful support when the main calcium source is right and the short course has a clear reason.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Brazzaville</h2>
-                <p>Layer farms should let us know hens, age, feed recipe, lime and temperature. A calcium liquid supplier in Brazzaville can often tell from the recipe where the shells have gone.</p>
-                <p>Agrovets do best to keep half litres. Calcium liquid from a large can, open for weeks in this climate, isn't what it was.</p>
-                <p>Dairies order by the vet's list.</p>
-                <p>Within earshot:</p>
+                <p>For hens, send the flock size, age, water use and share of broken eggs. For cows, send yield and calving history. A calcium liquid supplier in Brazzaville can calculate a sensible container size from these figures.</p>
+                <p>Shops should keep layer and cow directions separate. Calcium liquid may be suitable for both species only when the label lists both and gives a dose for each.</p>
+                <p>Reject leaking bottles and store the rest away from sunny windows.</p>
+                <p>Further support for layers and cows:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For gut, liver and shells.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks, without extra calcium.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                 </div>
-                <p>Agrovets could sell <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own label</a>.</p>
+                <p>Egg businesses can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">liquid packs under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Brazzaville</h2>
-                <p>Species, strength, herbs and French text go to the importer for examination. If you need a calcium liquid exporter in Brazzaville, tell us first: hens or cows?</p>
-                <p>Then comes <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What was missing on Thursday? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A 20 litre can suits a larger flock, while a clinic may prefer small bottles. If you need a calcium liquid exporter in Brazzaville, settle the pack mix, leak protection and French directions before freight is calculated.</p>
+                <p>Moisture and transport protection is discussed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like help choosing the strength? <a href="../contact-us.php" title="Contact Us">Share your flock or herd data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What can replace limestone grit for hens?</span>
+                        <span>What can replace coarse limestone for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Clean, coarsely crushed snail or oyster shell can supply calcium. Ask an adviser how much to add to your mix.</p>
+                        <p>Clean, coarsely crushed oyster or snail shell can supply calcium. Ask an adviser how much to include in the mix.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do hens lay thin shells in the hot season?</span>
+                        <span>Why are shells thinner in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They eat less, so they take in less calcium. Feed in cool hours, cool the water and offer grit in the evening.</p>
+                        <p>Hens eat less and take in less calcium. Offer feed in cool hours, cool the water and provide coarse calcium in the evening.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only for the days on the label. A calcium liquid supplier in Brazzaville can calculate litres from birds and water.</p>
+                        <p>Only for the days on the label. A calcium liquid supplier in Brazzaville can calculate litres from flock size and water use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can goats or people take it?</span>
+                        <span>Can it be used for goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, not unless a label names them, and never people. Contact us as a calcium liquid exporter in Brazzaville for the listed species.</p>
+                        <p>Only if the label names goats and gives a dose. A calcium liquid exporter in Brazzaville can confirm the listed species.</p>
                     </div>
                 </div>
             </div>
@@ -319,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What can replace limestone grit for hens?",
+      "name": "What can replace coarse limestone for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clean, coarsely crushed snail or oyster shell can supply calcium. Ask an adviser how much to add to your mix."
+        "text": "Clean, coarsely crushed oyster or snail shell can supply calcium. Ask an adviser how much to include in the mix."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do hens lay thin shells in the hot season?",
+      "name": "Why are shells thinner in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They eat less, so they take in less calcium. Feed in cool hours, cool the water and offer grit in the evening."
+        "text": "Hens eat less and take in less calcium. Offer feed in cool hours, cool the water and provide coarse calcium in the evening."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "How long is the liquid given to layers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only for the days on the label. A calcium liquid supplier in Brazzaville can calculate litres from birds and water."
+        "text": "Only for the days on the label. A calcium liquid supplier in Brazzaville can calculate litres from flock size and water use."
       }
     },
     {
       "@type": "Question",
-      "name": "Can goats or people take it?",
+      "name": "Can it be used for goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, not unless a label names them, and never people. Contact us as a calcium liquid exporter in Brazzaville for the listed species."
+        "text": "Only if the label names goats and gives a dose. A calcium liquid exporter in Brazzaville can confirm the listed species."
       }
     }
   ]

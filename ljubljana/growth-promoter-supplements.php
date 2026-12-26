@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Ljubljana | Varah";
-  $description = "Growth promoter supplements from India for Ljubljana importers, calf rearers, broiler farms and vets from Varah Healthcare: Calf Expert, poultry liquid.";
+  $description = "Growth promoter supplements from India for Ljubljana importers, calf and broiler farms. Varah Healthcare offers Calf Expert and a poultry liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Ljubljana,Growth Promoter Supplements supplier in Ljubljana,Growth Promoter Supplements exporter in Ljubljana,Third party manufacturing of growth promoter supplements in Ljubljana,Private label growth promoter supplements in Ljubljana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Ljubljana</h1>
-                    <p class="vpro-product-subtitle">The White Horses Are Born Dark, and It Takes Up to Ten Years</p>
+                    <p class="vpro-product-subtitle">Calf Expert for Calves and a Separate Amino Acid Liquid for Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>On the stony pastures of the karst a coal-black foal stands next to its snow-white mother. Visitors ask whose it is. Year by year it gets lighter, first grey, then dappled, then silver. No one's ever helped things along with a brush. For calf rearers, broiler farms, vets and importers that need a growth promoter supplements manufacturer in Ljubljana, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Healthy growth cannot be hurried by a bottle. It develops through early colostrum, sufficient milk or feed, clean housing and few interruptions. VARAH HEALTHCARE offers two nutritional products that may accompany this work: Calf Expert for calves and a liquid for poultry. They are intended for rearers, broiler farms, vets and importers who need a growth promoter supplements manufacturer in Ljubljana.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid for poultry only</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> It turns white in its own time</li>
+                            <li><i class="fas fa-check"></i> Product name for the EU chosen with the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Karst Pasture</h2>
-                    <p class="vpro-science-desc">Let it sniff you.</p>
+                    <h2 class="vpro-science-title">Foundations of Growth</h2>
+                    <p class="vpro-science-desc">Each age has a different priority.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Black</h3>
-                                <p>Eight weeks that count double.</p>
+                                <h3>First Day</h3>
+                                <p>Calves need colostrum early, and chicks need warmth, water and feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Dappled</h3>
-                                <p>A steady middle, no gaps.</p>
+                                <h3>First Weeks</h3>
+                                <p>Regular meals, dry bedding and clean equipment prevent setbacks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>White</h3>
-                                <p>A grown animal. Worth the wait.</p>
+                                <h3>Weaning or Finishing</h3>
+                                <p>Feed changes should be gradual and checked against body weight.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Groom, Wait</h2>
+      <h2>Set a Target and<br>Check Progress</h2>
       <p>
-        No paint.
+        Use a scale or a measuring tape.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          See what is there already.
+          Note birth or arrival weight and the start of each feed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Groom</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Care for it every day.
+          Measure again every few weeks and compare with the target.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Improve</h3>
         <p>
-          Measure in months.
+          Look at milk, air, health and housing before choosing a supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>No One Paints a Foal White</h2>
-                <p>Impatience is the most expensive feed additive there is. A growth promoter supplements manufacturer in Ljubljana's market is standing under a sign that invites impatience, so let's take it down for a moment: antibiotic growth promoters have been forbidden in the Union for a long time, and hormones too. In our two formulas neither's listed. The heading comes from our website and will probably need a different name on a label here.</p>
-                <p>Calf Expert, a herbal supplement with vitamins and minerals, for calves, comes in 500 ml and 1 litre bottles. The importer checks herbs and vitamin levels. The farm looks after four litres of clean colostrum, milk in plenty for eight weeks, water, starter, hay, straw and fresh air.</p>
-                <p>The poultry liquid with soya protein hydrolysate, amino acids and vitamins is for birds, and only makes sense where the feed's got a gap. Compound feed rarely does.</p>
-                <p>Foals, lambs, kids and pigs aren't on the labels. A foal from the karst's allowed to grow slowly anyway, and that's good for its joints.</p>
-                <p>Suckler calves live on their mothers' milk. If they're not growing, look at the mother: age, feed, udder, worms.</p>
-                <p>Paint a horse, just this once. A black cardboard foal hangs on the barn door, and next to it's a pot of white paint and a fine brush. Each Sunday one dab may be put on it, but only if the calves have had everything they needed that week: milk at the right times, buckets washed, bedding dry, nobody coughing. The whole family votes. First Sunday: yes, dab. Second: Wednesday evening the milk was cold, says the youngest, and she's right. No dab. An uncle who's visiting thinks it's all taking too long, he's got a spray can in the car. One short hiss and it'd be white! Everyone looks at him. And what would we know then? He puts it back. After ten Sundays there are eight dabs on it, it looks like a night with stars, and the tape says the real calves have nearly doubled their weight. That matches up. Whoever'd like to add something from a bottle paints that dab blue, so you can find it again later, and compares it with the calves that didn't get any. By the time the cardboard horse's white, the heifers will have calved. On the pasture outside an old mare's standing with her head over the wall. She was black once too. You can still see it on her skin when it rains.</p>
-                <p>In the dappled years <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> are useful, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements are a blue dab. Did you earn yours on Sunday?</p>
+                <h2>Responsible Growth Support in Calf and Broiler Rearing</h2>
+                <p>Antibiotics and hormones may not be used as growth promoters in the European Union. A growth promoter supplements manufacturer in Ljubljana's market therefore has to describe its goods accurately. Our formulas list neither substance and provide nutrients, vitamins, minerals or herbs. The importer will probably need another name for the Slovenian label.</p>
+                <p>Calf Expert is a herbal supplement with vitamins and minerals, packed in 500 ml and 1 litre bottles. It is designed for calves only. The importer checks each herb and vitamin level, and the farm checks whether the calves already receive enough through milk replacer and starter. Without a clear reason, an additional product brings no advantage.</p>
+                <p>Colostrum remains the most important feed in a calf's life. Offer around three to four litres of clean colostrum as early as possible after birth, with a further meal later the same day. On small farms, a frozen reserve from a healthy cow can be valuable when a mother has too little or dies.</p>
+                <p>Suckler calves that grow slowly should be examined together with their mothers. An old cow, a damaged udder, poor pasture or worms can reduce milk supply. Creep feed may help in some systems. Treating only the calf with a supplement overlooks the source of the problem.</p>
+                <p>Weaning is safer when the calf eats a steady quantity of starter and drinks water every day. Reduce milk over one to two weeks. Avoid dehorning, transport or a new group at the same time. Continued diarrhoea, coughing or fever has to be investigated by a vet.</p>
+                <p>The liquid for birds contains soya protein hydrolysate, amino acids and vitamins. Commercial compound feed usually covers these nutrients, so its use must be justified, for example after a short period of low intake. Give it through clean water for the labelled time and rinse the system afterwards.</p>
+                <p>Further feeding stages are explained under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements should be evaluated by weight, health and total cost, with a comparable group that did not receive them.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Ljubljana</h2>
-                <p>Calves on milk replacer, sucklers with their mothers or broilers? For a growth promoter supplements supplier in Ljubljana those are three different conversations.</p>
-                <p>Shops may be asked for something to put weight on lambs. Growth promoter supplements from us have no line for that.</p>
-                <p>A measuring tape and a calendar are free with good advice.</p>
-                <p>On the same pasture:</p>
+                <p>Your message should name either calves or poultry, together with age, number and present feed. A growth promoter supplements supplier in Ljubljana will then send only the matching data sheet.</p>
+                <p>Shops need clear shelf labels to prevent mix-ups. Growth promoter supplements made for birds must not be sold to a calf rearer, even when no other bottle is available.</p>
+                <p>Close bottles after use and observe the expiry date.</p>
+                <p>Further products for young stock and birds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>How it could be called instead is worked out with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A suitable name for this market can be planned with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Ljubljana</h2>
-                <p>The word on the label, the herbs, the amino acid source, the vitamin totals: the importer decides whether all that may come in. If you need a growth promoter supplements exporter in Ljubljana, plan for this conversation.</p>
-                <p>The path leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Did the uncle use his can? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We prepare separate specifications for the two products. If you need a growth promoter supplements exporter in Ljubljana, ask the importer to approve the category, name and claims for each one individually.</p>
+                <p>The order process is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Rearers, vets and importers may <a href="../contact-us.php" title="Contact Us">ask for full label text</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is the category called that?</span>
+                        <span>Why is the category called growth promoter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is an old website heading. It describes no antibiotic or hormone, and a label here would need permitted wording.</p>
+                        <p>It is a trade term used in some markets. Here it covers nutritional products with no listed antibiotics or hormones. A label in Slovenia would need permitted wording.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My suckler calves are small. What should I check?</span>
+                        <span>Why are my suckler calves small?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The mother's age, feed and udder, then worms. A growth promoter supplements supplier in Ljubljana should ask about her first.</p>
+                        <p>Check the mother's age, feed and udder, then test for worms. A growth promoter supplements supplier in Ljubljana should ask about these points first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is Calf Expert allowed in organic calf rearing?</span>
+                        <span>Can Calf Expert be used in organic calf rearing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We do not present it as suitable for that. Ask your certifier.</p>
+                        <p>We do not present it as suitable for that system. Ask your certification body before using any product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can young horses have it?</span>
+                        <span>Can the poultry liquid be given to calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, the label is for calves. Contact us as a growth promoter supplements exporter in Ljubljana for the full text.</p>
+                        <p>No, it is intended for birds only. Contact us as a growth promoter supplements exporter in Ljubljana for the correct directions.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is the category called that?",
+      "name": "Why is the category called growth promoter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is an old website heading. It describes no antibiotic or hormone, and a label here would need permitted wording."
+        "text": "It is a trade term used in some markets. Here it covers nutritional products with no listed antibiotics or hormones. A label in Slovenia would need permitted wording."
       }
     },
     {
       "@type": "Question",
-      "name": "My suckler calves are small. What should I check?",
+      "name": "Why are my suckler calves small?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The mother's age, feed and udder, then worms. A growth promoter supplements supplier in Ljubljana should ask about her first."
+        "text": "Check the mother's age, feed and udder, then test for worms. A growth promoter supplements supplier in Ljubljana should ask about these points first."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Calf Expert allowed in organic calf rearing?",
+      "name": "Can Calf Expert be used in organic calf rearing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We do not present it as suitable for that. Ask your certifier."
+        "text": "We do not present it as suitable for that system. Ask your certification body before using any product."
       }
     },
     {
       "@type": "Question",
-      "name": "Can young horses have it?",
+      "name": "Can the poultry liquid be given to calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, the label is for calves. Contact us as a growth promoter supplements exporter in Ljubljana for the full text."
+        "text": "No, it is intended for birds only. Contact us as a growth promoter supplements exporter in Ljubljana for the correct directions."
       }
     }
   ]

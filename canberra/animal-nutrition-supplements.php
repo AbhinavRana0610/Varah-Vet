@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Canberra | Varah";
-  $description = "Animal nutrition supplements from India for Canberra vets, horse, sheep, goat and cattle owners and importers from Varah Healthcare: iron, liver, vitamins.";
+  $description = "Animal nutrition supplements from India for Canberra vets, stores, importers and sheep, goat and cattle owners by Varah Healthcare: iron, liver, vitamins.";
   $keyword = "Animal Nutrition Supplements manufacturer in Canberra,Animal Nutrition Supplements supplier in Canberra,Animal Nutrition Supplements exporter in Canberra,Third party manufacturing of animal nutrition supplements in Canberra,Private label animal nutrition supplements in Canberra";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Canberra</h1>
-                    <p class="vpro-product-subtitle">She'll Be Right, Mate. Will She, Though?</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Stock Recovering Under Veterinary Care</p>
 
                     <div class="vpro-product-features">
-                        <p>It is the nation's most comforting sentence, and it holds for fences, weather and leaking utes. With a ewe that has been lying under a tree since breakfast it needs a second opinion. For vets, stables, graziers, stores and importers that need an animal nutrition supplements manufacturer in Canberra, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Sheep, cattle and goats on the tablelands can lose condition through worms, liver fluke, cold weather, poor feed or toxic plants. These causes look alike from a distance and need different answers. For vets, graziers, stores and importers that need an animal nutrition supplements manufacturer in Canberra, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vet practices, rural stores and stock owners</li>
-                            <li><i class="fas fa-check"></i> For sheep, cattle, goats and horses by label</li>
-                            <li><i class="fas fa-check"></i> For the stage after drought, worms or illness</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For sheep, cattle and goats, as each label states</li>
+                            <li><i class="fas fa-check"></i> For recovery after worms, drought or illness</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity items</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Is She Right?</h2>
-                    <p class="vpro-science-desc">Have a proper look.</p>
+                    <h2 class="vpro-science-title">Common Causes of Weak Stock</h2>
+                    <p class="vpro-science-desc">Each one needs its own test.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Yes</h3>
-                                <p>Up, chewing, with the mob.</p>
+                                <h3>Worms and Fluke</h3>
+                                <p>Egg counts, blood tests and grazing history show what is present.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Maybe</h3>
-                                <p>Up, but behind the others.</p>
+                                <h3>Toxic Plants</h3>
+                                <p>Paterson's curse and similar weeds can harm the liver over a long period.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>No</h3>
-                                <p>Down. Get the vet.</p>
+                                <h3>Cold and Hunger</h3>
+                                <p>Newly shorn sheep and thin ewes are at risk in wind, rain and frost.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Squint,<br>Walk Over, Check</h2>
+      <h2>Examine, Treat<br>and Support</h2>
       <p>
-        Take the dog off.
+        Recovery feeding is the third stage, not the first.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Squint</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          From the ute, first impression.
+          Check gums, eyelids, dung, feet, udder and body condition.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Walk Over</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Now properly.
+          Follow the veterinarian's diagnosis, drench or medicine.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Check</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Gums, dung, feet, udder.
+          Provide good feed and a suitable supplement for a fixed number of days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Between Too Relaxed and Too Much</h2>
-                <p>There are two sorts of owner: one waits until it's too late, the other gives something every Monday just in case. An animal nutrition supplements manufacturer in Canberra's market would like to be useful to the people in between. Look, test, treat with a vet, and then maybe support for a fixed period. If a product's meant to be brought in, its status has to be cleared with the authorities, and anything that sounds like a treatment falls under other rules.</p>
-                <p>Barber's pole worm loves a warm, wet summer on the tablelands. The mob looks fine on Sunday, and on Wednesday there are pale ewes lying about. Egg counts, resistance tests, the right drench. Iron after that only if a vet says so.</p>
-                <p>Some pasture plants damage the liver slowly, Paterson's curse and heliotrope for instance. No liver product makes the paddock safe. Pull it, spray it, graze it with the right class of stock on advice.</p>
-                <p>Horses that compete are under drug rules, so every ingredient must be known. Horses in paddocks with flying foxes about call for a vet's advice on Hendra, and for caution with any sick one.</p>
-                <p>After fire or drought water comes first, then hay in small amounts, then shade. Then the tub.</p>
-                <p>Play She'll Be Right. Two teams, a paddock, a pair of binoculars. Team Right has to argue that everything's fine, Team Not Quite that something isn't. The referee, preferably a retired shearer, points his stick at an animal. That ewe! She'll be right, calls the first team, she's grazing. She's grazing on her knees, says the second. Point. Foot abscess. Next, the grey mare by the tank. She'll be right, she's resting. Since when does she rest with her hind legs forward? Nobody knows, so walk over: warm hooves. Second point, and the vet's number. The kelpie! He's right, and he always has been. Point for the other side at last. In the end it's eleven to four, and the shearer reads out the four, and there's a job against each one, with a name. Everybody goes quiet at this stage, since they'd all driven past those four this week. Twice. The winners get nothing apart from the job of doing it again next Saturday. The losers have to buy the pies. Beside one of the four it says, in the vet's handwriting, after treatment: support, ten days, measured. That's the only spot in the whole game where our shelf turns up. Late, small, and with a finish date. She'll be right, says the shearer, and this time he's looked first.</p>
-                <p>Healthy stock are looked after with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Stop animal nutrition supplements on day ten. No worries. Well, four of them.</p>
+                <h2>Recovery Feeding for Tableland Livestock</h2>
+                <p>Early detection depends on walking through the mob, not only driving past it. A sheep that stands apart, grazes on its knees or arrives last at the trough needs a closer look. An animal nutrition supplements manufacturer in Canberra's market should support that habit. The product comes after the examination, and its purpose must match what was found.</p>
+                <p>Worm burdens vary with rainfall. A warm, wet summer favours barber's pole worm, which causes anaemia, while cooler months bring other worms that cause scouring and weight loss. An egg count before drenching and another afterwards show whether the drench worked. Iron may help blood formation during recovery if a veterinarian recommends it, but it does not kill parasites.</p>
+                <p>Liver fluke is found where springs, swampy ground or slow creeks support the host snail. Affected stock may be pale, thin or swollen under the jaw. They need the correct flukicide at the correct time of year. A liver support product may be discussed for the recovery period, and fencing off wet ground reduces new infection.</p>
+                <p>Several pasture weeds contain substances that damage the liver, and the harm can continue for months after grazing. Paterson's curse and heliotrope are well-known examples. No supplement makes such a paddock safe. Weed control, a change of grazing plan and professional advice are needed. Stock that already have liver damage should also be kept away from excess copper.</p>
+                <p>Cold, wet and windy weather can kill newborn lambs and recently shorn sheep. Shelter, feed in the rumen and attention to weather warnings save far more animals than a tonic. Thin twin-bearing ewes are also at risk of pregnancy toxaemia. A ewe that is dull or down needs a veterinarian the same day.</p>
+                <p>After drought or fire, animals should receive water and small amounts of good hay before richer feed is introduced. Burns, smoke injury and damaged feet need veterinary assessment. Vitamin A and E may fall after long periods without green pasture, so testing is worthwhile. A vitamin course should follow the result and stop at the agreed date.</p>
+                <p>Healthy mobs are better managed through <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while milking cows are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Reserve animal nutrition supplements for animals with a diagnosis, a named product, a measured dose and a review date.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Canberra</h2>
-                <p>Practices should give species, finding, stage and present feeds. An animal nutrition supplements supplier in Canberra should then be able to say no in one sentence if it's a no.</p>
-                <p>Rural stores do well to have two questions ready: has a vet seen her, and what's the egg count? Animal nutrition supplements come third.</p>
-                <p>Check ingredients for sport horses before they're even unpacked.</p>
-                <p>In the same paddock:</p>
+                <p>Clinics should state the species, finding, treatment and current diet. An animal nutrition supplements supplier in Canberra can use this to say whether a product is relevant or whether better feed would be enough.</p>
+                <p>Store staff should ask if a vet has seen the animal and when the last egg count was done. Animal nutrition supplements should not delay treatment of a sick animal.</p>
+                <p>Write the opening date on bottles and discard contents that pass their shelf life.</p>
+                <p>Related pages for stock health and feeding:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Practice groups can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Veterinary groups may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a recovery range with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Canberra</h2>
-                <p>Permit and product class, then vet, then pack. If you need an animal nutrition supplements exporter in Canberra, tell us what was found when someone walked over.</p>
-                <p>The next gate's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>What was the score? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Iron, vitamins and herbs may be classified differently depending on dose and claim. If you need an animal nutrition supplements exporter in Canberra, ask your importer to review each composition sheet separately.</p>
+                <p>The process before dispatch is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To request ingredient data, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without a rule check. An animal nutrition supplements supplier in Canberra can supply full ingredients for your vet.</p>
+                        <p>Only where the label names horses and a vet has checked the rules. An animal nutrition supplements supplier in Canberra can provide full ingredients.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is she really right?</span>
+                        <span>When has a sheep recovered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When she is up, eating, with the mob and gaining. Contact us as an animal nutrition supplements exporter in Canberra for the stage before that, with a vet.</p>
+                        <p>When she eats well, stays with the mob and gains weight. Contact us as an animal nutrition supplements exporter in Canberra for the recovery stage under a vet.</p>
                     </div>
                 </div>
             </div>
@@ -332,15 +332,15 @@
       "name": "Can competition horses have herbal products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without a rule check. An animal nutrition supplements supplier in Canberra can supply full ingredients for your vet."
+        "text": "Only where the label names horses and a vet has checked the rules. An animal nutrition supplements supplier in Canberra can provide full ingredients."
       }
     },
     {
       "@type": "Question",
-      "name": "When is she really right?",
+      "name": "When has a sheep recovered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When she is up, eating, with the mob and gaining. Contact us as an animal nutrition supplements exporter in Canberra for the stage before that, with a vet."
+        "text": "When she eats well, stays with the mob and gains weight. Contact us as an animal nutrition supplements exporter in Canberra for the recovery stage under a vet."
       }
     }
   ]

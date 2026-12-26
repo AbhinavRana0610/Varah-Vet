@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Shiraz | Varah";
-  $description = "Animal nutrition supplements from India for Shiraz vets, wholesalers, veterinary suppliers and importers from Varah Healthcare: iron, liver, vitamins.";
+  $description = "Animal nutrition supplements from India for Shiraz vets, pharmacies and wholesalers. Varah Healthcare offers iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Shiraz,Animal Nutrition Supplements supplier in Shiraz,Animal Nutrition Supplements exporter in Shiraz,Third party manufacturing of animal nutrition supplements in Shiraz,Private label animal nutrition supplements in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">In a Dry Little Town Stands a Cypress That Is Said to Be Four Thousand Years Old, and It Had Fresh Green Tips Again This Spring</p>
+                    <p class="vpro-product-subtitle">Recovery Support for Ewes, Goats, Cattle and Poultry After Hard Seasons</p>
 
                     <div class="vpro-product-features">
-                        <p>Older than the wheel spokes, older than most gods. The trunk's as wide as a room. It's lost branches, there was lightning, there were sieges, dry centuries. Beside it there's a little fence, a bench. People come and don't quite know what to do with their hands. The gardener waters round the outside, never at the trunk. It's out there that the roots drink, he says. For vets, wholesalers, veterinary suppliers and importers that need an animal nutrition supplements manufacturer in Shiraz, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A dry year leaves its marks on ewes and goats long after rain has returned. Thin animals may suffer from hunger, worn teeth, parasites or disease, and each cause needs its own answer. For vets, wholesalers, pharmacies and importers that need an animal nutrition supplements manufacturer in Shiraz, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary wholesalers, practices, co-ops and suppliers</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After drought, parasites, lambing, heat, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Water it where the roots drink</li>
+                            <li><i class="fas fa-check"></i> For veterinary pharmacies and field vets</li>
+                            <li><i class="fas fa-check"></i> For recovery after drought, parasites or illness</li>
+                            <li><i class="fas fa-check"></i> Oral products with a limited course</li>
+                            <li><i class="fas fa-check"></i> Data sheets for each species and purpose</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bench by the Cypress</h2>
-                    <p class="vpro-science-desc">Shh. It's old.</p>
+                    <h2 class="vpro-science-title">Six Points to Check on a Thin Ewe</h2>
+                    <p class="vpro-science-desc">Work from the mouth to the feet.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lightning</h3>
-                                <p>Illness. A vet deals with that.</p>
+                                <h3>Mouth and Eyes</h3>
+                                <p>Missing teeth reduce chewing, and pale eyelids suggest anaemia.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Roots</h3>
-                                <p>Gut, liver, feed intake. Out of sight.</p>
+                                <h3>Loin and Udder</h3>
+                                <p>Little muscle or a hard udder may be a reason to cull.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Green Tip</h3>
-                                <p>A sign it goes on. Then support.</p>
+                                <h3>Dung and Feet</h3>
+                                <p>Soft dung or lameness calls for an examination.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fence,<br>Water, Watch</h2>
+      <h2>Sort the Flock<br>Into Three Groups</h2>
       <p>
-        Not at the trunk.
+        Decide before feed becomes scarce.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fence</h3>
+        <h3>Step 1: Healthy</h3>
         <p>
-          Keep the weak ones apart, in peace.
+          Keep these animals on the normal feeding plan.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: Recoverable</h3>
         <p>
-          Offer feed and drink within easy reach.
+          Treat, feed separately and support for a set time.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Unsuitable</h3>
         <p>
-          Wait for the green tip, then add.
+          Discuss culling with the veterinarian.
         </p>
       </div>
     </div>
@@ -198,14 +198,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Are You Pouring It?</h2>
-                <p>Mostly at the trunk, because that's what you're standing in front of. An animal nutrition supplements manufacturer in Shiraz's market sees vitamins poured into a ewe with no teeth. She can't chew. What helps her is soaked barley, and an honest look at whether she'll get through another winter.</p>
-                <p>Look at the roots: teeth, dung, gums, feet, the water she's been drinking. After a dry year on the range it's hunger first, then vitamin A, then worms, as they all crowd round the last green patch. Pox, plague, foot-and-mouth: vaccine plan, vet. Abortions: brucellosis, gloves, report, no raw milk for the children.</p>
-                <p>Treat what's been found, once, by weight, with waiting times.</p>
-                <p>When she's eating again you'll see a green tip: then for some days a little something. Iron with anaemia that's proven. Vitamins after months of straw. Energy before lambing for ewes with twins. Liver support on advice. The label says how much and for how long.</p>
-                <p>The buyer has law, bank, insurance and transport cleared beforehand. Then the importer asks if it's a feed or a medicine, and which halal evidence is wanted.</p>
-                <p>Water it. In the middle of the yard there's the old plum tree, half of it bare, the uncle's standing in front of it with a hose, full blast against the trunk. Drink! It runs down, makes a lake, he's standing in it up to his ankles. The tree isn't doing anything. The vet scratches the bark with her fingernail: green underneath. It's alive. But look, there, it's full of borers. She gets them out, it takes the morning, with a wire. Now what? Now give me the hose, says the grandmother. She walks away from it, eleven steps, as far as the shadow reaches. Here. In a ring, slowly. The uncle can't see anything happening over there. Right. The nephew puts up a bench. The girl's got a small bottle, for two weeks, into the can with it, the line's on it, though not before there's a tip. They sit. In the third week she jumps up. Up there! Like the head of a match. Now, says the vet, now with the drops. The uncle's got his boots off, and is wriggling his toes in the wet ring. A forester had counted the years with a drill as thin as a straw, and then sealed the hole with wax. He'd got to a number and stopped there. How old is it exactly? asked a newspaper. He turned the straw over in his fingers. Old enough, he said, so that I felt rude.</p>
-                <p>So the roots have something: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come after the green tip. How far does your shadow reach?</p>
+                <h2>Helping Flocks Recover After Drought</h2>
+                <p>The usual request after a poor season is for vitamins. An animal nutrition supplements manufacturer in Shiraz's market should first ask how much feed the animals receive. A thin ewe needs energy and protein every day for weeks. A few millilitres of vitamins can support that process, but they cannot provide the missing kilograms.</p>
+                <p>Start feeding slowly. Animals that have been hungry for a long time may become seriously ill if they suddenly receive much grain. Offer good hay and small meals, and increase the amount over two to three weeks. Clean water has to be available from the first day.</p>
+                <p>Months without green plants reduce vitamin A reserves. Night blindness, weak lambs and poor fertility can be signs. A short vitamin course may be reasonable after veterinary advice. Animals that return to fresh pasture usually rebuild their supply, so permanent use is unnecessary.</p>
+                <p>Parasites can increase when many animals gather around the last green and wet places. Test dung, treat by body weight and check the result after about two weeks. Iron is considered when anaemia has been confirmed and the parasite is under control.</p>
+                <p>Plan the recovery group before the season ends. Reserve the best hay, choose a sheltered pen and decide who feeds the animals each day. Weigh or score them every two weeks. If there is no progress after a month of good feeding and treatment, ask the vet to review the diagnosis.</p>
+                <p>Sheep pox, peste des petits ruminants, foot-and-mouth disease and brucellosis require vaccination plans or official action. Sick groups should not be moved. Wear gloves when handling abortions, and do not drink raw milk. A supplement has no role in the diagnosis of these diseases.</p>
+                <p>Energy support is valuable for ewes with twins during the final weeks of pregnancy. Separate them early and observe their appetite. A ewe that stands alone, grinds her teeth or stops eating needs a vet on the same day.</p>
+                <p>Record which animals recover and which do not. Repeated weakness in the same family line, age group or grazing area tells the owner more than the number of bottles used.</p>
+                <p>The next step is regular nutrition with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are temporary and should be stopped when the planned recovery target has been reached.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +225,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Shiraz</h2>
-                <p>Teeth, gums, dung, water: an animal nutrition supplements supplier in Shiraz walks round the tree with you. Species, age, weight, findings.</p>
-                <p>Suppliers out in the districts sell to flocks on the move. Animal nutrition supplements for them should be light, with a dose by weight in large print.</p>
-                <p>In the shade. Not in the car.</p>
-                <p>On the same bench:</p>
+                <p>Field vets can tell us which cases they see after each season. An animal nutrition supplements supplier in Shiraz can prepare a compact selection for these months and explain the difference between similar items.</p>
+                <p>Rural pharmacies need packs that survive heat in transport. Animal nutrition supplements should also be available in sizes that a small flock can finish.</p>
+                <p>Never pour a product into an unmarked bottle.</p>
+                <p>For the period after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +237,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might plant <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Wholesalers can design <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a veterinary series for their customers</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +248,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Shiraz</h2>
-                <p>The buyer's checks, then ours, then the authority's: in that order, and each of them can end it. If you need an animal nutrition supplements exporter in Shiraz, begin with a single vitamin item.</p>
-                <p>Round the outside: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Green underneath? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer decides with the authority whether a formula belongs to feed or veterinary products. An animal nutrition supplements exporter in Shiraz should provide ingredients, amounts and intended claims before that decision.</p>
+                <p>The documents are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Which recovery cases do you see most? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +266,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I tell if a ewe is worth keeping?</span>
+                        <span>How can an owner decide whether to keep a ewe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Teeth, udder, feet, condition, age. A vet or an experienced shepherd will help you decide before winter.</p>
+                        <p>Check teeth, udder, feet, condition and age. A veterinarian or experienced shepherd can help before winter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When does she need vitamins?</span>
+                        <span>When are vitamins useful for a ewe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>After months without green feed, when she's eating, for the days on the label.</p>
+                        <p>After months without green feed or during recovery, for the days on the label and with enough daily feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Several ewes have aborted. What now?</span>
+                        <span>What is the first step when several ewes abort?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Gloves, isolate, call a vet, no raw milk. An animal nutrition supplements supplier in Shiraz has no product for that.</p>
+                        <p>Isolate them, wear gloves and call a vet. An animal nutrition supplements supplier in Shiraz has no product that replaces this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there halal evidence?</span>
+                        <span>Is halal evidence available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for each item. Contact us as an animal nutrition supplements exporter in Shiraz and we'll tell you what exists.</p>
+                        <p>It must be requested for each item. Contact us as an animal nutrition supplements exporter in Shiraz, and we will state what exists.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +315,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I tell if a ewe is worth keeping?",
+      "name": "How can an owner decide whether to keep a ewe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Teeth, udder, feet, condition, age. A vet or an experienced shepherd will help you decide before winter."
+        "text": "Check teeth, udder, feet, condition and age. A veterinarian or experienced shepherd can help before winter."
       }
     },
     {
       "@type": "Question",
-      "name": "When does she need vitamins?",
+      "name": "When are vitamins useful for a ewe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After months without green feed, when she's eating, for the days on the label."
+        "text": "After months without green feed or during recovery, for the days on the label and with enough daily feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Several ewes have aborted. What now?",
+      "name": "What is the first step when several ewes abort?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gloves, isolate, call a vet, no raw milk. An animal nutrition supplements supplier in Shiraz has no product for that."
+        "text": "Isolate them, wear gloves and call a vet. An animal nutrition supplements supplier in Shiraz has no product that replaces this."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there halal evidence?",
+      "name": "Is halal evidence available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for each item. Contact us as an animal nutrition supplements exporter in Shiraz and we'll tell you what exists."
+        "text": "It must be requested for each item. Contact us as an animal nutrition supplements exporter in Shiraz, and we will state what exists."
       }
     }
   ]

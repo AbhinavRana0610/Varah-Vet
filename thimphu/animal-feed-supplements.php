@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Thimphu | Varah";
-  $description = "Animal feed supplements from India for Thimphu importers, co-ops, dairy, yak, sheep, goat and poultry keepers, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Thimphu importers, cooperatives, hill dairies, mixed farms and poultry units, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Thimphu,Animal feed supplements supplier in Thimphu,Animal feed supplements exporter in Thimphu,Third party manufacturing of animal feed supplements in Thimphu,Private label animal feed supplements in Thimphu,Veterinary feed supplements Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">They Once Put Up a Traffic Light, the Only One in the Capital, and After a Few Days They Took It Down Again Because the Policeman Had Been Nicer</p>
+                    <p class="vpro-product-subtitle">Supplements for Hill Dairies, Mixed Farms and Poultry Units in Bhutan</p>
 
                     <div class="vpro-product-features">
-                        <p>He's standing in a little painted pavilion in the middle of the junction, white gloves, and he directs as though there were an orchestra. A hand floats, turns, beckons. A lorry stops. A dog crosses. He's let it. The light was punctual, that wasn't the trouble. It just didn't see anyone. For importers, co-ops and farms that need an animal feed supplements manufacturer in Thimphu, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Livestock in Bhutan are kept from warm southern foothills to cold high valleys, usually in small units with steep access roads. Feed choices therefore depend on altitude, season and the amount a farmer can carry or store. For importers, cooperatives and farm shops that need an animal feed supplements manufacturer in Thimphu, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur in northern India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, farmers' groups, co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For hill dairies, jersey crosses, sheep, goats and layers</li>
-                            <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Somebody who looks first</li>
+                            <li><i class="fas fa-check"></i> For importers, farmer groups, cooperatives and farm shops</li>
+                            <li><i class="fas fa-check"></i> For hill cattle, dairy crossbreds, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with registration checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Manageable packs for small farms and hill roads</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Little Pavilion</h2>
-                    <p class="vpro-science-desc">You first, please.</p>
+                    <h2 class="vpro-science-title">Feeding by Altitude and Season</h2>
+                    <p class="vpro-science-desc">The same product will not suit every valley.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The White Glove</h3>
-                                <p>A decision, made by looking.</p>
+                                <h3>Southern Foothills</h3>
+                                <p>Heat, parasites and fast-maturing grass are the main concerns.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lorry</h3>
-                                <p>The big need: fodder. It goes first.</p>
+                                <h3>Middle Valleys</h3>
+                                <p>Crop residues and dry winters limit protein and energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dog</h3>
-                                <p>A small need. It gets its turn as well.</p>
+                                <h3>High Pastures</h3>
+                                <p>A short growing season makes stored fodder especially valuable.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Stop, Beckon</h2>
+      <h2>Set Priorities<br>Before Buying</h2>
       <p>
-        With a turn of the wrist.
+        Work through the needs in this order.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Fodder</h3>
         <p>
-          See who's waiting at which side.
+          Secure enough roughage and clean water for winter.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stop</h3>
+        <h3>Step 2: Health</h3>
         <p>
-          Hold back whatever isn't urgent.
+          Deal with ticks, worms and sick animals first.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Beckon</h3>
+        <h3>Step 3: Balance</h3>
         <p>
-          Let one thing through at a time.
+          Add minerals or another item for the gap that remains.
         </p>
       </div>
     </div>
@@ -198,13 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Going First?</h2>
-                <p>A light would say: green, buy. An animal feed supplements manufacturer in Thimphu's market would sooner be the man with the gloves. He sees the lorry: winter fodder. From November to March the slopes are brown, and a cow that lives on straw and a handful of bran needs hay, turnip, fodder trees, silage in a bag. That goes across first.</p>
-                <p>Then water, not frozen. Then ticks and worms, that's a matter for the livestock centre. Then protein. After that the dog comes trotting along, small, easy to miss: phosphorus, copper, zinc, iodine, that the mountain hasn't got. That's when we can help, with one item.</p>
-                <p>Your importer finds out from the food and drug authority and the livestock department what's got to be registered, and which papers they want to see at the border. We're next door, so the road's short. The rules apply all the same.</p>
-                <p>Yaks have no dose of their own on our labels, so ask a vet. Horses, pigs, bees, dogs: they've got none either.</p>
-                <p>Halt! In the yard there's a crossroads, drawn with flour, the uncle's standing in it with oven gloves on. From the left there's a wheelbarrow with hay coming, from the right the aunt with eleven tins, from the front the cow, that's the nephew in a brown jumper, from behind a hen. All of them! cries the uncle, and he beckons with both arms. Crash. The hay's on the tins, the hen's on the nephew. The grandmother takes the gloves off him. She puts them on, she looks. She takes her time over it. The wheelbarrow, please. A turn of the wrist. Then the water bucket. Then the vet with her little box, for the worms. Halt. The aunt's standing there with her tins and tapping her foot. Which one? asks the grandmother. The girl reads out the hay test: there, that's the one that's low. One tin floats across. The other ten may turn round. And the hen? She's been across for ages, she was only waiting for somebody to look at her. They'd asked the policeman once if he didn't get bored, eight hours, the same corner. He thought about it, his hand went on by itself. Every morning, he said, there's a schoolgirl who bows to me from the back seat. I've got to be there for that. And he stopped a minister's car, because of a pigeon.</p>
-                <p>The dog's called <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, sometimes <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements go when they're beckoned. Who's at your crossroads?</p>
+                <h2>Planning a Useful Range for Bhutanese Farms</h2>
+                <p>Small herds need simple decisions. An animal feed supplements manufacturer in Thimphu's market should ask what two or three cows eat in February, since that month shows the weakness of many feeding plans. Rice straw and a little bran fill the stomach but provide limited protein and minerals. Better fodder is the first correction, followed by a product that fits the remaining gap.</p>
+                <p>Winter fodder can come from several sources. Oats, turnips, maize stalks, silage and leaves from suitable fodder trees all have a place where they grow well. Hay and straw must stay dry during the monsoon months. A cooperative that helps members store roughage will often get better value later from minerals and rumen products.</p>
+                <p>Farms near Thimphu and Paro may keep Jersey crosses for milk, while households elsewhere rely on hardy local cattle. Their yields and mineral needs are not equal. Poultry owners have another set of questions about housing, layer feed and vaccination. A distributor should separate these customers instead of recommending one general tonic to all of them.</p>
+                <p>The distance from India is short, but formal import steps still apply. The Bhutanese importer has to ask the competent authority about registration, permits, animal-derived ingredients, certificates and labels. Varah Healthcare can supply formula information and batch analysis for the review. We have no local office and make no statement that products are already approved.</p>
+                <p>Packs should suit steep paths and small stores. A light bag can be carried by one person and finished while the contents are fresh. Pictures, a measuring scoop and short English or Dzongkha directions may help family members give the same amount. Any translation has to be checked by the importer before printing.</p>
+                <p>Yaks are important in the high districts, although a cattle dose should not simply be transferred to them. Use a product for yaks only where its label or a veterinarian covers that use. Sheep also need care because of copper. Unusual deaths, blisters, abortions or nervous signs must be reported without delay.</p>
+                <p>Cattle keepers can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, mixed farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and egg producers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements have a clear role when the farmer knows the shortage, the dose and the day on which results will be reviewed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -222,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Thimphu</h2>
-                <p>How high up, how many head, how much winter fodder? An animal feed supplements supplier in Thimphu looks at that first. Species, importer.</p>
-                <p>Farmers' groups can order together and share a lorry. Animal feed supplements in small bags, so that a person can carry them on up the path.</p>
-                <p>Dry, off the ground, away from the stove.</p>
-                <p>Waiting at the same junction:</p>
+                <p>Tell us the district, species, main fodder and number of member farms. An animal feed supplements supplier in Thimphu can use this information to recommend a short list for the valley concerned.</p>
+                <p>Farmer groups can appoint one person to collect orders and pass on directions. Animal feed supplements remain easier to trace when batch numbers are noted beside each member's name.</p>
+                <p>Keep bags on a shelf or pallet, since stone floors become damp in the rains.</p>
+                <p>Browse by animal and feeding need:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -234,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a glove of your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A cooperative with its own identity can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label product</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Thimphu</h2>
-                <p>From Uttar Pradesh it goes by road to the border and on up. If you need an animal feed supplements exporter in Thimphu, have the importer clear up registration and entry before the lorry's loaded.</p>
-                <p>Straight on: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Beckon! <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We prepare, test and pack the goods in Uttar Pradesh. Registration, border clearance and distribution remain with the Bhutanese importer. If you need an animal feed supplements exporter in Thimphu, begin with the exact product and species.</p>
+                <p>The working sequence is shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page about export orders</a>.</p>
+                <p>Which valley or farm group do you supply? <a href="../contact-us.php" title="Contact Us">Write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -263,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Bhutan?</span>
+                        <span>Does Varah Healthcare produce in Bhutan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India. We do not have a plant or office in Thimphu.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can yaks have your products?</span>
+                        <span>May yaks be given the same supplements as cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if a vet says so and gives a dose. Our labels don't give one for yaks.</p>
+                        <p>Not automatically. Check that the label names the species or ask a veterinarian for advice on suitability and dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Where do I start?</span>
+                        <span>What should a small dairy farm improve first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With winter fodder and water. An animal feed supplements supplier in Thimphu should only come after those.</p>
+                        <p>Winter roughage, clean water and parasite control. An animal feed supplements supplier in Thimphu should discuss minerals once these basics are in place.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should we send you?</span>
+                        <span>What should an importer send with an enquiry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Thimphu with those.</p>
+                        <p>Include product, species, volume, pack and document needs. Contact us as an animal feed supplements exporter in Thimphu with these details.</p>
                     </div>
                 </div>
             </div>
@@ -312,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Bhutan?",
+      "name": "Does Varah Healthcare produce in Bhutan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India. We do not have a plant or office in Thimphu."
       }
     },
     {
       "@type": "Question",
-      "name": "Can yaks have your products?",
+      "name": "May yaks be given the same supplements as cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if a vet says so and gives a dose. Our labels don't give one for yaks."
+        "text": "Not automatically. Check that the label names the species or ask a veterinarian for advice on suitability and dose."
       }
     },
     {
       "@type": "Question",
-      "name": "Where do I start?",
+      "name": "What should a small dairy farm improve first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With winter fodder and water. An animal feed supplements supplier in Thimphu should only come after those."
+        "text": "Winter roughage, clean water and parasite control. An animal feed supplements supplier in Thimphu should discuss minerals once these basics are in place."
       }
     },
     {
       "@type": "Question",
-      "name": "What should we send you?",
+      "name": "What should an importer send with an enquiry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Thimphu with those."
+        "text": "Include product, species, volume, pack and document needs. Contact us as an animal feed supplements exporter in Thimphu with these details."
       }
     }
   ]

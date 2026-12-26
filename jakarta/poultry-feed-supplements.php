@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Jakarta | Varah";
-  $description = "Poultry feed supplements from India for Jakarta feed mills, layer, broiler and duck farms, vets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements for Jakarta feed companies, layer farms and poultry shops from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Jakarta,Poultry Feed Supplements supplier in Jakarta,Poultry Feed Supplements exporter in Jakarta,Third party manufacturing of poultry feed supplements in Jakarta,Private label poultry feed supplements in Jakarta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Jakarta</h1>
-                    <p class="vpro-product-subtitle">Behind the Shadow Screen Sits One Man With Sixty Puppets and One Lamp</p>
+                    <p class="vpro-product-subtitle">Feed and Water Additives for Integrated Farms, Independent Layers and Duck Keepers</p>
 
                     <div class="vpro-product-features">
-                        <p>He speaks all the voices, taps the box with his foot, and keeps it up until dawn. The audience sees kings and clowns. Those who sit on his side see flat leather and a single light. For layer, broiler and duck farms, mills, vets and importers that need a poultry feed supplements manufacturer in Jakarta, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry supplies much of the meat and eggs eaten in Greater Jakarta. Integrated companies run their own technical programmes, while independent layer farms often mix feed on site and make each decision themselves. For feed companies, farms, poultry shops and importers that need a poultry feed supplements manufacturer in Jakarta, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For layers, broilers, breeders and ducks by label</li>
-                            <li><i class="fas fa-check"></i> For maize, bran, soya, copra and palm by-products</li>
-                            <li><i class="fas fa-check"></i> For heat, damp, wet litter and thin shells</li>
-                            <li><i class="fas fa-check"></i> Go round to the other side of the screen</li>
+                            <li><i class="fas fa-check"></i> For integrated companies and independent farms</li>
+                            <li><i class="fas fa-check"></i> For self-mixed rations and complete feed</li>
+                            <li><i class="fas fa-check"></i> Duck use only where the label names ducks</li>
+                            <li><i class="fas fa-check"></i> Gut, liver, toxin, shell and water support</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Shadow Play</h2>
-                    <p class="vpro-science-desc">Until sunrise.</p>
+                    <h2 class="vpro-science-title">Possible Reasons for a Drop in Eggs</h2>
+                    <p class="vpro-science-desc">Check them one by one, starting with the simplest.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Shadow</h3>
-                                <p>Fewer eggs, slow growth.</p>
+                                <h3>Water</h3>
+                                <p>Blocked nipples or hot water can reduce feed intake within hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Puppet</h3>
-                                <p>Heat, mould, worms, disease.</p>
+                                <h3>Feed</h3>
+                                <p>A new maize lot or a weighing error may be responsible.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lamp</h3>
-                                <p>Your records.</p>
+                                <h3>Health</h3>
+                                <p>Infection, worms or disease need a veterinary diagnosis.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Look Behind, Move</h2>
+      <h2>Investigate<br>Before You Supplement</h2>
       <p>
-        Quiet in the back row.
+        Keep a record of each finding.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Get figures on the wall.
+          Walk through the house at bird level, morning and evening.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look Behind</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Find what casts the shadow.
+          Check water, feed samples and affected birds.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Change that one thing.
+          Correct the fault and choose a product only for a remaining need.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Shadow Is Not the Puppet</h2>
-                <p>On the wall you can see: production down by five per cent. It's large, black and frightening. A poultry feed supplements manufacturer in Jakarta's market is often asked to fight against the shadow, with a powder. We'd rather walk round the screen with you and see which piece of leather is standing in front of the lamp. It might be the new maize, a fan, worms, a virus or simply hens that have turned eighty weeks old.</p>
-                <p>Maize harvested in the rains is the most frequent puppet. Dry, sort, test, store on pallets. A binder may reduce some risks. What is visibly mouldy doesn't go into any animal.</p>
-                <p>Open houses live on wind. High roofs, clean netting, fans across the birds, fewer of them per square metre, feed at cool hours. Vitamins and electrolytes may help on hot days by label.</p>
-                <p>Layer farms often mix their own feed. Weigh the premix, check its age, mix long enough, and take a sample from the first and the last bag.</p>
-                <p>Ducks need products with ducks on the label. Antibiotics as growth promoters are prohibited in feed in Indonesia, and treatment is the vet's decision, including withdrawal. Report sudden mass deaths.</p>
-                <p>Put on a shadow play. Hang up a sheet, place a lamp behind it, and cut out figures from cardboard on sticks: a fan, a mouldy cob, a worm, a virus with spikes, an old hen, a leaking drinker, a tired worker. The farm manager sits in front and sees only shadows. Behind it the shed staff have gathered, and they begin with the story of last month. In the first week something small and pointed crosses the screen. What's that? asks the manager. No one answers, that's part of it. In the second week it gets bigger, because someone moves the figure closer to the lamp, and there's a lesson in that already: the shadow grows although the puppet stays the same size. In the third week the manager can't stand it any longer, jumps up, runs round behind and finds a drinker, twenty centimetres of cardboard, held by the youngest worker, who's been reporting it for days, though only to his mate. Laughter, a slightly embarrassed kind. Then you swap places. The manager plays now, and staff must guess, and he takes the feed bill and moves it up very close to the lamp. Oh, they say. By the end both sides know each other's puppets. Write on the back of the sheet which one's to go first, and who will take it away. If there's still something moving on the wall two weeks later, though all the known figures are lying in the box, call the vet. And if it turns out to be a gap in the feed, then send for us. Bring the figure along, not the shadow. The lamp can stay on. It's always useful in a shed.</p>
-                <p>Little ones appear at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. First the lamp, then the puppet, and poultry feed supplements in the last act.</p>
+                <h2>Practical Decisions for Layer, Broiler and Duck Farms</h2>
+                <p>When production falls by five per cent, farms often add a vitamin on the same day and learn nothing about the cause. A poultry feed supplements manufacturer in Jakarta's market should encourage a short investigation first. Compare water use, feed delivery, lighting, temperature, deaths and egg quality with the previous week. The date on which the figures changed often points to the reason.</p>
+                <p>Farms that mix their own feed need reliable weighing. Premix is added in small amounts, so an error of a few hundred grams affects thousands of birds. Weigh it separately, blend it with a carrier and allow enough mixing time. Samples from the first and last bags show whether the batch is even.</p>
+                <p>Open houses rely on natural airflow. Clean the netting, trim plants around the building and place fans so that air passes over the birds. During hot weeks, lower stocking density and provide the main meals in cooler hours. Electrolytes or vitamins may support intake for a limited period, but they cannot cool an overcrowded house.</p>
+                <p>Maize should be examined at delivery. Measure moisture, look for broken kernels and take several samples from the load. Lots with visible mould should not be fed. A binder can reduce the uptake of certain toxins when its use matches the test result. It has no effect on every toxin and does not improve low nutrient quality.</p>
+                <p>Antibiotics may not be added to feed as growth promoters in Indonesia. Farms therefore need stronger hygiene, vaccination and gut management. Enzymes, organic acids or herbal products can form part of a nutritionist's plan. Medicines for treatment require a vet, and eggs or meat must be withheld for the stated time.</p>
+                <p>Duck farms in northern Java use rice fields, trash fish, bran and other local feeds. Their needs differ from those of cage layers, and a dose for chickens cannot simply be copied. Use only products that name ducks on the label. Keep ducks and chickens apart, since disease can pass between them.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding period, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acid support and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for labelled shell use. Poultry feed supplements deserve a second order only when records show a benefit that covers their cost.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Jakarta</h2>
-                <p>Show a poultry feed supplements supplier in Jakarta the records, age of birds, feed recipe and the figure you found behind the screen.</p>
-                <p>Mills ask about dose per tonne, heat and halal evidence for carriers. Poultry feed supplements lacking those details stay in the box.</p>
-                <p>Self-mixing farms want packs that match one batch.</p>
-                <p>More figures in the chest:</p>
+                <p>Independent farms can send bird number, age, feed recipe, water source and one week of records. A poultry feed supplements supplier in Jakarta can then discuss the most likely product group.</p>
+                <p>Integrated companies normally need inclusion data, compatibility and analysis methods. Poultry feed supplements for shops require smaller packs and directions in household measures.</p>
+                <p>Keep feed and water products on separate shelves to avoid mistakes in use.</p>
+                <p>Related items for poultry businesses:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry item with their name</a>.</p>
+                <p>Poultry shops and feed companies can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own product line</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Jakarta</h2>
-                <p>The importer checks additives, registration, halal evidence and claims. If you need a poultry feed supplements exporter in Jakarta, one figure and one shed are a good beginning.</p>
-                <p>The curtain rises at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who was behind it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each additive should have a declared function, carrier, dose and test method before the import review starts. If you need a poultry feed supplements exporter in Jakarta, include any product specification used by your technical team.</p>
+                <p>The route from approval to dispatch is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To ask about a flock need, <a href="../contact-us.php" title="Contact Us">send your records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only items that name ducks. Contact us as a poultry feed supplements exporter in Jakarta to check the label.</p>
+                        <p>Only products that name ducks on the label. Contact us as a poultry feed supplements exporter in Jakarta to check each item.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "Can duck farms use the range?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only items that name ducks. Contact us as a poultry feed supplements exporter in Jakarta to check the label."
+        "text": "Only products that name ducks on the label. Contact us as a poultry feed supplements exporter in Jakarta to check each item."
       }
     }
   ]

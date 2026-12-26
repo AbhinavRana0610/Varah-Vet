@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Isfahan | Varah Healthcare";
-  $description = "Calcium liquid from India for Isfahan dairies, vets, layer farms, distributors and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Isfahan dairies, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Isfahan,Calcium Liquid supplier in Isfahan,Calcium Liquid exporter in Isfahan,Third party manufacturing of calcium liquid in Isfahan,Private label calcium liquid in Isfahan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Isfahan</h1>
-                    <p class="vpro-product-subtitle">They Once Played Polo Here, and the Stone Goals Are Still Standing</p>
+                    <p class="vpro-product-subtitle">Calcium Support for Transition Cows on Lucerne-Based Dairy Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>At both ends of the great square there are two short pillars. Riders came thundering down between them, and the king watched from the balcony. The ball had to go through at the right second, or the whole gallop was for nothing. For dairies, vets, layer farms, distributors and importers that need a calcium liquid manufacturer in Isfahan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Within hours of calving, a high-yielding cow has to move far more calcium into her blood than on the day before. Older cows adapt more slowly, and the pre-calving ration decides how well they manage. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Isfahan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For fresh cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> One stroke at the right second</li>
+                            <li><i class="fas fa-check"></i> Two strengths for different dosing plans</li>
+                            <li><i class="fas fa-check"></i> For older cows chosen by age and history</li>
+                            <li><i class="fas fa-check"></i> For hens only where the label names them</li>
+                            <li><i class="fas fa-check"></i> Vitamin D3, B12, phosphorus, Shatavari and Jivanti</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Square</h2>
-                    <p class="vpro-science-desc">Clear the pitch.</p>
+                    <h2 class="vpro-science-title">Transition Ration Checks</h2>
+                    <p class="vpro-science-desc">These steps come before any bottle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Gallop</h3>
-                                <p>The dry period. It sets the pace.</p>
+                                <h3>Potassium</h3>
+                                <p>Lucerne and some salty forages can supply more than dry cows should have.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Goal</h3>
-                                <p>Calving.</p>
+                                <h3>Magnesium</h3>
+                                <p>Too little weakens the cow's own calcium control.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Turn</h3>
-                                <p>Fresh cow ration, calmly.</p>
+                                <h3>Intake</h3>
+                                <p>Crowded feed space lowers intake just before calving.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Aim,<br>Strike, Turn</h2>
+      <h2>Test, Decide<br>and Review</h2>
       <p>
-        Heels down.
+        Let blood results guide the routine.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Aim</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Choose the cows beforehand.
+          Sample about a dozen healthy fresh cows with your vet.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Strike</h3>
+        <h3>Step 2: Decide</h3>
         <p>
-          By label, to a standing cow.
+          Set the age group, product, dose and timing.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Then leave it and feed well.
+          Repeat the test after the ration or season changes.
         </p>
       </div>
     </div>
@@ -204,14 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Right Second</h2>
-                <p>High-yielding cows run into calving at full speed. Within hours they need far more calcium than the day before, and the older ones can stumble at this point. A calcium liquid manufacturer in Isfahan's market offers a stroke for that second. The gallop before it, meaning the dry cow ration, isn't replaced by it, and that is where most games are won.</p>
-                <p>Alfalfa is a fine feed and, for dry cows, often the problem: a lot of potassium, a lot of calcium. Large herds therefore use special pre-calving rations and check the urine. This is a job for your nutritionist. Those who do it well need few bottles.</p>
-                <p>The liquid is for cows which stand and swallow, in the amount and at the intervals on the label, poured slowly into the cheek. A cow that is down, cold and dull needs the vet at once. Keep her on her breastbone and give nothing by mouth.</p>
-                <p>Low calcium without visible signs is common in older cows too. Blood tests on a sample of fresh cows tell your vet whether a routine makes sense or not.</p>
-                <p>For soft shells look first at age, heat, disease and coarse limestone. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Play a round of polo with brooms. Set up two buckets as a goal at the end of the feed passage. A ball lies at the other end, and on it is written: calving. One player pushes it along with a broom, and the others walk next to them and call out what happens on the way: three weeks before, new ration. Two weeks, urine test. One week, clean pen. The ball rolls more or less straight. Shortly before the buckets the player may take a single swing, that's the bottle, and through it goes. Applause. Now the same again, but without anybody calling anything out on the way. The ball zigzags, bumps against the wall and comes to a halt sideways behind the wheelbarrow, and now the player is to score with one swing. They hit it as hard as they can. The bucket falls over. Try it five times, and count. Everyone can see that it isn't the swing that's wrong. For the third round you write the names of the next ten cows on ten balls. For which of them was everything called out properly? Roll them. Those that arrive on their own, without a swing, are the most beautiful, and there ought to be eight of them. For the other two the bottle stands ready, on the right-hand side of the goal, with the label facing forward. Put the buckets back afterwards.</p>
-                <p>After the turn you need <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. One stroke of calcium liquid, and the horse gets its rest.</p>
+                <h2>Building a Calcium Plan for High-Yielding Cows</h2>
+                <p>Lucerne is a valuable feed for cows in milk and a difficult one for cows about to calve. A calcium liquid manufacturer in Isfahan's market should discuss this contrast openly. High potassium makes the blood less responsive to the hormone that releases calcium. For this reason close-up cows usually need a forage with lower potassium, enough magnesium and a ration calculated for their group.</p>
+                <p>Some herds feed anionic salts for about three weeks before calving. The approach can work well, provided intake stays high and urine pH is checked. If cows refuse the feed, the benefit is lost. A nutritionist should compare the result with the cost of simpler measures.</p>
+                <p>Low calcium without visible signs is common in older cows. It may contribute to retained afterbirth, weak rumen movement and slow recovery. Blood samples from a small group show whether an oral routine is justified. Without this information, a farm may treat too many cows or miss those that need help.</p>
+                <p>The liquid is for cows that stand and swallow. Hold the head level, place the bottle at the side of the mouth and pour slowly. Stop if the cow coughs. Record the time, since the second dose must follow the interval on the label.</p>
+                <p>A cow that cannot rise, has cold skin and reacts slowly is an emergency. Prop her on her breastbone, protect her from heat or cold and telephone the veterinarian. Nothing should be poured into her mouth, not even water.</p>
+                <p>Calcium Gold provides 6000 mg calcium in 100 ml, and Calcium Xtrapower provides 3000 mg. Both are supplied from 500 ml to 20 litres. For soft eggshells, examine hen age, heat, disease and coarse limestone before a labelled liquid is considered.</p>
+                <p>Train the people who actually work at night. Show them how a healthy fresh cow behaves, how the bottle is held and which signs mean that they must stop and telephone the vet. Keep the product, a clean dosing aid and the phone number together in one place. After a busy month, compare the calving list with the used quantity. A large difference shows that some cows were missed or treated twice.</p>
+                <p>The next steps are described under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, with layer nutrition under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A small, well-timed amount of calcium liquid is more useful than a large stock without a plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Isfahan</h2>
-                <p>What a calcium liquid supplier in Isfahan needs is the number of calvings a month, the share of older cows, test results and the pack you want.</p>
-                <p>Distributors should sell it along with a risk list. Calcium liquid for every single cow points to a problem in the dry pen.</p>
-                <p>Store it cool, for summer heat ages vitamins.</p>
-                <p>Also on the pitch:</p>
+                <p>Report lactation numbers, calvings per month and the forage fed to dry cows. A calcium liquid supplier in Isfahan can then discuss strength and quantity on a realistic basis.</p>
+                <p>Vets may keep both strengths for different cases. Calcium liquid should be stored with a dosing aid that is cleaned after each cow.</p>
+                <p>Avoid stores where cans freeze in winter or stand in full sun.</p>
+                <p>Useful before and after calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +242,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Distributors can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Distributors can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a transition product with their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Isfahan</h2>
-                <p>The buyer has law, sanctions, bank and freight checked, and the importer herbs, vitamins, halal needs and label. If you need a calcium liquid exporter in Isfahan, write after both.</p>
-                <p>The order of play is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many went in on their own? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Request both data sheets, because dose and herbal content influence the importer's review. A calcium liquid exporter in Isfahan should also explain the storage limits and how opened cans are to be handled.</p>
+                <p>Packing liquids for transport is covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export conditions</a>.</p>
+                <p>Do you have fresh cow blood results? <a href="../contact-us.php" title="Contact Us">Share them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +271,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is alfalfa wrong for dry cows?</span>
+                        <span>Is lucerne unsuitable for dry cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In large amounts it can raise the risk of milk fever. Let a nutritionist plan the last three weeks.</p>
+                        <p>Large amounts can raise the risk of milk fever. A nutritionist should plan the last three weeks before calving.</p>
                     </div>
                 </div>
 
@@ -284,27 +285,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Decide with your vet on the basis of age, history and tests. A calcium liquid supplier in Isfahan should not recommend it blindly.</p>
+                        <p>Decide with your vet from age, history and blood tests. A calcium liquid supplier in Isfahan should not recommend it blindly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do with a cow that is down?</span>
+                        <span>What should be done with a cow that cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Call the vet immediately, prop her on her breastbone and give nothing by mouth.</p>
+                        <p>Call the vet immediately, keep her on her breastbone and give nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strength do you recommend?</span>
+                        <span>Which strength is suitable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on animal, label and advice. Contact us as a calcium liquid exporter in Isfahan for both data sheets.</p>
+                        <p>It depends on the animal, label and veterinary advice. Contact us as a calcium liquid exporter in Isfahan for both data sheets.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +320,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is alfalfa wrong for dry cows?",
+      "name": "Is lucerne unsuitable for dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In large amounts it can raise the risk of milk fever. Let a nutritionist plan the last three weeks."
+        "text": "Large amounts can raise the risk of milk fever. A nutritionist should plan the last three weeks before calving."
       }
     },
     {
@@ -330,23 +331,23 @@
       "name": "Should all fresh cows be treated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Decide with your vet on the basis of age, history and tests. A calcium liquid supplier in Isfahan should not recommend it blindly."
+        "text": "Decide with your vet from age, history and blood tests. A calcium liquid supplier in Isfahan should not recommend it blindly."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do with a cow that is down?",
+      "name": "What should be done with a cow that cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call the vet immediately, prop her on her breastbone and give nothing by mouth."
+        "text": "Call the vet immediately, keep her on her breastbone and give nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strength do you recommend?",
+      "name": "Which strength is suitable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on animal, label and advice. Contact us as a calcium liquid exporter in Isfahan for both data sheets."
+        "text": "It depends on the animal, label and veterinary advice. Contact us as a calcium liquid exporter in Isfahan for both data sheets."
       }
     }
   ]

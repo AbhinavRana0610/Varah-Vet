@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">Milk Comes in Tins Here. Mostly.</p>
+                    <p class="vpro-product-subtitle">Forage-Based Nutrition for Small Dairies in a Hot, Humid Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>The shop on the corner stacks it in pyramids, powdered or sweet and thick, with a blue cow on the front who has never been to the Congo. Now and then, though, a real one stands behind a wall, giving four litres and looking down on the picture. For small dairies, farms, vets and importers that need a dairy cattle feed supplements manufacturer in Brazzaville, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Specialised dairying is limited around Brazzaville, and most fresh milk projects begin with only a few cows. Heat, humidity, ticks and forage quality decide whether these cows remain productive. For dairy farms, breeding projects, vets and importers that need a dairy cattle feed supplements manufacturer in Brazzaville, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the few milk herds, farm projects and stations</li>
-                            <li><i class="fas fa-check"></i> For N'Dama crosses, zebu and careful newcomers</li>
-                            <li><i class="fas fa-check"></i> For Panicum, cassava leaves, bran and brewers' grain</li>
-                            <li><i class="fas fa-check"></i> Health and forage first, then the bottle</li>
+                            <li><i class="fas fa-check"></i> For small dairies and breeding projects</li>
+                            <li><i class="fas fa-check"></i> Energy, calcium, udder and uterine products</li>
+                            <li><i class="fas fa-check"></i> Planned around forage and stage of lactation</li>
+                            <li><i class="fas fa-check"></i> Use agreed with a vet or nutrition adviser</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Real Blue Cow</h2>
-                    <p class="vpro-science-desc">A comparison.</p>
+                    <h2 class="vpro-science-title">What Limits Milk in Humid Areas</h2>
+                    <p class="vpro-science-desc">Most of these factors can be managed on the farm.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>On the Tin</h3>
-                                <p>Always smiling, never thirsty.</p>
+                                <h3>Heat Load</h3>
+                                <p>Cows rest, graze and eat less when the air is hot and damp.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Behind the Wall</h3>
-                                <p>Sixty litres of water a day, please.</p>
+                                <h3>Mature Forage</h3>
+                                <p>Tall tropical grass contains more fibre and less protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Cup</h3>
-                                <p>The difference can be tasted.</p>
+                                <h3>Ticks and Tsetse Flies</h3>
+                                <p>The diseases they carry reduce milk, fertility and body condition.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Carry, Milk</h2>
+      <h2>Starting a Dairy<br>on a Sound Basis</h2>
       <p>
-        Before the heat.
+        Prepare feed and housing before cows arrive.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Grow the Forage</h3>
         <p>
-          Young grass, not reeds.
+          Plant enough grass and legumes for the whole year.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Carry</h3>
+        <h3>Step 2: Choose Suitable Cows</h3>
         <p>
-          Fresh, twice daily.
+          Prefer animals that are adapted to heat and local disease pressure.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Milk</h3>
+        <h3>Step 3: Balance the Ration</h3>
         <p>
-          Clean, calm, straight to the pot.
+          Calculate nutrients first, then decide whether a supplement is needed.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Starting a Dairy Where There Are Few</h2>
-                <p>Whoever keeps dairy cows here is a pioneer, and pioneers get offered all sorts of things. A dairy cattle feed supplements manufacturer in Brazzaville's market ought to start by advising against things. Imported high-yielding breeds suffer from heat, ticks, trypanosomosis and hunger. Tough crosses with modest yields survive, calve and pay. No tub makes a Holstein tropical.</p>
-                <p>Forage is your actual herd. Panicum or elephant grass cut at waist height, with some legumes, is food. At twice a man's height it's building material. Plant it before the cow arrives, and work out how many barrow loads she eats per day, namely more than you'd think.</p>
-                <p>Brewers' grain from the brewery's a gift if it's fresh. After two days it's sour, after four mouldy. Cassava leaves have to be wilted or dried, as they contain cyanide compounds. Wheat bran fills gaps, but not all of them.</p>
-                <p>Only once a cow's healthy and full does the question of dairy cattle feed supplements come up: some minerals in the ration, energy for a thin fresh cow, calcium for one at risk, each on a vet's or adviser's word.</p>
-                <p>Flies and glands, thin, pale: have her tested for trypanosomosis. Mastitis: vet. Milk for children: boiled, every time.</p>
-                <p>Compare the pictures. Place the tin with the blue cow on a table in the yard, and next to it tether the real one, so they can look at each other. Now everybody gets a piece of chalk and writes on the wall what's different. The blue one's got a shiny coat. Ours has ticks, eleven behind the left ear alone. The blue one has grass up to her knees. Ours has a stalk. The blue one's got mountains in the background, and it's certainly cool there. Ours has a sheet of corrugated iron and thirty-four degrees. Nobody says which of them ought to be ashamed. Now choose what can be copied by Sunday. Mountains, no. But shade, that's four posts and some palm leaves. Grass up to her knees, that's a plot behind the house, planted today. The ticks can be dealt with by the livestock agent, who'll also bring something for her coat. After six weeks bring out the tin again. She's looking a good deal bluer. She's giving a litre more, and the children who used to spoon the sweet stuff out of the tin are standing in line with cups. She's not smiling, admittedly. On the tin that was presumably only painted on.</p>
-                <p>Minerals are to be found at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, rumen support at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving help at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Leave dairy cattle feed supplements until the grass has reached her knees. The tin can hold pencils now.</p>
+                <h2>Feeding Dairy Cows Around Brazzaville</h2>
+                <p>New dairy owners are often offered high-yielding breeds, rich feeds and many additives together. An honest dairy cattle feed supplements manufacturer in Brazzaville would advise a slower start. Crossbred cows with moderate yield usually cope better with heat and disease than pure cows from cool countries. The forage supply, shade and veterinary support should be ready before their number increases.</p>
+                <p>Elephant grass and guinea grass grow quickly in the rains. They should be cut while leafy, at roughly waist height, because tall stems fill the cow without giving much energy or protein. Chop the grass, remove spoiled feed and offer it several times a day. Legumes or another protein source improve the ration when an adviser has calculated the amounts.</p>
+                <p>Fresh brewers' grains can be a useful feed near a brewery. They contain a lot of water and spoil within a day or two in warm weather, unless they are ensiled correctly. Introduce them gradually with long fibre. Wheat bran and oil cakes may help as well, but each adds phosphorus and other minerals that must be included in the calculation.</p>
+                <p>Heat stress can be seen in fast breathing, reduced appetite and cows crowding around water. Provide high roofs, open sides, shade over the feed and enough drinking space. Feed the larger share in the cooler morning and evening. Energy supplements have little effect when a hot cow refuses her normal ration.</p>
+                <p>A cow that becomes thin may be short of feed, but trypanosomosis, tick-borne disease, worms and lameness are also possible. Ask a vet to test before buying a tonic. Clots in milk, a hard quarter or fever suggest mastitis and need treatment. The udder product is meant for nutritional support beside good milking hygiene, not as a treatment.</p>
+                <p>Plan feeding by stage. Dry cows should enter calving in moderate condition, neither thin nor fat. Fresh cows need palatable forage and gradual increases in concentrate. A protected fat may be considered for a selected cow that loses condition, after the whole ration has been checked. Stop it when the purpose has been met.</p>
+                <p>Daily ruminant minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should fit a written ration, so that the farm can see what each product contributes and what it costs per litre of milk.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small dairies and projects</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Brazzaville</h2>
-                <p>Projects should send breed, number, fodder plot, health checks and litres. A dairy cattle feed supplements supplier in Brazzaville would rather advise on ten cows honestly than deliver for a hundred that are only planned.</p>
-                <p>Small dairies need small packs. Dairy cattle feed supplements that are open for half a year in this climate end up as compost.</p>
-                <p>Have a vet name the first need, and buy precisely that.</p>
-                <p>Next to the tin:</p>
+                <p>Provide the number of cows, breed, average yield, forage type and concentrate amount. A dairy cattle feed supplements supplier in Brazzaville can use this to discuss products for dry, fresh and lactating cows.</p>
+                <p>Farms that buy brewery by-products should mention quantity and freshness. Dairy cattle feed supplements can then be compared with the nutrients already supplied by these feeds.</p>
+                <p>Keep powder in its closed bag and write the opening date on it.</p>
+                <p>Other products for cows and calves:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For good milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Milk projects can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
+                <p>Dairy cooperatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label for member farms</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Brazzaville</h2>
-                <p>The importer takes care of papers and French labels, a vet of the diagnosis. If you need a dairy cattle feed supplements exporter in Brazzaville, send number of cows, fodder and one honest milk figure.</p>
-                <p>Continue to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How blue is she by now? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some dairy products contain fats, plant extracts or minerals that need a separate document check. If you need a dairy cattle feed supplements exporter in Brazzaville, ask your importer which ingredient declarations are required.</p>
+                <p>The shipping process is set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning a small dairy or a new ration? <a href="../contact-us.php" title="Contact Us">Send your feeding details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows suit the climate?</span>
+                        <span>Which cows suit a hot, humid climate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardy local or crossbred animals usually cope better than pure high-yielding imports. Ask a vet or research station.</p>
+                        <p>Adapted local or crossbred cows usually cope better than pure high-yielding imports. Ask a vet or livestock research service.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How tall should elephant grass be when cut?</span>
+                        <span>At what height should elephant grass be cut?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Roughly waist high, while leafy. Very tall grass is mostly stem and feeds poorly.</p>
+                        <p>Roughly at waist height, while it is leafy. Very tall grass is mostly stem and has lower feeding value.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a four-litre cow need an energy product?</span>
+                        <span>Does a cow giving four litres need an energy product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever. A dairy cattle feed supplements supplier in Brazzaville should check forage, water and health first.</p>
+                        <p>Rarely. A dairy cattle feed supplements supplier in Brazzaville should check forage, water and health before recommending one.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does brewers' grain keep?</span>
+                        <span>How long do fresh brewers' grains keep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>One or two days fresh in this heat, longer if properly ensiled. Contact us as a dairy cattle feed supplements exporter in Brazzaville about balancing it.</p>
+                        <p>One or two days in warm weather, or longer if ensiled well. A dairy cattle feed supplements exporter in Brazzaville can advise on balancing them.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows suit the climate?",
+      "name": "Which cows suit a hot, humid climate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardy local or crossbred animals usually cope better than pure high-yielding imports. Ask a vet or research station."
+        "text": "Adapted local or crossbred cows usually cope better than pure high-yielding imports. Ask a vet or livestock research service."
       }
     },
     {
       "@type": "Question",
-      "name": "How tall should elephant grass be when cut?",
+      "name": "At what height should elephant grass be cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roughly waist high, while leafy. Very tall grass is mostly stem and feeds poorly."
+        "text": "Roughly at waist height, while it is leafy. Very tall grass is mostly stem and has lower feeding value."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a four-litre cow need an energy product?",
+      "name": "Does a cow giving four litres need an energy product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever. A dairy cattle feed supplements supplier in Brazzaville should check forage, water and health first."
+        "text": "Rarely. A dairy cattle feed supplements supplier in Brazzaville should check forage, water and health before recommending one."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does brewers' grain keep?",
+      "name": "How long do fresh brewers' grains keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One or two days fresh in this heat, longer if properly ensiled. Contact us as a dairy cattle feed supplements exporter in Brazzaville about balancing it."
+        "text": "One or two days in warm weather, or longer if ensiled well. A dairy cattle feed supplements exporter in Brazzaville can advise on balancing them."
       }
     }
   ]

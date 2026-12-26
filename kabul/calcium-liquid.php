@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Kabul | Varah Healthcare";
-  $description = "Calcium liquid from India for Kabul milk keepers, vets, layer farms, traders and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Kabul milk producers, vets, layer farms and traders. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Kabul,Calcium Liquid supplier in Kabul,Calcium Liquid exporter in Kabul,Third party manufacturing of calcium liquid in Kabul,Private label calcium liquid in Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">Under the Low Table Glows a Pan of Coals, and Above It Lies a Quilt</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>On a winter evening the whole family sits round it with their legs under the blanket, up to the waist in warmth. It isn't a heating system. It bridges the hours until sleep, and somebody has to watch that the quilt does not slip into the embers. For milk keepers, vets, layer farms, traders and importers that need a calcium liquid manufacturer in Kabul, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most local cows with a modest milk yield calve without calcium trouble. Crossbred and dairy cows around Kabul that give more milk carry a higher risk, especially from the third calving onwards. For milk producers, vets, layer farms, traders and importers that need a calcium liquid manufacturer in Kabul, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Warmth for one evening, not for the whole winter</li>
+                            <li><i class="fas fa-check"></i> Frost-free storage needed in winter</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Table</h2>
-                    <p class="vpro-science-desc">Feet in.</p>
+                    <h2 class="vpro-science-title">Cows Suited to This Product</h2>
+                    <p class="vpro-science-desc">Dealers can check three points at the counter.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Coals</h3>
-                                <p>A bottle. Small, hot, short.</p>
+                                <h3>The Cow</h3>
+                                <p>High milk yield, older age or milk fever after an earlier calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Quilt</h3>
-                                <p>A dry pen and a rug.</p>
+                                <h3>Her Condition</h3>
+                                <p>Standing, alert and able to swallow without coughing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The House</h3>
-                                <p>Fodder all winter.</p>
+                                <h3>The Advice</h3>
+                                <p>A veterinarian agrees that oral calcium is suitable.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Cover, Clear Away</h2>
+      <h2>Around the Day<br>of Calving</h2>
       <p>
-        Let the fumes out.
+        Keep the steps on a card in the barn.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Only for a cow at risk.
+          Arrange dry bedding, fresh water and the vet's phone number.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cover</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Shelter her from wind and wet.
+          Look for cold ears, unsteady steps or lack of appetite.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Clear Away</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          When she eats and stands well.
+          Give the labelled amount slowly to a suitable, standing cow.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>For the Coldest Hours</h2>
-                <p>Local cows with four or five litres rarely run short of calcium when they calve. The ones at risk are crossbreds and dairy cows with plenty of milk, from the third calf on, and those who had trouble before. A calcium liquid manufacturer in Kabul's market would sooner say that right away than sell a bottle to every stable.</p>
-                <p>For a cow like that, which is on her feet and swallows, the liquid is given by mouth as the label says: slowly, in the cheek, with breaks, head level.</p>
-                <p>If she can't get up, has cold ears and lies there with her neck bent, someone must go for the vet, whatever the hour. Prop her up on her breastbone, straw under her, a blanket over her, and nothing in the mouth.</p>
-                <p>What counts more are the two months before: good hay, not only straw, minerals on advice, water without ice, some movement in the sun.</p>
-                <p>With hens it's usually age, short days or lack of lime when shells get thin. Offer crushed limestone and go by the label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Sit round the table. Spread a blanket over a low table and, instead of coals, place a lamp underneath. The family sits down round it, and in the middle lies a sheet of paper with the names of the cows. Now it's asked round the circle: which of them will calve while the snow's still on the ground? Hands up from under the blanket, it's cold. For each one three questions. How old? How much milk? Has she ever been down? A child holds a walnut for every worrying answer. Most cows have one walnut or none, and they can come through the winter without coals, with hay and a dry corner. In front of one there are three. She's the one to talk about. Who sleeps lightly and hears it when it starts? Where's the bottle, and is it going to freeze there? Where does the vet live, and who will ride over if the telephone has no signal? Speak it all through, now, while your feet are warm, for in the night itself no one can think. The bottle's put in the box with the bedding. The vet's name is on the lid. Then crack the walnuts and eat them. If on the third day after calving she's eating and standing firm, somebody says at the table: clear away the coals. Then it's over, even if there's half a bottle left over, which is closed and labelled with the date.</p>
-                <p>After that it's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A calcium liquid warms a single evening. How many walnuts has your oldest cow got?</p>
+                <h2>Using Oral Calcium Correctly</h2>
+                <p>Selling one bottle for every calving is neither necessary nor honest. A calcium liquid manufacturer in Kabul's market should help dealers separate cows at risk from the majority that need only good feed. Ask about breed, daily milk, age and previous trouble. A local cow giving a few litres will usually gain more from better hay.</p>
+                <p>Prevention starts in the last weeks of pregnancy. Large amounts of lucerne bring calcium and potassium, which can slow the cow's own response at calving. A mixed ration with other roughage and suitable minerals is safer. The daily calcium-rich mineral for milking cows may also be wrong at this time, so ask a veterinarian or adviser.</p>
+                <p>The liquid is given by mouth to a cow that stands and swallows well. Hold her head level, place the bottle at the side of the mouth and pause often. If she coughs or fights, stop. Forced drenching can push fluid into the lungs, and the result may be worse than the original problem.</p>
+                <p>A cow that lies down with cold ears, a dry nose or her neck turned to the side needs a veterinarian immediately. Keep her on her breastbone with straw on both sides and cover her in cold weather. Nothing should be poured into her mouth. Only a trained person should give calcium into a vein.</p>
+                <p>On layer farms, weak shells often follow old age, short daylight, disease or fine limestone. Offer coarse limestone or clean crushed shell in the afternoon and review the lighting. Calcium in water can be used for a short period when laying hens are named on the label.</p>
+                <p>Traders should note the strength of each product. Calcium Gold provides 6000 mg calcium in 100 ml, while Calcium Xtrapower provides half of that, 3000 mg. The two also contain Shatavari, Jivanti, phosphorus, vitamin B12 and vitamin D3. Keep them apart on the shelf and do not replace one with the other without checking the dose.</p>
+                <p>Feeding before and after calving is covered in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and shell quality in <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is a product for chosen animals over a short time, not a daily drink for the whole herd.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Kabul</h2>
-                <p>A calcium liquid supplier in Kabul should hear how many cows of which kind are meant, whether it's for families or milk centres, and that the checks are complete.</p>
-                <p>Traders sell single small bottles more sensibly than cans. Calcium liquid that freezes in the store is a loss for everybody.</p>
-                <p>Write the opening date on each bottle.</p>
-                <p>Also in the warm room:</p>
+                <p>State whether your customers are families, dairies, clinics or egg farms. A calcium liquid supplier in Kabul can then suggest bottles for single cows and larger containers for regular users.</p>
+                <p>Shops need clear shelf cards for the two strengths. Calcium liquid should never be sold from an open can into an unmarked bottle, because dose, batch and expiry date would be lost.</p>
+                <p>Move stock away from doors and outside walls during frost.</p>
+                <p>Products that complete calving care:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Milk centres can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own sign</a>.</p>
+                <p>Clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Kabul</h2>
-                <p>The buyer has law, sanctions, bank and transport checked, and the importer herbs, halal needs and label. If you need a calcium liquid exporter in Kabul, write to us after that.</p>
-                <p>The path is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where is the bottle kept? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy and may freeze on mountain roads. A calcium liquid exporter in Kabul should plan carton strength, caps and season of transport with the importer and forwarder, after the legal checks have been passed.</p>
+                <p>Information on packing appears on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which bottle size do you sell most? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly not. A calcium liquid supplier in Kabul should ask for breed, milk and history first.</p>
+                        <p>Usually not. A calcium liquid supplier in Kabul should ask for breed, milk yield and history first.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do if no vet can come quickly?</span>
+                        <span>What if a vet cannot come quickly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep her on her breastbone, dry and covered, give nothing by mouth, and ask for advice by telephone.</p>
+                        <p>Keep the cow on her breastbone, dry and covered, give nothing by mouth and ask a vet for advice by telephone.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which pack is best for families?</span>
+                        <span>Which size suits a family with one cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small bottles. Contact us as a calcium liquid exporter in Kabul for the sizes, once your checks are done.</p>
+                        <p>A small bottle. Contact us as a calcium liquid exporter in Kabul for available sizes after your legal checks.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Does a local cow with little milk need it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly not. A calcium liquid supplier in Kabul should ask for breed, milk and history first."
+        "text": "Usually not. A calcium liquid supplier in Kabul should ask for breed, milk yield and history first."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "What do I do if no vet can come quickly?",
+      "name": "What if a vet cannot come quickly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep her on her breastbone, dry and covered, give nothing by mouth, and ask for advice by telephone."
+        "text": "Keep the cow on her breastbone, dry and covered, give nothing by mouth and ask a vet for advice by telephone."
       }
     },
     {
       "@type": "Question",
-      "name": "Which pack is best for families?",
+      "name": "Which size suits a family with one cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small bottles. Contact us as a calcium liquid exporter in Kabul for the sizes, once your checks are done."
+        "text": "A small bottle. Contact us as a calcium liquid exporter in Kabul for available sizes after your legal checks."
       }
     }
   ]

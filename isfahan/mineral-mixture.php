@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Isfahan | Varah Healthcare";
-  $description = "Mineral mixture from India for Isfahan feed firms, dairy, cattle, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Isfahan dairies, feed companies and sheep and goat farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Isfahan,Mineral Mixture supplier in Isfahan,Mineral Mixture exporter in Isfahan,Third party manufacturing of mineral mixture in Isfahan,Private label mineral mixture in Isfahan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Isfahan</h1>
-                    <p class="vpro-product-subtitle">Inlay Work: Splinters of Bone, Brass and Wood, Thinner Than a Hair</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Dairy Rations and Dry Range</p>
 
                     <div class="vpro-product-features">
-                        <p>For a small box the craftsman glues rods of camel bone, brass and coloured wood into a bundle, slices it like sausage, and gets hundreds of tiny stars. If one rod is missing, there is a hole in each star. For feed firms, dairy, cattle, goat and sheep farms and importers that need a mineral mixture manufacturer in Isfahan, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
+                        <p>A dairy that feeds much lucerne and a flock that lives on dry range may be only a few kilometres apart, yet their mineral needs are very different. A calculation is the only safe starting point. For feed companies, dairy, cattle, goat and sheep farms and importers that need a mineral mixture manufacturer in Isfahan, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins with lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For straw, alfalfa, barley, silage and dry range</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> No missing rod, and none twice</li>
+                            <li><i class="fas fa-check"></i> For lactating cows, growing cattle and goats</li>
+                            <li><i class="fas fa-check"></i> For sheep after all copper sources are added</li>
+                            <li><i class="fas fa-check"></i> General guide in grams per animal and day</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs, custom blends on request</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Bundle</h2>
-                    <p class="vpro-science-desc">Glue on your fingers.</p>
+                    <h2 class="vpro-science-title">Two Farms, Two Mineral Plans</h2>
+                    <p class="vpro-science-desc">Calculate each group separately.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bone</h3>
-                                <p>Calcium and phosphorus.</p>
+                                <h3>Lucerne-Based Dairy</h3>
+                                <p>Calcium may be sufficient, while phosphorus, zinc and salt need review.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Brass</h3>
-                                <p>Zinc. A little of it.</p>
+                                <h3>Dry Range Flock</h3>
+                                <p>Phosphorus and several trace elements are often short for months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Wood</h3>
-                                <p>The ration around it.</p>
+                                <h3>Barley Fattening</h3>
+                                <p>Calcium must be raised to balance the phosphorus in grain.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Gather,<br>Bind, Slice</h2>
+      <h2>Check the Scoop<br>and the Mixer</h2>
       <p>
-        A steady hand.
+        Accuracy begins with small tools.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Gather</h3>
+        <h3>Step 1: Scoop</h3>
         <p>
-          List what the ration has.
+          Weigh ten level scoops and calculate the average.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bind</h3>
+        <h3>Step 2: Mixer</h3>
         <p>
-          Add what is missing.
+          Load minerals with a dry carrier before the wet silage.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Slice</h3>
+        <h3>Step 3: Trough</h3>
         <p>
-          The same amount daily.
+          Confirm that all animals have space to eat at the same time.
         </p>
       </div>
     </div>
@@ -204,14 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Same Star in Each Slice</h2>
-                <p>What makes inlay beautiful is that each slice is the same. A mineral mixture manufacturer in Isfahan's market has the same aim: every scoop should contain what the label says, and every cow should receive her scoop. A mineral thrown on top of the feed is a bundle that has come unglued.</p>
-                <p>Alfalfa brings a lot of calcium, straw and barley very little. Dry range has little phosphorus for most of the year. So a farm with much alfalfa may need something quite different from a flock on stubble, and a mixture rich in calcium does not suit everybody. Have the ration calculated.</p>
-                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. As a general guide adult cattle get 40 to 50 grams a day, calves, sheep and goats 20 to 25 grams. The label decides, and any premix that's already in use has to be counted in.</p>
-                <p>It's not meant for dry cows shortly before calving, as they need their own mineral.</p>
-                <p>With sheep add up copper first. With rams and wethers on concentrate, also talk to the vet about bladder stones, for which the balance of calcium and phosphorus matters.</p>
-                <p>Make a bundle. You need coloured pencils, about twenty of them, and rubber bands. White stands for calcium, yellow for phosphorus, and a single brown one is for zinc. The green ones are what's in the roughage, and the red ones what's in the bought feed. Now lay your ration together: how many white ones does alfalfa bring? Quite a lot. Barley? None, but a yellow one. The premix? Read it out, one after another. Bind them together, set the bundle on its end and look at it from above. That's the star your cow gets every day. Is it round? Usually there is a white hump on one side and a dent where the yellow should be. If you now simply add a complete mixture, the dent does fill up, but the hump grows too. So take out the bundle and have a think, with the nutritionist beside you: does this group need the mixture at all, or that one over there, on straw? Make a second star for the straw group. There it fits in nicely, and the band closes. Then the other matter, the slicing: ask the person feeding to weigh out five scoops, one after another, on a letter scale. Forty-eight, fifty-one, seventy, thirty-nine, fifty. The seventy came when the telephone rang. Show it to them kindly. No craftsman saws while talking. Keep both bundles on the windowsill in the feed room, with labels. If a new sack comes into the house, it has to go past them, and somebody has to say which pencil it is.</p>
-                <p>For milk read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture completes the star. Which pencil is missing?</p>
+                <h2>Accurate Mineral Feeding for Dairies and Flocks</h2>
+                <p>A label value is useful only if the same amount reaches each animal. A mineral mixture manufacturer in Isfahan's market should therefore speak about weighing and mixing as well as contents. A scoop filled above the edge can hold a third more than a level one. Over a month this changes both cost and nutrient supply.</p>
+                <p>The mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram. Vitamins and lactobacillus are included. For adult cattle the general guide is 40 to 50 grams daily. Calves, sheep and goats usually receive 20 to 25 grams. Existing premixes and fortified concentrates must be deducted.</p>
+                <p>Cows on large amounts of lucerne may already exceed their calcium need. In such a ration, more calcium brings no advantage and can reduce the use of zinc and other elements. A custom formula with another balance may be the better answer for a dairy group.</p>
+                <p>Dry range is low in phosphorus for much of the year. Signs include slow growth, poor fertility and animals that chew bones or wood. Protein and energy may be short at the same time, so minerals alone will not restore condition. Offer them with a small amount of concentrate where possible.</p>
+                <p>Before calving, dry cows need a mineral plan of their own. This calcium-rich mixture is generally not suitable during the last weeks. For sheep, add copper from feed, water and other supplements before deciding. Rams and wethers on barley need veterinary advice on calcium, phosphorus and urinary stones.</p>
+                <p>Zinc supports skin, hooves and udder tissue, but lame cows also need trimming and dry floors. A better hoof score takes months to appear. Record the start date and compare the same cows at the next trimming.</p>
+                <p>Offer salt separately if the ration and the water do not provide enough. Check the well first, because saline water already supplies sodium. A sudden rise in salt or mineral intake may mean that the feed has changed or that some animals cannot reach the trough.</p>
+                <p>More guidance is given under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for flocks and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected fresh cows. Mineral mixture is worth its price when the balance fits the ration and every scoop is measured.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, barley and range rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Isfahan</h2>
-                <p>Ration sheet, premix label, species, numbers and forage analysis: this is what a mineral mixture supplier in Isfahan needs for an honest answer.</p>
-                <p>Feed firms may plan it for certain customers only. Mineral mixture for alfalfa farms and for stubble flocks isn't the same recommendation.</p>
-                <p>The importer's name and the completed checks belong in the letter as well.</p>
-                <p>Other boxes on the shelf:</p>
+                <p>Dairies should send the full mixed ration, while flock owners can describe grazing months and purchased feed. A mineral mixture supplier in Isfahan needs different facts from each before giving an amount.</p>
+                <p>Feed companies may supply both groups from one store. Mineral mixture for sheep and cattle should be labelled so clearly that the bags cannot be confused.</p>
+                <p>Keep a small reference sample from each batch.</p>
+                <p>Other products for the same herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +242,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Feed firms can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral in their own name</a>.</p>
+                <p>Feed firms can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral range for local rations</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Isfahan</h2>
-                <p>The buyer has law, sanctions, bank and transport examined, and the importer levels, culture, species and label. If you need a mineral mixture exporter in Isfahan, then tell us the tonnage.</p>
-                <p>More steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How did the star look? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask which mineral salts are used and how the batch is tested. If you need a mineral mixture exporter in Isfahan, the importer may also want limits for heavy metals and a statement on the lactobacillus.</p>
+                <p>Documents and packing are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export conditions</a>.</p>
+                <p>Is your ration based on lucerne or straw? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do cows on alfalfa need extra calcium?</span>
+                        <span>Do cows on lucerne need additional calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often not. Have the ration calculated, since a calcium-rich mixture may suit another group better.</p>
+                        <p>Often not. Have the ration calculated, because a mixture rich in calcium may suit another group better.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can rams get this mixture?</span>
+                        <span>Can rams receive this mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask a vet first. A mineral mixture supplier in Isfahan should check calcium, phosphorus and copper for the whole diet.</p>
+                        <p>Ask a vet first. A mineral mixture supplier in Isfahan should check calcium, phosphorus and copper in the complete diet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How exact must the scoop be?</span>
+                        <span>How accurate must the scoop be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As exact as possible. Weigh several scoops and mark the correct level.</p>
+                        <p>As accurate as possible. Weigh several level scoops, calculate the average and mark the correct line.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is the mixture right before calving?</span>
+                        <span>Is the mixture suitable just before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, dry cows close to calving need their own plan. Contact us as a mineral mixture exporter in Isfahan for the full analysis.</p>
+                        <p>Usually not. Dry cows need their own plan. Contact us as a mineral mixture exporter in Isfahan for the full analysis.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do cows on alfalfa need extra calcium?",
+      "name": "Do cows on lucerne need additional calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often not. Have the ration calculated, since a calcium-rich mixture may suit another group better."
+        "text": "Often not. Have the ration calculated, because a mixture rich in calcium may suit another group better."
       }
     },
     {
       "@type": "Question",
-      "name": "Can rams get this mixture?",
+      "name": "Can rams receive this mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask a vet first. A mineral mixture supplier in Isfahan should check calcium, phosphorus and copper for the whole diet."
+        "text": "Ask a vet first. A mineral mixture supplier in Isfahan should check calcium, phosphorus and copper in the complete diet."
       }
     },
     {
       "@type": "Question",
-      "name": "How exact must the scoop be?",
+      "name": "How accurate must the scoop be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As exact as possible. Weigh several scoops and mark the correct level."
+        "text": "As accurate as possible. Weigh several level scoops, calculate the average and mark the correct line."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the mixture right before calving?",
+      "name": "Is the mixture suitable just before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, dry cows close to calving need their own plan. Contact us as a mineral mixture exporter in Isfahan for the full analysis."
+        "text": "Usually not. Dry cows need their own plan. Contact us as a mineral mixture exporter in Isfahan for the full analysis."
       }
     }
   ]

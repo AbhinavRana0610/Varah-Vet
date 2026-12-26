@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Kabul | Varah Healthcare";
-  $description = "Mineral mixture from India for Kabul traders, dairy, cattle, goat and sheep keepers and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Kabul traders, dairy, cattle, goat and sheep keepers. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Kabul,Mineral Mixture supplier in Kabul,Mineral Mixture exporter in Kabul,Third party manufacturing of mineral mixture in Kabul,Private label mineral mixture in Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">The Blue Stone Travelled to the Pharaohs, the Grey Dust Stayed Here</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins in Packs for Dealers and Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>For six thousand years lapis lazuli has come down from the mountains in the north-east, on donkeys, wrapped in cloth. Kings had it carved. The miner has blue hands and at home a cow that is licking the wall. For traders, dairy, cattle, goat and sheep keepers and importers that need a mineral mixture manufacturer in Kabul, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
+                        <p>Rock salt is sold in nearly every feed bazaar, and many keepers believe that it covers all mineral needs. It mainly supplies sodium. Calcium, phosphorus and zinc have to come from feed or from a balanced product. For traders, dairy, cattle, goat and sheep keepers and importers that need a mineral mixture manufacturer in Kabul, VARAH HEALTHCARE supplies a mixture made in India with added vitamins and lactobacillus.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For wheat straw, lucerne, stover and dry range</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Not blue, but useful</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for shops and farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Stone Cutter's Box</h2>
-                    <p class="vpro-science-desc">Wipe your fingers.</p>
+                    <h2 class="vpro-science-title">What Common Feeds Bring</h2>
+                    <p class="vpro-science-desc">Use this as a guide until a test is available.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Blue One</h3>
-                                <p>Precious. No cow wants it.</p>
+                                <h3>Wheat Straw</h3>
+                                <p>Low in phosphorus, zinc and protein, and slow to digest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The White One</h3>
-                                <p>Salt. Useful, not enough.</p>
+                                <h3>Lucerne</h3>
+                                <p>Plenty of calcium, but not enough phosphorus for a cow in milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grey One</h3>
-                                <p>Calcium, phosphorus, zinc.</p>
+                                <h3>Wheat Bran</h3>
+                                <p>A useful source of phosphorus with very little calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sort,<br>Weigh, Give</h2>
+      <h2>Helping the Customer<br>Choose a Pack</h2>
       <p>
-        With the small spoon.
+        Work out how long it will last.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sort</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          What does the feed contain?
+          Ask how many adult and young animals will receive it.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          By label, per animal.
+          Daily amount times animals times days gives the total need.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give</h3>
+        <h3>Step 3: Explain</h3>
         <p>
-          In the feed, every day.
+          Show how to measure and mix it with damp feed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Rich Mountains, Licking Cows</h2>
-                <p>If a cow licks walls, gnaws on wood or chews old bones, people call it a bad habit. It can be a sign that she's short of something, phosphorus above all, or salt. A mineral mixture manufacturer in Kabul's market can help there, but it may also be hunger, worms or boredom. Let a vet or adviser take a look, and clear away the bones, since they can carry botulism.</p>
-                <p>Wheat straw, which many live on in winter, contains few minerals. Lucerne has plenty of calcium and too little phosphorus for a cow in milk. Bran has phosphorus, but not much calcium. So it depends on what is lying in the loft.</p>
-                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. General amounts are 40 to 50 grams a day for adult cattle, and 20 to 25 grams for calves, sheep and goats. The label decides.</p>
-                <p>Rock salt is cheap, good and something different. Offer it separately, with water.</p>
-                <p>Check copper first for sheep. And the mixture is no feed: without straw and hay in the belly, minerals have nothing to work with.</p>
-                <p>Open the stone box. Lay on a cloth what can be found in the house and yard: a blue stone or a blue bead, a piece of rock salt, a bit of plaster from the wall with tooth marks in it, a bone that the dog had, a spoonful of mineral mixture, and a handful of straw. The children may say what each one is worth. The blue one wins, of course, for it's sold in the city by weight, and they know the price. Now somebody fetches the cow's halter and lays it down next to the cloth, and the question's asked again: what is it worth to her? Silence, then they begin to shift things about. The bead moves right to the edge. The straw comes to the middle, since otherwise she'd be dead. Then the salt. Next, after some discussion, the spoon with the grey stuff. And the plaster? That's where she's been getting it from up to now, from the wall, and she's been paying for it with her teeth. Hold it up. It's a letter from her, so to speak, written in the only way she can. Then weigh the spoon: how many grams does it hold, level? Eighteen. So two and a half of them for her, a day, and one for the calf. Scratch lines on the bucket lid for it, one per day. Hang the piece of plaster on a nail above the trough. If she's still going to the wall after four weeks, take the letter to the vet. The bead goes back into the drawer. One day it'll be a ring, and nobody will ask who paid for it. That was the cow.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Flocks: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture is the grey stone. What does your cow lick?</p>
+                <h2>Selling and Feeding Minerals Correctly</h2>
+                <p>Cows that lick walls, chew wood or pick up bones may lack phosphorus or salt. Hunger, worms and habit can cause the same behaviour. A mineral mixture manufacturer in Kabul's market should advise sellers to ask about the ration before giving an answer. Old bones must be removed from the yard, because they can carry the toxin that causes botulism.</p>
+                <p>Our product lists calcium at 25.5%, phosphorus at 12.75% and zinc at 9000 mg per kilogram. Vitamins and lactobacillus are included. As a general guide, feed 40 to 50 grams a day to a full-grown cow or bull and 20 to 25 grams to a calf, sheep or goat. Always read the label and count other mineral products in the ration.</p>
+                <p>One kilogram therefore lasts a single adult cow about 20 to 25 days. This is an easy calculation that sellers can do with the customer. Families with one cow may choose a small pack, while a dairy with ten cows uses around half a kilogram a day and will prefer a larger bag.</p>
+                <p>Give the measured amount with damp bran or chopped fodder instead of pouring it on dry straw, where it falls through. A marked cup is more reliable than a handful. Salt can be offered separately. Fresh water should always be available, as animals eating salt and dry feed need to drink more.</p>
+                <p>Sheep react badly to excess copper. Shops should keep products for sheep and cattle clearly apart and check copper in every item sold for flocks. Goats tolerate more than sheep, yet they still need a suitable dose. Poultry should not receive this mixture, because their ration has a different balance.</p>
+                <p>A pregnant cow close to calving has special needs. The normal mixture is rich in calcium and is often not the right choice during the final weeks. Ask a veterinarian or feeding adviser how to change the ration at that time and when to begin again after calving.</p>
+                <p>Milk producers can also read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flock owners <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and keepers with older cows <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture works slowly, over weeks and months, and it only helps when the animal has enough fodder to fill its rumen.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, lucerne, stover and range</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Kabul</h2>
-                <p>Write to a mineral mixture supplier in Kabul about what lies in the loft, how many animals eat from it, whether there's salt, and which pack is affordable.</p>
-                <p>Bazaar traders may do well with one-kilo bags and a spoon. Mineral mixture for one cow lasts about three weeks in this size.</p>
-                <p>Include the importer and the finished checks in your letter.</p>
-                <p>In the same box:</p>
+                <p>Give us your sales area, preferred pack sizes and the main animals of your customers. A mineral mixture supplier in Kabul can compare one standard product with a possible blend for a certain ration.</p>
+                <p>Bags travel further after they leave the capital. Mineral mixture for provincial shops needs an inner liner, a readable code and directions that remain clear after months in dust.</p>
+                <p>Keep stacks low, so that the bags at the bottom do not split.</p>
+                <p>Items often sold with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Traders can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small bag with their own mark</a>.</p>
+                <p>Wholesalers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product in their own bag</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Kabul</h2>
-                <p>The buyer has law, sanctions, bank, insurance and carrier checked, the importer levels, species and label. If you need a mineral mixture exporter in Kabul, tell us the pack size after that.</p>
-                <p>The path from the mountain leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many grams does your spoon hold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask for the mineral sources, a batch analysis and evidence for vitamins or carriers. A mineral mixture exporter in Kabul should have these requests before production and only after the buyer's checks have ended with a clear yes.</p>
+                <p>Read what follows under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which pack size sells best in your area? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it gives mainly sodium. A mineral mixture supplier in Kabul should explain that calcium, phosphorus and zinc are something else.</p>
+                        <p>No, it gives mainly sodium. A mineral mixture supplier in Kabul should explain why calcium, phosphorus and zinc are also needed.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sheep have it?</span>
+                        <span>Can sheep receive the mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By the sheep line on the label and after checking copper. Contact us as a mineral mixture exporter in Kabul for the full analysis.</p>
+                        <p>Yes, at the sheep dose on the label and after a copper check. Contact us as a mineral mixture exporter in Kabul for the full analysis.</p>
                     </div>
                 </div>
             </div>
@@ -330,7 +330,7 @@
       "name": "Is rock salt enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it gives mainly sodium. A mineral mixture supplier in Kabul should explain that calcium, phosphorus and zinc are something else."
+        "text": "No, it gives mainly sodium. A mineral mixture supplier in Kabul should explain why calcium, phosphorus and zinc are also needed."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can sheep have it?",
+      "name": "Can sheep receive the mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By the sheep line on the label and after checking copper. Contact us as a mineral mixture exporter in Kabul for the full analysis."
+        "text": "Yes, at the sheep dose on the label and after a copper check. Contact us as a mineral mixture exporter in Kabul for the full analysis."
       }
     }
   ]

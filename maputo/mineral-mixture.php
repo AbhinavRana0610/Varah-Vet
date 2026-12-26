@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Maputo | Varah Healthcare";
-  $description = "Mineral mixture from India for Maputo farm shops, cattle, dairy, goat and sheep keepers, ranches and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture supplier in Maputo: Varah Healthcare, India, offers calcium, phosphorus, zinc and vitamins for cattle and goats in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Maputo,Mineral Mixture supplier in Maputo,Mineral Mixture exporter in Maputo,Third party manufacturing of mineral mixture in Maputo,Private label mineral mixture in Maputo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Maputo</h1>
-                    <p class="vpro-product-subtitle">Every Wooden Key Has Its Own Gourd Underneath, and Without It You Hear Only a Knock</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Sheep on Savannah</p>
 
                     <div class="vpro-product-features">
-                        <p>Ten men sit in a row behind big xylophones, and the ground hums. The keys are from a hard, rare wood, and under each hangs a calabash, just large enough for that one note. If one's cracked, there's a hole in the music. The master hears it from the road. For farm shops, cattle, dairy, goat and sheep keepers, ranches and importers that need a mineral mixture manufacturer in Maputo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Grass on sandy coastal soils and dry inland pasture often supplies too few minerals for good fertility and growth. Long calving intervals and chewing of bones are common signs in cattle herds. For ranches, dairies, shops and importers that need a mineral mixture manufacturer in Maputo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For savannah grass, stover, straw and leaves</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Every note has its gourd</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Behind the Xylophone</h2>
-                    <p class="vpro-science-desc">Sit up straight.</p>
+                    <h2 class="vpro-science-title">Signs That Suggest a Mineral Shortage</h2>
+                    <p class="vpro-science-desc">Tests are needed, because worms and hunger look similar.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Low Notes</h3>
-                                <p>Calcium and phosphorus. Loud.</p>
+                                <h3>Fertility</h3>
+                                <p>Cows remain empty for long periods after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The High Notes</h3>
-                                <p>Zinc and others. Easily missed.</p>
+                                <h3>Growth</h3>
+                                <p>Young stock have rough coats and grow slowly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gourds</h3>
-                                <p>Feed, water, a healthy gut.</p>
+                                <h3>Appetite</h3>
+                                <p>Cattle chew bones, wood or soil.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Strike,<br>Listen, Mend</h2>
+      <h2>Planning Quantity<br>and Feeding</h2>
       <p>
-        Again from the start.
+        Calculate use before placing the order.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Strike</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Test forage and herd.
+          Write down how many adult cattle, calves, goats and sheep are to be fed.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          Which note does not sound?
+          Use the daily amount and the number of feeding days.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Offer</h3>
         <p>
-          Replace that one, daily.
+          Provide a sheltered trough with room for all animals.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>There Is a Hole in the Music</h2>
-                <p>A herd that has everything hums. If there's a note missing, the others go on playing, and an owner who isn't used to listening doesn't notice anything for a year. A mineral mixture manufacturer in Maputo's market knows the typical holes: cows that aren't in calf two years after the last one, calves with rough coats, cracked hooves, chewed bones and bark.</p>
-                <p>Sandy soils near the coast are poor in nearly everything. Inland it's phosphorus above all that falls silent in the dry months. Bones lying about have to go, because of botulism.</p>
-                <p>Our mixture brings low notes with 25.5% calcium and 12.75% phosphorus, a high one with 9000 mg zinc per kilogram, along with vitamins and lactobacillus. General amounts per day: 40 to 50 grams for adult cattle, 20 to 25 for calves, goats and sheep.</p>
-                <p>Sea salt from the coast complements it, but doesn't replace it. With sheep copper's checked. Hens have an instrument of their own.</p>
-                <p>The gourd's part of it too: a hungry animal with worms and dirty water makes nothing out of minerals. Then you only hear a knock.</p>
-                <p>Give a concert. On the bench there are seven bottles filled with different amounts of water, and seven people, each with a spoon and a name: Calcium, Phosphorus, Zinc, Copper, Salt, Vitamin and, the biggest bottle, Grass. The conductor's the grandfather, with a stalk of cane. All together: that sounds rather good! Now somebody comes from the savannah in September and empties one out, without telling anyone. Again from the beginning. Hm. Something's wrong. What is it? The aunt thinks Salt. Salt plays by himself, ping, clear as anything. Vitamin? A bit dull, but there. It takes till the third go before the boy points: Phosphorus is hitting an empty bottle, clack. Clack, clack, for how long now? Nobody'd noticed, since Calcium was playing so loudly right next to it. Fill it up again. How much? Up to the line, not to the brim, or it's off key too. And who's going to top it up tomorrow? The stalk of cane points at the boy, for he heard it. A scoop's hung on the trough, forty-five grams, and beside it for the goats a smaller one. And if Grass gets emptied out? Then the whole band's sitting there and knocking on wood. They try that as well. It's a sad noise, and everyone's glad when it's over. The real instrument makers go for days to find the right wood, and seal the gourds with beeswax and a scrap of skin. Every one hums a little. That's intentional, they say. A tone without a hum is a naked tone.</p>
-                <p>Milkers play on at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, herds at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, weak ones at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture fills up one bottle or two. Where's the clack?</p>
+                <h2>Mineral Supply for Cattle and Small Ruminants</h2>
+                <p>A shortage of minerals develops slowly and is easily overlooked. A mineral mixture manufacturer in Maputo's market should help buyers to compare calving records, body condition and forage. Two years between calves may be linked to phosphorus, but lack of energy and disease can have the same result. A blood or forage test makes the decision safer. Ask the technician which tests are available and how samples should be collected.</p>
+                <p>Our mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. The general daily guide is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, goats and sheep. Compound feed and licks already in use must be included when the total is calculated.</p>
+                <p>Salt from the coast is useful for sodium, yet it contains no meaningful phosphorus and very little zinc. It can be offered beside a mineral product where the diet requires it. Always keep fresh water available, because animals that eat salt need to drink more. Never use salt-rich mixtures where water is short. Cows in the last weeks before calving need separate advice, as calcium-rich minerals are often unsuitable then.</p>
+                <p>Bone chewing calls for two measures. Improve the phosphorus supply after advice, and remove bones and carcasses from grazing land to lower the risk of botulism. Vaccination may be recommended by the veterinarian in affected areas. Cattle continue this habit for some time, so check pasture regularly.</p>
+                <p>Goats with worms or poor feed gain little from minerals alone. Treat parasites and offer browse, legume hay or oilcake first. Sheep need a copper check that covers every product they eat. Poultry have different calcium and phosphorus needs, so ruminant mixtures must not be added to their feed.</p>
+                <p>Powder can be mixed with bran or chopped forage and divided between several containers. Timid animals should have space to eat. In humid coastal air, an opened bag takes up moisture quickly, so close it tightly and choose a size that is finished within a few weeks. Note the date on which each bag was opened and compare the weight used with the number of animals.</p>
+                <p>To complete the plan, see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected dairy cows at calving. Offered regularly in the correct amount, a mineral mixture supports the use of forage, protein and clean water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For savannah grass, stover and straw diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Maputo</h2>
-                <p>What sounds hollow in your herd? Tell a mineral mixture supplier in Maputo, with heads by species, province and salt use.</p>
-                <p>Ranches order for half a year, shops for four weeks. Mineral mixture cakes in sea air, so let every bag be closed after use.</p>
-                <p>Order goat packs and cattle packs separately.</p>
-                <p>More instruments:</p>
+                <p>Please provide animal numbers, current licks and months of feeding. A mineral mixture supplier in Maputo can then estimate total weight and suggest a practical bag size.</p>
+                <p>Ranches may plan for half a year, while shops prefer monthly deliveries from their importer. Mineral mixture for goat keepers is easier to sell in smaller packs than in cattle-size bags.</p>
+                <p>Rotate stock so that the oldest batch is sold first.</p>
+                <p>Useful products beside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cattle owners' groups may have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral tuned for them</a>.</p>
+                <p>Ranch suppliers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Maputo</h2>
-                <p>Registration, culture, copper statement and species are handled by the importer. If you need a mineral mixture exporter in Maputo, calculate with head and dry months.</p>
-                <p>The next piece is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who heard it first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Request the batch analysis, source of phosphorus and shelf-life details for the import file. If you need a mineral mixture exporter in Maputo, we can prepare these once the pack and quantity are known.</p>
+                <p>The next stages are shown at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For a quantity calculation, <a href="../contact-us.php" title="Contact Us">send your herd list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I notice a lack of phosphorus?</span>
+                        <span>How can a lack of phosphorus be recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Long gaps between calves, poor appetite, chewing bones. A forage or blood test makes sure.</p>
+                        <p>Long gaps between calves, poor appetite and bone chewing are typical signs. A forage or blood test confirms it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is sea salt from the coast enough?</span>
+                        <span>Is sea salt enough for cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It supplies sodium, but no phosphorus and hardly any zinc. Give both.</p>
+                        <p>No. It supplies sodium but no useful phosphorus and hardly any zinc. Cattle may need both salt and minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it work in thin, wormy goats?</span>
+                        <span>Does a mineral product help thin goats with worms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only partly. Treat worms and feed them first. A mineral mixture supplier in Maputo should tell you so.</p>
+                        <p>Only partly. Treat worms and improve feed first. A mineral mixture supplier in Maputo should tell you so.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for twenty cattle and thirty goats a month?</span>
+                        <span>How much do twenty cattle and thirty goats need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 30 kilos for the cattle and some 20 for the goats, by the general guide. Contact us as a mineral mixture exporter in Maputo for packs.</p>
+                        <p>About 30 kg for the cattle and 20 kg for the goats by the general guide. Contact us as a mineral mixture exporter in Maputo for packs.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I notice a lack of phosphorus?",
+      "name": "How can a lack of phosphorus be recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Long gaps between calves, poor appetite, chewing bones. A forage or blood test makes sure."
+        "text": "Long gaps between calves, poor appetite and bone chewing are typical signs. A forage or blood test confirms it."
       }
     },
     {
       "@type": "Question",
-      "name": "Is sea salt from the coast enough?",
+      "name": "Is sea salt enough for cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It supplies sodium, but no phosphorus and hardly any zinc. Give both."
+        "text": "No. It supplies sodium but no useful phosphorus and hardly any zinc. Cattle may need both salt and minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it work in thin, wormy goats?",
+      "name": "Does a mineral product help thin goats with worms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only partly. Treat worms and feed them first. A mineral mixture supplier in Maputo should tell you so."
+        "text": "Only partly. Treat worms and improve feed first. A mineral mixture supplier in Maputo should tell you so."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for twenty cattle and thirty goats a month?",
+      "name": "How much do twenty cattle and thirty goats need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 30 kilos for the cattle and some 20 for the goats, by the general guide. Contact us as a mineral mixture exporter in Maputo for packs."
+        "text": "About 30 kg for the cattle and 20 kg for the goats by the general guide. Contact us as a mineral mixture exporter in Maputo for packs."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Lusaka | Varah Healthcare";
-  $description = "Mineral mixture from India for Lusaka agro-dealers, cattle, dairy, goat and sheep farms, feedlots, mills and importers from Varah Healthcare: calcium.";
+  $description = "Mineral mixture supplier in Lusaka: Varah Healthcare, India, offers calcium, phosphorus, zinc and vitamins for herds and feedlots in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Lusaka,Mineral Mixture supplier in Lusaka,Mineral Mixture exporter in Lusaka,Third party manufacturing of mineral mixture in Lusaka,Private label mineral mixture in Lusaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Lusaka</h1>
-                    <p class="vpro-product-subtitle">Money Was Once a Copper Cross as Long as an Arm</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle on Dry-Season Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>Long before coins people in the north smelted green stone and poured it into the shape of a cross. For two you got a good length of cloth, for a pile of them a boat. It was heavy, it was beautiful, and you couldn't eat it. For agro-dealers, cattle, dairy, goat and sheep farms, feedlots, mills and importers that need a mineral mixture manufacturer in Lusaka, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Minerals in the ground do not automatically reach cattle through grass. By September, much of the veld in Zambia is mature and low in phosphorus, even in a country known for copper mining. For ranches, dairies, feedlots, dealers and importers that need a mineral mixture manufacturer in Lusaka, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For veld grass, stover, hay and feedlot mixes</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Copper has its value, and its danger</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Old Furnace</h2>
-                    <p class="vpro-science-desc">Do not touch.</p>
+                    <h2 class="vpro-science-title">Mineral Questions by Production System</h2>
+                    <p class="vpro-science-desc">Include every source when the total is calculated.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Green Stone</h3>
-                                <p>What is in soil is not in grass.</p>
+                                <h3>Dry Veld</h3>
+                                <p>Phosphorus and protein both fall as grass matures.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fire</h3>
-                                <p>Rumen and gut free it, partly.</p>
+                                <h3>Maize-Based Feedlots</h3>
+                                <p>Grain is low in calcium and needs a planned correction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cross</h3>
-                                <p>Counted grams, spent wisely.</p>
+                                <h3>Land Near Smelters</h3>
+                                <p>Copper and other metals may be high, so test first.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weigh,<br>Count, Spend</h2>
+      <h2>From Test Result<br>to Daily Amount</h2>
       <p>
-        Not all at once.
+        Calculate first, so that the herd gets neither too little nor too much.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Weigh</h3>
+        <h3>Step 1: Collect</h3>
         <p>
-          Know what one scoop holds.
+          Obtain forage, water or blood results where possible.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Heads, days and all sources.
+          Count licks, concentrates and minerals together.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Spend</h3>
+        <h3>Step 3: Control</h3>
         <p>
-          A little every day.
+          Weigh use each week and compare it with head count.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Rich in Copper, Poor in Grass</h2>
-                <p>A country can be sitting on a mountain of copper, and the cow on top of it goes short of phosphorus. Soil isn't grass, and grass isn't blood. A mineral mixture manufacturer in Lusaka's market looks at the veld, in September best of all: yellow, lignified, with next to no phosphorus. Cows calve every two years on that, and chew bones.</p>
-                <p>Clear bones away, because of botulism. Phosphorus should be in the trough and not lying about.</p>
-                <p>Our mixture: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a rule 40 to 50 grams daily for adult cattle, 20 to 25 for calves, sheep and goats. If you've got a dicalcium phosphate and salt lick already, count it in.</p>
-                <p>Near smelters and tailings, plants and dust may carry too much copper and other metals. Have soil and forage tested there before giving any mineral with copper in it. Sheep die of too much copper, faster than people believe.</p>
-                <p>Feedlot rations with a lot of maize need more calcium in proportion. A nutritionist calculates that.</p>
-                <p>Pay with crosses. Cut some out of cardboard, thirty of them, a month's wages for one cow, and put them in the hand of whoever's responsible for the trough. Each day he may spend one. In return she gives him, that is, someone with a cow bell gives him, a little milk, a bit of a calf, a piece of hoof. First week, all's well, seven crosses, seven little pieces. Then there's a wedding in the next village. He's gone for four days and puts all four crosses down at once beforehand. Here you are, in advance! The one with the bell looks at them. She takes one. The other three she lets drop, she can't put them away, she's no purse for phosphorus. Rain comes, they're soggy. On his return he's short by four days and it doesn't say anywhere that he is. At the end of the month the pieces are counted: the calf's got no tail. So who does it when he's away? Now a second name's put on the trough, and the scoop's tied on with string, a notch in it at fifty grams. And one of you, please, collects the crosses from the goats' trough as well, half for each, and from the sheep's, where there's a red one among them that says copper: stop, ask. The real ones are lying in the museum behind glass. They're worth a great deal today. You still can't eat them.</p>
-                <p>Milkers continue at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, herds at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's small change, every day. Who pays when you're away?</p>
+                <h2>Mineral Planning for Herds and Feedlots</h2>
+                <p>Calving once every two years may have several causes, and mineral shortage is one of them. A mineral mixture manufacturer in Lusaka's market should consider pasture, body condition, bulls and disease before recommending a daily dose. Low phosphorus often occurs beside low protein, so correcting only one of these two may give a poor result.</p>
+                <p>Our product supplies 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in every kilogram, plus vitamins and lactobacillus. Adult cattle are usually given 40 to 50 grams daily, and calves, sheep and goats 20 to 25 grams. Existing salt, dicalcium phosphate and concentrate must be added to the calculation.</p>
+                <p>Bones left on grazing land may attract cattle that lack phosphorus. Remove them because they can carry botulism, and ask a veterinarian about vaccination. Chewing usually decreases gradually after the diet improves. Observe the herd for several weeks and continue to clear bones after the first response.</p>
+                <p>Do not assume that livestock in a mining region need more copper. Plants and dust near smelters or tailings may contain excessive amounts, while other areas can be deficient. Forage and blood tests are needed. Sheep are especially sensitive, so the copper content of the mixture and every other feed should be checked. Send samples from more than one paddock, as results can differ over a short distance.</p>
+                <p>Feedlot rations with large amounts of maize contain much less calcium than cattle need for a balanced diet. A nutritionist should calculate limestone, mineral mixture and other sources together. Adding several products without this step can create an excess of phosphorus or disturb the use of trace minerals.</p>
+                <p>Mix the measured amount into feed and provide enough trough space. For grazing cattle, a roofed trough protects a suitable carrier mixture from rain, and weekly use can be compared with the number of animals. Cows in the final weeks before calving need separate advice about calcium. Replace wet or caked material before animals are given a new supply.</p>
+                <p>See <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen changes, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking herds and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovering animals. A mineral mixture should be part of a tested ration and should not be expected to replace protein, energy or parasite control.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For veld, stover, hay and feedlot diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Lusaka</h2>
-                <p>Heads times grams times days: a mineral mixture supplier in Lusaka can do that sum in a minute if you send the first figure.</p>
-                <p>Dealers in cattle districts sell most from June to November. Mineral mixture has to be in the shop by May, then.</p>
-                <p>Bags of one, five and twenty kilos cover goats, small herds and ranches.</p>
-                <p>For other crosses:</p>
+                <p>Tell us the province, grazing type, current lick and size of herd. A mineral mixture supplier in Lusaka can then calculate a seasonal quantity from the recommended daily amount.</p>
+                <p>Dealers in cattle areas should have stock before the dry season begins. Mineral mixture ordered by the end of the rains can be stored on pallets and sold when demand rises.</p>
+                <p>Packs from 1 to 20 kg suit goats, small herds and ranches.</p>
+                <p>Products to consider beside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own stamp</a>.</p>
+                <p>Suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Lusaka</h2>
-                <p>Permit, copper statement, culture, species and label are gone through by the importer. If you need a mineral mixture exporter in Lusaka, order by February for the dry season.</p>
-                <p>The trade route goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where's the calf's tail? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for the full mineral analysis, including sources of calcium, phosphorus and trace elements. If you need a mineral mixture exporter in Lusaka, attach any limits set by your importer or nutritionist.</p>
+                <p>For freight and permit planning, read <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export information</a>.</p>
+                <p>To estimate herd needs, <a href="../contact-us.php" title="Contact Us">send head count and feeding days</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do cattle in a copper country need copper?</span>
+                        <span>Do cattle in a copper-mining country need copper?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That cannot be told from the mines. Only forage or blood tests show it, and near smelters there may be too much.</p>
+                        <p>Mines do not answer that question. Forage or blood tests are needed, and levels near smelters may be too high.</p>
                     </div>
                 </div>
 
@@ -284,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often from lack of phosphorus. Remove the bones and offer a proper mineral.</p>
+                        <p>Often because of low phosphorus. Remove the bones and ask a vet or nutritionist about a suitable mineral.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I put out a week's ration at once?</span>
+                        <span>Can a week's supply be put out at once?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For herds under a roofed lick trough intake can be checked weekly, but a daily share is better. A mineral mixture supplier in Lusaka can help you plan it.</p>
+                        <p>A daily share is better. For a roofed lick trough, a mineral mixture supplier in Lusaka can help you check weekly intake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many kilos for fifty cattle for six months?</span>
+                        <span>How much do fifty cattle need for six months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 50 grams a day about 450 kilos. Contact us as a mineral mixture exporter in Lusaka with calves and goats added.</p>
+                        <p>At 50 grams each, about 450 kg. Contact us as a mineral mixture exporter in Lusaka with calves and goats added.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do cattle in a copper country need copper?",
+      "name": "Do cattle in a copper-mining country need copper?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That cannot be told from the mines. Only forage or blood tests show it, and near smelters there may be too much."
+        "text": "Mines do not answer that question. Forage or blood tests are needed, and levels near smelters may be too high."
       }
     },
     {
@@ -330,23 +330,23 @@
       "name": "Why do cows chew bones in September?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often from lack of phosphorus. Remove the bones and offer a proper mineral."
+        "text": "Often because of low phosphorus. Remove the bones and ask a vet or nutritionist about a suitable mineral."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I put out a week's ration at once?",
+      "name": "Can a week's supply be put out at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For herds under a roofed lick trough intake can be checked weekly, but a daily share is better. A mineral mixture supplier in Lusaka can help you plan it."
+        "text": "A daily share is better. For a roofed lick trough, a mineral mixture supplier in Lusaka can help you check weekly intake."
       }
     },
     {
       "@type": "Question",
-      "name": "How many kilos for fifty cattle for six months?",
+      "name": "How much do fifty cattle need for six months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 50 grams a day about 450 kilos. Contact us as a mineral mixture exporter in Lusaka with calves and goats added."
+        "text": "At 50 grams each, about 450 kg. Contact us as a mineral mixture exporter in Lusaka with calves and goats added."
       }
     }
   ]

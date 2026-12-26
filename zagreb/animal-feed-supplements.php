@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Zagreb | Varah";
-  $description = "Animal feed supplements from India for Zagreb importers, feed mills, cattle, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Zagreb importers, feed mills, co-ops, cattle, sheep, goat and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Zagreb,Animal feed supplements supplier in Zagreb,Animal feed supplements exporter in Zagreb,Third party manufacturing of animal feed supplements in Zagreb,Private label animal feed supplements in Zagreb,Veterinary feed supplements Zagreb";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Zagreb</h1>
-                    <p class="vpro-product-subtitle">In a Pedestrian Street Lies a Big Bronze Ball, That's the Sun, and Somebody's Hidden the Planets All Over the City, the Right Size and the Right Distance Away, Without Telling Anyone</p>
+                    <p class="vpro-product-subtitle">Product Range for Croatian Plains, Karst Pasture, Islands and Family Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>The Earth's as big as a cherry stone, on a wall a quarter of an hour's walk off. For years people passed by it with their shopping. Pluto's out by a motorway bridge. It was only when a few students took out a map and did the sums that they found the nine of them. Now you know how small a thing can be, and how far away, and still belong. For importers, feed mills and farms that need an animal feed supplements manufacturer in Zagreb, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Few countries of this size have such varied farming conditions. Maize and cattle fattening shape Slavonia, sheep graze the dry karst of Dalmatia and the islands, and mixed family farms surround the capital. VARAH HEALTHCARE of Saharanpur, India, manufactures cattle, sheep, goat and poultry products for importers, mills, co-ops and farm shops in need of an animal feed supplements manufacturer in Zagreb.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, additive rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> To the right scale</li>
+                            <li><i class="fas fa-check"></i> For dairy cows, beef cattle, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with additive details for the importer</li>
+                            <li><i class="fas fa-check"></i> Product choice based on region and ration</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Map in Front of a Bronze Ball</h2>
-                    <p class="vpro-science-desc">Where's the Earth?</p>
+                    <h2 class="vpro-science-title">Three Regions, Different Requirements</h2>
+                    <p class="vpro-science-desc">Begin with the area where the product will be used.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sun</h3>
-                                <p>Grass, silage, maize. Everything circles that.</p>
+                                <h3>Slavonia and Baranja</h3>
+                                <p>Maize silage and grain rations, where fibre and calcium need checking.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cherry Stone</h3>
-                                <p>A supplement. Tiny, and in its own place.</p>
+                                <h3>Lika and Gorski Kotar</h3>
+                                <p>Grassland, long winters and extensive cattle or sheep farming.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Distance</h3>
-                                <p>Not every farm needs every planet.</p>
+                                <h3>Dalmatia and Islands</h3>
+                                <p>Dry limestone pasture, summer water shortage and sheep or goat milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scale,<br>Search, Place</h2>
+      <h2>Put the Main<br>Ration First</h2>
       <p>
-        Do the sums.
+        Supplements come at the end of the calculation.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scale</h3>
+        <h3>Step 1: Base Feed</h3>
         <p>
-          See how big each part of the ration is.
+          Check quantity and quality of pasture, hay, silage and grain.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Search</h3>
+        <h3>Step 2: Shortage</h3>
         <p>
-          Find what's really missing from it.
+          Identify the nutrient that is missing and its likely cost.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Place</h3>
+        <h3>Step 3: Addition</h3>
         <p>
-          Put that small thing where it belongs.
+          Use one suitable item, then compare the result with your records.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's the Biggest Thing in Your Trough?</h2>
-                <p>A cow eats fifty kilos of silage and grass a day and fifty grams out of a tin. A thousand to one. An animal feed supplements manufacturer in Zagreb's market finds it odd, then, when three hours are spent talking about the tin. How's the silage? When was the meadow cut? How long are they standing at the trough?</p>
-                <p>When the sun's shining you look for cherry stones. On the plains with a lot of maize fibre's often short, and calcium. In the karst it's water in August, and phosphorus. On the islands sheep get salt from the wind and little else. Different farms, different planets.</p>
-                <p>One item at a time, for a reason, for so and so long. If nothing changes take it away again.</p>
-                <p>What may be sold there is governed by Union rules: which additives, at what level, which species, what's on the label, who's registered. The importer checks that item by item before ordering. We don't say it's settled.</p>
-                <p>Pigs, horses, rabbits, bees: we've got nothing for them on our labels.</p>
-                <p>Where's the Earth? In the yard the uncle's laid out the solar system, he's got a cherry stone in the middle, that's the hay, and round it eleven footballs, those are the powders. The cow, that's the nephew in a spotted jumper, is circling, she's dizzy, she can't find anything to eat. It's the wrong way round, says the grandmother. She rolls a big bale into the middle. There. The sun. The nephew's got his nose in it straight away. And what about my planets? The girl's got a pencil behind her ear, she's calculating. This one's a pea. That one's a grain of rice. Nine of them are nothing at all. The vet looks at the test of the hay and points: over there by the fence, that's where one belongs, a pinch. They walk there. It's a long way. The pinch goes in the trough. The uncle's playing football with Jupiter. A father and his son had gone to look for all the planets one Saturday, the boy was seven, by the fifth he was sitting on his shoulders. They never found the last one, it was getting dark. Afterwards he went to live with his mother in another city. At twenty he came back for one night. They hardly knew what to say to each other. Then the father took a map out of his jacket. It was quite worn, and there was still one circle without a cross on it. It's not far, he said. Two hours.</p>
-                <p>Small ones: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are cherry stones. What's shining in the middle at yours?</p>
+                <h2>How Croatian Farms Can Use Supplements Sensibly</h2>
+                <p>An adult cow may eat forty to fifty kilos of silage and grass in a day but usually less than a hundred grams of a mineral or vitamin product. The proportion shows where most of the result is decided. Every animal feed supplements manufacturer in Zagreb's market should keep this in view and ask about forage quality, trough access and water before describing its own range.</p>
+                <p>Farms on the eastern plains usually have enough energy from maize. Their weak points are more often fibre, protein balance, calcium and heat. On the karst the situation is reversed. Forage is scarce in late summer, water may arrive by tanker, and phosphorus can be low. One standard product for both regions would be convenient for the seller but rarely right for the animals.</p>
+                <p>EU feed law governs every sale in Croatia. Importers examine the additives, their levels, permitted species, label information and the businesses involved. They should do this separately for each item, because approval of one product says nothing about another. Our task is to provide complete data, and we make no statement about clearance on the buyer's behalf.</p>
+                <p>Cooperative stores and mills need products that their staff can explain. A short written guide with species, daily amount, course length and warnings is more helpful than a long brochure. It should also state when a supplement is unsuitable. This protects the shop as much as the farmer.</p>
+                <p>Costs are easiest to compare per animal and day. Divide the pack price by the number of daily portions, then add the labour needed for feeding. A cheap bag with a high daily amount can prove more expensive than a concentrated product. The same calculation makes it easier to decide when to stop.</p>
+                <p>Animals with fever, blisters, breathing difficulty or sudden collapse require a veterinarian. Several sick or dead animals must be reported without delay. Movement restrictions during outbreaks can affect feed deliveries as well, so distributors should keep a clear list of customers and batch numbers.</p>
+                <p>The best entry points are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal feed supplements remain a small part of the diet, but an accurate choice can close a real gap.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Zagreb</h2>
-                <p>Plain, karst or island, ration by the kilo, head: an animal feed supplements supplier in Zagreb draws the map from that. Then species and importer.</p>
-                <p>Farm shops could put a bale beside the shelf, for the scale. Animal feed supplements would then get asked for more sensibly.</p>
-                <p>Dry, shut, off the floor.</p>
-                <p>In the same orbit:</p>
+                <p>Which region do you supply, and what do the animals eat now? With that information, an animal feed supplements supplier in Zagreb can leave out products that do not suit your customers.</p>
+                <p>Mills and co-ops may need different pack sizes for the plains and the islands. Animal feed supplements for remote farms should be easy to carry and able to withstand humidity.</p>
+                <p>Record batch codes at receipt so that every sale can be traced.</p>
+                <p>Product pages for detailed comparison:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your name on a planet: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills with an established name can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Zagreb</h2>
-                <p>Everything's made at one address in India and tested by batch. If you need an animal feed supplements exporter in Zagreb, let the importer check the composition first, and only then ask about prices.</p>
-                <p>Out by the bridge: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Found it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We manufacture in India and sell to businesses that can manage EU import. If you need an animal feed supplements exporter in Zagreb, name the responsible importer in your first message and mark the products that interest you.</p>
+                <p>Our stages of work appear on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a selection matched to your region, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Our manufacturing takes place only at Pilkhani, Saharanpur, India. The importer handles entry and sale in Croatia.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With cattle often about one part in a thousand. So forage and water come a long way first.</p>
+                        <p>Usually a very small share by weight. Forage, grain and water therefore have a much greater effect and should be checked first.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We don't claim that. An animal feed supplements supplier in Zagreb should have the importer check each one.</p>
+                        <p>We do not claim that. An animal feed supplements supplier in Zagreb should have the importer check each item separately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quote?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Zagreb with those.</p>
+                        <p>Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Zagreb with these details.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "Do you have a plant in Croatia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Our manufacturing takes place only at Pilkhani, Saharanpur, India. The importer handles entry and sale in Croatia."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "How much of a ration is a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With cattle often about one part in a thousand. So forage and water come a long way first."
+        "text": "Usually a very small share by weight. Forage, grain and water therefore have a much greater effect and should be checked first."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Are your items already cleared for sale there?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't claim that. An animal feed supplements supplier in Zagreb should have the importer check each one."
+        "text": "We do not claim that. An animal feed supplements supplier in Zagreb should have the importer check each item separately."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quote?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Zagreb with those."
+        "text": "Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Zagreb with these details."
       }
     }
   ]

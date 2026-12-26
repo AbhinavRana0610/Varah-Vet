@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Tehran | Varah Healthcare";
-  $description = "Mineral mixture from India for Tehran dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Tehran dairy, beef, sheep and goat farms and feed mills. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Tehran,Mineral Mixture supplier in Tehran,Mineral Mixture exporter in Tehran,Third party manufacturing of mineral mixture in Tehran,Private label mineral mixture in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">On Every Table There's a Bowl of Mixed Nuts and Seeds, and After an Hour All the Pistachios Have Gone and Nobody Was Anywhere Near It</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Silage, Straw and By-Product Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>Almonds, hazelnuts, pumpkin seeds, roasted chickpeas, a few raisins. The shop mixes it by the kilo, with a wooden scoop, half a lifetime of experience. Then guests come. Everyone reaches in, quite casually, without looking, and each hand knows exactly what it's after. In the end there's a bowl of chickpeas. Those stay there till summer. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Tehran, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Rations around Tehran combine maize silage, straw, barley, bran and other by-products, and the mix can change with every market price. Each change alters the mineral balance. For dairy, beef, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Tehran, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For maize silage, straw, barley, dry range, stubble and by-products</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> No picking out the pistachios</li>
+                            <li><i class="fas fa-check"></i> For silage, straw and by-product rations</li>
+                            <li><i class="fas fa-check"></i> Values stated for ration calculation</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs for mills, shops and farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With One Hand in the Bowl</h2>
-                    <p class="vpro-science-desc">It wasn't me.</p>
+                    <h2 class="vpro-science-title">Mineral Profile of Common Feeds</h2>
+                    <p class="vpro-science-desc">Balance them before adding a mixture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pistachios</h3>
-                                <p>Salt. They'd eat that by itself.</p>
+                                <h3>Maize Silage</h3>
+                                <p>Good energy but low calcium and few trace minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chickpeas</h3>
-                                <p>Phosphate, zinc. No one asks for them.</p>
+                                <h3>Wheat Bran</h3>
+                                <p>Rich in phosphorus, which can unbalance a grain ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wooden Scoop</h3>
-                                <p>The ration. A bit of everything each time.</p>
+                                <h3>Beet Pulp</h3>
+                                <p>Supplies calcium and fibre but very little phosphorus.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weigh,<br>Mix, Hide</h2>
+      <h2>Mix It So That<br>Every Animal Gets It</h2>
       <p>
-        A bit of everything.
+        An uneven mixture feeds some animals twice.
       </p>
     </div>
 
@@ -160,7 +160,7 @@
         </div>
         <h3>Step 1: Weigh</h3>
         <p>
-          Work out what each animal needs.
+          Measure the exact daily amount for the group.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mix</h3>
+        <h3>Step 2: Pre-Mix</h3>
         <p>
-          Stir it evenly through moist feed.
+          Blend it with a few kilograms of ground feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hide</h3>
+        <h3>Step 3: Combine</h3>
         <p>
-          So well that nobody can pick it out.
+          Add it to the full ration and mix for the recommended time.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Left in the Bowl?</h2>
-                <p>Put salt, chalk and a mineral mixture side by side, and a cow takes what tastes good. A mineral mixture manufacturer in Tehran's market has heard it said that animals know what they need. With salt they do. With phosphorus, zinc, copper hardly. They pick out the pistachios.</p>
-                <p>So it goes into the ration: in silage, in damp bran, evenly, and then look at what's left in the trough. If there's a white line at the bottom it's come out: add water or molasses, shorten the straw. On the range, where there's no trough mixer, mix it with salt in fixed shares, so that one doesn't come without the other.</p>
-                <p>What's missing? Range on lime soils: phosphorus, zinc, copper, often selenium. Straw: nearly all of it. Wheat bran: phosphorus in plenty, short of calcium. Salty wells: then less salt in the mixture, have the water tested.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. General guide: 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats, sheep. High yielders by the ration sum.</p>
-                <p>Sheep: copper. Close-up cows: a mixture of their own. Camels, horses, hens: no.</p>
-                <p>Law first, then registration and halal evidence for the culture.</p>
-                <p>It wasn't me! On the table's the bowl, round it sit the uncle, the aunt, and a cow, that's the nephew with horns on. Everyone's looking at the ceiling. When the girl counts there are nothing but chickpeas left. Eleven shells are lying under the uncle's chair. The wind, he says. Right, says the grandmother. She fetches the mincer. She puts it all in, the lot, pistachios, chickpeas, the bitter yellow one the vet's brought along, that's what's missing, she says, and there's the zinc, those three grains. Round and round. Some date syrup. She rolls balls. One each per day. The nephew sniffs, he's turning it over, he's looking for the pistachio. It's everywhere. He sighs, he eats it whole. For the calf a half one. For the sheep out of the other tin. And the bottom of the bowl? The girl runs her finger over it: nothing. No white line. For a week the uncle walks round the table and doesn't know what to do with his hands. In one house there was a guest who always took just the chickpeas. No one had ever seen that. The lady of the house was touched, how modest. After his death his wife was asked about it. She laughed till the tears came. He couldn't stand pistachios, she said. But he'd noticed that everyone was so happy when he left them.</p>
-                <p>First green: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's got to be eaten whole. Is there a white line in your trough?</p>
+                <h2>Keeping Minerals Balanced When Feeds Change</h2>
+                <p>Feed prices move quickly, and a purchasing manager may replace one ingredient within a week. A mineral mixture manufacturer in Tehran's market should ask how often the ration changes. If bran replaces barley, phosphorus rises. If maize silage replaces lucerne, calcium falls. The mineral amount that was correct last month may no longer fit.</p>
+                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. A general starting point is 40 to 50 grams daily for adult cattle, and 20 to 25 grams for calves, goats and sheep. High-yielding herds should use their own calculation in place of a general figure.</p>
+                <p>White powder left in the trough means that cows have sorted it out. Moisten a dry ration slightly, check the loading order of the mixer and avoid adding small amounts directly on top. Take samples from the beginning, middle and end of the feed table to test the mixing quality.</p>
+                <p>Salty water is common in dry areas. Before salt is added to the ration, test the well. Cows may drink less when water is too salty, and milk falls before other signs appear. High sulphate can also interfere with copper use, so the full water report should go to the nutritionist.</p>
+                <p>Sheep react badly to copper that is harmless for cattle. A mineral or compound feed designed for cattle may contain too much for them. Every product in the sheep ration has to be counted before use.</p>
+                <p>Test the finished ration as well as the single feeds. Two or three samples a year show whether calculation and mixing agree in practice. When the laboratory value differs clearly from the planned one, check the scale, the loading order and the moisture of the silage before changing the formula. Bags should also be counted against the planned monthly use.</p>
+                <p>Cows in the last weeks before calving need a specially designed mineral plan. The standard mixture is rich in calcium and may not suit them. Resume it after calving on the advice of the herd nutritionist.</p>
+                <p>More information is available under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture works when it is measured, mixed evenly and recalculated after every major feed change.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For silage, straw, range and by-product diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Tehran</h2>
-                <p>What's mixed, how, and what stays behind? A mineral mixture supplier in Tehran looks into the empty bowl. Species, head, water analysis.</p>
-                <p>Mills can put it into pellets, so no one can pick. Mineral mixture for shepherds should be blended with salt already.</p>
-                <p>Dry, shut, on a pallet.</p>
-                <p>From the same shop:</p>
+                <p>Send the current ration with kilograms per animal and any water analysis. A mineral mixture supplier in Tehran can show how much of the daily calcium, phosphorus and zinc is already covered.</p>
+                <p>Compound feed producers may ask for a custom balance. Mineral mixture for industrial mixing should have a suitable particle size and low dust.</p>
+                <p>Keep bags closed, since vitamins lose strength in warm, damp air.</p>
+                <p>Products to consider with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might mix <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bowl of their own</a>.</p>
+                <p>Feed companies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Tehran</h2>
-                <p>If you need a mineral mixture exporter in Tehran, your advisers check law, sanctions, bank, insurance and carriage, and we check separately what we can do. Quantities come after that.</p>
-                <p>By the kilo: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Pistachio? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The authority may ask for mineral sources, heavy metal results and vitamin levels. If you need a mineral mixture exporter in Tehran, list the parameters required so that the right tests can be discussed in advance.</p>
+                <p>Read about packing and papers under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Has your ration changed recently? <a href="../contact-us.php" title="Contact Us">Send the new one</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Don't animals know what they need?</span>
+                        <span>Do animals choose the minerals they need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With salt, more or less. With phosphorus, zinc and copper hardly, so mix it in.</p>
+                        <p>They seek salt, but not phosphorus, zinc or copper in the right amount. Mixing minerals into the ration is more reliable.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>There's powder left in the trough. What do I do?</span>
+                        <span>Why is powder left in the trough?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Moisten the feed, add a little molasses, mix for longer, and give it in two meals.</p>
+                        <p>The feed may be too dry or poorly mixed. Add a little water or molasses and mix it in two steps.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Our well's salty. Does that matter?</span>
+                        <span>Does salty well water matter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. A mineral mixture supplier in Tehran should ask for a water analysis before recommending added salt.</p>
+                        <p>Yes. A mineral mixture supplier in Tehran should ask for a water analysis before salt is recommended.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a hundred cows a month?</span>
+                        <span>How much do 100 cows need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 120 to 150 kilos by the general guide. Contact us as a mineral mixture exporter in Tehran.</p>
+                        <p>About 120 to 150 kg at the general rate. Contact us as a mineral mixture exporter in Tehran for a calculation.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Don't animals know what they need?",
+      "name": "Do animals choose the minerals they need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With salt, more or less. With phosphorus, zinc and copper hardly, so mix it in."
+        "text": "They seek salt, but not phosphorus, zinc or copper in the right amount. Mixing minerals into the ration is more reliable."
       }
     },
     {
       "@type": "Question",
-      "name": "There's powder left in the trough. What do I do?",
+      "name": "Why is powder left in the trough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Moisten the feed, add a little molasses, mix for longer, and give it in two meals."
+        "text": "The feed may be too dry or poorly mixed. Add a little water or molasses and mix it in two steps."
       }
     },
     {
       "@type": "Question",
-      "name": "Our well's salty. Does that matter?",
+      "name": "Does salty well water matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. A mineral mixture supplier in Tehran should ask for a water analysis before recommending added salt."
+        "text": "Yes. A mineral mixture supplier in Tehran should ask for a water analysis before salt is recommended."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a hundred cows a month?",
+      "name": "How much do 100 cows need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 120 to 150 kilos by the general guide. Contact us as a mineral mixture exporter in Tehran."
+        "text": "About 120 to 150 kg at the general rate. Contact us as a mineral mixture exporter in Tehran for a calculation."
       }
     }
   ]

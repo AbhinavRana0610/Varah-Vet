@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tehran | Varah Healthcare";
-  $description = "Calcium liquid from India for Tehran dairies, egg farms, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Tehran dairies, egg farms, vets and pharmacies. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Tehran,Calcium Liquid supplier in Tehran,Calcium Liquid exporter in Tehran,Third party manufacturing of calcium liquid in Tehran,Private label calcium liquid in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">When It Had Snowed All Night a Man Used to Walk Through the Lanes With a Wooden Shovel and Shout Snow, Snow! and They Sent Him Up on the Roof Before It Gave Way</p>
+                    <p class="vpro-product-subtitle">A Herd Rule for Fresh Cows, With Two Calcium Strengths for Selected Use</p>
 
                     <div class="vpro-product-features">
-                        <p>Flat roofs, mud and straw, poplar beams. A hand's breadth of snow, lovely. Two, and it's creaking. Grandmother's lying awake and listening to the ceiling. In the morning: Snow! Snow! A coin, a glass of tea, and up he goes. It thumps down into the yard. Anyone who waited till noon because it looked so pretty had it in the living room. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tehran, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On a dairy where several cows calve every day, calcium support cannot depend on guesswork. The veterinarian sets a written rule by lactation and history, and the calving team follows it. For dairies, egg farms, pharmacies and importers that need a calcium liquid manufacturer in Tehran, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Before it's in the living room</li>
+                            <li><i class="fas fa-check"></i> For standing cows from the vet's risk list</li>
+                            <li><i class="fas fa-check"></i> Calcium Gold with 6000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Calcium Xtrapower with 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Large cans for units and small bottles for clinics</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Lying Awake, Looking at the Ceiling</h2>
-                    <p class="vpro-science-desc">It's creaking.</p>
+                    <h2 class="vpro-science-title">Who Belongs on the Risk List</h2>
+                    <p class="vpro-science-desc">Selection saves labour and product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Beams</h3>
-                                <p>Bone and dry-cow feeding. Old or sound?</p>
+                                <h3>Higher Lactations</h3>
+                                <p>Risk rises clearly from the third calving onwards.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Snow</h3>
-                                <p>First milk. It falls overnight, all at once.</p>
+                                <h3>Previous Cases</h3>
+                                <p>A cow that had milk fever once is more likely to have it again.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Man With the Shovel</h3>
-                                <p>A dose by mouth, early in the morning.</p>
+                                <h3>Overweight Cows</h3>
+                                <p>They eat less around calving and develop more metabolic problems.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Call, Clear</h2>
+      <h2>The Calving Team's<br>Standard Routine</h2>
       <p>
-        Snow, snow!
+        Post it in Persian beside the pen.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Watch each fresh cow through the night.
+          The cow must stand, react normally and swallow.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Call</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Fetch help at the first creak.
+          Follow the labelled dose, slowly, with the head only slightly raised.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Clear</h3>
+        <h3>Step 3: Report</h3>
         <p>
-          Support early, by label, then stop.
+          Inform the veterinarian if she is weak, cold or lying down.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Much Can Your Roof Bear?</h2>
-                <p>In a cow with forty litres it snows a metre overnight. A calcium liquid manufacturer in Tehran's market looks at the beams: which lactation is it, how was she fed dry, has she been down before? Heifers have got new beams, they hardly ever need anything. From the third calf it creaks more often.</p>
-                <p>On large units there's no guessing: the vet makes a rule. Say, all from the third lactation, a dose after calving and one again by the label, given to a cow that's standing and swallowing. Blood samples from a few now and then show if the rule's right.</p>
-                <p>If she's already down the roof's come in. No bottle. A vet, a drip, slowly, sit her up, turn her.</p>
-                <p>The beams are laid three weeks before. Straw, maize silage, little potassium, enough magnesium, perhaps acid salts, with urine pH checked. Lucerne afterwards.</p>
-                <p>Hens: a deep litter of cares, among them heat. Coarse limestone late in the day, D3, cool water. The liquid for the days on the label, if hens are on it.</p>
-                <p>Calcium Gold: 6000 mg per 100 ml. Calcium Xtrapower: 3000 mg. Both have D3, B12, phosphorus, Shatavari, Jivanti. Legal checks and registration are on the importer's side first.</p>
-                <p>Snow, snow! It's four in the morning, the uncle's standing in the yard with a shovel, it hasn't snowed at all. Everybody's awake. Up on the shed roof there's a mattress, eleven pillows are lying on it, the vet calls that milk. It's bending. This beam's young, says the grandmother, and knocks on it, tock, this one too. That one here's done four winters. Tock, tock, it sounds hollow. The girl draws a chalk cross. Creak! Now! The uncle's up the ladder, he clears off one shovelful, once more at noon, it's written down. He'd like to clear everything, the young beams as well, since he's up there, he's enjoying it so. Down! And there's one that nobody had listened to, right at the back. Crash. The nephew's lying there among the pillows. You don't push anything up under that with a shovel, says the vet. She's got her bag with her. In November they put new poplar in, straw, not too rich. Later there were central heating and iron girders, nobody needed him any more. He was old. One winter's morning he walked through the lane out of habit, without a shovel. Snow, he said, not very loudly. On the fourth floor a window opened. My ceiling's creaking terribly, called a woman who lived under six more storeys. Do come up, the tea's ready.</p>
-                <p>The beams: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's one shovelful, and another at noon. Which ones have you put a cross on?</p>
+                <h2>Calcium Support on Large Dairy Units</h2>
+                <p>Subclinical calcium shortage is more common than visible milk fever. The cow stands and looks normal, yet she eats less, her rumen moves slowly and other disorders become more likely. A calcium liquid manufacturer in Tehran's market should recommend blood samples from a group of fresh cows, because the result shows how large the problem is and whether the current routine works.</p>
+                <p>Heifers seldom need extra calcium. Older cows with high yields benefit more often. A practical rule may include all cows from the third lactation, with the first dose soon after calving and a second one according to the label. The herd veterinarian should decide and review the rule after a few months.</p>
+                <p>Feeding before calving has the strongest effect. Large units can run a separate close-up group with maize silage, straw, controlled lucerne and enough magnesium. If anionic salts are used, urine pH should be measured each week. Values outside the target mean that the ration, not the bottle, needs correction.</p>
+                <p>Some situations rule out oral liquid. A cow that lies flat, cannot hold up her head or does not swallow may inhale it. Keep her upright on her chest, stop all drenching and call the veterinarian. Calcium into a vein can stop the heart when it is given too fast, so it is never a task for untrained staff.</p>
+                <p>On egg farms, liquid calcium is secondary. First measure feed intake, limestone particle size, vitamin D3 and water temperature. Coarse limestone in the afternoon supports overnight shell formation. A liquid may then be used for a limited time if laying hens are listed on the label.</p>
+                <p>Compare results by month. Fresh cow diseases, milk in the first weeks and the number of cows treated show whether the rule should stay, be reduced or be extended. A product that changes nothing in these figures should be questioned.</p>
+                <p>Both strengths contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. The stronger product gives more calcium in the same volume, while the other allows finer adjustment.</p>
+                <p>The feeding background is found under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and layer nutrition under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has a precise role in the first hours after calving and should not become a daily habit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tehran</h2>
-                <p>Lactation, earlier cases, dry ration, who's there at night: a calcium liquid supplier in Tehran listens to the ceiling. For hens cracks, age, lime.</p>
-                <p>With six hundred cows it's a matter of a list on the wall. Calcium liquid gets ticked off there, with a time.</p>
-                <p>Not in the sun, not in the frost.</p>
-                <p>On the same roof:</p>
+                <p>Send the number of calvings per week, share of older cows and recent milk fever rate. A calcium liquid supplier in Tehran can calculate annual demand and advise on can sizes.</p>
+                <p>Pharmacies serve many small keepers who buy one bottle at a time. Calcium liquid for this trade needs a leaflet that shows when a vet must be called.</p>
+                <p>Shake as directed and write the opening date on each can.</p>
+                <p>Products linked to calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers might shoulder <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary companies may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tehran</h2>
-                <p>Your advisers look at law, sanctions, bank and carriage, we look at our side, and then the two herbs are looked at for registration. If you need a calcium liquid exporter in Tehran, that's the order.</p>
-                <p>Down the ladder: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Creaking? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are sensitive to heat, frost and weak caps. If you need a calcium liquid exporter in Tehran, agree on temperature limits, inner seals and remaining shelf life before the order is confirmed.</p>
+                <p>Further conditions are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>How many cows calve each week? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Should heifers have it?</span>
+                        <span>Do heifers need oral calcium after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not. The vet sets a rule by lactation and earlier cases.</p>
+                        <p>Usually not. The herd veterinarian should set a rule based on lactation number and earlier cases.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When exactly do I give it?</span>
+                        <span>When should the first dose be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Soon after calving, to a standing cow, and again by the label. Not for weeks.</p>
+                        <p>Soon after calving, to a standing cow that swallows normally. Any repeat dose follows the label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's lying down with cold ears. A bottle?</span>
+                        <span>What if the cow is lying down with cold ears?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Tehran has to say: a vet, at once, and nothing by mouth.</p>
+                        <p>Call a veterinarian at once and give nothing by mouth. A calcium liquid supplier in Tehran should state this clearly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which packs are there?</span>
+                        <span>Which pack sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Tehran.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tehran to match packs to your number of calvings.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Should heifers have it?",
+      "name": "Do heifers need oral calcium after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not. The vet sets a rule by lactation and earlier cases."
+        "text": "Usually not. The herd veterinarian should set a rule based on lactation number and earlier cases."
       }
     },
     {
       "@type": "Question",
-      "name": "When exactly do I give it?",
+      "name": "When should the first dose be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soon after calving, to a standing cow, and again by the label. Not for weeks."
+        "text": "Soon after calving, to a standing cow that swallows normally. Any repeat dose follows the label."
       }
     },
     {
       "@type": "Question",
-      "name": "She's lying down with cold ears. A bottle?",
+      "name": "What if the cow is lying down with cold ears?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Tehran has to say: a vet, at once, and nothing by mouth."
+        "text": "Call a veterinarian at once and give nothing by mouth. A calcium liquid supplier in Tehran should state this clearly."
       }
     },
     {
       "@type": "Question",
-      "name": "Which packs are there?",
+      "name": "Which pack sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Tehran."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tehran to match packs to your number of calvings."
       }
     }
   ]

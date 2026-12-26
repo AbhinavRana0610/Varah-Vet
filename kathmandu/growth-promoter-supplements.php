@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Kathmandu | Varah";
-  $description = "Growth promoter supplements from India for Kathmandu calf rearers, broiler farms, agrovets and importers from Varah Healthcare: herbal Calf Expert.";
+  $description = "Growth promoter supplements from India for Kathmandu calf rearers, broiler farms, agrovets and importers. Varah Healthcare offers Calf Expert for calves.";
   $keyword = "Growth Promoter Supplements manufacturer in Kathmandu,Growth Promoter Supplements supplier in Kathmandu,Growth Promoter Supplements exporter in Kathmandu,Third party manufacturing of growth promoter supplements in Kathmandu,Private label growth promoter supplements in Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">Rice Seedlings Are Planted in the Mud, and Nobody Pulls Them Up</p>
+                    <p class="vpro-product-subtitle">Calf Expert and a Separate Poultry Liquid for Responsible Early Growth</p>
 
                     <div class="vpro-product-features">
-                        <p>On the great planting day everybody's standing knee-deep in water, singing and throwing mud. In between, bent backs put seedlings in rows, three fingers deep. In a proverb there's a farmer who pulled his up a little each night so that they'd be taller. For calf rearers, broiler farms, agrovets and importers that need a growth promoter supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Young animals need reliable feeding before they need a supplement. In Nepal, this means a fair milk share for calves, good chicks for broiler farms and clean housing for both. For calf rearers, broiler growers, agrovet shops and importers that need a growth promoter supplements manufacturer in Kathmandu, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Roots before height</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves according to the label</li>
+                            <li><i class="fas fa-check"></i> Amino acid and vitamin liquid for poultry only</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in the two formulas</li>
+                            <li><i class="fas fa-check"></i> Species, name and claims checked before import</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Paddy</h2>
-                    <p class="vpro-science-desc">Roll up your trousers.</p>
+                    <h2 class="vpro-science-title">Avoid Mix-Ups at the Counter</h2>
+                    <p class="vpro-science-desc">Staff should confirm the animal before selling.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Mud</h3>
-                                <p>Colostrum and milk.</p>
+                                <h3>Calf Products</h3>
+                                <p>Calf Expert contains herbs, vitamins and minerals in 500 ml or 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Warm, dry, clean, regular.</p>
+                                <h3>Poultry Products</h3>
+                                <p>The bird liquid provides soya protein hydrolysate, amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seedling</h3>
-                                <p>It grows by itself.</p>
+                                <h3>Unlisted Species</h3>
+                                <p>Goats, sheep and pigs need advice and products suited to them.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Set,<br>Water, Wait</h2>
+      <h2>Support Healthy<br>Early Development</h2>
       <p>
-        Songs are allowed.
+        Feeding order matters.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Set</h3>
+        <h3>Step 1: First Hours</h3>
         <p>
-          The first two hours count.
+          Give calves colostrum and chicks warmth, water and starter.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: First Weeks</h3>
         <p>
-          Milk every day, enough.
+          Prevent wet bedding, crowding and sudden diet changes.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Next Months</h3>
         <p>
-          Measure, do not pull.
+          Check growth and correct intake before adding another product.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do Not Pull on the Seedling</h2>
-                <p>Buffalo calves have a hard time. Male ones above all get what's left in the teat, and that's often nothing. A growth promoter supplements manufacturer in Kathmandu's market can't bring this milk back with a bottle. It can only say it out loud: a calf that's to become a cow needs its share, every day, and so does her brother, as long as he lives in your shed.</p>
-                <p>Growth promoter is a heading from our website. Hormones and antibiotics aren't listed in either of the formulas behind it. Whether the heading can be used on a Nepali label is clarified by the importer.</p>
-                <p>Calf Expert is made of herbs, vitamins and minerals, for calves, in 500 ml and 1 litre bottles. It can accompany milk, water, soft green fodder, starter and deworming by the vet's plan. Roundworms in buffalo calves strike early on, so ask about them in the first weeks.</p>
-                <p>The liquid for poultry has soya protein hydrolysate, amino acids and vitamins. It's for birds only, and a complete broiler feed usually has what they need.</p>
-                <p>Kids, lambs, piglets and heifers aren't on either label.</p>
-                <p>Plant a calf. Everyone goes out into the yard barefoot, that's part of it, and takes a trough of mud. In it you put rice seedlings, or blades of grass, one for each calf, with a name flag. Beside it stands a ruler. Now each one measures their calf with the tape and sticks the seedling in to a depth that matches the milk it got yesterday: two litres, two fingers, four litres, four fingers. Some are standing firm. One's only just resting on the mud, and it's leaning. That's the brother, says somebody, and looks at his feet. Nobody scolds. Then comes the farmer from the proverb, played by the biggest joker, with a bottle in his hand. He pulls the leaning one up a bit and calls out: look, it's grown! For one second it's true. Then it lies there. All of them laugh, and then you push it in deeper, together, with two more fingers of mud, and write on the flag: from today one teat all to himself. That's all the magic there is. After four weeks you measure again, the calf, not the grass, for the goat's eaten that in the meantime. If a calf is doing well with the milk and the vet suggests a herbal product as an extra, it gets a line on the flag, with a beginning and an end. The farmer in the proverb had an empty field in the autumn, but he always had something to tell. Wash your feet.</p>
-                <p>Once they're rooted, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> follow, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements are no reason to pull. How many fingers deep?</p>
+                <h2>Calf and Broiler Growth on Nepalese Farms</h2>
+                <p>Buffalo calves are easily underfed when nearly all milk is reserved for sale. A growth promoter supplements manufacturer in Kathmandu's market should state that a bottle cannot replace that missing milk. Set aside a daily share and watch the calf drink. Male calves also need proper feed and care for as long as they remain on the farm.</p>
+                <p>Colostrum should be given within the first hours, using an amount that fits body weight. Clean the navel, dry the calf and provide a warm place away from adults. Roundworms can cause serious harm in young buffalo calves, so ask a technician about early treatment. The medicine and date must suit local conditions.</p>
+                <p>Water, soft fodder and calf starter help the rumen develop. Introduce small amounts from an early age and replace stale feed. Diarrhoea needs fluids and prompt advice, particularly if the calf becomes weak. Calf Expert may support a healthy or recovering calf under label directions, but it is not a dewormer or medicine.</p>
+                <p>Broiler growth depends on chick quality, brooding, balanced feed and air. A complete commercial ration usually contains the needed amino acids. Extra supply should have a clear reason, such as a short nutritional gap identified by an adviser. Measure the poultry liquid carefully and flush the water line when the course is finished.</p>
+                <p>Compare results without changing several things at once. Weigh a small number of birds or tape-measure calves on fixed dates. Keep feed, illness and product use in the same notebook. A rise in weight during a period of better feeding does not prove that the supplement caused the whole change.</p>
+                <p>The importer must confirm whether growth promoter can be used as a product description in Nepal. A neutral Nepali name may tell farmers more clearly what the item contains. Labels should avoid promises about speed or final weight. The absence of listed hormones or antibiotics is a statement about composition, not proof of a result.</p>
+                <p>For chicks and flocks, read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growing ruminants are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements can support good rearing in a limited way, but milk, feed, health and space remain the main requirements.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Kathmandu</h2>
-                <p>Write calf or poultry at the top of your letter to a growth promoter supplements supplier in Kathmandu, and below that the litres of milk or the feed label.</p>
-                <p>Agrovets can put the bottles on two different shelves and say why. Growth promoter supplements get mixed up when the shop's full.</p>
-                <p>A tape measure costs less than any product and never runs out.</p>
-                <p>In the next field:</p>
+                <p>Agrovets should ask one question first, whether the product is for a calf or for poultry. A growth promoter supplements supplier in Kathmandu can then send the matching directions and avoid an unsafe exchange.</p>
+                <p>Milk cooperatives and broiler groups should order through separate lists. Growth promoter supplements for the two groups have different doses, ingredients and stock needs.</p>
+                <p>Keep a visible animal symbol on every shelf and carton.</p>
+                <p>Products for continued healthy rearing:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, buffaloes and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>If you'd like a more modest name, there's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A simple Nepali product name can be planned with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label support</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Kathmandu</h2>
-                <p>The importer checks the term, class, herbs and claims before production. If you need a growth promoter supplements exporter in Kathmandu, say which of the two items it's about.</p>
-                <p>The next terrace is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who was the farmer? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Two formulas mean two technical files. If you need a growth promoter supplements exporter in Kathmandu, tell us which species has priority so that the importer can review the right composition first.</p>
+                <p>Continue to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for label and dispatch information.</p>
+                <p>Are you buying for calves or broilers? <a href="../contact-us.php" title="Contact Us">Send the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can Calf Expert be used for buffalo calves?</span>
+                        <span>May Calf Expert be given to buffalo calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Go by the label and your vet's advice, and make sure first that the calf gets enough milk.</p>
+                        <p>Follow the label and veterinary advice. Make sure first that the calf receives enough milk and has been checked for worms.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should buffalo calves be dewormed?</span>
+                        <span>When should buffalo calves be treated for roundworms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Early, as roundworms can harm them in the first weeks. Your vet sets the date and the drug.</p>
+                        <p>Early treatment is often important, but a veterinarian should choose the medicine, dose and date for the farm.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it a hormone product?</span>
+                        <span>Do the formulas contain hormones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No hormone is listed in either formula. A growth promoter supplements supplier in Kathmandu should show you the composition.</p>
+                        <p>No hormones are listed in either one. A growth promoter supplements supplier in Kathmandu should provide the composition for the importer to check.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I give the bird liquid to calves?</span>
+                        <span>Can calves receive the poultry liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is for poultry only. Contact us as a growth promoter supplements exporter in Kathmandu if a label is unclear.</p>
+                        <p>No, it is only for poultry. Contact us as a growth promoter supplements exporter in Kathmandu for the correct product and label.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can Calf Expert be used for buffalo calves?",
+      "name": "May Calf Expert be given to buffalo calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Go by the label and your vet's advice, and make sure first that the calf gets enough milk."
+        "text": "Follow the label and veterinary advice. Make sure first that the calf receives enough milk and has been checked for worms."
       }
     },
     {
       "@type": "Question",
-      "name": "When should buffalo calves be dewormed?",
+      "name": "When should buffalo calves be treated for roundworms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early, as roundworms can harm them in the first weeks. Your vet sets the date and the drug."
+        "text": "Early treatment is often important, but a veterinarian should choose the medicine, dose and date for the farm."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it a hormone product?",
+      "name": "Do the formulas contain hormones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No hormone is listed in either formula. A growth promoter supplements supplier in Kathmandu should show you the composition."
+        "text": "No hormones are listed in either one. A growth promoter supplements supplier in Kathmandu should provide the composition for the importer to check."
       }
     },
     {
       "@type": "Question",
-      "name": "May I give the bird liquid to calves?",
+      "name": "Can calves receive the poultry liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is for poultry only. Contact us as a growth promoter supplements exporter in Kathmandu if a label is unclear."
+        "text": "No, it is only for poultry. Contact us as a growth promoter supplements exporter in Kathmandu for the correct product and label."
       }
     }
   ]

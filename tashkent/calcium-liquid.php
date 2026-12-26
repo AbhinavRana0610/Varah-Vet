@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tashkent | Varah Healthcare";
-  $description = "Calcium liquid from India for Tashkent dairies, egg farms, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Tashkent dairies, egg farms, vets, pharmacies and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Tashkent,Calcium Liquid supplier in Tashkent,Calcium Liquid exporter in Tashkent,Third party manufacturing of calcium liquid in Tashkent,Private label calcium liquid in Tashkent";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tashkent</h1>
-                    <p class="vpro-product-subtitle">At Weddings a Family of Tightrope Walkers Puts Up Two Masts, and the Smallest Goes Across With a Long Pole, While Below Nobody's Chewing Any More</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for High-Yielding Cows and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Fifteen metres up, no net. Grandfather did it, father does it, now she does, she's nine. A pole that's longer than the house. She sets her foot down, the rope swings, the pole tips a hand's breadth to the left, a hand's breadth to the right. It isn't that she stands still. She's falling all the time, a little, and catching it each time. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tashkent, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Imported dairy cows with high yields are more likely to have calcium trouble at calving than household cows with a moderate yield. Heat and unsuitable dry cow rations add to the risk. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tashkent, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A hand's breadth left, a hand's breadth right</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Rope, Mouth Open</h2>
-                    <p class="vpro-science-desc">Don't look down.</p>
+                    <h2 class="vpro-science-title">Points to Check Before Calving</h2>
+                    <p class="vpro-science-desc">Prevention begins three weeks earlier.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rope</h3>
-                                <p>Calcium in the blood. Thin, it has to bear.</p>
+                                <h3>Ration</h3>
+                                <p>Reduce lucerne for at-risk cows and check potassium, magnesium and energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pole</h3>
-                                <p>Hormones, D3, magnesium. They keep it level.</p>
+                                <h3>Comfort</h3>
+                                <p>Provide shade, dry bedding, space and clean water in the calving area.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gust</h3>
-                                <p>Calving. The first milk pulls on one side.</p>
+                                <h3>History</h3>
+                                <p>List cows with earlier milk fever, high yield or several calvings.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stretch,<br>Step, Steady</h2>
+      <h2>Oral Calcium<br>Given Safely</h2>
       <p>
-        No net.
+        Two people make the work easier.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stretch</h3>
+        <h3>Step 1: Restrain</h3>
         <p>
-          Set up the dry-cow ration in good time.
+          Hold the cow quietly and keep her nose only slightly raised.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Watch closely on the day and the next.
+          Let the measured liquid flow slowly and allow time to swallow.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Steady</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Support the ones a vet has named.
+          Write down cow, product, amount and time for the next shift.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Way's She Leaning?</h2>
-                <p>A healthy cow's falling all the time and catches it again. A calcium liquid manufacturer in Tashkent's market explains it that way when somebody asks if you can't just always give some. If you hold on to her all the time she forgets how. Lucerne by the armful, right up to calving, that's holding on: a lot of calcium, a lot of potassium. So three weeks beforehand away with most of it, straw, a little grain, magnesium, and shade.</p>
-                <p>Then the gust. Heavy imported cows, fourth calf, thirty litres: a vet's got to have those on the list. They're given a dose by mouth after calving, standing, head not too high, and the next one as the label says.</p>
-                <p>The family cow with nine litres walks across by herself.</p>
-                <p>If she's fallen, she's lying flat, cold, not looking at you: vet, vein, slowly, never pour.</p>
-                <p>Hens in the July heat pant away what they need for the shell. Complete feed, coarse lime at dusk, D3, cool water, feed at night. The liquid for some days, if hens are on the label.</p>
-                <p>Calcium Gold: 6000 mg to 100 ml. Calcium Xtrapower: 3000 mg. D3, B12, phosphorus, Shatavari, Jivanti in either. If the plants are a problem in registering, and what halal evidence there is, the importer finds out.</p>
-                <p>Up you go. Between shed and plum tree there's a washing line, knee-high, the uncle's standing on it in socks. For three weeks they've been holding on to him. Now let go, says the vet. He's lying in the beans. You never let him wobble, says the grandmother. She puts the pole in his hands, that's a rake. From today on by himself, and less of that green stuff. Left, right, a hand. He's falling, he's catching it. In the third week he's humming. Then comes the day, the girl rings the bell, that's the calf, that's the gust, the aunt with a tray. Hui! He's leaning. A bit too much. He's number five on the slip. The girl's at his side with a spoon, one, he's standing up straight again. This evening one more. Then she steps back. On the last evening before he stopped her father had gone across one more time. Half way he stood still, and it was so quiet that you could hear the tea glasses. Down below his daughter was holding the end of the rope. It was trembling, so slightly that no one could see it. She could tell he was laughing.</p>
-                <p>The pole: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's two spoons on the day of the gust. Are you holding on to her all the time?</p>
+                <h2>Supporting Cows at Calving and Hens in Hot Weather</h2>
+                <p>A cow normally adjusts to the start of milk production by taking calcium from feed and bone. A calcium liquid manufacturer in Tashkent's market should explain that a constant high supply before calving can slow this process. Oral calcium is therefore not a product for the whole dry period. It is reserved for the hours or days around calving in cows that a veterinarian considers at risk.</p>
+                <p>Lucerne is the main reason why dry cow rations go wrong in many irrigated areas. It is rich in both calcium and potassium. Replace a large part with suitable straw or grass hay for the last three weeks, and balance energy, protein and magnesium. Large dairies can use anionic salts with regular urine tests.</p>
+                <p>Heat makes calving harder because cows eat less and stand for longer. A shaded pen with moving air should be ready before the season. Avoid moving a cow repeatedly during labour. Afterwards, offer fresh water and good feed at once, and check her every few hours on the first day.</p>
+                <p>Weakness, cold ears and an unsteady walk are early warnings. If she still stands and swallows, the veterinarian may recommend oral support. When she lies flat or does not react, no liquid may be given by mouth. She needs intravenous treatment by a trained person and careful positioning on her chest.</p>
+                <p>Layers lose calcium balance in July for another reason. They eat less and pant, while each egg still needs a shell. Coarse limestone in the late afternoon, cool water and feeding during cooler hours are the first measures. A calcium liquid can be used for a few days if hens are named on the label.</p>
+                <p>For every 100 ml, Calcium Gold supplies 6000 mg calcium and Calcium Xtrapower supplies 3000 mg. Phosphorus, vitamins D3 and B12, Shatavari and Jivanti are part of both products. The importer should check the plant ingredients for registration and ask about halal evidence where customers need it.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the months before and after calving, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell quality. Correct timing decides whether calcium liquid is useful, so dates and doses should be recorded for every treated cow.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tashkent</h2>
-                <p>What breed, which calf, how much lucerne in the last weeks? A calcium liquid supplier in Tashkent looks at the pole with that. For hens temperature, age, lime.</p>
-                <p>New dairies with imported cows have the most cases. Calcium liquid in canisters, a list and a trained milker belong together there.</p>
-                <p>Not above thirty degrees, not below zero.</p>
-                <p>On the same mast:</p>
+                <p>Dairies can send the number of calvings per month, breed, dry cow ration and earlier cases. A calcium liquid supplier in Tashkent can then discuss the quantity for at-risk cows instead of multiplying by the whole herd.</p>
+                <p>Pharmacies should ask about yield before making a sale. Calcium liquid is seldom needed by a household cow giving nine or ten litres, provided she receives good fodder and minerals.</p>
+                <p>Store liquids between frost and strong heat, as the label directs.</p>
+                <p>Connected products for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might walk with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Pharmacy groups may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tashkent</h2>
-                <p>A liquid over mountains and through winter: freezing point, caps, cartons. We talk about those before the price. If you need a calcium liquid exporter in Tashkent, April and September are kind months.</p>
-                <p>To the other mast: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Left or right? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are best planned outside the coldest and hottest transport periods. For a calcium liquid exporter in Tashkent, the important details are bottle size, cap test, carton weight and the importer's view on herbal ingredients.</p>
+                <p>Packing for a long route is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which months bring the most calvings? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I give it for the whole dry period?</span>
+                        <span>Can it be given during the whole dry period?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that makes things worse. Her body has to practise. Only on the days on the label.</p>
+                        <p>No. Too much calcium before calving can make adjustment harder. Use it only on the days given by the label or vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do imported cows have more trouble?</span>
+                        <span>Do imported cows have more calcium trouble?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often, as they give more milk and suffer in the heat. Feeding, shade and a vet's list help.</p>
+                        <p>Often, because they give more milk. Correct dry cow feeding, shade and a list of cows at risk are helpful.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My yard cow gives nine litres. Does she need it?</span>
+                        <span>Does a cow giving nine litres need it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Probably not. A calcium liquid supplier in Tashkent should be honest about that.</p>
+                        <p>Probably not. A calcium liquid supplier in Tashkent should say this clearly and ask about fodder first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you supply?</span>
+                        <span>Which products and sizes do you offer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Two strengths, 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tashkent.</p>
+                        <p>Two strengths, from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tashkent for the full specification.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I give it for the whole dry period?",
+      "name": "Can it be given during the whole dry period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that makes things worse. Her body has to practise. Only on the days on the label."
+        "text": "No. Too much calcium before calving can make adjustment harder. Use it only on the days given by the label or vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do imported cows have more trouble?",
+      "name": "Do imported cows have more calcium trouble?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, as they give more milk and suffer in the heat. Feeding, shade and a vet's list help."
+        "text": "Often, because they give more milk. Correct dry cow feeding, shade and a list of cows at risk are helpful."
       }
     },
     {
       "@type": "Question",
-      "name": "My yard cow gives nine litres. Does she need it?",
+      "name": "Does a cow giving nine litres need it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Probably not. A calcium liquid supplier in Tashkent should be honest about that."
+        "text": "Probably not. A calcium liquid supplier in Tashkent should say this clearly and ask about fodder first."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you supply?",
+      "name": "Which products and sizes do you offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two strengths, 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tashkent."
+        "text": "Two strengths, from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tashkent for the full specification."
       }
     }
   ]

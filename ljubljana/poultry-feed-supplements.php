@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Ljubljana | Varah";
-  $description = "Poultry feed supplements from India for Ljubljana importers, feed mills, layer and broiler farms, vets and shops from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Ljubljana feed mills, layer and broiler farms, vets and importers. Varah Healthcare offers toxin and gut support.";
   $keyword = "Poultry Feed Supplements manufacturer in Ljubljana,Poultry Feed Supplements supplier in Ljubljana,Poultry Feed Supplements exporter in Ljubljana,Third party manufacturing of poultry feed supplements in Ljubljana,Private label poultry feed supplements in Ljubljana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Ljubljana</h1>
-                    <p class="vpro-product-subtitle">Four Green Dragons Guard the Bridge, One at Each Corner</p>
+                    <p class="vpro-product-subtitle">Feed Safety, Water Hygiene, Gut Health and Shell Quality for Slovenian Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>They sit on their pedestals with their wings half open and their tongues out, copper gone green in the rain. Children put their hands into the jaws. The people here joke about when the dragons wag their tails. But nothing bad's come over the bridge since they've been sitting there. For layer and broiler farms, feed mills, vets, shops and importers that need a poultry feed supplements manufacturer in Ljubljana, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Commercial poultry in Slovenia is concentrated mainly in the lowland areas, while thousands of households keep a few hens. Both groups face damp weather, varying grain quality and the seasonal threat of avian influenza. VARAH HEALTHCARE offers toxin, gut, liver, kidney and shell support to mills, farms, vets, shops and importers looking for a poultry feed supplements manufacturer in Ljubljana.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For layers, broilers and free-range hens</li>
-                            <li><i class="fas fa-check"></i> For maize, wheat, soya and sunflower</li>
-                            <li><i class="fas fa-check"></i> For toxins, damp, wild birds, litter and shells</li>
-                            <li><i class="fas fa-check"></i> A dragon at each corner</li>
+                            <li><i class="fas fa-check"></i> For feed mills, layers, broilers and free-range hens</li>
+                            <li><i class="fas fa-check"></i> For maize, wheat, soya and sunflower rations</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, damp litter, gut and shell problems</li>
+                            <li><i class="fas fa-check"></i> Used with biosecurity and clean water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bridge</h2>
-                    <p class="vpro-science-desc">Hand out of its mouth.</p>
+                    <h2 class="vpro-science-title">Three Control Points in Poultry Housing</h2>
+                    <p class="vpro-science-desc">Review these before choosing an additive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Gate Dragon</h3>
-                                <p>Boots, visitors, wild birds.</p>
+                                <h3>Entrance</h3>
+                                <p>Separate footwear and closed feed stores keep infection and wild birds out.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Feed Dragon</h3>
-                                <p>Moisture, smell, toxins.</p>
+                                <h3>Feed Store</h3>
+                                <p>Dry silos and tested grain lower the risk of mould toxins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Water Dragon</h3>
-                                <p>Clean lines, every week.</p>
+                                <h3>Water Line</h3>
+                                <p>Regular cleaning removes biofilm that shelters harmful bacteria.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Guard,<br>Check, Report</h2>
+      <h2>Investigate, Correct<br>and Support</h2>
       <p>
-        Wings half open.
+        Keep this order when results fall.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Guard</h3>
+        <h3>Step 1: Investigate</h3>
         <p>
-          Occupy all four corners.
+          Check records, feed, water, litter and birds on the same day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Each one, each day.
+          Remove the cause, with veterinary help if birds are ill.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Report</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Tell the vet early.
+          Choose one product for a defined period and compare the outcome.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Trying to Get Across?</h2>
-                <p>Much of what a poultry house suffers from has walked in, flown in or been tipped in. A poultry feed supplements manufacturer in Ljubljana's market has things for the inside of the hen, but that's the castle behind the bridge. In front of it there should be four dragons: gate, feed, water, air.</p>
-                <p>The gate. Boots that stay in the house, a mat, no wild birds at the feed, and in times of avian flu whatever the authority orders for free-range flocks.</p>
-                <p>Feed. Maize from wet autumns may contain fusarium toxins. Test it before storage. Binders are additives which need an authorisation in the Union, for this purpose and this species, and the importer looks it up.</p>
-                <p>Water. Lines with biofilm make guts ill, and a powder in the water feeds the film. Clean first.</p>
-                <p>Air. Foggy basins mean damp litter, and damp litter means ammonia, coughing and sore feet.</p>
-                <p>What's inside may then be supported: liver, gut, shell, for a reason and for a time. Shells: age, light, health, coarse lime. Antibiotics by prescription only.</p>
-                <p>Cast the dragons. Four people put on something green, a raincoat will do, and each gets a corner of the poultry house and a wooden spoon to roar into. The others are the enemies and try to get past. The first comes with muddy boots, from the neighbour's, where they've got hens too. The gate dragon roars. Boots off! The second's got a sack over his shoulder, bargain maize. The feed dragon puts his nose in, and his arm up to the elbow: warm, lumpy. Roar! The third slips through as a sparrow, flapping his arms, and nobody stops him, because everybody's laughing. He's sitting in the feeder already. Oh. So that's where there's a hole in the wire, under the eaves. The fourth's creeping along very slowly on his belly and says he's slime in the pipe. The water dragon looks the other way and is polishing his spoon. When did you last flush me? asks slime. In spring? Which spring? Embarrassed silence on the pedestal. After ten minutes you count up: two were turned away, two got in. Mend the wire, flush the pipe, enter it in the calendar. Only then does somebody go into the castle with a tin for the gut, on the vet's advice, since things have been a bit loose in there. On the real bridge a dragon's supposed to have moved once. Everybody was looking at the river just then.</p>
-                <p>The very young are guarded at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements live inside the castle. Which dragon was polishing his spoon?</p>
+                <h2>Preventing Common Poultry House Problems</h2>
+                <p>Problems in a poultry house usually enter from outside or grow slowly through poor routine. A poultry feed supplements manufacturer in Ljubljana's market should discuss hygiene, feed storage, water and air before offering a gut or liver product. An additive used in a damp, dirty house may appear to fail, although the real cause has never been removed.</p>
+                <p>Maize harvested in wet autumns can contain fusarium toxins, often without a strong smell or visible colour change. Mills should take samples from several places in each delivery and wait for the result before mixing. A binder in the Union must be authorised for the relevant toxin and species. It is not a permit to use maize above the legal limit.</p>
+                <p>Water lines are easily forgotten because they are closed. Vitamins, acids and sugars leave deposits that encourage biofilm. Clean the system between flocks and flush it after every product given through the water. Checking the last drinker in the line gives a more honest picture than a sample from the tap.</p>
+                <p>Fog and high humidity make litter wet, particularly when ventilation is reduced to save heat. Ammonia then irritates eyes and lungs, and footpads become sore. Remove wet patches, repair drinkers and use a regular minimum air exchange. Gut support may help some flocks, but it will not dry the floor.</p>
+                <p>Free-range hens must follow official instructions during outbreaks of avian influenza, and this may include a period indoors. Prepare extra space, pecking materials and litter care in advance. Report unusual losses or a sudden decline in feed intake and laying. Feed products cannot protect birds from the virus.</p>
+                <p>Shell quality depends on age, light, health, phosphorus, vitamin D3 and coarse calcium eaten later in the day. Compare results by house and flock age before changing the premix. Any calcium liquid must be labelled for hens and should be used only after the regular ration has been reviewed.</p>
+                <p>Young stock is covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and liquid calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best as part of a written flock plan with one responsible person.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Ljubljana</h2>
-                <p>Which of the four corners has a gap? Tell a poultry feed supplements supplier in Ljubljana that first, then bird type, number, feed and findings.</p>
-                <p>For mills the authorised name of each additive's the ticket. Poultry feed supplements without it stay on the other side.</p>
-                <p>Small shops need tins for thirty hens.</p>
-                <p>In the castle:</p>
+                <p>Send bird type, age, numbers, grain sources and a short description of the problem. A poultry feed supplements supplier in Ljubljana can then narrow the choice to one or two items.</p>
+                <p>Household keepers and mills need very different directions. Poultry feed supplements for shops should state the amount for ten birds as well as the amount for a larger flock.</p>
+                <p>Do not reuse feed containers without cleaning and drying them.</p>
+                <p>Poultry products by age and purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sucklers, sheep and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills with a brand of their own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line to your specification</a>.</p>
+                <p>Mills and egg packers can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own poultry range</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Ljubljana</h2>
-                <p>The fifth dragon's the importer. He checks purpose, additive number, species and claim. If you need a poultry feed supplements exporter in Ljubljana, he'll get from us what he asks for.</p>
-                <p>Over the bridge lies <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How did the sparrow get in? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs separate technical data for binders, acids, enzymes and plant extracts. Buyers searching for a poultry feed supplements exporter in Ljubljana should name the planned function, because authorisation can depend on it.</p>
+                <p>Shipping details are available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Farms and mills can <a href="../contact-us.php" title="Contact Us">describe the flock and feed</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How often should water lines be cleaned?</span>
+                        <span>When do water lines need cleaning?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Between flocks thoroughly and in between regularly, always after anything has been dosed through them.</p>
+                        <p>Thoroughly between flocks, regularly during production and always after a product has been given through them.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What applies to free-range hens during avian flu?</span>
+                        <span>What applies to free-range hens during bird flu outbreaks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>What the authority orders, which may include keeping them in. Look at its notices.</p>
+                        <p>Whatever the veterinary authority orders, which may include keeping birds indoors. Check its current notices.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is testing maize worth it for a small mill?</span>
+                        <span>Is testing maize worthwhile for a small mill?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In wet years, yes. A poultry feed supplements supplier in Ljubljana should ask for the result before talking about a binder.</p>
+                        <p>In wet years, yes. A poultry feed supplements supplier in Ljubljana should ask for the result before discussing a binder.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My hens have loose droppings. Which product?</span>
+                        <span>Which product helps with loose droppings?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>First water, feed and a vet's test. Contact us as a poultry feed supplements exporter in Ljubljana when the cause is known.</p>
+                        <p>Check water, feed and litter first and ask a vet to test the birds. Contact us as a poultry feed supplements exporter in Ljubljana when the cause is known.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How often should water lines be cleaned?",
+      "name": "When do water lines need cleaning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Between flocks thoroughly and in between regularly, always after anything has been dosed through them."
+        "text": "Thoroughly between flocks, regularly during production and always after a product has been given through them."
       }
     },
     {
       "@type": "Question",
-      "name": "What applies to free-range hens during avian flu?",
+      "name": "What applies to free-range hens during bird flu outbreaks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "What the authority orders, which may include keeping them in. Look at its notices."
+        "text": "Whatever the veterinary authority orders, which may include keeping birds indoors. Check its current notices."
       }
     },
     {
       "@type": "Question",
-      "name": "Is testing maize worth it for a small mill?",
+      "name": "Is testing maize worthwhile for a small mill?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In wet years, yes. A poultry feed supplements supplier in Ljubljana should ask for the result before talking about a binder."
+        "text": "In wet years, yes. A poultry feed supplements supplier in Ljubljana should ask for the result before discussing a binder."
       }
     },
     {
       "@type": "Question",
-      "name": "My hens have loose droppings. Which product?",
+      "name": "Which product helps with loose droppings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First water, feed and a vet's test. Contact us as a poultry feed supplements exporter in Ljubljana when the cause is known."
+        "text": "Check water, feed and litter first and ask a vet to test the birds. Contact us as a poultry feed supplements exporter in Ljubljana when the cause is known."
       }
     }
   ]

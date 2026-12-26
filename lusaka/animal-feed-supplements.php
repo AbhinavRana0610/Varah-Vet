@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Lusaka | Varah";
-  $description = "Animal feed supplements from India for Lusaka importers, feed mills, poultry, dairy, beef, sheep and goat farms, made by Varah Healthcare to an order.";
+  $description = "Animal feed supplements supplier in Lusaka: Varah Healthcare, India, offers cattle, goat, sheep and poultry products for mills and agro-dealers.";
   $keyword = "Animal feed supplements manufacturer in Lusaka,Animal feed supplements supplier in Lusaka,Animal feed supplements exporter in Lusaka,Third party manufacturing of animal feed supplements in Lusaka,Private label animal feed supplements in Lusaka,Veterinary feed supplements Lusaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Lusaka</h1>
-                    <p class="vpro-product-subtitle">The Boys Build Whole Lorries Out of Wire, With Steering That Works</p>
+                    <p class="vpro-product-subtitle">Supplements to Complement Zambian Maize, Soya, Oilcakes and Natural Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>Some fence wire, bottle tops for wheels, a long stick up to the hand. A boy of nine runs along the road and steers a truck he's bent himself, round every pothole. He's got a spare wire in his pocket, but only one. For importers, feed mills and farms that need an animal feed supplements manufacturer in Lusaka, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Zambia grows many useful feed materials, including maize, soya, sunflower and cotton by-products. What a farm lacks is often one nutrient, a balanced formula or feed stored for the dry months. For importers, feed mills and agro-dealers that need an animal feed supplements manufacturer in Lusaka, VARAH HEALTHCARE supplies cattle, goat, sheep and poultry products made at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills and agro-dealers</li>
                             <li><i class="fas fa-check"></i> For broilers, layers, dairy, beef, sheep and goats</li>
                             <li><i class="fas fa-check"></i> Made in India, approval checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Build with what you have, then add one wire</li>
+                            <li><i class="fas fa-check"></i> Chosen to fill a gap in local rations</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Roadside</h2>
-                    <p class="vpro-science-desc">Beep, beep.</p>
+                    <h2 class="vpro-science-title">Where Supplements Fit Into the Ration</h2>
+                    <p class="vpro-science-desc">Local ingredients remain the largest part of the feed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Frame</h3>
-                                <p>Maize, soya, grass, water.</p>
+                                <h3>Base Feed</h3>
+                                <p>Maize, soya, bran, oilcake, hay and grazing supply the bulk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wheels</h3>
-                                <p>Vaccines and daily routine.</p>
+                                <h3>Health Programme</h3>
+                                <p>Vaccination, tick control and clean water protect that investment.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spare Wire</h3>
-                                <p>A supplement. One, for one job.</p>
+                                <h3>Supplement</h3>
+                                <p>A small measured addition covers one identified shortage.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bend,<br>Steer, Mend</h2>
+      <h2>Finding the Gap<br>in Local Feed</h2>
       <p>
-        Mind the pothole.
+        Look at the complete ration before buying.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bend</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Make good use of local feed.
+          Record each ingredient and the amount fed per day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Steer</h3>
+        <h3>Step 2: Analyse</h3>
         <p>
-          Watch the road, each day.
+          Test main feeds or use advice from a nutritionist.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Balance</h3>
         <p>
-          Fix the part that broke.
+          Correct energy and protein first, then minerals and vitamins.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Have You Got in Your Pocket?</h2>
-                <p>There's maize here, soya, sunflower cake, cotton cake, bran, and grass as high as a man for five months. That's plenty of wire. An animal feed supplements manufacturer in Lusaka's market would be daft to sell you a finished truck. It can offer a piece for the place where yours keeps coming apart.</p>
-                <p>Who's asking? Broiler growers with a hundred chicks behind the house, layer farms along the big roads, dairy groups, cattle owners in the south. Each has another truck, and another loose wheel.</p>
-                <p>The importer sorts out with the veterinary and medicines authorities what class an item falls into, which permit it needs, and what must be on the label. We send composition, specification and batch data for that.</p>
-                <p>East Coast fever, foot-and-mouth disease and Newcastle aren't potholes you can steer round with a vitamin. They need dipping, vaccines, movement rules and a vet.</p>
-                <p>In drought years the maize goes to people first. Then stocking less and storing hay early is the best plan there is.</p>
-                <p>Hold a rally. Everyone in the yard gets three metres of wire, some bottle tops and twenty minutes, and builds something that rolls. Then there's a course: round the well, between the goats, past the maize crib, home. The first one's got a cabin, headlights, an aerial, even a tiny driver, and at the well the front axle drops off. He'd put all his wire into the aerial. That's the farm with four kinds of powder on the shelf and a drinker that leaks. The second's is ugly as a cooking pot, but it runs. At the goats a wheel's wobbling, she stops, takes out her spare wire, twists it round twice, goes on. That's how it's meant to be! The third hasn't got a spare left, and asks round. Everybody's got advice for him, nobody's got wire. After the finish you turn the winner upside down and look: where's the most wire? At the axles, underneath, where no one sees it. Draw your farm like that on the wall of the store, from below. Which axle's worn? Is it the water, the chicks, the dry season? Tie a small red wire to that place on the drawing. That's where the money goes this season, and if a product's needed for it, it says so there. The nine-year-old, by the way, sells his at the traffic lights to people in real cars. They always want to have the aerial.</p>
-                <p>Axles by species: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal feed supplements are the spare wire in your pocket. What dropped off last?</p>
+                <h2>Using Local Feed Materials More Effectively</h2>
+                <p>A supplement should improve the use of feed that is already available in the country. An animal feed supplements manufacturer in Lusaka's market needs to know whether a customer relies on complete feed, concentrate mixed with maize, crop residues or grazing. A broiler grower and a cattle owner may live in the same district, yet their rations have almost nothing in common.</p>
+                <p>Demand from the capital includes backyard broilers, layer farms and dairies. Dealers in Southern, Central and Eastern Province meet more cattle and goat keepers. A distributor should plan these areas separately. Stock for poultry moves throughout the year, while products for grazing animals are requested mostly when the veld becomes dry. Separate sales records for each area make the next order more accurate.</p>
+                <p>Before shipment, the importer has to ask the responsible Zambian authorities about product class, permits, ingredients and labels. Our contribution is the technical file: composition, specification, batch analysis and proposed directions. A product must not be advertised as locally approved while this review is still open, even if samples have already been received.</p>
+                <p>Drought years change priorities. Maize may be needed for people, prices rise and animals receive less grain. Early sale of surplus stock, conserved hay and careful use of oilcake then protect the core herd. Minerals and vitamins can support a limited ration, but they contain very little energy and cannot carry animals through a feed shortage. Breeding females and young animals should have first claim on the best feed.</p>
+                <p>Disease control needs its own budget. East Coast fever, foot-and-mouth disease and Newcastle disease are managed through tick control, vaccination, movement rules and veterinary action. Dealers should not suggest an immune supplement as protection. A clear referral to a veterinarian is better service than a quick sale.</p>
+                <p>Goods for district towns may spend many hours on a bus or truck. Small sealed units inside a strong carton arrive in better condition than one large bag divided at the shop. Directions in simple English with a drawing of the dose help different members of a household to use the product in the same way.</p>
+                <p>To choose a category, compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for changes in grazing or grain. Dairies have a separate page at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. The most economical animal feed supplements are those that complete a ration without repeating what it already contains.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Lusaka</h2>
-                <p>Write to an animal feed supplements supplier in Lusaka which wheel's wobbling, for what kind of animals, and who's going to import.</p>
-                <p>Agro-dealers in the districts sell by the piece and need sealed small packs. Animal feed supplements that have to travel twelve hours by bus should be packed for it.</p>
-                <p>English text, and drawings for the dose.</p>
-                <p>More wire:</p>
+                <p>Send us the animals, feed ingredients, sales area and annual volume. An animal feed supplements supplier in Lusaka can then narrow the range and suggest pack formats.</p>
+                <p>Feed mills often need powder in larger bags. Animal feed supplements for agro-dealers should come in retail units with a batch code and full directions on each one.</p>
+                <p>Review sales after the hot season and again at the end of the rains.</p>
+                <p>Categories for mills and dealers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Dealers who'd like their own bonnet badge go to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Growing dealer groups can look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Lusaka</h2>
-                <p>Manufacture, testing and coding take place in India, and an authorised Zambian company imports. If you need an animal feed supplements exporter in Lusaka, name that company in your first letter.</p>
-                <p>The road's described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Whose aerial was that? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>Production takes place in India and the receiving company clears the product in Zambia. If you need an animal feed supplements exporter in Lusaka, include the ingredient questions raised by your importer.</p>
+                <p>Transport and paperwork are explained in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>For product data, <a href="../contact-us.php" title="Contact Us">send your ration and species</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there a factory of yours in Zambia?</span>
+                        <span>Is there a Varah factory in Zambia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production is in India, at Pilkhani in the Saharanpur district of Uttar Pradesh. We have no plant or store in Zambia.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I raise a hundred broilers. What do I need first?</span>
+                        <span>What does a grower with a hundred broilers need first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Good chicks, sound feed, clean water and vaccines. An animal feed supplements supplier in Lusaka should ask about those before selling.</p>
+                        <p>Good chicks, balanced feed, clean water and vaccination. An animal feed supplements supplier in Lusaka should ask about these before selling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who gets the import permit?</span>
+                        <span>Who applies for the import permit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer, from the responsible authorities, before anything is shipped.</p>
+                        <p>The importer applies to the responsible authorities before anything is shipped.</p>
                     </div>
                 </div>
 
@@ -313,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there a factory of yours in Zambia?",
+      "name": "Is there a Varah factory in Zambia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production is in India, at Pilkhani in the Saharanpur district of Uttar Pradesh. We have no plant or store in Zambia."
       }
     },
     {
       "@type": "Question",
-      "name": "I raise a hundred broilers. What do I need first?",
+      "name": "What does a grower with a hundred broilers need first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Good chicks, sound feed, clean water and vaccines. An animal feed supplements supplier in Lusaka should ask about those before selling."
+        "text": "Good chicks, balanced feed, clean water and vaccination. An animal feed supplements supplier in Lusaka should ask about these before selling."
       }
     },
     {
       "@type": "Question",
-      "name": "Who gets the import permit?",
+      "name": "Who applies for the import permit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer, from the responsible authorities, before anything is shipped."
+        "text": "The importer applies to the responsible authorities before anything is shipped."
       }
     },
     {

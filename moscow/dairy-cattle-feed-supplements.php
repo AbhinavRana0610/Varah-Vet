@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Moscow | Varah";
-  $description = "Dairy cattle feed supplements from India for Moscow dairy complexes, farms, vets, mills and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements supplier in Moscow: Varah Healthcare, India, offers energy, calcium, udder and breeding support by lactation stage.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Moscow,Dairy Cattle Feed Supplements supplier in Moscow,Dairy Cattle Feed Supplements exporter in Moscow,Third party manufacturing of dairy cattle feed supplements in Moscow,Private label dairy cattle feed supplements in Moscow";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Moscow</h1>
-                    <p class="vpro-product-subtitle">The Samovar Hums, and the Tea in the Little Pot on Top Is Far Too Strong to Drink</p>
+                    <p class="vpro-product-subtitle">Stage-Based Energy, Calcium, Udder and Breeding Support for Russian Dairy Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>A brass belly full of water, coals inside, a tap at the front. On top stands the small pot with an extract as black as tar. Nobody drinks it neat. A finger's breadth in the glass, hot water on it, a slice of lemon, jam in a saucer. Everybody mixes it as they need it. For dairy complexes, farms, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Moscow, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farms around Moscow and in the neighbouring regions range from modern complexes with several thousand cows to family herds selling fresh milk. All of them depend on forage harvested in a few summer weeks. For dairy complexes, farms, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Moscow, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For complexes, family farms and cooperatives</li>
                             <li><i class="fas fa-check"></i> For haylage, maize silage, hay, barley and rapeseed meal</li>
                             <li><i class="fas fa-check"></i> For long housing, calving, peak and breeding</li>
-                            <li><i class="fas fa-check"></i> Extract is not a drink</li>
+                            <li><i class="fas fa-check"></i> Matched to feeding group and milk records</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Samovar</h2>
-                    <p class="vpro-science-desc">Sugar in your cheek?</p>
+                    <h2 class="vpro-science-title">What Each Group Needs</h2>
+                    <p class="vpro-science-desc">One ration cannot serve the whole herd.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Forage. The whole belly of it.</p>
+                                <h3>Fresh Cows</h3>
+                                <p>Soft, palatable forage, space at the feed bunk and daily health checks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Extract</h3>
-                                <p>Concentrate and additives. Strong.</p>
+                                <h3>High-Yield Cows</h3>
+                                <p>Energy density raised step by step without losing effective fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Glass</h3>
-                                <p>Each cow mixed by her stage.</p>
+                                <h3>Late and Dry Cows</h3>
+                                <p>A lower energy level that keeps body condition steady before the next calving.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Draw, Dilute</h2>
+      <h2>Ration Review<br>in Three Parts</h2>
       <p>
-        Do not burn yourself.
+        Repeat it whenever a new silage clamp is opened.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Forage</h3>
         <p>
-          Make good silage in summer.
+          Test dry matter, protein, fibre and minerals for each clamp.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Draw</h3>
+        <h3>Step 2: Groups</h3>
         <p>
-          Take little from the top pot.
+          Compare milk, body condition and leftovers by pen.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dilute</h3>
+        <h3>Step 3: Additions</h3>
         <p>
-          Balance it, group by group.
+          Use a supplement only where the calculation shows a gap.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Has Drunk It Neat?</h2>
-                <p>If a cow's behind on milk people like to reach for the little pot: more grain, more fat, more of everything strong. A dairy cattle feed supplements manufacturer in Moscow's market sells extract, so it has to be the one to say it: without the big belly full of hot water, that's to say without good forage, nobody can drink it.</p>
-                <p>Seven months of housing mean that the summer's work decides the winter. Grass cut before it flowers, sealed quickly, an analysis per clamp. Hay for fresh cows.</p>
-                <p>Next the groups. Fresh, high, late, dry: four glasses, four strengths. Bypass fat, or another energy source, may be poured into the high group's when a nutritionist's found a gap. In the late group it only makes them fat, and then it all goes wrong at the next calving.</p>
-                <p>In frost they need more energy, dry beds, and water that isn't frozen. Air has to move, or you'll get coughs. In July there's thirty degrees now and then, and no fans.</p>
-                <p>Udder: clean, dip, culture. Antibiotics by the vet, with a waiting time. Our udder product's a different thing.</p>
-                <p>Pour for everyone. The aunt's sitting behind the samovar, glasses in metal holders in front of her, and one after another they come up and say which cow they are. I'm eleven days fresh, says the first, and I'm not really hungry. A light one, then! Lots of water, hardly any from the top, and hay on the saucer, not jam. The second bangs on the table: sixty days, forty-two litres, I want it strong! The aunt looks at her ribs, and fills it up two fingers high. That's enough. More? No. If you can't sleep afterwards you'll blame me. The third's quite round, two hundred and eighty days, she's already reaching for the sugar. The aunt pushes the bowl away from her, without a word. Everybody laughs, except for the third. Then comes the nephew, holds the little pot straight to his lips and takes a swig. Aaargh. He's running about the kitchen. That was 117 last Tuesday, says the vet, when somebody tipped the mineral for thirty on one spot, and she was the first there. Water, straight away! Since then there's been a stick in the mixer room with marks on it, one for each glass. The samovar hums on. As it cools the hum gets higher and higher, then it's a singing, and then it stops. There are families who can tell by it when the guests ought to go home.</p>
-                <p>Calving night's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the marks on the stick are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, clamp changes at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements stay in the little pot. How strong do you take it?</p>
+                <h2>Building Milk Yield on Good Forage</h2>
+                <p>When milk falls short of the plan, the first reaction is often to raise concentrate. A dairy cattle feed supplements manufacturer in Moscow's market should point out that forage quality sets the limit. Grass cut before flowering, wilted correctly and sealed quickly gives cows more usable energy than any later correction. A stable, cool clamp face also protects intake during mild spells in spring.</p>
+                <p>Group feeding is the next step. Fresh cows eat less and need careful observation. High producers can use protected fat or another energy source when a nutritionist has identified a deficit. Cows in late lactation should not stay on the same ration, because surplus energy turns into body fat and increases the danger of ketosis and difficult calving.</p>
+                <p>Healthy adult cows cope with frost when their beds are dry, the coat is clean and water does not freeze. They do need more feed energy to keep warm. Air exchange has to continue throughout the winter. Condensation on the ceiling or a smell of ammonia in the morning shows that the barn is too tightly closed.</p>
+                <p>Central Russia also has hot weeks in July and August. Cows that were managed for cold suddenly stand in still, humid air. Fans, shade and extra drinkers near the parlour exit are worth installing before that period. Feeding later in the evening can protect intake, and refused feed should be removed each morning before it heats.</p>
+                <p>Udder health depends on routine. Teats are cleaned and dried, milking equipment is serviced and cases of clinical mastitis are sampled before treatment. Medicines and withdrawal times are set by the veterinarian. The udder item from Varah is a feed supplement and has no function as a mastitis treatment.</p>
+                <p>Fertility records often show the effect of early lactation. Cows that lose much condition after calving tend to return to heat later. Uterine and breeding support may be offered after an examination, together with better heat detection. Keep the reason for use beside the cow number, so that the result can be assessed at the next veterinary visit.</p>
+                <p>Calving is discussed under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, daily minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and forage changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements produce the clearest answer when only one element of the ration changes at a time.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to complexes and family herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Moscow</h2>
-                <p>Four glasses: tell a dairy cattle feed supplements supplier in Moscow the number of cows, litres and ration in each group. And the analysis for the water, meaning the forage.</p>
-                <p>Agricultural holdings want lot files and even deliveries. Dairy cattle feed supplements for a farm with twelve cows go in a small sack.</p>
-                <p>State what's in your premix already.</p>
-                <p>Also from the brass tap:</p>
+                <p>Please send group sizes, average yield, forage results and the current concentrate formula. A dairy cattle feed supplements supplier in Moscow can then prepare technical data that your nutritionist can enter directly.</p>
+                <p>Companies buying for several farms should list each herd separately. Dairy cattle feed supplements may be needed at one site and unnecessary at another with better silage.</p>
+                <p>Order liquids early enough to avoid the coldest transport months.</p>
+                <p>Products connected with milk production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairy firms can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own seal</a>.</p>
+                <p>Dairy processors may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range for their milk suppliers</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Moscow</h2>
-                <p>Your lawyers, your bank and your carrier come before our quotation, and after that the importer deals with registration. If you need a dairy cattle feed supplements exporter in Moscow, please keep to that order.</p>
-                <p>The next glass is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who took a swig? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Your importer reviews animal origin, additive category and label text for products intended for milking cows. If you need a dairy cattle feed supplements exporter in Moscow, include these questions with the first request.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how export orders are prepared</a> for the order of work.</p>
+                <p>To discuss your herd groups, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

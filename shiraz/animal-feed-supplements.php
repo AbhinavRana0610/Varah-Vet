@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Shiraz | Varah";
-  $description = "Animal feed supplements from India for Shiraz importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Shiraz importers, cooperatives, feed mills and farms. Varah Healthcare makes sheep, goat, cattle and poultry items.";
   $keyword = "Animal feed supplements manufacturer in Shiraz,Animal feed supplements supplier in Shiraz,Animal feed supplements exporter in Shiraz,Third party manufacturing of animal feed supplements in Shiraz,Private label animal feed supplements in Shiraz,Veterinary feed supplements Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">A Little Bird Picks a Card Out of a Box With Its Beak, There's a Verse of the Old Poet on It, and People Read It as Advice</p>
+                    <p class="vpro-product-subtitle">Products for Zagros Flocks, Mixed Farms, Dairies and Poultry Houses in Fars</p>
 
                     <div class="vpro-product-features">
-                        <p>By the garden gate stands a man with a tray full of envelopes and a small yellow bird. You think of your question. You don't say it out loud. The bird hops along, considers, tugs. In it are four lines, seven hundred years old. It's about a garden, a night, a road. And the lady in the green coat reads it, and nods, and rings her sister straight away. For importers, feed mills and farms that need an animal feed supplements manufacturer in Shiraz, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Fars Province has cool mountain pastures in the north and warm lowlands in the south, with wheat land and irrigated plains between them. Shiraz serves farms in all these zones. For importers, feed mills, cooperatives and farms that need an animal feed supplements manufacturer in Shiraz, VARAH HEALTHCARE makes sheep, goat, cattle and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and veterinary suppliers</li>
-                            <li><i class="fas fa-check"></i> For dairies, nomad and village flocks, goats, layers and broilers</li>
-                            <li><i class="fas fa-check"></i> Made in India, law, entry and approval checked by the buyer</li>
-                            <li><i class="fas fa-check"></i> A good question first</li>
+                            <li><i class="fas fa-check"></i> For cooperatives, mills, importers and farm shops</li>
+                            <li><i class="fas fa-check"></i> Sheep, goat, cattle and poultry products</li>
+                            <li><i class="fas fa-check"></i> Options for mountain and lowland feeding</li>
+                            <li><i class="fas fa-check"></i> Packs that suit both villages and larger farms</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Garden Gate</h2>
-                    <p class="vpro-science-desc">Don't say it aloud.</p>
+                    <h2 class="vpro-science-title">Feeding Zones Around Shiraz</h2>
+                    <p class="vpro-science-desc">The same product is not right for each zone.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Question</h3>
-                                <p>What is wrong, with whom, since when.</p>
+                                <h3>Mountain Pasture</h3>
+                                <p>Flocks use higher grazing in summer and lose condition when the plants dry out.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bird</h3>
-                                <p>Chance. Charming, but no adviser.</p>
+                                <h3>Wheat and Maize Plains</h3>
+                                <p>Stubble, straw and silage provide bulk but leave mineral gaps.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Verse</h3>
-                                <p>General advice. You must fit it to you.</p>
+                                <h3>Warm Southern Lowland</h3>
+                                <p>Heat lowers intake, while date and citrus by-products may be available.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Measure, Decide</h2>
+      <h2>A Practical Order<br>of Questions</h2>
       <p>
-        Hop.
+        Answer them before comparing prices.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Which Animal</h3>
         <p>
-          Put the question clearly to yourself.
+          State species, age, purpose and number.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Which Feed</h3>
         <p>
-          Weigh feed and animals, take a test.
+          Describe grazing, harvest residues and bought feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Which Month</h3>
         <p>
-          Choose by figures, not by a card.
+          Say when condition, milk or eggs begin to fall.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Picks for You?</h2>
-                <p>There are thirty bags on a shelf, and somebody shuts their eyes and points. An animal feed supplements manufacturer in Shiraz's market would rather hear the question. Is it about ewes on dry range in February? Dairy cows on maize silage and lucerne, with water that's turning saltier each year? Broilers at thirty-eight degrees?</p>
-                <p>Water's the first line of every verse down here. How much is there, how salty is it, what does it cost? Then roughage. A supplement's the last line, it's short.</p>
-                <p>Before that there's something else to be settled. The buyer has law, sanctions, bank, insurance and transport cleared by their own advisers. We check on our side, separately, whether we may accept at all. We give no advice in that and suggest no way round. Only when there's a yes on both sides does the importer ask the veterinary authority about registration, health papers, halal evidence for each item, and the Persian label.</p>
-                <p>From us come composition, specification, batch analysis. Whatever we haven't got we say we haven't got.</p>
-                <p>Foot-and-mouth, goat plague, lumpy skin, brucellosis, bird flu: vaccine, vet, report.</p>
-                <p>Camels, horses, donkeys: not on our labels.</p>
-                <p>Pick a card. On the wall sits the nephew with yellow gloves on, he's the bird, in front of him there's a shoebox. The uncle's shutting his eyes tight. What do my ewes need? Hop, hop, tug. It says: SWIM MORE. He reads it out twice. The ewes are standing in the paddling pool and looking at him. Another! PAINT THE FENCE. Did you tell him the question? asks the girl. No, you mustn't! Hm, says the vet, but you may tell me. He looks round, bends down to her ear, and whispers. Thin, since January, forty, on stubble. So she fetches the scales. The grandmother breaks a stalk of it, holds it up to the light: hollow. Now they write a card of their own: barley, so much, in the last six weeks, water twice, one spoonful of that a day. They put it in the box, right at the front. And now ask the bird, says the grandmother. Hop, hop, tug. He reads it, he can't believe it. It knows everything! he says. The old poet's lying in a garden with orange trees, and at night people go there, students, soldiers, couples, they lay two fingers on the stone. A schoolboy was asked what he'd wanted to know. If he'd pass his maths. And what did it say? Something about the wind, he said, and that the night's long. So he'd gone home and studied.</p>
-                <p>On a card of your own: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are the last line. What was your question?</p>
+                <h2>Matching Supplements to Altitude, Season and Feed</h2>
+                <p>Sheep and goats are central to farming in much of Fars. An animal feed supplements manufacturer in Shiraz's market should understand that many flocks do not eat a fixed ration. They depend on rainfall, stubble and seasonal movement. A useful product must therefore be easy to carry, simple to measure and suitable for the weeks when grazing is weakest.</p>
+                <p>Mixed farms face another task. A family may keep thirty ewes, four cows and some hens beside wheat and vegetables. One bag for all of them is tempting, but unsafe. Hens need a different calcium level, and sheep tolerate much less copper than cattle. Separate products and clearly marked containers prevent costly errors.</p>
+                <p>By-products can lower feeding costs. Beet pulp, tomato pulp, date stones and citrus pulp are used in different districts. Moisture, spoilage and possible residues have to be checked, and the share in the ration should rise slowly. A supplement can balance minerals, but it cannot repair spoiled feed.</p>
+                <p>Water quality varies between springs, canals and deep wells. Ask for a test of salt and sulphate before buying a mineral or soluble product. The result may change the salt level in the ration and shows whether vitamins will dissolve well.</p>
+                <p>Dealers should plan for three busy periods, namely the weeks before mating, late pregnancy and the start of summer heat. Goods ordered too late arrive when the critical time has already passed. Goods ordered too early lose shelf life in a hot store.</p>
+                <p>Keep a short note for every product used on the farm. It should show the group, starting date, daily amount and last day, together with body condition before and after. Families who share the work can then follow the same plan, and the next purchase is based on experience from their own animals.</p>
+                <p>The authorised importer checks registration, contents, Persian text and any halal evidence requested for an item. We share composition and batch data for this work. No statement on this page means that a product is approved for sale in Iran.</p>
+                <p>Choose <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for changes of grazing, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for steady mineral supply and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens and broilers. Animal feed supplements are most helpful when they arrive before the difficult season and are used for a stated number of weeks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Shiraz</h2>
-                <p>Say it aloud, just this once. An animal feed supplements supplier in Shiraz can do nothing with a wish that's kept secret. Species, head, water, feed, state of your checks.</p>
-                <p>Co-ops ask on behalf of a hundred farms. Animal feed supplements should be sorted by region and season for them.</p>
-                <p>Dry, shaded, off the floor.</p>
-                <p>In the shoebox:</p>
+                <p>Cooperatives can collect the main facts from their members on one sheet. An animal feed supplements supplier in Shiraz can then see which species and months create the greatest need.</p>
+                <p>Farm shops should ask each customer about the animal before handing over a bag. Animal feed supplements sold without this question are easily given to the wrong species.</p>
+                <p>Store goods in a ventilated room away from fuel and pesticides.</p>
+                <p>Pages for a closer comparison:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a verse of your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Cooperatives may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Shiraz</h2>
-                <p>Everything's made and tested in India. If you need an animal feed supplements exporter in Shiraz, your lawyer and your bank read the card first, then we do, and it may say no.</p>
-                <p>Out through the gate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Hop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Any order depends on checks by the buyer's advisers and on our own review. If you are searching for an animal feed supplements exporter in Shiraz, begin with the importer's details and only then discuss quantities.</p>
+                <p>The checks are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which months are most difficult for your animals? <a href="../contact-us.php" title="Contact Us">Tell us more</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Iran?</span>
+                        <span>Does Varah have a factory in Iran?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All products come from our units at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you promise delivery?</span>
+                        <span>Can delivery be promised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Your advisers check law, sanctions, bank, insurance and transport, we check our side, and only after that is there an answer.</p>
+                        <p>No. The buyer's advisers check law, sanctions, bank, insurance and transport. We then review the enquiry on our side.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What about salty water?</span>
+                        <span>What should be done if well water is salty?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Have it tested. It changes how much salt and minerals the ration may contain.</p>
+                        <p>Have it analysed. The result affects how much salt and which minerals the ration may contain.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I ask properly?</span>
+                        <span>What information is needed for advice?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, number, feed, water, since when. An animal feed supplements supplier in Shiraz can work with that. Contact us as an animal feed supplements exporter in Shiraz once your checks have begun.</p>
+                        <p>Species, number, feed, water and season. An animal feed supplements supplier in Shiraz can use this. Contact us as an animal feed supplements exporter in Shiraz with the same list.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Iran?",
+      "name": "Does Varah have a factory in Iran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All products come from our units at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you promise delivery?",
+      "name": "Can delivery be promised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Your advisers check law, sanctions, bank, insurance and transport, we check our side, and only after that is there an answer."
+        "text": "No. The buyer's advisers check law, sanctions, bank, insurance and transport. We then review the enquiry on our side."
       }
     },
     {
       "@type": "Question",
-      "name": "What about salty water?",
+      "name": "What should be done if well water is salty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Have it tested. It changes how much salt and minerals the ration may contain."
+        "text": "Have it analysed. The result affects how much salt and which minerals the ration may contain."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I ask properly?",
+      "name": "What information is needed for advice?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, number, feed, water, since when. An animal feed supplements supplier in Shiraz can work with that. Contact us as an animal feed supplements exporter in Shiraz once your checks have begun."
+        "text": "Species, number, feed, water and season. An animal feed supplements supplier in Shiraz can use this. Contact us as an animal feed supplements exporter in Shiraz with the same list."
       }
     }
   ]

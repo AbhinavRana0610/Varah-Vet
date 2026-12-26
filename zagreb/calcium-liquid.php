@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Zagreb | Varah Healthcare";
-  $description = "Calcium liquid from India for Zagreb dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Zagreb dairies, vets, layer farms, dealers and importers. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Zagreb,Calcium Liquid supplier in Zagreb,Calcium Liquid exporter in Zagreb,Third party manufacturing of calcium liquid in Zagreb,Private label calcium liquid in Zagreb";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Zagreb</h1>
-                    <p class="vpro-product-subtitle">In the Upper Town Two Men Walk Through the Lanes Every Evening With a Long Pole and Light the Gas Lamps One by One, More Than Two Hundred, and in the Morning They Go Round Again and Put Them Out</p>
+                    <p class="vpro-product-subtitle">Correct Timing and Safe Use of Calcium Gold and Calcium Xtrapower</p>
 
                     <div class="vpro-product-features">
-                        <p>A tap with the hook, puff, a yellow bubble in the dusk. Nobody's ever wanted electric ones up there. In December it's before five, in June after nine. Too early, then it's a waste, too late and somebody falls down the steps. Children run along behind them and are allowed to do one. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Zagreb, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Oral calcium has its place in the hours around calving, not in the weeks before it. Correct timing, cow selection and safe drenching decide whether it is useful. Vets, dairies, layer farms, dealers and importers searching for a calcium liquid manufacturer in Zagreb can obtain Calcium Gold and Calcium Xtrapower from VARAH HEALTHCARE, both with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows chosen with a veterinarian</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> At dusk, lamp by lamp</li>
+                            <li><i class="fas fa-check"></i> From 500 ml bottles to 20 litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Lane With a Long Pole</h2>
-                    <p class="vpro-science-desc">Puff.</p>
+                    <h2 class="vpro-science-title">Timing of Calcium Support</h2>
+                    <p class="vpro-science-desc">The same product can be right or wrong.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Daylight</h3>
-                                <p>The dry weeks. Leave the lamp off.</p>
+                                <h3>Before Calving</h3>
+                                <p>Limit calcium and potassium in the ration so that the cow adapts.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Dusk</h3>
-                                <p>She's calved and she's up. Light it.</p>
+                                <h3>Around Calving</h3>
+                                <p>Support a selected, standing cow according to the label and vet's plan.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dark</h3>
-                                <p>She's lying there. That takes a vet, not a pole.</p>
+                                <h3>When She Is Down</h3>
+                                <p>Use no oral liquid and call the vet for immediate treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Light, Put Out</h2>
+      <h2>Prepare Staff<br>for Every Calving</h2>
       <p>
-        Another corner.
+        Good preparation avoids rushed decisions.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: Mark</h3>
         <p>
-          Watch the cows at risk as dusk comes.
+          Identify at-risk cows on the calving board.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Light</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Give one dose once the calf's there.
+          Check posture, ears, appetite and movement after the calf is born.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Put Out</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Stop after the doses on the label.
+          Follow the written instructions for a standing or a recumbent cow.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Getting Dark Yet?</h2>
-                <p>By day everything's bright: she's dry, she's eating, somebody pours in calcium as a precaution. A calcium liquid manufacturer in Zagreb's market takes the pole away. In those three weeks she's supposed to learn to fetch it out of her own bones, so little calcium, little potassium, no lucerne, enough magnesium. If the farm's working with acid salts a vet checks the urine.</p>
-                <p>Dusk's a few hours long: calf out, cow up, muzzle wet. If she's from the third lactation on, if she milks well, is fat, or has been down before, she gets a dose now, slowly. A second by the label, mostly half a day later. Not every one of them, no more than you'd light every window.</p>
-                <p>In the dark, when she's lying there cold, with her neck in an S, nothing's poured. A vet, a drip, prop her on her chest, straw behind her back. After that you may ask what comes next.</p>
-                <p>Hens have their own dusk: coarse limestone in the late afternoon, for the shell's made at night. The liquid when there's heat and cracks, if hens are on the label.</p>
-                <p>Calcium Gold, 6000 mg in 100 ml. Calcium Xtrapower, 3000 mg. In both D3, B12, phosphorus, Shatavari, Jivanti. Whether the two herbs and the vitamin levels are allowed there the importer clears up.</p>
-                <p>Puff. It's noon. The uncle's going through the village with a pole, he's lit eleven lamps, you can't see it at all, the sun's shining. He's very pleased. The cow, that's the aunt in a black and white sheet, has two weeks to go, he's tapping her on the nose with the bottle. It's light, says the grandmother. She puts everything out again with two fingers. The shadows are getting longer. The girl's running to and fro: not yet, not yet, her tail bones have gone soft. On the ninth evening, a blackbird's still singing, there's something wet in the straw. The aunt gets up. Now, says the grandmother. The uncle's hand is shaking, puff, one bottle, up to the line, she swallows. At dawn the vet does the second with him, then they put the pole back against the wall. The heifer beside her had hers without a lamp. One old lamplighter had always left one till last, in a lane where nobody lived except a widow. He'd go slowly there. Good evening. Good evening. That was it, for thirty years. When he retired the young one was doing his round. By the last lamp he found it was alight already. There was a stool standing below it, and on that two glasses. The old man put his finger to his lips.</p>
-                <p>By daylight: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for dusk. What's the light like at yours?</p>
+                <h2>Using Oral Calcium at the Right Moment</h2>
+                <p>Giving extra calcium during the last weeks of pregnancy can do the opposite of what the farmer intends. The cow becomes less prepared to release calcium from her bones when milk begins. For that reason, a calcium liquid manufacturer in Zagreb's market should explain timing as carefully as strength. The dry cow ration has to be planned separately from the drench.</p>
+                <p>Lucerne is widely fed in continental Croatia and suits milking cows well. For the close-up group it should be limited, together with other forages rich in potassium. Straw, suitable grass hay or maize silage and a magnesium-rich dry cow mineral are more usual. If anionic salts are included, a vet or adviser needs to monitor urine pH.</p>
+                <p>Older cows, high producers, overweight animals and those with a previous case carry a higher risk. First-calf heifers are affected much less often. A list based on these points avoids unnecessary drenching. It also makes sure that the cow with the greatest risk is not overlooked during a busy weekend.</p>
+                <p>Drench only when the cow can hold up her head and swallow. Stand beside her, keep the nose close to its natural height and deliver a small amount at a time. If she struggles or coughs, stop. A repeated dose is given only at the interval stated on the label.</p>
+                <p>Recumbency, cold extremities, a bent neck or loss of awareness are signs for an emergency call. Roll the cow onto her chest, support her with straw and remove feed that she could inhale. Do not try oral products while waiting. The vet will also look for injury, toxic mastitis and other causes.</p>
+                <p>Calcium content differs between the products. Calcium Gold is the stronger one with 6000 mg per 100 ml, while Calcium Xtrapower has 3000 mg. Phosphorus, vitamin D3, B12, Shatavari and Jivanti complete both formulas. Herbs, vitamin levels and any statement about milk fever have to be reviewed under EU feed rules by the importer.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for transition feeding, or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for the basics of eggshell strength. Calcium liquid is a tool for certain hours and certain animals, not a routine addition to every bucket.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Zagreb</h2>
-                <p>Dry cow ration, lactation, who's been down: a calcium liquid supplier in Zagreb checks the daylight first. For hens age, lime, cracks.</p>
-                <p>Vets could mark the three or four cows a month for whom it's getting dark. Calcium liquid's ready for them then, and for no one else.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>In the same lane:</p>
+                <p>Tell us how many older cows calve in each season and whether you prefer single bottles or larger containers. A calcium liquid supplier in Zagreb can then suggest suitable stock levels.</p>
+                <p>Dealers should never replace one strength with the other without new directions. Each calcium liquid needs to be clearly separated on the shelf and in the invoice.</p>
+                <p>Do not leave bottles in vehicles during summer heat or winter frost.</p>
+                <p>Nutrition before and after calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might light <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dealers and clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded bottle</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Zagreb</h2>
-                <p>In the Union feeds meant to lower the risk of milk fever have conditions of their own for composition and wording. If you need a calcium liquid exporter in Zagreb, have the importer compare those with our sheet.</p>
-                <p>Next corner: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Puff? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Samples and artwork should follow the importer's review of herbs, vitamins and intended use. If you need a calcium liquid exporter in Zagreb, state whether the product is planned for cows, hens or both.</p>
+                <p>Transport packing is covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Veterinarians and importers can <a href="../contact-us.php" title="Contact Us">ask for composition details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows should get it?</span>
+                        <span>Which cows should receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those your vet names: older, high-yielding, fat, or down before. Not first-calf heifers as a rule.</p>
+                        <p>Those chosen by your vet, usually older, high-yielding or overweight cows and those with an earlier case. First-calf heifers rarely need it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I start a week ahead?</span>
+                        <span>Can I start a week before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that works against her own supply. Give it around calving, as the label says.</p>
+                        <p>No. Extra calcium at that time can reduce the cow's own ability to adapt. Follow the label and your vet's timing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's cold and lying down. What now?</span>
+                        <span>What should I do when a cow is cold and lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet at once. A calcium liquid supplier in Zagreb mustn't suggest pouring anything in.</p>
+                        <p>Call a vet at once and give nothing by mouth. A calcium liquid supplier in Zagreb must never advise drenching such a cow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Zagreb.</p>
+                        <p>The range runs from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Zagreb with your number of at-risk cows.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows should get it?",
+      "name": "Which cows should receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those your vet names: older, high-yielding, fat, or down before. Not first-calf heifers as a rule."
+        "text": "Those chosen by your vet, usually older, high-yielding or overweight cows and those with an earlier case. First-calf heifers rarely need it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I start a week ahead?",
+      "name": "Can I start a week before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that works against her own supply. Give it around calving, as the label says."
+        "text": "No. Extra calcium at that time can reduce the cow's own ability to adapt. Follow the label and your vet's timing."
       }
     },
     {
       "@type": "Question",
-      "name": "She's cold and lying down. What now?",
+      "name": "What should I do when a cow is cold and lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet at once. A calcium liquid supplier in Zagreb mustn't suggest pouring anything in."
+        "text": "Call a vet at once and give nothing by mouth. A calcium liquid supplier in Zagreb must never advise drenching such a cow."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Zagreb."
+        "text": "The range runs from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Zagreb with your number of at-risk cows."
       }
     }
   ]

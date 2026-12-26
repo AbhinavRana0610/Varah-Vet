@@ -1,5 +1,5 @@
-<?php $page_title = "Dairy Cattle Feed Supplements in Tegucigalpa | Varah";
-  $description = "Dairy cattle feed supplements supplier in Tegucigalpa: Varah Healthcare, India, offers energy, calcium and udder items for dairies and importers.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Tegucigalpa | Varah";
+  $description = "Dairy cattle feed supplements from India for Tegucigalpa dairies, milk groups, cheese makers and importers: energy, calcium and udder support by Varah.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Tegucigalpa,Dairy Cattle Feed Supplements supplier in Tegucigalpa,Dairy Cattle Feed Supplements exporter in Tegucigalpa,Third party manufacturing of dairy cattle feed supplements in Tegucigalpa,Private label dairy cattle feed supplements in Tegucigalpa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Tegucigalpa</h1>
-                    <p class="vpro-product-subtitle">At the Old Airport the Plane Had to Fly a Tight Curve Round a Hill at the Very Last Moment, and When the Wheels Touched Down Everybody Clapped</p>
+                    <p class="vpro-product-subtitle">Transition, Milk and Fertility Support for Honduran Dairy and Dual-Purpose Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>From the window you could see what people were having for lunch. Washing lines, a dog, a man on a roof, waving. The wing pointing at the street. The runway was short, on a ledge, with a road behind. Then: bump. Silence. Then clapping, crossing yourself, a grandmother's kissing the seat in front. Pilots had to practise it specially. It wasn't the flying. It was those last ninety seconds. For dairies, milk groups, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Tegucigalpa, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Many Honduran farms deliver milk to rural cooling centres or turn it into cheese and cream. Reliable supply depends on cows that calve safely, eat well and become pregnant again. For dairies, milk groups, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Tegucigalpa, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dual-purpose herds, dairies, milk centres and cheese makers</li>
-                            <li><i class="fas fa-check"></i> For pasture, silage, cut grass, cane, coffee-belt by-products and concentrate</li>
-                            <li><i class="fas fa-check"></i> For close-up weeks, calving, breeding, solids and dry season</li>
-                            <li><i class="fas fa-check"></i> The last ninety seconds</li>
+                            <li><i class="fas fa-check"></i> For pasture, silage, cut grass, cane and concentrate</li>
+                            <li><i class="fas fa-check"></i> For late pregnancy, calving, breeding and dry season</li>
+                            <li><i class="fas fa-check"></i> Focused on the weeks before and after calving</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Row Eleven by the Window</h2>
-                    <p class="vpro-science-desc">Seat belts, please.</p>
+                    <h2 class="vpro-science-title">Six Weeks With the Greatest Risk</h2>
+                    <p class="vpro-science-desc">Look at every cow during this period.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Long Flight</h3>
-                                <p>Lactation. That nearly flies by itself.</p>
+                                <h3>Three Weeks Before</h3>
+                                <p>Control condition, offer shade and introduce part of the later ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Curve</h3>
-                                <p>Three weeks before to three weeks after.</p>
+                                <h3>Calving Day</h3>
+                                <p>Provide a dry place and observe without disturbing the cow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bump</h3>
-                                <p>Calving. Short runway, a steady hand.</p>
+                                <h3>Three Weeks After</h3>
+                                <p>Check appetite, dung, udder, movement and discharge daily.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Descend,<br>Turn, Touch Down</h2>
+      <h2>Manage the Dry<br>and Fresh Cow</h2>
       <p>
-        Now you can clap.
+        Dates prevent important jobs from being missed.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Descend</h3>
+        <h3>Step 1: Dry Off</h3>
         <p>
-          Dry off in time, neither fat nor thin.
+          Plan about sixty days of rest before the expected calving.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Close Up</h3>
         <p>
-          Change the ration gently before calving.
+          Move the cow to a clean paddock with suitable feed.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Touch Down</h3>
+        <h3>Step 3: Fresh Group</h3>
         <p>
-          Clean place, somebody there, then watch.
+          Raise concentrate gradually and keep good forage available.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Flying the Curve?</h2>
-                <p>Of ten cows that go wrong eight do it in these six weeks. A dairy cattle feed supplements manufacturer in Tegucigalpa's market therefore asks about them and not about the rest of the year. When do you dry off? Sixty days beforehand, or when there's nothing left coming? How fat? With you can just about see the last ribs that's right.</p>
-                <p>Three weeks before: shade, a small paddock near the house, a little of the concentrate she'll get later on, no mineral for milkers yet. Calving somewhere dry. Then lots of fresh fodder, water, grain step by step, look at her every day.</p>
-                <p>With high yields protected fat can follow for some weeks. A dual-purpose cow with six litres and a calf at her side doesn't need that. She needs grass, silage in March, salt with minerals.</p>
-                <p>Coffee pulp's lying around at harvest time: only a little, ensiled, it's got caffeine in it.</p>
-                <p>Udder: calf on or hand milking, the same applies, clean, cup, dip. Ours is feed, no treatment. For cheese from raw milk: brucellosis and TB tests.</p>
-                <p>Fasten your seat belts. In the garden the wheelbarrow's the plane, the uncle's the captain, he's got a cap on. In it is the cow, that's the nephew with a pillow up his jumper. We'll be flying a bit faster today, says the uncle. Over the bean field, straight at the shed. The curve! screams the aunt. He's looking for his sunglasses. Bump, that was the compost. Nobody claps. The girl takes his cap off and puts it on. Three weeks before the shed she takes the speed out: slower, shade, a handful of that other stuff, says the vet from the plum tree, who's the tower. Two. One. Left wing down, gently. The grandmother's standing at the edge with a lantern and a bucket of water. Now. A small bump. There's a pillow lying in the straw, and it says maaa. Roll on, don't brake hard. For this one, since she gives a lot, there's something from the tin for nine weeks from Monday, it's in the flight plan. Now they clap. The uncle claps loudest, he's bringing the pillow a blanket. One captain had landed there two thousand times. On his last flight he made the announcement himself. He told them about the hill, about a boy who'd been standing on a certain roof for years, and waved. He'd like to say goodbye to him. The whole left side leant towards the windows. There was a man standing there, with a child on his arm.</p>
-                <p>In the hold: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Dry season: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are nine weeks from Monday. Who's got the cap on?</p>
+                <h2>Feeding Cows Around Calving and Through the Dry Season</h2>
+                <p>A high share of dairy health problems begins shortly before or after calving. A dairy cattle feed supplements manufacturer in Tegucigalpa's market should therefore ask for calving dates and not only for the total number of cows. A small group at the right stage may need support, while the rest of the herd needs good forage and a regular mineral.</p>
+                <p>Body condition should be neither very thin nor very fat at calving. Thin cows have few reserves, and overweight cows often eat less after the calf arrives. Late lactation is the best time to correct condition. Trying to add much weight in the last weeks of pregnancy increases risk and rarely gives a good result.</p>
+                <p>Dry-season milk depends on fodder that was planned months earlier. Silage, chopped cane with protein and leaves from suitable trees can keep dual-purpose cows productive. A cow giving six litres with a calf beside her does not normally need protected fat. She may gain more from better roughage, water close by and daily minerals.</p>
+                <p>Some farms in coffee regions have access to pulp after harvest. It contains caffeine and other substances that limit safe use. It should be ensiled correctly, analysed where possible and included only in a small share under technical advice. Never use it as the only feed for calves, sheep or milking cows.</p>
+                <p>Milk cooling centres need clean milk from many farms. Wash equipment with safe water, milk only clean and dry teats, separate milk from treated cows and cool it quickly. The udder item in our range offers nutritional support and does not treat mastitis. Cheese makers should also follow testing and pasteurisation advice to protect consumers.</p>
+                <p>Fertility begins to suffer when cows lose condition for a long period. Record calving, first heat, service and pregnancy result on one sheet. A cow with discharge or repeated heats needs an examination. A breeding supplement may support her nutrition, but it cannot correct infection or a problem with the bull.</p>
+                <p>Use <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for information on selected fresh cows, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily needs and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support. Dairy cattle feed supplements are easiest to manage when they are linked to calving dates.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to tropical and dual-purpose herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Tegucigalpa</h2>
-                <p>Drying-off date, body condition, who's there at night: a dairy cattle feed supplements supplier in Tegucigalpa checks the approach with that. Litres, breed.</p>
-                <p>Milk centres collect from many small herds. Dairy cattle feed supplements are right for a few of them, a dry calving place is right for all.</p>
-                <p>Shaded, dry, off the ground.</p>
-                <p>Ready for boarding:</p>
+                <p>Share the calving calendar, daily litres and dry-season fodder plan. A dairy cattle feed supplements supplier in Tegucigalpa can then calculate product for the group that needs it and not for every cow.</p>
+                <p>Milk centres can collect data from member farms and place one joint enquiry. Dairy cattle feed supplements should still reach each family with directions for its own yield level.</p>
+                <p>Tell us about concentrate and minerals already used, so that nutrients are not duplicated.</p>
+                <p>More support for milk herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk centres might fly <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Milk groups can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own identity</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Tegucigalpa</h2>
-                <p>What's the fat made of, how does it stand up to heat, what's the farm health service want to see? If you need a dairy cattle feed supplements exporter in Tegucigalpa, we'll answer the first two, the importer the third.</p>
-                <p>Please clap: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Ready for landing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Importers should review protein and fat sources, vitamins and all milk claims. For a group that needs a dairy cattle feed supplements exporter in Tegucigalpa, we can prepare composition and pack information for its selected products.</p>
+                <p>Read more under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning the next calving season? <a href="../contact-us.php" title="Contact Us">Send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,21 +258,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When do I dry her off?</span>
+                        <span>When should a cow be dried off?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About sixty days before calving, even if there's still a little coming.</p>
+                        <p>About sixty days before the expected calving is a common plan, even if she is still giving some milk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which weeks are the riskiest?</span>
+                        <span>Which weeks carry the greatest risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Three before and three after. Look at her daily then: appetite, gait, dung, temperature.</p>
+                        <p>The three weeks before and after calving. Check appetite, movement, dung, udder and temperature closely.</p>
                     </div>
                 </div>
 
@@ -282,17 +282,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Tegucigalpa should talk about March silage instead.</p>
+                        <p>Normally not. A dairy cattle feed supplements supplier in Tegucigalpa should discuss dry-season fodder first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can milk centres buy together?</span>
+                        <span>Can milk centres place a joint order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through a registered importer. Contact us as a dairy cattle feed supplements exporter in Tegucigalpa.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Tegucigalpa with total volume and pack needs.</p>
                     </div>
                 </div>
             </div>
@@ -307,18 +307,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When do I dry her off?",
+      "name": "When should a cow be dried off?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About sixty days before calving, even if there's still a little coming."
+        "text": "About sixty days before the expected calving is a common plan, even if she is still giving some milk."
       }
     },
     {
       "@type": "Question",
-      "name": "Which weeks are the riskiest?",
+      "name": "Which weeks carry the greatest risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three before and three after. Look at her daily then: appetite, gait, dung, temperature."
+        "text": "The three weeks before and after calving. Check appetite, movement, dung, udder and temperature closely."
       }
     },
     {
@@ -326,15 +326,15 @@
       "name": "Does a six-litre cow need added fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Tegucigalpa should talk about March silage instead."
+        "text": "Normally not. A dairy cattle feed supplements supplier in Tegucigalpa should discuss dry-season fodder first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can milk centres buy together?",
+      "name": "Can milk centres place a joint order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through a registered importer. Contact us as a dairy cattle feed supplements exporter in Tegucigalpa."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Tegucigalpa with total volume and pack needs."
       }
     }
   ]

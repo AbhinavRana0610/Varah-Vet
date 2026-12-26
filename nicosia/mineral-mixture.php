@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Nicosia | Varah Healthcare";
-  $description = "Mineral mixture from India for Nicosia dairy, sheep, goat and beef farms, mills, shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Nicosia dairy, sheep, goat and beef farms, mills, shops and importers: calcium, phosphorus and zinc, by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Nicosia,Mineral Mixture supplier in Nicosia,Mineral Mixture exporter in Nicosia,Third party manufacturing of mineral mixture in Nicosia,Private label mineral mixture in Nicosia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Nicosia</h1>
-                    <p class="vpro-product-subtitle">Goldsmiths Weighed With Carob Seeds, Because People Believed That Every One Weighs the Same</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Rations Based on Barley, Straw and Hay</p>
 
                     <div class="vpro-product-features">
-                        <p>The tree's got long brown pods that rattle in the wind. Black gold, they used to say, whole ships full of it left the harbours. Inside there are little hard beans, smooth as beads. One against one ring, twenty-four against pure gold. That's where the word comes from that jewellers still use. For dairy, sheep, goat and beef farms, mills, shops and importers that need a mineral mixture manufacturer in Nicosia, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many farms already give minerals from several sources, including compound feed, licks and drenches. Before another product is added, these amounts should be counted together. For dairy, sheep, goat and beef farms, mills, shops and importers that need a mineral mixture manufacturer in Nicosia, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a ruminant product from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For barley, straw, hay, stubble and carob</li>
+                            <li><i class="fas fa-check"></i> For barley, straw, hay and stubble grazing</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Weighed, not poured</li>
+                            <li><i class="fas fa-check"></i> Daily amount weighed and compared with other feeds</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Goldsmith's Scales</h2>
-                    <p class="vpro-science-desc">Do not breathe.</p>
+                    <h2 class="vpro-science-title">Mineral Sources Already in the Ration</h2>
+                    <p class="vpro-science-desc">Count all of them before buying.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pan of Feed</h3>
-                                <p>What is already in the ration.</p>
+                                <h3>Compound Feed</h3>
+                                <p>Most bags already contain a premix with zinc, copper and selenium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pan of Need</h3>
-                                <p>What this animal requires.</p>
+                                <h3>Licks and Buckets</h3>
+                                <p>Intake varies widely between animals in the same pen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seeds</h3>
-                                <p>The difference. Only that.</p>
+                                <h3>Water and Drenches</h3>
+                                <p>Hard water adds calcium, and some drenches contain trace elements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Balance,<br>Count, Add</h2>
+      <h2>Work Out the<br>Daily Total</h2>
       <p>
-        One at a time.
+        A pencil, the labels and a scale are enough.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Balance</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Compare feed with need.
+          Write down every feed and product with its mineral levels.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          See how many seeds are lacking.
+          Use the real daily grams per animal, not an estimate.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Add</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          Those, daily, and no more.
+          Set the total against needs and legal limits.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Seeds Are Missing?</h2>
-                <p>If the pans are level you don't put any on. A mineral mixture manufacturer in Nicosia's market often comes on to farms where there's a premix in the concentrate, a lick on the wall, a bucket in the pen and a drench in the cupboard. All four contain zinc and selenium, and nobody's ever added them up.</p>
-                <p>That's a legal matter in the Union: for zinc, copper, selenium and others there are upper limits in the total ration. Ours has 9000 mg zinc per kilogram, alongside 25.5% calcium and 12.75% phosphorus, vitamins and lactobacillus. As a general guide adult cattle get 40 to 50 grams a day, calves, goats and sheep 20 to 25. Your nutritionist or vet has to check that against what's there, and the importer clears culture and additives.</p>
-                <p>Dairy goats and ewes with a lot of milk need a lot of lime. On barley and straw it's lacking, on lucerne it's not. Rams and wethers on plenty of grain get stones if phosphorus is too high.</p>
-                <p>Sheep and copper: our composition's to be read before a single gram's given.</p>
-                <p>Carob pods are good feed, by the way, sweet, and with little protein. Not for hens, not for pigs, this mixture.</p>
-                <p>Weigh it. The scales are a coat hanger with two yoghurt pots, hung on the washing line, and there's a bowl of carob seeds. In the left pot goes what the goat needs, twenty seeds, the vet's counted them. In the right comes what she's getting. The nephew starts with the concentrate: clack, clack, nine. That had some in it? It's on the sack label, at the bottom, tiny. The aunt brings the lick: four. The coat hanger's rising. The bucket: three. That makes sixteen. And now the uncle, who's bought something new, a five-kilo tin, and he wants to pour. Stop! shouts the girl. How many are missing? He counts on his fingers. Four. So one, two, three, four. The hanger's hanging level. And the rest of the tin? For the ones at the back, says the vet, who are only on straw and stubble, they aren't getting any of all this. A second coat hanger for them. That's much more, there's nearly the whole bowl missing. Same tin, two groups, two spoons. By the way somebody in a laboratory really has weighed the seeds, hundreds of them, one by one. They vary just as much as any others. It was only that people could tell the odd ones by eye, and took those out. So it did work, though not for the reason they'd thought.</p>
-                <p>Cows: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Barley and stubble: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's four seeds, or sixteen. Is your coat hanger level?</p>
+                <h2>Mineral Balance for Milk, Growth and Fertility</h2>
+                <p>Buying by label alone can lead to doubling. A mineral mixture manufacturer in Nicosia should ask what the animals already receive in premix, licks and drenches. Farms are often surprised by the zinc or selenium total. Once the figures are on one page, it becomes clear whether the ration lacks calcium and phosphorus, needs only salt or is already complete.</p>
+                <p>Our listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram. Vitamins and lactobacillus complete the product. The usual guide for adult cattle is 40 to 50 grams per day, while calves, goats and sheep receive 20 to 25 grams. A nutritionist or vet must check the amount within the ration.</p>
+                <p>European rules limit the total of several trace elements in the daily feed, including zinc, copper and selenium. A mill has to include every source in its calculation. The importer also needs to clear the lactobacillus culture, vitamins, phosphorus source and establishment. Our data sheet supports this review but does not replace it.</p>
+                <p>Milking goats and ewes lose much calcium in milk. On barley and straw they may not get enough, while a ration with plenty of lucerne can already cover the need. The stage of milk production changes the amount required, so late-lactation animals should not automatically receive the same quantity as fresh ones.</p>
+                <p>Male animals on high-grain diets may form urinary stones. The balance between calcium and phosphorus, together with salt and water intake, needs special care in rams, bucks and wethers. Do not add a phosphorus-rich mixture without calculation. In summer, clean cool water is part of prevention.</p>
+                <p>Cows close to calving are another exception. A mineral that is rich in calcium may make it harder for them to adapt when milk begins. Ask the vet which product and amount should be used in the last three weeks. The regular mixture can normally return after calving as part of the milking ration.</p>
+                <p>For feeding on stubble see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for cow herds <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and for the calving period <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is a daily product, so correct weighing matters more than a generous scoop.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For barley, straw, hay and stubble diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Nicosia</h2>
-                <p>Photograph every label in the feed room, lick and bucket too. A mineral mixture supplier in Nicosia can only then count.</p>
-                <p>Mills have usually worked it all in already. Mineral mixture's more for farms that feed their own grain and for flocks on stubble.</p>
-                <p>Write the group on the spoon.</p>
-                <p>In other pans:</p>
+                <p>Send the labels of all feeds in use along with species and head count. A mineral mixture supplier in Nicosia can show how our product would change the total.</p>
+                <p>Shops can offer a printed table with grams per animal and days per pack. Mineral mixture for sheep must be sold only after the copper content has been read and compared.</p>
+                <p>Close the bag after every use, because a damp product spreads unevenly.</p>
+                <p>Products for other needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Shops might weigh up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their name on it</a>.</p>
+                <p>Mills may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Nicosia</h2>
-                <p>Zinc total, copper, culture, vitamins, label: these are for the importer and your adviser. If you need a mineral mixture exporter in Nicosia, the complete specification comes before any price.</p>
-                <p>The scales tip towards <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Level? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral feeds look simple but involve several limits and declarations. If you need a mineral mixture exporter in Nicosia, provide the importer's questions on zinc, phosphorus source and live culture at the beginning.</p>
+                <p>The remaining steps are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Have you added up your mineral sources? <a href="../contact-us.php" title="Contact Us">Send us the labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on daily grams and the rest of the ration. The total is what counts in law.</p>
+                        <p>It depends on daily grams and the rest of the ration. The legal limit applies to the total, so it must be calculated.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely for months. A mineral mixture supplier in Nicosia should ask how long they are out there.</p>
+                        <p>Rarely for months. A mineral mixture supplier in Nicosia should ask how long they graze there and what else they eat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a version without copper for sheep?</span>
+                        <span>Is there a version for sheep without added copper?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That could be a formula of its own. Write to us as a mineral mixture exporter in Nicosia for the current specification first.</p>
+                        <p>A separate formula can be discussed. Write to us as a mineral mixture exporter in Nicosia and ask for the current specification first.</p>
                     </div>
                 </div>
             </div>
@@ -330,7 +330,7 @@
       "name": "Is 9000 mg zinc per kilo too much?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on daily grams and the rest of the ration. The total is what counts in law."
+        "text": "It depends on daily grams and the rest of the ration. The legal limit applies to the total, so it must be calculated."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "Can stubble flocks go without minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely for months. A mineral mixture supplier in Nicosia should ask how long they are out there."
+        "text": "Rarely for months. A mineral mixture supplier in Nicosia should ask how long they graze there and what else they eat."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a version without copper for sheep?",
+      "name": "Is there a version for sheep without added copper?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That could be a formula of its own. Write to us as a mineral mixture exporter in Nicosia for the current specification first."
+        "text": "A separate formula can be discussed. Write to us as a mineral mixture exporter in Nicosia and ask for the current specification first."
       }
     }
   ]

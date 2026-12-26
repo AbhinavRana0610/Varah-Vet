@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Thimphu | Varah";
-  $description = "Growth promoter supplements from India for Thimphu broiler growers, calf rearers, vets, shops and importers from Varah Healthcare: a poultry liquid.";
+  $description = "Growth promoter supplements from India for Thimphu broiler growers, calf rearers and importers. Varah Healthcare offers Calf Expert and a poultry liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Thimphu,Growth Promoter Supplements supplier in Thimphu,Growth Promoter Supplements exporter in Thimphu,Third party manufacturing of growth promoter supplements in Thimphu,Private label growth promoter supplements in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">The Robe's Cut Far Too Long for a Little Boy, You Pull It Up, Tie the Belt, and Let It Down by a Hand's Breadth Every Year, and Above the Belt There's a Pocket for a Whole Life</p>
+                    <p class="vpro-product-subtitle">Nutritional Products for Poultry and Calves With Clear Species Limits</p>
 
                     <div class="vpro-product-features">
-                        <p>In the pouch there's a cup, an apple, a school book, a slingshot, once a puppy. On the first day at school it's hanging right down over his belt, he looks like a little barrel. Mother tugs. That'll last, she says. Year by year the barrel gets smaller and the boy gets longer, and one day the hem's at his knee all by itself. For broiler growers, calf rearers, vets, shops and importers that need a growth promoter supplements manufacturer in Thimphu, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Healthy growth is the result of steady feeding over many months, whether a farm rears replacement heifers or small broiler batches. A supplement can support selected stages but cannot replace milk, starter or good housing. For broiler growers, calf rearers, vets and importers that need a growth promoter supplements manufacturer in Thimphu, VARAH HEALTHCARE offers a poultry nutrient liquid and Calf Expert from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> A hand's breadth each year</li>
+                            <li><i class="fas fa-check"></i> Nutrient liquid for poultry only</li>
+                            <li><i class="fas fa-check"></i> Herbal Calf Expert for calves in 500 ml and 1 litre</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either product</li>
+                            <li><i class="fas fa-check"></i> For planned use with weight records</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the First Day at School</h2>
-                    <p class="vpro-science-desc">That'll last.</p>
+                    <h2 class="vpro-science-title">Know What Each Formula Contains</h2>
+                    <p class="vpro-science-desc">The names and uses should stay separate.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Long Robe</h3>
-                                <p>Frame. Plan for the grown-up animal.</p>
+                                <h3>For Poultry</h3>
+                                <p>Amino acids, vitamins and soya protein hydrolysate in one liquid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pouch</h3>
-                                <p>Reserves. There's always something in it.</p>
+                                <h3>For Calves</h3>
+                                <p>Calf Expert combines herbs with vitamins and minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hem</h3>
-                                <p>Growth. Let down a little, regularly.</p>
+                                <h3>For Other Animals</h3>
+                                <p>Ask a vet for a suitable feeding plan instead of adapting a dose.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Tie, Let Down</h2>
+      <h2>Follow Growth<br>With Simple Tools</h2>
       <p>
-        Stand still.
+        A tape or scale is enough to begin.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          Choose a target that suits the breed.
+          Record birth or arrival weight and the date.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tie</h3>
+        <h3>Step 2: Repeat</h3>
         <p>
-          Hold steady: same feed, times, place.
+          Measure at regular intervals under the same conditions.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Let Down</h3>
+        <h3>Step 3: Investigate</h3>
         <p>
-          Measure each month, and adjust the ration.
+          Look for illness, low intake or crowding when growth slows.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Long's the Hem?</h2>
-                <p>Nobody pulls a child longer so the robe fits. A growth promoter supplements manufacturer in Thimphu's market is asked for that sometimes. A heifer from a Jersey cross should be about sixty per cent of her grown weight at first service, and that takes fifteen, eighteen months of steady feeding, not one summer. A tape round her chest every month tells you if the hem's coming down.</p>
-                <p>The most important hand's breadth is the first. Colostrum: three litres in the first hours, more in the evening. Milk: four to six litres daily, from a clean bucket, warm. Calf starter and hay from the second week, a dry box with no draught, in winter a sack as a coat. Worms after the first pasture.</p>
-                <p>In that time the pouch may hold a small thing: for poultry a nutrient liquid of soya protein hydrolysate, amino acids and vitamins, for calves Calf Expert, herbal, with vitamins and minerals, 500 ml and 1 litre. As long as the label says.</p>
-                <p>Neither has an antibiotic or a hormone listed. The importer asks about name and class.</p>
-                <p>Broilers up here need warmth, air, and a slower second week, because of their hearts.</p>
-                <p>Yak calves, lambs, piglets, puppies: no.</p>
-                <p>Stand still! The nephew, he's the calf, is standing on a stool in a robe that would do for a bear. The uncle's tugging at him. Not at the robe, at him. He's pulling on his ears, on his feet, so that he'll fill it sooner. Ow! Leave him alone, says the grandmother with pins in her mouth. She pulls the cloth up, belt, tight. A barrel. That'll last. In the pouch: a bottle of milk, warm, that's for this morning. One for this evening. A handful of starter. The vet puts in a small flask, there's a line on it and a date, that's for the first fourteen days, after that it comes out again. The uncle puts in a brick, for the weight. Out. The girl's got a tape measure, she writes it on the door frame. A month: a finger. Two months: a finger. It's boring. The uncle's stopped looking. One morning he trips over a brown thing in the doorway, with long legs. The hem's at its knee. At a funeral they were folding up an old man's robe. In the pouch there was a cup, a bit of string, his glasses. And right down at the bottom, in the seam, a milk tooth. Nobody knew whose. His four children stood round it, all of them past fifty, and each one ran their tongue along inside their mouth.</p>
-                <p>Before the first day at school: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are in the pouch for fourteen days. What's on your door frame?</p>
+                <h2>From Healthy Calf to Productive Heifer</h2>
+                <p>Replacement heifers are an investment for small dairy families. A growth promoter supplements manufacturer in Thimphu's market should discuss the full rearing period and not only the first bottle. Many dairy heifers are ready for first service at about 60 percent of expected mature weight. Regular chest measurements help show whether feeding is good enough to reach that point.</p>
+                <p>Colostrum gives the calf its first protection. A calf of ordinary dairy size usually needs around three litres within the first hours and another feed later that day, adjusted for body weight. The amount and quality matter. If a calf is weak, breathing badly or unable to suck, get professional help and do not pour milk into its mouth.</p>
+                <p>Milk needs to be warm, measured and served from a clean bucket. Offer fresh water, starter and soft hay from an early age. A dry pen without a draught reduces illness in cold months. Calves that share space with adult cattle may be pushed away from feed, so give them a protected area.</p>
+                <p>Diarrhoea, coughing and swollen navels need treatment or examination before nutritional support. Fluids should not be delayed for a scouring calf. Calf Expert may be considered for a stable calf when the label and general diet fit. Weigh again after the course instead of judging progress by a shiny coat alone.</p>
+                <p>Broilers at higher altitude need good airflow and controlled early growth. Rapid gain without enough oxygen can contribute to heart problems. Check lighting, stocking density, feed energy and temperature first. The poultry liquid is intended for a limited nutritional purpose and should be mixed in clean water at the stated rate.</p>
+                <p>The importer should ask whether growth promoter is a suitable legal name. Neutral wording may prevent confusion with medicines or hormones. Both labels need the exact species, directions, batch code and storage advice. We do not promise a final body weight, because breed, health and feed have a stronger influence.</p>
+                <p>Young flocks are covered by <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. After weaning, look at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for growing ruminants. Growth promoter supplements should fit into this longer plan and be stopped when they no longer serve a defined need.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Thimphu</h2>
-                <p>Chest measurement, age, litres of milk: a growth promoter supplements supplier in Thimphu looks at the door frame for those. For birds height above the sea and heating.</p>
-                <p>Shops could give away a tape measure for calves. Growth promoter supplements then get compared with something.</p>
-                <p>Two shelves, frost-free.</p>
-                <p>In the same pouch:</p>
+                <p>Separate the number of calves from the number of birds in your message. A growth promoter supplements supplier in Thimphu can prepare the correct information for each and avoid a dosing mistake.</p>
+                <p>Farmer groups may use one measuring tape for all heifers. Growth promoter supplements can be reviewed more fairly when every calf is measured in the same way each month.</p>
+                <p>Label shelves by species and reject bottles with broken seals.</p>
+                <p>Products for the next rearing stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>The registered name's sewn on through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Distributors can prepare a clear local name with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label support</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Thimphu</h2>
-                <p>The poultry liquid and the calf bottle are two files. If you need a growth promoter supplements exporter in Thimphu, begin with Calf Expert if your customers have more calves than broilers.</p>
-                <p>Belt on: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>That'll last? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Samples of the two liquids should be reviewed as two products. If you need a growth promoter supplements exporter in Thimphu, provide the intended species and proposed label name with your first request.</p>
+                <p>The next practical steps are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you want information for poultry or calves? <a href="../contact-us.php" title="Contact Us">Choose the product with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When's a heifer ready for service?</span>
+                        <span>When is a crossbred heifer ready for first service?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At around sixty per cent of her grown weight, not just by age. A chest tape helps you estimate.</p>
+                        <p>About 60 percent of expected mature weight is a common guide. Health, frame and veterinary advice should be considered as well as age.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much milk does a calf need?</span>
+                        <span>How much milk should a young calf receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>After colostrum four to six litres a day, warm and clean, plus starter, hay and water.</p>
+                        <p>Four to six litres a day may suit many dairy calves after colostrum. Adjust the plan to weight, weather, milk quality and advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will the bottle make her bigger?</span>
+                        <span>Will the product produce a larger animal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We don't promise that. A growth promoter supplements supplier in Thimphu should ask how much milk she gets.</p>
+                        <p>We make no such promise. A growth promoter supplements supplier in Thimphu should explain that feed, breed, health and care have more influence.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which one suits us?</span>
+                        <span>How do we choose between the two liquids?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Tell us your species. Contact us as a growth promoter supplements exporter in Thimphu.</p>
+                        <p>Select by species. Contact us as a growth promoter supplements exporter in Thimphu and state whether the enquiry is for poultry or calves.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When's a heifer ready for service?",
+      "name": "When is a crossbred heifer ready for first service?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At around sixty per cent of her grown weight, not just by age. A chest tape helps you estimate."
+        "text": "About 60 percent of expected mature weight is a common guide. Health, frame and veterinary advice should be considered as well as age."
       }
     },
     {
       "@type": "Question",
-      "name": "How much milk does a calf need?",
+      "name": "How much milk should a young calf receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After colostrum four to six litres a day, warm and clean, plus starter, hay and water."
+        "text": "Four to six litres a day may suit many dairy calves after colostrum. Adjust the plan to weight, weather, milk quality and advice."
       }
     },
     {
       "@type": "Question",
-      "name": "Will the bottle make her bigger?",
+      "name": "Will the product produce a larger animal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't promise that. A growth promoter supplements supplier in Thimphu should ask how much milk she gets."
+        "text": "We make no such promise. A growth promoter supplements supplier in Thimphu should explain that feed, breed, health and care have more influence."
       }
     },
     {
       "@type": "Question",
-      "name": "Which one suits us?",
+      "name": "How do we choose between the two liquids?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tell us your species. Contact us as a growth promoter supplements exporter in Thimphu."
+        "text": "Select by species. Contact us as a growth promoter supplements exporter in Thimphu and state whether the enquiry is for poultry or calves."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Tehran | Varah";
-  $description = "Growth promoter supplements from India for Tehran broiler growers, calf rearers, vets, mills and importers from Varah Healthcare: a poultry liquid.";
+  $description = "Growth promoter supplements from India for Tehran broiler growers and calf rearers. Varah Healthcare offers a poultry liquid and Calf Expert.";
   $keyword = "Growth Promoter Supplements manufacturer in Tehran,Growth Promoter Supplements supplier in Tehran,Growth Promoter Supplements exporter in Tehran,Third party manufacturing of growth promoter supplements in Tehran,Private label growth promoter supplements in Tehran";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Tehran</h1>
-                    <p class="vpro-product-subtitle">The Best Thing About Rice Is the Golden Crust at the Bottom of the Pot, It Needs an Hour on the Lowest Flame, and Whoever Turns It Up Gets Charcoal</p>
+                    <p class="vpro-product-subtitle">Controlled Growth for Broilers at Altitude and Sound Rearing of Dairy Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>A cloth round the lid, so no drop falls back. Then nothing. You mustn't look. Grandmother puts her ear to it: it's whispering. She wets a finger and touches the pot, tss. Then it's turned over, everybody's holding their breath, and out comes a golden cake. After that there's a fight, polite, but a fight. For broiler growers, calf rearers, vets, feed mills and importers that need a growth promoter supplements manufacturer in Tehran, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Fast growth is not always healthy growth. On the plateau around Tehran, broilers work with less oxygen, and calves on large dairies need a careful start before they can gain well. For broiler growers, calf rearers, vets and importers that need a growth promoter supplements manufacturer in Tehran, VARAH HEALTHCARE offers a poultry nutrient liquid and the separate herbal product Calf Expert from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Lowest flame, lid on</li>
+                            <li><i class="fas fa-check"></i> Nutrient liquid for poultry only</li>
+                            <li><i class="fas fa-check"></i> Herbal Calf Expert for calves only</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either formula</li>
+                            <li><i class="fas fa-check"></i> Weight targets agreed before use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With Your Ear to the Lid</h2>
-                    <p class="vpro-science-desc">Tss.</p>
+                    <h2 class="vpro-science-title">Growth Limits to Respect</h2>
+                    <p class="vpro-science-desc">More speed can create new problems.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Low Flame</h3>
-                                <p>Steady growth. An hour is an hour.</p>
+                                <h3>Oxygen</h3>
+                                <p>Higher altitude puts extra strain on the heart and lungs of heavy broilers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cloth</h3>
-                                <p>Dry air and litter. No drip from the lid.</p>
+                                <h3>Rumen Development</h3>
+                                <p>A calf cannot digest large amounts of solid feed in its first weeks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crust</h3>
-                                <p>What you earn at the end. It can't be forced.</p>
+                                <h3>Protein Balance</h3>
+                                <p>Excess amino acids add cost and can make litter wetter.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Set,<br>Wait, Turn Out</h2>
+      <h2>Plan Growth<br>by Age</h2>
       <p>
-        Hands off the knob.
+        Use a target curve and not a feeling.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Set</h3>
+        <h3>Step 1: Broilers</h3>
         <p>
-          Give a good start and the right warmth.
+          Compare weekly weights with the breed guide for your conditions.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Calves</h3>
         <p>
-          Keep feed, water and air even.
+          Aim to double birth weight by about eight weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn Out</h3>
+        <h3>Step 3: Both</h3>
         <p>
-          Weigh at the end, and learn from it.
+          Review health records before adding a supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Been at the Knob?</h2>
-                <p>Everyone passing by turns it up a bit. A growth promoter supplements manufacturer in Tehran's market knows that hand: more energy, more light, more birds per metre. Then on the thirtieth day there's water in the belly. Up here on the plateau, at twelve hundred metres and higher, there's less oxygen, and a broiler that shoots up too fast in a cold, stuffy house gets a heart that can't cope. So: a slower second and third week, dark hours, warmth at night, fresh air.</p>
-                <p>Calves: colostrum, four litres, tested, in the first hours. Then six litres a day or more, warm, on time, twice or three times. Water and starter from day three. Weaning when they're eating a kilo and a half three days running, not by the calendar.</p>
-                <p>Right at the beginning there may be a spoonful of butter in the pot: for poultry a nutrient liquid, soya protein hydrolysate, amino acids, vitamins. For calves Calf Expert, herbal with vitamins and minerals, 500 ml and 1 litre. By the label, for days.</p>
-                <p>No antibiotic, no hormone's listed in them. Name, class, halal evidence: the importer asks, once your legal advisers have said yes.</p>
-                <p>Not for lambs, kids, foals or fish.</p>
-                <p>Tss. The uncle's cooking. The grandmother's given him the pot, she's going out for an hour, she's told him three things: low, lid on, hands off. After two minutes he lifts the lid. Nothing. He turns it up. He lifts the lid. The calf, that's the nephew with a bib on, asks if it's ready. Any minute! Up again. There's a smell. It isn't gold. The grandmother comes in at the door, she doesn't say a word, she opens the window. New rice. At the bottom a spoonful from the small bottle, says the vet, as much as it says, for the first twelve days, not later on top. Low. Cloth. And now the girl sits down on the uncle's hands. It's whispering. Tss. Now! Plate on, upside down, knock. Silence. Plop. Golden, all round, it cracks when you tap on it. The nephew gets the biggest piece since he's growing. He breaks it, crack, and gives the uncle the half with the darker edge. A grandfather always got the crust first, that was the custom. He'd take it, thank them, and praise it. Years later his granddaughter found out he'd had no teeth left at the back for ages. Where did it go to, then? The dog knew, and the boy from next door, who used to come by the garden wall at half past one.</p>
-                <p>Before the fire's lit: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are a spoonful, twelve days. Is anyone sitting on your hands?</p>
+                <h2>Balancing Growth Rate and Health</h2>
+                <p>Water in the abdomen, known as ascites, is a familiar loss on high-altitude broiler farms. A growth promoter supplements manufacturer in Tehran's market has to take it seriously. The disease develops when rapid growth, cold nights and poor air demand more oxygen than the bird can take in. Pushing such a flock with additional nutrients would be a mistake.</p>
+                <p>Growers can slow the second and third week slightly through lighting or feed management, keep the house warm at night and maintain fresh air at all times. The veterinarian and the breed adviser should set the programme. Birds often catch up later with fewer losses.</p>
+                <p>Our liquid for birds is made with soya protein hydrolysate, amino acids and vitamins. It suits a flock that has a confirmed nutritional need, for example after a period of low intake. Follow the label for the amount and number of days, and count these nutrients with the main feed.</p>
+                <p>Calves start with three to four litres of tested colostrum within the first hours. Large units should check blood values in some calves each month to see whether enough antibodies were absorbed. Milk is then fed warm, at fixed times, with clean water and fresh starter available early.</p>
+                <p>Weaning is safe when a healthy calf eats about 1.5 kilograms of starter on three days in a row. Calf Expert, a herbal product with vitamins and minerals, may be used around this time as directed on the label. It is supplied in 500 ml and 1 litre packs.</p>
+                <p>The words growth promoter need care on a Persian label. Buyers may think of antibiotics or hormones, and neither is listed in our two formulas. The importer should check the product name, category and permitted claims with the authority.</p>
+                <p>Record the cost of each kilogram gained. Include feed, heating, veterinary care, losses and the supplement itself. A lighter flock with fewer deaths can earn more than a heavier one with many losses, and the same principle applies to calves.</p>
+                <p>Early bird care is described under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and later needs under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves move on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are useful only when the target weight, health and cost are followed together.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Tehran</h2>
-                <p>How high up's the house, how cold at night, losses in week five? A growth promoter supplements supplier in Tehran puts an ear to that. For calves litres and starter.</p>
-                <p>Dealers sell a lot to people in a hurry. Growth promoter supplements could have a line on them: low flame.</p>
-                <p>Two shelves, cool.</p>
-                <p>From the same pot:</p>
+                <p>Broiler growers should include house altitude, breed, weekly weights and losses. A growth promoter supplements supplier in Tehran can then judge whether nutrition is really the limiting point.</p>
+                <p>Calf units can send birth weight, milk plan and weaning age. Growth promoter supplements for calves must always be ordered as a separate item from the poultry liquid.</p>
+                <p>Mark the shelves with the species in large letters.</p>
+                <p>For the stages before and after:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>The permitted name's served by <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A more suitable product name can be planned with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Tehran</h2>
-                <p>If you need a growth promoter supplements exporter in Tehran, your advisers first clear law, sanctions, bank, insurance and carriage, and we clear our side. After that two separate files, one with protein, one with herbs.</p>
-                <p>Upside down: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Tss? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, amino acids and vitamins are reviewed under separate headings. To select a growth promoter supplements exporter in Tehran, request both composition sheets and have the importer classify them one by one.</p>
+                <p>General conditions appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have weight records? <a href="../contact-us.php" title="Contact Us">Discuss them with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do broilers get water in the belly up here?</span>
+                        <span>Why do broilers develop fluid in the abdomen at altitude?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fast growth, thin air, cold and stale air together. Slow them down, keep them warm, ventilate, ask a vet.</p>
+                        <p>Rapid growth, low oxygen, cold and stale air act together. Adjust growth, heating and ventilation with a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I wean a calf?</span>
+                        <span>When can a calf be weaned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When it's eating about a kilo and a half of starter three days running, not simply at eight weeks.</p>
+                        <p>When it is healthy and eats about 1.5 kg of starter daily for three days. Age alone is not a reliable guide.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does the liquid speed things up?</span>
+                        <span>Does the poultry liquid make birds grow faster?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We don't promise that. A growth promoter supplements supplier in Tehran should leave the flame low.</p>
+                        <p>We do not promise that. A growth promoter supplements supplier in Tehran should first compare feed, climate and health.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are both items one application?</span>
+                        <span>Is there one product for calves and birds?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, two. Contact us as a growth promoter supplements exporter in Tehran.</p>
+                        <p>No, there are two separate products. Contact us as a growth promoter supplements exporter in Tehran and name the species.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do broilers get water in the belly up here?",
+      "name": "Why do broilers develop fluid in the abdomen at altitude?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fast growth, thin air, cold and stale air together. Slow them down, keep them warm, ventilate, ask a vet."
+        "text": "Rapid growth, low oxygen, cold and stale air act together. Adjust growth, heating and ventilation with a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I wean a calf?",
+      "name": "When can a calf be weaned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When it's eating about a kilo and a half of starter three days running, not simply at eight weeks."
+        "text": "When it is healthy and eats about 1.5 kg of starter daily for three days. Age alone is not a reliable guide."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the liquid speed things up?",
+      "name": "Does the poultry liquid make birds grow faster?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't promise that. A growth promoter supplements supplier in Tehran should leave the flame low."
+        "text": "We do not promise that. A growth promoter supplements supplier in Tehran should first compare feed, climate and health."
       }
     },
     {
       "@type": "Question",
-      "name": "Are both items one application?",
+      "name": "Is there one product for calves and birds?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, two. Contact us as a growth promoter supplements exporter in Tehran."
+        "text": "No, there are two separate products. Contact us as a growth promoter supplements exporter in Tehran and name the species."
       }
     }
   ]

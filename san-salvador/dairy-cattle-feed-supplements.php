@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in San Salvador | Varah";
-  $description = "Dairy cattle feed supplements supplier in San Salvador: Varah Healthcare, India, offers energy, calcium and udder items for dairies, co-ops and vets.";
+  $description = "Dairy cattle feed supplements supplier in San Salvador: Varah Healthcare, India, offers energy, calcium, udder and breeding support for herds and dealers.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in San Salvador,Dairy Cattle Feed Supplements supplier in San Salvador,Dairy Cattle Feed Supplements exporter in San Salvador,Third party manufacturing of dairy cattle feed supplements in San Salvador,Private label dairy cattle feed supplements in San Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in San Salvador</h1>
-                    <p class="vpro-product-subtitle">For Two Hundred Years the Volcano Spat Fire So Regularly That Ships Steered by It, and Then They Built a Hotel to Watch It</p>
+                    <p class="vpro-product-subtitle">Consistent Feeding for Dual-Purpose Herds, Small Dairies and Cheese Makers</p>
 
                     <div class="vpro-product-features">
-                        <p>Every quarter of an hour, day and night. Sailors called it the lighthouse. It'd been a field once, there was a hole that smoked. By the end it was nearly two thousand metres. So: a terrace with a view, rooms with a balcony, waiters in white jackets, everything ready for the opening. In that very year it stopped. The hotel's still standing. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in San Salvador, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Salvadoran milk often becomes fresh cheese and cream sold within days. Many of the cows that produce it are crosses of Brown Swiss or Holstein with zebu, kept on small farms with little spare pasture. For dairies, co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in San Salvador, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dual-purpose herds, dairies and cheese makers</li>
                             <li><i class="fas fa-check"></i> For maize and sorghum silage, cane, cut grass and bought feed</li>
                             <li><i class="fas fa-check"></i> For dry season, heat, ticks, transition and milk solids</li>
-                            <li><i class="fas fa-check"></i> Regular beats high</li>
+                            <li><i class="fas fa-check"></i> Matched to actual yield and forage reserves</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Hotel Terrace</h2>
-                    <p class="vpro-science-desc">It's due any minute.</p>
+                    <h2 class="vpro-science-title">Three Numbers to Know</h2>
+                    <p class="vpro-science-desc">They can be collected without special equipment.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Quarter Hour</h3>
-                                <p>Fixed times for milking and feeding.</p>
+                                <h3>Litres</h3>
+                                <p>Measure each cow once a week at the same milkings.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Height</h3>
-                                <p>Yield. It comes from regularity.</p>
+                                <h3>Silage</h3>
+                                <p>Estimate kilograms per cow and days until the next rains.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Silence</h3>
-                                <p>Off feed. Something down there is wrong.</p>
+                                <h3>Water</h3>
+                                <p>A milking cow in hot weather may drink more than 80 litres a day.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stoke,<br>Time, Watch</h2>
+      <h2>Feed With<br>Regularity</h2>
       <p>
-        Day and night.
+        Cows respond badly to daily changes.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stoke</h3>
+        <h3>Step 1: Same Time</h3>
         <p>
-          Keep feed coming in the dry months.
+          Offer forage and concentrate at fixed hours.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Time</h3>
+        <h3>Step 2: Same Mix</h3>
         <p>
-          Milk and feed at the same hours.
+          Weigh ingredients instead of estimating by shovel.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Small Steps</h3>
         <p>
-          React on the first day of silence.
+          Spread every change over at least two weeks.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Did It Last Go Off?</h2>
-                <p>Most people build the hotel first. A dairy cattle feed supplements manufacturer in San Salvador's market gets a call when somebody's bought a cow with a pedigree, for a lot of money, and now she's standing on maize stalks and giving less than the old brown one. She's not broken. It's burnt out down below.</p>
-                <p>So the stoking first. For six dry months you need silage, reckon about twenty-five kilos a head a day, made in the rains. Cane as well, with protein. Leaves. Concentrate by litres, in two or three goes, fixed hours. Water, sixty, eighty, a hundred litres.</p>
-                <p>Then for the good ones an energy item with protected fat, for some weeks from calving, if the sum comes out. For ten litres it doesn't.</p>
-                <p>Ticks and tick fever knock the fire out quicker than hunger. High-bred cows from the cool don't know that. A vet, a plan, crossing with zebu.</p>
-                <p>Milk for fresh cheese: clean hands, healthy udders, tested for brucellosis, and pasteurised. Our udder item's a feed, no treatment.</p>
-                <p>Set it going. On the lawn there's a cone of earth, with a stovepipe in it, under that sits the nephew with a bellows and a tin of cocoa. Puff! Every quarter of an hour. The uncle's delighted. He's putting out chairs, he's selling tickets, he's written TERRACE on a sheet, twelve neighbours are sitting there with lemonade. Ten o'clock. Nothing. Five past. Nothing. The uncle knocks on it. Hello? From below: I've run out. Of what? Of everything! says the nephew, nobody's brought me anything since the rain. That was November, says the vet, that was when you should've filled the pit. The girl's pushing in a bag of silage at the bottom. Another. Water. The grandmother's got a watch: seven, and noon, and six, she says, whether anybody's looking or not. Puff. A small one. For the three who've calved a scoop of something's going in with it, until the end of the month, by the label. Puff. That was already better. On Sunday it's going up over the roof, punctually. The neighbours have been back at home for ages. In the visitors' book of the hotel the first page is from opening night. Somebody'd written in beautiful handwriting: food very good, volcano unfortunately indisposed. Under it, in pencil, much later, there's something from a waiter. He'd been working there for thirty years, and he still always set the tables facing that way.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Changes of feed: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements don't light a cold fire. Have you filled the pit?</p>
+                <h2>Milk Production With Limited Land and Seasonal Forage</h2>
+                <p>Buying a highly productive cow is easier than feeding her through March. A dairy cattle feed supplements manufacturer in San Salvador's market should ask about stored forage before discussing genetics or protected fat. A crossbred cow that eats well every day will often be more profitable than a purebred animal that loses weight, suffers from heat and fails to conceive.</p>
+                <p>Silage is the base for the dry months. At 25 kilograms per head each day, one cow needs about four and a half tonnes for 180 days, plus an allowance for losses. Harvest maize or sorghum at the right moisture, chop it evenly, press out the air and seal it at once. Mouldy layers must be thrown away.</p>
+                <p>Sugar cane can stretch the forage supply but contains little protein, phosphorus or zinc. It should be chopped fresh for the same day. A nutritionist can combine it with protein meal, tree leaves and minerals. Urea is an option only for trained people with accurate scales, because poisoning develops very fast.</p>
+                <p>Concentrate is best given according to milk yield and divided into two or more meals. A cow producing ten litres rarely repays an expensive bypass fat. High producers in early lactation may benefit for a limited number of weeks. Compare milk, condition and feed cost before extending the course.</p>
+                <p>Tick control is part of milk production in a warm country. High-grade European cattle are especially sensitive to tick fever and heat. Arrange a control programme with a veterinarian, provide shade and avoid moving unprotected animals into infested pasture. Pale gums, fever or red urine should lead to an immediate examination.</p>
+                <p>Cheese quality begins with the cow and the milking routine. Test herds for brucellosis and tuberculosis as the authorities advise, treat mastitis correctly and use pasteurised milk for fresh cheese. Our udder item is a nutritional supplement. It does not clear an infection or make unsafe milk suitable for sale.</p>
+                <p>Useful details appear under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements give clearer results when the cow receives the same sound ration every day of the week.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to dual-purpose and dairy herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in San Salvador</h2>
-                <p>How many bags of silage are there, and for how many days? A dairy cattle feed supplements supplier in San Salvador counts them with you. Litres, breed, milking hours next.</p>
-                <p>Co-ops with a chilling tank see everyone twice a day. Dairy cattle feed supplements could be handed over there.</p>
-                <p>A tin roof makes fat run. Shade.</p>
-                <p>Off the same slope:</p>
+                <p>Send average litres, animal numbers, silage reserves and concentrate per cow. A dairy cattle feed supplements supplier in San Salvador can then advise which production group deserves attention.</p>
+                <p>Milk co-operatives may agree on one test plan for several farms. Dairy cattle feed supplements can then be compared fairly, provided members record litres and feed in the same way.</p>
+                <p>Farmers who make cheese should also tell us the usual fat and protein tests.</p>
+                <p>Support for other parts of the herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops can light <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-operatives can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy products with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in San Salvador</h2>
-                <p>Registration, fat source, Spanish directions: importer, ministry. If you need a dairy cattle feed supplements exporter in San Salvador, begin in the rains, so it's there for the dry.</p>
-                <p>A puff further: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Indisposed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs the origin of ingredients, the composition and the intended dairy claim. For dairy groups that need a dairy cattle feed supplements exporter in San Salvador, we can prepare a technical file for each selected item.</p>
+                <p>Shipment stages are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Share your litres and forage plan with us. <a href="../contact-us.php" title="Contact Us">Contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much silage do I need for one cow?</span>
+                        <span>How much silage does one cow need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 25 kilos a day about four and a half tonnes for six months. Add something for losses.</p>
+                        <p>At 25 kilograms a day, a cow uses about 4.5 tonnes in 180 days. Add an allowance for spoilage and feeding losses.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should I buy a pure Holstein?</span>
+                        <span>Should a small farm buy purebred Holsteins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if you can offer feed, shade and tick control. Crosses are often better off here.</p>
+                        <p>Only if it can provide enough feed, shade, cooling and tick control. Crossbred cows are often easier to manage in this climate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does fat pay at ten litres?</span>
+                        <span>Is protected fat useful at ten litres a day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in San Salvador should point to silage and hours instead.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in San Salvador should first look at forage quality and feeding times.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is fresh cheese safe?</span>
+                        <span>Can feed supplements make fresh cheese safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From pasteurised milk and tested herds. Contact us as a dairy cattle feed supplements exporter in San Salvador about feed, your vet about testing.</p>
+                        <p>No. Safety depends on healthy, tested herds, hygiene and pasteurisation. Contact us as a dairy cattle feed supplements exporter in San Salvador about nutrition only.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much silage do I need for one cow?",
+      "name": "How much silage does one cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 25 kilos a day about four and a half tonnes for six months. Add something for losses."
+        "text": "At 25 kilograms a day, a cow uses about 4.5 tonnes in 180 days. Add an allowance for spoilage and feeding losses."
       }
     },
     {
       "@type": "Question",
-      "name": "Should I buy a pure Holstein?",
+      "name": "Should a small farm buy purebred Holsteins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if you can offer feed, shade and tick control. Crosses are often better off here."
+        "text": "Only if it can provide enough feed, shade, cooling and tick control. Crossbred cows are often easier to manage in this climate."
       }
     },
     {
       "@type": "Question",
-      "name": "Does fat pay at ten litres?",
+      "name": "Is protected fat useful at ten litres a day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in San Salvador should point to silage and hours instead."
+        "text": "Usually not. A dairy cattle feed supplements supplier in San Salvador should first look at forage quality and feeding times."
       }
     },
     {
       "@type": "Question",
-      "name": "Is fresh cheese safe?",
+      "name": "Can feed supplements make fresh cheese safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From pasteurised milk and tested herds. Contact us as a dairy cattle feed supplements exporter in San Salvador about feed, your vet about testing."
+        "text": "No. Safety depends on healthy, tested herds, hygiene and pasteurisation. Contact us as a dairy cattle feed supplements exporter in San Salvador about nutrition only."
       }
     }
   ]

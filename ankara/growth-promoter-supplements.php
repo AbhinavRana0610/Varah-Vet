@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Ankara | Varah";
-  $description = "Growth promoter supplements from India for Ankara calf rearers, broiler farms and importers from Varah Healthcare: herbal Calf Expert, poultry nutrients.";
+  $description = "Growth promoter supplements from India for Ankara calf rearers, broiler growers and importers: Calf Expert and a poultry liquid by Varah Healthcare.";
   $keyword = "Growth Promoter Supplements manufacturer in Ankara,Growth Promoter Supplements supplier in Ankara,Growth Promoter Supplements exporter in Ankara,Third party manufacturing of growth promoter supplements in Ankara,Private label growth promoter supplements in Ankara";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Ankara</h1>
-                    <p class="vpro-product-subtitle">The Poplar Outside the Village School Was Once a Stick</p>
+                    <p class="vpro-product-subtitle">Nutrient Liquid for Poultry and Calf Expert for Calves After Arrival</p>
 
                     <div class="vpro-product-features">
-                        <p>A teacher pushed it into the ground one spring, watered it with the washing-up and forgot about it. Now three classes a year are photographed in its shade, and it takes no credit. For farms and importers that need a growth promoter supplements manufacturer in Ankara, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Rearing and fattening farms near Ankara often buy calves from several sources. The animals arrive tired, thirsty and exposed to new germs, and their growth depends on the first two weeks. For calf rearers, broiler growers, vets and importers that need a growth promoter supplements manufacturer in Ankara, VARAH HEALTHCARE offers Calf Expert for calves and a separate nutrient liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Calf Expert for calves the label describes</li>
-                            <li><i class="fas fa-check"></i> A nutrient liquid just for poultry</li>
-                            <li><i class="fas fa-check"></i> For dairy heifers, beef calves and broilers</li>
-                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for healthy, feeding calves</li>
+                            <li><i class="fas fa-check"></i> A separate liquid with nutrients for poultry</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in the formulas</li>
+                            <li><i class="fas fa-check"></i> Names and claims reviewed by the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Stick Received</h2>
-                    <p class="vpro-science-desc">Nothing that sounds exciting.</p>
+                    <h2 class="vpro-science-title">Why Purchased Calves Fall Behind</h2>
+                    <p class="vpro-science-desc">Most causes have nothing to do with supplements.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>A Hole</h3>
-                                <p>Dry at the top, damp below.</p>
+                                <h3>Long Journeys</h3>
+                                <p>Hours without milk or water lead to dehydration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Water</h3>
-                                <p>Little, often, from a bucket.</p>
+                                <h3>Mixing</h3>
+                                <p>Calves from many farms exchange germs in one pen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>A Fence</h3>
-                                <p>Against goats and footballs.</p>
+                                <h3>Cold</h3>
+                                <p>Young calves need extra energy once temperatures drop below about 10 degrees.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Plant,<br>Protect, Photograph</h2>
+      <h2>The First Fourteen<br>Days on the Farm</h2>
       <p>
-        The last is for proof.
+        Keep the routine calm and predictable.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Plant</h3>
+        <h3>Step 1: Day One</h3>
         <p>
-          A good first day decides much.
+          Offer rest, warm electrolyte solution and dry straw.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Protect</h3>
+        <h3>Step 2: Days Two to Seven</h3>
         <p>
-          From wind, wet, hunger and crowds.
+          Give regular milk meals and check temperature and dung.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Photograph</h3>
+        <h3>Step 3: Second Week</h3>
         <p>
-          Same place, same day each month.
+          Increase starter intake and record the first weight.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Raising Young Stock on Dry Land</h2>
-                <p>When farmers hear growth promoter supplements they hope for a little lightning. A growth promoter supplements manufacturer in Ankara's market has only a watering can. Calf Expert, with herbs, vitamins and minerals, is meant as an accompaniment to colostrum, milk, starter, water and worm control as a vet advises. On a farm where these are regular it might add something. On one where they aren't, it'll be blamed.</p>
-                <p>Continental nights are hard on calves. Give deep straw, a windbreak and enough milk in cold spells. In summer the same calf needs shade and water before noon. A calf can take cold, it can take heat, but it can't take both on the same day without your help.</p>
-                <p>Beef calves bought from the east should have rest, hay, water and a health check before anybody starts to think of kilos per day. The most costly calf on a farm is a cheap one with a cough.</p>
-                <p>The poultry liquid contains soya protein hydrolysate, amino acids and vitamins. Let the company nutritionist judge if it closes a gap. Compare two houses with the same chicks, and keep it out of the calf shed altogether.</p>
-                <p>Neither formula lists antibiotics or hormones. In Turkish the category name needs a careful, approved version, for the officials are close by, and they do read the shelves when shopping on Saturdays.</p>
-                <p>Take the class photograph. On the first Monday of the month line up all calves in front of the same wall, on which you've painted a horizontal stripe every ten centimetres. Get them to look at the camera, which can take most of the morning. Then pin up the print beside last month's. The eye catches at once what tables conceal. The whole back row has moved up a stripe. The little one at the left edge hasn't. He was there in October too, and in November, same stripe, same worried look. A school would've written to the parents. So look into it: he drinks last, his pen's in the draught, and the vet hears something in his left lung. By January he's half a stripe higher and has begun to push. In the spring frame all the pictures. Visitors walk along them as in a museum and always stop at the same calf. That one made it, they say. You nod. The poplar was a stick once as well, and also stood at the edge.</p>
-                <p>The upper school is at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, dairy heifers move on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and birds to <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Use growth promoter supplements like the washing-up water: regularly, modestly, and at the root.</p>
+                <h2>Helping Calves and Poultry Reach Normal Growth</h2>
+                <p>A clear definition avoids disappointment. Buyers who look for a growth promoter supplements manufacturer in Ankara may expect a product that makes any animal grow faster. Ours are nutritional and herbal products for healthy animals. The poultry liquid contains soya protein hydrolysate, amino acids and vitamins. Calf Expert contains herbs, vitamins and minerals and is intended for calves only.</p>
+                <p>Newly bought calves should be kept apart from the herd for at least two weeks. Look at eyes, nose, navel, joints and dung on arrival, and ask the seller about colostrum, vaccines and previous feeding. A veterinarian can advise on testing and on a vaccination plan. Low purchase price is no advantage when half the group needs treatment.</p>
+                <p>Milk replacer should be mixed at the temperature and strength stated by its maker. Thin, cool mixtures provide too little energy in winter. Meals must come at the same time every day, from clean equipment. Calves below three weeks benefit from jackets or deep straw in severe frost, especially if they are small or were sick.</p>
+                <p>Calf Expert can be introduced when a calf drinks well and has no fever or scours. Follow the amount on the label and set an end date. It must not take the place of milk, concentrate or a medicine. Any calf that stops drinking should be examined, not offered a second supplement.</p>
+                <p>For broiler farms, the poultry liquid is a short addition for periods in which amino acid or vitamin supply may be limited, for example after a drop in feed intake. The nutritionist should compare it with the premix. Growth problems caused by cold floors, thin litter or lack of drinker space will remain until those faults are corrected.</p>
+                <p>Use the scale. Photographs and visual impressions are easily influenced by coat length and gut fill. Weigh calves or measure the chest once a month at the same time of day, and weigh a representative sample of broilers weekly. Compare the figures with feed cost, treatment cost and losses.</p>
+                <p>Older cattle can move to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Younger birds are covered in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Growth promoter supplements should be a small, measured addition to rearing work that is already done well.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Ankara</h2>
-                <p>Send two of the monthly pictures, along with milk amounts, housing and treatments. A growth promoter supplements supplier in Ankara will look at the edges first.</p>
-                <p>Poultry farms need another letter, with ration and breed. Growth promoter supplements for birds are judged by feed conversion and litter, not by photographs.</p>
-                <p>In shops put them on separate shelves, with the approved Turkish names in large print.</p>
-                <p>Later class pictures:</p>
+                <p>State the species first. A growth promoter supplements supplier in Ankara will then send either the calf information or the poultry information, because the two products are never interchangeable.</p>
+                <p>Fattening farms may need several bottles for one arriving group. Growth promoter supplements should be ordered by number of animals, daily dose and planned days, with a small reserve.</p>
+                <p>Do not store the bottles where they can freeze.</p>
+                <p>Related items for young stock:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing cattle and goats.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned animals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                 </div>
-                <p>A calmer title may be developed under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label options</a>.</p>
+                <p>Importers may select another trade name through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Ankara</h2>
-                <p>Your specialist should check names, contents and claims for both products. If you need a growth promoter supplements exporter in Ankara, open with the species and finish with your doubts.</p>
-                <p>Then comes <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who is standing at the left edge? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Feed rules define which claims may be made about growth. For this reason, discuss the Turkish product name and text before ordering labels from a growth promoter supplements exporter in Ankara's market.</p>
+                <p>Read the order of work under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Let us know the species and number of animals: <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,27 +268,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calf needs enough milk or replacer, starter and water. The product can only accompany proper feeding.</p>
+                        <p>No. A calf needs enough milk or replacer, starter and water. The product only accompanies proper feeding.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do newly bought calves need?</span>
+                        <span>What do newly bought calves need first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rest, water, hay, isolation and a vet's check. Start supplements only when they are healthy and fit the label.</p>
+                        <p>Rest, fluids, warm dry bedding, isolation and a veterinary check. Supplements can wait until they feed normally.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do you keep calf and poultry products apart?</span>
+                        <span>How can calf and poultry products be kept apart?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By name, colour and shelf. A growth promoter supplements supplier in Ankara can give wording for clear separation.</p>
+                        <p>By name, colour and shelf. A growth promoter supplements supplier in Ankara can propose clear label wording.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They help you notice, but weigh or tape as well. Contact us as a growth promoter supplements exporter in Ankara for label periods.</p>
+                        <p>No, use a scale or tape as well. Contact us as a growth promoter supplements exporter in Ankara for the labelled periods of use.</p>
                     </div>
                 </div>
             </div>
@@ -316,23 +316,23 @@
       "name": "Can Calf Expert make up for too little milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calf needs enough milk or replacer, starter and water. The product can only accompany proper feeding."
+        "text": "No. A calf needs enough milk or replacer, starter and water. The product only accompanies proper feeding."
       }
     },
     {
       "@type": "Question",
-      "name": "What do newly bought calves need?",
+      "name": "What do newly bought calves need first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rest, water, hay, isolation and a vet's check. Start supplements only when they are healthy and fit the label."
+        "text": "Rest, fluids, warm dry bedding, isolation and a veterinary check. Supplements can wait until they feed normally."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you keep calf and poultry products apart?",
+      "name": "How can calf and poultry products be kept apart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By name, colour and shelf. A growth promoter supplements supplier in Ankara can give wording for clear separation."
+        "text": "By name, colour and shelf. A growth promoter supplements supplier in Ankara can propose clear label wording."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Are photographs enough to judge growth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They help you notice, but weigh or tape as well. Contact us as a growth promoter supplements exporter in Ankara for label periods."
+        "text": "No, use a scale or tape as well. Contact us as a growth promoter supplements exporter in Ankara for the labelled periods of use."
       }
     }
   ]

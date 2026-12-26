@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">When a Child's Born They Stick a Row of Poplar Shoots in the Ground by the Water Channel, and When It Marries There Are Twelve Straight Trunks There, Exactly Right for a Roof</p>
+                    <p class="vpro-product-subtitle">A Poultry Nutrient Liquid and Calf Expert, Explained by Species and Use</p>
 
                     <div class="vpro-product-features">
-                        <p>No thicker than a finger, without a root even. Just stick it in, in March, when the water's coming. The grandfather's planting, and he works it out: he won't be living under that roof. In year three you prune. In year seven a neighbour's goat's been at it. In year eighteen they saw, and it smells of balsam. For calf rearers, broiler growers, vets, dealers and importers that need a growth promoter supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>A calf that shares its mother's milk with the household often grows slowly, and a broiler on a weak ration never reaches its normal weight. In both cases, the main feed has to improve first. For farms, cooperatives, vets and importers that need a growth promoter supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers a poultry liquid and Calf Expert, with no antibiotics or hormones listed in either formula.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Just stick it in, in March</li>
+                            <li><i class="fas fa-check"></i> Used beside enough milk or complete feed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Water Channel in March</h2>
-                    <p class="vpro-science-desc">Eighteen years.</p>
+                    <h2 class="vpro-science-title">What Each Formula Contains</h2>
+                    <p class="vpro-science-desc">The species on the label has to match the animal.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Shoot</h3>
-                                <p>The newborn. It needs one thing: a good start.</p>
+                                <h3>Liquid for Poultry</h3>
+                                <p>Nutrients from soya protein hydrolysate, with amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Channel</h3>
-                                <p>Milk, water, feed. They mustn't run dry.</p>
+                                <h3>Calf Expert for Calves</h3>
+                                <p>Herbs, vitamins and minerals, available in 500 ml and 1 litre bottles.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Goat</h3>
-                                <p>Scours, worms, cold. Put up a fence.</p>
+                                <h3>Limits of Use</h3>
+                                <p>Neither replaces colostrum, milk, starter, vaccines or worm control.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Plant,<br>Water, Fence</h2>
+      <h2>Strong Growth<br>in Three Parts</h2>
       <p>
-        Don't pull on it.
+        Leave out one part and the others suffer.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Plant</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          First milk early, in a dry warm place.
+          Colostrum or correct brooding on the first day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Feed steadily, at the same hours each day.
+          Enough milk, soft fodder, starter and clean water.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fence</h3>
+        <h3>Step 3: Protect</h3>
         <p>
-          Keep out disease, damp and strangers.
+          Dry bedding, vaccination and veterinary worm control.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Going to Live Under the Roof?</h2>
-                <p>The calf's got a buyer already, he'd like it fat in three months, and somebody's selling a powder for that. A growth promoter supplements manufacturer in Afghanistan's market knows what usually becomes of that: a calf with scours, or a crooked trunk. A shoot needs a channel and a fence.</p>
-                <p>Channel: first milk within an hour or two, as much as it'll take. Two teats of its mother left for it, for three months, and that's hard if the family needs the milk itself, so at least one, and always the same one. From the second week tender lucerne, a bit of bran, water. In winter a sack over its back.</p>
-                <p>Fence: navel dipped, deworm at the times the vet unit says, dry straw, not among the grown ones.</p>
-                <p>For broilers it's six weeks and not eighteen years, but the same thing: warmth, starter with protein, water that never stops.</p>
-                <p>Beside that something small for some days, by the label. For birds a nutrient liquid with soya protein hydrolysate, amino acids, vitamins. For calves Calf Expert, herbs, vitamins, minerals, in 500 ml and 1 litre. In neither an antibiotic's listed, nor a hormone.</p>
-                <p>Lambs, kids, foals: not on the label. For halal ask per item. The buyer has law and payment checked beforehand.</p>
-                <p>Eighteen years! The uncle's planted eleven sticks, and he can't wait. In the evening he pulls on each of them a little. In the morning he's got eleven sticks in his hand. The calf, that's the nephew in a brown jumper, he's two weeks old, has had his ears pulled as well, and his tail, and three powders poured in. He's got scours. Back into the ground, says the grandmother. The girl leads the water up, slowly, it trickles, it's reached him, milk, warm, one teat only for him. The vet ties up the navel, gives a drink with salts, then on Thursday a cap from the small bottle, up to this line, for twelve days, that's the stake he can lean on. When he looks up there are leaves. An old man had planted twelve for his granddaughter. When she was eighteen she didn't want to marry, she wanted to go and study in the capital. He went out by himself with a saw. They heard it, all afternoon. In the evening he came in with sap on his sleeves and laid some money on the table. The first eleven are for the fees, he said. And the twelfth? asked the grandmother. He'd left that one standing. In case she builds something, he said.</p>
-                <p>By the channel: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are a stake for twelve days. Is your fence up?</p>
+                <h2>Rearing Calves and Broilers Without False Promises</h2>
+                <p>Fast fattening is a popular promise, but healthy growth cannot be rushed. A growth promoter supplements manufacturer in Afghanistan's market should explain that its products supply nutrients only. The formulas list no hormone and no antibiotic. The importer must decide with the competent authority whether the words growth promoter can be used, or whether the label needs another product name.</p>
+                <p>Household calves need a protected share of milk. Leave at least one full teat, and more if possible, during the first two to three months. Use the same teat each time so that everyone in the family follows the rule. Milk sold today may otherwise reduce the value of the animal next year.</p>
+                <p>The first drink matters most. Colostrum within one to two hours of birth provides protection that the calf cannot make alone. Help weak calves to suck, clean the navel and move them away from wind and wet ground. A calf that is cold inside the mouth needs warming and veterinary advice.</p>
+                <p>Offer tender lucerne hay, a little bran or starter and fresh water from the second week. The rumen develops through dry feed, not through milk alone. Wean when the calf eats well every day. Worm treatment and vaccines follow the calendar of the veterinary field unit, not the date of purchase of a supplement.</p>
+                <p>Calf Expert may be considered for a calf that drinks, eats and has a normal temperature. It is not a medicine for scours, cough or fever. Calves with diarrhoea need oral fluids quickly, and milk should usually continue in smaller feeds on veterinary advice. Keep them apart from healthy animals.</p>
+                <p>Broilers have only a few weeks to grow, so mistakes in the first days remain visible at sale. Warmth, starter protein and constant water come first. The poultry liquid can add amino acids and vitamins for the days named on the label. It should be compared with the feed formula before use.</p>
+                <p>Related pages are <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for birds, and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for weaned calves. Growth promoter supplements are an addition to good rearing and should be bought only for the species shown on the pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Afghanistan</h2>
-                <p>How much milk's left for the calf, where does it sleep? A growth promoter supplements supplier in Afghanistan looks at the channel first. For birds warmth, starter.</p>
-                <p>Dealers shouldn't put weights on a poster. Growth promoter supplements are a help with food, no more than that.</p>
-                <p>Two shelves, frost-free.</p>
-                <p>By the same channel:</p>
+                <p>Separate your enquiry into calves and poultry, with numbers and age for each. A growth promoter supplements supplier in Afghanistan must send two different composition sheets and two sets of directions.</p>
+                <p>Cooperatives can weigh or tape-measure calves every month. Growth promoter supplements should be continued only when records, health and cost support that decision.</p>
+                <p>Mark the opening date clearly on each bottle.</p>
+                <p>Products for birds and weaned calves:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>With a name of your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A different name can be developed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Afghanistan</h2>
-                <p>If you need a growth promoter supplements exporter in Afghanistan, two items mean two sheets, and for the hydrolysate somebody may ask about its source, which we'll write down. The legal checks come before that.</p>
-                <p>In March: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Not pulling? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Soya protein hydrolysate and herbal ingredients may lead to questions about source and evidence. A growth promoter supplements exporter in Afghanistan should answer these for each formula before the importer approves the final label.</p>
+                <p>The next steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Are you rearing calves or broilers? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much milk should I leave for the calf?</span>
+                        <span>How much milk does a household calf need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As much as you can, at least one teat, always the same one, for two to three months.</p>
+                        <p>As much as the family can spare, with at least one full teat at each milking for two to three months.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it make them grow quickly?</span>
+                        <span>Do these products give fast growth?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It gives nutrients for some days. Milk, warmth and worm control do the growing.</p>
+                        <p>No quick result is promised. They supply nutrients for a limited period, while milk, warmth and worm control do the main work.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What's the hydrolysate made from?</span>
+                        <span>What is the hydrolysate made from?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Soya protein, by our list. A growth promoter supplements supplier in Afghanistan should put that in writing.</p>
+                        <p>Soya protein, as listed in the formula. A growth promoter supplements supplier in Afghanistan should confirm the source in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which one do I need?</span>
+                        <span>Which product is right for my animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Birds: the liquid. Calves: Calf Expert. Contact us as a growth promoter supplements exporter in Afghanistan.</p>
+                        <p>The liquid is for poultry and Calf Expert is for calves. Contact us as a growth promoter supplements exporter in Afghanistan for directions.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much milk should I leave for the calf?",
+      "name": "How much milk does a household calf need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As much as you can, at least one teat, always the same one, for two to three months."
+        "text": "As much as the family can spare, with at least one full teat at each milking for two to three months."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it make them grow quickly?",
+      "name": "Do these products give fast growth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It gives nutrients for some days. Milk, warmth and worm control do the growing."
+        "text": "No quick result is promised. They supply nutrients for a limited period, while milk, warmth and worm control do the main work."
       }
     },
     {
       "@type": "Question",
-      "name": "What's the hydrolysate made from?",
+      "name": "What is the hydrolysate made from?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soya protein, by our list. A growth promoter supplements supplier in Afghanistan should put that in writing."
+        "text": "Soya protein, as listed in the formula. A growth promoter supplements supplier in Afghanistan should confirm the source in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which one do I need?",
+      "name": "Which product is right for my animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Birds: the liquid. Calves: Calf Expert. Contact us as a growth promoter supplements exporter in Afghanistan."
+        "text": "The liquid is for poultry and Calf Expert is for calves. Contact us as a growth promoter supplements exporter in Afghanistan for directions."
       }
     }
   ]

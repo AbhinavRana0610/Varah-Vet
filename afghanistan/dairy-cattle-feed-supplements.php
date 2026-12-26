@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Afghanistan | Varah";
-  $description = "Dairy cattle feed supplements supplier in Afghanistan: Varah Healthcare, India, offers energy, calcium, udder and breeding items for farms and vets.";
+  $description = "Dairy cattle feed supplements supplier in Afghanistan: Varah Healthcare, India, offers energy, calcium, udder and breeding items for dairies and vets.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Afghanistan,Dairy Cattle Feed Supplements supplier in Afghanistan,Dairy Cattle Feed Supplements exporter in Afghanistan,Third party manufacturing of dairy cattle feed supplements in Afghanistan,Private label dairy cattle feed supplements in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">In the Mountain Villages the Women Pour Their Milk Together, Today It All Goes to One House, Tomorrow to the Next, and How Much Each Gave Is Marked With a Notch on a Stick</p>
+                    <p class="vpro-product-subtitle">Practical Support for Village Cows, Crossbred Herds and Milk Cooperatives</p>
 
                     <div class="vpro-product-features">
-                        <p>From one cow you get a cup of butter that isn't worth the fire. From nine cows there's a proper one. The stick's held upright in the bucket, a thumbnail's drawn along the edge, a notch. Nobody writes anything down. In late summer it all comes out even, to the finger's breadth. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Most milk in Afghanistan comes from households with one to three cows. Larger crossbred herds are found mainly near towns and in irrigated valleys. The two systems need different advice and often different products. For dairies, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For village cows, peri-urban dairies, co-ops and milk collection centres</li>
                             <li><i class="fas fa-check"></i> For lucerne, clover, straw, maize, bran and cottonseed cake</li>
                             <li><i class="fas fa-check"></i> For winter, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> A notch for everyone</li>
+                            <li><i class="fas fa-check"></i> Separate advice for local and crossbred cows</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Bucket With a Stick</h2>
-                    <p class="vpro-science-desc">To the finger's breadth.</p>
+                    <h2 class="vpro-science-title">Two Dairy Systems, Two Feeding Plans</h2>
+                    <p class="vpro-science-desc">Milk yield decides how much support is useful.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bucket</h3>
-                                <p>What everybody's cows give together.</p>
+                                <h3>Local Cows</h3>
+                                <p>Low yields, strong legs and a ration of straw, grazing and some lucerne.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Notch</h3>
-                                <p>Your own record. It doesn't flatter you.</p>
+                                <h3>Crossbred Cows</h3>
+                                <p>Higher yields, more heat stress and a real energy gap after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Turn</h3>
-                                <p>Everyone gets their day. Dry cows too.</p>
+                                <h3>Shared Services</h3>
+                                <p>Both benefit from vaccination, good bulls or semen and clean milk collection.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pour,<br>Notch, Share</h2>
+      <h2>Raise Milk<br>Step by Step</h2>
       <p>
-        Whose turn is it?
+        Start with what the farm can control.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pour</h3>
+        <h3>Step 1: Fodder</h3>
         <p>
-          Put knowledge and feed buying together.
+          Cut lucerne early, save the leaves and store it dry.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Notch</h3>
+        <h3>Step 2: Drinking</h3>
         <p>
-          Mark milk per cow at least once a week.
+          Provide clean water several times a day in every season.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Share</h3>
+        <h3>Step 3: Concentrate</h3>
         <p>
-          Give the good feed to those it's due to.
+          Add bran or cake by milk yield, then review minerals.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Notches Did Yours Make?</h2>
-                <p>One cow, two, three, a family can't do much with that alone. A dairy cattle feed supplements manufacturer in Afghanistan's market sees that together it works: a sack of cake shared by five houses, a bull or semen for the whole lane, a day when the vet looks at everyone's.</p>
-                <p>And the stick tells you things. The one that was at five fingers in April's at three in June: heat, water, ticks, or lucerne that's gone woody. Cut it when the first flowers open, dry it in the shade, keep the leaves. Chopped straw wetted with a little bran water. Cottonseed cake for grown cows up to one or two kilos.</p>
-                <p>In winter lukewarm water twice a day does more than any tin. A dry cow for two months, not milked down to the last drop.</p>
-                <p>With crossbreds near the towns, twelve, fifteen litres, it may be worth helping with protected fat in the first weeks, if somebody's worked it out. With a village cow it isn't.</p>
-                <p>Udder: washed hands, own cloth, first squirts in a dark cup. Our udder item's a feed. Brucellosis is about, so boil milk before cheese and butter get made.</p>
-                <p>Whether goods may be bought, paid for and moved is checked by buyers with advisers of their own.</p>
-                <p>To the finger's breadth! Nine women, that's to say the aunt nine times with different scarves on, are pouring into the pot. The uncle's bringing his as well. He's got a stick that's marked already, eleven fingers, he's done that at home. The grandmother holds hers next to it. It's in the bucket: one. The cow, that's the nephew in a brown jumper, looks at the ground. He's embarrassed. No need, says the grandmother, let's have a look at what she's getting. Straw. The girl's fetching warm water, he drinks, one can hear it go down. From each house comes an armful of lucerne, green, with the leaves on. The vet lifts an udder, feels a bit, nods, for this one a ladle of something in the evening for a while, as she's just calved. After a month they hold the stick in the bucket again. Three and a half. The uncle takes his knife and cuts a notch, and this time his ears go red with joy. When a family had to leave the village one autumn they were still owed eleven notches. Fourteen years later the daughter came back. By the door of the third house an old woman was sitting. She got up, went in, rummaged. She came out with a stick, quite dark by now. We can start today, she said.</p>
-                <p>In the pot: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are one ladle for a while. Where does your thumbnail stop?</p>
+                <h2>Better Dairy Feeding From Village to Peri-Urban Farm</h2>
+                <p>Village cows produce milk from materials that people cannot eat, and that is their strength. A dairy cattle feed supplements manufacturer in Afghanistan's market should respect this system. A cow giving four litres a day will not repay an expensive energy product. She may respond well to leafy lucerne, a small amount of bran, salt and a measured mineral, because straw alone cannot meet her needs.</p>
+                <p>Crossbred cows giving twelve litres or more are different. They lose weight quickly after calving when feed quality is low. Here an adviser can calculate cake, bran and, in selected cases, protected fat. Introduce concentrate over two to three weeks and divide it between milkings. Too much at one time can cause acidosis and a drop in appetite.</p>
+                <p>Lucerne and clover are the most valuable home-grown dairy feeds in many valleys. Cut when the first flowers open. Turn the crop gently in the morning, when leaves do not break so easily, and bring it under a roof before it bleaches. Wet or freshly growing lucerne can cause bloat, so cows need dry roughage first.</p>
+                <p>Cooperatives can improve milk income without a large investment. Test milk for acidity, wash cans with hot water and collect at regular hours. Pool orders for bran and minerals so that members receive the same quality. A simple notebook with calving dates and milk quantities helps each family see which cow needs attention.</p>
+                <p>Summer brings the opposite problem to winter. In hot eastern and southern districts, crossbred cows need shade from late morning, cool water and feeding in the evening. Ticks also increase in warm months and can spread blood disease. A sudden fever, brown urine or pale gums needs a veterinarian on the same day.</p>
+                <p>Udder health depends on dry bedding, clean hands and complete milking. The udder supplement in our range is not a medicine for mastitis. Brucellosis is present in the region, so milk should be boiled or pasteurised before it is drunk or made into fresh cheese.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily feeding, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk near calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the rumen. Dairy cattle feed supplements should follow milk yield, so that each family pays only for what its cow can use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to village and peri-urban dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Afghanistan</h2>
-                <p>Fingers on the stick, feed, water in winter, breed: a dairy cattle feed supplements supplier in Afghanistan reads the notches. Calving months.</p>
-                <p>Collection centres could weigh and test instead of guessing. Dairy cattle feed supplements would then go to the few cows that need them.</p>
-                <p>Dry, shut, frost-free if liquid.</p>
-                <p>In the same bucket:</p>
+                <p>Cooperatives can send the number of members, average milk per cow and main fodder in summer and winter. A dairy cattle feed supplements supplier in Afghanistan should then propose separate items for local and crossbred cows.</p>
+                <p>Field staff need simple teaching material. Dairy cattle feed supplements are used more safely when the dose is shown for a cow, a heifer and a dry cow on one page.</p>
+                <p>Keep feed and minerals out of reach of hungry animals.</p>
+                <p>Further help for milk producers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might pour <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Milk cooperatives can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">member packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Afghanistan</h2>
-                <p>A village doesn't need twenty kilos of anything special. If you need a dairy cattle feed supplements exporter in Afghanistan, ask for small packs that nine houses can share, once the legal side's been settled.</p>
-                <p>Next house: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Whose turn? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredients of dairy products must be reviewed by the importer, including the origin of any fat. A dairy cattle feed supplements exporter in Afghanistan should receive the list of required declarations before a sample is prepared.</p>
+                <p>The process is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do your members keep local or crossbred cows? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I get more milk in winter?</span>
+                        <span>How can winter milk be improved?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Lukewarm water twice a day, leafy lucerne, a windproof shed. Extras come well after that.</p>
+                        <p>Offer water that is not icy, leafy lucerne hay and a wind-protected shed. Supplements come after these steps.</p>
                     </div>
                 </div>
 
@@ -273,7 +272,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When the first flowers show. Dry it in the shade and turn it gently so that the leaves stay on.</p>
+                        <p>When the first flowers show. Dry it quickly, turn it gently and keep the leaves on the stems.</p>
                     </div>
                 </div>
 
@@ -283,17 +282,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly. A dairy cattle feed supplements supplier in Afghanistan should say so before selling any.</p>
+                        <p>Rarely. A dairy cattle feed supplements supplier in Afghanistan should say so before offering it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply co-ops?</span>
+                        <span>Do you supply cooperatives?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, after legal checks. Contact us as a dairy cattle feed supplements exporter in Afghanistan.</p>
+                        <p>Yes, through an authorised importer after the legal checks. Contact us as a dairy cattle feed supplements exporter in Afghanistan.</p>
                     </div>
                 </div>
             </div>
@@ -308,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I get more milk in winter?",
+      "name": "How can winter milk be improved?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lukewarm water twice a day, leafy lucerne, a windproof shed. Extras come well after that."
+        "text": "Offer water that is not icy, leafy lucerne hay and a wind-protected shed. Supplements come after these steps."
       }
     },
     {
@@ -319,7 +318,7 @@
       "name": "When should lucerne be cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the first flowers show. Dry it in the shade and turn it gently so that the leaves stay on."
+        "text": "When the first flowers show. Dry it quickly, turn it gently and keep the leaves on the stems."
       }
     },
     {
@@ -327,15 +326,15 @@
       "name": "Does a village cow need protected fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly. A dairy cattle feed supplements supplier in Afghanistan should say so before selling any."
+        "text": "Rarely. A dairy cattle feed supplements supplier in Afghanistan should say so before offering it."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply co-ops?",
+      "name": "Do you supply cooperatives?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, after legal checks. Contact us as a dairy cattle feed supplements exporter in Afghanistan."
+        "text": "Yes, through an authorised importer after the legal checks. Contact us as a dairy cattle feed supplements exporter in Afghanistan."
       }
     }
   ]

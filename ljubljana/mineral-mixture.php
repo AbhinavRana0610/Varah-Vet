@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Ljubljana | Varah Healthcare";
-  $description = "Mineral mixture from India for Ljubljana importers, mills, dairy, suckler, goat and sheep farms and shops from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Ljubljana importers, mills, dairy, suckler, goat and sheep farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Ljubljana,Mineral Mixture supplier in Ljubljana,Mineral Mixture exporter in Ljubljana,Third party manufacturing of mineral mixture in Ljubljana,Private label mineral mixture in Ljubljana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Ljubljana</h1>
-                    <p class="vpro-product-subtitle">In the Cave the Stone Grows a Millimetre in Ten Years, Drop by Drop</p>
+                    <p class="vpro-product-subtitle">Mineral Supply for Limestone Areas, Acid Soils and Hay-Based Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>A little train runs into the mountain, and then you stand in a hall as big as a cathedral, full of pillars that nobody has built. Each began with a drop that left a trace of lime behind. The guide switches the light off for a moment. Plip. You hear it working. For mills, dairy, suckler, goat and sheep farms, shops and importers that need a mineral mixture manufacturer in Ljubljana, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Large parts of Slovenia lie on limestone, while the east has areas with more acid soils. Forage minerals can therefore differ between two farms that are only an hour apart. VARAH HEALTHCARE supplies a calcium, phosphorus and zinc product with vitamins and lactobacillus. It can be reviewed by mills, shops, importers and ruminant farms looking for a mineral mixture manufacturer in Ljubljana.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For hay from limestone and from acid soils, silage and pasture</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A drop each day, not a bucket at Easter</li>
+                            <li><i class="fas fa-check"></i> For hay, silage and pasture on different soils</li>
+                            <li><i class="fas fa-check"></i> With added vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> For small daily amounts, measured accurately</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Dark</h2>
-                    <p class="vpro-science-desc">Listen.</p>
+                    <h2 class="vpro-science-title">Mineral Questions by Region</h2>
+                    <p class="vpro-science-desc">Laboratory values should confirm them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Drop</h3>
-                                <p>Grams per head and day.</p>
+                                <h3>Limestone Pasture</h3>
+                                <p>Calcium is often plentiful, while phosphorus and some trace elements may be low.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lime</h3>
-                                <p>Enough of it here already?</p>
+                                <h3>Acid Soils</h3>
+                                <p>Different plants and lower calcium levels may change the balance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pillar</h3>
-                                <p>Bone, milk, calf. Years.</p>
+                                <h3>Intensive Meadows</h3>
+                                <p>Heavy slurry use can raise potassium and reduce magnesium uptake.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Count, Drip</h2>
+      <h2>Read, Add Up<br>and Measure</h2>
       <p>
-        No splashing.
+        Three simple tasks for each group.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          What does the analysis say?
+          Collect the hay analysis, concentrate label and lick label.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          All sources together.
+          Calculate the daily total of calcium, phosphorus and trace elements.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drip</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          The same amount daily.
+          Weigh the required amount once and mark it on a scoop.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Limestone Everywhere, and Still Something Missing</h2>
-                <p>Half the country stands on limestone. The water's hard, the kettle furs up, and calcium in hay's seldom the problem. A mineral mixture manufacturer in Ljubljana's market would be a poor adviser if it began with calcium there. What's often thin on karst soils is phosphorus, and further down the list zinc, copper and selenium. In the east on sandy, acid soils it's different again.</p>
-                <p>So the first drop's an analysis of the hay. The second's the label of the concentrate. The third's the lick that's been hanging there since autumn. Only then can you hear what's not dripping.</p>
-                <p>Our mixture has 25.5% calcium and 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. In general adult cattle get 40 to 50 grams daily, calves, sheep and goats 20 to 25. For use in the Union zinc and other trace elements in the whole ration must stay under their maximum levels, and the culture must be an authorised strain. If that doesn't add up, it isn't the right product.</p>
-                <p>Copper with sheep: check it every time. Dry cows before calving often get another mineral, with less calcium.</p>
-                <p>A handful at Easter and a handful at Christmas is no supply. The animal can't put phosphorus aside like firewood.</p>
-                <p>Go into the cave. Close the barn doors, put out the light, and everybody sits down on a bucket. Somewhere a tap's dripping into a tin, you've set it like that: one drop per breath. For two minutes no one says anything. Plip. Plip. Then the lamp goes on, and you measure what's in the tin: a thimbleful. In a year that'd be a barrel, somebody works out in his head. Now do it the other way. The impatient one of you gets the barrel and may tip the whole year in at once. Splash, over the shoes, out of the door, and the hens are swimming. The tin afterwards holds exactly as much as a tin holds. That's the handful at Easter. Now set up your own drip: a scoop that holds forty-five grams, level, a nail at the trough to hang it on, and a slip with twelve lines for the months. Whoever feeds in the evening moves a clothes peg along. After a quarter of a year you go and look at the hooves, coats, heats and the empty bag. Is it as empty as it should be, by arithmetic? If it isn't, somebody's been asleep in the dark. In the cave there lives a pale little animal with no eyes, which can go for years without eating. Cows aren't related to it, as anyone knows who's ever been ten minutes late.</p>
-                <p>For milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for sucklers and flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture drips. How full's your bag, and how full ought it to be?</p>
+                <h2>Matching Minerals to Soil and Forage</h2>
+                <p>Calcium is not automatically missing because an animal gives milk or grows. On limestone soils, hay and drinking water can already provide a good share of it. A mineral mixture manufacturer in Ljubljana's market should therefore ask for a forage analysis before recommending a calcium-rich product. Phosphorus, zinc, copper or selenium may be the more relevant question on such farms.</p>
+                <p>Our standard formula contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, plus vitamins and lactobacillus. General feeding guidance is 40 to 50 grams per day for adult cattle and 20 to 25 grams for calves, sheep and goats. An adviser should adjust these figures to the actual ration.</p>
+                <p>Total zinc, copper and other trace elements in the ration must stay below EU maximum levels. The importer also checks that the lactobacillus strain and mineral compounds may be used for the species. If the standard product does not fit, a formula with other levels can be discussed, subject to a minimum production quantity.</p>
+                <p>Regular feeding is essential. Animals cannot build a useful reserve from a large handful given once a week, and sudden high amounts may be refused or cause harm. Mixing the product with a small quantity of moist feed helps to avoid dust and separation. Every animal needs enough trough space to receive its share.</p>
+                <p>A salt lick mainly provides sodium. It does not tell you how much phosphorus or zinc an animal has eaten. Coloured licks with trace elements also vary in composition, so their labels belong in the calculation. This is particularly important for sheep, because small copper sources can add up over months.</p>
+                <p>Dry cows close to calving frequently need a mineral with less calcium and more magnesium. The same mixture should not be fed to all groups for convenience. Poultry need their own formulas, and this product is intended for ruminants only.</p>
+                <p>Compare the needs of milking herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, suckler cows and flocks under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows at calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture gives reliable value when the daily amount is small, regular and based on numbers.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For limestone hay, silage and mountain pasture</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Ljubljana</h2>
-                <p>For a mineral mixture supplier in Ljubljana three pieces of paper are enough: hay analysis, concentrate label, lick label. And a note with species and numbers.</p>
-                <p>Mills in limestone areas may need a mineral with less calcium. Mineral mixture can be adapted if the volume's big enough.</p>
-                <p>Alpine farms ask about weatherproof packs.</p>
-                <p>In the same hall:</p>
+                <p>Attach your hay analysis and the labels of current feeds if possible. A mineral mixture supplier in Ljubljana can then see whether our calcium and phosphorus levels are suitable or should be modified.</p>
+                <p>For farms with a few goats, one to five kilogram packs are usually sufficient. Mills and cooperatives may choose mineral mixture in larger bags for regular customers.</p>
+                <p>Keep a scoop in the bag and protect the powder from moisture.</p>
+                <p>Products to combine only after calculation:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sucklers, sheep and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives might plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral for limestone farms</a>.</p>
+                <p>Cooperatives can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional mineral under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Ljubljana</h2>
-                <p>Zinc in the total ration, strain number, species, claim, Slovene text: the importer's drip list. If you need a mineral mixture exporter in Ljubljana, we'll supply the analysis for it.</p>
-                <p>Out into the light at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who was asleep in the dark? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The first document request normally covers mineral compounds, phosphorus origin, vitamin levels and the bacterial strain. If you are looking for a mineral mixture exporter in Ljubljana, ask for these details before arranging a feeding test.</p>
+                <p>More about the process is written under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Send your analysis through <a href="../contact-us.php" title="Contact Us">the contact page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, spread it daily. A mineral mixture supplier in Ljubljana should give you a scoop and not a shovel.</p>
+                        <p>No, minerals should be fed daily. A mineral mixture supplier in Ljubljana can help you match a scoop to the correct amount.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly, as an agreed formula with a minimum quantity and the importer's clearance.</p>
+                        <p>Possibly, as a custom formula with an agreed minimum quantity and review by the importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it for goats on the karst?</span>
+                        <span>Is it suitable for goats on karst pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If the label names goats and the sums are right. Contact us as a mineral mixture exporter in Ljubljana with hay analysis and lick label.</p>
+                        <p>It may be, if the forage analysis shows a need for calcium and phosphorus. Contact us as a mineral mixture exporter in Ljubljana with the results.</p>
                     </div>
                 </div>
             </div>
@@ -330,7 +330,7 @@
       "name": "Can I give a larger amount once a week?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, spread it daily. A mineral mixture supplier in Ljubljana should give you a scoop and not a shovel."
+        "text": "No, minerals should be fed daily. A mineral mixture supplier in Ljubljana can help you match a scoop to the correct amount."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "Can the calcium share be lowered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly, as an agreed formula with a minimum quantity and the importer's clearance."
+        "text": "Possibly, as a custom formula with an agreed minimum quantity and review by the importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it for goats on the karst?",
+      "name": "Is it suitable for goats on karst pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the label names goats and the sums are right. Contact us as a mineral mixture exporter in Ljubljana with hay analysis and lick label."
+        "text": "It may be, if the forage analysis shows a need for calcium and phosphorus. Contact us as a mineral mixture exporter in Ljubljana with the results."
       }
     }
   ]

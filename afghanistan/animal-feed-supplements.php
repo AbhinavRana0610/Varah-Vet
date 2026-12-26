@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements in Afghanistan | Varah";
-  $description = "Animal feed supplements supplier in Afghanistan: Varah Healthcare, India, makes cattle, sheep, goat and poultry items for importers, mills and farms.";
+  $description = "Animal feed supplements supplier in Afghanistan: Varah Healthcare, India, makes cattle, sheep, goat and poultry products for importers, mills and farms.";
   $keyword = "Animal feed supplements manufacturer in Afghanistan,Animal feed supplements supplier in Afghanistan,Animal feed supplements exporter in Afghanistan,Third party manufacturing of animal feed supplements in Afghanistan,Private label animal feed supplements in Afghanistan,Veterinary feed supplements Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">In the Afternoon the Whole Village Gathers Round One Radio, There's a Family in It With a Good-for-Nothing Brother-in-Law, and Between Two Quarrels You Learn What to Do About a Cow With Swollen Feet</p>
+                    <p class="vpro-product-subtitle">Supplements for Highland Herds, Dryland Flocks, Village Cows and Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>The battery's been warmed in the sun so that it'll last the quarter of an hour. Quiet! somebody hisses. The brother-in-law's gone and sold the wrong sheep again. An old man shakes his head as if he knew him. Then the music, and nobody gets up. What would you have done? they ask each other. That's where the learning starts. For importers, feed mills and farms that need an animal feed supplements manufacturer in Afghanistan, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Livestock in Afghanistan live under very different conditions, from snowbound central valleys to the warm eastern lowlands and the dry plains of the north and west. Winter fodder is the common concern. For importers, feed mills, cooperatives and farms that need an animal feed supplements manufacturer in Afghanistan, VARAH HEALTHCARE makes products for cattle, sheep, goats and poultry at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and vet field units</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, small dairies and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, law and access checked by the buyer first</li>
-                            <li><i class="fas fa-check"></i> Listen first, then talk it over</li>
+                            <li><i class="fas fa-check"></i> Choices based on region, season and main fodder</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round One Radio With a Warm Battery</h2>
-                    <p class="vpro-science-desc">Quiet!</p>
+                    <h2 class="vpro-science-title">How Conditions Change Across the Country</h2>
+                    <p class="vpro-science-desc">Each region has its own feeding gap.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Story</h3>
-                                <p>Your own farm. What happened, one thing after another.</p>
+                                <h3>Central Highlands</h3>
+                                <p>Deep snow keeps animals indoors for months on stored hay and straw.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Advice</h3>
-                                <p>One small, right thing in the middle of it.</p>
+                                <h3>Northern and Western Plains</h3>
+                                <p>Rain decides the grazing, and dry years leave sheep with poor pasture.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Brother-in-Law</h3>
-                                <p>He buys whatever's shining. Don't be him.</p>
+                                <h3>East and South</h3>
+                                <p>Irrigated valleys give fodder for more of the year, but summers can be very hot.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Discuss, Try</h2>
+      <h2>Order of Work<br>for Every Farm</h2>
       <p>
-        What would you have done?
+        Supplements come after the basics.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Fodder</h3>
         <p>
-          Hear what the keeper's seen with the animals.
+          Save hay, straw and residues for the number of animals kept.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Discuss</h3>
+        <h3>Step 2: Health</h3>
         <p>
-          Weigh feed, health and purse together.
+          Arrange vaccines and worm control through the veterinary service.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Try</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          Change one thing, and tell the others.
+          Correct one known shortage for a set group and period.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Happening in Your Story?</h2>
-                <p>Chapter one: it's February, the straw's nearly gone, and the brother-in-law comes home with a red tin. An animal feed supplements manufacturer in Afghanistan's market would like to turn back a page. Was there hay in autumn? Lucerne, dried in the shade so that the leaves stay on? Did somebody sell two old sheep in October, so that there's enough for the other eight?</p>
-                <p>That's the main plot. Wheat straw, chopped, a bit of lucerne, bran, cottonseed cake where it's available. Water that isn't frozen. Vaccines through the veterinary field unit, against pox, anthrax, enterotoxaemia, small ruminant plague. Deworming in spring and autumn.</p>
-                <p>A supplement has a small speaking part. Phosphorus and salt for those on straw, energy for a ewe with twins, vitamins for hens in winter. One, with a reason.</p>
-                <p>Before any order the buyer checks with their own advisers whether trade's lawful and possible: rules, sanctions, bank, insurance, transport. We look separately at whether we can accept it. Nobody here gives advice on that.</p>
-                <p>If you need proof that an item's halal ask for each one, before you order.</p>
-                <p>Horses, camels, donkeys, dogs: not on our labels.</p>
-                <p>Quiet! In the yard everyone's sitting round the wireless, there's a crackle. In it the uncle's speaking, he's sitting behind the curtain with a funnel. Dear listeners! Today: eleven powders! The sheep, that's the nephew in a wool hat, is listening with his mouth open, his tummy's rumbling louder than the funnel. Other programme, says the grandmother. She turns the knob, that's the uncle's nose. Crackle. Now the girl's talking: once upon a time there was a sheep that had nothing but straw. And then? asks the nephew. Then the leaves came. She pushes a bundle over to him. And then? Then the vet looked at its feet and at its eyes, and she found just one thing. How exciting, says the uncle behind the curtain. A spoonful of it in the bran, up to the harvest. To be continued tomorrow. Nobody gets up. What would you have done? asks the aunt. They talk about it until the stars are out. One actress had played the clever grandmother in such a serial for twenty years, just with her voice. On a bus somebody recognised it when she asked for a ticket. The whole bus went quiet. An old farmer got up from his seat. You told me about the cow, he said, that time. She didn't remember. He put his hand on his heart. She's still alive, he said.</p>
-                <p>With a small part: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements come in chapter four. Where are you now?</p>
+                <h2>Matching Supplements to Regions and Seasons</h2>
+                <p>A product that suits a dairy cow in an irrigated valley may be of little use to a flock on dry steppe. An animal feed supplements manufacturer in Afghanistan's market therefore needs to know the region, altitude and main fodder. Lucerne brings protein and calcium. Wheat straw brings bulk but few minerals. Dry grazing changes from green to poor within weeks. These differences decide which supplement has a purpose.</p>
+                <p>Farm families often feel the shortage from January to March. Stores are low, snow or cold stops grazing, and many ewes are pregnant. Good planning begins in summer, when lucerne can be dried and crop residues collected. Selling a few animals in autumn may protect the rest. Supplements can then add minerals or vitamins to a ration that already gives enough bulk and energy.</p>
+                <p>Mobile herds need another approach. Families that move between winter lowlands and summer mountain pasture carry everything with them. Products must be light, closed tightly and easy to measure. Heavy sacks are better placed at a winter base. Water points, rest days and vaccination before the move have more effect than any powder.</p>
+                <p>Settled villages can share costs. A cooperative may buy minerals, bran and cake together, use one scale and ask a veterinary field unit to visit on a fixed day. Good records from ten households also show whether a product was worthwhile. One person should be responsible for the store and the batch list.</p>
+                <p>Buyers must check law, sanctions, banking, insurance and transport with their own advisers before an order. We also decide separately whether we can accept it. The importer then confirms product class, permits and label. If halal evidence is required, please request it for each item.</p>
+                <p>Disease needs a different answer from hunger. Anthrax, sheep pox, foot-and-mouth disease and peste des petits ruminants are matters for vaccination and veterinary control. Animals with fever, mouth sores or sudden weakness should be kept apart and reported, not treated with a supplement.</p>
+                <p>The most common starting points are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens and broilers. Used in this way, animal feed supplements fill a small but clear gap in the local ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Afghanistan</h2>
-                <p>Winter feed in hand, species, head, what's been vaccinated: an animal feed supplements supplier in Afghanistan listens to that first.</p>
-                <p>Field units already sit in the villages. Animal feed supplements could be explained there, in a sentence, along with the spring vaccines.</p>
-                <p>Dry, shut, off the floor.</p>
-                <p>In the same serial:</p>
+                <p>Please name the province or region, the species, the main winter feed and the yearly quantity. An animal feed supplements supplier in Afghanistan can give useful information only when these facts are known.</p>
+                <p>Buyers for several provinces may need more than one product plan. Animal feed supplements for irrigated districts and dry grazing areas should be listed separately, even if some items are the same.</p>
+                <p>Protect village stores from snowmelt, mice and direct sun.</p>
+                <p>Options by animal and purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>In your own voice: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills and cooperatives may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Afghanistan</h2>
-                <p>Goods are made at one site in India and tested by batch. If you need an animal feed supplements exporter in Afghanistan, first come the legal checks by buyer and importer, then ours, then a price.</p>
-                <p>To be continued: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>And then? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Products are made only in India and are released after batch testing. Companies that need an animal feed supplements exporter in Afghanistan should complete the legal and practical checks before asking us to reserve production.</p>
+                <p>The necessary documents are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which region do you serve? <a href="../contact-us.php" title="Contact Us">Send us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My sheep only get straw in winter. What's first?</span>
+                        <span>What helps sheep that eat only straw in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some lucerne or cake, water that isn't frozen, fewer mouths, and salt with minerals.</p>
+                        <p>Better feed first, such as some lucerne, bran or cake, with clean water. Salt and suitable minerals come next.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you confirm we may import?</span>
+                        <span>Can you confirm that we may import?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal feed supplements supplier in Afghanistan has to leave that to the buyer's own advisers.</p>
+                        <p>No. An animal feed supplements supplier in Afghanistan has to leave that decision to the buyer's own advisers and the importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a price?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Afghanistan with those.</p>
+                        <p>The species, item, volume and importer, with your completed checks. Contact us as an animal feed supplements exporter in Afghanistan.</p>
                     </div>
                 </div>
             </div>
@@ -322,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "My sheep only get straw in winter. What's first?",
+      "name": "What helps sheep that eat only straw in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some lucerne or cake, water that isn't frozen, fewer mouths, and salt with minerals."
+        "text": "Better feed first, such as some lucerne, bran or cake, with clean water. Salt and suitable minerals come next."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you confirm we may import?",
+      "name": "Can you confirm that we may import?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal feed supplements supplier in Afghanistan has to leave that to the buyer's own advisers."
+        "text": "No. An animal feed supplements supplier in Afghanistan has to leave that decision to the buyer's own advisers and the importer."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a price?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Afghanistan with those."
+        "text": "The species, item, volume and importer, with your completed checks. Contact us as an animal feed supplements exporter in Afghanistan."
       }
     }
   ]

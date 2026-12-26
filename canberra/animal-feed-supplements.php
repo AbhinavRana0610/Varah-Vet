@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Canberra | Varah";
-  $description = "Animal feed supplements from India for Canberra importers, rural stores, cattle, sheep, horse and poultry owners, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Canberra importers, rural stores and sheep, cattle, goat and poultry farms, supplied by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Canberra,Animal feed supplements supplier in Canberra,Animal feed supplements exporter in Canberra,Third party manufacturing of animal feed supplements in Canberra,Private label animal feed supplements in Canberra,Veterinary feed supplements Canberra";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Canberra</h1>
-                    <p class="vpro-product-subtitle">The Kangaroo Has Right of Way on the Roundabout</p>
+                    <p class="vpro-product-subtitle">Supplements for Tableland Sheep, Beef, Goat and Poultry Farms Around the ACT</p>
 
                     <div class="vpro-product-features">
-                        <p>In no other capital does wildlife stand on the median strip at dusk and watch public servants drive home. They go round once, twice, and wave to colleagues going the other way. Roundabouts reward people who know their exit. For importers, rural stores and farms that need an animal feed supplements manufacturer in Canberra, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>The Australian Capital Territory is a small farming area surrounded by the grazing country of Yass, Goulburn, Braidwood and the Monaro. Frosty winters, dry summers and acid soils shape what stock can eat there. For importers, rural stores and farms that need an animal feed supplements manufacturer in Canberra, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, produce stores and farm groups</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, horses and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, with ingredients declared in full</li>
-                            <li><i class="fas fa-check"></i> For big runs and five-acre blocks alike</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Ingredient and origin details for the importer</li>
+                            <li><i class="fas fa-check"></i> Packs for grazing properties and small blocks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Which Exit?</h2>
-                    <p class="vpro-science-desc">Indicate, please.</p>
+                    <h2 class="vpro-science-title">The Tableland Feed Year</h2>
+                    <p class="vpro-science-desc">Each season leaves a different gap in the diet.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Exit</h3>
-                                <p>Better pasture. Usually this one.</p>
+                                <h3>Winter</h3>
+                                <p>Frost slows pasture growth, so ewes and cows depend on saved feed, hay or grain.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Exit</h3>
-                                <p>A vet. If anyone is ill.</p>
+                                <h3>Spring</h3>
+                                <p>Growth is rapid and clover is rich, which brings bloat and scouring risks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Exit</h3>
-                                <p>A supplement. With a reason.</p>
+                                <h3>Summer and Autumn</h3>
+                                <p>Dry grass is low in protein, and the autumn rain may arrive late.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Slow Down,<br>Look, Exit</h2>
+      <h2>From Paddock Check<br>to Purchase</h2>
       <p>
-        Roos at dusk.
+        Use this order before spending money on any additive.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Slow Down</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Do not buy on the first lap.
+          Score the condition of stock and estimate the feed left in each paddock.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          At paddock, trough and stock.
+          Send feed, soil or dung samples where the cause is unclear.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Exit</h3>
+        <h3>Step 3: Select</h3>
         <p>
-          When the sign is clear.
+          Choose one product for the confirmed need and set a finish date.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Biosecurity Comes Before the Brochure</h2>
-                <p>Australia guards its borders against animal disease as few others do, and with good reason. An animal feed supplements manufacturer in Canberra's market has to put that first. Whether a feed product from overseas may enter, under what permit, with which ingredients and certificates, is a question for the importer and the responsible authorities before an order, a sample or even a parcel is sent. We provide composition, origin of raw materials, process details and tests. We never write that something is allowed because it was allowed elsewhere.</p>
-                <p>The country makes plenty of good loose licks and mixes itself. So the honest question is what an imported product would add. A particular herbal formula, a private brand, a niche. If there's no answer, buy local and spend the freight on fencing.</p>
-                <p>Around the capital there are merino runs on the tablelands, beef on the coast side, and lifestyle blocks where three alpacas have more jackets than the owner. Rural stores talk to all of them on the same morning. Each needs another sentence.</p>
-                <p>Heat in a tin shed at forty degrees ruins vitamins faster than time does. Store low, shaded, and rotate.</p>
-                <p>A supplement can't stand in for a vet, drenching plan or hay in a drought.</p>
-                <p>Drive the roundabout. Put a hay bale in the middle of the yard, chalk three exits around it, and let everybody with a feed question ride round on whatever's to hand, a quad, a bicycle, a small child on a goat. Rule one: at least three laps before you turn off. On each lap somebody at the edge calls out one question. What's the grass like? Lap one. When was the last egg count? Lap two. Is any beast crook? Lap three. The man from the block down the road, who'd come for a tub with a horse on it, slows down after lap two. He hasn't got an egg count. His hat's fallen off, too. On the third lap he takes exit one, which leads to the rack with the soil test bags, and looks relieved. His neighbour carries on for a fourth lap because she likes it. Then she takes exit three: her goats are on dry hay, they're healthy, they've been tested, and there's zinc missing. She knew that before she'd set off, she says, but it was nice to be asked. By smoko eleven people have been round. Two went out by the third exit, eight by the first, and one straight to the vet, on foot, quickly. In the evening a kangaroo's standing beside the bale. It looks left, looks right and hops across the middle.</p>
-                <p>Graziers head for <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, dairies for <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, chook owners for <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Take the animal feed supplements exit once you've read the sign. Your indicator's still on, by the way.</p>
+                <h2>Choosing Supplements in the Capital Region</h2>
+                <p>Rural stores around the capital serve two very different groups. One runs Merino or beef cattle on several hundred hectares, and the other keeps a few goats or hens on a small block. An animal feed supplements manufacturer in Canberra's market should offer both groups clear directions, a dose per head and a pack that will be finished while it is still fresh.</p>
+                <p>Winter is the main test of a grazing plan here. Nights below zero are common, and pasture grows very little from June to August. Many farms lamb or calve at the end of that period, when demand is at its highest. Energy and protein are therefore the first concern. A mineral or vitamin product cannot make up for an empty paddock.</p>
+                <p>Pasture type matters as much as quantity. Native grasses keep some value through dry weather but are low in protein once mature. Improved paddocks of phalaris and subterranean clover produce more, although phalaris can cause staggers and clover can cause bloat. Knowing which plants the animals are eating helps an adviser decide whether a supplement is needed at all.</p>
+                <p>Australia already produces good licks, pellets and loose mixes. An imported item should offer something specific, such as a herbal formula, a private brand or a pack size that local makers do not supply. Buyers should compare nutrients per kilogram and cost per animal per day. If a local product does the same work for less, it is the better choice.</p>
+                <p>Biosecurity must be settled before price. The importer needs to establish whether each feed product may enter, on what conditions, and whether its ingredients or claims bring it under veterinary chemical rules. This applies to samples as well. National departments have their offices in Canberra, but the procedure is the same for every Australian importer.</p>
+                <p>Hobby farms often need advice more than products. Overgrazing, worms and poor water are frequent causes of thin animals on small blocks. A store that asks about stocking rate, drenching history and hay quality will solve more problems than one that sells the first tub on the shelf. Sheep also need protection from products containing too much copper.</p>
+                <p>Breeding stock can start with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, mixed grazing farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and egg producers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are most useful when the shortage is known, the ration has been checked and somebody has agreed to measure the result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Canberra</h2>
-                <p>Give an animal feed supplements supplier in Canberra the species, the job, the importer and any permit conditions already known. With that we can say early if it's worth going on.</p>
-                <p>Don't ask for samples by post before the importer has cleared it. Animal feed supplements in an envelope are biosecurity goods as well.</p>
-                <p>Have every ingredient listed, herbs with their botanical names.</p>
-                <p>Exits on the map:</p>
+                <p>Please send the district, species, number of animals and present feed. An animal feed supplements supplier in Canberra can then point to the relevant items and leave out those that do not fit.</p>
+                <p>Produce stores can group the range by animal instead of by brand. Animal feed supplements are easier to choose when cattle, sheep and poultry packs have separate shelves and separate feeding cards.</p>
+                <p>Protect stock from summer heat in metal sheds, and keep liquids away from frost.</p>
+                <p>Product pages by type of animal:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For a tested mineral gap.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                 </div>
-                <p>Rural store groups may want to see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Store groups can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Canberra</h2>
-                <p>Manufacture, tests and batch files are ours; permits, inspection and sale are your importer's. If you need an animal feed supplements exporter in Canberra, start with the permit question.</p>
-                <p>The rest of the route's on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many laps did it take? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production, testing and packing are carried out in India. The importer handles permits, inspection and sale. When you ask for an animal feed supplements exporter in Canberra, please include any permit conditions you already know.</p>
+                <p>Freight, documents and packing are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss a product for your district, <a href="../contact-us.php" title="Contact Us">send us an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often better pasture, water and worm control help more. Contact us as an animal feed supplements exporter in Canberra if a tested gap remains.</p>
+                        <p>Better pasture, clean water and worm control often help more. Contact us as an animal feed supplements exporter in Canberra if a tested gap remains.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "Do hobby farms need supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often better pasture, water and worm control help more. Contact us as an animal feed supplements exporter in Canberra if a tested gap remains."
+        "text": "Better pasture, clean water and worm control often help more. Contact us as an animal feed supplements exporter in Canberra if a tested gap remains."
       }
     }
   ]

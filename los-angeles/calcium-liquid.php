@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Los Angeles | Varah Healthcare";
-  $description = "Calcium liquid from India for Los Angeles importers, dairies, vets, layer farms and feed stores from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Los Angeles importers and California dairies. Varah Healthcare offers Calcium Gold and Calcium Xtrapower for selected cows.";
   $keyword = "Calcium Liquid manufacturer in Los Angeles,Calcium Liquid supplier in Los Angeles,Calcium Liquid exporter in Los Angeles,Third party manufacturing of calcium liquid in Los Angeles,Private label calcium liquid in Los Angeles";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Los Angeles</h1>
-                    <p class="vpro-product-subtitle">Under the Bed Stands a Bag With Water, a Torch and Sensible Shoes</p>
+                    <p class="vpro-product-subtitle">Two Oral Calcium Products for Calving Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>The ground here moves a little nearly every day. Usually the cups just clink. Still, everybody's meant to have a bag: three days' water, batteries, a list of phone numbers, shoes because of the broken glass. When it comes there's no time to look for anything. For dairies, vets, layer farms, feed stores and importers that need a calcium liquid manufacturer in Los Angeles, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On a large California dairy, several cows may calve in one day. Staff need to know which animals qualify for oral calcium and where the product is kept. VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India to dairies, egg farms, clinics and importers looking for a calcium liquid manufacturer in Los Angeles. Both contain vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Packed beforehand, not looked for afterwards</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 liters</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Bed</h2>
-                    <p class="vpro-science-desc">Shoes on first.</p>
+                    <h2 class="vpro-science-title">Preparing the Calving Area</h2>
+                    <p class="vpro-science-desc">Everything should be ready before the first cow arrives.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fault</h3>
-                                <p>Which cows are over it?</p>
+                                <h3>Risk List</h3>
+                                <p>Show age, body condition and earlier calcium problems for each cow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bag</h3>
-                                <p>Bottle, list, number, torch.</p>
+                                <h3>Dosing Equipment</h3>
+                                <p>Keep a clean drenching gun, measure and spare light together.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shake</h3>
-                                <p>Calving. Now act by the plan.</p>
+                                <h3>Emergency Contact</h3>
+                                <p>Display the veterinarian's number where every worker can see it.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Map,<br>Pack, Drill</h2>
+      <h2>Oral Calcium<br>Step by Step</h2>
       <p>
-        Drop, cover, hold on.
+        Safety checks come before the dose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Map</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Mark cows at risk early.
+          Confirm that the cow stands steadily and responds to people.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pack</h3>
+        <h3>Step 2: Test Swallowing</h3>
         <p>
-          One box by the calving pen.
+          Do not continue if she drools, chokes or cannot swallow.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drill</h3>
+        <h3>Step 3: Give and Note</h3>
         <p>
-          Practise it with everyone.
+          Use the label amount and enter the time in the record.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Know Where the Fault Runs</h2>
-                <p>Nobody can forecast the hour, but the line's well known. With fresh cows it runs through those with three calvings and more, the high milkers, the fat ones, and those that went down last time. A calcium liquid manufacturer in Los Angeles's market would like you to have that map on the wall before you buy a bottle.</p>
-                <p>Then build so that not much falls over. Low-potassium forage in the close-up pen, which isn't easy with so much alfalfa about. A diet with the right balance of salts, checked by urine pH, magnesium, room, shade. That's the steel in the walls, and a nutritionist does the calculating.</p>
-                <p>For the cows on the map a dose by mouth soon after calving may be part of the vet's plan, as long as she's up and swallows properly. Label amount, label interval, end.</p>
-                <p>Down, cold, head on her flank: call the vet, prop her up, keep her in the shade, and nothing by mouth.</p>
-                <p>In the US a product for milk fever quickly counts as a drug. Which words are allowed, and if Shatavari and Jivanti have a legal basis in cattle feed at all, is a question for the importer.</p>
-                <p>For hens: age, heat, water, disease, coarse shell in the afternoon, then the label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12 and phosphorus.</p>
-                <p>Hold a drill. Somebody shakes the kitchen table at an hour that's been announced to nobody, so that the spoons jump, and calls out: number 2207, calved ten minutes ago, she's swaying! Stopwatch. The night man gets up and runs, in his socks. Shoes! he hears. Back again. Where's the bottle? In the office. The office's locked. Who's got the key? The day man, and he's in bed in the next town. Two minutes gone. The torch flickers and goes out. The vet's number's in the phone, and the phone's charging in the parlour. Four minutes ten, and he's standing in front of 2207, played by a wheelbarrow, with nothing in his hands. The next day there's a box by the pen, red, unlocked: two bottles with their labels facing outwards, a dosing gun that's been washed, a torch that's been tested, a pencil, the list with the cows, the number on the lid in big figures. A week later the table shakes again. Fifty-one seconds, in shoes! He reads the label out loud, asks if she can swallow, and the wheelbarrow nods. Check the box on the first of every month, for people take torches. Out in the hills there are instruments that note down each tremor with a fine needle. Most people have never felt any of them.</p>
-                <p>The steel in the walls is at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, eggshells are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid lies in the red box. How many seconds do you need?</p>
+                <h2>Calcium Management on California Dairies</h2>
+                <p>Older cows and high producers carry the greatest risk of low calcium around calving. Overweight cows and those with previous milk fever also need attention. A dairy that approaches a calcium liquid manufacturer in Los Angeles should already have a written list of risk groups, because routine dosing of every cow can waste labor while serious cases are missed.</p>
+                <p>Alfalfa is widely used in California, yet it is often unsuitable for close-up cows because of its calcium and potassium. The nutritionist may use straw, corn silage or selected low-potassium hay instead. Magnesium is important in this group. If a diet with anionic salts is used, urine pH should be tested regularly in several cows.</p>
+                <p>The veterinarian may recommend an oral product soon after calving for selected cows. Keep the head in a natural position and give the liquid without hurry. A second dose should follow only when the label or protocol calls for it. Cows can still become sick afterwards, so check temperature, appetite, manure and udder in the first days.</p>
+                <p>Milk fever is an emergency when a cow lies down with cold ears, a dry nose or her head turned toward the flank. Give her nothing by mouth. Prop her on her chest, provide shade and call the veterinarian. Intravenous treatment requires training, slow infusion and careful heart monitoring.</p>
+                <p>Egg farms should review the complete layer diet before using a liquid. Calcium particle size, available phosphorus, vitamin D3, hen age and heat all influence shells. Coarse limestone eaten later in the day remains available through the night. Use a liquid product only for hens named on the label and for the stated period.</p>
+                <p>Calcium Gold has 6000 mg calcium in 100 ml. Calcium Xtrapower has 3000 mg in the same volume. Shatavari and Jivanti are included in both, which means the importer must check their status for the intended species. A product promoted for milk fever may be regulated as a drug, so claims need careful review.</p>
+                <p>Close-up feeding is supported by information under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and shell topics are listed with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is most useful when the herd plan states who may receive it, who gives it and when a veterinarian must be called.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Los Angeles</h2>
-                <p>For how many cows on the map should a calcium liquid supplier in Los Angeles reckon? Say it per month, and say what the close-up pen eats.</p>
-                <p>Layer farms and feed stores order separately. Calcium liquid with a cattle label hasn't got any business in a hen's drinker.</p>
-                <p>Store it cool, away from a tin roof.</p>
-                <p>Also in the box:</p>
+                <p>Please mention monthly calvings, herd age and the percentage of cows that receive oral calcium now. A calcium liquid supplier in Los Angeles can then prepare a quotation for suitable volumes.</p>
+                <p>Large containers reduce plastic waste on busy farms, but they need a clean pump or measure. Calcium liquid in smaller bottles is easier for clinics and family dairies to handle.</p>
+                <p>Do not keep opened containers beyond the period given on the label.</p>
+                <p>Related items for cows and layers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Dairy suppliers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Distributors may arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Los Angeles</h2>
-                <p>Legal class, herbs, species and wording are cleared by the importer before the first bottle. If you need a calcium liquid exporter in Los Angeles, we'll begin with the ingredient list.</p>
-                <p>The evacuation route leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who had the key? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Weight, leakage and heat have to be considered in liquid freight. Importers that require a calcium liquid exporter in Los Angeles can ask us for drum size, cap type, carton details and storage limits.</p>
+                <p>For the paperwork sequence, open <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To discuss dairy or layer use, <a href="../contact-us.php" title="Contact Us">send us a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Label-ready product cleared for use, clean dosing gun, light, list of cows at risk, vet's number and pencil.</p>
+                        <p>A clean dosing gun, light, risk list, veterinarian's number, pencil and any product that has been cleared for use.</p>
                     </div>
                 </div>
 
@@ -295,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That is a matter for vet and label. A calcium liquid supplier in Los Angeles should not advise it across the board.</p>
+                        <p>That depends on the veterinarian and the label. A calcium liquid supplier in Los Angeles should not advise it for the whole herd.</p>
                     </div>
                 </div>
 
@@ -305,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Up to 20 litres. Contact us as a calcium liquid exporter in Los Angeles with calvings per month.</p>
+                        <p>Yes, up to 20 liters. Contact us as a calcium liquid exporter in Los Angeles with your calvings per month.</p>
                     </div>
                 </div>
             </div>
@@ -323,7 +322,7 @@
       "name": "What belongs in a calving box?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Label-ready product cleared for use, clean dosing gun, light, list of cows at risk, vet's number and pencil."
+        "text": "A clean dosing gun, light, risk list, veterinarian's number, pencil and any product that has been cleared for use."
       }
     },
     {
@@ -339,7 +338,7 @@
       "name": "Can every fresh cow get a dose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That is a matter for vet and label. A calcium liquid supplier in Los Angeles should not advise it across the board."
+        "text": "That depends on the veterinarian and the label. A calcium liquid supplier in Los Angeles should not advise it for the whole herd."
       }
     },
     {
@@ -347,7 +346,7 @@
       "name": "Do you sell large packs for dairies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Up to 20 litres. Contact us as a calcium liquid exporter in Los Angeles with calvings per month."
+        "text": "Yes, up to 20 liters. Contact us as a calcium liquid exporter in Los Angeles with your calvings per month."
       }
     }
   ]

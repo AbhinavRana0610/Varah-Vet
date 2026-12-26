@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements in Ulaanbaatar | Varah";
-  $description = "Growth promoter supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers a poultry liquid and Calf Expert for growers and importers.";
+  $description = "Growth promoter supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert for broiler and calf farms.";
   $keyword = "Growth Promoter Supplements manufacturer in Ulaanbaatar,Growth Promoter Supplements supplier in Ulaanbaatar,Growth Promoter Supplements exporter in Ulaanbaatar,Third party manufacturing of growth promoter supplements in Ulaanbaatar,Private label growth promoter supplements in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">A Child's Hair Isn't Cut Until It's Three or Four, Then All the Relatives Come, Each One Snips Off a Lock With Scissors Tied With a Ribbon, and Gives the Child a Lamb</p>
+                    <p class="vpro-product-subtitle">Separate Nutritional Products for Broilers and Calves in Cold Conditions</p>
 
                     <div class="vpro-product-features">
-                        <p>Until then he runs about looking like a little haystack, and nobody knows if he's a boy or a girl. That's intentional. The first years are the dangerous ones, you don't make a fuss. Then the day's there. Uncle, aunt, the neighbour from the third valley. Snip. He sits quite still on a cushion. By evening he's got short hair and eleven sheep. For broiler growers, calf rearers, vets, shops and importers that need a growth promoter supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Early growth depends on survival, warmth and enough feed, especially when birds and calves are raised through a Mongolian winter. A nutritional liquid can assist at a later point, provided the species is correct. For broiler growers, calf rearers, vets and importers that need a growth promoter supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers a nutrient liquid for poultry and herbal Calf Expert for calves.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> First get them through</li>
+                            <li><i class="fas fa-check"></i> Amino acid and vitamin liquid only for poultry</li>
+                            <li><i class="fas fa-check"></i> Herbal Calf Expert only for calves</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in the formulas</li>
+                            <li><i class="fas fa-check"></i> Name and product class confirmed by the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On a Cushion, Sitting Still</h2>
-                    <p class="vpro-science-desc">Snip.</p>
+                    <h2 class="vpro-science-title">Growth Needs by Species</h2>
+                    <p class="vpro-science-desc">The two products are not interchangeable.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Haystack</h3>
-                                <p>The first weeks. No fuss, just care.</p>
+                                <h3>Broilers</h3>
+                                <p>Need stable heat, dry litter and a complete diet before extra amino acids.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Relatives</h3>
-                                <p>Milk, warmth, water, vet. Each gives a bit.</p>
+                                <h3>Dairy Calves</h3>
+                                <p>Need sufficient milk, clean starter and draught-free housing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lambs</h3>
-                                <p>Growth. A present, once they've got there.</p>
+                                <h3>Native Calves</h3>
+                                <p>Need a fair share of the dam's milk before the family takes its part.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shield,<br>Wait, Give</h2>
+      <h2>Protect Growth<br>From the First Day</h2>
       <p>
-        Everyone brings something.
+        Early losses are difficult to recover.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shield</h3>
+        <h3>Step 1: Dry and Warm</h3>
         <p>
-          Keep cold, wet and germs away at first.
+          Remove birth fluids or prepare a heated brooder.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Feed Early</h3>
         <p>
-          Don't push before gut and lungs are ready.
+          Give colostrum to calves and starter to chicks without delay.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give</h3>
+        <h3>Step 3: Check Weekly</h3>
         <p>
-          Raise feed step by step from then on.
+          Compare weight, appetite and illness within each group.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Has It Got Through Yet?</h2>
-                <p>A calf that's born in March at minus twenty doesn't need a growth promoter, it needs a towel. A growth promoter supplements manufacturer in Ulaanbaatar's market begins with that. Rub it dry, ears first, they freeze off. A sack as a coat. Colostrum within two hours, three to four litres, warm. In the tent beside the stove for a night, if there's nowhere else.</p>
-                <p>With native herds people milk the mother and the calf gets the remainder. Leave it at least half in the first two months. On the dairy farms six litres and more, starter, water without ice, straw up to its knees.</p>
-                <p>Then it's got through, and only then do you talk about gain: summer grass, hay from July, some bran, worms dealt with. A calf that comes into its first winter well grown comes out of it as well.</p>
-                <p>Beside that, for days, like a lock with a ribbon: for calves Calf Expert, herbal with vitamins and minerals, 500 ml and 1 litre. For poultry a nutrient liquid with soya protein hydrolysate, amino acids and vitamins. Neither lists an antibiotic or a hormone.</p>
-                <p>Name and class the importer clears up with the authority.</p>
-                <p>Lambs, kids, foals, young camels: not by our labels.</p>
-                <p>Snip! The uncle's got the scissors already. On the cushion lies the calf, that's the nephew, in a brown jumper, he's two hours old, he's soaking wet, he's trembling. Eleven presents! calls the uncle, a saddle, a bell, a book on fattening. Put those scissors down, says the grandmother. Towel. She's rubbing. Ears, ears! The girl's coming with the jug, it's steaming. Drink. The aunt's got a sack with holes in it for the legs. Nobody's allowed to say how pretty he is, that brings bad luck. So ugly, whispers the uncle, and strokes him. Days. The vet's dipping a small spoon in, for the first twelve, by the bottle, that's a quarter of a snip. Weeks. He drinks, he sleeps, he's coughing once, everybody jumps up. In June he comes out. He's standing in the sun, he shakes himself. Now, says the grandmother, and she's got a ribbon round the scissors. At one such party an old neighbour was the last in the row, he had nothing any more, the winter had taken his whole flock. He cut off a lock, a very small one. I owe you a lamb, he said to the child. Seventeen years later a young man was standing in front of a tent, with one under each arm. You owe me one, he said, so I thought I'd bring it along.</p>
-                <p>Until the scissors: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are twelve small spoons. Has yours got a coat?</p>
+                <h2>Nutrition for Calves and Broilers in Winter</h2>
+                <p>Clear language matters because one product name can suggest several uses. A growth promoter supplements manufacturer in Ulaanbaatar's market should separate poultry and calves at the start of every enquiry. Birds receive a liquid made with soya protein hydrolysate, amino acids and vitamins. Calves have their own herbal product, Calf Expert, which adds vitamins and minerals and is packed in 500 ml and 1 litre bottles.</p>
+                <p>A newborn calf in deep frost can lose heat faster than it produces it. Dry the coat, protect ears and feet, and move the calf to a sheltered bed. Colostrum should be given as early as possible, with the amount based on body weight. A cold calf that cannot swallow needs veterinary help before feeding.</p>
+                <p>Milk is valuable to herder families, yet the calf's growth depends on it. Leaving enough milk during the first two months supports the animal that must survive the next winter. Hay and clean water can be introduced early. Growth products should not be used to excuse a milk share that is too small.</p>
+                <p>Dairy calves in shared housing need dry bedding, individual feeding equipment and fresh air above their backs. Diarrhoea requires fluids, warmth and separation from healthy calves. Seek veterinary care for weakness, fever or blood. Calf Expert can be discussed for a stable calf after its condition and full diet have been reviewed.</p>
+                <p>Broilers use energy to keep warm if the house temperature falls. They may eat more and gain less, which looks like a feed problem. Check temperature at bird level before adding amino acids. When the ration truly needs support, the poultry liquid can be given for a limited period through clean equipment.</p>
+                <p>The importer must ask whether the name growth promoter is accepted and which claims require evidence. Formula details should support that discussion. We recommend neutral wording that describes nutrients and species. The label should also state that Calf Expert is for calves and that the poultry liquid is only for birds.</p>
+                <p>Guidance on younger and older birds is found under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Older calves can continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements should be assessed by regular weighing, animal health and total cost during the same period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Ulaanbaatar</h2>
-                <p>How many of last spring's calves got through? A growth promoter supplements supplier in Ulaanbaatar asks for that figure before weights. For birds heating and litter.</p>
-                <p>Shops might pack towel, iodine and bottle teat together. Growth promoter supplements could lie next to it.</p>
-                <p>Two shelves, frost-free.</p>
-                <p>From the same relatives:</p>
+                <p>Please divide your enquiry into birds and calves, with monthly numbers for each. A growth promoter supplements supplier in Ulaanbaatar can then provide the right directions and avoid a mixed order.</p>
+                <p>Farm shops should keep a sample label for each product at the counter. Growth promoter supplements can be explained more clearly when the customer sees the species first.</p>
+                <p>Neither liquid should be left in a vehicle overnight during winter.</p>
+                <p>Feeding support for the next age group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>The permitted name gets its ribbon through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A product with a clear local name can be planned under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Ulaanbaatar</h2>
-                <p>Both are liquids, so they belong on the summer transport, for calves next March. If you need a growth promoter supplements exporter in Ulaanbaatar, that's nine months of thinking ahead.</p>
-                <p>With a ribbon: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Snip? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Documents have to be reviewed for each formula. If you need a growth promoter supplements exporter in Ulaanbaatar, request separate specifications for poultry and calves and mark the importer's preferred product name.</p>
+                <p>Transport conditions are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which young animals do you raise? <a href="../contact-us.php" title="Contact Us">Write with the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do I do with a chilled calf?</span>
+                        <span>What should be done with a chilled calf?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry it, warm it slowly, and once it can swallow warm colostrum. If it's limp or cold in the mouth, a vet.</p>
+                        <p>Dry it, warm it gradually and call a vet if it is limp or cannot suck. Give warm colostrum only when it can swallow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much milk can I take from a native cow?</span>
+                        <span>How much milk should remain for a native calf?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the first two months leave the calf at least half. It'll pay you back in autumn.</p>
+                        <p>Leave a generous share, particularly in the first two months. A local adviser can judge the amount from the dam's yield and the calf's growth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use Calf Expert for lambs?</span>
+                        <span>May lambs receive Calf Expert?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it's for calves. A growth promoter supplements supplier in Ulaanbaatar shouldn't guess at a dose.</p>
+                        <p>No, it is intended for calves. A growth promoter supplements supplier in Ulaanbaatar should not estimate a dose for another species.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I order?</span>
+                        <span>When should liquid products be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In spring, to arrive before the frost. Contact us as a growth promoter supplements exporter in Ulaanbaatar.</p>
+                        <p>Plan for arrival outside the hardest frost. Contact us as a growth promoter supplements exporter in Ulaanbaatar to compare production and storage needs.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do I do with a chilled calf?",
+      "name": "What should be done with a chilled calf?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry it, warm it slowly, and once it can swallow warm colostrum. If it's limp or cold in the mouth, a vet."
+        "text": "Dry it, warm it gradually and call a vet if it is limp or cannot suck. Give warm colostrum only when it can swallow."
       }
     },
     {
       "@type": "Question",
-      "name": "How much milk can I take from a native cow?",
+      "name": "How much milk should remain for a native calf?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the first two months leave the calf at least half. It'll pay you back in autumn."
+        "text": "Leave a generous share, particularly in the first two months. A local adviser can judge the amount from the dam's yield and the calf's growth."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use Calf Expert for lambs?",
+      "name": "May lambs receive Calf Expert?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it's for calves. A growth promoter supplements supplier in Ulaanbaatar shouldn't guess at a dose."
+        "text": "No, it is intended for calves. A growth promoter supplements supplier in Ulaanbaatar should not estimate a dose for another species."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I order?",
+      "name": "When should liquid products be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In spring, to arrive before the frost. Contact us as a growth promoter supplements exporter in Ulaanbaatar."
+        "text": "Plan for arrival outside the hardest frost. Contact us as a growth promoter supplements exporter in Ulaanbaatar to compare production and storage needs."
       }
     }
   ]

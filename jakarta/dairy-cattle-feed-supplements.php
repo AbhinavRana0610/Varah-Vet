@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Jakarta | Varah";
-  $description = "Dairy cattle feed supplements from India for Jakarta milk co-ops, hill farms, vets and importers from Varah Healthcare: energy, calcium and udder care.";
+  $description = "Dairy cattle feed supplements from India for Jakarta importers, milk processors and West Java farms. Varah Healthcare offers energy and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Jakarta,Dairy Cattle Feed Supplements supplier in Jakarta,Dairy Cattle Feed Supplements exporter in Jakarta,Third party manufacturing of dairy cattle feed supplements in Jakarta,Private label dairy cattle feed supplements in Jakarta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Jakarta</h1>
-                    <p class="vpro-product-subtitle">Wooden Schooners Still Load Sacks by Hand at the Old Harbour</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for West Java Dairy Farms, Milk Processors and Cooperatives</p>
 
                     <div class="vpro-product-features">
-                        <p>In a long row they lie side by side, bows curved like slices of melon. Men with sacks on their shoulders walk up a plank no wider than a foot. It bends, they step in time with it, and nothing falls in the water. For milk co-operatives, hill farms, vets and importers that need a dairy cattle feed supplements manufacturer in Jakarta, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk sold in Greater Jakarta comes partly from dairy farms in the hills of Bogor, Sukabumi and Bandung, where the climate is cooler than on the coast. Many farms are small, land is scarce and good roughage is expensive. For milk processors, cooperatives, dairies and importers that need a dairy cattle feed supplements manufacturer in Jakarta, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For smallholder co-operatives and larger dairies</li>
-                            <li><i class="fas fa-check"></i> For Holstein cows in the hills and in the lowland heat</li>
-                            <li><i class="fas fa-check"></i> For calving, early milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> In step with the plank</li>
+                            <li><i class="fas fa-check"></i> For processors, cooperatives and dairy farms</li>
+                            <li><i class="fas fa-check"></i> For small tie-stall herds and larger barns</li>
+                            <li><i class="fas fa-check"></i> For rations with cut grass and factory by-products</li>
+                            <li><i class="fas fa-check"></i> Energy, calcium, udder and breeding support</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Plank</h2>
-                    <p class="vpro-science-desc">Barefoot grips better.</p>
+                    <h2 class="vpro-science-title">Stages That Need Different Support</h2>
+                    <p class="vpro-science-desc">Group cows by stage, even in a small herd.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Quay</h3>
-                                <p>Grass, carried in daily.</p>
+                                <h3>Dry Period</h3>
+                                <p>Enough forage, correct minerals and good body condition prepare the cow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Plank</h3>
-                                <p>Calving to peak milk. Narrow.</p>
+                                <h3>First 60 Days</h3>
+                                <p>Milk rises faster than appetite, so energy often runs short.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hold</h3>
-                                <p>A cow that is pregnant again.</p>
+                                <h3>Mid Lactation</h3>
+                                <p>Conception, feet and steady intake become the main concerns.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shoulder,<br>Step, Set Down</h2>
+      <h2>Plan the First<br>Eight Weeks</h2>
       <p>
-        Keep the rhythm.
+        Raise feed in steps after calving.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shoulder</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          No more than she can carry.
+          Offer the best roughage and fresh water straight after calving.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Raise feed gradually.
+          Add concentrate gradually over two to three weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Set Down</h3>
+        <h3>Step 3: Assess</h3>
         <p>
-          Check condition, then go on.
+          Score body condition and check appetite before adding fat or energy.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Small Herds, Heavy Loads</h2>
-                <p>Much of the country's milk comes from families with three or four cows in the hills, who cut grass on steep slopes and carry it home on their heads. A dairy cattle feed supplements manufacturer in Jakarta's market should think of these people when it chooses a pack size. A twenty-kilo tub for three cows will be damp before it's half empty.</p>
-                <p>Grass is the bottleneck. In the dry months it gets scarce and stemmy, and then rice straw, maize stover and tofu residue fill the gap. Tofu waste is good protein, but watery and quick to spoil, so use it the same day. Concentrate goes by litres and stage.</p>
-                <p>Many cows are too thin after calving to come in heat. Energy products or bypass fat may help in a ration worked out by an adviser, though an extra armful of young grass and an extra bucket of water often do more.</p>
-                <p>Water is the thing most often forgotten in tie stalls. A cow giving fifteen litres needs far more than two buckets a day.</p>
-                <p>Rubber mats, dry floors, clean cloths and a teat dip protect feet and udders. Our udder product is no antibiotic. Foot-and-mouth and lumpy skin are matters of vaccination and reporting.</p>
-                <p>Walk the plank. Lay a narrow board over two crates and fill three sacks: one with grass, one with concentrate, one with sand. This is the load of a fresh cow in week one, week four and week eight. The volunteer takes the first sack on the shoulder and goes across, everybody counts the steps in time, and it works. Now, at the same moment, you put the second one on top, because milk is going up and people are getting impatient. The board bends. They sway in the middle, and the one who is counting is suddenly counting faster, which doesn't help in the least. Back. How do the men at the harbour do it? One sack, set it down, breathe, the next. So the plan for the fresh cow is written on the board in chalk, a line for every week, how much concentrate, how much grass, how many buckets of water, and by how much it goes up from one line to the next. No line may be skipped. With most it's at about a third, just when the milk is peaking and she's eating too little. If anything from a tin is to be handed to her at this point, then as a handrail on this stretch and not along the entire quay. Tie a string there. If your volunteer reaches the other side and still has breath to complain about the smell of the tofu, the herd will get pregnant too.</p>
-                <p>For the narrowest spot see <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for each day <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are a handrail. She has to walk by herself.</p>
+                <h2>Supporting Dairy Cows Where Forage Is Limited</h2>
+                <p>Small farms near large cities pay heavily for feed, and good grass may have to come from roadsides, plantations or rented plots. A dairy cattle feed supplements manufacturer in Jakarta's market should first ask how much roughage the cows really receive. When the daily amount is too small, extra concentrate can upset the rumen. A supplement has little chance to work in that situation.</p>
+                <p>The dry months make the shortage worse. Rice straw, maize stover and by-products then replace part of the grass. Silage made during the rains gives farmers a reserve, even when it is stored in drums or sealed bags. Cut the material at the right stage, press out the air and open one container at a time.</p>
+                <p>Processors and cooperatives often supply concentrate to their members. Its label should be checked before minerals or vitamins are added, because the same nutrients may already be present. A technical adviser can calculate the complete ration for a typical farm and then suggest one correction. This is cheaper than a different product for every member.</p>
+                <p>Body condition explains many breeding problems. A cow that loses too much weight in early lactation may show weak heat or fail to conceive. Protected fat and other energy products can help within a calculated ration, provided that fibre intake is sufficient. Cows with discharge, fever or repeated failure need a veterinary examination.</p>
+                <p>Tie stalls need dry floors and enough bedding, since cows spend most of the day in one place. Trim hooves regularly, clean the udder with separate cloths and use a teat dip after milking. Mastitis must be diagnosed and treated by a vet. The udder product in our range is a feed supplement and has a supporting role only.</p>
+                <p>Heat stress is greater on lowland farms around the city. Give cool water, increase airflow and feed the largest meal early in the morning or after sunset. A cow that breathes rapidly and leaves her feed needs cooling first. Vitamins or buffers may be considered later by the nutritionist.</p>
+                <p>For the rest of the feeding plan, see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily minerals, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk around calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support. Dairy cattle feed supplements should be tied to a stage and reviewed when the cow moves to the next one.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to smallholder and larger herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Jakarta</h2>
-                <p>Co-operatives can send a dairy cattle feed supplements supplier in Jakarta the number of members, cows per member, fodder by season and the collection route.</p>
-                <p>Small packs with a measuring scoop suit three-cow farms. Dairy cattle feed supplements in large tubs belong on large farms.</p>
-                <p>Train the extension worker first and print the poster afterwards.</p>
-                <p>More on the quay:</p>
+                <p>Processors can share average milk yield, concentrate formula and typical forage of their members. A dairy cattle feed supplements supplier in Jakarta can use this information to suggest a small programme by stage.</p>
+                <p>Family farms need modest pack sizes and a clear daily measure. Dairy cattle feed supplements for larger barns can be packed for weighing and mixing.</p>
+                <p>Keep one feeding chart in each shed and update it on the day a cow calves.</p>
+                <p>Products that complete a dairy programme:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the entire range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-operatives might ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own emblem</a>.</p>
+                <p>Processors may offer members <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Jakarta</h2>
-                <p>Registration, halal evidence, claims and label are the importer's to clear. If you need a dairy cattle feed supplements exporter in Jakarta, tell us herd size and pack size together.</p>
-                <p>The sailing list is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where did it sway? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Before ordering, let the importer review ingredients, registration, halal evidence and the wording of breeding or udder claims. If you need a dairy cattle feed supplements exporter in Jakarta, tell us how many farms and cows the programme should cover.</p>
+                <p>Order planning is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To plan a programme for milk producers, <a href="../contact-us.php" title="Contact Us">send herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Far more than many receive, and more on hot days. Offer it all day long and measure for once how much she drinks.</p>
+                        <p>It depends on milk yield, feed and heat, but free access all day is the safe rule. Two buckets a day are not enough for a cow in milk.</p>
                     </div>
                 </div>
 
@@ -278,21 +278,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why is she not coming in heat?</span>
+                        <span>Why is a cow not coming into heat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often because she is too thin after calving. A dairy cattle feed supplements supplier in Jakarta should ask about condition and feed first.</p>
+                        <p>She may be too thin after calving, or have a uterine or ovarian problem. A dairy cattle feed supplements supplier in Jakarta should ask about condition and a vet check first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a co-operative order small packs?</span>
+                        <span>Can a cooperative order small packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, sizes are agreed with the order. Contact us as a dairy cattle feed supplements exporter in Jakarta with member numbers.</p>
+                        <p>Yes, sizes are agreed with the order. Contact us as a dairy cattle feed supplements exporter in Jakarta with the number of members.</p>
                     </div>
                 </div>
             </div>
@@ -310,7 +310,7 @@
       "name": "How much water does a milking cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Far more than many receive, and more on hot days. Offer it all day long and measure for once how much she drinks."
+        "text": "It depends on milk yield, feed and heat, but free access all day is the safe rule. Two buckets a day are not enough for a cow in milk."
       }
     },
     {
@@ -323,18 +323,18 @@
     },
     {
       "@type": "Question",
-      "name": "Why is she not coming in heat?",
+      "name": "Why is a cow not coming into heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often because she is too thin after calving. A dairy cattle feed supplements supplier in Jakarta should ask about condition and feed first."
+        "text": "She may be too thin after calving, or have a uterine or ovarian problem. A dairy cattle feed supplements supplier in Jakarta should ask about condition and a vet check first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a co-operative order small packs?",
+      "name": "Can a cooperative order small packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, sizes are agreed with the order. Contact us as a dairy cattle feed supplements exporter in Jakarta with member numbers."
+        "text": "Yes, sizes are agreed with the order. Contact us as a dairy cattle feed supplements exporter in Jakarta with the number of members."
       }
     }
   ]

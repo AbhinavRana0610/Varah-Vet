@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Zagreb | Varah";
-  $description = "Poultry feed supplements from India for Zagreb feed mills, egg farms, broiler growers, vets and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements from India for Zagreb feed mills, egg farms, broiler growers and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Zagreb,Poultry Feed Supplements supplier in Zagreb,Poultry Feed Supplements exporter in Zagreb,Third party manufacturing of poultry feed supplements in Zagreb,Private label poultry feed supplements in Zagreb";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Zagreb</h1>
-                    <p class="vpro-product-subtitle">In the Oak Forest Runs a Shaggy Dog With Her Nose to the Ground, Suddenly She Scrapes, and Twenty Centimetres Down There's a Lump Like a Potato Worth More Than the Car</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Vitamin and Shell Products for Mills and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>He's got her by the collar, quick, or she'll eat it. A bit of cheese instead. He digs with his fingers, smells the earth, puts everything back so that something'll grow there next year. No human can smell that. He's got two legs, a small spade and a pocketful of cheese, she's got the job. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Zagreb, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Maize is the backbone of many Croatian poultry rations, so its quality has a direct effect on birds, eggs and meat. Dry summers and wet autumns bring different mould toxins. VARAH HEALTHCARE offers toxin, gut, liver, kidney, vitamin and shell products to feed mills, egg farms, broiler growers and importers seeking a poultry feed supplements manufacturer in Zagreb.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yard flocks</li>
+                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and home flocks</li>
                             <li><i class="fas fa-check"></i> For maize, wheat, barley, soya and sunflower meal</li>
-                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, mites, litter and water</li>
-                            <li><i class="fas fa-check"></i> Nose first</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, gut, liver, shells and water</li>
+                            <li><i class="fas fa-check"></i> To be used after testing feed and flock</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Oak Forest on Four Legs</h2>
-                    <p class="vpro-science-desc">She's scraping.</p>
+                    <h2 class="vpro-science-title">Mould Toxins by Season</h2>
+                    <p class="vpro-science-desc">Appearance is not a reliable test.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Nose</h3>
-                                <p>Your first test. Must, ammonia, sour.</p>
+                                <h3>Hot, Dry Summer</h3>
+                                <p>Aflatoxin can form in stressed maize before harvest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small Spade</h3>
-                                <p>A laboratory. It digs where she's pointed.</p>
+                                <h3>Wet Autumn</h3>
+                                <p>Fusarium toxins such as DON and zearalenone become more likely.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bit of Cheese</h3>
-                                <p>A reward for whoever spoke up.</p>
+                                <h3>Poor Storage</h3>
+                                <p>Condensation, leaks and warm grain allow further mould growth.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sniff,<br>Dig, Cover Up</h2>
+      <h2>Sample, Decide<br>and Record</h2>
       <p>
-        Good girl.
+        Good records help when a question arises later.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sniff</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Smell feed, litter and air each morning.
+          Take small portions from many places and mix them well.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dig</h3>
+        <h3>Step 2: Decide</h3>
         <p>
-          Test at the spot where something's wrong.
+          Accept, redirect or reject the lot according to result and law.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cover Up</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Mend the cause, so it won't come back.
+          Keep supplier, silo, analysis and feed batch together.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Smell of in There?</h2>
-                <p>In the first ten seconds in the henhouse you can smell it, after that you're used to it. So stop in the doorway. Sharp in the eyes: ammonia, wet litter, too little air. Sweet and foul: guts. Musty by the silo: maize. A poultry feed supplements manufacturer in Zagreb's market trusts a nose and then takes a spade.</p>
-                <p>Maize in the plains, a dry hot summer, and aflatoxin's in it, that year has come round often enough. A wet autumn, then it's DON and zearalenone. You can't smell the poison itself, just the must. So test every lot, in several places. The Union has limits, and for those there's no argument.</p>
-                <p>With a small value a binder may take part of certain ones out of circulation. Mixing a bad lot with a good one until it's all right's forbidden there.</p>
-                <p>If a finding says so there's something for gut, liver, shells, vitamins, by the label, for days.</p>
-                <p>Medicines: vet, prescription, waiting time, eggs thrown away until then.</p>
-                <p>Coarse limestone from the afternoon. Sixteen hours of light at most. Mites: a white sheet of paper under the perch at night. Newcastle: vaccinate. Bird flu: keep them in when it's ordered.</p>
-                <p>She's scraping! In the henhouse there's a shaggy dog, that's the nephew in a bath mat, with his nose on the floor. The uncle's behind him with a digger. He's looking for eleven truffles. Nothing. Turn the engine off, says the grandmother. Let him go. The nephew sniffs. In the doorway: hm. By the nest boxes: hm. Along the wall, to the silo, right at the bottom, he's scraping, he's wagging. The girl takes a small trowel. The lid's not tight there, water's got in, there's a gray lump as big as a football. Out with it. The vet takes a bit, and a bit from above, and one from the middle. A little, it says on the paper, so the rest may be used, with this binder, and for the hens something for the liver for ten days. And what do I get? asks the nephew. A bit of cheese. An old man had a dog that couldn't smell any more, she was sixteen. He still took her into the woods every morning. He'd go ahead a bit and bury something, one he'd bought. Then he stood there and looked up into the trees. She'd come along slowly, stop, think about it, scrape. Well, look at that! he called each time. She was a good dog. She let him.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days after the digging. What do you smell in the doorway?</p>
+                <h2>Maize Quality and Daily Flock Control</h2>
+                <p>Aflatoxin has affected maize in this part of Europe in several dry years. It can damage the liver and pass into animal products. Regular testing is therefore part of the job for mills and larger farms. A poultry feed supplements manufacturer in Zagreb's market may offer a binder, but it has to state clearly which toxin it is intended for and what evidence is available.</p>
+                <p>Grain above a legal maximum may not be blended with cleaner grain in order to meet the limit. The mill has to follow the rules for unsafe feed. For contamination below the limits, an authorised binder can be considered as an additional measure. Dry storage, cleaning of silos and rejection of broken kernels remain essential.</p>
+                <p>The condition of a house can be noticed on entering. Stinging air suggests ammonia, and wet areas often lead back to drinkers or poor ventilation. Droppings should be examined over several days. If they stay abnormal, a vet can look for coccidia, worms and bacterial disease before gut support is selected.</p>
+                <p>Red mites hide by day and feed on hens at night. Inspect joints and the underside of perches after dark. Pale combs, restlessness and blood spots on eggs may also raise suspicion. Vitamins do not solve a mite problem, so a legal treatment and thorough cleaning have to be planned first.</p>
+                <p>Cracked eggs increase with age, heat and frequent disturbance. Provide coarse calcium during the afternoon, keep drinking water cool and avoid sudden changes in light. Compare phosphorus and vitamin D3 with the breed standard. A liquid calcium product should be added only if hens are listed on the label.</p>
+                <p>Household flocks need protection too. Feed should be stored in closed bins, and wild birds should not share the drinkers. Follow official orders on avian influenza and the vet's advice on Newcastle disease. Medicines require the prescribed waiting period before eggs or meat are used. Even a small flock benefits from a notebook with dates, losses, egg numbers and treatments.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for brooding, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for product strengths. Poultry feed supplements should be chosen after the feed test and flock check, with a clear date for review.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Zagreb</h2>
-                <p>What does it smell of, where, since when? A poultry feed supplements supplier in Zagreb follows the nose first and then the laboratory. Age, number, maize year.</p>
-                <p>Mills could tell customers the toxin figures of each harvest. Poultry feed supplements would then be bought in bad years and left in good ones.</p>
-                <p>Dry, shut, on pallets.</p>
-                <p>In the same forest:</p>
+                <p>Mills can send annual tonnage, main raw materials and recent toxin results. A poultry feed supplements supplier in Zagreb can use them to discuss relevant products and possible inclusion rates.</p>
+                <p>For farms, bird age and performance records are more useful than a general request. Poultry feed supplements for layers may be unsuitable for broilers, so list each flock separately.</p>
+                <p>Keep a sample of every feed batch in a dry, labelled container.</p>
+                <p>Products connected with flock health:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might dig up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills may add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Zagreb</h2>
-                <p>Binders against mycotoxins are a group of additives with an approval of their own, for each substance and toxin. If you need a poultry feed supplements exporter in Zagreb, that's the first thing the importer has to look up.</p>
-                <p>With cheese: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Scraping? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The review file should name the active substance, carrier, target species and use level of each additive. If you need a poultry feed supplements exporter in Zagreb, ask for this data before testing the product in the mixer.</p>
+                <p>Packing and shipping are outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>With feed analysis or flock records, <a href="../contact-us.php" title="Contact Us">get in touch with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can you smell aflatoxin?</span>
+                        <span>Can aflatoxin be smelled?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, only the mould that sometimes goes with it. A laboratory has to test.</p>
+                        <p>No. A musty smell shows mould, but only a laboratory or suitable test can measure the toxin.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I blend a bad lot with a good one?</span>
+                        <span>May a bad lot be blended with a good one?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that's forbidden in the Union if a limit's been exceeded. Ask the authority what to do with it.</p>
+                        <p>Not if a legal maximum has been exceeded. Ask the competent authority how the lot must be handled.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I find red mites?</span>
+                        <span>How can red mites be found?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At night, under perches, on white paper. A poultry feed supplements supplier in Zagreb would look there before selling anything.</p>
+                        <p>Check cracks and the underside of perches after dark. A poultry feed supplements supplier in Zagreb should recommend this before selling a vitamin.</p>
                     </div>
                 </div>
 
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as a poultry feed supplements exporter in Zagreb.</p>
+                        <p>Yes, through an importer. Contact us as a poultry feed supplements exporter in Zagreb with your monthly tonnage.</p>
                     </div>
                 </div>
             </div>
@@ -314,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can you smell aflatoxin?",
+      "name": "Can aflatoxin be smelled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, only the mould that sometimes goes with it. A laboratory has to test."
+        "text": "No. A musty smell shows mould, but only a laboratory or suitable test can measure the toxin."
       }
     },
     {
       "@type": "Question",
-      "name": "May I blend a bad lot with a good one?",
+      "name": "May a bad lot be blended with a good one?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that's forbidden in the Union if a limit's been exceeded. Ask the authority what to do with it."
+        "text": "Not if a legal maximum has been exceeded. Ask the competent authority how the lot must be handled."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I find red mites?",
+      "name": "How can red mites be found?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At night, under perches, on white paper. A poultry feed supplements supplier in Zagreb would look there before selling anything."
+        "text": "Check cracks and the underside of perches after dark. A poultry feed supplements supplier in Zagreb should recommend this before selling a vitamin."
       }
     },
     {
@@ -341,7 +340,7 @@
       "name": "Do you supply small mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as a poultry feed supplements exporter in Zagreb."
+        "text": "Yes, through an importer. Contact us as a poultry feed supplements exporter in Zagreb with your monthly tonnage."
       }
     }
   ]

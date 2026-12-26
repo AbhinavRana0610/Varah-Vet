@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Seoul | Varah Healthcare";
-  $description = "Calcium liquid from India for Seoul dairies, egg farms, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Seoul dairy farms, veterinarians, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Seoul,Calcium Liquid supplier in Seoul,Calcium Liquid exporter in Seoul,Third party manufacturing of calcium liquid in Seoul,Private label calcium liquid in Seoul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Seoul</h1>
-                    <p class="vpro-product-subtitle">The Big White Jar Was Too Big for the Wheel, So They Threw Two Bowls and Stood One on Top of the Other, and You Can See the Seam</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower as One Part of a Calving Plan</p>
 
                     <div class="vpro-product-features">
-                        <p>Milky white, round as the moon, only not quite. It leans a little. In the middle there's a line, like a waistband, where the two halves met while they were still damp. No two are alike. For a long time people used them for soy sauce. Today they stand by themselves in a dark room, and visitors whisper. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Seoul, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>High-yielding dairy cows need a large amount of calcium as soon as milk production starts. Hay with much potassium in the dry period can make this change harder. For dairy farms, veterinarians, layer farms and importers that need a calcium liquid manufacturer in Seoul, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> For selected dairy cows on veterinary advice</li>
+                            <li><i class="fas fa-check"></i> For layer hens if the label includes them</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> The seam is where it gives</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litres for clinics and farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the White Jar</h2>
-                    <p class="vpro-science-desc">Walk round it.</p>
+                    <h2 class="vpro-science-title">Information Needed Before Calving</h2>
+                    <p class="vpro-science-desc">Prepare it for every cow three weeks ahead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lower Bowl</h3>
-                                <p>The dry weeks. It has to bear.</p>
+                                <h3>Her History</h3>
+                                <p>Earlier milk fever is an important warning sign.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Upper Bowl</h3>
-                                <p>The milk. It comes down suddenly.</p>
+                                <h3>Her Hay</h3>
+                                <p>Analysis shows potassium, calcium and magnesium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seam</h3>
-                                <p>Calving. Two days, and it is damp.</p>
+                                <h3>Her Condition</h3>
+                                <p>Very fat or lame cows need closer observation.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Throw,<br>Join, Hold</h2>
+      <h2>From Dry Cow<br>to Fresh Cow</h2>
       <p>
-        Still damp.
+        Responsibility should be clear at each stage.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Throw</h3>
+        <h3>Step 1: Plan</h3>
         <p>
-          Shape the dry period with care.
+          Nutritionist and veterinarian define diet, tests and the risk list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Join</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Be there on the day they meet.
+          Staff check standing, swallowing, ears, appetite and milk.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Support the marked ones, briefly.
+          Oral support or a veterinary visit follows the written criteria.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's Your Seam?</h2>
-                <p>It never breaks in the belly of the jar, always at the waist. A calcium liquid manufacturer in Seoul's market looks at these forty-eight hours: on one side a cow that needs hardly any calcium, on the other one with ten litres of colostrum in her. If the lower half's badly thrown no amount of clay will help at the join.</p>
-                <p>The lower half: low potassium in the dry-cow ration, and that's hard with some imported hay, so have it tested. Magnesium. Acidic salts, as the nutritionist's calculated, urine pH measured weekly. Condition medium, no crowding, shade.</p>
-                <p>The join: the vet's got a list, third calving and up, high yield, down before. For those a dose by mouth, standing, swallowing, at calving and again by the label. Not for all, just because it's convenient.</p>
-                <p>If she's lying there with cold ears it's a vet and a slow drip.</p>
-                <p>Hens: a complete feed, coarse limestone for the night, D3, cool water. In an August heatwave some days of liquid, if hens are named.</p>
-                <p>Calcium Gold has 6000 mg calcium in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. If these two plants aren't on the permitted list this formula can't be sold there. That's the first question for the importer.</p>
-                <p>Join them. Two salad bowls on the garden table, freshly made of clay, and the uncle's to put one on top of the other. He does it on Monday. One's dry, the other's wet. Clack. It looks good. The nephew pours lemonade in. It's coming out in the middle, all the way round, like a skirt. Start again. The bottom one slowly, thick where it has to be thick. That's three weeks. It mustn't dry out, and mustn't get too wet: the girl's got a cloth on it and a chart. Then comes the night. They're all there. Now! The upper one turned over, down, edge to edge. It wobbles. The vet smooths something in with a wet finger, all round once, that's from the bottle. She does it again at noon the next day. Then she takes her hands off. In the kiln it sinks a little to the left. They stand in front of it, all with their heads on one side. The uncle says it looks like him. One hung on a wall as a photograph, in the flat of a man who'd emigrated as a child. He'd never seen it in reality. When he did stand in front of it he walked round it, once, twice, then he bent down to the seam. Hello, he said.</p>
-                <p>The lower bowl: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the wet finger. Is yours still damp?</p>
+                <h2>Better Calcium Balance at the Start of Milk</h2>
+                <p>The cow has large calcium stores in her bones but needs time to use them. Dry cow feeding decides how quickly this works. For that reason, a dairy that contacts a calcium liquid manufacturer in Seoul should have its hay analysis ready. Forage grown with much manure or fertiliser may contain high potassium, which reduces the response when calcium is suddenly required.</p>
+                <p>Several diets can help, and each has conditions. Low-potassium hay, sufficient magnesium and anionic salts are common tools. Salts lower feed intake if they are used badly, and urine must be tested at a regular time after feeding. The nutritionist sets the target range and changes the ration when results move away from it.</p>
+                <p>Oral calcium is an additional measure for a cow that is upright and alert. Cows in third or later lactation, former patients and very high producers are typical candidates. Give the liquid calmly in small swallows and follow the label for amount and repetition. Record the time so that the next person does not give a second dose too early.</p>
+                <p>Emergency signs include cold ears, trembling, a sideways bend in the neck and inability to stand. Such a cow must not receive liquid by mouth. Call the veterinarian immediately, support her on her chest and keep her from slipping. Calcium into the vein can disturb the heart and belongs in trained hands.</p>
+                <p>Layer farms should start with the feed. Large limestone particles remain longer in the gizzard and supply calcium during the night, when the shell is formed. In humid August weather, hens may simply eat too little. Air movement and cool water come first. A labelled liquid can follow for a short period.</p>
+                <p>Calcium Gold has 6000 mg calcium per 100 ml, twice the 3000 mg found in Calcium Xtrapower. Vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti are listed for both. The plant ingredients must be accepted by the Korean authority for this use. If they are not, only a separately developed formula could be discussed.</p>
+                <p>Look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the first weeks in milk, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the balanced daily supply and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layer flocks. Calcium liquid is most helpful when prevention has been planned and the right cows are identified in advance.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Seoul</h2>
-                <p>Potassium in the dry-cow hay, urine figures, list of names: a calcium liquid supplier in Seoul walks round the jar with those. For hens age and shell strength.</p>
-                <p>Wholesalers will want two sizes. Calcium liquid for the vet's car in half litres, for barns in five.</p>
-                <p>Between five and twenty-five degrees, dark.</p>
-                <p>In the same dark room:</p>
+                <p>Tell us how many cows calve each month, how many are in third lactation or above and which hay is used. A calcium liquid supplier in Seoul can then discuss pack size without assuming that every cow needs a dose.</p>
+                <p>Clinics often prefer 500 ml units for single cases. Calcium liquid in a 20 litre can suits a farm with trained staff and a clean dosing bottle.</p>
+                <p>Protect stock from freezing in unheated rooms.</p>
+                <p>Products connected with calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers might fire <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a jar of their own</a>.</p>
+                <p>Dairy clinics can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Seoul</h2>
-                <p>Plants, class, Korean directions, claims on milk fever: importer, in that order. If you need a calcium liquid exporter in Seoul, a formula without the plants can be discussed.</p>
-                <p>Well padded: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Leaning? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should review herbs, vitamin levels and pack material first. When asking a calcium liquid exporter in Seoul for an offer, please mention winter delivery so that frost protection can be considered.</p>
+                <p>Packing and papers are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have a list of cows at risk? <a href="../contact-us.php" title="Contact Us">Discuss the quantity</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Are Shatavari and Jivanti permitted?</span>
+                        <span>Are Shatavari and Jivanti permitted in Korea?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That's for the importer to find out from the authority's list. Without a yes this version can't go.</p>
+                        <p>The importer has to confirm this for feed use. Without a positive answer, the present formulas cannot be supplied.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I test urine pH?</span>
+                        <span>When should urine pH be tested?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mid-stream, a few cows a week, some hours after feeding. Your nutritionist gives the target.</p>
+                        <p>At a regular time after feeding, using a few close-up cows each week. The nutritionist gives the target range.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should each cow get a dose to be safe?</span>
+                        <span>Should every cow receive a dose for safety?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Seoul should ask for the vet's list.</p>
+                        <p>No. A calcium liquid supplier in Seoul should ask for the veterinarian's list of cows at risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Could it be made without herbs?</span>
+                        <span>Is a formula without herbs possible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be looked at as a formula of its own. Contact us as a calcium liquid exporter in Seoul.</p>
+                        <p>It can be discussed as a custom formula. Contact us as a calcium liquid exporter in Seoul with the importer's comments.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Are Shatavari and Jivanti permitted?",
+      "name": "Are Shatavari and Jivanti permitted in Korea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That's for the importer to find out from the authority's list. Without a yes this version can't go."
+        "text": "The importer has to confirm this for feed use. Without a positive answer, the present formulas cannot be supplied."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I test urine pH?",
+      "name": "When should urine pH be tested?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mid-stream, a few cows a week, some hours after feeding. Your nutritionist gives the target."
+        "text": "At a regular time after feeding, using a few close-up cows each week. The nutritionist gives the target range."
       }
     },
     {
       "@type": "Question",
-      "name": "Should each cow get a dose to be safe?",
+      "name": "Should every cow receive a dose for safety?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Seoul should ask for the vet's list."
+        "text": "No. A calcium liquid supplier in Seoul should ask for the veterinarian's list of cows at risk."
       }
     },
     {
       "@type": "Question",
-      "name": "Could it be made without herbs?",
+      "name": "Is a formula without herbs possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be looked at as a formula of its own. Contact us as a calcium liquid exporter in Seoul."
+        "text": "It can be discussed as a custom formula. Contact us as a calcium liquid exporter in Seoul with the importer's comments."
       }
     }
   ]

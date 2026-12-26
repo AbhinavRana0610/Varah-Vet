@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Ulaanbaatar | Varah";
-  $description = "Dairy cattle feed supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers energy, calcium and udder items for dairy farms and importers.";
+  $description = "Dairy cattle feed supplements supplier in Ulaanbaatar: Varah Healthcare, India, offers energy, calcium, udder and breeding support for dairies and vets.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Ulaanbaatar,Dairy Cattle Feed Supplements supplier in Ulaanbaatar,Dairy Cattle Feed Supplements exporter in Ulaanbaatar,Third party manufacturing of dairy cattle feed supplements in Ulaanbaatar,Private label dairy cattle feed supplements in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">Beside the Door Hangs a Leather Bag With Sour Milk in It, a Stick Stands in It, and Everyone Who Comes In or Goes Out Gives It a Few Stirs, Even the Postman</p>
+                    <p class="vpro-product-subtitle">Winter Milk, Calving and Udder Support for Farms Around the Capital</p>
 
                     <div class="vpro-product-features">
-                        <p>A thousand strokes a day, or it won't turn out right. Nobody can do that on their own. So it's hanging by the door. Good morning, stir, stir. I'm off to the sheep, stir. The visitor's hardly got his hat off before he's got the stick in his hand. A child stands on tiptoe. In the evening nobody knows who did it, and it's fizzing. For dairy farms, milk collectors, vets and importers that need a dairy cattle feed supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Fresh milk is hardest to produce when Ulaanbaatar needs it most. Cows spend many months indoors, water can freeze, and good forage has to be saved from a short summer. For dairy farms, milk collectors, vets and importers that need a dairy cattle feed supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For dairy farms round the city, small herds and milk collectors</li>
-                            <li><i class="fas fa-check"></i> For hay, silage, green oats, bran and concentrate</li>
-                            <li><i class="fas fa-check"></i> For winter milk, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> A few strokes from everyone</li>
+                            <li><i class="fas fa-check"></i> For intensive dairies, small herds and milk collectors</li>
+                            <li><i class="fas fa-check"></i> For hay, silage, green oat fodder, bran and concentrate</li>
+                            <li><i class="fas fa-check"></i> For winter milk, calving, breeding and dry cows</li>
+                            <li><i class="fas fa-check"></i> Dose planned from yield and stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Door With a Stick</h2>
-                    <p class="vpro-science-desc">Stir, stir.</p>
+                    <h2 class="vpro-science-title">Conditions for Steady Winter Milk</h2>
+                    <p class="vpro-science-desc">Cows need these every day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bag</h3>
-                                <p>The herd. It hangs where all can see it.</p>
+                                <h3>Water Above Freezing</h3>
+                                <p>A heated or insulated trough helps cows drink enough for milk and digestion.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Strokes</h3>
-                                <p>Little jobs, many hands, all day long.</p>
+                                <h3>Early-Cut Forage</h3>
+                                <p>Hay and green oats harvested before full maturity supply more energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fizz</h3>
-                                <p>Milk in February. It comes from all that.</p>
+                                <h3>A Dry Bed</h3>
+                                <p>Clean, deep bedding protects teats and lowers heat loss while cows rest.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hang,<br>Stir, Pour</h2>
+      <h2>Daily Work<br>That Protects Yield</h2>
       <p>
-        Before you take your hat off.
+        Share these jobs across every shift.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hang</h3>
+        <h3>Step 1: Morning</h3>
         <p>
-          Put the list by the door for everyone.
+          Clear ice, check appetite and remove wet bedding.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Midday</h3>
         <p>
-          Do one small thing each time you pass.
+          Push feed within reach and open the upper air outlet.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: Evening</h3>
         <p>
-          Look at the result weekly, together.
+          Look at fresh cows, teats and feed left in the manger.
         </p>
       </div>
     </div>
@@ -192,13 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Stirred Last?</h2>
-                <p>One big deed a week doesn't do it: on Sunday a tin, on Monday nothing. A dairy cattle feed supplements manufacturer in Ulaanbaatar's market thinks of the stick. What can anybody do who goes through the shed? Push the hay up to them. Break the ice, or better, a heated trough, as with minus thirty a cow drinks too little and dries off. Scrape the bed. Feel an ear. Shut the draught, open the flap at the top.</p>
-                <p>Winter milk's worth twice as much in town. For that you need silage or green oats cut in time, a good share of hay from the flowering stage, bran, concentrate in small meals. If it's cold they need a tenth to a fifth more energy just for keeping warm.</p>
-                <p>With cows giving over twenty litres protected fat can follow, after calving, worked out by a nutritionist.</p>
-                <p>Udder: warm water, dry cloth, dip, and let it dry before she's out in the frost, or teats crack. Our udder product's a feed, not a remedy. Brucellosis tests, boil the milk.</p>
-                <p>Good morning! By the shed door hangs a bag, a stick in it, on it a sign: stir. The uncle comes on Saturday. He takes a run-up, he does a thousand all at once, he goes blue in the face, it's splashing right up to the ceiling. Then he lies down until Thursday. The cow, that's the nephew in a brown jumper with a scarf, is looking at him. The grandmother comes in with a bucket: stir, stir, pushes the hay up with her foot, she's out again. The girl, on the way to school: ice, crack, stir. The aunt: flap open, stir. The vet's only come to look at one that calved last night, stir, stir, and she's got a spoonful for her in the bran from the tin, sixty days, she hangs a slip on the bag, so that whoever happens to be there does it, and makes a tick. The postman's got a letter. Stir. In February it's fizzing. The uncle's got up. He goes past, he can't help it: stir. An old couple no longer spoke much with each other, after fifty years there's not a lot left that's new. At night he had to go out. On his way back, in the dark, she'd hear it: stir, stir. Then she'd know that he hadn't fallen. And in the morning, when he heard it from the bed, he knew that she wasn't angry any more.</p>
-                <p>In the bran each day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are sixty ticks on a slip. Whose turn is it?</p>
+                <h2>Managing Dairy Nutrition Through a Long Winter</h2>
+                <p>Yield can fall in winter even when the ration has not changed. A dairy cattle feed supplements manufacturer in Ulaanbaatar's market should first ask how much water cows drink. Very cold water reduces intake, and lower water intake reduces feed intake as well. A trough heater, insulated pipe or regular supply of tempered water may do more than another additive.</p>
+                <p>Cows in severe cold use extra energy to maintain body temperature, especially when their coat is wet or the wind reaches them. An adviser may raise dietary energy by a tenth or more, depending on housing and condition. The increase should come from better forage and measured concentrate, given in several meals to protect the rumen.</p>
+                <p>Forage quality is decided during a few weeks of summer. Natural hay cut late contains more fibre and less protein. Green oats and silage can improve winter feeding when they are harvested at the right stage and stored without heating or mould. Testing one sample from each lot allows the farm to save its best feed for fresh cows.</p>
+                <p>Native cows with modest yields and improved dairy cows should be fed as separate groups. Protected fat or a dense energy product may be considered for selected high-yielding cows after calving. It has little purpose for a low-yielding animal with a calf at foot. A calculation based on milk price and daily dose should support the choice.</p>
+                <p>Udder care needs special attention in freezing conditions. Clean and dry the teats, apply a suitable dip and let it dry before cows meet cold wind. Swollen quarters, watery milk or fever require veterinary diagnosis. Our udder item is a feed supplement and has no role as a treatment for mastitis.</p>
+                <p>Farms that sell milk also have a duty to protect families and customers. Follow the official brucellosis programme, use gloves when helping with calving and pasteurise or boil milk. Cows that abort should be separated and tested. Breeding support can be discussed after disease, body condition and heat detection have been examined.</p>
+                <p>A complete plan may include <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily use, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected fresh cows and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> during a feed change. Dairy cattle feed supplements work best when they follow the calving calendar and are removed as soon as their purpose has ended.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to cold-climate and family dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -216,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Ulaanbaatar</h2>
-                <p>Water temperature, hay date, litres in January: a dairy cattle feed supplements supplier in Ulaanbaatar gives it a stir. Calving, breed.</p>
-                <p>Milk collectors get round to every farm. Dairy cattle feed supplements could go out with them, along with a slip for ticks.</p>
-                <p>Dry, liquids in the warm.</p>
-                <p>On the same hook:</p>
+                <p>Provide cow numbers, breed, average milk, forage and housing type. A dairy cattle feed supplements supplier in Ulaanbaatar can use these points to discuss energy, calcium or breeding items without mixing their purposes.</p>
+                <p>Milk collectors may prefer packs that serve several small herds. Dairy cattle feed supplements divided among members need the same dose guide at every collection point.</p>
+                <p>Start new feed at least two weeks before the ration has to change completely.</p>
+                <p>Useful categories for dairy farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -228,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Collectors might hang up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Dairies with their own brand can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">custom packs for member farms</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Ulaanbaatar</h2>
-                <p>Dry items may travel in winter, liquids shouldn't stand on a siding at minus thirty. If you need a dairy cattle feed supplements exporter in Ulaanbaatar, divide the order by season.</p>
-                <p>Out of the door: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Stir? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Winter products should be ordered early enough for registration work and inland transport. If you need a dairy cattle feed supplements exporter in Ulaanbaatar, tell your importer which months are most important.</p>
+                <p>Order documents are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Need support for a winter ration? <a href="../contact-us.php" title="Contact Us">Send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How warm should water be in winter?</span>
+                        <span>What water temperature suits dairy cows in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Free of ice, better around ten degrees. If it's near freezing they drink less, and give less.</p>
+                        <p>Water should be ice-free, and around 10 degrees or above is a practical aim. Check that all cows can reach the trough.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much more feed in severe cold?</span>
+                        <span>Does cold weather increase feed needs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often a tenth to a fifth more energy, depending on coat, wind and bedding. Have it worked out.</p>
+                        <p>Yes, particularly for wet, thin or wind-exposed cows. Raise energy gradually after a nutrition adviser has reviewed the full ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What brings winter milk?</span>
+                        <span>What supports milk supply between December and March?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Early hay, silage, water, warmth, calving in autumn. A dairy cattle feed supplements supplier in Ulaanbaatar comes after that.</p>
+                        <p>A dairy cattle feed supplements supplier in Ulaanbaatar should begin with early-cut forage, liquid water, calving dates and housing. Products can then fill specific gaps.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply collectors?</span>
+                        <span>Can milk collectors place a joint order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Ulaanbaatar.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Ulaanbaatar with herd numbers and preferred packs.</p>
                     </div>
                 </div>
             </div>
@@ -306,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How warm should water be in winter?",
+      "name": "What water temperature suits dairy cows in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Free of ice, better around ten degrees. If it's near freezing they drink less, and give less."
+        "text": "Water should be ice-free, and around 10 degrees or above is a practical aim. Check that all cows can reach the trough."
       }
     },
     {
       "@type": "Question",
-      "name": "How much more feed in severe cold?",
+      "name": "Does cold weather increase feed needs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often a tenth to a fifth more energy, depending on coat, wind and bedding. Have it worked out."
+        "text": "Yes, particularly for wet, thin or wind-exposed cows. Raise energy gradually after a nutrition adviser has reviewed the full ration."
       }
     },
     {
       "@type": "Question",
-      "name": "What brings winter milk?",
+      "name": "What supports milk supply between December and March?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early hay, silage, water, warmth, calving in autumn. A dairy cattle feed supplements supplier in Ulaanbaatar comes after that."
+        "text": "A dairy cattle feed supplements supplier in Ulaanbaatar should begin with early-cut forage, liquid water, calving dates and housing. Products can then fill specific gaps."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply collectors?",
+      "name": "Can milk collectors place a joint order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Ulaanbaatar."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Ulaanbaatar with herd numbers and preferred packs."
       }
     }
   ]

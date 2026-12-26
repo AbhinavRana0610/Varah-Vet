@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">The Goat Has Taken the Green Taxi's Parking Space</p>
+                    <p class="vpro-product-subtitle">Support for Tethered Goats, Yard Sheep and Cattle on Savanna Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>The taxi hoots. The goat chews. The driver gets out, has a word with her, gets back in and hoots again. In the end it is he who drives round the block, for she was here first and has no meter running. For goat, sheep and cattle keepers, agrovets, projects and importers that need a livestock feed supplement manufacturer in Brazzaville, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Green forage is plentiful near Brazzaville for much of the year, yet goats, sheep and cattle can still lose weight. Mature grass, repeated grazing of the same ground, worms and wet housing are frequent reasons. For keepers, ranches, vets and importers that need a livestock feed supplement manufacturer in Brazzaville, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For dwarf goats, sheep, N'Dama and other cattle</li>
-                            <li><i class="fas fa-check"></i> For grass, cassava leaves, peelings and bran</li>
-                            <li><i class="fas fa-check"></i> For the wet months, tethering, transport and holidays</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress items</li>
+                            <li><i class="fas fa-check"></i> For goat, sheep and cattle systems</li>
+                            <li><i class="fas fa-check"></i> Rumen yeast, enzymes and herbs</li>
+                            <li><i class="fas fa-check"></i> Bloat, iron, bone and stress support</li>
+                            <li><i class="fas fa-check"></i> Advice based on forage, housing and health</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Negotiating With a Goat</h2>
-                    <p class="vpro-science-desc">She has all day.</p>
+                    <h2 class="vpro-science-title">Three Common Keeping Systems</h2>
+                    <p class="vpro-science-desc">Each creates a different feeding problem.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Her Offer</h3>
-                                <p>She stays. You go.</p>
+                                <h3>Tethered in the Yard</h3>
+                                <p>Limited choice of plants and repeated contact with worm larvae.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Your Offer</h3>
-                                <p>Leaves, over there, in the shade.</p>
+                                <h3>Penned and Hand-Fed</h3>
+                                <p>Dependence on cut leaves, peelings and purchased bran.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Agreement</h3>
-                                <p>Hoofprint. Binding.</p>
+                                <h3>Ranch Grazing</h3>
+                                <p>Large areas of grass that become coarse as the dry season advances.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hoot,<br>Talk, Tempt</h2>
+      <h2>Improving Intake<br>and Digestion</h2>
       <p>
-        It never works the other way.
+        Small changes in routine often cost little.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hoot</h3>
+        <h3>Step 1: Offer Variety</h3>
         <p>
-          Pointless, but it helps you.
+          Combine grass, legumes and safe tree leaves.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Talk</h3>
+        <h3>Step 2: Keep Feed Clean</h3>
         <p>
-          Find out what she lacks.
+          Use a rack and provide water within easy reach.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tempt</h3>
+        <h3>Step 3: Change Gradually</h3>
         <p>
-          With fodder, at the right spot.
+          Introduce bran, grain or a rumen product over two to three weeks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Feeding Small Herds in Warm, Wet Places</h2>
-                <p>There's grass here almost everywhere, and still many animals are thin. The reason's rarely a lack of green, but wet green, tethering ropes, worms and nights in the mud. A livestock feed supplement manufacturer in Brazzaville's market can supply rumen products with yeast, enzymes and herbs. A dry sleeping place has to be hammered together by yourselves. In terms of effect it wins every time.</p>
-                <p>A tethered goat eats the same circle bare and picks up her own worm eggs there. Move her daily, offer cut leaves as well, and hang them up. Water belongs within the radius of the rope, it's often forgotten.</p>
-                <p>Cassava's on every plate here, and the peelings are for the goats. Bitter ones contain a lot of cyanide compounds. Dry them well in the sun, give little to begin with, mix them with other things. In case of trembling, gasping, falling over: vet, straight away.</p>
-                <p>N'Dama cattle put up with tsetse flies better than others do, but not with everything. Those bringing in zebu from the north should plan on tests and rest. A stress product after the journey can help if there's water and grass.</p>
-                <p>Before the holidays animals are fattened quickly. With grain and bran go up in small steps, otherwise you're buying bloat. Real distress is for the vet, slight cases are for the label on the 100 ml bottle.</p>
-                <p>Conclude a contract. Take a piece of cardboard and go to the goat, the one with the parking space. Paragraph one: the party of the first part, called Goat, undertakes to stop lying in the road. Paragraph two: the party of the second part, namely you, undertakes to put up a place which she likes better. What does she like? Observe for a whole day. She's lying there because the asphalt's dry. Because there's wind. Because from there she can see who's coming with a bowl. Aha! So it has to be raised, airy and with a view. Four posts, slats, half a metre up, a roof of tin, next to the kitchen. Paragraph three: leaves, hung up, twice a day. Paragraph four: the livestock agent comes every three months and looks at eyelids and dung, and in the event of findings something is given for the stated number of days. Read it all out to her. She eats paragraph two, which in legal terms counts as agreement. By the following evening she's lying up there on the slats, dry, with the others next to her, looking down at the street. The taxi's in its space. The driver hoots, just out of habit, quite quietly. She doesn't turn her head. She has a contract.</p>
-                <p>For minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement goes under paragraph four, no earlier. Has anybody got another piece of cardboard?</p>
+                <h2>Better Care for Ruminants Near the Capital</h2>
+                <p>A tethered goat may have grass within reach and still go hungry because it has been soiled or grazed down. Move the tether daily, offer cut leaves in a rack and keep water in the shade. A livestock feed supplement manufacturer in Brazzaville should ask about these points before suggesting yeast or enzymes. Digestive products need suitable feed in the rumen in order to be useful.</p>
+                <p>Wet ground supports worm larvae and hoof problems. A raised slatted house with a roof and good air movement keeps animals drier at night. Dung should be removed regularly and tested when animals become thin. A vet can recommend the right wormer and dose. Iron is relevant after blood loss, while phosphorus or bone support has a different purpose.</p>
+                <p>Dried cassava peel can provide energy, but it contains little protein. Fresh peel from bitter cassava may release cyanide and should not be fed. Dry it fully, start with a limited share and combine it with leaves or another protein source. Damp peel grows mould quickly. If animals tremble, struggle for breath or fall after eating, call a vet at once.</p>
+                <p>N'Dama cattle tolerate trypanosomosis better than most zebu breeds, which makes them important in tsetse areas. They still need grass, minerals, water and disease checks. Newly purchased cattle should be kept apart, tested and rested before joining the herd. Stress support can be considered by label, but fever or cough must be investigated.</p>
+                <p>On the savanna, grass grows rapidly in the rains and then becomes fibrous. Hay or silage made while plants are leafy gives better dry-season feed than tall standing grass. Burning may produce new shoots for a short time, although repeated burning reduces ground cover. A grazing plan should leave rest periods and reserve better areas for young stock.</p>
+                <p>Animals prepared for sale during religious holidays are sometimes pushed onto large amounts of bran or grain. This can cause acidosis and bloat. Raise concentrate step by step and keep roughage available. The 100 ml bloat product is for mild cases as directed. A tight left flank with distressed breathing requires emergency veterinary help.</p>
+                <p>Ruminant minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, support after illness under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. The right livestock feed supplement follows from the feeding system, not from the most impressive claim on a pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Brazzaville</h2>
-                <p>Say if they're tethered, in a pen or free, and what the floor's like. A livestock feed supplement supplier in Brazzaville can save you the cost of a tub with this one question.</p>
-                <p>Projects should calculate slats, vaccination and fodder trees before products. A livestock feed supplement would then be the last line, and it'd be a short one.</p>
-                <p>Pack sizes for three goats, please, not for three hundred.</p>
-                <p>Further parties to the contract:</p>
+                <p>Let us know whether animals are tethered, penned or ranched, and what they eat now. A livestock feed supplement supplier in Brazzaville can suggest products that fit the daily routine.</p>
+                <p>Ranches should add herd size and dry-season plans, while small keepers can send approximate body weights. A livestock feed supplement must be measured for the actual animal in either case.</p>
+                <p>Close packs with live yeast promptly and follow the storage temperature.</p>
+                <p>Products linked with ruminant health:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                 </div>
-                <p>Agrovets can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat pack made with their name</a>.</p>
+                <p>Suppliers to ranches may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bags with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Brazzaville</h2>
-                <p>Yeast doesn't like the heat of a harbour, herbs need clearing, and labels need French. If you need a livestock feed supplement exporter in Brazzaville, state species, weight and storage.</p>
-                <p>Further clauses are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did she sign? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and herbal ingredients should be reviewed separately from mineral products. If you need a livestock feed supplement exporter in Brazzaville, send the importer our composition, storage and processing details.</p>
+                <p>The preparation stages appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How are your animals kept and fed? <a href="../contact-us.php" title="Contact Us">Describe your system</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why are tethered goats wormy?</span>
+                        <span>Why do tethered goats often have worms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They graze the same circle again and again. Move them daily, hang up cut leaves and have dung tested.</p>
+                        <p>They graze the same ground repeatedly and pick up larvae. Move them daily, offer cut leaves in a rack and have dung tested.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are cassava peelings made safer?</span>
+                        <span>How can cassava peel be made safer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry them thoroughly in the sun, start with little and mix them. Bitter types are riskier, so ask an agent.</p>
+                        <p>Dry it thoroughly in the sun, begin with small amounts and mix it with other feed. Be especially careful with bitter varieties.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a goat house need?</span>
+                        <span>What are the main features of a good goat house?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A raised slatted floor, a roof and wind. A livestock feed supplement supplier in Brazzaville would put that before any product.</p>
+                        <p>A raised slatted floor, a sound roof and moving air. A livestock feed supplement supplier in Brazzaville should recommend these before a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can fattening be speeded up for a holiday?</span>
+                        <span>Can animals be fattened quickly before a holiday?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only in gradual steps with enough fibre. Contact us as a livestock feed supplement exporter in Brazzaville about rumen support by label.</p>
+                        <p>Only in gradual steps with enough fibre. A livestock feed supplement exporter in Brazzaville can advise on rumen support used by label.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why are tethered goats wormy?",
+      "name": "Why do tethered goats often have worms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They graze the same circle again and again. Move them daily, hang up cut leaves and have dung tested."
+        "text": "They graze the same ground repeatedly and pick up larvae. Move them daily, offer cut leaves in a rack and have dung tested."
       }
     },
     {
       "@type": "Question",
-      "name": "How are cassava peelings made safer?",
+      "name": "How can cassava peel be made safer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry them thoroughly in the sun, start with little and mix them. Bitter types are riskier, so ask an agent."
+        "text": "Dry it thoroughly in the sun, begin with small amounts and mix it with other feed. Be especially careful with bitter varieties."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a goat house need?",
+      "name": "What are the main features of a good goat house?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A raised slatted floor, a roof and wind. A livestock feed supplement supplier in Brazzaville would put that before any product."
+        "text": "A raised slatted floor, a sound roof and moving air. A livestock feed supplement supplier in Brazzaville should recommend these before a product."
       }
     },
     {
       "@type": "Question",
-      "name": "Can fattening be speeded up for a holiday?",
+      "name": "Can animals be fattened quickly before a holiday?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only in gradual steps with enough fibre. Contact us as a livestock feed supplement exporter in Brazzaville about rumen support by label."
+        "text": "Only in gradual steps with enough fibre. A livestock feed supplement exporter in Brazzaville can advise on rumen support used by label."
       }
     }
   ]

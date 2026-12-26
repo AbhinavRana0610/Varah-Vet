@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Maputo | Varah Healthcare";
-  $description = "Calcium liquid from India for Maputo layer farms, dairies, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid supplier in Maputo: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for layers and dairy cows, with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Maputo,Calcium Liquid supplier in Maputo,Calcium Liquid exporter in Maputo,Third party manufacturing of calcium liquid in Maputo,Private label calcium liquid in Maputo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Maputo</h1>
-                    <p class="vpro-product-subtitle">The Long Bridge Across the Bay Hangs on Two Cables, and It Sways on Purpose</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layers and At-Risk Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>For decades there was only a ferry with goats and motorbikes on it. Now a roadway hangs high over the water, on two cables as thick as a barrel. When lorries cross, it gives a little. An engineer walks along with a hammer and listens. If it were stiff, it would break. For layer farms, dairies, vets, farm shops and importers that need a calcium liquid manufacturer in Maputo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Eggs are sold fresh in Maputo every day, and thin shells mean direct losses for the farm. Dairy cows with high yields can also run short of calcium around calving. For egg farms, dairies, vets and importers that need a calcium liquid manufacturer in Maputo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> For heavy loads, not for every day</li>
+                            <li><i class="fas fa-check"></i> Containers from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bridge</h2>
-                    <p class="vpro-science-desc">Hold the rail.</p>
+                    <h2 class="vpro-science-title">Periods of High Calcium Demand</h2>
+                    <p class="vpro-science-desc">Extra support is a short measure for a defined period.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Cables</h3>
-                                <p>Feed, lime, D3. They carry daily.</p>
+                                <h3>Peak Laying</h3>
+                                <p>Each egg contains about two grams of calcium in its shell.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Heavy Lorry</h3>
-                                <p>A hot week, or a calving.</p>
+                                <h3>Hot Weeks</h3>
+                                <p>Hens eat less feed, so they also take in less calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hammer</h3>
-                                <p>Listen for a dull sound.</p>
+                                <h3>Calving</h3>
+                                <p>Milk production begins suddenly and draws calcium from the blood.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Brace, Release</h2>
+      <h2>Checking Shell<br>Problems in Order</h2>
       <p>
-        One lorry at a time.
+        Most causes can be found on the farm.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Feed</h3>
         <p>
-          Watch shells and fresh cows.
+          Confirm limestone level, particle size and daily intake.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Brace</h3>
+        <h3>Step 2: Flock</h3>
         <p>
-          Support for some days.
+          Consider age, disease signs, lighting and stress.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Then let it carry itself.
+          Use a labelled liquid for the stated number of days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Lorries Are on It?</h2>
-                <p>A hen puts two grams of calcium on the road every day, in an egg, and a cow at calving far more in a single night. Usually bones and feed carry that easily. A calcium liquid manufacturer in Maputo's market is only asked when several lorries are on the bridge at once: heat and age and thin feed.</p>
-                <p>With layers, take the lorries off one by one. January heat: roof painted white, wind, cool water, feeding at five and at dusk. Lime too fine: give half of it as coarse grit. Shells and coral from the beach are all right, washed and crushed. Old flock: sell it.</p>
-                <p>If a load's still left over, a liquid can brace it for the days on the poultry label.</p>
-                <p>Cows: a local one hardly shakes the bridge. A crossbred with fifteen litres and more in her third or fourth lactation can. The vet knows her beforehand. A dose by mouth if she's standing and swallowing. Cold ears, swaying, down: vet, and nothing by mouth.</p>
-                <p>Calcium Gold is the stronger one with 6000 mg per 100 ml, Calcium Xtrapower has 3000 mg. Both contain D3, B12, phosphorus, Shatavari and Jivanti. The importer clears class and species.</p>
-                <p>Hang up a bridge. Two chairs, two washing lines, a plank on them, and from now on everything that weighs on your hens drives over it. An egg box is a lorry. First one: old flock, seventy weeks, drives on slowly, the plank dips. It holds. Second: heat, thirty-six degrees. It dips further, and there's a creaking. The boy wants to push something underneath, a brick, straight away. Wait, says the aunt, and taps on the rope with a spoon. Dull. The third lorry's fine lime, all dust, no grit. Now the plank's nearly on the ground, and an egg rolls off. Splat. So who has to go? Heat can be sent home in part, with whitewash and a wet sack: half a lorry. Fine lime, that's easy, coarse shell, off it goes. The plank swings up again by a hand's breadth, by itself, with nobody having pushed anything under it! Old flock's still standing there, and she's staying until Easter, for people want eggs. Now the brick may go under for a few days, if it says so on the label, with the date on it when it's to be taken away again. If you leave it there for good, the bridge can't swing any more, and nobody notices when the next lorry comes. The ferry's still running, by the way, for those who are afraid of heights, and for the goats. They don't like the view.</p>
-                <p>The cables are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, the anchor's <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid's the brick for some days. How many lorries have you got on it?</p>
+                <h2>Calcium for Egg Farms and Dairy Cows</h2>
+                <p>Thin shells are a symptom, and the remedy depends on the reason. A calcium liquid manufacturer in Maputo's market should ask about feed, temperature and flock age before recommending a product. A drop after a heatwave needs a different response from a steady decline in old hens or a sudden change linked to disease.</p>
+                <p>Heat is the first point to examine from November to March. Reflective roofing, side openings and cool drinking water help birds to keep eating. Feed them early and again near dusk. If a hen eats less, she takes in less of every nutrient, and calcium in the water replaces only one part of the loss. Collect eggs more often on hot days and keep them in a cool room.</p>
+                <p>Particle size also matters. Fine lime passes quickly through the bird, while coarse grit remains in the gizzard and releases calcium at night, when most of the shell is formed. Clean, crushed seashell can be used if salt and sand have been washed out. An older flock may continue to lay weak shells despite a correct ration.</p>
+                <p>Local beef-type cows rarely need calcium at calving because their milk yield is low. Crossbred dairy cows that produce fifteen litres or more, especially from the third calving onward, deserve closer attention. A veterinarian should identify these cows in advance and review the feeding plan for the last three weeks of pregnancy.</p>
+                <p>Oral calcium suits a cow that is standing and swallowing normally. If she sways, has cold ears or lies down and cannot rise, give nothing by mouth and call a veterinarian immediately. Keep her on her chest, in the shade, with someone beside her until help arrives.</p>
+                <p>The two products differ in strength. In every 100 ml, Calcium Gold supplies 6000 mg of calcium and Calcium Xtrapower 3000 mg. Each formula also includes vitamin D3, B12 and phosphorus with the herbs Shatavari and Jivanti. The importer needs to confirm species, classification and claims before the products are sold.</p>
+                <p>Egg producers can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and dairies with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Daily needs of ruminants are covered under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid is suitable for short, planned use, while the feed must supply calcium on all other days.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Maputo</h2>
-                <p>List the lorries for a calcium liquid supplier in Maputo: age, heat, lime, illness. With cows calving date, litres and earlier cases.</p>
-                <p>Egg farms take canisters, households half a litre. Calcium liquid shouldn't travel on the open back of a pick-up in the sun.</p>
-                <p>Shops had best keep hens and cows on separate shelves.</p>
-                <p>Also on the bridge:</p>
+                <p>Give us the number of hens or cows, the age or stage and the current feed. A calcium liquid supplier in Maputo can then work out the likely quantity from the approved label.</p>
+                <p>Large egg farms may prefer cans, while household keepers need smaller bottles. Calcium liquid in either size should not be carried on an open truck in strong sun.</p>
+                <p>Label shelves clearly for poultry and cattle use.</p>
+                <p>Products often needed with calcium:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Egg sellers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with a name of their own</a>.</p>
+                <p>Egg companies may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Maputo</h2>
-                <p>Permission, plants, species and text have to be cleared by the importer. If you need a calcium liquid exporter in Maputo, place the order in winter so that it's there before the heat.</p>
-                <p>On the other side of the bay is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Did it sound dull? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for composition and directions for both strengths before choosing one. If you need a calcium liquid exporter in Maputo, state whether the product is for layers, cows or both, because the label must name the species.</p>
+                <p>Carton tests and dispatch are described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing</a>.</p>
+                <p>To estimate your requirement, <a href="../contact-us.php" title="Contact Us">send flock or herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can hens eat crushed coral?</span>
+                        <span>Can hens eat crushed seashell?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Clean and crushed, as a source of lime, yes. Wash out salt and sand, and offer it as coarse grit.</p>
+                        <p>Yes, when it is clean and washed free of salt and sand. Offer it as coarse grit in the afternoon.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long should I give the liquid?</span>
+                        <span>How long should the liquid be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For the days on the label only. Then see whether shells hold without it.</p>
+                        <p>Only for the days stated on the label. Then check whether shell quality holds without it.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which bottle for two hundred hens?</span>
+                        <span>Which size is suitable for two hundred hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on dose and days. Contact us as a calcium liquid exporter in Maputo and we work it out from the label.</p>
+                        <p>That depends on dose and days. Contact us as a calcium liquid exporter in Maputo and we can calculate it from the label.</p>
                     </div>
                 </div>
             </div>
@@ -319,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can hens eat crushed coral?",
+      "name": "Can hens eat crushed seashell?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clean and crushed, as a source of lime, yes. Wash out salt and sand, and offer it as coarse grit."
+        "text": "Yes, when it is clean and washed free of salt and sand. Offer it as coarse grit in the afternoon."
       }
     },
     {
       "@type": "Question",
-      "name": "How long should I give the liquid?",
+      "name": "How long should the liquid be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the days on the label only. Then see whether shells hold without it."
+        "text": "Only for the days stated on the label. Then check whether shell quality holds without it."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Which bottle for two hundred hens?",
+      "name": "Which size is suitable for two hundred hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on dose and days. Contact us as a calcium liquid exporter in Maputo and we work it out from the label."
+        "text": "That depends on dose and days. Contact us as a calcium liquid exporter in Maputo and we can calculate it from the label."
       }
     }
   ]

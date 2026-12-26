@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Kathmandu | Varah";
-  $description = "Animal feed supplements from India for Kathmandu importers, agrovets, dairy, buffalo, goat and poultry farms, made by Varah Healthcare to an agreed order.";
+  $description = "Animal feed supplements from India for Kathmandu importers, agrovet shops, dairy, buffalo, goat and poultry farms, produced by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Kathmandu,Animal feed supplements supplier in Kathmandu,Animal feed supplements exporter in Kathmandu,Third party manufacturing of animal feed supplements in Kathmandu,Private label animal feed supplements in Kathmandu,Veterinary feed supplements Kathmandu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">The Porter Packs the Heavy Things on Top, and He Has His Reasons</p>
+                    <p class="vpro-product-subtitle">Feed Support for Nepal's Dairy, Buffalo, Goat and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A cone of bamboo on the back, a strap across the forehead, a stick to rest on. Rice, a gas bottle, once even a refrigerator. A good porter lifts the load for a moment before he accepts it, and then he says yes or no. For importers, agrovets and farms that need an animal feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE makes cattle, buffalo, goat, sheep and poultry products at Saharanpur, India.</p>
+                        <p>Buyers in Kathmandu often supply very different farms, from poultry sheds in the plains to hill households with one buffalo and a few goats. Products have to suit the species, the feed and the road that leads to the customer. For importers, agrovet shops and farms that need an animal feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE makes cattle, buffalo, goat, sheep and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, agrovet shops and co-operatives</li>
+                            <li><i class="fas fa-check"></i> For importers, agrovet shops, cooperatives and feed mills</li>
                             <li><i class="fas fa-check"></i> For cows, buffaloes, goats, sheep and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Lift it before you carry it</li>
+                            <li><i class="fas fa-check"></i> Made in India, with product class checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Pack sizes for commercial farms and small households</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Basket</h2>
-                    <p class="vpro-science-desc">Strap on the forehead.</p>
+                    <h2 class="vpro-science-title">Three Farming Zones, Three Demands</h2>
+                    <p class="vpro-science-desc">Stock should be planned for the places you supply.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>At the Bottom</h3>
-                                <p>Bedding, light things, straw.</p>
+                                <h3>Terai Plains</h3>
+                                <p>Heat, humidity and larger poultry or dairy units shape demand.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Middle</h3>
-                                <p>Green fodder and water.</p>
+                                <h3>Middle Hills</h3>
+                                <p>Terrace grass, tree fodder and crop residues feed small mixed herds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>At the Top</h3>
-                                <p>The supplement. Small, close by.</p>
+                                <h3>Mountain Districts</h3>
+                                <p>Cold, distance and short growing seasons limit fodder and transport.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lift,<br>Pack, Climb</h2>
+      <h2>Help Customers<br>Choose Correctly</h2>
       <p>
-        Rest on the stick.
+        Agrovet staff can use the same sequence every time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lift</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          Is it worth the weight?
+          Ask for the animal, its age and its production stage.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pack</h3>
+        <h3>Step 2: Understand</h3>
         <p>
-          Only what will be used.
+          Discuss fodder, bought feed, health and earlier products.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Explain</h3>
         <p>
-          Step by step, and note it.
+          Give the dose, duration and signs that need a technician.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Worth the Climb?</h2>
-                <p>In the valley a lorry stops at the shop door. Two ridges further on there's a bus, then a path. An animal feed supplements manufacturer in Kathmandu's market has to think of both: a dairy at the edge of the city that buys by the sack, and a household on a terrace with one buffalo, four goats and a hen, where every kilo is carried up on somebody's back.</p>
-                <p>So the first question is the porter's. What does it weigh, what does it do, and what would I leave behind for it? Fodder trees along the terrace edge, clean water and a dry shed floor weigh nothing on the path and come first.</p>
-                <p>The importer confirms how each product is classed in Nepal, whether it needs registration, and what the label must say in Nepali. We supply composition, specification and batch data, and we claim no approval in advance.</p>
-                <p>Being neighbours makes the journey shorter but doesn't replace the papers. Goods that slip over an open border without documents have no address when something goes wrong.</p>
-                <p>Fever, abortion, sudden death: call the veterinary office. No tin does that work.</p>
-                <p>Pack a basket. Stand a real one in the middle of the shop and lay beside it everything a household buys for its animals in a year. Now ask someone who has walked up to do the packing, while the shopkeeper hands things over. Salt goes in, that's clear. Mineral, one kilo, yes, because the buffalo calves in autumn. A big bottle with a galloping bull on it? She takes it in her hand, weighs it, looks at the picture and then at the shopkeeper. What's it for? For strength. Whose? He has to laugh himself, and puts it back. Dewormer, by the vet's plan, in. Then the strap goes round her forehead and she takes ten steps through the shop. Fine. But there's a gap at the side, and she knows what for: the seed packet for winter oats, eighty grams, the lightest thing in the shop. By spring that'll have become more milk than anything else in there. Write down what was in the basket at the end and what stayed on the counter. Repeat it with ten customers. You'll have an order list that no salesman could've drawn up, with the seed at the top. The bull is still galloping on his shelf. He's been there since the last festival, and he's getting dusty.</p>
-                <p>Milk homes go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, goat keepers to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, poultry houses to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Lift animal feed supplements before you buy them. Yes or no?</p>
+                <h2>Building a Product Range for Nepal</h2>
+                <p>An agrovet counter may serve a commercial broiler farm and a goat keeper within ten minutes. An animal feed supplements manufacturer in Kathmandu's market should make it easy to tell their products apart. Clear species names, simple dose tables and sensible pack sizes reduce mistakes. A large bag offers no saving to a household that cannot use it before it becomes damp.</p>
+                <p>Feed supply changes sharply across the year. Grass is plentiful during the monsoon, although it contains much water. From winter until the next rains, many herds depend on straw, maize residues and tree leaves. A mineral or rumen product can support these rations, but better fodder, clean water and parasite control usually deserve the first investment.</p>
+                <p>Distance adds a hidden cost in hill districts. Goods may move from a truck to a smaller vehicle and then by hand. Strong packs that one person can lift are useful, and concentrated products can reduce the weight carried. The label must still give a safe daily amount in household measures as well as grams.</p>
+                <p>Nepal and India share a long border, but formal trade needs complete documents. The importer checks how a product is classified, whether it must be registered and what has to appear in Nepali. Varah Healthcare provides composition and batch data for that process. We do not claim prior approval, and informal border supply is not an option.</p>
+                <p>Shops should review their range twice a year. Before the monsoon, bloat, parasites, mould and wet litter receive more attention. In the dry months the focus moves to fodder shortage, minerals and calving. Planning by season is better than repeating the same order and discovering expired stock on the back shelf.</p>
+                <p>Sudden death, abortion, high fever or fast-spreading disease must be reported to veterinary services. Supplements have no place as a treatment for these signs. Shop staff can still help by recording the number of affected animals, their recent movement and vaccination history, so the technician receives useful information from the first call.</p>
+                <p>Milk producers can continue to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, goat keepers to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flock owners to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A well-planned stock of animal feed supplements answers familiar local needs and leaves diagnosis to trained people.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Kathmandu</h2>
-                <p>Write to an animal feed supplements supplier in Kathmandu with the importing company, the districts you serve, the species, and which sizes can be carried on foot.</p>
-                <p>Agrovets in the hills sell one kilo more often than twenty. Animal feed supplements in small sealed packs keep their label right up to the shed.</p>
-                <p>Ask for the directions in Nepali and read them aloud once.</p>
-                <p>More for the basket:</p>
+                <p>Share your sales area, main species, monthly volume and storage conditions. An animal feed supplements supplier in Kathmandu can suggest a range that differs for plains farms and hill customers.</p>
+                <p>Retailers with several branches can compare which packs sell in each district. Animal feed supplements should then be sent in quantities that match local use and shelf life.</p>
+                <p>During the rains, keep bags away from outer walls and check them every week.</p>
+                <p>Find products by farming system:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows and buffaloes in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops with a name to put on the bag can read <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Agrovet groups can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">developing a private label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Kathmandu</h2>
-                <p>We make, test and code the goods in India, and an authorised Nepali company brings them in. If you need an animal feed supplements exporter in Kathmandu, start with the species and the size.</p>
-                <p>The path is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What stayed on the counter? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>Goods leave India only after the agreed product, label and papers have been checked. If you need an animal feed supplements exporter in Kathmandu, provide the importer's name and list of required documents.</p>
+                <p>The order process for Nepal is outlined on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which districts do you want to supply? <a href="../contact-us.php" title="Contact Us">Send us your plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you produce in Nepal?</span>
+                        <span>Does Varah Healthcare have production in Nepal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India, and imported by an authorised company.</p>
+                        <p>No. Products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and an authorised company has to import them.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which product should a one-buffalo household buy first?</span>
+                        <span>What does a household with one buffalo need first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often none before fodder and deworming are sorted out. An animal feed supplements supplier in Kathmandu may then suggest a small mineral pack.</p>
+                        <p>Good fodder, water, parasite control and a health check. An animal feed supplements supplier in Kathmandu can then discuss a small mineral pack.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one-kilo packs be supplied?</span>
+                        <span>Are one kilogram packs available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For some items, yes. Sizes depend on product and quantity and are stated in the quotation.</p>
+                        <p>They may be available for selected items. The quotation confirms sizes and quantities for the product you choose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do we begin?</span>
+                        <span>How does a new enquiry begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With species, product, volume and importer. Contact us as an animal feed supplements exporter in Kathmandu with these four.</p>
+                        <p>Send the species, product, volume and importer. Contact us as an animal feed supplements exporter in Kathmandu with this basic information.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you produce in Nepal?",
+      "name": "Does Varah Healthcare have production in Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India, and imported by an authorised company."
+        "text": "No. Products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and an authorised company has to import them."
       }
     },
     {
       "@type": "Question",
-      "name": "Which product should a one-buffalo household buy first?",
+      "name": "What does a household with one buffalo need first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often none before fodder and deworming are sorted out. An animal feed supplements supplier in Kathmandu may then suggest a small mineral pack."
+        "text": "Good fodder, water, parasite control and a health check. An animal feed supplements supplier in Kathmandu can then discuss a small mineral pack."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one-kilo packs be supplied?",
+      "name": "Are one kilogram packs available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For some items, yes. Sizes depend on product and quantity and are stated in the quotation."
+        "text": "They may be available for selected items. The quotation confirms sizes and quantities for the product you choose."
       }
     },
     {
       "@type": "Question",
-      "name": "How do we begin?",
+      "name": "How does a new enquiry begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With species, product, volume and importer. Contact us as an animal feed supplements exporter in Kathmandu with these four."
+        "text": "Send the species, product, volume and importer. Contact us as an animal feed supplements exporter in Kathmandu with this basic information."
       }
     }
   ]

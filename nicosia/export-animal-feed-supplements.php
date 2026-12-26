@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Nicosia</h1>
-                    <p class="vpro-product-subtitle">She Went Down With Nine Thousand Almonds on Board, Four Spoons, Four Cups and Four Plates</p>
+                    <p class="vpro-product-subtitle">Documents, Packing and Mixed Loads for Cyprus Feed Importers</p>
 
                     <div class="vpro-product-features">
-                        <p>A sponge diver saw her, thirty metres down, a heap of jars. She'd been lying there for two thousand three hundred years. When they brought it all up they could read the whole trip: wine from one island, millstones as ballast, almonds in sacks long since gone. And a crew of four, for everything was there four times. For companies that need an export animal feed manufacturer in Nicosia, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Nicosia has no harbour, so goods for the capital normally land at Limassol or Larnaca and continue by road. The distance is short, but a feed consignment can move only when its documents are complete. For companies that need an export animal feed manufacturer in Nicosia, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, mills and distributors on the island</li>
-                            <li><i class="fas fa-check"></i> By container through a Cypriot port</li>
+                            <li><i class="fas fa-check"></i> By sea through a Cypriot port, then by road</li>
                             <li><i class="fas fa-check"></i> EU import rules and border control cleared beforehand</li>
-                            <li><i class="fas fa-check"></i> The cargo has to tell its own story</li>
+                            <li><i class="fas fa-check"></i> Batch codes and packing lists that match</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Thirty Metres Down</h2>
-                    <p class="vpro-science-desc">Hold your breath.</p>
+                    <h2 class="vpro-science-title">One Consignment, Three Records</h2>
+                    <p class="vpro-science-desc">They must agree in every detail.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Jars</h3>
-                                <p>Packs. Each one with a mark.</p>
+                                <h3>Composition</h3>
+                                <p>Ingredients, additives, levels and origin for each product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Almonds</h3>
-                                <p>Contents, counted exactly.</p>
+                                <h3>Label</h3>
+                                <p>Species, use, storage, batch and the responsible business.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Four Spoons</h3>
-                                <p>People. Who is on board?</p>
+                                <h3>Packing List</h3>
+                                <p>Number of cartons, net weight, codes and pallet positions.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>List,<br>Stow, Sail</h2>
+      <h2>From First Data<br>to Warehouse Door</h2>
       <p>
-        Four spoons?
+        Every order follows the same stages.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: List</h3>
+        <h3>Step 1: Clear</h3>
         <p>
-          Everything, by name and number.
+          The importer obtains answers on category, additives and entry.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stow</h3>
+        <h3>Step 2: Confirm</h3>
         <p>
-          So that it can be found.
+          Formula, artwork, quantity and terms are approved in writing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sail</h3>
+        <h3>Step 3: Consign</h3>
         <p>
-          When the port expects you.
+          Tested goods are sealed, coded, loaded and documented.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Could Somebody Read Your Cargo?</h2>
-                <p>Imagine the container goes to the bottom today and somebody finds it in two thousand years. Would they know what was in it, for whom, from whom? An export animal feed manufacturer in Nicosia's trade network thinks that's a good test, for a border inspector's got even less patience than an archaeologist.</p>
-                <p>The importer's got a list of their own: registered as a feed business, category cleared, additives authorised for the species, establishment and country in order, animal ingredients with veterinary certificate or none at all, entry announced beforehand, label in the language required. If one of these is open the ship stays in port.</p>
-                <p>We put in what's ours: composition, specification, analysis by batch, packing list, codes, product photos. If a question comes up that we can't answer we say so, and don't write almonds where there aren't any.</p>
-                <p>Small islands mean small amounts. A mixed container saves money, but each item in it needs its own papers, and one with a gap holds up all the others.</p>
-                <p>Where will the goods be sold, and to whom? That has to be written down before loading.</p>
-                <p>Dive down. The living room's the sea bed, lights out, somebody's got the torch, and under the sofa lies the ship: a washing basket, covered with a blanket, that the aunt's packed beforehand. You're only allowed to look and say what kind of a trip it was. The nephew fishes out a tin. Unlabelled. Hm. Fish? Paint? That's bad, the aunt mustn't say anything. Next: a sack, with a number on it and a date, and in a bag beside it a slip with the same number. Mineral, for goats, March! Bravo. How many? Count. Twenty. On the slip it says twenty. The uncle's found a spoon. One. And who was on board? They search. Name of the maker, there. Name of the importer: there, a bit wet. The third spoon would be the forwarder's. And the fourth? The buyer, says the girl, and she shines right into the farthest corner. Nothing there but fluff. So you've sent a ship off without knowing who's going to eat on it? The aunt goes red. She writes a slip and lays a fork beside it, as there aren't any more spoons. Then the lights go on. The real one's in a castle by the harbour, in a room kept cool and dim. They built copies, with the same tools, and sailed one across. It was quicker than anybody had thought. The almonds you can still see. They look as if you could crack them.</p>
-                <p>Often lying side by side: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. How many spoons has your export animal feed order got?</p>
+                <h2>Preparing a Feed Consignment for Cyprus</h2>
+                <p>Border staff see only the documents and the cartons. When you select an export animal feed manufacturer in Nicosia's trade network, check that both tell the same story. Product name, species, batch number and quantity should be identical on the invoice, packing list and label. Differences that look minor in the office can lead to questions, extra storage cost and delay at the port.</p>
+                <p>The importer needs a checklist for each product. It normally covers registration as a feed business, category, authorised additives, status of the producing establishment, border notification and language of the label. We supply technical data for this work. When a question lies outside our knowledge, we say so in writing and do not guess.</p>
+                <p>Ingredients of animal origin require separate clearance and may need veterinary documents. Where a plant or mineral source is available, it is generally the simpler choice for a first order. Fat, protein and phosphorus sources should be described exactly, because a general name on the data sheet is not enough for a serious review.</p>
+                <p>Demand on an island is limited, so a mixed container often makes commercial sense. It also carries a risk. If one item has an open question, the rest of the load may have to wait with it. Clear every product before loading, or leave the uncertain one for a later shipment.</p>
+                <p>Check the route after the port as well. Cartons may stand on a quay or in a truck during the hottest hours of the day. Vitamins and liquids need shade, fast unloading and a ventilated store in or near Nicosia. Agree who inspects the goods on arrival and how damage is reported.</p>
+                <p>Write the final place of sale into the order and tell us about any later change. Labels and documents are prepared for a named destination, and they may not be valid elsewhere. The delivery terms should also show who arranges freight and insurance and at which point responsibility passes.</p>
+                <p>Common candidates for a joint shipment are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. An export animal feed order runs most smoothly when its documents were finished before the production date was set.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Nicosia</h2>
-                <p>Four names, please, for an export animal feed supplier in Nicosia's trade network: maker, importer, forwarder, buyer. The first one's us. Then item, species, volume.</p>
-                <p>Anyone who supplies other countries from here should name them. Export animal feed gets looked at again in each one.</p>
-                <p>Tins without a label stay on land.</p>
-                <p>In the washing basket:</p>
+                <p>Send an export animal feed supplier in Nicosia's trade network one table with product, species, pack, quantity, importer and place of sale. It becomes the reference for the quotation and later for the packing list.</p>
+                <p>If your importer has a document template, share it at the beginning. Export animal feed records are easier to accept when they follow the expected order.</p>
+                <p>Ask for photographs of the finished packs and the loaded pallets.</p>
+                <p>Products for a possible mixed load:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Jars with your mark on the handle are <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Own-brand packs are described under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Nicosia</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Nicosia's trade network, we answer for the goods, their marks and their papers. Entry, controls, duty and sale are the importer's.</p>
-                <p>You'll have word from us at every stage up to dispatch.</p>
-                <p>Fish or paint? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our enquiries come from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Nicosia's trade network, we prepare the agreed goods, batch tests and commercial documents. Permission to import, border control, duty and sale are the task of the importer.</p>
+                <p>Release times at the port are outside our control, so we do not promise dates for them.</p>
+                <p>Do you have a product list for review? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They need separate clearance and papers. It is simpler to choose items without them.</p>
+                        <p>They need separate clearance and documents. Items without them are usually simpler for a first order.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, composition, specification and a label draft. Write to us as an export animal feed exporter in Nicosia's trade network for one item.</p>
+                        <p>Yes, composition, specification and a label draft. Write to us as an export animal feed exporter in Nicosia's trade network and name one product.</p>
                     </div>
                 </div>
             </div>
@@ -324,7 +324,7 @@
       "name": "What about ingredients of animal origin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They need separate clearance and papers. It is simpler to choose items without them."
+        "text": "They need separate clearance and documents. Items without them are usually simpler for a first order."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Can you send documents before production?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, composition, specification and a label draft. Write to us as an export animal feed exporter in Nicosia's trade network for one item."
+        "text": "Yes, composition, specification and a label draft. Write to us as an export animal feed exporter in Nicosia's trade network and name one product."
       }
     }
   ]

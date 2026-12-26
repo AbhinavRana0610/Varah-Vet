@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements in Ulaanbaatar | Varah";
-  $description = "Animal feed supplements supplier in Ulaanbaatar: Varah Healthcare, India, makes cattle, sheep, goat and poultry items for importers and feed mills.";
+  $description = "Animal feed supplements supplier in Ulaanbaatar: Varah Healthcare, India, makes products for herder cooperatives, dairies, feed mills and poultry farms.";
   $keyword = "Animal feed supplements manufacturer in Ulaanbaatar,Animal feed supplements supplier in Ulaanbaatar,Animal feed supplements exporter in Ulaanbaatar,Third party manufacturing of animal feed supplements in Ulaanbaatar,Private label animal feed supplements in Ulaanbaatar,Veterinary feed supplements Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">In a Round Felt Tent Everything Has Had Its Place for a Thousand Years, the Door Faces South, the Stove Is in the Middle, and You Could Find the Kettle in the Dark</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Herders, Peri-Urban Dairies and Heated Poultry Houses</p>
 
                     <div class="vpro-product-features">
-                        <p>Saddles on the left, pots on the right, at the back the chest with the photographs. You step over the threshold, never on it, and go round to the left. It's the same in every tent from the forest to the desert. When they move it's all on the lorry in an hour, and in the evening, two hundred kilometres further on, the kettle's standing where it always stands. For importers, feed mills and farms that need an animal feed supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Mongolia combines open steppe grazing with a growing number of intensive farms near the capital. Herds depend on natural pasture for most of the year, while dairies and poultry units buy feed and heat their buildings through a severe winter. For importers, feed mills, cooperatives and farms that need an animal feed supplements manufacturer in Ulaanbaatar, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, herders' co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For sheep, goats, cattle, dairies round the city and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Everything in its place</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, herder cooperatives and farm shops</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairy units and poultry</li>
+                            <li><i class="fas fa-check"></i> Produced in India, with registration checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Packs planned for long inland transport and hard frost</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Threshold, Then Left</h2>
-                    <p class="vpro-science-desc">Mind your head.</p>
+                    <h2 class="vpro-science-title">Priorities Before the First Snow</h2>
+                    <p class="vpro-science-desc">Supplements come after these basics.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stove</h3>
-                                <p>Winter feed. It stands in the middle.</p>
+                                <h3>Hay and Shelter</h3>
+                                <p>Reserve forage and wind protection save more animals than any packaged product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Kettle</h3>
-                                <p>Water. Without a fire there's only ice.</p>
+                                <h3>Herd Size</h3>
+                                <p>Match animal numbers to autumn pasture and the hay that has been stored.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chest at the Back</h3>
-                                <p>A supplement. Small, valuable, not first.</p>
+                                <h3>Health Work</h3>
+                                <p>Finish vaccination and parasite control before animals begin to lose weight.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Enter,<br>Place, Sit</h2>
+      <h2>How to Build<br>a Winter Feed List</h2>
       <p>
-        Not on the threshold.
+        Put the largest needs at the top.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Enter</h3>
+        <h3>Step 1: Rank</h3>
         <p>
-          See how the farm's set up already.
+          Place forage, bran and water ahead of concentrated products.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Place</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Put each measure where it belongs.
+          Choose minerals or vitamins for the groups most likely to need them.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sit</h3>
+        <h3>Step 3: Store</h3>
         <p>
-          Then sit down, and don't keep shifting it.
+          Pack each item for frost, transport and simple daily use.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's the Stove at Yours?</h2>
-                <p>Someone's got eleven chests and no stove. An animal feed supplements manufacturer in Ulaanbaatar's market would freeze in a tent like that. In the middle there's hay, cut by August, enough for the hundred worst days. Beside it shelter with dry bedding, water, a flock no bigger than the grass. That warms.</p>
-                <p>To the left the vet: vaccines, worms, scab, brucellosis. To the right milk, lambs, whatever's got to be done each day. And right at the back the chest: minerals, since dead grass in February hasn't got any phosphorus or vitamin A left. Something for ewes before lambing. For dairy farms at the edge of town and henhouses that are heated all winter there's a bit more.</p>
-                <p>What's in the chest you should be able to name. We've got single items for it, and we'll tell you if it's the hay that's missing.</p>
-                <p>The importer checks with the authority what has to be registered, which certificates are wanted for the border, and what goes on the label in Mongolian.</p>
-                <p>Horses, camels, yaks: our labels have no dose for those, so only with a vet.</p>
-                <p>Foot-and-mouth, sheep plague, sudden deaths: stop, ring, don't move.</p>
-                <p>Mind your head! In the garden there's a tent, the uncle put it up. The stove's behind the bed. The kettle's in the chest. In the middle there are eleven tins, he thinks they look so nice there. The sheep, that's the nephew in a fur hat, comes in, goes round to the left, as you do, and falls over a tin. It's cold. Everybody out, says the grandmother. Now, first the stove. In the middle. The girl's got hay in her arms, that's the stove, she puts it down, there's a lot of it, up to her chin. The vet's got her place on the left, she's hung up her bag there. The nephew comes in, round to the left, sits down, he doesn't have to look. Ah. And the tins? asks the uncle, quite quietly. There's room for one at the back, in the chest. The yellow one, says the vet, a spoonful from November. An old man had gone blind and his children had got him a flat in town, on the ninth floor. He was always bumping into something. His granddaughter came home from school one day and pushed the table to one side, the cooker she couldn't, but the kettle, the bed, the chest. He stood in the doorway. He lifted his foot high over a threshold that wasn't there. Then he walked round to the left, and sat down.</p>
-                <p>In the chest: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are right at the back. What's in the middle at your place?</p>
+                <h2>Feed Support for Steppe and City-Edge Farms</h2>
+                <p>Winter weather decides much of the feed demand in this market. An animal feed supplements manufacturer in Ulaanbaatar's market should understand that dry steppe grass keeps little protein, phosphorus or vitamin A by February. Animals that entered winter in good condition can use their body reserves. Those that were thin in October have very little protection when snow covers the pasture.</p>
+                <p>A severe winter, known locally as dzud, can bring deep snow, ice or extreme cold after a dry summer. No supplement is a survival feed. Herders need stored hay, bran, shelter and a decision about herd size well before the weather turns. Minerals and vitamins can support this plan, particularly for pregnant and young animals.</p>
+                <p>Farms close to the city have different needs. Dairy cows are housed for long periods and rely on hay, silage, bran and concentrate. Poultry houses must be heated for months, so ventilation and litter become daily concerns. For these buyers the product should fit a written ration, a housing system and a known group of animals.</p>
+                <p>Distance influences the best pack. A cooperative may distribute goods across several districts, and a torn bag cannot easily be replaced. Strong small packs, a fixed measuring cup and short directions suit scattered families. Feed mills usually prefer larger bags with a full analysis. Both should receive goods with a readable batch code.</p>
+                <p>Product class and registration must be confirmed by the authorised importer with the Mongolian authorities. The review may cover composition, certificates, label wording and permitted claims. We provide technical data for that work and do not suggest that any product already has local permission. Artwork should wait until the answer has been received in writing.</p>
+                <p>Many families keep several kinds of livestock together. A product may be used only for the species named on its label, so a dose written for cattle should not be carried over to horses or camels by habit. Sheep need an additional copper check. Separate storage and clear marks on opened packs help to avoid mistakes in a busy camp.</p>
+                <p>The main ruminant products are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while flock products appear under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Order animal feed supplements for a defined animal group and period, after forage and health needs have been covered.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Ulaanbaatar</h2>
-                <p>How much hay, how many head, where's the winter camp? An animal feed supplements supplier in Ulaanbaatar asks about the stove. Species, importer.</p>
-                <p>Co-ops drive out to the herds twice a year. Animal feed supplements should be on the autumn trip, in bags that fit behind a saddle.</p>
-                <p>Dry, shut, powders don't mind frost.</p>
-                <p>In the same chest:</p>
+                <p>Useful information includes species, location, number of animals and the months of feeding. An animal feed supplements supplier in Ulaanbaatar can then discuss formats that remain practical after a long journey.</p>
+                <p>Cooperatives should collect needs from members before asking for a quotation. Animal feed supplements ordered from one checked list are easier to divide and trace.</p>
+                <p>Keep liquid products in a heated store and powders in a dry one.</p>
+                <p>Choose a category for your animals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own pattern on the lid: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Cooperatives and feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under a local brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Ulaanbaatar</h2>
-                <p>From India it goes by sea and then a long way by rail. If you need an animal feed supplements exporter in Ulaanbaatar, order in spring for the autumn trip.</p>
-                <p>On to the lorry: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Round to the left? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We manufacture and test the goods in India, and the importer manages permission, transit and distribution. If you need an animal feed supplements exporter in Ulaanbaatar, send the species and estimated yearly volume first.</p>
+                <p>Transport preparation is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export page</a>.</p>
+                <p>Do you want to plan supplies for next winter? <a href="../contact-us.php" title="Contact Us">Contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you make anything in Mongolia?</span>
+                        <span>Are any products made in Mongolia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Varah Healthcare produces its range at Pilkhani, Saharanpur, Uttar Pradesh, India, and has no plant or store in Mongolia.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What matters most before winter?</span>
+                        <span>What should herders secure before supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay, shelter, a flock that fits the grass, vaccines. Minerals come on top of those.</p>
+                        <p>Hay, shelter, vaccination and a herd size that matches available pasture. Minerals and vitamins should be planned after these needs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can horses have your products?</span>
+                        <span>Can horses or camels use the same products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not by our labels. An animal feed supplements supplier in Ulaanbaatar should send you to a vet for that.</p>
+                        <p>Use an item only where the label names the species. An animal feed supplements supplier in Ulaanbaatar should refer unclear cases to a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quotation?</span>
+                        <span>What information is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Ulaanbaatar with those.</p>
+                        <p>Send species, product type, quantity, pack size and importer details. Contact us as an animal feed supplements exporter in Ulaanbaatar with this information.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you make anything in Mongolia?",
+      "name": "Are any products made in Mongolia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Varah Healthcare produces its range at Pilkhani, Saharanpur, Uttar Pradesh, India, and has no plant or store in Mongolia."
       }
     },
     {
       "@type": "Question",
-      "name": "What matters most before winter?",
+      "name": "What should herders secure before supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay, shelter, a flock that fits the grass, vaccines. Minerals come on top of those."
+        "text": "Hay, shelter, vaccination and a herd size that matches available pasture. Minerals and vitamins should be planned after these needs."
       }
     },
     {
       "@type": "Question",
-      "name": "Can horses have your products?",
+      "name": "Can horses or camels use the same products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not by our labels. An animal feed supplements supplier in Ulaanbaatar should send you to a vet for that."
+        "text": "Use an item only where the label names the species. An animal feed supplements supplier in Ulaanbaatar should refer unclear cases to a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quotation?",
+      "name": "What information is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Ulaanbaatar with those."
+        "text": "Send species, product type, quantity, pack size and importer details. Contact us as an animal feed supplements exporter in Ulaanbaatar with this information."
       }
     }
   ]

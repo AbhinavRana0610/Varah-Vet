@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Thimphu | Varah";
-  $description = "Animal nutrition supplements from India for Thimphu vets, livestock centres, shops and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Thimphu vets, livestock centres and importers. Varah Healthcare offers iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Thimphu,Animal Nutrition Supplements supplier in Thimphu,Animal Nutrition Supplements exporter in Thimphu,Third party manufacturing of animal nutrition supplements in Thimphu,Private label animal nutrition supplements in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">Every Few Years Somebody Walks Up to the Highest Farmhouse With a Questionnaire, Takes Off Their Boots, Has Tea, and Asks a Hundred and Something Questions About Happiness</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Cattle, Small Ruminants and Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>How did you sleep? How often do you talk to your neighbours? Do you know the names of the trees over there? Were you angry last week? The young woman's writing it all down, two hours, sometimes three. Nobody's asked grandfather that in his life. He's thinking about it with his cup in his hand. You can't see it from the road, whether somebody's all right. For vets, livestock centres, shops and importers that need an animal nutrition supplements manufacturer in Thimphu, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A weak cow in a remote valley may be hungry, infested with ticks, carrying liver fluke or affected by a poisonous plant. These conditions need different care, even when they look alike. For vets, livestock centres, farm shops and importers that need an animal nutrition supplements manufacturer in Thimphu, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India for use after diagnosis.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary shops, livestock centres, co-ops and projects</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After winter, ticks, worms, calving, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Take off your boots and ask</li>
+                            <li><i class="fas fa-check"></i> For veterinary shops, livestock centres and cooperatives</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by product label</li>
+                            <li><i class="fas fa-check"></i> After parasites, winter feed shortage, calving or illness</li>
+                            <li><i class="fas fa-check"></i> Supplied with composition for professional review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Stove With a Questionnaire</h2>
-                    <p class="vpro-science-desc">And how did you sleep?</p>
+                    <h2 class="vpro-science-title">Signs That Need Veterinary Attention</h2>
+                    <p class="vpro-science-desc">Do not cover them with a general tonic.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Question One</h3>
-                                <p>Is she eating? How much, how fast?</p>
+                                <h3>Red Urine</h3>
+                                <p>Tick-borne disease or long exposure to bracken may be involved.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Question Forty</h3>
-                                <p>Dung, urine, lids, cough, teeth, feet.</p>
+                                <h3>Swelling Under the Jaw</h3>
+                                <p>Liver fluke, worms or severe protein loss should be investigated.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Last One</h3>
-                                <p>And since when? They all forget that.</p>
+                                <h3>Strange Behaviour</h3>
+                                <p>Rabies is possible, so keep people and animals away and report it.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Ask, Write</h2>
+      <h2>Collect Facts<br>Before Treatment</h2>
       <p>
-        Question one.
+        Clear answers help a distant vet.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          Go to her. Don't judge from the road.
+          Note appetite, milk, dung, urine, age and the first day of illness.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Look</h3>
         <p>
-          Work through the list, skip nothing.
+          Check eyelids, skin, feet, breathing and body temperature.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Write</h3>
+        <h3>Step 3: Report</h3>
         <p>
-          Note it down, and compare in a week.
+          Send the notes and photographs to the veterinary centre.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How's She Really?</h2>
-                <p>Thin, says the farmer on the phone, have you got something? An animal nutrition supplements manufacturer in Thimphu's market gets out the questionnaire. Is she eating? Do her teeth meet? What does the dung look like? What colour are the lids, what about the urine? Red urine up here can be ticks, or else bracken, eaten for years. For that there's no tonic, just another pasture and a vet.</p>
-                <p>Bottle jaw: fluke from wet meadows, or worms. Cough: lung or lungworm. Blisters at the mouth, drooling: hands off, ring the livestock centre. A mad look, a hoarse voice: rabies, keep everyone away.</p>
-                <p>When all the boxes are ticked, and she's been treated, and it's down to hunger and reserves, a vet can choose something: iron with proven anaemia, vitamins after a long dry winter, energy round calving, liver support. For the days on the label, beside good fodder.</p>
-                <p>Livestock centres often have medicines and advice for nothing. Go there first.</p>
-                <p>Which class it's in and whether it must be registered, the importer clears up.</p>
-                <p>Question one! The uncle's sitting on a stool by the cow, that's the nephew under a blanket, he's got a sheet of paper. Are you happy? Moo. He writes: yes. Finished! He's putting his boots on. Take them off again, says the grandmother. The girl takes the pencil. How did you sleep? Badly. Why? He's coughing. Since when? He holds up fingers, six. How's the grass taste? It doesn't. She looks under his lid: pale. She writes that down. Forty: show me your dung. The uncle's leaving the room. The vet reads the paper from top to bottom, she underlines three things, and they fit together. Aha. He gets something for it, once now, once in three weeks. And under question ninety, when he's eating again, she writes in small letters: a spoonful daily, fourteen days, then ask again. Next week they all come back, they have tea. How did you sleep? Like a stone, says the nephew. And the names of the trees? He knows two. An old woman had answered everything, till late. The young one was packing up her papers. Is there anything you'd like to ask? she said, it was on the last page, as a courtesy. The old one laid a log on. Yes, she said. And you, my child? The young one opened her mouth. It got to be quite a long evening.</p>
-                <p>So the answers get better: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are question ninety. Have you got as far as that?</p>
+                <h2>Support After the Cause Is Known</h2>
+                <p>The request for something to make a cow strong is common in farm shops. An animal nutrition supplements manufacturer in Thimphu's market should help staff answer with useful questions. When did weight loss begin, are other animals affected and what fodder is left? Three clear answers can show whether the next step is feed, laboratory testing or an urgent veterinary visit.</p>
+                <p>Ticks and internal parasites are frequent reasons for pale, tired animals in warmer valleys. The parasite must be controlled before iron can make a lasting contribution. Treatment should follow the livestock centre's advice, because resistance and seasonal timing matter. Clean bedding and pasture management also reduce the number of new infections.</p>
+                <p>Bracken grows in many hill grazing areas and can harm cattle after long exposure. Blood in the urine may be one result, though tick fever can look similar. Move animals to safe fodder and seek a diagnosis. Neither iron nor a liver supplement removes the danger while cattle continue to eat the plant.</p>
+                <p>Wet meadows can carry snails that spread liver fluke. Reduced appetite, poor milk and swelling under the jaw deserve attention, especially when several animals share the pasture. After effective treatment, a liver or vitamin product may be considered during recovery. Avoid the wettest grazing until the veterinarian explains the local risk period.</p>
+                <p>Animals that survived winter on straw need careful refeeding. Offer good fodder and small amounts of concentrate, then increase them over two to three weeks. Late-pregnant animals should receive priority. A vitamin course may help where green feed was missing for months, but it cannot provide the energy or protein needed to rebuild muscle.</p>
+                <p>Farm shops should follow a simple rule for referral. Fever, laboured breathing, abortion, mouth blisters, bloody urine and nervous signs go to the veterinary service. Do not sell a supplement as a solution to them. Keep an emergency number at the counter and note which batch was supplied for every recovery case.</p>
+                <p>Healthy ruminants can return to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while flock advice continues under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are temporary aids, so appetite, weight and the reason for use should be checked before another pack is opened.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Thimphu</h2>
-                <p>Since when, how are the teeth, lids, urine? An animal nutrition supplements supplier in Thimphu goes down the list with you. Species, weight, treatment.</p>
-                <p>Shops could have a short questionnaire on a pad. Animal nutrition supplements would only go over the counter when it's been filled in.</p>
-                <p>Dark, dry, frost-free.</p>
-                <p>On the same page:</p>
+                <p>Livestock projects can describe their target species, common conditions and storage points. An animal nutrition supplements supplier in Thimphu can then provide composition for a small set of products that local vets can assess.</p>
+                <p>Each village agent should receive the same written directions. Animal nutrition supplements are more likely to be used correctly when dose, course length and warning signs appear on one page.</p>
+                <p>Avoid storing medicines and supplements in unlabelled containers.</p>
+                <p>Continue with regular feeding support:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Shops might ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Veterinary organisations may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product line under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Thimphu</h2>
-                <p>Feed or medicine, that's question one for the importer at the authority. If you need an animal nutrition supplements exporter in Thimphu, we'll send composition and label text for that beforehand.</p>
-                <p>One more cup: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>And you? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Claims and ingredients decide how an item is classified. If you need an animal nutrition supplements exporter in Thimphu, ask your importer to share the composition with the competent authority before placing a full order.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a> for sample, label and dispatch steps.</p>
+                <p>Do you need data for a veterinary review? <a href="../contact-us.php" title="Contact Us">Contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What questions do I ask before I buy anything?</span>
+                        <span>What information should a farmer write down first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Eating, dung, urine, lids, cough, teeth, feet, and since when. Write down the answers.</p>
+                        <p>Record appetite, milk, dung, urine, temperature, fodder and the day signs began. Photographs can also help a distant veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Red urine: which product?</span>
+                        <span>Can a supplement correct red urine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None. Ring a vet or the livestock centre, it can be ticks or bracken poisoning.</p>
+                        <p>No. Tick fever, bracken exposure and other causes need urgent professional assessment. Keep the animal calm and away from suspect plants.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long do I give a supplement?</span>
+                        <span>How long should a recovery product be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As long as the label says, then look again. An animal nutrition supplements supplier in Thimphu shouldn't sell it for life.</p>
+                        <p>Follow the label and review the animal at the end. An animal nutrition supplements supplier in Thimphu should not advise continuous use without a reason.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can projects order from you?</span>
+                        <span>Can livestock projects request products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through a registered importer. Contact us as an animal nutrition supplements exporter in Thimphu.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Thimphu with the species and technical requirements.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What questions do I ask before I buy anything?",
+      "name": "What information should a farmer write down first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Eating, dung, urine, lids, cough, teeth, feet, and since when. Write down the answers."
+        "text": "Record appetite, milk, dung, urine, temperature, fodder and the day signs began. Photographs can also help a distant veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Red urine: which product?",
+      "name": "Can a supplement correct red urine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None. Ring a vet or the livestock centre, it can be ticks or bracken poisoning."
+        "text": "No. Tick fever, bracken exposure and other causes need urgent professional assessment. Keep the animal calm and away from suspect plants."
       }
     },
     {
       "@type": "Question",
-      "name": "How long do I give a supplement?",
+      "name": "How long should a recovery product be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As long as the label says, then look again. An animal nutrition supplements supplier in Thimphu shouldn't sell it for life."
+        "text": "Follow the label and review the animal at the end. An animal nutrition supplements supplier in Thimphu should not advise continuous use without a reason."
       }
     },
     {
       "@type": "Question",
-      "name": "Can projects order from you?",
+      "name": "Can livestock projects request products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through a registered importer. Contact us as an animal nutrition supplements exporter in Thimphu."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Thimphu with the species and technical requirements."
       }
     }
   ]

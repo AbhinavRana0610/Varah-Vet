@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Sarajevo | Varah Healthcare";
-  $description = "Mineral mixture from India for Sarajevo dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Sarajevo importers, mills, co-ops, dairy, beef, sheep and goat farms. Varah Healthcare supplies calcium and phosphorus.";
   $keyword = "Mineral Mixture manufacturer in Sarajevo,Mineral Mixture supplier in Sarajevo,Mineral Mixture exporter in Sarajevo,Third party manufacturing of mineral mixture in Sarajevo,Private label mineral mixture in Sarajevo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Sarajevo</h1>
-                    <p class="vpro-product-subtitle">They Pumped So Much Salt Out From Under One Town That the Houses Began to Lean, and at Last They Made a Lake of It, for Bathing</p>
+                    <p class="vpro-product-subtitle">Replacing the Minerals Used for Milk, Growth and Pregnancy on Hay-Based Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Since the Stone Age they'd boiled salt there, the name comes from it. Then came pumps, a hundred years long, day and night, brine up, and nothing back down. A church tilted. A street became a slope. Whole quarters had to go. Now where the worst of it was there's a beach with parasols, salt water, in the middle of the country, five hundred metres from the market. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Sarajevo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Milk, bone growth and pregnancy remove calcium, phosphorus and trace elements from an animal every day. Hay from mountain meadows may not replace all of them. VARAH HEALTHCARE produces a mixture with calcium, phosphorus, zinc, vitamins and lactobacillus for importers, mills, co-ops and ruminant farms that require a mineral mixture manufacturer in Sarajevo.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For meadow hay, haylage, pasture, maize, bran and pulp</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> What goes out has to go back in</li>
+                            <li><i class="fas fa-check"></i> For hay, haylage, pasture, maize, bran and pulp</li>
+                            <li><i class="fas fa-check"></i> With vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Daily amount set by ration calculation</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On a Street That Leans</h2>
-                    <p class="vpro-science-desc">Put a marble down.</p>
+                    <h2 class="vpro-science-title">Common Feeds and Their Minerals</h2>
+                    <p class="vpro-science-desc">Use an analysis for exact values.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pump</h3>
-                                <p>Milk, lambs. They carry minerals off.</p>
+                                <h3>Mountain Hay</h3>
+                                <p>Mineral level changes with soil, plant mixture and date of cutting.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hollow</h3>
-                                <p>Bones that give. Nobody sees it.</p>
+                                <h3>Wheat Bran</h3>
+                                <p>Contains much phosphorus and little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lean</h3>
-                                <p>Late signs: coat, heat, feet, breaks.</p>
+                                <h3>Beet Pulp and Lucerne</h3>
+                                <p>Add calcium but may leave phosphorus unbalanced.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Reckon,<br>Refill, Level</h2>
+      <h2>Replace What<br>Animals Use</h2>
       <p>
-        Before it tilts.
+        Do not wait for signs of deficiency.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Reckon</h3>
+        <h3>Step 1: Estimate</h3>
         <p>
-          Work out what leaves each day.
+          Consider milk yield, growth, pregnancy and forage intake.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Refill</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Put back what hay does not bring.
+          Compare the total supply with requirements for that group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Level</h3>
+        <h3>Step 3: Feed Daily</h3>
         <p>
-          Check yearly with tests and records.
+          Give the calculated amount regularly and check that all animals eat it.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Are You Putting Back?</h2>
-                <p>Twenty litres of milk carry off about twenty-five grams of calcium and nearly twenty of phosphorus, every day. A mineral mixture manufacturer in Sarajevo's market would like to put a marble on the barn floor: which way's it rolling? Late hay from mountain meadows brings little of it back, there's little zinc and copper in it, often hardly any selenium, and vitamin A and E bleach out by February.</p>
-                <p>At first there's nothing to see. She takes it from her bones. Then: a dull coat, no heat, soft claws, a rib that breaks while she's being moved. That's when the church is tilting.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats, sheep. If complementary feed's used add up all the zinc, there are upper limits for the ration. Salt extra. Dry cows before calving get something else.</p>
-                <p>Lucerne and pulp bring calcium, bran brings phosphorus: so work it out, don't guess.</p>
-                <p>Sheep: add up copper. Hens, horses: no.</p>
-                <p>The importer clears the culture, additive names, limits.</p>
-                <p>Fill it up. In the sandpit there's a town, with a tower made of building bricks, and under it the uncle's digging with a spoon. It's going well! A bucket. Another bucket. What are you putting in? asks the girl. In? he says. The tower isn't doing anything. You see! he says. Another bucket. She puts a marble on the main street. It lies there. It thinks. It rolls. Oh. The tower's bowing, very politely, towards the plum tree. Stop pumping? That won't do, says the vet, she's giving milk, after all. But for every bucket out there's got to be a spoonful in, down below, every day, look, she's written it down: so much for that one, she gives twenty, so much for her there, she gives nothing, so much for the ewes, from the box with the sheep on. The nephew's got the job, at seven in the morning, before school. It takes weeks. Then one Sunday the grandmother puts the marble down. They all lie on their stomachs. It stays put. The uncle breathes out, and it rolls a bit after all. In the town with the lake there's a house where they'd sawn the table legs, two short, two long, so that the soup would be level. They've moved since, on to firm ground. They took the table along. Visitors always wonder about it, and then somebody puts a book under.</p>
-                <p>The bends of the year: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's the spoonful for each bucket. Which way's your marble rolling?</p>
+                <h2>Preventing Hidden Mineral Shortages</h2>
+                <p>A milking cow can cover a shortage for some time by drawing on her bones. The loss remains hidden until fertility, claws, appetite or milk are affected. For this reason, a mineral mixture manufacturer in Sarajevo's market should recommend a ration check before visible signs appear. Twenty litres of milk contain roughly 24 grams of calcium and about 18 to 20 grams of phosphorus.</p>
+                <p>Feeds on small farms can be unbalanced even when animals are full. Hay with a large share of bran may supply much phosphorus and too little calcium. Lucerne and beet pulp change the balance in the other direction. Listing all daily feeds with approximate weights allows an adviser to make a useful first calculation.</p>
+                <p>Our product supplies 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. The general daily amount is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. The importer confirms permitted zinc levels and the acceptability of the bacterial strain.</p>
+                <p>Selenium shortage occurs in parts of the wider region, but the correct amount is very small. Our mixture should not be presented as a solution to selenium deficiency. Blood or feed tests help the vet to choose a suitable source. Several enriched products must never be combined without calculating the total.</p>
+                <p>Sheep and goats should not simply receive a small share of any cattle mineral. Copper content has to be checked, especially for sheep. Old licks, medicated drenches and concentrate also count. Keep a sample label from each product so that the vet can identify the source if a problem occurs.</p>
+                <p>Give minerals every day, mixed with bran, chopped roots or another accepted feed. Winter weather should not interrupt the routine. Salt is offered separately according to need, along with clean water. Before calving, dry cows often need a different formula with less calcium and sufficient magnesium. Poultry should receive their own mineral feed.</p>
+                <p>Milking cows are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, seasonal grazing under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture works through regular use, a balanced ration and an amount that fits each group.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For meadow hay, haylage and pasture</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Sarajevo</h2>
-                <p>Litres a day, hay test, what else is in the bucket: with those a mineral mixture supplier in Sarajevo does the sum. Species, number, dry cows separately.</p>
-                <p>Co-ops could enclose a slip with the milk money. Mineral mixture then goes home in the same van.</p>
-                <p>Shut, dry, above the frost.</p>
-                <p>On the same street:</p>
+                <p>Please send a list of daily feeds in kilograms, milk yield, species and number of animals. A mineral mixture supplier in Sarajevo can use it to check whether the standard formula is suitable.</p>
+                <p>Households may need one to five kilograms at a time, while co-ops can store larger bags. Mineral mixture for both groups should have the same clear measuring instructions.</p>
+                <p>Use a dry scoop and fold the inner bag closed after feeding.</p>
+                <p>Products for stages with higher needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops can mix <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bag of their own</a>.</p>
+                <p>Co-ops and mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Sarajevo</h2>
-                <p>Zinc at 9000 mg per kilogram needs a look at the permitted total in the ration, as do culture and fluorine: importer. If you need a mineral mixture exporter in Sarajevo, start with that sum.</p>
-                <p>To the lake: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Rolling? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Documents should name each mineral compound, vitamin, carrier and microorganism. If you need a mineral mixture exporter in Sarajevo, ask your importer whether an official form must be completed by the manufacturer.</p>
+                <p>The route to a finished order is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To compare our formula with your ration, <a href="../contact-us.php" title="Contact Us">send us the feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I know that minerals are lacking?</span>
+                        <span>How can a mineral shortage be recognised early?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By the ration and a hay test, long before there are signs. Ask your adviser for the sum.</p>
+                        <p>Calculate the ration and test the hay before signs appear. Dull coat, poor fertility and soft claws can have several causes.</p>
                     </div>
                 </div>
 
@@ -285,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It brings sodium, and few other things. It belongs beside a mineral, not in place of it.</p>
+                        <p>It mainly supplies sodium. Calcium, phosphorus and trace elements still have to come from forage, concentrate or a mineral.</p>
                     </div>
                 </div>
 
@@ -295,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often, for the entire ration. A mineral mixture supplier in Sarajevo should work it out with your importer.</p>
+                        <p>Limits normally apply to the entire ration. A mineral mixture supplier in Sarajevo should calculate it with the importer and adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does a 20 kg bag last six cows?</span>
+                        <span>How long does a 20 kg bag last for six cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About ten to twelve weeks at 40 to 50 grams each. Contact us as a mineral mixture exporter in Sarajevo.</p>
+                        <p>About 66 to 83 days at 40 to 50 grams per cow and day. Contact us as a mineral mixture exporter in Sarajevo for pack options.</p>
                     </div>
                 </div>
             </div>
@@ -320,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I know that minerals are lacking?",
+      "name": "How can a mineral shortage be recognised early?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By the ration and a hay test, long before there are signs. Ask your adviser for the sum."
+        "text": "Calculate the ration and test the hay before signs appear. Dull coat, poor fertility and soft claws can have several causes."
       }
     },
     {
@@ -331,7 +330,7 @@
       "name": "Is a salt lick enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It brings sodium, and few other things. It belongs beside a mineral, not in place of it."
+        "text": "It mainly supplies sodium. Calcium, phosphorus and trace elements still have to come from forage, concentrate or a mineral."
       }
     },
     {
@@ -339,15 +338,15 @@
       "name": "Is there a limit for zinc?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, for the entire ration. A mineral mixture supplier in Sarajevo should work it out with your importer."
+        "text": "Limits normally apply to the entire ration. A mineral mixture supplier in Sarajevo should calculate it with the importer and adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does a 20 kg bag last six cows?",
+      "name": "How long does a 20 kg bag last for six cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About ten to twelve weeks at 40 to 50 grams each. Contact us as a mineral mixture exporter in Sarajevo."
+        "text": "About 66 to 83 days at 40 to 50 grams per cow and day. Contact us as a mineral mixture exporter in Sarajevo for pack options."
       }
     }
   ]

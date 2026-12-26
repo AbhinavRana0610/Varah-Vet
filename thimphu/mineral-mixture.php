@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Thimphu | Varah Healthcare";
-  $description = "Mineral mixture from India for Thimphu dairy, cattle, sheep and goat keepers, co-ops, feed mills and importers from Varah Healthcare: phosphorus.";
+  $description = "Mineral mixture from India for Thimphu dairy, cattle, sheep and goat keepers. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Thimphu,Mineral Mixture supplier in Thimphu,Mineral Mixture exporter in Thimphu,Third party manufacturing of mineral mixture in Thimphu,Private label mineral mixture in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">The Rice Here Is Red and Tastes of Nuts, It's Watered by Glaciers, and the Farmers Say the River Carries the Mountain Down to Them a Spoonful at a Time</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw, Bran and Hill Fodder</p>
 
                     <div class="vpro-product-features">
-                        <p>Terraces up to two and a half thousand metres, ice-cold water that's milky with ground stone. It comes down past the prayer flags, through a hollowed-out trunk, into the top field, and from there into the next one. Nobody sees what's in it. But after harvest it's lying in the bowl, reddish, sticky, and visitors ask what they've put in. The mountain, says the farmer's wife. For dairy, cattle, sheep and goat keepers, co-ops, feed mills and importers that need a mineral mixture manufacturer in Thimphu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Steep soils and heavy rain can leave local fodder low in several minerals, while straw adds little to the ration in winter. The pattern still differs between valleys, so testing remains useful. For dairy, cattle, sheep and goat keepers, cooperatives, feed mills and importers that need a mineral mixture manufacturer in Thimphu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For hill pasture, straw, fodder trees, turnip, silage and bran</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A spoonful of mountain a day</li>
+                            <li><i class="fas fa-check"></i> For hill grass, straw, tree fodder, turnips, silage and bran</li>
+                            <li><i class="fas fa-check"></i> Includes vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Small and large packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Top Terrace</h2>
-                    <p class="vpro-science-desc">What've you put in?</p>
+                    <h2 class="vpro-science-title">Minerals in Common Hill Feeds</h2>
+                    <p class="vpro-science-desc">One ingredient can balance another.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Mountain</h3>
-                                <p>Stone full of minerals, but not of all.</p>
+                                <h3>Tree Leaves</h3>
+                                <p>Many contain useful calcium but still leave other shortages.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Milky Water</h3>
-                                <p>It washes some down, and some away.</p>
+                                <h3>Rice Bran</h3>
+                                <p>Supplies phosphorus and fat, and should be fresh and moderate in amount.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bowl</h3>
-                                <p>Milk, calf, bone. There you can taste it.</p>
+                                <h3>Rice Straw</h3>
+                                <p>Provides bulk with little protein, phosphorus or available energy.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lead,<br>Share, Repeat</h2>
+      <h2>Make Mineral Feeding<br>a Daily Habit</h2>
       <p>
-        From field to field.
+        Evening feeding is convenient for many families.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lead</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Bring the minerals to where she eats.
+          Use a scoop that has been checked on a kitchen scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Share</h3>
+        <h3>Step 2: Moisten</h3>
         <p>
-          See that each terrace gets its part.
+          Mix the powder into damp bran so that it does not blow away.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Repeat</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Again tomorrow. A river doesn't stop.
+          Give each animal its own portion and check for leftovers.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Isn't the Mountain Giving You?</h2>
-                <p>The rain takes along what it can carry. A mineral mixture manufacturer in Thimphu's market says: on steep, sour slopes phosphorus, calcium, copper, zinc are often missing, and iodine above all, which has long been known here from people as well. You see calves with a thick neck, weak or bald. Cows that don't take. Bones being chewed.</p>
-                <p>Straw's got next to nothing in it. Fodder trees bring calcium. Bran brings phosphorus. So both, and a mixture that fills up what's left.</p>
-                <p>Ours: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc in a kilogram, vitamins, lactobacillus. As a general guide 40 to 50 grams daily for adult cattle, 20 to 25 for calves, goats and sheep. Whether and how much iodine's in it is shown by the current analysis. If not, iodised salt alongside, on the vet's advice.</p>
-                <p>Give it in bran, moistened, daily, in the evening when they come home from the forest. That's also a reason for them to come.</p>
-                <p>Sheep: ask about copper. Close-up dry cows: a different one. Yaks: with a vet. Horses, pigs, hens: no.</p>
-                <p>The importer checks registration, culture, label and entry.</p>
-                <p>What've you put in? On the top step stands the uncle with a mountain, that's to say a bucket of stones. He's rolling them down to the cow, that's the nephew in a brown jumper on the bottom step. Boing, boing. Eat, it's full of minerals! The nephew bites on one. No. It's got to be ground down first, says the grandmother, the river needs ten thousand years for that, and you've got till supper. The vet's looked at soil and hay: there's plenty of this up here, she says, there's none of that, and that yellow one's all been washed away down to India. The girl's holding half a bamboo cane, she lets it run, water, bran, a spoonful, from the top step to the next. It arrives at the nephew's in a bowl. He's tasting. Nuts? Every evening at five. After three weeks he comes by himself at five, he's standing there with his bowl. In a dry year there was little water, and it was the turn of the top field. The man up there had enough for his own. At night his wife heard him get up. He was standing in his nightshirt on the wall, with the hoe, opening the board by a hand's breadth. Down below in the dark someone else was standing at the board already, his hand on it. He'd wanted to ask. He heard the water coming.</p>
-                <p>First green: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture flows every evening at five. Which terrace is dry?</p>
+                <h2>Mineral Balance for Cattle in Bhutan's Hills</h2>
+                <p>Rain slowly removes nutrients from sloping land, and acidic soils can limit mineral supply to fodder. A mineral mixture manufacturer in Thimphu's market should use this general fact as a reason to test, not as proof of one exact shortage. Forage samples from the main feeding season and a short herd history provide a better guide.</p>
+                <p>Poor heat, bone chewing or slow growth may suggest a phosphorus problem, but low energy and disease can look similar. Tree leaves often add calcium, while bran adds phosphorus. Using both can improve the ration. The remaining gap can then be compared with a mineral product instead of doubling nutrients that are already present.</p>
+                <p>Our standard mixture provides 25.5% calcium and 12.75% phosphorus, with 9000 mg zinc per kilogram, vitamins and lactobacillus. General amounts are 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats. The label and an adviser should guide use beside mineralised concentrate.</p>
+                <p>Iodine deserves attention in mountain regions. Thick necks, weak newborns or poor hair cover in calves should be examined by a veterinarian. Ask for the current product analysis if iodine is a concern, because it is not one of our main listed values. Suitable iodised salt may form part of the advised solution.</p>
+                <p>A herd of six adult cattle uses about 240 to 300 grams a day at the general rate, or 7 to 9 kilograms in 30 days. Small packs can therefore supply one household without staying open for a whole season. Larger dairy groups should store bigger bags centrally and divide them with clean tools.</p>
+                <p>Sheep need a copper check before any new mineral is introduced. Cows in the final weeks before calving may require a different product with less calcium. Yaks should receive the mixture only when a veterinarian has considered species, body size and diet. Poultry need minerals formulated for birds and must not receive this item.</p>
+                <p>Seasonal feed changes are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture gives lasting value when the correct amount is fed every day and the forage changes are reviewed twice a year.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hill pasture, straw, tree fodder and bran</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Thimphu</h2>
-                <p>Thick necks, bones, calving interval? A mineral mixture supplier in Thimphu asks what the bowl tastes of. Species, head, height.</p>
-                <p>Milk groups can deduct it from the milk money in small sums. Mineral mixture then goes on through the winter as well.</p>
-                <p>Dry, shut, off the floor.</p>
-                <p>From the same river:</p>
+                <p>Share the main fodders, animal weights and any thick neck or fertility problems seen in the herd. A mineral mixture supplier in Thimphu can provide the analysis needed for a discussion with your local adviser.</p>
+                <p>Groups can order a common formula for many households. Mineral mixture should be divided from sealed bags with a clean scale, and each portion must keep its batch number.</p>
+                <p>Never leave an open bag beside a stove or on a wet stone floor.</p>
+                <p>Other support for hill livestock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might grow <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Cooperatives and mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional mineral under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Thimphu</h2>
-                <p>A dry, heavy item with a long life: well suited to one lorry in spring and one in autumn. If you need a mineral mixture exporter in Thimphu, send us head and valleys, and we'll split it into small bags.</p>
-                <p>Downstream: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Nuts? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The review may include mineral origin, vitamin levels and the live culture. If you need a mineral mixture exporter in Thimphu, send the authority's questions to us before the label is prepared.</p>
+                <p>Read how an order moves from review to dispatch on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many households would share the order? <a href="../contact-us.php" title="Contact Us">Send the expected quantity</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My calves have thick necks. What is it?</span>
+                        <span>What can cause a swollen neck in newborn calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly a lack of iodine. Have a vet look, and ask about iodised salt for the cows in calf.</p>
+                        <p>Iodine shortage is one possible cause. A vet should examine the calves and advise on the diet of pregnant cows.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When's the best time to give it?</span>
+                        <span>What time of day is best for minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the evening with moist bran, daily. It also gets them used to coming home.</p>
+                        <p>Any regular time works when each animal finishes its portion. Evening feeding with moist bran is practical for cattle returning from pasture.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is iodine in your mixture?</span>
+                        <span>Does the mixture contain iodine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Go by the current analysis. A mineral mixture supplier in Thimphu should send it before you order.</p>
+                        <p>Check the current analysis for the batch offered. A mineral mixture supplier in Thimphu should provide it before you make a decision.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for six cows a month?</span>
+                        <span>How much will six adult cows need each month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 7 to 9 kilos by the general guide. Contact us as a mineral mixture exporter in Thimphu.</p>
+                        <p>The general guide gives about 7 to 9 kg. Contact us as a mineral mixture exporter in Thimphu to plan suitable packs.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My calves have thick necks. What is it?",
+      "name": "What can cause a swollen neck in newborn calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly a lack of iodine. Have a vet look, and ask about iodised salt for the cows in calf."
+        "text": "Iodine shortage is one possible cause. A vet should examine the calves and advise on the diet of pregnant cows."
       }
     },
     {
       "@type": "Question",
-      "name": "When's the best time to give it?",
+      "name": "What time of day is best for minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the evening with moist bran, daily. It also gets them used to coming home."
+        "text": "Any regular time works when each animal finishes its portion. Evening feeding with moist bran is practical for cattle returning from pasture."
       }
     },
     {
       "@type": "Question",
-      "name": "Is iodine in your mixture?",
+      "name": "Does the mixture contain iodine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Go by the current analysis. A mineral mixture supplier in Thimphu should send it before you order."
+        "text": "Check the current analysis for the batch offered. A mineral mixture supplier in Thimphu should provide it before you make a decision."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for six cows a month?",
+      "name": "How much will six adult cows need each month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 7 to 9 kilos by the general guide. Contact us as a mineral mixture exporter in Thimphu."
+        "text": "The general guide gives about 7 to 9 kg. Contact us as a mineral mixture exporter in Thimphu to plan suitable packs."
       }
     }
   ]

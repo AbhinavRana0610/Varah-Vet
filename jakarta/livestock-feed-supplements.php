@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Jakarta | Varah";
-  $description = "Livestock feed supplement range from India for Jakarta feedlots, goat and sheep farms, distributors, vets and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement products for Jakarta feedlots, traders, goat and sheep farms from Varah Healthcare, India: rumen, bloat and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Jakarta,Livestock Feed Supplements supplier in Jakarta,Livestock Feed Supplements exporter in Jakarta,Third party manufacturing of livestock feed supplements in Jakarta,Private label livestock feed supplements in Jakarta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Jakarta</h1>
-                    <p class="vpro-product-subtitle">Gado-Gado Means Mixed-Mixed, and It Is Still Not Just Anything</p>
+                    <p class="vpro-product-subtitle">Rumen and Stress Support for Feedlots, Goat Farms and Eid al-Adha Traders</p>
 
                     <div class="vpro-product-features">
-                        <p>Beansprouts, cabbage, tofu, egg, rice cake, and over it a peanut sauce that is ground fresh in a stone mortar. Each cook swears by their proportions, and one spoonful of chilli too many ruins lunch for the entire table. For feedlots, goat and sheep farms, distributors, vets and importers that need a livestock feed supplement manufacturer in Jakarta, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Greater Jakarta is a major beef market supplied by feedlots, local cattle farms and traders from several islands. Animals change feed, owner and climate within a short period, which puts pressure on the rumen. For feedlots, goat and sheep farms, traders and importers that need a livestock feed supplement manufacturer in Jakarta, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feedlot cattle, breeding cows, goats and sheep</li>
-                            <li><i class="fas fa-check"></i> For grass, straw, palm kernel, cassava and bran</li>
-                            <li><i class="fas fa-check"></i> For arrival, feed changes and the feast season</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For feedlots, traders, goat farms and sheep farms</li>
+                            <li><i class="fas fa-check"></i> For changes in feed, transport and housing</li>
+                            <li><i class="fas fa-check"></i> Yeast, enzymes and herbs described by product</li>
+                            <li><i class="fas fa-check"></i> Bloat support in a 100 ml bottle</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Mortar</h2>
-                    <p class="vpro-science-desc">Wrist, not arm.</p>
+                    <h2 class="vpro-science-title">Critical Points in a Feedlot</h2>
+                    <p class="vpro-science-desc">Most digestive trouble starts at one of these stages.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Vegetables</h3>
-                                <p>Fibre, as much as possible.</p>
+                                <h3>Arrival</h3>
+                                <p>Thirsty cattle need water, hay and rest before concentrate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Tofu and Egg</h3>
-                                <p>Protein, weighed.</p>
+                                <h3>Ration Change</h3>
+                                <p>A cheaper by-product should never replace another overnight.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sauce</h3>
-                                <p>A supplement. Not too hot.</p>
+                                <h3>Finishing</h3>
+                                <p>High energy feed needs enough long fibre and clean water.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Chop,<br>Mix, Taste</h2>
+      <h2>Receive, Adapt<br>and Finish</h2>
       <p>
-        Fresh daily.
+        A written schedule protects each new group.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Chop</h3>
+        <h3>Step 1: Receive</h3>
         <p>
-          Fibre short enough, not dust.
+          Inspect feet, eyes and breathing, then rest the cattle.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mix</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          The same order each day.
+          Raise concentrate step by step over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Taste</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Read trough and dung.
+          Keep the recipe steady and record intake for each pen.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Mixed, but With a Plan</h2>
-                <p>Feedlots here get their cattle by ship and their feed from everywhere: palm kernel cake, cassava chips, copra, bran, pineapple waste, and whatever is cheap this week. A livestock feed supplement manufacturer in Jakarta's market can provide yeast, enzymes and herbs that may support the rumen through changes. It can't do the maths that keeps a new mixture from being a surprise every Monday.</p>
-                <p>Arrival decides. Water and hay on the first day, rest, a check by the vet, then concentrate in steps over about two weeks. A stress product may go with it by label. Cattle that go lame in week five usually ate too quickly in week one.</p>
-                <p>Palm kernel cake contains a lot of copper. Cattle manage, sheep can die from it, even months later. Anyone feeding sheep must know this, whatever else is in the trough.</p>
-                <p>Before the feast of sacrifice, goats and sheep are moved in their thousands. Shade, water, space on the truck and clean papers do more for them than a shiny coat from a bottle.</p>
-                <p>Tight left flank and gasping: vet, at once. The 100 ml bloat bottle is meant for mild cases as the label says. Blisters or lumps are reported.</p>
-                <p>Make gado-gado for a hundred bulls. Bring a small bowl of everything that's in the store, put them on a table, and a large stone mortar in the middle. The feed manager's the cook. He has to dictate the recipe out loud from memory, in kilos per animal, and an assistant puts it in with a teaspoon, to scale. Then the night feeder comes in, who wasn't there, and dictates his. Two mortars. They ought to look the same. Do they? In the second there's more of the yellow and less of the green, for the chopper's so noisy at night, and he doesn't want to wake the neighbours. That's understandable, and it also explains the dung on Thursday. Now taste, meaning rub a bit between your fingers. Can you feel stalks? A rumen needs something that scratches. If it's all as fine as sauce, you've cooked soup. Then the two agree on one recipe, write it on the lid of the mixer and sign it. Next Monday, when something else is cheap again, the new bowl's put beside the old one, and for a week they are combined, first a little and then more. The yeast or the herbs are in the smallest dish of all. They come last, always the same amount, and only after both cooks have made the same dish for a fortnight. Otherwise, who's to say what it tastes of? Rinse the mortar. And let the night feeder start with the chopper at five in future. The neighbours have been up for ages by then.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak ones at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is the smallest dish on the table. Not too hot, please.</p>
+                <h2>Rumen Management for a Busy Beef Market</h2>
+                <p>Feedlots buy by-products according to price and availability, so their recipe can change often. A livestock feed supplement manufacturer in Jakarta's market may offer yeast, enzymes or herbs for rumen support, but these cannot protect cattle from careless changes. Mix the old and the new ingredient over at least ten to fourteen days. Check dung and feed intake before each increase.</p>
+                <p>Imported feeder cattle, mainly Brahman types, need time to recover after shipping. Fresh water and good hay come first. Mixed groups should have enough trough space so that timid animals can eat. A vet checks for lameness, fever, eye infection and cough. Concentrate starts at a low level once the cattle eat roughage well.</p>
+                <p>Palm kernel cake is widely available in Indonesia and useful for cattle, yet it contains considerable copper. Sheep are especially sensitive and may become seriously ill after weeks or months. Goats tolerate more than sheep but still need a balanced diet. Any farm that keeps sheep should calculate total copper from all feeds before adding a mineral.</p>
+                <p>Traders bring many goats, sheep and cattle to the city before Eid al-Adha. Temporary pens need shade, dry ground, feed, water and separate space for sick animals. Changing the diet completely in the last days often causes diarrhoea. Rumen or stress support should be used only by label and never to hide illness from a buyer.</p>
+                <p>Bloat and acidosis need fast recognition. A swollen left side with discomfort may allow a labelled bloat product in a mild case after veterinary advice. Difficulty breathing, collapse or a very tight belly is an emergency. Cattle that have broken into the concentrate store should be seen by a vet before signs become severe.</p>
+                <p>Mixing quality influences every animal in the pen. Weigh ingredients, use the same loading order and leave enough mixing time. Take samples from the first, middle and last part of the trough. If animals sort out the fine material, a little water or molasses may help to hold it.</p>
+                <p>For lasting mineral needs, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Animals recovering from disease are covered under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milk herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is easiest to evaluate when the recipe, water and group size remain stable during its use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Jakarta</h2>
-                <p>Feedlots send a livestock feed supplement supplier in Jakarta the recipe, both versions, along with arrival weights and the plan for the first two weeks.</p>
-                <p>Distributors who serve goat keepers need small packs months before the feast. A livestock feed supplement bought in the last week changes nothing any more.</p>
-                <p>For sheep, always state the copper sources.</p>
-                <p>More little dishes:</p>
+                <p>Feedlots can send a pen report with days on feed, current recipe, intake and health losses. A livestock feed supplement supplier in Jakarta can use it to discuss whether rumen support is relevant.</p>
+                <p>Goat and sheep farms should list species separately, since copper limits differ. No livestock feed supplement should be moved from one species to another without checking its label.</p>
+                <p>Traders need products ready before animals arrive, together with a feeding plan for the holding pens.</p>
+                <p>Products for beef, goat and sheep businesses:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Feedlot groups could develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an arrival pack of their own</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own ruminant products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Jakarta</h2>
-                <p>The importer checks strains, herbs, halal evidence, species and label. If you need a livestock feed supplement exporter in Jakarta, send the recipe on the lid.</p>
-                <p>Second helpings at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did the mortars match? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Cultures, enzymes and plant extracts should be named exactly in the import file. If you need a livestock feed supplement exporter in Jakarta, provide the main ingredients of your ration as well as the number of animals.</p>
+                <p>The required steps are outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To discuss a feeding change, <a href="../contact-us.php" title="Contact Us">send your current recipe</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long should imported cattle adapt?</span>
+                        <span>How long should imported cattle adapt to concentrate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About two weeks of gradual change after rest, water and hay. A vet should see them on arrival.</p>
+                        <p>Allow about two to three weeks of gradual increase after rest, water and hay. A vet should inspect them on arrival.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does yeast allow for more concentrate?</span>
+                        <span>Does yeast allow a higher concentrate level?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is no licence for that. A livestock feed supplement supplier in Jakarta should insist on enough fibre first.</p>
+                        <p>It should not be used for that purpose alone. A livestock feed supplement supplier in Jakarta should ask about fibre first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there products for goats before the feast?</span>
+                        <span>Are there products for goats before Eid al-Adha?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rumen and mineral lines, if goats are on the label. Contact us as a livestock feed supplement exporter in Jakarta in good time.</p>
+                        <p>Rumen and mineral products may be suitable if goats are named on the label. Contact us as a livestock feed supplement exporter in Jakarta in good time.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "How long should imported cattle adapt?",
+      "name": "How long should imported cattle adapt to concentrate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About two weeks of gradual change after rest, water and hay. A vet should see them on arrival."
+        "text": "Allow about two to three weeks of gradual increase after rest, water and hay. A vet should inspect them on arrival."
       }
     },
     {
       "@type": "Question",
-      "name": "Does yeast allow for more concentrate?",
+      "name": "Does yeast allow a higher concentrate level?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is no licence for that. A livestock feed supplement supplier in Jakarta should insist on enough fibre first."
+        "text": "It should not be used for that purpose alone. A livestock feed supplement supplier in Jakarta should ask about fibre first."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there products for goats before the feast?",
+      "name": "Are there products for goats before Eid al-Adha?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rumen and mineral lines, if goats are on the label. Contact us as a livestock feed supplement exporter in Jakarta in good time."
+        "text": "Rumen and mineral products may be suitable if goats are named on the label. Contact us as a livestock feed supplement exporter in Jakarta in good time."
       }
     }
   ]

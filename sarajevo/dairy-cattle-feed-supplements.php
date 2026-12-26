@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Sarajevo | Varah";
-  $description = "Dairy cattle feed supplements from India for Sarajevo dairies, co-ops, small farms, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Sarajevo dairies, co-ops, vets and importers. Varah Healthcare offers energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Sarajevo,Dairy Cattle Feed Supplements supplier in Sarajevo,Dairy Cattle Feed Supplements exporter in Sarajevo,Third party manufacturing of dairy cattle feed supplements in Sarajevo,Private label dairy cattle feed supplements in Sarajevo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Sarajevo</h1>
-                    <p class="vpro-product-subtitle">The Coffee Comes in a Little Copper Pot on a Tray, and if You Stir It at the Table They Know at Once That You're Not From Here</p>
+                    <p class="vpro-product-subtitle">Feeding Order, Transition Care and Targeted Support for Family and Commercial Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Roasted, crushed. The water boils first, some of it's poured off into a cup and waits. Coffee in, back on the flame, it climbs, take it off, then the waiting water in. Now it settles. With a spoon you put the foam into the cup, then pour, slowly, round the edge. A lump of sugar gets dipped, bitten. The whole thing takes an hour, and that's the point. For dairies, co-ops, small farms, vets and importers that need a dairy cattle feed supplements manufacturer in Sarajevo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farms around Sarajevo and across the country range from a few Simmental-type cows kept on hay to modern herds fed silage and concentrate. Many problems can be reduced through better feeding order and transition care. Dairies, co-ops, vets and importers who need a dairy cattle feed supplements manufacturer in Sarajevo can discuss energy, calcium, udder, uterine and breeding products with VARAH HEALTHCARE, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For farms with five cows and with five hundred</li>
-                            <li><i class="fas fa-check"></i> For meadow hay, haylage, maize silage, bran and concentrate</li>
+                            <li><i class="fas fa-check"></i> For household cows, family farms and larger dairies</li>
+                            <li><i class="fas fa-check"></i> For hay, haylage, maize silage, bran and concentrate</li>
                             <li><i class="fas fa-check"></i> For calving, breeding, milk solids and udder care</li>
-                            <li><i class="fas fa-check"></i> In that order, and not stirred</li>
+                            <li><i class="fas fa-check"></i> Choice based on yield, forage and body condition</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Copper Tray</h2>
-                    <p class="vpro-science-desc">Don't stir!</p>
+                    <h2 class="vpro-science-title">Daily Feeding Order</h2>
+                    <p class="vpro-science-desc">A better sequence can improve milk fat.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Kept Water</h3>
-                                <p>Reserves. Set aside before they're needed.</p>
+                                <h3>Forage First</h3>
+                                <p>Hay starts chewing and saliva flow before the cow receives grain.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Climbing</h3>
-                                <p>Early milk. It rises fast, stay near.</p>
+                                <h3>Concentrate in Portions</h3>
+                                <p>Limit each meal to about two kilos and spread the total over the day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Foam</h3>
-                                <p>Extras for a few, put on by spoon.</p>
+                                <h3>Water at All Times</h3>
+                                <p>Clean water beside the feed supports both intake and milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pour Off,<br>Raise, Settle</h2>
+      <h2>From Dry Period<br>to Peak Milk</h2>
       <p>
-        Take an hour.
+        Prepare the next lactation in good time.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pour Off</h3>
+        <h3>Step 1: Dry Off</h3>
         <p>
-          Dry her off in good condition.
+          Allow about sixty days and aim for moderate body condition.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Raise</h3>
+        <h3>Step 2: Fresh Cow Care</h3>
         <p>
-          Lift grain slowly after calving.
+          Check appetite, temperature and movement during the first days.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Build Up</h3>
         <p>
-          Keep times and order the same.
+          Increase concentrate slowly, in line with forage intake and yield.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Order Do You Do It In?</h2>
-                <p>Everything's in there, but it tastes of mud. A dairy cattle feed supplements manufacturer in Sarajevo's market looks at the order: grain on an empty stomach at five, hay at eight, water at ten. Turn it round. Hay first, then grain, two kilos at most at a time, then hay again, with water beside it all day long. That's free of charge, and often it's half a point of fat.</p>
-                <p>Then the kept water: dry off two months before, neither fat nor thin, close-up ration for three weeks. After calving raise the grain by a quarter of a kilo a day, no faster. She climbs quicker than she can eat, that's when ketosis threatens: smell of apples, no appetite for grain. Vet.</p>
-                <p>Protected fat's the foam, for the good ones, some weeks from calving. For fifteen litres on hay you'd do better to buy better hay.</p>
-                <p>Winter barns: too warm, too damp, windows nailed up. Open them.</p>
-                <p>Aflatoxin in maize goes over into milk. After hot summers have it tested.</p>
-                <p>Udder: dry wiping, first milk in a cup, teat dip, a vet with a culture.</p>
-                <p>Make some. On the bench there's a tray, the uncle's put everything into the pot: coffee, water, sugar, milk, a biscuit, and he's stirring with the poker. Fsssh, over. The nephew's got the rest in his cup, he's chewing it. That's grain before hay, says the vet. Once more. Water, on its own. The girl pours some of it off into a cup and puts it to one side. What's that for? asks the uncle. You'll see. In with the powder, and now nobody goes away, now you watch. It's climbing. It's climbing! Off! Lower, up again, off. That's the first three weeks, she says, a quarter of a kilo a day. Then comes the cup from earlier, tssss, and it's quiet. The grandmother puts the foam on, a spoonful each, for the two who are giving most, up to that line in the calendar, the rest get theirs without. And now pour. The uncle reaches for the spoon. Everyone looks at him. He puts the hand in his pocket. In an hour they've drunk three thimblefuls each and talked over the whole valley. There's an old cafe where the owner can tell by the tray who's quarrelled, whose son's written, who's ill. Once a businessman at the bar wanted one to take away, in a paper cup. He looked for a long time in the cupboard. Then he said: I'm sorry, I haven't got a lid for that.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the foam. What comes first in your barn?</p>
+                <h2>Improving Milk Production on Forage-Based Farms</h2>
+                <p>On many small farms, grain is given at dawn, hay a few hours later and water last. This order can disturb the rumen and lower milk fat. When discussing a dairy cattle feed supplements manufacturer in Sarajevo's market, begin with the feeding times. Offering hay first, dividing concentrate into smaller meals and keeping water available may bring an improvement without buying anything.</p>
+                <p>After calving, a cow's milk rises faster than her appetite. Raise concentrate by about a quarter of a kilo a day under the guidance of a vet or adviser. A sharp smell on the breath, refusal of grain and falling milk can indicate ketosis. The veterinarian should examine such a cow and decide on treatment.</p>
+                <p>Protected fat is intended mainly for productive cows that lose condition in early lactation. A cow giving fifteen litres on average hay will usually gain more from better forage or correct concentrate. The amount of fat already supplied by oilseeds or by-products must be included in the calculation. We make no promise of extra litres.</p>
+                <p>Winter barns are often closed too tightly. Warm, wet air encourages coughing, mastitis and dirty coats. Healthy cows tolerate cold well when their bedding is dry and they are protected from direct wind. Openings near the ridge and along the sides allow moisture to leave.</p>
+                <p>Maize from hot, dry seasons should be tested for aflatoxin, because part of the toxin can pass into milk. Mouldy maize must not be hidden in the dairy ration. A binder does not make unsafe feed acceptable. Processors may stop collection when limits are exceeded, so prevention protects the whole supply chain.</p>
+                <p>Dry cleaning of teats, examination of the first milk, teat disinfection and regular machine checks form the basis of udder health. Clinical cases need a vet and, where possible, a milk culture. The Varah udder item is a feed supplement without a claim to treat mastitis. Breeding products are equally limited to nutritional support.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and forage changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements deserve a place in the budget after water, hay, bedding and feeding order have been improved.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small and large dairy herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Sarajevo</h2>
-                <p>Tell us the order, from five in the morning: a dairy cattle feed supplements supplier in Sarajevo sits down for that. Litres, fat, hay date, number.</p>
-                <p>Dairies that collect milk have figures from every farm. Dairy cattle feed supplements should follow those, not the calendar.</p>
-                <p>Cool, shut, away from the boiler.</p>
-                <p>On the same tray:</p>
+                <p>For an initial suggestion, send cow numbers, milk yield, forage and concentrate, together with one problem you want to solve. A dairy cattle feed supplements supplier in Sarajevo should then recommend no more than a few products.</p>
+                <p>Co-ops may collect the needs of many households and order larger quantities. Dairy cattle feed supplements for these members should have simple pictures and clear daily amounts.</p>
+                <p>Ask staff to note the date on which each pack was opened.</p>
+                <p>Products to combine with a dairy ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies might pour <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Milk processors and co-ops can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own farmer range</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Sarajevo</h2>
-                <p>Animal ingredients, fat source, establishment list, languages: importer with the veterinary office. If you need a dairy cattle feed supplements exporter in Sarajevo, leave an hour for it, or rather some months.</p>
-                <p>The next cup: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Stirred? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Local rules may differ from those of the EU, even when the wording is similar. If you need a dairy cattle feed supplements exporter in Sarajevo, let the importer confirm permitted ingredients and label languages first.</p>
+                <p>The next steps are found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Dairies, vets and co-ops can <a href="../contact-us.php" title="Contact Us">write to us about their herd</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why hay before grain?</span>
+                        <span>Why should hay be fed before grain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It makes her chew and buffers the rumen, so that fat stays up and she eats more.</p>
+                        <p>It stimulates chewing and saliva, which buffer the rumen. This supports milk fat and lowers the risk of acidosis.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How fast may I raise grain after calving?</span>
+                        <span>How fast may grain be raised after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About a quarter of a kilo a day, in small meals. Faster often ends in acidosis.</p>
+                        <p>About a quarter of a kilo a day is a common guide, divided into small meals. Slow down if appetite or dung changes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can milk really contain aflatoxin?</span>
+                        <span>Can milk contain aflatoxin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, from mouldy maize. A dairy cattle feed supplements supplier in Sarajevo should tell you to test and discard, not to cover it up.</p>
+                        <p>Yes, when cows eat contaminated feed. A dairy cattle feed supplements supplier in Sarajevo should advise testing and removal of unsafe maize.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it worth it for five cows?</span>
+                        <span>Is a supplement worthwhile for five cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Minerals usually, fat rarely. Contact us as a dairy cattle feed supplements exporter in Sarajevo through your importer.</p>
+                        <p>Minerals often are, while fat is needed less frequently. Contact us as a dairy cattle feed supplements exporter in Sarajevo through your importer.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why hay before grain?",
+      "name": "Why should hay be fed before grain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It makes her chew and buffers the rumen, so that fat stays up and she eats more."
+        "text": "It stimulates chewing and saliva, which buffer the rumen. This supports milk fat and lowers the risk of acidosis."
       }
     },
     {
       "@type": "Question",
-      "name": "How fast may I raise grain after calving?",
+      "name": "How fast may grain be raised after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About a quarter of a kilo a day, in small meals. Faster often ends in acidosis."
+        "text": "About a quarter of a kilo a day is a common guide, divided into small meals. Slow down if appetite or dung changes."
       }
     },
     {
       "@type": "Question",
-      "name": "Can milk really contain aflatoxin?",
+      "name": "Can milk contain aflatoxin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, from mouldy maize. A dairy cattle feed supplements supplier in Sarajevo should tell you to test and discard, not to cover it up."
+        "text": "Yes, when cows eat contaminated feed. A dairy cattle feed supplements supplier in Sarajevo should advise testing and removal of unsafe maize."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it worth it for five cows?",
+      "name": "Is a supplement worthwhile for five cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Minerals usually, fat rarely. Contact us as a dairy cattle feed supplements exporter in Sarajevo through your importer."
+        "text": "Minerals often are, while fat is needed less frequently. Contact us as a dairy cattle feed supplements exporter in Sarajevo through your importer."
       }
     }
   ]

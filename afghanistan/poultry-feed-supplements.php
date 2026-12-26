@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">In the Vineyards There Are Mud Houses Whose Walls Are Nothing but Slits, Inside Green Grapes Hang on Poles in the Dark for Forty Days, and the Wind Goes Through and Makes Raisins of Them</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Vitamin Support for Mills, Farms and Villages</p>
 
                     <div class="vpro-product-features">
-                        <p>No sun, or they'd turn brown. You step in and it's cool, it smells of honey, and there's a rustling from all sides. If somebody blocks up a slit because it's draughty there's a gray bunch hanging behind it on the next day. He walks through and holds up a wet finger. Everywhere? Everywhere. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Commercial poultry farms in Afghanistan depend on purchased feed, while village hens live on scraps, insects and grain. Both face cold winters, disease pressure and changing feed quality. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Afghanistan, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and village flocks</li>
                             <li><i class="fas fa-check"></i> For wheat, maize, soya, cottonseed and sunflower meal, bran</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, litter, air and water</li>
-                            <li><i class="fas fa-check"></i> A wet finger in the air</li>
+                            <li><i class="fas fa-check"></i> Products for mills, commercial farms and yards</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Dark Between Green Grapes</h2>
-                    <p class="vpro-science-desc">It's rustling.</p>
+                    <h2 class="vpro-science-title">Main Risks in the Poultry Year</h2>
+                    <p class="vpro-science-desc">Season and housing change the priority.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Slits</h3>
-                                <p>Fresh air, in winter too. Not blocked up.</p>
+                                <h3>Winter</h3>
+                                <p>Closed houses trap moisture, and short days reduce laying.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Poles</h3>
-                                <p>Grain and litter, dry, with space around.</p>
+                                <h3>Summer</h3>
+                                <p>Hot regions see lower feed intake, thinner shells and dirty warm water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gray Bunch</h3>
-                                <p>Mould or disease. Take it out at once.</p>
+                                <h3>All Year</h3>
+                                <p>Newcastle disease, mould in feed and visitors remain constant risks.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Open,<br>Hang, Feel</h2>
+      <h2>Improve One Thing<br>at a Time</h2>
       <p>
-        Hold up your finger.
+        Then the result can be understood.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Open</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Let damp and ammonia out at the top.
+          Note eggs, weight, coughing, droppings, feed and water use.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hang</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Store feed off the ground, and airily.
+          Repair housing, change feed or call a vet as the signs require.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feel</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          Check with your hand in every corner.
+          Use a supplement for the set days and check the same figures again.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Slit Have You Blocked Up?</h2>
-                <p>In January everybody shuts everything, with plastic, sacks, clay. It's warm, and after a week the hens are coughing. A poultry feed supplements manufacturer in Afghanistan's market takes one sack out at the top, just under the roof. Damp and ammonia go up and out, and the hens sit below without a draught. If your eyes sting it's already too much for them.</p>
-                <p>Then the store. Wheat's mostly dry there, but maize that's come a long way in a lorry under a tarpaulin sweats. Under thirteen per cent, or no buying. Musty means a test, and not for the hens until it's back. For a low toxin value there's a binder that can take up a part of certain ones.</p>
-                <p>Water: frozen in the morning, so break it, bring lukewarm. In summer in the shade.</p>
-                <p>With a finding a course for gut, liver, shells, vitamins, by the label, for days, and in winter, if they never see the sun, vitamin D may well be the point. Medicine by a vet, eggs thrown away until the waiting time's over.</p>
-                <p>Newcastle by plan. Coarse lime in the afternoon. Bird flu: report, don't sell.</p>
-                <p>Law, sanctions, payment and transport the buyer clears up beforehand with their own advisers.</p>
-                <p>It's rustling. In the yard there's a raisin house, the nineteen hens are sitting in it on poles, side by side, the uncle's stuffed up every slit with socks, eleven pairs. Hack, says one, that's the nephew in a feather hat, he's got streaming eyes, he looks like a raisin himself. The grandmother stands in the doorway and wets her finger. Nothing's moving. She goes along the top row and pulls out the socks, one after another, plop, plop, not the lower ones, there the draught would get at their feet. The girl turns over the litter, a wet patch, out with it. In the corner a sack's leaning on the wall, it's got gray fur at the back. The vet takes a bagful along. For the nephew there's something in the water for five days, she's written it down, he hasn't seen the sun since November. A man had been hanging grapes in his father's house since he was a boy, and always too few, there was half a row left free at the back, by the last slit. In autumn there was a swallow in there that hadn't flown off with the others. She'd come in by that slit. She stayed till spring, on the empty pole.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are five days, and air's every day. Is your finger wet?</p>
+                <h2>Feeding Poultry in a Demanding Climate</h2>
+                <p>Closed houses in January save heat but may damage the lungs of the flock. A poultry feed supplements manufacturer in Afghanistan's market should mention ventilation when farmers report coughing. Warm, moist air rises, so a small outlet below the roof lets it escape without a cold draught on the birds. Dry litter completes the work. Medicine should only follow a diagnosis.</p>
+                <p>Feed mills handle local wheat and bran as well as maize and soya from outside the country. Check moisture and mould at delivery, and reject musty loads. Maize for storage should be at about 13 percent moisture or below. A binder can help with certain toxins at limited levels, but it does not turn bad feed into good feed.</p>
+                <p>Protein is the costly part of the ration and is often reduced when prices rise. Layers then produce smaller or fewer eggs, and broilers become uneven. A formula should be calculated with soya, sunflower or other suitable meals. Cottonseed products need special care in layers because gossypol can harm egg quality.</p>
+                <p>Birds kept indoors through winter receive no sunlight and depend on feed for vitamin D. This is one reason why shells or bones can become weak. Check the premix first. If it is old or missing, a vitamin product may help for a limited time while the main feed is corrected.</p>
+                <p>Village hens need simpler improvements. A dry night shelter, clean water, some extra grain and Newcastle vaccination bring more eggs than a complicated programme. Collect eggs daily and keep hens away from ducks and wild birds. A small amount of clean, crushed limestone can be offered separately to laying hens.</p>
+                <p>Report sudden losses, swollen heads or birds that cannot breathe. Do not sell sick birds or carry them to another village. Antibiotics require veterinary advice, and eggs or meat must not be used during the waiting period. Our feed products have no role in the control of avian influenza.</p>
+                <p>For young birds, read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, for amino acid support <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and for selected layers <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should follow a clear observation, such as a feed test, a shell record or advice from a veterinarian.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Afghanistan</h2>
-                <p>Do your eyes sting, how's the house closed, where's the store? A poultry feed supplements supplier in Afghanistan goes along the slits. Age, number, feed.</p>
-                <p>Mills could hand each customer a page about winter air. Poultry feed supplements for coughs would then be asked for less often.</p>
-                <p>Dry, airy, off the floor.</p>
-                <p>In the same house:</p>
+                <p>Mills should send their formula, premix details and monthly tonnage, while farms can describe bird type and housing. A poultry feed supplements supplier in Afghanistan can match these with products for feed or water.</p>
+                <p>Village dealers need different stock from commercial mills. Poultry feed supplements in small packs should show the dose for ten birds as well as for one hundred.</p>
+                <p>Seal opened packs, since vitamins and powders absorb moisture.</p>
+                <p>Further products for hens and broilers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might dry <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can also request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry packs with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Afghanistan</h2>
-                <p>Vitamins lose strength in long, hot waits. If you need a poultry feed supplements exporter in Afghanistan, count waiting time at borders into the best-before date, once both sides have checked that it can go ahead.</p>
-                <p>Between the poles: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Everywhere? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A mill needs stability and mixing data, whereas the importer needs composition and classification. A poultry feed supplements exporter in Afghanistan should prepare both sets of information after legal clearance has been confirmed.</p>
+                <p>The sequence can be found on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What does your present ration contain? <a href="../contact-us.php" title="Contact Us">Send us the formula</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I air the house when it's freezing?</span>
+                        <span>How can a house be ventilated in freezing weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an opening at the top, small, all the time. Keep the lower part shut and the litter dry.</p>
+                        <p>Keep a small outlet near the roof open all the time, close gaps at bird level and keep the litter dry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My hens cough in winter. Is it a disease?</span>
+                        <span>Does winter coughing always mean disease?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be ammonia or an infection. Air it, then ask a vet, and don't guess at antibiotics.</p>
+                        <p>No, ammonia can also cause it. Improve the air, then ask a vet, and do not use antibiotics on a guess.</p>
                     </div>
                 </div>
 
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If they never go outside and the feed's simple, often. A poultry feed supplements supplier in Afghanistan would look at your feed first.</p>
+                        <p>Often, if they stay indoors on simple feed. A poultry feed supplements supplier in Afghanistan should look at the ration first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply small mills?</span>
+                        <span>Do you supply small feed mills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, after the checks. Contact us as a poultry feed supplements exporter in Afghanistan.</p>
+                        <p>Yes, through an authorised importer after the legal checks. Contact us as a poultry feed supplements exporter in Afghanistan.</p>
                     </div>
                 </div>
             </div>
@@ -314,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I air the house when it's freezing?",
+      "name": "How can a house be ventilated in freezing weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an opening at the top, small, all the time. Keep the lower part shut and the litter dry."
+        "text": "Keep a small outlet near the roof open all the time, close gaps at bird level and keep the litter dry."
       }
     },
     {
       "@type": "Question",
-      "name": "My hens cough in winter. Is it a disease?",
+      "name": "Does winter coughing always mean disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be ammonia or an infection. Air it, then ask a vet, and don't guess at antibiotics."
+        "text": "No, ammonia can also cause it. Improve the air, then ask a vet, and do not use antibiotics on a guess."
       }
     },
     {
@@ -333,15 +332,15 @@
       "name": "Do hens need vitamin D in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If they never go outside and the feed's simple, often. A poultry feed supplements supplier in Afghanistan would look at your feed first."
+        "text": "Often, if they stay indoors on simple feed. A poultry feed supplements supplier in Afghanistan should look at the ration first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply small mills?",
+      "name": "Do you supply small feed mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, after the checks. Contact us as a poultry feed supplements exporter in Afghanistan."
+        "text": "Yes, through an authorised importer after the legal checks. Contact us as a poultry feed supplements exporter in Afghanistan."
       }
     }
   ]

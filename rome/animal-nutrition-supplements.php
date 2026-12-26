@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Rome | Varah";
-  $description = "Animal nutrition supplements from India for Rome wholesalers, vets, farm dealers and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Rome vets, wholesalers, farm dealers and importers: iron, liver, vitamin and energy support, by Varah.";
   $keyword = "Animal Nutrition Supplements manufacturer in Rome,Animal Nutrition Supplements supplier in Rome,Animal Nutrition Supplements exporter in Rome,Third party manufacturing of animal nutrition supplements in Rome,Private label animal nutrition supplements in Rome";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Rome</h1>
-                    <p class="vpro-product-subtitle">On Every Corner Stands an Iron Fountain With a Nose, It Runs Day and Night, and You Drink by Holding the Nose Shut</p>
+                    <p class="vpro-product-subtitle">Nutritional Recovery After Summer Drought, Parasites, Lambing or Illness</p>
 
                     <div class="vpro-product-features">
-                        <p>There are more than two thousand of them. Bent pipe, water runs out, straight down, cold, for free. Tourists get on their knees. The locals put a finger under the end of the nose, and then it squirts up out of a little hole on top, in an arc, exactly mouth high. Two seconds. Finger away. It goes on running as if nothing had happened. For wholesalers, vets, farm dealers and importers that need an animal nutrition supplements manufacturer in Rome, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>By September, sheep and cattle on dry pasture may have used much of their body reserves. Parasites become active again after rain, just when ewes should be ready for mating or late pregnancy. For wholesalers, vets, farm dealers and importers that need an animal nutrition supplements manufacturer in Rome, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary wholesalers, practices and farm dealers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After summer drought, parasites, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Finger on, two seconds, finger off</li>
+                            <li><i class="fas fa-check"></i> Start date, reason and end date recorded</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Iron Nose</h2>
-                    <p class="vpro-science-desc">Bend forward a bit.</p>
+                    <h2 class="vpro-science-title">Autumn Health Checks for Flocks</h2>
+                    <p class="vpro-science-desc">Complete them before choosing support.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Steady Flow</h3>
-                                <p>Daily feed. It simply runs.</p>
+                                <h3>Body Condition</h3>
+                                <p>Handle the back and loin, since wool hides weight loss.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Finger</h3>
-                                <p>A tonic. It lifts it for a moment.</p>
+                                <h3>Parasites</h3>
+                                <p>Use egg counts and check for liver fluke in wet areas.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drain</h3>
-                                <p>Parasites. All of it vanishes there.</p>
+                                <h3>Feet and Teeth</h3>
+                                <p>Lame animals and those with worn teeth cannot graze enough.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Drink, Release</h2>
+      <h2>Restore Condition<br>Step by Step</h2>
       <p>
-        Two seconds.
+        Better feed is the foundation.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          Give support at the right point.
+          Group thin, pregnant and sick animals for proper care.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drink</h3>
+        <h3>Step 2: Improve Feed</h3>
         <p>
-          Let her take it in, days long.
+          Provide good forage and suitable energy and protein.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Add Support</h3>
         <p>
-          Then let the flow do its work.
+          Use the selected nutrient product for its stated period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There Any Water in the Pipe?</h2>
-                <p>If you press on the nose and the water's been cut off, then you're just somebody pinching a pipe. An animal nutrition supplements manufacturer in Rome's market sees that with ewes in September. Three months on yellow grass, belly full of straw, and now they're to go to the ram. Then there's no pressure. So first two or three weeks of better feed, that's got a name of its own among shepherds, and it brings more lambs than any bottle.</p>
-                <p>And then the drain: stomach worms after the first rain, fluke in the wet hollows, coccidia with the lambs, ticks. Egg counts, FAMACHA, vet, dose by weight, since resistance is widespread.</p>
-                <p>With a sheep that lies down before lambing: twins, energy, today. Lame ones: hooves. Abortions: gloves, samples, vet, as people can catch some of it.</p>
-                <p>After that a finger on the nose may help: iron with proven anaemia, vitamins after the dry summer, energy, liver support after fluke if the vet agrees. Days from the label.</p>
-                <p>The importer checks category and wording. Complementary feed heals nothing.</p>
-                <p>Drink. By the garden wall there's an old pipe with a bend, and the uncle's on his knees in front of it with his mouth open and his shirt is soaked. Finger! calls the girl. He holds it shut, and it hits him in the eye. Lower. Now it's in his mouth. Ahh! He's found out how it works and doesn't let go any more. After five minutes the hose at the back has popped off, and the cellar's under water. Two seconds, says the vet, not five minutes, that's written on the label, ten days, not all autumn. The next one comes, that's the ewe, thin. He presses. Phh. Nothing. Is the finger wrong? No, says the grandmother, and goes round the corner. There's a kink in the hose, and she's standing on it, that's the empty pasture. And a hole further along, it's dripping there: that's worms. Unkink, patch, says the vet, and does the second one herself. It gurgles. It's running. And now press. A lovely arc. In dry years somebody always suggests turning the noses off, because of the waste. It's been worked out. Then the old people write letters, whole baskets full. One wrote that at three in the morning, in August, with the window open, he could hear his. It'd been running when his wife was alive. They've left it on.</p>
-                <p>So the pressure stays: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are a finger for ten days. Who's standing on your hose?</p>
+                <h2>From Dry Pasture to a Healthy Breeding Season</h2>
+                <p>Thin ewes in early autumn usually need feed before anything else. A responsible animal nutrition supplements manufacturer in Rome's market should ask how long the flock has lived on dry grass and when mating starts. Two to three weeks of better feeding before the rams are introduced can improve body condition and lambing results. A vitamin course may complete this plan if the vet identifies a likely shortage.</p>
+                <p>Rain changes the parasite risk. Stomach worms can build up a few weeks after warm wet weather, while liver fluke is linked to damp ground. Egg counts, eyelid checks and local veterinary advice help to choose the correct medicine and time. Dose by actual body weight, because underdosing supports resistance.</p>
+                <p>Once treatment has worked, nutritional support may help an animal to recover. Iron is intended for confirmed anaemia, and liver products may accompany recovery after fluke if the vet agrees. The label amount and number of days apply. Several products given together can repeat the same vitamins or trace elements. Compare all labels before the first dose.</p>
+                <p>Late pregnancy needs separate planning. Ewes with two or more lambs require a more concentrated ration in the last six weeks. A ewe that lies down, refuses feed or seems blind may have pregnancy toxaemia or low calcium. She needs a vet on the same day. A dealer should not suggest a bottle in place of this visit.</p>
+                <p>Abortions call for protective gloves, separation and laboratory samples. Some infections can pass to people, and pregnant women should avoid lambing ewes. Do not move animals or use the area for other groups until the vet has given advice. These cases are outside the field of nutritional products.</p>
+                <p>Wholesalers can support good use by organising products by nutrient and species. An iron product, a vitamin product and an energy product should never look interchangeable on the shelf. A short technical sheet in Italian, checked by the importer, helps staff to answer questions correctly.</p>
+                <p>Between recovery periods, animals rely on feed, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy herds have a separate page, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements have done their job when the animal eats, gains condition and no longer needs them.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Rome</h2>
-                <p>What are they eating, and what did the egg count say? An animal nutrition supplements supplier in Rome looks along the pipe first. Species, weight, stage.</p>
-                <p>Wholesalers want a clean composition and clean wording. Animal nutrition supplements with twelve plants take twelve times as long.</p>
-                <p>In a cellar, if it's dry.</p>
-                <p>On other corners:</p>
+                <p>Tell us the clinical purpose, species, preferred format and expected number of packs. An animal nutrition supplements supplier in Rome can then provide composition sheets for a focused comparison.</p>
+                <p>Farm dealers should ask customers whether a vet has seen the animal. Animal nutrition supplements must be refused as the only answer to fever, collapse or a sudden loss of milk.</p>
+                <p>Protect stock from direct light and temperatures above the label limit.</p>
+                <p>Products between recovery periods:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might put up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a fountain of their own</a>.</p>
+                <p>Wholesalers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a clinical nutrition range with their label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Rome</h2>
-                <p>Category, additives, herbs, claims, Italian directions: the importer, line by line. If you need an animal nutrition supplements exporter in Rome, a vitamin with a short list is the quickest way in.</p>
-                <p>Round the corner: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Any pressure? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Complementary feed and veterinary medicine follow separate legal routes. If you need an animal nutrition supplements exporter in Rome, your importer should examine formula and wording before ordering samples for customers.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for the documents we can supply.</p>
+                <p>Which recovery cases do you want to support? <a href="../contact-us.php" title="Contact Us">Describe them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I get ewes ready for the ram after a dry summer?</span>
+                        <span>How do I prepare ewes for mating after a dry summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better feed for two or three weeks beforehand, feet and worms checked, body condition noted.</p>
+                        <p>Improve feeding for two to three weeks beforehand, check feet and parasites, and record body condition.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Rome should stop at the label's days and look at the pasture.</p>
+                        <p>No. An animal nutrition supplements supplier in Rome should tell you to stop on the last labelled day and review feed and pasture.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products organic?</span>
+                        <span>Are your products certified organic?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We make no such claim. Contact us as an animal nutrition supplements exporter in Rome, and ask your certifier.</p>
+                        <p>We make no such claim. Contact us as an animal nutrition supplements exporter in Rome for composition data, and ask your control body.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I get ewes ready for the ram after a dry summer?",
+      "name": "How do I prepare ewes for mating after a dry summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better feed for two or three weeks beforehand, feet and worms checked, body condition noted."
+        "text": "Improve feeding for two to three weeks beforehand, check feet and parasites, and record body condition."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Can I give a tonic all autumn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Rome should stop at the label's days and look at the pasture."
+        "text": "No. An animal nutrition supplements supplier in Rome should tell you to stop on the last labelled day and review feed and pasture."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products organic?",
+      "name": "Are your products certified organic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We make no such claim. Contact us as an animal nutrition supplements exporter in Rome, and ask your certifier."
+        "text": "We make no such claim. Contact us as an animal nutrition supplements exporter in Rome for composition data, and ask your control body."
       }
     }
   ]

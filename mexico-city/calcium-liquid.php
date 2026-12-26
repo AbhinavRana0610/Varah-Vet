@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Mexico City | Varah Healthcare";
-  $description = "Calcium liquid from India for Mexico City importers, dairies, vets, layer farms and farm stores from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Mexico City dairies, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Mexico City,Calcium Liquid supplier in Mexico City,Calcium Liquid exporter in Mexico City,Third party manufacturing of calcium liquid in Mexico City,Private label calcium liquid in Mexico City";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Mexico City</h1>
-                    <p class="vpro-product-subtitle">The Tortilla Puffs Up for Three Seconds, and Then You Have to Take It Off</p>
+                    <p class="vpro-product-subtitle">Two Oral Calcium Strengths for Selected Dairy Cows and Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>A ball of dough, pressed flat, on to the hot clay plate. Turn it over once. Turn it over twice. Then it swells up, all by itself, like a little pillow, and a hand reaches in without tongs and flips it into the cloth. If she'd looked away, it'd be a biscuit. For dairies, vets, layer farms, farm stores and importers that need a calcium liquid manufacturer in Mexico City, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Dairy farms supplying the capital include high-yielding herds where older cows can develop milk fever around calving. Egg producers in central Mexico also watch calcium supply as hens age. For dairies, egg farms, vets, stores and importers that need a calcium liquid manufacturer in Mexico City, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Turn, turn, and off in time</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Clay Plate</h2>
-                    <p class="vpro-science-desc">No tongs.</p>
+                    <h2 class="vpro-science-title">Early Signs of Milk Fever</h2>
+                    <p class="vpro-science-desc">They usually appear close to calving.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Side</h3>
-                                <p>The dry weeks. Not too hot.</p>
+                                <h3>Restless Stage</h3>
+                                <p>The cow may be excitable, tremble slightly or walk stiffly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Side</h3>
-                                <p>Calving. Stay beside her.</p>
+                                <h3>Dull Stage</h3>
+                                <p>She lies down, has cold ears and stops eating.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Puff</h3>
-                                <p>Now, and only for a moment.</p>
+                                <h3>Critical Stage</h3>
+                                <p>She lies flat or loses awareness and needs immediate help.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Turn, Take Off</h2>
+      <h2>Decide, Give<br>and Look Again</h2>
       <p>
-        Do not look away.
+        One check after calving is not enough.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Decide</h3>
         <p>
-          Prepare diet, pen and list.
+          Confirm that the cow is standing, alert and on the risk list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Dose at the hour on the label.
+          Use the labelled dose slowly, with the head in a natural position.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Take Off</h3>
+        <h3>Step 3: Look Again</h3>
         <p>
-          End it before it burns.
+          Return after a few hours, since signs can come back.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do Not Look Away</h2>
-                <p>The woman at the plate does nothing complicated. She's just there. A calcium liquid manufacturer in Mexico City's market believes that being there's the best measure round calving: somebody who sees that the cow's ears are getting cold, that she's treading from one leg to the other, that she hasn't gone to the bunk.</p>
-                <p>Before that the first side has to be baked slowly. In the last three weeks a diet with little potassium, or one with anionic salts and checked urine, and not so much alfalfa. In dry regions where alfalfa's the main forage that's work for a nutritionist.</p>
-                <p>Which cows? Third calf and more, high yield, fat, down last time. The vet picks them. The liquid's given to the standing, swallowing cow, by mouth, at the side, as much and as often as printed.</p>
-                <p>Lying down with her head turned back: that's a biscuit already. Vet and infusion, and nothing by mouth.</p>
-                <p>Hens: check heat, age, bronchitis, water and coarse lime first. Mexico eats more eggs per head than almost anyone, and cracked ones add up. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. The importer clears registration and herbs.</p>
-                <p>Take turns at the plate. Three balls each, and a rule: whoever's baking may be spoken to, on purpose. How's your brother? asks the aunt. He's fi... burnt. Next. The uncle bakes without a word, staring, and takes his off too early each time, out of fear. Raw in the middle. The girl hums, looks at the plate, answers without lifting her head, turns, turns, whoops, a pillow! And off. How did you know? It got quiet, she says, then it puffs. Now let's go to the pen with that. Number 77's due today. Somebody's assigned to her and may be spoken to, but he doesn't look away. What does he see? He says it out loud: tail up. Restless. Lying, standing. Calf at 2:10. And? She's licking it, she's getting up, ears warm. She's on the list, so now comes the first turn: bottle by the label, she swallows, time noted. The second's when it says so on it. And the pillow? That's when she walks to the bunk and eats. Now off with it! Bottle shut, slip signed, done. The uncle would've stopped at the first go out of fear, and the one with the brother would have forgotten the second. The girl hums and enters it on the slate. A hundred tortillas an hour, the women at the market manage that and take money too, and tell you about the brother. Their fingertips don't feel anything any more, they say. But their ears do.</p>
-                <p>The first side's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, eggs are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid lies on the plate for a short time. Who isn't looking away?</p>
+                <h2>Oral Calcium in a Complete Calving Plan</h2>
+                <p>A cow near calving must move calcium from her bones and feed into the blood within hours. Older animals do this more slowly. A calcium liquid manufacturer in Mexico City's market should help farms to find these cows in their records. Age, yield, breed and previous cases are better guides than giving a bottle to every animal.</p>
+                <p>Alfalfa is popular in the irrigated valleys, but it is rarely the best main forage for cows in the last three weeks of pregnancy. It contains high calcium and often high potassium. Maize silage, straw or suitable grass hay may balance the close-up group better. A nutritionist should calculate the ration and decide how to supply magnesium.</p>
+                <p>Oral calcium suits a cow that can stand and swallow. It is not a treatment for one that is down. Pouring liquid into a weak cow may send it into the lungs, so call a veterinarian and leave her mouth alone. While waiting, support her on the breastbone, remove other animals and provide shade or a blanket.</p>
+                <p>Intravenous calcium acts quickly but can stop the heart if it is given too fast or in the wrong case. It belongs in trained hands. After veterinary treatment, some cows go down again within a day. Ask whether oral follow-up is suitable, note the time and check that the cow is eating, drinking and passing manure.</p>
+                <p>Laying hens need calcium in both amount and particle size. Fine limestone passes through quickly, while coarse particles remain available during the night. As flocks become older, eggs grow larger and shells become thinner. Check the ration, lighting, water and disease before giving a liquid for the period stated on its label.</p>
+                <p>Calcium Gold supplies 6000 mg calcium in 100 ml. Calcium Xtrapower supplies 3000 mg in the same volume. The other listed ingredients are vitamin D3, B12, phosphorus, Shatavari and Jivanti. The veterinarian should select one strength for the farm plan, and staff should know its exact dose before the first cow calves.</p>
+                <p>Review <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for fresh-cow energy, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the remaining lactation and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell quality. Calcium liquid should have a named animal, a clear time and an entry in the calving record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Mexico City</h2>
-                <p>Calvings a week, share of alfalfa in the dry pen, who's there at night: a calcium liquid supplier in Mexico City has questions like that.</p>
-                <p>Layer companies in the lowlands and on the plateau order by the drum. Calcium liquid for family farms comes in half litres.</p>
-                <p>Two labels, two storage places.</p>
-                <p>Also hot off the plate:</p>
+                <p>Report the expected calvings each month, average yield and number of past milk fever cases. A calcium liquid supplier in Mexico City can use these data for a sensible estimate of packs.</p>
+                <p>Egg farms should send flock age, shell defects and present limestone source. Calcium liquid is best considered after the feed has been analysed.</p>
+                <p>Keep bottles closed, upright and separate from disinfectants and other chemicals.</p>
+                <p>Useful products before and after calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Stores and egg brands can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles of their own</a>.</p>
+                <p>Dairy suppliers can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium packs in their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Mexico City</h2>
-                <p>Class, plants, species and Spanish directions are cleared by the importer beforehand. If you need a calcium liquid exporter in Mexico City, tell us how much for cows and how much for hens.</p>
-                <p>The cloth's wrapped round <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How's your brother? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Before ordering, the importer needs the strength, herbal ingredients, species and Spanish label. We can discuss containers up to 20 litres with companies that need a calcium liquid exporter in Mexico City for regular dairy or poultry supply.</p>
+                <p>Packing for sea and inland freight is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a quotation by strength and size, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise the start of milk fever?</span>
+                        <span>How does milk fever begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cold ears, unsteady stance, no appetite, dull look within a day or so of calving. Ring the vet.</p>
+                        <p>Look for cold ears, unsteady movement, low appetite and a dull expression around calving. Call a veterinarian quickly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it enough to give calcium and go to bed?</span>
+                        <span>Is one check after giving calcium enough?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, look in again after some hours. Relapses happen.</p>
+                        <p>No. Look at the cow again after some hours, because the signs can return even after a good first response.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does the altitude matter for hens?</span>
+                        <span>Does high altitude change the calcium need of hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Air and climate do, more than calcium. A calcium liquid supplier in Mexico City should ask about the house.</p>
+                        <p>Feed intake, age and ration matter more. A calcium liquid supplier in Mexico City should ask for these figures first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I order drums?</span>
+                        <span>Which is the largest container?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Up to 20 litres per container. Contact us as a calcium liquid exporter in Mexico City with litres per quarter.</p>
+                        <p>The range goes up to 20 litres. Contact us as a calcium liquid exporter in Mexico City with your quarterly requirement.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I recognise the start of milk fever?",
+      "name": "How does milk fever begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cold ears, unsteady stance, no appetite, dull look within a day or so of calving. Ring the vet."
+        "text": "Look for cold ears, unsteady movement, low appetite and a dull expression around calving. Call a veterinarian quickly."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it enough to give calcium and go to bed?",
+      "name": "Is one check after giving calcium enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, look in again after some hours. Relapses happen."
+        "text": "No. Look at the cow again after some hours, because the signs can return even after a good first response."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the altitude matter for hens?",
+      "name": "Does high altitude change the calcium need of hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Air and climate do, more than calcium. A calcium liquid supplier in Mexico City should ask about the house."
+        "text": "Feed intake, age and ration matter more. A calcium liquid supplier in Mexico City should ask for these figures first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I order drums?",
+      "name": "Which is the largest container?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Up to 20 litres per container. Contact us as a calcium liquid exporter in Mexico City with litres per quarter."
+        "text": "The range goes up to 20 litres. Contact us as a calcium liquid exporter in Mexico City with your quarterly requirement."
       }
     }
   ]

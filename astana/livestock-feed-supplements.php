@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Astana | Varah";
-  $description = "Livestock feed supplement range from India for Astana cattle, sheep, goat and feedlot farms from Varah Healthcare: rumen, bloat, iron, bone and stress.";
+  $description = "Livestock feed supplement supplier in Astana: Varah Healthcare, India, offers rumen, bloat, iron, bone and stress support for herds and feedlots.";
   $keyword = "Livestock Feed Supplements manufacturer in Astana,Livestock Feed Supplements supplier in Astana,Livestock Feed Supplements exporter in Astana,Third party manufacturing of livestock feed supplements in Astana,Private label livestock feed supplements in Astana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Astana</h1>
-                    <p class="vpro-product-subtitle">Wealth Is Counted on Four Legs and Asked After First</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Beef Herds, Feedlots, Sheep and Goats Across the Steppe</p>
 
                     <div class="vpro-product-features">
-                        <p>By custom one asks after the health of the herd before one asks after the family. Nobody takes offence. Everyone knows which of the two eats more in January. For cattle, sheep and goat farms, feedlots, dealers and importers that need a livestock feed supplement manufacturer in Astana, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Kazakh livestock farming ranges from beef herds on open grassland to feedlots using local barley and family flocks near villages. Summer grazing builds reserves that animals may need for many winter weeks. For beef, sheep and goat farms, feedlots, vets, dealers and importers that need a livestock feed supplement manufacturer in Astana, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Kazakh Whiteheads, Angus, sheep and goats</li>
                             <li><i class="fas fa-check"></i> For steppe grazing, hay, straw and feedlot barley</li>
                             <li><i class="fas fa-check"></i> For turnout, housing, transport and lambing</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> Support linked to season and feed change</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How to Ask After a Herd</h2>
-                    <p class="vpro-science-desc">Politeness with practical value.</p>
+                    <h2 class="vpro-science-title">Seasonal Work for Grazing Herds</h2>
+                    <p class="vpro-science-desc">Each season prepares the next one.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Are They Fat?</h3>
-                                <p>Condition before winter.</p>
+                                <h3>Summer</h3>
+                                <p>Protect grass, provide water and build body condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Are They Drinking?</h3>
-                                <p>Water that is not ice.</p>
+                                <h3>Autumn</h3>
+                                <p>Sort thin animals, test hay and complete health work.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Are They All There?</h3>
-                                <p>Count. Then count again.</p>
+                                <h3>Winter and Spring</h3>
+                                <p>Ration feed, provide windbreaks and prepare for births and turnout.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Greet,<br>Count, Provide</h2>
+      <h2>Feedlot Entry<br>on Local Barley</h2>
       <p>
-        Family news comes afterwards.
+        Every animal needs time to adjust.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Greet</h3>
+        <h3>Step 1: Arrival</h3>
         <p>
-          Walk among them quietly.
+          Offer hay and water, then sort by size and health.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Adaptation</h3>
         <p>
-          Heads, ribs and coughs.
+          Raise rolled barley over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Provide</h3>
+        <h3>Step 3: Monitoring</h3>
         <p>
-          Hay, water, wind shelter, then extras.
+          Check bunks, dung, lameness and appetite every day.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Herds and Flocks Between Two Seasons</h2>
-                <p>The steppe is generous for four months and strict for eight. A livestock feed supplement manufacturer in Astana's market has to respect that arithmetic. Fat put on in August is worth more than any product in February. If the hay's coarse, yeast, enzymes or herbs may help the rumen get more from it, provided there's enough protein for its small residents to live on. Test, calculate, and then buy.</p>
-                <p>Cattle can stand frost if they're dry, full and out of the wind. Wet, hungry and in a gale, they can't. Straw bales as a windbreak, deep bedding and extra hay before a blizzard are the best stress products we know, and we don't even sell them.</p>
-                <p>Feedlots on local barley should climb slowly. Rolled, not dusted; with straw or hay; at the same time each day. A livestock feed supplement for the rumen can support a well-run change. It won't pardon a missed one, for barley ferments quickly and has no conscience.</p>
-                <p>In May everybody runs out on to the green. Fill them with hay beforehand, keep the first hours short and watch magnesium on lush pasture with your vet. If one bloats, look at breath and behaviour. A mild case might suit a labelled product. A cow gasping for air needs a vet immediately.</p>
-                <p>Sheep in lamb need more in the last six weeks. Scan for twins if you can, feed in groups, and don't let the strong ones eat for two while the pregnant do it for none.</p>
-                <p>Hold a proper greeting. When neighbours visit, forbid the usual fine, thank you. Whoever's asked after his herd must answer with three figures. Condition: three out of five. Water: ice this morning, axe used. Number: two hundred and twelve, there should be two hundred and fourteen. Now the visitor's got something to do, and that's what visitors here like. Tea's put back by an hour, coats go on again, and two people with a lantern set out and find the missing pair behind the stack, one with a horn caught in the twine. Back in the warm you are asked about your own, and you'd better have the figures ready. Write everybody's in a guest book, with the date. In spring compare. You'll see that those who are visited often have the best numbers. It could be the lantern. After that, and in no particular hurry, you may ask about the children. They too have grown, and one of them has learned to count.</p>
-                <p>Winter minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, patients at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Use a livestock feed supplement as a guest: welcome, useful and not there all year. How are the animals?</p>
+                <h2>Rumen and Body Condition From Grassland to Feedlot</h2>
+                <p>Good autumn condition is the most reliable reserve for winter. A livestock feed supplement manufacturer in Astana's market should ask about grazing and body condition in September, long before a problem appears in January. Early weaning can help thin beef cows recover before snow covers the pasture. Animals without sufficient teeth or good feet may not withstand another season.</p>
+                <p>Coarse hay and straw supply fibre but often too little protein for rumen microbes. When these microbes lack nitrogen, animals digest less and eat less. A tested protein source is therefore the first correction. Yeast, enzymes or herbs may support the rumen as directed after protein, energy and minerals have been calculated.</p>
+                <p>Cattle can tolerate severe cold if they have a dry coat, enough feed and shelter from wind. Wet snow followed by frost is particularly dangerous. Build windbreaks before winter and place feed where all animals can reach it. Forecasts of a blizzard should lead to extra roughage in advance, because access may be blocked during the storm.</p>
+                <p>Local barley is useful in feedlots when it is coarsely rolled and introduced slowly. Feed at the same hours and clean stale material from the bunk. An animal that leaves feed, kicks at its belly or produces foamy grey dung may be developing acidosis. Reduce the risk through management and call a vet for affected cattle.</p>
+                <p>Pregnant ewes need more nutrients during the last six weeks. Scan for twins where possible and separate thin or older ewes. Mineral or energy support must be suitable for sheep, with copper added up across the full diet. Trough space matters, since strong ewes can take most of a small ration.</p>
+                <p>Green pasture after a long winter may cause loose dung, bloat or low magnesium. Fill animals with hay before release and lengthen grazing gradually over two to three weeks. A mild bloat case may be suitable for our 100 ml item if a vet agrees. Breathing difficulty, collapse or a very tight left flank needs immediate help.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the winter ration, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for diagnosed recovery cases and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk production. A livestock feed supplement has the clearest value when linked to a known season, a feed test and a measured body condition.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Astana</h2>
-                <p>Give the three figures plus hay test, barley and type of shelter. A livestock feed supplement supplier in Astana then sees whether you need a sack, a windbreak or a calculator.</p>
-                <p>Feedlots should state days on feed and ration steps. A livestock feed supplement is planned for the change from step two to step three, and not for the whole stay.</p>
-                <p>Dealers can prepare two lists, one for October and one for May.</p>
-                <p>Asked after next:</p>
+                <p>Indicate whether animals graze, stay in winter housing or enter a feedlot. A livestock feed supplement supplier in Astana needs that information together with weights, forage and grain level.</p>
+                <p>Feedlots can plan by pen and entry date. A livestock feed supplement for scattered herds should come in packs that one person can carry and close easily.</p>
+                <p>Record leftover feed after storms before increasing any supplement.</p>
+                <p>Products for herds, flocks and feedlots:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, as labelled.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For poultry farms.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Farm groups and dealers can look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own branded sacks</a>.</p>
+                <p>Farm companies may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs carrying their group brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Astana</h2>
-                <p>Live yeast, enzymes and plant extracts should be reviewed one by one under current national and union rules. If you need a livestock feed supplement exporter in Astana, tell us your worst month.</p>
-                <p>What follows is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>And how is the herd? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredients such as yeast or herbs need individual checking for each destination. If you need a livestock feed supplement exporter in Astana, provide the importer's ingredient questions and the planned season of use.</p>
+                <p>Technical documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To discuss winter feeding, <a href="../contact-us.php" title="Contact Us">share herd and forage details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

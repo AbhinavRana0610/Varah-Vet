@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Jakarta | Varah Healthcare";
-  $description = "Chick feed supplements from India for Jakarta hatcheries, poultry shops, broiler and layer farms and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements for Jakarta hatcheries, contract growers and poultry shops from Varah Healthcare, India: vitamins for a short early course.";
   $keyword = "Chick Feed Supplements manufacturer in Jakarta,Chick Feed Supplements supplier in Jakarta,Chick Feed Supplements exporter in Jakarta,Third party manufacturing of chick feed supplements in Jakarta,Private label chick feed supplements in Jakarta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Jakarta</h1>
-                    <p class="vpro-product-subtitle">Three Wheels, One Roof, and Room for a Whole School Class</p>
+                    <p class="vpro-product-subtitle">Short-Term Vitamin, Liver and Kidney Support for Contract and Village Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>The bajaj rattles, squeezes through gaps that do not exist, and has a smell of its own. Inside sit three children, a school bag and a birthday cake, and all of them arrive in one piece, because the driver takes the corners gently. For hatcheries, poultry shops, broiler and layer farms and importers that need a chick feed manufacturer in Jakarta, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Broiler companies around Jakarta place large numbers of chicks with contract farmers in Banten and West Java, while village flocks are raised in much smaller groups. Both depend on warmth, clean water and good starter feed in the first week. For hatcheries, poultry shops, growers and importers that need a chick feed manufacturer in Jakarta, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, contract farms and village flocks</li>
+                            <li><i class="fas fa-check"></i> For contract growers, hatcheries and poultry shops</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and kampung chickens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> Vitamins in drinking water for a limited course</li>
+                            <li><i class="fas fa-check"></i> Company or veterinary programme respected first</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Wheels</h2>
-                    <p class="vpro-science-desc">Hold on tight.</p>
+                    <h2 class="vpro-science-title">Brooding Faults in Humid Houses</h2>
+                    <p class="vpro-science-desc">Correct the house before adding anything to the water.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Front Wheel</h3>
-                                <p>Heat. It steers.</p>
+                                <h3>Closed Curtains</h3>
+                                <p>Gas heaters use oxygen, and drowsy chicks may need fresh air.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Left Wheel</h3>
-                                <p>Water.</p>
+                                <h3>Damp Litter</h3>
+                                <p>Wet areas chill chicks and increase ammonia.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Right Wheel</h3>
-                                <p>Starter feed.</p>
+                                <h3>Crowded Drinkers</h3>
+                                <p>Chicks that cannot reach water stay small.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Board,<br>Rattle, Arrive</h2>
+      <h2>A Short Course<br>With an End Date</h2>
       <p>
-        Mind the cake.
+        Use vitamins only within a clear plan.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Board</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          Healthy chicks, counted.
+          Check the company programme, starter label and vaccine dates.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rattle</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Short, cool transport.
+          Prepare fresh solution for the stated hours.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Arrive</h3>
+        <h3>Step 3: Stop</h3>
         <p>
-          Straight to water and warmth.
+          Clean the drinkers and return to plain water on time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Gently Round the Corners</h2>
-                <p>A vehicle with three wheels tips over if one of them is missing, no matter how good the roof is. In the brooder these three are heat, water and starter. A chick feed manufacturer in Jakarta's market sells something that belongs on the roof: vitamins for a few days after transport, by the label, in clean water. That is worth having, and it isn't a wheel.</p>
-                <p>Contract farms get several thousand chicks at once, with a plan from the company. Do not add anything to it without asking the field technician, since the feed may already contain the same.</p>
-                <p>Humid air and gas brooders use up oxygen. If chicks sit there drowsily with their beaks open although it is not too hot, open the curtains a hand's width at the top. A headache on your part is a warning sign too.</p>
-                <p>Kampung chicks often run about with the hen from day one. For them a dry place at night, a little starter and vaccination against Newcastle disease are the big step forward.</p>
-                <p>Sudden deaths in large numbers are reported, and nobody takes the survivors to the market.</p>
-                <p>Drive a bajaj. Three people link arms to form a triangle, facing outwards, and are the wheels: heat in front, water to the left, starter to the right. In the middle stand the passengers, two small people if you have any, holding a tray with a cake or, to be on the safe side, a loaf. Now off you go through the yard, round the feed store, past the dog. Heat steers and calls out each turn beforehand. It rattles, it works. Then someone shouts: water's gone! And the left wheel lets go and stays standing. How far do you get? About two metres, then the loaf is on the floor. Start again, this time without starter. Then without heat, which is the funniest, for now nobody knows where they're going. When it has been tried in every way, a fourth person comes along with an umbrella, holds it over the passengers and is the vitamins. It looks smart. Do another lap. Has the driving got better? A bit more pleasant in the sun, certainly. So let go of heat's arm once more while the umbrella stays up. There you are. The passengers now know what matters, and they'll tell their mothers this evening. In the brooder you then write the three names on three pieces of card and hang them up where you come in, with one person's name under each, for tonight. The umbrella gets a small card, below, with two dates on it. The loaf may be given to the hens. They saw the whole thing and have been waiting for it.</p>
-                <p>Once they're able to walk by themselves, they need <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Fold up the chick feed vitamins on time, like the umbrella. Left here, please, we get out.</p>
+                <h2>Good Starts for Broiler and Kampung Chicks</h2>
+                <p>Contract growers follow a programme set by their company, and the starter feed already contains many vitamins. A chick feed manufacturer in Jakarta's market must respect that arrangement. Nothing should be added without the approval of the field technician. A double supply costs money and can disturb a planned vaccination or medication.</p>
+                <p>Ventilation is often reduced because farmers fear cold draughts. In a humid house with gas brooders this can leave too little oxygen near the floor. Open the upper part of the curtain slightly, remove moist air and watch how the birds react. Staff should leave the house and seek help at once if they feel dizzy or develop a headache.</p>
+                <p>Water is the first nutrient a chick needs. Clean the drinkers several times a day during the first week, set them at the correct height and check that water does not become hot in pipes under a metal roof. Feel a few crops gently in the evening to see whether the chicks have eaten.</p>
+                <p>Early vitamins can be useful after a long delivery or another short stressful period. Mix them according to the label and use the solution within the given time. Strong sunlight and high temperature reduce the stability of some vitamins, so a large tank prepared for the whole day is a poor choice.</p>
+                <p>Kampung chickens often live with the hen and find part of their own food. The greatest improvement usually comes from night shelter, protection against rats and cats, a small amount of starter and vaccination against Newcastle disease. Vitamins have a minor place after these steps. Small packs suit such keepers better than farm containers.</p>
+                <p>Sudden deaths, swelling, twisted necks, breathing noise or bloody droppings require a vet. Do not sell the surviving birds or carry equipment to another house. Bird flu and Newcastle disease can spread quickly. Liver and kidney support may be considered during recovery only when the cause has been identified.</p>
+                <p>After brooding, look at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for growing and laying birds and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acid support. Chick feed vitamins belong to a few defined days. The remaining weeks depend on feed quality, air, water and careful observation.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Jakarta</h2>
-                <p>Say to a chick feed supplier in Jakarta how many chicks, which breed, whose starter, what sort of brooder and how long the journey was.</p>
-                <p>Poultry shops may hang up the picture with the three wheels. Chick feed vitamins are the umbrella beside it.</p>
-                <p>Small sachets, closed at once, are right for this climate.</p>
-                <p>Next stops:</p>
+                <p>Tell us whether you serve contract farms, independent growers or small village flocks. A chick feed supplier in Jakarta can then suggest a pack that will be finished while it is fresh.</p>
+                <p>Poultry shops should store small sachets away from sunlight and strong smells. Chick feed products need Indonesian instructions that explain mixing in litres.</p>
+                <p>Growers can record the start and end of each course beside the daily mortality.</p>
+                <p>Products for poultry after the first week:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                 </div>
-                <p>Hatcheries can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sachets in their own colours</a>.</p>
+                <p>Hatcheries and shops may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded vitamin sachet</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Jakarta</h2>
-                <p>Vitamins, carriers, halal evidence and label are confirmed by the importer. If you want a chick feed exporter in Jakarta, give the weekly number of chicks.</p>
-                <p>The next ride goes to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Which wheel came off? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should compare the vitamin formula, carrier and claims with current Indonesian requirements. If you want a chick feed exporter in Jakarta, include the expected number of chicks per month in your enquiry.</p>
+                <p>Import preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To ask about a vitamin course or pack, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why are my chicks sleepy although it is warm?</span>
+                        <span>Why are my chicks drowsy although the house is warm?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps air is lacking. Check brooder gas and ventilation at once, and call a vet if they do not recover.</p>
+                        <p>The air may contain too little oxygen or too much gas. Improve ventilation and check the brooder at once, and call a vet if they do not recover.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after asking the company's technician. A chick feed supplier in Jakarta should not interfere with that plan.</p>
+                        <p>Only after asking the company's technician. A chick feed supplier in Jakarta should not interfere with that programme.</p>
                     </div>
                 </div>
 
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why are my chicks sleepy although it is warm?",
+      "name": "Why are my chicks drowsy although the house is warm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps air is lacking. Check brooder gas and ventilation at once, and call a vet if they do not recover."
+        "text": "The air may contain too little oxygen or too much gas. Improve ventilation and check the brooder at once, and call a vet if they do not recover."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "May contract farmers add vitamins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after asking the company's technician. A chick feed supplier in Jakarta should not interfere with that plan."
+        "text": "Only after asking the company's technician. A chick feed supplier in Jakarta should not interfere with that programme."
       }
     },
     {

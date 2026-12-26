@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Zagreb | Varah";
-  $description = "Animal nutrition supplements from India for Zagreb vets, clinics, dealers and importers from Varah Healthcare: iron, liver, vitamin and energy items.";
+  $description = "Animal nutrition supplements from India for Zagreb clinics, dealers, co-ops and importers. Varah Healthcare offers iron, liver, vitamin and energy items.";
   $keyword = "Animal Nutrition Supplements manufacturer in Zagreb,Animal Nutrition Supplements supplier in Zagreb,Animal Nutrition Supplements exporter in Zagreb,Third party manufacturing of animal nutrition supplements in Zagreb,Private label animal nutrition supplements in Zagreb";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Zagreb</h1>
-                    <p class="vpro-product-subtitle">In the Museum of Broken Relationships There's a Toaster, an Axe, a Garden Gnome, a Pair of Old Skates, and Beside Every One It Says How Long It Lasted and What Happened</p>
+                    <p class="vpro-product-subtitle">Documented Use of Iron, Liver, Vitamin, Energy and Immunity Support</p>
 
                     <div class="vpro-product-features">
-                        <p>Two lovers had parted and didn't know what to do with a clockwork rabbit. So they began to collect. People send things from all over the world. The toaster came with a card: that'll show you, how are you going to toast anything now? Some laugh, and at the next glass case they stop laughing. Most go out more slowly than they came in. For vets, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Zagreb, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Many feed rooms contain opened bottles whose purpose nobody can explain. Recovery products are more useful when each has a diagnosis, dose and finishing date attached to it. Clinics, dealers, co-ops and importers looking for an animal nutrition supplements manufacturer in Zagreb can discuss iron, liver, vitamin, energy and immunity products with VARAH HEALTHCARE, a producer in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary clinics, dealers, co-ops and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After illness, calving, parasites, heat or transport</li>
-                            <li><i class="fas fa-check"></i> With a card: from when, until when, why</li>
+                            <li><i class="fas fa-check"></i> With start date, end date and reason recorded</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of a Toaster in a Glass Case</h2>
-                    <p class="vpro-science-desc">How are you going to toast now?</p>
+                    <h2 class="vpro-science-title">Information to Record for Each Animal</h2>
+                    <p class="vpro-science-desc">It should fit on one small card.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Object</h3>
-                                <p>A bottle on the shelf. It says nothing alone.</p>
+                                <h3>Reason</h3>
+                                <p>Diagnosis, date and name of the person who made the decision.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Card</h3>
-                                <p>The story. Species, cause, dates, dose.</p>
+                                <h3>Product</h3>
+                                <p>Name, amount per day, method of feeding and batch number.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Way Out</h3>
-                                <p>The end of support. Leave slowly, but leave.</p>
+                                <h3>Result</h3>
+                                <p>Appetite, weight, blood value or milk at the end of the course.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Write,<br>Give, Let Go</h2>
+      <h2>Diagnose, Support<br>and Close the Case</h2>
       <p>
-        And how long did it last?
+        A course without an end is not a plan.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Write</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Note the vet's finding and the reason.
+          Confirm the cause by examination and suitable tests.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Give</h3>
+        <h3>Step 2: Support</h3>
         <p>
-          Follow the label for the days it says.
+          Combine treatment with feed, water, bedding and one product.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Let Go</h3>
+        <h3>Step 3: Close</h3>
         <p>
-          Finish, and put the bottle away.
+          Compare the animal with the first record and stop or reconsider.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does the Card Say?</h2>
-                <p>In many feed rooms there's a whole museum: seven opened bottles, sticky, and nobody knows who they were for. An animal nutrition supplements manufacturer in Zagreb's market would like a card on every one. Cow 214, anaemia after fluke, treated on the third by the vet, from the tenth to the twentieth, so many millilitres. If you can't fill in the card you don't need the bottle.</p>
-                <p>The top line's the diagnosis. Ketosis is a blood figure, fluke's a dung sample or the abattoir's report, lameness is a hoof in a hand. Fever, blisters, lumps in the skin, several dead: report it, quickly.</p>
-                <p>Below that's what helps for sure: treatment, good forage, water, straw, quiet. And right at the bottom, if the vet thinks so, a supplement for blood, liver, energy, vitamins.</p>
-                <p>Iron, zinc, copper, selenium: they're already in the mineral, and there are upper limits for the total. So add up.</p>
-                <p>What we make is meant as feed. If a sentence on the label sounds like a cure it's something else by law, and the importer crosses that out.</p>
-                <p>How are you going to toast now? The uncle's opened a museum in the feed room. Eleven exhibits, all sticky. Bottle, half full. Bottle, with a sock on it. Tin, meowing. The nephew's a guided tour. What's this one? Don't know, says the uncle, she was lovely, once. The cow, that's the nephew too, he's changed quickly, in a brown jumper, is lying behind the cord. She's part of the collection? No, she's ill! The grandmother lifts the cord. Card, she says. The girl's got a pencil. The vet dictates: fluke, found today, here's the medicine for it, date. Then a week of nothing but hay. After that that one, she picks one of the eleven, wipes it off, for the blood, from the tenth to the twentieth. And the others? The grandmother writes on each of them what's true: past its date, nobody knows, never helped. Then they carry them to the chemist's, with a small bow. On the twenty-first the cow gets up and walks out. On the card it says: lasted eleven days, ended well. An elderly gentleman had sent something in too, a wooden spoon. On his card there was only the span, fifty-three years, and below that: it isn't broken. He'd written that he knew it didn't belong there. He'd only wanted to say it to someone. They'd discussed it for a long time. There's an extra glass case by the exit now, a very small one.</p>
-                <p>So there's less in the case: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements need a card. How many on your shelf have one?</p>
+                <h2>Clear Decisions for Weak and Recovering Animals</h2>
+                <p>Before choosing a tonic, find out why the animal is weak. Fluke, worms, chronic lameness, ketosis and poor teeth can all lead to weight loss, but each requires a different answer. An animal nutrition supplements manufacturer in Zagreb's market can provide support for blood, liver, energy or vitamins once the veterinarian has identified the main problem.</p>
+                <p>River meadows and wet hollows are typical places for liver fluke. Faecal samples and findings from the slaughterhouse help the vet to judge infection in the herd. After treatment, good forage and protein are needed to rebuild condition. Fencing wet spots or grazing them at another time can lower the risk of a new infection. A liver product may be added for a fixed period, provided that its ingredients fit the rest of the ration.</p>
+                <p>On the coast and islands, sheep and goats often lose condition towards the end of summer. Sparse vegetation, worms and long walks to water work together. Offer hay or a suitable concentrate in small amounts and test droppings before treating. Vitamins cannot provide the energy that a dry pasture lacks. Thin females should regain condition before mating, since late feeding rarely makes up for a poor start to pregnancy.</p>
+                <p>Some nutrients become harmful above a certain level. Iron, zinc, copper, selenium and vitamins A and D may already be present in the mineral feed, milk replacer or concentrate. Add up all sources before starting another product. For sheep, a copper check should be standard practice, even when the course is short.</p>
+                <p>Transport, mixing of groups and hot weather can reduce feed intake for several days. Clean water, rest, shade and palatable hay should be ready on arrival. A stress or energy product may help healthy animals through this period. Those with fever, cough or diarrhoea need to be separated and examined.</p>
+                <p>Label wording is important for clinics and importers alike. Feed may not be advertised as a cure. When a sentence refers to healing or preventing an illness, the authorities may treat the item as a medicine. We can discuss a label draft, but its approval is the task of the responsible EU business.</p>
+                <p>Once recovery is complete, return to regular feeding with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements should be cleared from the shelf when the course ends, and the result should be written in the treatment book.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Zagreb</h2>
-                <p>From when, until when, why, by whom? An animal nutrition supplements supplier in Zagreb asks for the card before the order. Species, weight.</p>
-                <p>Clinics could stick such a label on when they hand it over. Animal nutrition supplements would then stop on the right day.</p>
-                <p>Dark, dry, shut.</p>
-                <p>In the same rooms:</p>
+                <p>Clinics can send a list of the five situations in which they most often recommend nutritional support. An animal nutrition supplements supplier in Zagreb can match each one with a suitable item, or say that none is needed.</p>
+                <p>Dealers should sell only complete, sealed packs with readable directions. Animal nutrition supplements that have been divided into unlabelled bottles cannot be used safely.</p>
+                <p>Check opened stock every month and remove expired products.</p>
+                <p>Regular nutrition after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might exhibit <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinic groups may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Zagreb</h2>
-                <p>Every herb and every vitamin form has to be found on the lists, so your importer needs the exact names. If you need an animal nutrition supplements exporter in Zagreb, ask for the sheet with them on it.</p>
-                <p>Behind the cord: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>And then? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for composition, target species, claims and shelf life before you compare prices. A company in need of an animal nutrition supplements exporter in Zagreb should also tell us whether liquids, powders or both are required.</p>
+                <p>The export file is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">order preparation</a>.</p>
+                <p>Clinics and dealers can <a href="../contact-us.php" title="Contact Us">request a product comparison</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do I do with old opened bottles?</span>
+                        <span>What should be done with old opened bottles?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Don't use them. Ask your vet or the chemist how to dispose of them there.</p>
+                        <p>Do not use them. Ask your vet or pharmacy about correct local disposal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give iron as well as a mineral?</span>
+                        <span>Can iron be given together with a mineral feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Add up the totals first, there are limits. Your vet should say if it's needed at all.</p>
+                        <p>Add up the total supply first, because maximum levels apply. Your vet should decide whether extra iron is needed.</p>
                     </div>
                 </div>
 
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Zagreb mustn't say that, and neither may the label.</p>
+                        <p>No. An animal nutrition supplements supplier in Zagreb must not say so, and the label must not suggest it.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Zagreb.</p>
+                        <p>Yes, through an importer who holds responsibility for the product. Contact us as an animal nutrition supplements exporter in Zagreb.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do I do with old opened bottles?",
+      "name": "What should be done with old opened bottles?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Don't use them. Ask your vet or the chemist how to dispose of them there."
+        "text": "Do not use them. Ask your vet or pharmacy about correct local disposal."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give iron as well as a mineral?",
+      "name": "Can iron be given together with a mineral feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add up the totals first, there are limits. Your vet should say if it's needed at all."
+        "text": "Add up the total supply first, because maximum levels apply. Your vet should decide whether extra iron is needed."
       }
     },
     {
@@ -332,7 +332,7 @@
       "name": "Do your supplements cure anything?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Zagreb mustn't say that, and neither may the label."
+        "text": "No. An animal nutrition supplements supplier in Zagreb must not say so, and the label must not suggest it."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Do you supply clinics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Zagreb."
+        "text": "Yes, through an importer who holds responsibility for the product. Contact us as an animal nutrition supplements exporter in Zagreb."
       }
     }
   ]

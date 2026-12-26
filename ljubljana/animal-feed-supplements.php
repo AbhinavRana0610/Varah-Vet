@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Ljubljana | Varah";
-  $description = "Animal feed supplements from India for Ljubljana importers, mills, dairy, sheep, goat, cattle and poultry farms, made by Varah Healthcare to an order.";
+  $description = "Animal feed supplements from India for Ljubljana importers, mills, shops, dairy, sheep, goat, cattle and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Ljubljana,Animal feed supplements supplier in Ljubljana,Animal feed supplements exporter in Ljubljana,Third party manufacturing of animal feed supplements in Ljubljana,Private label animal feed supplements in Ljubljana,Veterinary feed supplements Ljubljana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Ljubljana</h1>
-                    <p class="vpro-product-subtitle">Three Bridges Side by Side Over One Small River, and All Are Used</p>
+                    <p class="vpro-product-subtitle">Supplements for Small Family Farms, Grassland Herds, Flocks and Poultry in Slovenia</p>
 
                     <div class="vpro-product-features">
-                        <p>An architect was asked to widen the old stone bridge. He left it where it was, and put a slimmer one for walkers to the left and another to the right. Since then nobody asks which one is correct. You take the one that leads to where you're going. For importers, mills and farms that need an animal feed supplements manufacturer in Ljubljana, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Slovenia is a country of small farms, steep meadows and forest. More than half of its farmland is permanent grassland, and many owners look after their animals before and after another job. Products for this market have to be easy to measure and worth the effort. VARAH HEALTHCARE, based at Saharanpur in India, works with importers, mills, cooperatives and shops that need an animal feed supplements manufacturer in Ljubljana.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed shops, mills and co-operatives</li>
+                            <li><i class="fas fa-check"></i> For importers, feed shops, mills and cooperatives</li>
                             <li><i class="fas fa-check"></i> For dairy and suckler cows, sheep, goats and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, feed law checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Three ways across, and one is yours</li>
+                            <li><i class="fas fa-check"></i> Practical packs for small herds</li>
+                            <li><i class="fas fa-check"></i> Feed law and Slovene label checked by the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Riverbank</h2>
-                    <p class="vpro-science-desc">Pigeons have priority.</p>
+                    <h2 class="vpro-science-title">Regional Feeding Conditions</h2>
+                    <p class="vpro-science-desc">Landscape and soil influence every ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Middle Bridge</h3>
-                                <p>Better forage. The old way.</p>
+                                <h3>Alpine and Hill Farms</h3>
+                                <p>Steep meadows, late first cuts and summer grazing on mountain pasture.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Left Bridge</h3>
-                                <p>A change of routine. Free.</p>
+                                <h3>Karst and Coastal Hinterland</h3>
+                                <p>Dry limestone pasture, limited surface water and hardy sheep and goats.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Right Bridge</h3>
-                                <p>A supplement, if it leads there.</p>
+                                <h3>Eastern Lowlands</h3>
+                                <p>More maize, cereals, pigs and poultry, with larger and more intensive units.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stop,<br>Look Across, Walk</h2>
+      <h2>Compare the<br>Available Options</h2>
       <p>
-        No toll.
+        A product is only one of them.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stop</h3>
+        <h3>Step 1: Define</h3>
         <p>
-          Say what is on the other side.
+          State the result you want, such as better condition in spring.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look Across</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Compare all three ways.
+          Weigh a management change against the yearly cost of a supplement.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Walk</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Take one of them, fully.
+          Choose one measure, set a review date and keep notes.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Bridge Leads There?</h2>
-                <p>This is a country of small farms: twelve cows, some forest, a steep meadow, a second job in town. An animal feed supplements manufacturer in Ljubljana's market deals with people who mow at six in the evening after work. What they need is something that saves effort or solves a problem that can be named, and not a cupboard full of possibilities.</p>
-                <p>So we put the bridges next to each other. You want fewer thin cows in spring? The middle bridge is hay cut ten days earlier. The left one's feeding a third time, at night. The right one's a product. Often two of the three are free of charge.</p>
-                <p>As goods from a non-EU country are concerned, a feed business established here has to judge category, additives, species, establishment of origin and the Slovene label before anything's ordered. We hand over what's needed for that, and never call an item approved.</p>
-                <p>Brown bears, wolves and ticks are at home here too. Fences, dogs and a look at the skin belong to the daily round, and none of it comes in a tin.</p>
-                <p>Illness is for the vet. A supplement is a feed.</p>
-                <p>Lay three planks across the ditch behind the barn and write on them with chalk: HAY, HABIT, TIN. On the far side stands a wheelbarrow with a sign on it, saying what you want. Fatter milk, for example. Now each member of the family has to get across, on the plank that they'd take, and explain it halfway over, while standing on it, since then one keeps it short. The son goes over TIN, quickly, he's got a video about it. The plank bounces. How much does it cost per day, calls his mother from the bank, and for how many days? He doesn't know, he wobbles, he's got one wet foot. The grandmother goes across HABIT, slowly, with her stick: in her day the cows were let in to the hay before the concentrate, and nobody's done that since the new parlour. Silence. Is that so? The father stands on HAY for a long time and admits that the second cut was lying in the rain. By now two of them are standing over there by the wheelbarrow. Put the planks away again and write down which order you'll try them in, one per month. If TIN's turn does come, it'll get its month as well, with a price on it. The architect, they say, used to walk across his bridges every day and took a different one each time.</p>
-                <p>Over the water: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for meadow and barn, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for the hens. Animal feed supplements are one bridge of three. What's in your wheelbarrow?</p>
+                <h2>Useful Products for Farms With Limited Time</h2>
+                <p>A farmer with twelve cows and a job in town has little time for complicated programmes. An animal feed supplements manufacturer in Ljubljana's market can help most by offering few products with short instructions. The label should answer three questions at a glance: which animal, how many grams and for how many days. Detailed composition can follow on the back or in a separate data sheet.</p>
+                <p>Good advice sometimes ends without a sale. Thin cows in spring may benefit more from hay cut ten days earlier or from an additional evening feed. Both cost less than a product given for months. We therefore suggest that shops and advisers discuss forage, feeding times and water first, then calculate what a supplement would add.</p>
+                <p>Goods made outside the European Union need careful examination before import. A feed business established in the Union has to assess the category, additives, permitted species, origin and Slovene label. We send full composition, specification and analysis for this purpose. No product in our range should be described as cleared for Slovenia on the basis of our brochure.</p>
+                <p>Rainfall is generous in much of the west and north, and hay often has to be made in short dry periods. When mowing is delayed, digestibility falls. Losses also occur if hay is stored damp. A simple forage test in autumn helps a farm decide which bales go to cows in milk and which are kept for dry animals.</p>
+                <p>Dry years create other difficulties on the karst, where water has to be collected or transported. Animals that drink less also eat less. Checking troughs and cisterns twice a day in summer protects performance better than any powder or liquid added to feed.</p>
+                <p>Supplements belong to normal nutrition and do not treat disease. Red urine, high fever, sudden lameness or an animal that cannot stand must be left to a veterinarian. Staff in farm shops should have the number of the local practice ready when a customer describes such signs.</p>
+                <p>More detail is available on <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements suit small farms best when each pack has a clear task and is finished before a different one is opened.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Ljubljana</h2>
-                <p>Goal, species, number of animals, importer: an animal feed supplements supplier in Ljubljana can tell you from that if the right-hand plank makes any sense.</p>
-                <p>Co-operative shops look after many small farms. Animal feed supplements in two- to five-kilo packs suit them better than pallets of sacks.</p>
-                <p>The Slovene label is approved by the importer before it's printed.</p>
-                <p>More ways over:</p>
+                <p>Let us have the type of animals, main forage, preferred pack and likely yearly amount. An animal feed supplements supplier in Ljubljana can then propose a compact list that shop staff will be able to explain.</p>
+                <p>Cooperatives often combine the needs of many small members. Ordering animal feed supplements together makes production quantities more realistic, provided that shelf life matches expected sales.</p>
+                <p>Store products in a dry room, away from fertiliser, fuel and animals.</p>
+                <p>Main categories for cooperatives and shops:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sucklers, sheep and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>A co-operative brand is dealt with at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Shops with their own name in mind can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Ljubljana</h2>
-                <p>An importer in the Union is needed for every order, and they come before price and quantity. If you need an animal feed supplements exporter in Ljubljana, introduce us to them.</p>
-                <p>What follows can be read on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who got a wet foot? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>Small farms normally buy through a shop, cooperative or importer, since one responsible business has to manage entry into the Union. If you represent such a company and need an animal feed supplements exporter in Ljubljana, begin with one or two items.</p>
+                <p>Our method is explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Shops and cooperatives can <a href="../contact-us.php" title="Contact Us">tell us what their members need</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually through a shop, co-operative or importer, since entry into the Union has to be handled by a responsible business.</p>
+                        <p>Usually through a shop, cooperative or importer, because a responsible business has to handle entry into the Union.</p>
                     </div>
                 </div>
 
@@ -278,17 +278,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At Pilkhani, Saharanpur, Uttar Pradesh, India, and nowhere else for these goods.</p>
+                        <p>At Pilkhani, Saharanpur, in the Indian state of Uttar Pradesh. We have no production site or office in Slovenia.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I choose between hay and a product?</span>
+                        <span>Should I improve hay before buying a product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Try the cheaper way first. An animal feed supplements supplier in Ljubljana should be able to wait for that.</p>
+                        <p>Often yes, since forage makes up most of the ration. An animal feed supplements supplier in Ljubljana should discuss both options.</p>
                     </div>
                 </div>
 
@@ -316,7 +316,7 @@
       "name": "Can a farm with twelve cows order directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually through a shop, co-operative or importer, since entry into the Union has to be handled by a responsible business."
+        "text": "Usually through a shop, cooperative or importer, because a responsible business has to handle entry into the Union."
       }
     },
     {
@@ -324,15 +324,15 @@
       "name": "Where do you manufacture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At Pilkhani, Saharanpur, Uttar Pradesh, India, and nowhere else for these goods."
+        "text": "At Pilkhani, Saharanpur, in the Indian state of Uttar Pradesh. We have no production site or office in Slovenia."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I choose between hay and a product?",
+      "name": "Should I improve hay before buying a product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Try the cheaper way first. An animal feed supplements supplier in Ljubljana should be able to wait for that."
+        "text": "Often yes, since forage makes up most of the ration. An animal feed supplements supplier in Ljubljana should discuss both options."
       }
     },
     {

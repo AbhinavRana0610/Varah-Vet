@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Sarajevo | Varah";
-  $description = "Animal feed supplements from India for Sarajevo importers, feed mills, dairy, sheep, beef and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Sarajevo importers, mills, co-ops, dairy, sheep, goat, beef and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Sarajevo,Animal feed supplements supplier in Sarajevo,Animal feed supplements exporter in Sarajevo,Third party manufacturing of animal feed supplements in Sarajevo,Private label animal feed supplements in Sarajevo,Veterinary feed supplements Sarajevo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Sarajevo</h1>
-                    <p class="vpro-product-subtitle">There Is a Wooden Fountain in the Square With the Pigeons, and Whoever Drinks From It Comes Back, That's What They All Say</p>
+                    <p class="vpro-product-subtitle">Supplements for Mountain Farms, Small Dairies, Sheep Flocks and Poultry Producers</p>
 
                     <div class="vpro-product-features">
-                        <p>Like a little pavilion, with a dome, two taps. Water from the hills, ice cold even in August. The tourists take photographs of it. The locals drink, wipe their chins, and go on. Whether it works? Half of those who come back didn't even drink. But nobody would leave it out, on the last day, with the suitcase next to them. For importers, feed mills and farms that need an animal feed supplements manufacturer in Sarajevo, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Livestock farming in Bosnia and Herzegovina is based largely on small herds, mountain meadows and family labour, with larger dairy and poultry units in the northern lowlands and river valleys. Winters are long, so stored forage matters. VARAH HEALTHCARE makes cattle, sheep, goat and poultry products in Saharanpur, India, for wholesalers, mills, co-ops and farm pharmacies that need an animal feed supplements manufacturer in Sarajevo.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm pharmacies</li>
-                            <li><i class="fas fa-check"></i> For small dairies, mountain sheep, beef, goats and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, approval and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Water first, then everything else</li>
+                            <li><i class="fas fa-check"></i> For small dairies, sheep, goats, beef cattle and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with product data for official review</li>
+                            <li><i class="fas fa-check"></i> Selected after checking water and winter forage</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Two Taps</h2>
-                    <p class="vpro-science-desc">Cold!</p>
+                    <h2 class="vpro-science-title">Where Small Farms Can Improve First</h2>
+                    <p class="vpro-science-desc">These points often cost little.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>The cheapest feed. Often forgotten.</p>
+                                <h3>Winter Water</h3>
+                                <p>Frozen or very cold drinkers reduce water intake, and feed intake falls with it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hills</h3>
-                                <p>Meadow hay. Good, if cut in time.</p>
+                                <h3>Hay Quality</h3>
+                                <p>Meadows cut after flowering give plenty of bulk but limited energy and protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Saying</h3>
-                                <p>Promises. Nice, but look at figures.</p>
+                                <h3>Mineral Supply</h3>
+                                <p>Long feeding on home-grown hay can leave gaps in phosphorus and trace elements.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Drink,<br>Look, Return</h2>
+      <h2>Set Priorities<br>Before Buying</h2>
       <p>
-        With the suitcase.
+        Deal with the largest shortage first.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Drink</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Check water, how much and how clean.
+          Look at water points, forage, body condition and housing.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Rank</h3>
         <p>
-          Test the hay, then the ration.
+          List the problems by effect on the animals and by cost.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Return</h3>
+        <h3>Step 3: Choose</h3>
         <p>
-          Go back after a month and compare.
+          Buy a supplement only for the gap that feeding cannot close.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Do Yours Drink From?</h2>
-                <p>A trough with ice on it, a bucket in the evening, a stream with a dead crow in it. An animal feed supplements manufacturer in Sarajevo's market would like to begin with that tap, though we don't sell water. A cow that drinks too little eats too little, and no bag makes up for it. In January that's the commonest fault on small farms.</p>
-                <p>After that, the hay. Most have five, six cows and steep meadows, cut once in July, when everything's got seeds on it. Two weeks earlier gives you more than any supplement. Silage in round bales has helped many. Then the ration: maize, wheat bran, beet pulp, a complementary feed perhaps.</p>
-                <p>And only then what's still short: minerals, selenium in many mountain areas, vitamins in winter, something for hens.</p>
-                <p>This country's got its own veterinary office, two entities, a district, and rules that come closer to Brussels' year by year. The importer asks who's in charge, which list the product and the establishment have to be on, what certificates and what languages. We supply composition, specification, batch analysis, and don't claim any approval.</p>
-                <p>Brucellosis, sheep pox, bluetongue, bird flu: report.</p>
-                <p>Pigs, horses, bees: not on our labels.</p>
-                <p>Drink. In the yard stands the fountain, that's a barrel with a tap, the uncle's nailed a little roof on top. Whoever drinks from here gives more milk, he announces. The nephew's the cow, he's supposed to eat all of this first: a bag of this, a tin of that, a powder with a lion on. He chews. He coughs. It's dusty. He goes to the tap. It's frozen. Hm, says the vet, how long's that been? Since Sunday. The girl comes with a kettle. Drip. Drip. Now it's running, and he drinks, and drinks, and doesn't stop, eleven cups. Then he eats up the hay, all by himself. What about the lion? asks the uncle. Look at the hay, says the grandmother, and rubs some between her fingers: straw with a past. That was July. That one here's from June, smell it. And with that he only needs a spoonful of something from the grey tin, says the sheet, and nothing out of the other seven. A month after that they look at the pail. Two fingers more. That's the fountain, says the uncle. In a manner of speaking he's right. A man who lives overseas now drank from it as a child, every day, on his way to school. He's been back for a visit thirty times. He still doesn't believe in it, he says. It's just that he gets so thirsty on the square.</p>
-                <p>After the water: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are the spoon out of the grey tin. Is your tap frozen?</p>
+                <h2>Practical Feeding Support for Small and Medium Farms</h2>
+                <p>A cow that drinks too little will also eat too little. On mountain farms this is a common winter problem, because pipes freeze and buckets are filled only twice a day. Any animal feed supplements manufacturer in Sarajevo's market should mention water before minerals or vitamins. An insulated pipe, a tank inside the barn or a third round with lukewarm water can improve intake within days.</p>
+                <p>Hay is the next point. Many meadows are cut once, in July, when grasses have already formed seed. Mowing two weeks earlier where weather and terrain allow it gives better protein and energy for the whole winter. Wrapped bale silage is useful in wet years. A simple analysis in autumn helps to divide the best forage between milking cows, young stock and dry animals.</p>
+                <p>Bosnia and Herzegovina is not a member of the European Union and applies its own veterinary and feed rules at several administrative levels. Requirements are gradually being aligned with those of the EU. The importer has to find out which office is responsible and what is needed for each product. We provide composition, specification and batch analysis, without claiming any existing permission.</p>
+                <p>Wholesalers often supply very different customers. A household with four cows needs a small bag, a measuring scoop and a short explanation. A dairy with a mixer wagon needs exact nutrient values and larger packs. Both can use the same basic formula if directions and pack sizes are prepared separately.</p>
+                <p>Supplements should be compared by daily cost and expected benefit. A mineral is often justified on farms that feed only hay and bran. An additional vitamin or energy product should have a clearly limited period. When several items are bought together, it becomes difficult to know which one was useful.</p>
+                <p>Disease control remains a separate task. Abortions, fever, skin nodules, blisters or many sudden deaths must be reported to a veterinarian. Brucellosis can also infect people, so gloves and careful handling are necessary. Feed products have no place in the treatment of these conditions.</p>
+                <p>Suitable next pages are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for seasonal feed changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens and broilers. Animal feed supplements are most useful when water, forage and health have already been checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Sarajevo</h2>
-                <p>What do they drink, when was the hay cut? An animal feed supplements supplier in Sarajevo holds a hand under the tap first. Species, head, importer.</p>
-                <p>Farm pharmacies know every yard in the valley. Animal feed supplements in five-kilo bags suit six cows and a goat.</p>
-                <p>Dry and off the ground.</p>
-                <p>Round the square:</p>
+                <p>Please tell us which customers you serve, how many animals they keep and what they feed in winter. An animal feed supplements supplier in Sarajevo can then propose products and packs that match those farms.</p>
+                <p>Farm pharmacies need stock that is easy to explain and quick to find. Animal feed supplements should be arranged by species, with veterinary medicines kept in a different section.</p>
+                <p>Keep liquids free from frost and powders away from damp walls.</p>
+                <p>Products for the main farm types:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a roof of your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Wholesalers can also develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Sarajevo</h2>
-                <p>India's where it's made and tested, the whole lot. If you need an animal feed supplements exporter in Sarajevo, have your importer write to the veterinary office before we work out a price.</p>
-                <p>With the suitcase: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Thirsty? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Import approval and delivery inside the country are organised by the local importer. Companies that need an animal feed supplements exporter in Sarajevo can ask us for a document list and compare it with the requirements of the competent office.</p>
+                <p>The working order is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Importers and co-ops can <a href="../contact-us.php" title="Contact Us">send a product enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Our products come from Pilkhani in the Saharanpur district of Uttar Pradesh, India. A local importer manages entry and sale.</p>
                     </div>
                 </div>
 
@@ -279,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Forty to over a hundred litres, depending on milk. Keep it free of ice, lukewarm if possible.</p>
+                        <p>Roughly 40 to more than 100 litres a day, depending on size, feed and milk yield. Keep drinkers clean and free of ice.</p>
                     </div>
                 </div>
 
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Early hay, nearly always. An animal feed supplements supplier in Sarajevo should admit that.</p>
+                        <p>Better hay usually has the larger effect. An animal feed supplements supplier in Sarajevo should say so and discuss only the remaining gap.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who's responsible for approval?</span>
+                        <span>Who is responsible for import approval?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer, with the office in charge. Contact us as an animal feed supplements exporter in Sarajevo for the papers.</p>
+                        <p>The importer, together with the competent authority. Contact us as an animal feed supplements exporter in Sarajevo for product documents.</p>
                     </div>
                 </div>
             </div>
@@ -317,7 +316,7 @@
       "name": "Do you produce in Bosnia and Herzegovina?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Our products come from Pilkhani in the Saharanpur district of Uttar Pradesh, India. A local importer manages entry and sale."
       }
     },
     {
@@ -325,7 +324,7 @@
       "name": "How much should a cow drink in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Forty to over a hundred litres, depending on milk. Keep it free of ice, lukewarm if possible."
+        "text": "Roughly 40 to more than 100 litres a day, depending on size, feed and milk yield. Keep drinkers clean and free of ice."
       }
     },
     {
@@ -333,15 +332,15 @@
       "name": "Which is better, early hay or a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early hay, nearly always. An animal feed supplements supplier in Sarajevo should admit that."
+        "text": "Better hay usually has the larger effect. An animal feed supplements supplier in Sarajevo should say so and discuss only the remaining gap."
       }
     },
     {
       "@type": "Question",
-      "name": "Who's responsible for approval?",
+      "name": "Who is responsible for import approval?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer, with the office in charge. Contact us as an animal feed supplements exporter in Sarajevo for the papers."
+        "text": "The importer, together with the competent authority. Contact us as an animal feed supplements exporter in Sarajevo for product documents."
       }
     }
   ]

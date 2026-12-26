@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Astana | Varah Healthcare";
-  $description = "Mineral mixture from India for Astana dairy cows, beef cattle, goats and checked sheep from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture from India for Astana dealers, dairy, beef, sheep and goat farms. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Astana,Mineral Mixture supplier in Astana,Mineral Mixture exporter in Astana,Third party manufacturing of mineral mixture in Astana,Private label mineral mixture in Astana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Astana</h1>
-                    <p class="vpro-product-subtitle">Every Element in the Ground, and the Cow Still Short</p>
+                    <p class="vpro-product-subtitle">A Measured Mineral Source for Steppe Hay, Straw, Barley and Housed Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>Beneath this country lies practically the whole periodic table, dug up by the trainload. The cow, eating last summer's hay on top of it all, may be missing a few grams of zinc. For dairies, beef, goat and sheep farms, dealers and importers that need a mineral mixture manufacturer in Astana, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Steppe hay, straw and barley can carry Kazakh livestock through winter, but each leaves gaps in the mineral supply. Soil, water and harvest date add further differences between districts. For cattle, sheep, goat and dairy farms, feedlots, dealers and importers that need a mineral mixture manufacturer in Astana, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For housed cattle, beef groups, goats and calves</li>
                             <li><i class="fas fa-check"></i> For hay, straw, silage, barley and oilcake</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Table, Shortened for Cows</h2>
-                    <p class="vpro-science-desc">Three squares to begin with.</p>
+                    <h2 class="vpro-science-title">Mineral Gaps in Common Winter Feeds</h2>
+                    <p class="vpro-science-desc">Confirm the pattern with an analysis.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Ca</h3>
-                                <p>Bones, milk and muscles.</p>
+                                <h3>Late-Cut Steppe Hay</h3>
+                                <p>Phosphorus and several trace elements may be low.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>P</h3>
-                                <p>Energy, appetite and fertility.</p>
+                                <h3>Barley</h3>
+                                <p>Contains more phosphorus than calcium and needs correction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Zn</h3>
-                                <p>Skin, hooves and defence.</p>
+                                <h3>Oilcake and Bran</h3>
+                                <p>Rich in phosphorus, which affects the balance for male animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look Up,<br>Work Out, Weigh Out</h2>
+      <h2>Preparing<br>a Winter Stock</h2>
       <p>
-        No mining licence needed.
+        Calculate use before the roads close.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look Up</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          The feed tests and the tags.
+          List animals by species, weight and production stage.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Work Out</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          Supply against requirement.
+          Use the approved daily grams and number of feeding days.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh Out</h3>
+        <h3>Step 3: Store</h3>
         <p>
-          The missing part, daily.
+          Keep closed bags dry and record the batch in use.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Winter Rations and the Missing Grams</h2>
-                <p>Months in the barn on stored forage make a cow entirely dependent on what people have remembered. A mineral mixture manufacturer in Astana's market can help with the part that's measured in grams, once the part that's measured in kilos is settled. Hay from late-cut steppe grass is often low in phosphorus and trace minerals. Often isn't always. A test costs about as much as one bag, and it can save ten.</p>
-                <p>A kilogram of ours has 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, in addition to vitamins and lactobacillus. As a general amount, cows get 40 to 50 grams daily, and calves, goats and sheep 20 to 25 grams. A hundred cows for a six-month winter: seven to nine tenths of a tonne. Now you know how big the shelf must be.</p>
-                <p>Barley-fed bulls need calcium more than phosphorus. Oilcake and bran bring plenty of the latter. Ask a nutritionist before mixing, so as not to pay for stones in the bladder. Sheep have their familiar condition: add up all the copper first, every time.</p>
-                <p>Some districts have high or low levels of selenium, molybdenum or fluorine in soil and water. Local veterinary offices may know. Don't try to cure a district with one product.</p>
-                <p>Bring cold bags indoors and allow them to warm up closed. If you open one straight from the frost, the powder draws moisture and by Friday you have a rock, to go with all the others.</p>
-                <p>Hang up a periodic table for cows. Take a big sheet and draw boxes, twelve will do, with one element in each, and have everyone in the barn write below it where the cows get it from. Calcium: lucerne, the white powder. Phosphorus: bran, oilcake. Sodium: salt block. Zinc. Silence. Somebody says hooves. That's what it's for, but where does it come from? Copper. The pipes? By the end three boxes are empty, two are full four times over, and there's a long and fruitful argument on magnesium. Take the sheet to the nutritionist, who'll fill in figures. Now paint them: green for enough, yellow for scarcely, red for none. You only buy for red and yellow. That's the entire method, and it fits on a barn door. In spring, on to pasture, and the colours change, so do it again. A geologist who happened to call would nod approvingly. After all, that's how you open a mine: first the map, then the hole, and never the other way round.</p>
-                <p>Milk herds continue to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks and beef to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving cows to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Weigh mineral mixture for the yellow and red boxes. The rest can stay in the ground, where it is very well looked after.</p>
+                <h2>Balancing Minerals for Hay-Fed and Grain-Fed Stock</h2>
+                <p>Kilograms of feed provide energy and protein, while minerals are measured in grams or milligrams. Both must be right. A mineral mixture manufacturer in Astana's market should ask about hay, grain and water before recommending a daily amount. Grass cut late in the season often contains less phosphorus than young pasture, although only a test can show the level in a particular stack.</p>
+                <p>The product contains 25.5% calcium and 12.75% phosphorus. Zinc is stated at 9000 mg per kilogram, and vitamins and lactobacillus complete the formula. Use 40 to 50 grams a day as a general guide for an adult animal in the cattle herd, and 20 to 25 grams for a calf, sheep or goat. Professional ration advice comes first.</p>
+                <p>Planning a season is straightforward. At 40 to 50 grams each, one hundred cows use 4 to 5 kilograms a day. Over 180 days this becomes 720 to 900 kilograms. Remote farms may add a small reserve, but the product should still be used within its shelf life. Smaller herds can choose packs from 1 kilogram upwards.</p>
+                <p>Bulls and rams on barley need special care. High phosphorus combined with low calcium and limited water increases the risk of urinary stones. The nutritionist may select limestone instead of a product that supplies both minerals. Straining, tail twitching or failure to pass urine is an emergency that needs a veterinarian.</p>
+                <p>Some districts have unusual levels of trace elements in soil or groundwater. Too much can be as harmful as too little. Ask the local veterinary laboratory about selenium, copper and water salinity before adding several supplements. Sheep need a complete copper calculation, because damage can build up unnoticed over months.</p>
+                <p>Offer minerals in a way that suits the farm. Housed cows can receive them in a mixed ration, and small groups can take a measured amount with ground grain. In a grazing herd, stand feeders out of snow and wind and compare weekly consumption with animal numbers. Dry cows near calving require a separate mineral plan.</p>
+                <p>Milking cows are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and sheep under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture should follow the feed analysis for that winter, since last year's figures may no longer be correct.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For stored forage and grain rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Astana</h2>
-                <p>Photograph your painted table and send it with animal numbers and length of winter. A mineral mixture supplier in Astana can work out the tonnage for the red boxes and nothing more.</p>
-                <p>List premix, salt blocks and drinking-water tests. Mineral mixture must be the last item in the sum, not the first in the basket.</p>
-                <p>Have it delivered before roads close, and store it dry, indoors and off the floor.</p>
-                <p>In neighbouring boxes:</p>
+                <p>Send forage tests, water results, animal groups and number of winter feeding days. A mineral mixture supplier in Astana can use them to discuss the daily rate and total quantity.</p>
+                <p>Dealers should stock practical sizes for households as well as 20 kg bags for farms. Mineral mixture that has been stored in frost should warm up inside its closed pack before use.</p>
+                <p>Do not place open bags near thawing snow or wet floors.</p>
+                <p>Pages to compare with the mineral plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, sheep and goats.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Farm groups and mills may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack of their own</a>.</p>
+                <p>Mills and dealers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">mineral packs for their region</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Astana</h2>
-                <p>Limits for trace elements, vitamins and live bacteria have to be confirmed by the importer under national and union rules. If you need a mineral mixture exporter in Astana, send tests and winter dates.</p>
-                <p>The following steps are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which box was empty? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Trace element limits may be set for the complete daily diet. If you need a mineral mixture exporter in Astana, let the importer review the full specification together with the intended feeding rate.</p>
+                <p>Loading and documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To prepare a winter calculation, <a href="../contact-us.php" title="Contact Us">send your herd figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

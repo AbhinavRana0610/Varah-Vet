@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Ljubljana</h1>
-                    <p class="vpro-product-subtitle">The Ski Jumper Sits on the Beam and Waits for the Green Light</p>
+                    <p class="vpro-product-subtitle">Export Preparation for Slovenian Importers Using the Nearby Adriatic Route</p>
 
                     <div class="vpro-product-features">
-                        <p>Two hundred metres and more they fly in the valley under the high peaks, lying on the air with their skis in a V. It takes seven seconds. Before that he's sat on a beam up there for minutes, and a man with a flag watched the wind. Red means climb down again. For companies that need an export animal feed manufacturer in Ljubljana, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>The port of Koper lies close to Ljubljana and serves a large part of Central Europe. This gives importers a short inland route, although EU feed controls still have to be completed first. VARAH HEALTHCARE prepares cattle, livestock and poultry supplements with agreed formulas, labels, packing and batch papers for businesses that require an export animal feed manufacturer in Ljubljana.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed businesses established in the Union</li>
-                            <li><i class="fas fa-check"></i> The port on the Adriatic is close by</li>
-                            <li><i class="fas fa-check"></i> Clearance first, production after</li>
-                            <li><i class="fas fa-check"></i> Red light means climb down</li>
+                            <li><i class="fas fa-check"></i> Short road connection from the Adriatic coast</li>
+                            <li><i class="fas fa-check"></i> Compliance review before production</li>
+                            <li><i class="fas fa-check"></i> Complete batch file with every shipment</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up on the Beam</h2>
-                    <p class="vpro-science-desc">Visor down.</p>
+                    <h2 class="vpro-science-title">Information Needed for Clearance</h2>
+                    <p class="vpro-science-desc">Send it early and in one version.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Inrun</h3>
-                                <p>Category, additives, origin.</p>
+                                <h3>Composition</h3>
+                                <p>All ingredients and additives with quantities and correct names.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Take-Off</h3>
-                                <p>Release. There is no going back.</p>
+                                <h3>Origin</h3>
+                                <p>Source of minerals, plant material and any animal-derived ingredient.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Landing</h3>
-                                <p>Border check, store, sale.</p>
+                                <h3>Use</h3>
+                                <p>Target species, daily amount, storage advice and shelf life.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Wait, Jump</h2>
+      <h2>Order Steps<br>From File to Freight</h2>
       <p>
-        Knees bent.
+        The importer approves each transition.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: File</h3>
         <p>
-          Bring the file to the top.
+          Review formula, category, establishment and draft label.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Batch</h3>
         <p>
-          For the importer's green.
+          Produce and analyse the goods according to the signed specification.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Jump</h3>
+        <h3>Step 3: Freight</h3>
         <p>
-          Produce, test, dispatch.
+          Hand over packed goods with documents that carry matching details.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Man With the Flag</h2>
-                <p>In this sport nobody argues with the man who holds the flag. In our trade he's called importer. An export animal feed manufacturer in Ljubljana's trade network may be warmed up and in top form, but if a feed additive isn't authorised for sheep, the light's red, and one climbs down the stairs with one's skis on one's shoulder. That isn't a disgrace. Jumping all the same would be one.</p>
-                <p>For the inrun he needs our file: complete composition with amounts, additive names, origin of materials, specification, process, analysis, packing, a draft for the label. He checks it against feed law, asks the authority where he isn't sure, and clarifies whether the country and establishment may supply such goods.</p>
-                <p>After take-off you can't steer much any more. So formula, price, pack, shelf life, quantity and text have to be signed before the first sack's filled.</p>
-                <p>Landing means entry at a control post, samples, a dry store, traceability. A border inspection takes the time it takes, and we won't name a day.</p>
-                <p>For a first jump choose a small hill: one dry product, for one species.</p>
-                <p>Build a jump. A plank on the stairs, a slope of wet newspaper, and the jumper's a potato with two matches for skis. At the top there's a real beam, that's a ruler, and the potato has to sit on it until the flag comes down. The one with the flag has a checklist and is played by the strictest person in the family. Composition? There. Zinc total? There. Copper, is the thing for sheep as well? Somebody looks in the papers. It says sheep on the label. And how much copper's in it? The potato slips about a bit. Red. Down with you. Everyone boos the man with the flag, that's part of it, and he bears it. Ten minutes later: sheep's been taken off the label, now it only says cattle and goats. Climb back up, sit. The wind? The control post's asking for a paper that nobody had on the list. Red. The potato's getting sprouts. On the third go everything's ticked off, the flag drops, whoosh, down the plank, over the edge, it flies, really well, and lands in the laundry basket. Measure it! Two metres ten. Afterwards ask what it would've been like if you'd let it go at the first attempt. The mother shows it with a second potato that has no skis. Splat. In the real valley sixty thousand people cheer when somebody flies. The loudest applause, some say, should go to those who climbed down.</p>
-                <p>Suited to the small hill: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Is your export animal feed product still sitting on the beam? Good.</p>
+                <h2>Preparing Compliant Feed Shipments</h2>
+                <p>Geography makes transport to Slovenia simple, but it does not shorten the legal review. An export animal feed manufacturer in Ljubljana's trade network should therefore separate two questions. The first is whether the product may be placed on the EU market. The second is how it will travel. Booking space before the first answer is available can lead to storage, return or destruction costs.</p>
+                <p>Our file for the importer covers composition with amounts, raw material origin, a process description, specification, analysis method, packing and proposed label content. The importer compares it with EU feed law and contacts the competent authority where something remains unclear. If one additive is not permitted for the target species, the formula has to be changed or the order cancelled.</p>
+                <p>Once approval has been given, details should remain fixed. A new flavour, another bag size or a changed sentence can require a new review. We recommend a version number on the specification and artwork. Everyone involved can then see at once whether the document on the screen is the current one.</p>
+                <p>Consignments may be selected for document, identity or physical checks at the border. Sampling and laboratory analysis take additional time that neither supplier nor buyer controls. For this reason, customers should not be promised a sales date before the goods have been released.</p>
+                <p>Coastal humidity, winter frost and long waiting periods should be considered in packing. We can discuss liners, moisture protection, leak testing and pallet wrapping. The importer needs a dry place with separate shelves for goods that are still waiting for release and goods that may already be sold.</p>
+                <p>Some Slovenian companies also serve buyers in Austria, Italy, Croatia or Hungary. Each destination may need another language and possibly another product name. State these plans at the beginning, because a pack designed for a single country is seldom suitable for all others.</p>
+                <p>A dry product for one species is a sensible starting point, for instance from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. After the first export animal feed consignment has been completed, both sides can estimate the next one with greater confidence.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Ljubljana</h2>
-                <p>Send the man with the flag along with your first letter to an export animal feed supplier in Ljubljana's trade network: name, registration, contact person.</p>
-                <p>Then product, species, tonnage, port of entry. Export animal feed is only quoted for in detail once he's nodded.</p>
-                <p>If the formula changes, the version number changes, everywhere on the same day.</p>
-                <p>For the first hill:</p>
+                <p>When you write to an export animal feed supplier in Ljubljana's trade network, include company registration details, product, animals, volume, pack and the countries where you plan to sell.</p>
+                <p>Please combine questions from the authority into one list. Export animal feed files are easier to complete when each reply refers to the same product version.</p>
+                <p>Ask for photographs of packed pallets if you need them for your records.</p>
+                <p>Items suitable for a first compliance review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sucklers, sheep and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For practices.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Your own number on the chest is available through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Importers planning their own trademark can visit <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">the private label page</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Ljubljana</h2>
-                <p>Enquiries come from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Ljubljana's trade network, we answer for formula, tests and code; the importer answers for everything that applies on landing.</p>
-                <p>You'll hear from us up to the take-off, and there's no promise of the minute of landing.</p>
-                <p>Red or green? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Buyers in Asia, Africa, Europe, the Middle East and the Americas send us product enquiries. Our role as an export animal feed exporter in Ljubljana's trade network ends with properly packed goods and agreed documents. EU entry, duty, storage and distribution are managed by the importer.</p>
+                <p>All costs and responsibilities should be stated in the quotation and contract.</p>
+                <p>If your compliance checklist is ready, <a href="../contact-us.php" title="Contact Us">send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can we load as soon as the goods are ready?</span>
+                        <span>Can goods be shipped as soon as they are ready?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the importer has cleared product, label and entry papers beforehand.</p>
+                        <p>Only if the importer has already confirmed the product, label and entry documents. Early dispatch creates avoidable risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What are the usual reasons for red?</span>
+                        <span>Why might a product be refused?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>An additive without authorisation for the species, a claim that is not allowed, or an origin question.</p>
+                        <p>Typical reasons are an additive that is not authorised for the species, an unsuitable claim or missing information on origin.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does the nearby port shorten things?</span>
+                        <span>Does the nearby port shorten the process?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The lorry journey, yes, but not the checks. An export animal feed supplier in Ljubljana's trade network should say so.</p>
+                        <p>It shortens road transport but not the checks. An export animal feed supplier in Ljubljana's trade network should make this distinction clear.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May we send you a product to copy?</span>
+                        <span>Can you copy a product we send you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We develop to specification and copy no protected goods. Contact us as an export animal feed exporter in Ljubljana with your requirements.</p>
+                        <p>We develop to a specification and do not copy protected goods. Contact us as an export animal feed exporter in Ljubljana's trade network with your requirements.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can we load as soon as the goods are ready?",
+      "name": "Can goods be shipped as soon as they are ready?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the importer has cleared product, label and entry papers beforehand."
+        "text": "Only if the importer has already confirmed the product, label and entry documents. Early dispatch creates avoidable risk."
       }
     },
     {
       "@type": "Question",
-      "name": "What are the usual reasons for red?",
+      "name": "Why might a product be refused?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An additive without authorisation for the species, a claim that is not allowed, or an origin question."
+        "text": "Typical reasons are an additive that is not authorised for the species, an unsuitable claim or missing information on origin."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the nearby port shorten things?",
+      "name": "Does the nearby port shorten the process?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The lorry journey, yes, but not the checks. An export animal feed supplier in Ljubljana's trade network should say so."
+        "text": "It shortens road transport but not the checks. An export animal feed supplier in Ljubljana's trade network should make this distinction clear."
       }
     },
     {
       "@type": "Question",
-      "name": "May we send you a product to copy?",
+      "name": "Can you copy a product we send you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We develop to specification and copy no protected goods. Contact us as an export animal feed exporter in Ljubljana with your requirements."
+        "text": "We develop to a specification and do not copy protected goods. Contact us as an export animal feed exporter in Ljubljana's trade network with your requirements."
       }
     }
   ]

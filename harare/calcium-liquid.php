@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Harare | Varah Healthcare";
-  $description = "Calcium liquid from India for Harare dairies, vets, layer farms, agro-dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid supplier in Harare: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for selected dairy cows and laying hens.";
   $keyword = "Calcium Liquid manufacturer in Harare,Calcium Liquid supplier in Harare,Calcium Liquid exporter in Harare,Third party manufacturing of calcium liquid in Harare,Private label calcium liquid in Harare";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Harare</h1>
-                    <p class="vpro-product-subtitle">The Msasa Trees Turn Red in Spring, Before They Turn Green</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Older Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Visitors think it is autumn. In fact the new leaves come out copper, wine and pink, and the hills glow for a couple of weeks before the ordinary green arrives. It is a short, risky, beautiful change. For dairies, vets, layer farms, agro-dealers and importers that need a calcium liquid manufacturer in Harare, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is most often seen in older, high-yielding cows within about two days of calving. Good preparation protects more cows than emergency treatment. For dairies, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Harare, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For older milkers a vet considers at risk</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> For the red days, not for the green months</li>
+                            <li><i class="fas fa-check"></i> Available from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Colours of the Change</h2>
-                    <p class="vpro-science-desc">Look, do not touch.</p>
+                    <h2 class="vpro-science-title">Three Periods in the Calcium Plan</h2>
+                    <p class="vpro-science-desc">The cow's needs change within days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bud</h3>
-                                <p>The last three weeks dry.</p>
+                                <h3>Last Three Weeks Dry</h3>
+                                <p>The ration prepares her to release calcium from bone.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Red</h3>
-                                <p>Calving and the day after.</p>
+                                <h3>Calving and Two Days After</h3>
+                                <p>Risk is highest, so observe her several times a day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Green</h3>
-                                <p>Eating, milking, steady.</p>
+                                <h3>Established Milk</h3>
+                                <p>A balanced daily ration should supply what she needs.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Prepare,<br>Watch, Support</h2>
+      <h2>Responding to<br>What You See</h2>
       <p>
-        It is over quickly.
+        Behaviour decides the next action.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Prepare</h3>
+        <h3>Step 1: Standing and Alert</h3>
         <p>
-          A sound dry cow ration.
+          Follow the vet's plan and the product label.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Unsteady or Cold</h3>
         <p>
-          Ears, legs, appetite.
+          Stop oral products and call a veterinarian.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Support</h3>
+        <h3>Step 3: Lying Down</h3>
         <p>
-          By mouth, by label, if standing.
+          Keep her on her chest and give nothing by mouth.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Short Season of Risk</h2>
-                <p>In the two days around calving a dairy cow changes more than in the rest of the year. Milk pulls calcium from her blood, and an older, high-yielding cow may not replace it quickly enough. A calcium liquid manufacturer in Harare's market can help cover that brief red season. Nothing in the bottle is meant for the long green one, when a proper ration has to carry her.</p>
-                <p>Choose the cows beforehand with your vet: third calf or later, milk fever in the past, or too much fat on her back. Give the liquid only if she is on her feet and swallowing, slowly, at the cheek, in the label's amount.</p>
-                <p>If she staggers, lies with her head turned to her side, or feels cold at the ears, the vet has to come now. Keep her on her breastbone, in the shade, and pour nothing.</p>
-                <p>When milk fever keeps coming back, check what dry cows eat. Rich lucerne and heavy minerals before calving can make matters worse. A nutritionist can plan that period.</p>
-                <p>Layers with thin shells are another story: age, heat, disease, fine lime, or a feed mixed at home without a formula. Calcium Gold has 6000 mg per 100 ml and Calcium Xtrapower 3000 mg, and both contain D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Paint a msasa. Draw a bare tree on a big piece of cardboard, with one branch for each cow due to calve this season, and put three saucers of paint next to it: red, green, and a little black. Three weeks before her date the cow gets a bud on her branch, no more than a dot, and this means that her feed is changed to the dry cow plan and somebody has thought about her age. On calving day the first leaf is painted red. Red means look at me: morning, noon, evening, and once with a torch. Is she up? Are the ears warm? Has she cleaned the calf, has she eaten? While the leaf is red, the bottle may be used if the vet has put her on the list, and each dose is a small stroke beside it. On the third good day the leaf is painted over in green, the bottle goes back on the shelf, and there it stays. The black is for a cow who had to have the vet, and it is painted without shame, because these branches are the ones you will be studying next year. By the end of the season you have a whole tree. How many leaves had strokes? How many turned green by themselves? In most herds a surprising number did, and those bottles are still unopened. Hang the tree over the medicine cupboard.</p>
-                <p>In the green time <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> take over, for flocks <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Close the calcium liquid when the colour changes.</p>
+                <h2>Calcium Management Around Calving and Peak Lay</h2>
+                <p>The start of milk production draws calcium from the blood faster than some cows can replace it. A calcium liquid manufacturer in Harare's market can offer support for that short period. It is meant for selected cows, such as those at their third or later calving, those with earlier milk fever and those identified by a veterinarian.</p>
+                <p>Dry-cow feeding deserves the most attention. Large amounts of lucerne or a calcium-rich mineral before calving may make the cow less able to use her own reserves. High potassium in some forages adds to the problem. A nutritionist can plan suitable hay, magnesium and other minerals for the last three weeks.</p>
+                <p>Prepare the calving area before the first cow is due. It should be clean, dry and shaded, with enough space for her to rise safely. Staff need a list of cows, a torch, clean water and a telephone number for the veterinarian. Written instructions prevent mistakes during a night calving. Keep heavily pregnant cows calm and avoid moving them on the day they calve.</p>
+                <p>Give an oral product only to a cow that stands and swallows without difficulty. Place it slowly inside the cheek and do not force her head upward. If she staggers, twists her neck or cannot rise, veterinary treatment is urgent. Liquid poured into a weak cow may enter her lungs and kill her.</p>
+                <p>Egg farms use calcium in a different way. Layers need a balanced feed with fine and coarse limestone every day. October heat, age, disease and errors in home mixing can all weaken shells. After these have been checked, a liquid may be used for a few days when the label includes laying hens. Record cracked eggs by house, since a problem in one house often points to feed lines or temperature.</p>
+                <p>Calcium Gold offers 6000 mg per 100 ml, while Calcium Xtrapower offers 3000 mg. Shatavari and Jivanti are part of both formulas, together with vitamin D3, B12 and phosphorus. The stronger product is not automatically the right one, because species, cow history and label directions determine the choice.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for feeding after calving and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for later daily use. Layers are covered at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. When milk fever or poor shells keep returning, review the complete ration first and treat calcium liquid as limited support.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Harare</h2>
-                <p>A calcium liquid supplier in Harare will want the number of calvings by month, past cases and the pack size that your staff can handle in the dark.</p>
-                <p>Agro-dealers might keep a simple card at the till showing a standing cow and a lying cow. Calcium liquid goes with the first picture, and the vet's number with the second.</p>
-                <p>Keep cans in the shade and label the opening date.</p>
-                <p>Other branches:</p>
+                <p>Please give the number of older cows, expected calving months and earlier cases. A calcium liquid supplier in Harare can then estimate a sensible stock for the season.</p>
+                <p>Dealers could show a standing cow and a lying cow on a counter card. Calcium liquid belongs with the first case only, while the second needs a veterinarian immediately.</p>
+                <p>Keep bottles shaded and mark the opening date.</p>
+                <p>Other products for cows and layers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Dealer groups may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own brand</a>.</p>
+                <p>Veterinary practices can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium liquid with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Harare</h2>
-                <p>The importer checks vitamins, herbs, species and claims before the goods are made. If you need a calcium liquid exporter in Harare, mention strength, size and calving months.</p>
-                <p>The path goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Any black leaves? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids travel a long distance overland to Zimbabwe, so caps and cartons need careful checking. If you need a calcium liquid exporter in Harare, state bottle or can size, species and yearly quantity.</p>
+                <p>More on packing is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To plan the calving season, <a href="../contact-us.php" title="Contact Us">send your cow numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can hens have it for soft shells?</span>
+                        <span>Can hens receive it for soft shells?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Where the label allows, after checking feed, lime, age and disease. Contact us as a calcium liquid exporter in Harare for directions.</p>
+                        <p>Where the label allows, after checking feed, limestone, age and disease. Contact us as a calcium liquid exporter in Harare for directions.</p>
                     </div>
                 </div>
             </div>
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can hens have it for soft shells?",
+      "name": "Can hens receive it for soft shells?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Where the label allows, after checking feed, lime, age and disease. Contact us as a calcium liquid exporter in Harare for directions."
+        "text": "Where the label allows, after checking feed, limestone, age and disease. Contact us as a calcium liquid exporter in Harare for directions."
       }
     }
   ]

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">Rumba Says It Slowly, Twice, and Then Once More With Guitars</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Supervised Recovery</p>
 
                     <div class="vpro-product-features">
-                        <p>A good Congolese song has two parts. First somebody complains, tenderly and at length, and then the guitar takes over and everybody feels better. Between a sick goat and a healthy one there are also two parts, and the order matters. For vets, livestock agents, projects and importers that need an animal nutrition supplements manufacturer in Brazzaville, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>High humidity favours worms, coccidia and foot problems, while ticks and tsetse flies spread blood parasites. Many weak animals therefore need tests and treatment before nutrition can help. For veterinarians, shops, livestock agents and importers that need an animal nutrition supplements manufacturer in Brazzaville, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For vets, agents, agrovets and projects</li>
-                            <li><i class="fas fa-check"></i> For goats, sheep, cattle and horses by label</li>
-                            <li><i class="fas fa-check"></i> For after worms, rains, transport and fever</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For veterinarians, shops and livestock agents</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity items</li>
+                            <li><i class="fas fa-check"></i> Used after the cause has been identified</li>
+                            <li><i class="fas fa-check"></i> Species, dose and duration given on the label</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Song in Two Parts</h2>
-                    <p class="vpro-science-desc">No dancing before the second.</p>
+                    <h2 class="vpro-science-title">Which Support Fits Which Situation</h2>
+                    <p class="vpro-science-desc">The attending vet decides after an examination.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lament</h3>
-                                <p>What is wrong, and since when?</p>
+                                <h3>After Confirmed Blood Loss</h3>
+                                <p>Iron may help the animal rebuild red blood cells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bridge</h3>
-                                <p>Diagnosis and treatment.</p>
+                                <h3>After Illness or Poor Intake</h3>
+                                <p>Vitamins and energy may support a returning appetite.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sebene</h3>
-                                <p>Now support, with rhythm.</p>
+                                <h3>During Liver Recovery</h3>
+                                <p>Suitable support can accompany good feed and veterinary advice.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Treat, Dance</h2>
+      <h2>Advice at the<br>Shop Counter</h2>
       <p>
-        Feet off the ground.
+        Five minutes of questions can avoid the wrong sale.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          To the entire first verse.
+          Species, age, number affected, appetite, dung and duration.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Treat</h3>
+        <h3>Step 2: Refer</h3>
         <p>
-          The cause, by a professional.
+          Send fever, sudden death or collapse to a vet at once.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dance</h3>
+        <h3>Step 3: Explain</h3>
         <p>
-          Rebuild, for a set time.
+          Show dose, method, duration and storage on the printed label.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Support for the Second Half of the Song</h2>
-                <p>Many people start with the guitar. The goat coughs and a vitamin is bought straight away. An animal nutrition supplements manufacturer in Brazzaville's market has to insist on the first verse: who's ill, since when, is there a fever, are others affected? Iron, liver, vitamins and energy belong in the part after the treatment, when the worst is over and the animal is supposed to put on flesh.</p>
-                <p>In damp heat worms never take a break. Raised pens with slatted floors, cut fodder in racks, dung tests, wormers by weight. After that, for pale animals, iron on advice. Without the pen it all starts from the beginning, like a scratched record.</p>
-                <p>Sick sheep and goats with sores round the mouth, runny eyes and diarrhoea might have PPR. Don't sell, don't move, inform the service. The vaccine's much cheaper than the disease.</p>
-                <p>In cattle trypanosomosis is hiding behind plenty of thinness. Fly traps, a test, the right drug from the right hand. Liver or vitamin support can come along afterwards.</p>
-                <p>Oral products only for animals that are awake and swallowing. A goat that's lying down and moaning is not to have anything poured into her.</p>
-                <p>Practise the song. One person is the goat and stands in the middle, with a scarf. The others are the band. The goat begins the lament, slowly, in a minor key: since Saturday, ay, since Saturday I haven't eaten. The band replies: since Saturday! And at that point the drummer, who's the shop assistant, grabs the bottle, because he can't wait. Stop. Back to the beginning. There are at least three more verses. My eyelids are white, ay. White! I've been sleeping on wet ground, ay. Wet! And my sister, who was bought on Friday, is coughing just the same. Oh. Now nobody's laughing. There's the bridge: somebody dials a number, reads out the three verses, and listens. Test the dung, separate the sister, get off the wet floor. Only when that's been done does the guitarist nod, and off goes the sebene, fast, bright, all the hips are moving, the assistant's finally allowed to shake his bottle, with measuring spoon, for ten days, one spoon in the morning. On the eleventh the band stops as one. That's the hardest thing of all, any musician will confirm it. The goat takes a bow, takes off the scarf, and eats it.</p>
-                <p>In good health they need <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, in the milk shed <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. End animal nutrition supplements together with the band. Once more from the top? No. She's well.</p>
+                <h2>Recovery Nutrition With Clear Limits</h2>
+                <p>Customers often enter a shop with a product already in mind because a neighbour used it. An animal nutrition supplements manufacturer in Brazzaville should support shop staff with accurate species, composition and directions. The first discussion ought to concern the animal. If several are affected, if there is fever, or if one cannot rise, a sale should wait until a vet has been contacted.</p>
+                <p>Goats in wet yards are exposed to worms throughout much of the year. Pale eyelids, swelling under the jaw and loss of condition may point to blood-sucking parasites. A dung test and treatment by body weight come first. Raised floors and fodder racks reduce new infection. Iron without these measures brings only a short improvement, if any.</p>
+                <p>PPR can spread rapidly through sheep and goats. Fever, mouth sores, discharge from eyes and nose, coughing and diarrhoea are important warning signs. Keep animals at home, separate the sick and inform the veterinary service. Healthy stock should be protected through the recommended vaccination plan. Vitamin products are not a substitute.</p>
+                <p>In cattle, trypanosomosis can cause gradual weight loss and anaemia. Local trypanotolerant breeds such as N'Dama have a natural advantage, but they can still become ill under heavy challenge or poor feeding. Testing and correct medicine remain necessary. Liver, iron or energy support may be considered later by the person responsible for treatment.</p>
+                <p>Every oral product carries a risk if it is poured quickly. Use it only in an animal that is awake, steady and swallowing, and follow the label for volume. Never hold the nose closed or force the head upwards. A weak goat lying on its side needs warmth, shade and urgent help instead of a drench.</p>
+                <p>Combining several tonics can repeat the same vitamins or minerals. Shops should compare labels and keep one supplement for one purpose. Records of the start date, end date and outcome are helpful to the vet. If the animal has not improved within the expected time, stop guessing and arrange another examination.</p>
+                <p>Regular feeding needs are met more suitably with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while flocks have their own section at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements belong in the recovery period, with a named cause, a responsible adviser and a planned finish.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Brazzaville</h2>
-                <p>Agents could write to an animal nutrition supplements supplier in Brazzaville with their ten most frequent laments. For some of them there's a guitar, for others there's only the vet.</p>
-                <p>Look for packs which fit one treatment of one goat. Animal nutrition supplements left over from the last case tempt people into starting too early.</p>
-                <p>Ask for French directions and tropical storage limits.</p>
-                <p>In the same band:</p>
+                <p>Please list the species and recovery cases your clinic or shop handles most often. An animal nutrition supplements supplier in Brazzaville can match these with a few relevant products and their composition sheets.</p>
+                <p>Counter staff need short written guidance. Animal nutrition supplements should be supplied with warning signs that tell them when to refer the customer to a veterinarian.</p>
+                <p>Keep liquid bottles upright and protect vitamins from sunlight.</p>
+                <p>Products for healthy stock and flocks:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For goats, cattle and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                 </div>
-                <p>Agrovets may think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range in their name</a>.</p>
+                <p>Clinics and wholesalers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Brazzaville</h2>
-                <p>A vet checks usefulness, the importer checks class and claims. If you need an animal nutrition supplements exporter in Brazzaville, please send all the verses.</p>
-                <p>The next number's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who grabbed the bottle too early? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should decide with the authority whether each item counts as a feed supplement or falls under another rule. If you need an animal nutrition supplements exporter in Brazzaville, request composition and label wording together.</p>
+                <p>Read more about papers under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Which recovery cases do you see most? <a href="../contact-us.php" title="Contact Us">Contact us with your questions</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,27 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>After blood loss or worms have been found and treated, on advice. Dry, raised pens prevent the problem returning.</p>
+                        <p>After blood loss has been confirmed and worms have been treated, on veterinary advice. Dry, raised pens lower the risk of the problem returning.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do agents avoid over-treating?</span>
+                        <span>How can agents avoid treating every problem with a tonic?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By asking all questions first. An animal nutrition supplements supplier in Brazzaville can add a checklist to each pack.</p>
+                        <p>Use a fixed list of questions before any sale. An animal nutrition supplements supplier in Brazzaville can provide product facts for that checklist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a weak, lying goat be drenched?</span>
+                        <span>Can a weak goat that is lying down be drenched?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, liquid may enter the lungs. Call a vet, and contact us as an animal nutrition supplements exporter in Brazzaville about recovery later.</p>
+                        <p>No, liquid may enter the lungs. Call a vet first. An animal nutrition supplements exporter in Brazzaville can advise on later recovery support.</p>
                     </div>
                 </div>
             </div>
@@ -324,23 +324,23 @@
       "name": "When is iron useful for goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After blood loss or worms have been found and treated, on advice. Dry, raised pens prevent the problem returning."
+        "text": "After blood loss has been confirmed and worms have been treated, on veterinary advice. Dry, raised pens lower the risk of the problem returning."
       }
     },
     {
       "@type": "Question",
-      "name": "How do agents avoid over-treating?",
+      "name": "How can agents avoid treating every problem with a tonic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By asking all questions first. An animal nutrition supplements supplier in Brazzaville can add a checklist to each pack."
+        "text": "Use a fixed list of questions before any sale. An animal nutrition supplements supplier in Brazzaville can provide product facts for that checklist."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a weak, lying goat be drenched?",
+      "name": "Can a weak goat that is lying down be drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, liquid may enter the lungs. Call a vet, and contact us as an animal nutrition supplements exporter in Brazzaville about recovery later."
+        "text": "No, liquid may enter the lungs. Call a vet first. An animal nutrition supplements exporter in Brazzaville can advise on later recovery support."
       }
     }
   ]

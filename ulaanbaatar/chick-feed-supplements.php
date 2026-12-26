@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Ulaanbaatar | Varah";
-  $description = "Chick feed supplements from India for Ulaanbaatar hatcheries, broiler growers, egg farms, small yards and importers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplements from India for Ulaanbaatar hatcheries, broiler growers, egg farms and importers. Varah Healthcare offers early vitamin support.";
   $keyword = "Chick Feed Supplements manufacturer in Ulaanbaatar,Chick Feed Supplements supplier in Ulaanbaatar,Chick Feed Supplements exporter in Ulaanbaatar,Third party manufacturing of chick feed supplements in Ulaanbaatar,Private label chick feed supplements in Ulaanbaatar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Ulaanbaatar</h1>
-                    <p class="vpro-product-subtitle">For a House of Felt They Spread Wool on the Grass, Sprinkle Water on It, Roll It Round a Log, and Have a Horse Pull It Across the Steppe All Afternoon</p>
+                    <p class="vpro-product-subtitle">Vitamins and Liver Support for Chicks Raised in Heated Winter Houses</p>
 
                     <div class="vpro-product-features">
-                        <p>Layer upon layer, plucked, like clouds. Everybody sprinkles, sings, treads. Then the roll goes hopping after the horse, over the bumps. When you unroll it it's a wall. Outside it's minus thirty-five, and the wind's looking for a gap. Inside a child's running about in its socks. One layer isn't enough, three are. For hatcheries, broiler growers, egg farms, small yards and importers that need a chick feed manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Rearing chicks in Ulaanbaatar can mean keeping a room above 30 degrees while outdoor air is far below zero. Heating, fresh air and moisture must be balanced from the first hour. For hatcheries, broiler growers, egg farms, small keepers and importers that need a chick feed manufacturer in Ulaanbaatar, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, heated broiler houses, egg farms and yards</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and local hens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and small keepers</li>
+                            <li><i class="fas fa-check"></i> For broiler, layer and local chicks</li>
+                            <li><i class="fas fa-check"></i> Water-soluble vitamins for a short labelled course</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support under veterinary advice</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Your Socks, With the Wind Outside</h2>
-                    <p class="vpro-science-desc">There's no gap.</p>
+                    <h2 class="vpro-science-title">Winter Hazards in the Brooder</h2>
+                    <p class="vpro-science-desc">Test the room before chicks arrive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Three Layers</h3>
-                                <p>Wall, litter, ring. One of them isn't enough.</p>
+                                <h3>Cold Floor</h3>
+                                <p>Insulate below the litter and preheat until the bedding is warm.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stove</h3>
-                                <p>Heat, with a pipe that draws. Mind the fumes.</p>
+                                <h3>Coal or Wood Heat</h3>
+                                <p>Vent smoke outside and use a carbon monoxide alarm.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hole in the Roof</h3>
-                                <p>Fresh air. Even when it's minus thirty.</p>
+                                <h3>Very Dry Air</h3>
+                                <p>Watch for dusty litter, dry legs and birds that drink poorly.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Layer,<br>Roll, Unroll</h2>
+      <h2>Prepare the House<br>Two Days Ahead</h2>
       <p>
-        The horse is ready.
+        Warm air alone is not enough.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Layer</h3>
+        <h3>Step 1: Seal</h3>
         <p>
-          Build warmth from below, sides and above.
+          Close draughts near the floor but leave a safe upper outlet.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Roll</h3>
+        <h3>Step 2: Heat</h3>
         <p>
-          Test it for a day and a night, empty.
+          Warm walls, floor, litter and drinking water together.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Unroll</h3>
+        <h3>Step 3: Test</h3>
         <p>
-          Bring them in only when it holds.
+          Measure several places at bird height during the coldest hour.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's the Wind Coming In?</h2>
-                <p>Forty grams against minus thirty-five. A chick feed manufacturer in Ulaanbaatar's market goes round first with a candle: where does it flicker? Door, floor, socket, the corner. Felt, foam, straw bales on the north side. A second door in front of the first. The floor's the coldest, so boards or foam, and litter a hand deep on top, heated for two days beforehand.</p>
-                <p>At the floor thirty, just above it thirty-two to thirty-three. Curtains round the ring, so you needn't heat the whole hall. But the hole in the roof stays: coal and wood give off carbon monoxide, and you can't smell it, neither can they. A detector costs less than ten chicks.</p>
-                <p>The air's as dry as dust in winter, often under twenty per cent. Wet the paths, hang up damp cloths, look at their legs.</p>
-                <p>From the hatchery to you: a heated car, box covered with holes left free. Water lukewarm. Crumbs. Full crops.</p>
-                <p>The vitamins for some days after such a trip, by the label. They don't warm anything.</p>
-                <p>Winter's sixteen hours of night: light as the breed's guide says. Vaccines, no visitors.</p>
-                <p>The horse is ready! In the yard stand nineteen yellow socks in the snow, that is to say in their box, the lid's shut. The uncle's built a house for them, out of one bedsheet. The wind's blowing it off to the neighbour's. One layer isn't enough, says the grandmother. She's got wool, everyone plucks. Sprinkle. Roll it up, a string round it, and the nephew pulls, he's the horse, round the plum tree eleven times. Unroll: a wall! Another. A third. The girl goes round inside with a candle, in every corner. Here! It's flickering. Stuff it. In the middle the stove, the pipe goes out at the top, and beside the pipe there's still a hole as big as a hand. The uncle wants to stuff that as well. NOT that one! It stays empty for a night. In the morning it's thirty-two down there. Now you can lift the lid. They come out. One's lifting its foot. It's putting it down. Four mornings there's something in the water, says the vet, for the journey. Outside it's howling. Peep, softly. When a daughter married, her mother would felt the first wall for her. She'd tread for three days. A young woman in a flat with central heating had it lying rolled up in the cellar. One night the power station failed, minus thirty-eight. She spread it out in the living room, over the chairs. The children crept in. It smelt of sheep. In one corner there was the print of a heel.</p>
-                <p>When spring comes: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Is it flickering anywhere?</p>
+                <h2>Early Chick Care in a Very Cold City</h2>
+                <p>The floor is often colder than the thermometer on the wall suggests. A chick feed manufacturer in Ulaanbaatar's market should ask about insulation, heating and water temperature before recommending vitamins. Place boards or another insulating layer beneath deep, dry litter. Begin heating early enough for the whole surface to reach a stable temperature.</p>
+                <p>Day-old chicks usually need about 32 to 34 degrees at their level, followed by a gradual reduction. The breeder's guide and bird behaviour should set the exact plan. A small curtain around the brooding area can save fuel by warming less space. It must not touch the heater or stop fresh air from entering.</p>
+                <p>Ventilation remains necessary in extreme cold. Poorly vented heaters can release carbon monoxide, while birds and droppings add moisture and ammonia. Open a protected outlet near the ceiling and provide enough heat to balance the incoming air. If people develop a headache in the house, leave at once and call for help, as carbon monoxide has no smell.</p>
+                <p>Outdoor winter air becomes very dry after heating. Dust can irritate young lungs, while dehydration reduces feed intake. Dampening service paths lightly may help, but wet litter should be avoided. Offer lukewarm water in clean drinkers and check that every chick can find it in low as well as bright areas.</p>
+                <p>A vitamin course may support chicks after a long journey or another short stress. Dissolve only the labelled amount, renew it daily and end the course on time. The product cannot protect birds from chilling. Complete starter should be present from the first hour and provide the main supply of nutrients.</p>
+                <p>Record deaths, water use and crop checks on a sheet in the service room, because a change in drinking is often the first warning. Limit visitors and keep separate footwear at the door. Vaccination should follow a local veterinary programme based on the source and purpose of the birds. If deaths rise after the third day, or if droppings contain blood, send sick or freshly dead birds for examination. Changing products without a diagnosis can hide useful signs.</p>
+                <p>Growing flocks are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, with amino acid support for broilers under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins belong to a short opening period, supported by complete starter, warm litter and careful ventilation.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Ulaanbaatar</h2>
-                <p>Where did the candle flicker? A chick feed supplier in Ulaanbaatar asks that before number and breed. Heating, floor, humidity.</p>
-                <p>Hatcheries can refuse to send any out below a certain temperature. Chick feed vitamins won't bring back a frozen box.</p>
-                <p>Dry, dark, not frozen.</p>
-                <p>Under the same felt:</p>
+                <p>Send chick numbers, arrival month, heating method and travel distance. A chick feed supplier in Ulaanbaatar can estimate how many measured packs are needed for the short course.</p>
+                <p>Hatcheries can include written advice on heating with each delivery. Chick feed vitamins should be handed over with a mixing guide and never presented as protection from cold.</p>
+                <p>Let cold sachets reach room temperature before opening to prevent condensation.</p>
+                <p>Products needed as birds grow:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Hatcheries might roll <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Hatcheries can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">vitamin sachets carrying their name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Ulaanbaatar</h2>
-                <p>Dry sachets stand frost on the railway, so they can be ordered in winter too. If you want a chick feed exporter in Ulaanbaatar, that's an easy item to begin with.</p>
-                <p>Behind the horse: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Flickering? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the importer to check vitamin levels, flavours, carriers and label class. If you need a chick feed exporter in Ulaanbaatar, include the water system and preferred sachet size in the enquiry.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export steps</a> for transport and document planning.</p>
+                <p>When will your next chicks arrive? <a href="../contact-us.php" title="Contact Us">Send your schedule</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I ventilate at minus thirty?</span>
+                        <span>Should ventilation be closed at minus 30?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A small opening high up, always open, and more heat. Without fresh air there's ammonia, damp and carbon monoxide.</p>
+                        <p>No. Birds still need oxygen, and moisture and harmful gases must leave. Use a protected upper outlet and provide enough heat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How early do I heat the house?</span>
+                        <span>When should the brooder be heated?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Two days ahead in winter, until the floor under the litter's warm.</p>
+                        <p>About two days ahead is sensible in deep winter. Check that the floor and litter are warm as well as the air.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do vitamins make chicks hardier against cold?</span>
+                        <span>Can vitamins protect chicks from cold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A chick feed supplier in Ulaanbaatar should send you round with a candle.</p>
+                        <p>No. A chick feed supplier in Ulaanbaatar should first ask about temperature, insulation and draughts.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sachets freeze?</span>
+                        <span>Are powder sachets affected by frost?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry ones normally don't mind, but keep them from damp when thawing. Contact us as a chick feed exporter in Ulaanbaatar.</p>
+                        <p>Dry products are less sensitive than liquids, but condensation can damage them. Contact us as a chick feed exporter in Ulaanbaatar for the stated storage range.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I ventilate at minus thirty?",
+      "name": "Should ventilation be closed at minus 30?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A small opening high up, always open, and more heat. Without fresh air there's ammonia, damp and carbon monoxide."
+        "text": "No. Birds still need oxygen, and moisture and harmful gases must leave. Use a protected upper outlet and provide enough heat."
       }
     },
     {
       "@type": "Question",
-      "name": "How early do I heat the house?",
+      "name": "When should the brooder be heated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two days ahead in winter, until the floor under the litter's warm."
+        "text": "About two days ahead is sensible in deep winter. Check that the floor and litter are warm as well as the air."
       }
     },
     {
       "@type": "Question",
-      "name": "Do vitamins make chicks hardier against cold?",
+      "name": "Can vitamins protect chicks from cold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A chick feed supplier in Ulaanbaatar should send you round with a candle."
+        "text": "No. A chick feed supplier in Ulaanbaatar should first ask about temperature, insulation and draughts."
       }
     },
     {
       "@type": "Question",
-      "name": "Can sachets freeze?",
+      "name": "Are powder sachets affected by frost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry ones normally don't mind, but keep them from damp when thawing. Contact us as a chick feed exporter in Ulaanbaatar."
+        "text": "Dry products are less sensitive than liquids, but condensation can damage them. Contact us as a chick feed exporter in Ulaanbaatar for the stated storage range."
       }
     }
   ]

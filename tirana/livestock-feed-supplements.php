@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Tirana | Varah";
-  $description = "Livestock feed supplement range from India for Tirana sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Tirana cattle, sheep and goat farms, shops and vets. Varah Healthcare offers rumen and bloat support.";
   $keyword = "Livestock Feed Supplements manufacturer in Tirana,Livestock Feed Supplements supplier in Tirana,Livestock Feed Supplements exporter in Tirana,Third party manufacturing of livestock feed supplements in Tirana,Private label livestock feed supplements in Tirana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Tirana</h1>
-                    <p class="vpro-product-subtitle">Every Sheep in the Flock Has a Bell With Its Own Note, the Shepherd's Asleep Under a Tree, and He Wakes Up Because One of Them Has Gone Quiet</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron and Stress Support for Mixed Farms on Limited Land</p>
 
                     <div class="vpro-product-features">
-                        <p>Copper, brass, big, small, chosen like the strings of a fiddle. When they're grazing it's a soft tinkle, like rain on glasses. When they're running it's a cascade. The shepherd's got his hat over his face. Then a note's missing. He couldn't tell you which. He's on his feet already, he's going up the hill, behind the juniper. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tirana, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Farms around Tirana may keep a few cattle, sheep and goats together and feed them on grazing, lucerne, maize and purchased hay. Such variety is useful, but rapid changes between feeds can disturb digestion. For livestock farms, agricultural shops, vets and importers that need a livestock feed supplement manufacturer in Tirana, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mountain flocks, goats, beef, dairies, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For high pasture, scrub, lucerne, hay, stubble and concentrate</li>
-                            <li><i class="fas fa-check"></i> For moving up and down, turnout, fattening, housing and drought</li>
-                            <li><i class="fas fa-check"></i> Do you hear them all?</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep and goats on mixed farms</li>
+                            <li><i class="fas fa-check"></i> For lucerne, grazing and purchased feed</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
+                            <li><i class="fas fa-check"></i> Dose and copper checked for each species</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Hat Over Your Face</h2>
-                    <p class="vpro-science-desc">Tinkle.</p>
+                    <h2 class="vpro-science-title">Lucerne: Valuable but Demanding</h2>
+                    <p class="vpro-science-desc">Three rules lower the danger of bloat.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Soft Rain</h3>
-                                <p>Grazing. All's well, you can doze.</p>
+                                <h3>Never Hungry</h3>
+                                <p>Offer hay before animals enter a fresh field.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cascade</h3>
-                                <p>They're running. A dog, or a new field.</p>
+                                <h3>Never Wet</h3>
+                                <p>Wait until dew or rain has dried from the plants.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Missing Note</h3>
-                                <p>One's not eating. Go and look at once.</p>
+                                <h3>Never Unobserved</h3>
+                                <p>Stay near the herd during the first grazing periods.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tune,<br>Change, Listen</h2>
+      <h2>Animals Bought<br>at a Market</h2>
       <p>
-        Which one was that?
+        Keep them separate for two to three weeks.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tune</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Know how a contented flock sounds.
+          Look at eyes, nose, feet, dung and body condition.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Change</h3>
+        <h3>Step 2: Rest</h3>
         <p>
-          Bring in new feed over many days.
+          Offer hay and water before any concentrate.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Plan</h3>
         <p>
-          Check each evening who's gone quiet.
+          Discuss parasites, vaccination and testing with a veterinarian.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Bell's Gone Quiet?</h2>
-                <p>When feed changes the music changes. A livestock feed supplement manufacturer in Tirana's market would like the change to be so slow that no bell notices. Up in May: hay ahead of the first grass, an hour, two, for ten days. Lucerne's the dangerous one, young and damp with dew: never on an empty stomach, never when it's wet, first ten minutes, and somebody stays there.</p>
-                <p>Down in October: stubble with maize cobs lying about, that's a cascade, so gather some up beforehand, short, then out again. Fattening lambs: barley from a hundred grams, three weeks, straw always there, water.</p>
-                <p>A month before: vaccine against pulpy kidney. In lambing time energy for twins. Feet, ticks, dogs, fluke by the stream. If pox or plague of small ruminants is about nobody moves, and it gets reported.</p>
-                <p>For the days of the change yeast, enzymes, herbs may tinkle along, by the label. For mild bloat 100 ml, on advice. If the left side's like a drum and she's gasping: vet, now.</p>
-                <p>Sheep: watch copper. Horses, donkeys: no.</p>
-                <p>Tinkle. The uncle's lying under the plum tree with a hat over his face, he's the shepherd. The flock, that's the aunt, the nephew, the neighbour, everyone's got a bell on, a spoon in a glass. He's snoring. They've found the clover patch. It's wet. Tinkletinkletinkle! Lovely music, mumbles the uncle. Then: tinkle, tinkle, and one's missing. The girl's sitting bolt upright. Who isn't tinkling? The nephew's standing there like a barrel, he isn't moving a muscle. The vet's there, she's thumping on the left, boom. She's got the small bottle, for his size, she gives it slowly, on his feet, up the slope with him, walk. Burp. TINKLE. Everybody out of there! The grandmother's got hay on her arm. That comes first, and then the clover, dry, ten minutes, and there's a spoonful with it from the third day till the twelfth, it's written on the gate. The uncle's got his hat in his hand. He's not lying down any more today. A shepherd had grown deaf, slowly, he'd told nobody. The flock went on standing round him as always. His dog had noticed. In the evening, when one was missing, it came and laid its head on his knee, quite heavily, and looked in the direction. He'd take his stick. What's that you say, he'd murmur, the little brass one?</p>
-                <p>For all the bells: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from the third day till the twelfth. Can you hear yours?</p>
+                <h2>Protecting Digestion on Small Mixed Farms</h2>
+                <p>Several species in one barn make feeding more complicated than it appears. Cattle minerals can contain too much copper for sheep, and goats easily reach an open bag. A livestock feed supplement manufacturer in Tirana's market should therefore state the species on every item. Farmers need separate troughs and a dry cupboard for each group's products.</p>
+                <p>Lucerne grows quickly after rain and is rich in protein. Hungry animals eat it fast, and stable foam can form in the rumen. Offer hay first, begin with about ten minutes of grazing and increase slowly. Move the animals out if the left flank rises. Continue to watch them for several hours after grazing.</p>
+                <p>In mild bloat, keep the animal standing and walking and ask a veterinarian whether the 100 ml bloat product is suitable. Severe swelling, open-mouth breathing or collapse is an emergency. Waiting for a supplement to work can cost the animal its life. The veterinarian may have to release the gas directly.</p>
+                <p>Maize, bakery waste and other rich feeds can cause acidosis when too much is eaten. Lock feed stores and divide concentrate into small meals. Any new feed should be introduced over two to three weeks. Yeast or enzyme products may support this change if their labels fit the species, but they cannot make an excessive grain meal safe.</p>
+                <p>Clostridial disease can strike well-fed lambs and calves suddenly. Vaccination has to be planned with a veterinarian before the feed becomes richer. Parasite control is equally local, since wet pasture and dry hills carry different risks. Dung tests help avoid unnecessary treatment and show whether a drug has worked.</p>
+                <p>Iron, bone and stress products have separate uses. Iron can be relevant after blood loss, bone support during growth or lactation, and stress support after transport or weaning. Starting all of them on the same day makes it impossible to judge any of them. Choose one and set an end date.</p>
+                <p>For everyday balance compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Recovery after illness is discussed under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. With good forage and slow changes, a livestock feed supplement can be kept for the few periods when animals truly need it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Tirana</h2>
-                <p>What was in the trough yesterday, and what's coming tomorrow? A livestock feed supplement supplier in Tirana listens to that. Weight, head, pasture.</p>
-                <p>Shops at the foot of the mountains know when the flocks come by. A livestock feed supplement should be on the shelf by April, then.</p>
-                <p>Dry, yeast cool.</p>
-                <p>In the same tinkling:</p>
+                <p>Describe the animals, their weights, current feed and the next planned change. A livestock feed supplement supplier in Tirana can check whether a rumen, iron, bone or stress product fits that situation.</p>
+                <p>Shops may serve a flock of fifty in the morning and a family with two goats in the afternoon. Each livestock feed supplement should have a dose table that both customers can follow.</p>
+                <p>Wash measuring cups and keep them with the correct product.</p>
+                <p>Products to combine with good forage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might hang <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bell of their own</a> on it.</p>
+                <p>Dealers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant range with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Tirana</h2>
-                <p>Yeast strains and enzymes often need an authorisation as additives, each for a certain species. The importer looks for sheep, not just cattle. If you need a livestock feed supplement exporter in Tirana, give us the species with the item.</p>
-                <p>Up the hill: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tinkle? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for the exact yeast strain, enzyme, herb and copper value where they apply. A livestock feed supplement exporter in Tirana's market should provide this information before the importer submits the product for review.</p>
+                <p>Packing and records are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Explain your feed change to us: <a href="../contact-us.php" title="Contact Us">send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I use lucerne safely?</span>
+                        <span>How can lucerne be grazed more safely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>After hay, when the dew's gone, ten minutes at first, and stay with them. Never when they're hungry.</p>
+                        <p>Feed hay first, wait until the plants are dry and begin with about ten minutes. Stay with the animals and watch them afterwards.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do about bloat?</span>
+                        <span>What should be done in a case of bloat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mild: get her standing and walking, a product on advice. Gasping or lying down: a vet at once.</p>
+                        <p>A mild case needs prompt veterinary advice. An animal that gasps, collapses or is severely swollen needs a veterinarian immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is one product enough for sheep and cattle?</span>
+                        <span>Can sheep and cattle share one product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check the species on the label. A livestock feed supplement supplier in Tirana should watch copper with sheep.</p>
+                        <p>Only if the label covers both. A livestock feed supplement supplier in Tirana should also check the copper content for sheep.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for a flock of fifty?</span>
+                        <span>Are packs available for a flock of fifty?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned by dose and days. Contact us as a livestock feed supplement exporter in Tirana.</p>
+                        <p>They can be planned from dose and number of days. Contact us as a livestock feed supplement exporter in Tirana.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I use lucerne safely?",
+      "name": "How can lucerne be grazed more safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After hay, when the dew's gone, ten minutes at first, and stay with them. Never when they're hungry."
+        "text": "Feed hay first, wait until the plants are dry and begin with about ten minutes. Stay with the animals and watch them afterwards."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do about bloat?",
+      "name": "What should be done in a case of bloat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mild: get her standing and walking, a product on advice. Gasping or lying down: a vet at once."
+        "text": "A mild case needs prompt veterinary advice. An animal that gasps, collapses or is severely swollen needs a veterinarian immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Is one product enough for sheep and cattle?",
+      "name": "Can sheep and cattle share one product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check the species on the label. A livestock feed supplement supplier in Tirana should watch copper with sheep."
+        "text": "Only if the label covers both. A livestock feed supplement supplier in Tirana should also check the copper content for sheep."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for a flock of fifty?",
+      "name": "Are packs available for a flock of fifty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned by dose and days. Contact us as a livestock feed supplement exporter in Tirana."
+        "text": "They can be planned from dose and number of days. Contact us as a livestock feed supplement exporter in Tirana."
       }
     }
   ]

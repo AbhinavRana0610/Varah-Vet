@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Canberra | Varah Healthcare";
-  $description = "Calcium liquid from India for Canberra dairies, vets, rural stores, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Canberra vets, dairies, egg farms, stores and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Canberra,Calcium Liquid supplier in Canberra,Calcium Liquid exporter in Canberra,Third party manufacturing of calcium liquid in Canberra,Private label calcium liquid in Canberra";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Canberra</h1>
-                    <p class="vpro-product-subtitle">Frost on the Windscreen, Magpies, and a Cow Behind the Third Tree</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>At six in the morning the paddocks are white, breath hangs in the air, and the magpies are warbling as if they were being paid for it. She was with the others last night. Now she is standing on her own, and that can mean two things. For dairies, vets, stores, layer farms and importers that need a calcium liquid manufacturer in Canberra, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Cows that calve in tableland paddocks during late winter may be out of sight for many hours, often in frost and wind. Regular checks and a prepared plan matter more than a bottle on the shelf. For dairies, vets, stores, egg farms and importers that need a calcium liquid manufacturer in Canberra, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For risk cows picked out by a vet</li>
-                            <li><i class="fas fa-check"></i> For layers, by label, once feed has been checked</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows chosen with a vet</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, shaded in summer, frost-free in winter</li>
+                            <li><i class="fas fa-check"></i> From 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Behind the Third Tree</h2>
-                    <p class="vpro-science-desc">Approach quietly.</p>
+                    <h2 class="vpro-science-title">Reading a Cow After Calving</h2>
+                    <p class="vpro-science-desc">Behaviour decides what is safe to do.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Calving</h3>
-                                <p>Restless, tail up, busy.</p>
+                                <h3>Alert and Standing</h3>
+                                <p>She eats, drinks and swallows normally. Oral support can be considered.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Wobbly</h3>
-                                <p>Slow, cold ears, staring.</p>
+                                <h3>Unsteady or Dull</h3>
+                                <p>Cold ears and a slow walk call for a prompt veterinary opinion.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Down</h3>
-                                <p>Neck bent, not responding. Vet.</p>
+                                <h3>Lying and Unresponsive</h3>
+                                <p>This is an emergency. Give nothing by mouth and call the vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Find,<br>Judge, Act</h2>
+      <h2>Calving Checks<br>in Open Paddocks</h2>
       <p>
-        Thermos in the other hand.
+        Agree on the routine before the first calf arrives.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Find</h3>
+        <h3>Step 1: Map</h3>
         <p>
-          Check the springers at first light.
+          Mark gates, water points and shelter so that anyone can find a cow.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Judge</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Is she bright and standing?
+          Check cows close to calving at first light, during the day and in the evening.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Report</h3>
         <p>
-          By plan, or by phone.
+          Call with the cow number, place, posture and time.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>First Light, Clear Head</h2>
-                <p>Cows that calve in paddocks do it where nobody's looking. That's why a calcium liquid manufacturer in Canberra's market would put the torch and the round before the bottle. A vet lists the older, high-yielding cows, those with a history. If an oral calcium product is allowed in and classed for the purpose, it can be given to these around calving, provided that they're standing, bright and swallowing.</p>
-                <p>A cow lying with her neck kinked into her flank, cold and dull has milk fever until proved otherwise. She needs calcium by the vet's route, soon. Nothing by mouth. Prop her on her brisket, block the wind with bales, keep the crows off, and stay.</p>
-                <p>Prevention starts in the springer mob: anionic feed, magnesium, no potassium-rich silage paddock, condition right at drying off. Beef cows and ewes on lush winter cereals can have tetany or low calcium, too, and look similar. That's a further reason for a vet and against guessing.</p>
-                <p>With layers check shell grit, phosphorus, vitamin D3, water temperature, age, disease. A hen that can't get cool doesn't eat, so she lacks everything.</p>
-                <p>Calcium Gold's got 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. Herbs have to be declared to the importer.</p>
-                <p>Learn the trees. Walk the calving paddock with everybody who does the round and give each tree, stump and dip a name, for behind the third tree's no use to someone standing at the other gate. The big gum's Parliament, since there's always a noise coming out of it. The fallen one's Grandad. The hollow by the dam's called the Bathtub. Now draw a map, laminate it and hang it on the quad. On Tuesday at ten to six the phone rings: 318 behind Grandad, standing, tail up, two feet showing. Good, leave her in peace, look again in thirty minutes. Wednesday: 45 in the Bathtub, down, neck bent, doesn't look up. There's no asking where. The boss is on the phone to the vet before he's got his second boot on, the girl drives over with bales and a tarp, and the vet, who's also got the map, a copy's stuck on her dashboard, comes straight through gate two instead of standing at gate one hooting. Eighteen minutes. Without the map it was forty last year, everyone remembers that. 45's up by nine, has a drink, looks for her calf, which has fallen asleep behind Parliament. The bottle played no part this time. It's for 212, who's on the list for Thursday, and she'll calve, you can bet on it, at a spot that hasn't got a name yet. The magpies know already.</p>
-                <p>Then it's on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid goes back on the shelf in the shed. Frost's melting. Coffee?</p>
+                <h2>Calcium Support Around Calving and Lay</h2>
+                <p>The purpose of oral calcium is limited. A calcium liquid manufacturer in Canberra's market should describe it as support for selected cows, not as a treatment for a cow that is already down. Older cows, high producers and those with a history of milk fever are the usual candidates. A veterinarian can help to prepare the list before the season starts.</p>
+                <p>A cow with milk fever may lie with her neck bent towards her flank, with cold ears and a dry nose. She needs injected calcium under veterinary direction without delay. Prop her on her brisket, protect her from wind and frost and stay nearby. Pouring liquid into the mouth of such a cow can send it into her lungs.</p>
+                <p>Beef cows and ewes show similar signs for other reasons. Grass tetany is a known risk on short winter cereals and grassy pasture, especially for older cows with young calves, and it is caused by low magnesium. Our liquid is not a remedy for that condition. Sudden deaths, staggering or convulsions need urgent veterinary diagnosis.</p>
+                <p>Prevention begins about three weeks before calving. Keep springing cows off paddocks rich in potassium or clover, check magnesium supply and avoid excess body fat. Dairy nutritionists may calculate an anionic ration and test urine pH. When this work is done well, fewer cows need help and staff can give those few proper attention.</p>
+                <p>Laying hens need calcium every day, mainly from the feed and a coarse source such as shell grit. Weak shells may also come from heat, old age, disease or a shortage of phosphorus or vitamin D3. Check these before adding a liquid. If the label includes layers, a short course can be considered beside a complete layer ration.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml, and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer must declare the herbs and confirm how the product is classified. Keep the containers out of a hot vehicle in January and away from freezing sheds in July.</p>
+                <p>The wider calving diet is discussed under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and shell quality under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is a sensible item to hold in the store when staff know which animals may receive it and which must never be drenched.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Canberra</h2>
-                <p>What a calcium liquid supplier in Canberra needs is risk cows per season, the vet's strength, and the importer's finding on class. The names of the trees are optional.</p>
-                <p>Stores should have vet numbers by district hanging at the counter. Calcium liquid isn't for the customer who says she's been down since yesterday.</p>
-                <p>In January a can in a ute tray is a kettle. Keep it cool.</p>
-                <p>Elsewhere in the paddock:</p>
+                <p>Let us know the number of calvings, the months involved and how many cows had milk fever last year. A calcium liquid supplier in Canberra can then estimate quantity and suggest a pack.</p>
+                <p>Rural stores should display local veterinary numbers beside the product. Calcium liquid must not be sold as an answer for a cow that cannot stand.</p>
+                <p>Turn stock regularly and check caps for leaks after freight.</p>
+                <p>Pages that belong to the same feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For a tested gap.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Store groups could think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle in their own name</a>.</p>
+                <p>A store group can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">its own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Canberra</h2>
-                <p>Entry conditions, class and claims come before any shipment. If you need a calcium liquid exporter in Canberra, send the vet's plan together with the importer's questions.</p>
-                <p>The track goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What's your third tree called? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles and drums should pass a leak check before they enter a carton. For anyone seeking a calcium liquid exporter in Canberra, we agree on strength, pack, cap, carton and label text before production.</p>
+                <p>Freight preparation is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To plan stock for the calving months, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

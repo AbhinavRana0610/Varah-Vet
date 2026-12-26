@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement in Afghanistan | Varah";
-  $description = "Livestock feed supplement supplier in Afghanistan: Varah Healthcare, India, offers rumen, bloat, iron and stress items for cattle, sheep and goats.";
+  $description = "Livestock feed supplement supplier in Afghanistan: Varah Healthcare, India, offers rumen, bloat, iron and stress products for cattle, sheep and goats.";
   $keyword = "Livestock Feed Supplements manufacturer in Afghanistan,Livestock Feed Supplements supplier in Afghanistan,Livestock Feed Supplements exporter in Afghanistan,Third party manufacturing of livestock feed supplements in Afghanistan,Private label livestock feed supplements in Afghanistan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Afghanistan</h1>
-                    <p class="vpro-product-subtitle">At a Wedding the Men Dance in a Big Circle Round the Drum, It Begins So Slowly That You Could Fall Asleep, a Step, a Clap, a Turn, and an Hour Later Their Hair's Flying</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Settled and Moving Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Grandfathers are in it too, at the start. The drummer watches them, he only gets faster when all of them have got the beat. Every so often one steps out, wipes his face, drinks water, gets back in. If somebody begins with the hair straight away he'll be lying under the table by the third round. For cattle, sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Afghanistan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep and goats use land in Afghanistan that is too dry or steep for crops. Their year includes spring growth, long walks, stubble, winter feeding and, for some, a fattening period. Every change affects the rumen. For herders, cooperatives, vets and importers that need a livestock feed supplement manufacturer in Afghanistan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For straw, lucerne, steppe pasture, stubble, barley, bran and cake</li>
                             <li><i class="fas fa-check"></i> For spring pasture, long treks, winter, fattening and weaning</li>
-                            <li><i class="fas fa-check"></i> A step, a clap, a turn</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Circle Round the Drum</h2>
-                    <p class="vpro-science-desc">Slowly!</p>
+                    <h2 class="vpro-science-title">The Livestock Year by Season</h2>
+                    <p class="vpro-science-desc">Plan the support before the period begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The First Step</h3>
-                                <p>Old feed, and a trace of the new one.</p>
+                                <h3>Spring</h3>
+                                <p>Young grass brings protein and water, but little fibre in the first weeks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drummer</h3>
-                                <p>The rumen. It sets the pace, not you.</p>
+                                <h3>Summer Movement</h3>
+                                <p>Walking, heat and distance to water reduce weight and milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hair</h3>
-                                <p>The full ration. After two to three weeks.</p>
+                                <h3>Autumn and Winter</h3>
+                                <p>Stubble is followed by straw, hay and a long period of low energy.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Step,<br>Clap, Turn</h2>
+      <h2>Protect the Rumen<br>During Change</h2>
       <p>
-        And watch the drummer.
+        The same rule applies to all feeds.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Step</h3>
+        <h3>Step 1: Fill</h3>
         <p>
-          Add a little, and stay there for days.
+          Give dry roughage before animals enter fresh pasture or stubble.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Clap</h3>
+        <h3>Step 2: Limit</h3>
         <p>
-          Check dung, cud and belly together.
+          Begin with about one hour on rich growth and extend it daily.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Move on if they're all still in time.
+          Check left flanks, dung and appetite each evening.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's the Drummer Doing?</h2>
-                <p>Three times a year the beat changes. In spring from straw to young green, in autumn from stubble to straw, and before the feast from nothing to barley. Each time somebody starts with their hair flying. A livestock feed supplement manufacturer in Afghanistan's market looks across at the drum.</p>
-                <p>In spring: hay in the morning, then one hour on the green, the next day an hour and a half, and vaccinate against enterotoxaemia beforehand, for the best lambs die of that. Lucerne never wet and never on an empty stomach. For treks: rest days, water, look at feet, let the ones with small lambs go last.</p>
-                <p>Fattening: a fistful of barley in two portions, some more every third day, straw always there, clean water, a bit of lime because of bladder stones. After three weeks they've got the beat.</p>
-                <p>During the turns yeast, enzymes or herbs may clap along, by the label. For a mild bloat there's a 100 ml bottle, on advice. If the left side's like a drum, and that's the wrong drum, a vet at once.</p>
-                <p>Sheep: copper. Horses, camels and donkeys: not on the label.</p>
-                <p>Buyers check law, bank and transport beforehand with their own people.</p>
-                <p>Slowly! In the yard they're all standing in a circle, the grandmother's got the drum. Dum. A step. Dum. A clap. The uncle can't stand it. He's got long hair for today, that's a mop, and he's off, he's whirling, eleven turns, he's knocking over the ram, that's the nephew in a wool hat, who's just come from the winter shed and has a mouth full of barley out of pure enthusiasm. The nephew's tummy's going boom. Wrong drum, says the vet, and she kneels down beside him, straw, walking up and down, a small bottle, that was luck. Again. Dum. Straw, with ten grains in it. The girl claps when he's chewing. Dum, dum. From the second round until the fifth there's a pinch out of the tin in it. After three weeks the grandmother looks round the circle, one after another, they've all got it, and now she's getting faster. The mop's flying. An old man had been the drummer at every wedding in the valley. At his granddaughter's his hands were too stiff. He sat beside the young one who was playing now. It was too fast from the beginning, people were stumbling. He didn't say anything. He just laid his palm on the boy's back, between the shoulder blades, and tapped, quite lightly. A step. A clap. A turn.</p>
-                <p>In every step: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After parasites: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement claps from round two to five. Is everyone in time?</p>
+                <h2>Feeding Sheep, Goats and Cattle Through the Year</h2>
+                <p>Rumen microbes adapt to one type of feed and need time for another. A livestock feed supplement manufacturer in Afghanistan's market should explain this before speaking about yeast or enzymes. Two to three weeks is a realistic period for most changes. Products can support animals during that time, but they do not make a sudden change safe.</p>
+                <p>Spring pasture is welcome after winter, and flocks are often released too fast. Clostridial disease then kills lambs that looked strongest the day before. Vaccination must be completed ahead of the season on veterinary advice. Hay in the morning and shorter grazing in the first week lower the danger further.</p>
+                <p>Before a long movement, trim feet, check water points and keep very weak animals at home where someone can look after them. Ewes with small lambs need a slower pace. Stress support may be useful at departure or arrival, following the label. Salt and minerals should not be offered where water is short.</p>
+                <p>Barley is widely used for fattening before festivals. Begin with small portions twice a day and add more every few days, always with straw or hay. A feeding period that starts too late tempts owners to rush. Limestone may be needed to balance calcium and phosphorus and to reduce bladder stones in males.</p>
+                <p>Goats often browse shrubs and stay in better condition than sheep in dry areas, but kids still suffer from cold, worms and poor milk supply. Cattle on straw need protein to digest it well. A little cottonseed cake or lucerne can therefore raise the value of the straw that a farm already owns.</p>
+                <p>Mild bloat can be supported with the 100 ml product as directed on its label. A drum-tight left side or breathing difficulty is an emergency for veterinary staff. Fat-tailed sheep also need protection from excess copper, so add up all sources before using a mineral or concentrate made for cattle.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily use, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for animals recovering from disease and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk cows. A livestock feed supplement is most useful when it is packed, measured and explained before the season changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Afghanistan</h2>
-                <p>What were they eating yesterday, what from tomorrow, how long till the feast? A livestock feed supplement supplier in Afghanistan listens for the beat. Weight, head.</p>
-                <p>Field units vaccinating in spring could say in the same breath: one hour on the first day. A livestock feed supplement's easier to explain then.</p>
-                <p>Dry, yeast cool.</p>
-                <p>In the same circle:</p>
+                <p>Tell us whether the animals are settled or mobile, their number, the season and the next feed. A livestock feed supplement supplier in Afghanistan can use this to suggest a rumen, stress, iron or bone product.</p>
+                <p>Herders with several hundred sheep need instructions for group feeding. Each livestock feed supplement should show how to mix an even dose and how much trough space is required.</p>
+                <p>Carry packs in a dry, closed container during movement.</p>
+                <p>Support for the rest of the year:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might drum up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Regional mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock product under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Afghanistan</h2>
-                <p>Sheep owners on the move can only carry what's light. If you need a livestock feed supplement exporter in Afghanistan, ask about small sachets, after your own checks and ours are through.</p>
-                <p>Faster: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Dum? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should review every plant ingredient, enzyme and yeast strain in the formula. A livestock feed supplement exporter in Afghanistan can provide the available technical data once the buyer has finished the legal and banking checks.</p>
+                <p>The following stages are shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which season causes the most losses? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long on spring pasture on day one?</span>
+                        <span>How long should sheep graze spring pasture on day one?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About an hour, with hay beforehand. Then somewhat longer each day for two weeks.</p>
+                        <p>About one hour, after eating hay. Extend the time a little each day for two weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do my best lambs die suddenly?</span>
+                        <span>Why do strong lambs die suddenly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often enterotoxaemia, after rich feed. A vet can confirm it, and there's a vaccine.</p>
+                        <p>Enterotoxaemia after rich feed is one common cause. A vet can confirm it and advise on vaccination.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I skip the slow start with your product?</span>
+                        <span>Can your product replace a slow feed change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Afghanistan can clap along, but the rumen drums.</p>
+                        <p>No. A livestock feed supplement supplier in Afghanistan can support the rumen, but the change still needs two to three weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs?</span>
+                        <span>Are small packs available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Afghanistan.</p>
+                        <p>They can be planned with the order. Contact us as a livestock feed supplement exporter in Afghanistan with the size you need.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long on spring pasture on day one?",
+      "name": "How long should sheep graze spring pasture on day one?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About an hour, with hay beforehand. Then somewhat longer each day for two weeks."
+        "text": "About one hour, after eating hay. Extend the time a little each day for two weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do my best lambs die suddenly?",
+      "name": "Why do strong lambs die suddenly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often enterotoxaemia, after rich feed. A vet can confirm it, and there's a vaccine."
+        "text": "Enterotoxaemia after rich feed is one common cause. A vet can confirm it and advise on vaccination."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I skip the slow start with your product?",
+      "name": "Can your product replace a slow feed change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Afghanistan can clap along, but the rumen drums."
+        "text": "No. A livestock feed supplement supplier in Afghanistan can support the rumen, but the change still needs two to three weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs?",
+      "name": "Are small packs available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Afghanistan."
+        "text": "They can be planned with the order. Contact us as a livestock feed supplement exporter in Afghanistan with the size you need."
       }
     }
   ]

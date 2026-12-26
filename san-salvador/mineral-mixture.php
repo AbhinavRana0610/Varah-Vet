@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in San Salvador | Varah";
-  $description = "Mineral mixture from India for San Salvador dairy, beef, goat and sheep farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for San Salvador cattle, goat and sheep farms, co-operatives and feed mills. Varah Healthcare supplies calcium and phosphorus.";
   $keyword = "Mineral Mixture manufacturer in San Salvador,Mineral Mixture supplier in San Salvador,Mineral Mixture exporter in San Salvador,Third party manufacturing of mineral mixture in San Salvador,Private label mineral mixture in San Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in San Salvador</h1>
-                    <p class="vpro-product-subtitle">The Cold Grey Drink Is Made From the Seeds of a Gourd You Could Break a Window With, and Cocoa, Sesame, Peanuts and Cinnamon Go In Too</p>
+                    <p class="vpro-product-subtitle">Measured Phosphorus, Calcium and Zinc for Dry-Season and Rainy-Season Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>It doesn't look like much. Like washing-up water, a visitor once said, and never did again. The tree's got fruit on it like cannonballs, stuck right on to the trunk. Saw it open, wash out the seeds, dry, roast, all by itself, each kind for its own time. Then it's ground together, fine as dust. Two spoons in ice-cold water, stir, strain. For dairy, beef, goat and sheep farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in San Salvador, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Dry stalks, sugar cane and mature grass can keep a cow full but do not supply all the minerals she needs. Phosphorus and zinc deserve special attention, particularly in breeding herds. For farms, co-operatives, feed mills and importers that need a mineral mixture manufacturer in San Salvador, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For stalks, silage, cane, leaves, dry grass and bought feed</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Does not look like much</li>
+                            <li><i class="fas fa-check"></i> Cost comparable by grams of phosphorus</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Stone Mill</h2>
-                    <p class="vpro-science-desc">Smell that.</p>
+                    <h2 class="vpro-science-title">Minerals in Common Salvadoran Feeds</h2>
+                    <p class="vpro-science-desc">Each forage leaves a different gap.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hard Gourd</h3>
-                                <p>Phosphorus. Hard to come by here.</p>
+                                <h3>Dry Stalks</h3>
+                                <p>They supply little phosphorus, zinc, protein or vitamin A.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small Seeds</h3>
-                                <p>Zinc, copper. Little, but they count.</p>
+                                <h3>Maize Silage</h3>
+                                <p>It gives energy but is low in calcium for a cow in milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grinding</h3>
-                                <p>Fineness. So each sip has it all.</p>
+                                <h3>Tree Leaves</h3>
+                                <p>Many provide calcium and protein, so the mineral need may change.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Roast,<br>Grind, Stir</h2>
+      <h2>Compare Products<br>by Daily Supply</h2>
       <p>
-        Two spoons.
+        The cheapest sack may cost more in use.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Roast</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          Test each ingredient on its own.
+          Find grams or percentages of calcium, phosphorus and zinc.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Grind</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          Mix it fine and even.
+          Calculate what the recommended daily amount supplies.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stir</h3>
+        <h3>Step 3: Divide</h3>
         <p>
-          Give it daily, in feed they eat.
+          Work out the cost for each animal per day.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Do You Leave Out?</h2>
-                <p>Without the hard one it's just sweet water. A mineral mixture manufacturer in San Salvador's market often sees sacks in which nearly everything's salt and lime, because that's cheap, and what's missing is what's hard to get: phosphorus. Compare the price per gram of phosphorus, not per sack.</p>
-                <p>In the dry season it's stalks: no phosphorus, no vitamin A, little zinc, no protein. Cane: practically no minerals at all. Leaves from the living fences: calcium and protein, that's good. Silage from maize: short of calcium. So the trough changes with the month, and the gap as well.</p>
-                <p>In ours: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. Salt separately, where it's short.</p>
-                <p>In silage or chopped cane, stirred in, each day. Not on the ground, not in the rain.</p>
-                <p>Cows that chew bones: clear away carcasses, vaccinate against botulism on advice. Sheep: compare copper. Hens and horses: no.</p>
-                <p>The importer clears registration, culture, fluorine, heavy metals.</p>
-                <p>Grind it. In the shed stands the old coffee mill, and the uncle's allowed to fill it. What have we got? Salt, two buckets. Chalk, one. Sugar, for the taste. He's turning. White. He stirs it into water, tries it: salty. The cow that's the nephew takes a sip, and politely puts the bucket down. What's in that round thing there on the sill? asks the girl. Oh, that, you can't get it open, says the uncle. Clonk, says the thing, when he knocks on it. The vet's brought a saw. That, she says, is what it's all about. Krrr, krrr. It takes twenty minutes, and a blister. Black seeds. Roast, not together with the rest, it needs longer. Then zinc, a pinch, that one's got a small bag of its own. Now grind, all of it, fine, and put some between your fingers: can you still feel anything? No. Two spoons. The nephew drinks it up, licks the rim, holds out the bucket. Tomorrow, says the grandmother, tomorrow at seven, there's more. It's grey. It's still grey. Somebody's cousin sends off a pound of the powder in every suitcase, and at the airport it's taken for something else. Once she'd had to stir some up at the counter, in front of three officers, with water from the cooler. The eldest tried it. He asked if there was any more. She only had the one packet, she said, and it was for her son. He stamped the form.</p>
-                <p>Months of stalks: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture without the hard seed is water. Clonk?</p>
+                <h2>Choosing and Using Minerals on Small Farms</h2>
+                <p>Two sacks may look alike and differ greatly in phosphorus. A mineral mixture manufacturer in San Salvador's market should show buyers how to read the analysis. Phosphorus is one of the more expensive ingredients, while salt and limestone are cheap. Compare the grams supplied each day, and then calculate the price for the herd over one month.</p>
+                <p>The product made by Varah Healthcare has 25.5% calcium, 12.75% phosphorus and, in every kilogram, 9000 mg of zinc. It also contains vitamins and lactobacillus. A general amount is 40 to 50 grams daily for an adult cow or bull and 20 to 25 grams for a calf, goat or sheep. The full ration may require an adjustment.</p>
+                <p>Mineral needs change with the feed. Stalks and cane leave larger gaps than a mixed ration with leafy forage and concentrate. Silage brings another balance, and dairy cows close to calving often need a separate, lower-calcium plan. Review the mineral at the start of the dry season and again when animals return to green grass, rather than using the same amount without thought all year.</p>
+                <p>Mix the daily portion through silage, chopped forage or concentrate. Put it in a dry trough and allow enough space for smaller animals. Mineral thrown on the ground is lost, and an open sack attracts moisture. In a herd of thirty adult cattle, the general guide equals about 36 to 45 kilograms for thirty days.</p>
+                <p>Common salt is still important because forage usually contains little sodium. Offer it as advised, with water nearby, but do not confuse it with a complete mineral. Fertiliser phosphate must never be used as a substitute. It can contain unsafe levels of fluorine or heavy metals and is not produced to feed standards.</p>
+                <p>Bone chewing can be a sign of phosphorus shortage and may expose cattle to botulism. Remove carcasses safely and ask a veterinarian about vaccination. For sheep, calculate copper from every source before using the product. Goats and sheep should have their own measured portions instead of sharing an open cattle trough.</p>
+                <p>For milk rations, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. For feed changes and weak animals, continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture works slowly and steadily, so daily use and good records matter more than occasional large portions.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For stalk, cane and silage diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in San Salvador</h2>
-                <p>What's on the sack you've got now, how much phosphorus? A mineral mixture supplier in San Salvador saws that open first. Species, head, month.</p>
-                <p>Shops sell it by the pound from an open sack. Mineral mixture in closed kilo bags keeps its vitamins and its label.</p>
-                <p>Dry, shut, not next to fertiliser.</p>
-                <p>From the same mill:</p>
+                <p>Send the April ration, herd size, present mineral and water information. A mineral mixture supplier in San Salvador can compare daily phosphorus and estimate the number of packs required.</p>
+                <p>Co-operatives may show members a table with price per gram and price per animal. Mineral mixture becomes easier to choose when every brand is compared in the same way.</p>
+                <p>Keep the label with the sack until the last portion has been used.</p>
+                <p>More help with ruminant feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops can grind <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Co-operatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral made to their brief</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in San Salvador</h2>
-                <p>Phosphorus source, culture, copper, heavy metals, registration: importer. If you need a mineral mixture exporter in San Salvador, it's the first one most people have registered.</p>
-                <p>By the pound: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Any more? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The registration file may cover mineral sources, lactobacillus, fluorine and heavy metal limits. If you need a mineral mixture exporter in San Salvador, ask the importer for the exact list so that analysis can be arranged where possible.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for the process.</p>
+                <p>Send us your present mineral label for comparison. <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I compare two minerals?</span>
+                        <span>What is the best way to compare two minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By grams of phosphorus and zinc per day and what they cost, not by the price of the sack.</p>
+                        <p>Compare grams of phosphorus and zinc supplied per day, then the cost per animal. The price of a sack alone is misleading.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is fertiliser phosphorus all right for cattle?</span>
+                        <span>Can fertiliser phosphate be fed to cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It can contain fluorine and heavy metals. Use feed grade only.</p>
+                        <p>No. It may contain harmful fluorine or heavy metals. Use only feed-grade phosphate from a documented source.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What about cane-fed cattle?</span>
+                        <span>Do cattle on sugar cane need more than minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They need minerals, sulphur and protein with it. A mineral mixture supplier in San Salvador should send you to a nutritionist for the mix.</p>
+                        <p>Yes, they also need protein and suitable fibre. A mineral mixture supplier in San Salvador should refer the full ration to a nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much do thirty cows need a month?</span>
+                        <span>How much is needed for thirty adult cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 36 to 45 kilos by the general guide. Contact us as a mineral mixture exporter in San Salvador for bags.</p>
+                        <p>About 36 to 45 kilograms for thirty days by the general guide. Contact us as a mineral mixture exporter in San Salvador for pack options.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I compare two minerals?",
+      "name": "What is the best way to compare two minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By grams of phosphorus and zinc per day and what they cost, not by the price of the sack."
+        "text": "Compare grams of phosphorus and zinc supplied per day, then the cost per animal. The price of a sack alone is misleading."
       }
     },
     {
       "@type": "Question",
-      "name": "Is fertiliser phosphorus all right for cattle?",
+      "name": "Can fertiliser phosphate be fed to cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It can contain fluorine and heavy metals. Use feed grade only."
+        "text": "No. It may contain harmful fluorine or heavy metals. Use only feed-grade phosphate from a documented source."
       }
     },
     {
       "@type": "Question",
-      "name": "What about cane-fed cattle?",
+      "name": "Do cattle on sugar cane need more than minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They need minerals, sulphur and protein with it. A mineral mixture supplier in San Salvador should send you to a nutritionist for the mix."
+        "text": "Yes, they also need protein and suitable fibre. A mineral mixture supplier in San Salvador should refer the full ration to a nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "How much do thirty cows need a month?",
+      "name": "How much is needed for thirty adult cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 36 to 45 kilos by the general guide. Contact us as a mineral mixture exporter in San Salvador for bags."
+        "text": "About 36 to 45 kilograms for thirty days by the general guide. Contact us as a mineral mixture exporter in San Salvador for pack options."
       }
     }
   ]

@@ -1,5 +1,5 @@
-<?php $page_title = "Livestock Feed Supplement in San Salvador | Varah";
-  $description = "Livestock feed supplement supplier in San Salvador: Varah Healthcare, India, offers rumen, bloat and stress items for cattle, goats, sheep and dairies.";
+<?php $page_title = "Livestock Feed Supplement Supplier in San Salvador | Varah";
+  $description = "Livestock feed supplement range from India for San Salvador cattle, goat and sheep farms, feed mills and importers. Varah Healthcare offers rumen support.";
   $keyword = "Livestock Feed Supplements manufacturer in San Salvador,Livestock Feed Supplements supplier in San Salvador,Livestock Feed Supplements exporter in San Salvador,Third party manufacturing of livestock feed supplements in San Salvador,Private label livestock feed supplements in San Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in San Salvador</h1>
-                    <p class="vpro-product-subtitle">The Hot Corn Drink Must Be Stirred in One Direction Only, and if a Stranger With an Evil Eye Looks Into the Pot It Curdles</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support During Seasonal Feed Changes</p>
 
                     <div class="vpro-product-features">
-                        <p>Young cobs, still milky, scraped off, ground, strained through a cloth. Into the big pan with milk, cinnamon, over wood. And stir. To the right. If you change hands don't change direction. It's thin for half an hour, you think that's never going to be anything, then the spoon gets heavy. And if somebody comes to the door and says oh how lovely you send him away. For cattle, goat, sheep and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in San Salvador, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle and goats in El Salvador change from stored roughage to tender grass when the rains return, and back again a few months later. A gradual change protects the rumen and makes better use of every feed. For farms, mills, vets and importers that need a livestock feed supplement manufacturer in San Salvador, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dual-purpose cattle, fatteners, goats, sheep and dairies</li>
                             <li><i class="fas fa-check"></i> For stalks, silage, cane, leaves, brewers' grain and bought feed</li>
                             <li><i class="fas fa-check"></i> For first rains, silage opening, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> In one direction, and do not stop</li>
+                            <li><i class="fas fa-check"></i> For planned changes and short periods of stress</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Big Pan</h2>
-                    <p class="vpro-science-desc">To the right!</p>
+                    <h2 class="vpro-science-title">Critical Moments for the Rumen</h2>
+                    <p class="vpro-science-desc">Mark these dates on the farm calendar.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Spoon</h3>
-                                <p>Routine. Same hours, same feeds.</p>
+                                <h3>Opening Silage</h3>
+                                <p>Animals need about ten days to reach the full amount.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Direction</h3>
-                                <p>A plan. Do not turn back halfway.</p>
+                                <h3>First Green Grass</h3>
+                                <p>Wet growth may cause loose dung and bloat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Curdling</h3>
-                                <p>Acid or froth. It starts in seconds.</p>
+                                <h3>Moving or Weaning</h3>
+                                <p>Fear, thirst and new companions reduce feed intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Strain,<br>Stir, Thicken</h2>
+      <h2>Keep the Change<br>Steady</h2>
       <p>
-        Do not change hands.
+        Going back and forth slows adaptation.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Strain</h3>
+        <h3>Step 1: First Days</h3>
         <p>
-          Leave out what is mouldy or wet.
+          Mix a small share of the new feed with the old one.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Middle Period</h3>
         <p>
-          Bring new feed in day by day.
+          Raise the share while checking dung and appetite.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Thicken</h3>
+        <h3>Step 3: Final Stage</h3>
         <p>
-          Wait until cud and dung are firm.
+          Hold the full ration at fixed times each day.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Way Are You Stirring?</h2>
-                <p>On Monday silage, on Tuesday none because the bag was hard to open, on Wednesday double. A livestock feed supplement manufacturer in San Salvador's market calls that stirring back and forth. The bacteria in there build themselves up for one feed over two weeks. If you go backwards you begin again each time, and in between it curdles.</p>
-                <p>Opening the silage: a week and a half, more each day, never the grey or slimy part. First rains in May: they've been living on stalks, and now there's young grass, soft, wet. Hay or stalks before that, short hours, clostridial vaccine a month earlier. Cane: chopped fresh the same day, with a source of protein. Urea only as advised, mixed evenly, otherwise it kills.</p>
-                <p>In April hungry cattle eat anything that's green. Look along the fences for poisonous plants.</p>
-                <p>In those two weeks yeast, enzymes or herbs may help, by the label. For mild bloat 100 ml, on advice. Gasping: vet at once.</p>
-                <p>Goats: many small meals. Sheep: check copper.</p>
-                <p>Stir it. The bathtub's full of yellow, a fire underneath, that's to say, the electric heater's next to it, and the uncle's got an oar. To the right! says the grandmother, and goes to get cinnamon. He's stirring. His arm's aching. A bit to the left, for a change. Nobody's seen. Plop. A lump. He looks at it. He quickly goes to the right again. Plop, plop. Now the whole tub's full of islands. Who did that? asks the grandmother, without turning round. The neighbour looked in, says the uncle. The vet fishes one out. That was Tuesday, she says, no silage, and then double. Strain it. Start afresh. This time the girl's painted an arrow on the rim. The nephew takes over at ten, without stopping, hand over hand. From the third day to the twelfth something's sprinkled in as they go along, a pinch from a little packet. It's getting heavier. It pulls. You could stand the oar up in it. There's a knock. Oh, how lovely! says the neighbour, who really is there this time. They all hold their breath. It stays as it is. He gets the first cup. At the fairs there's a stall where three sisters make it, and never swap places. A professor explained to them it was the starch, the direction didn't matter. They let him have a go. He went to the left. It was perfect. That's as may be, said the eldest, but you were lucky with the neighbours.</p>
-                <p>All year: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks and worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's a pinch from day three to day twelve. Where does your arrow point?</p>
+                <h2>Ruminant Feeding From the Dry Season to the Rains</h2>
+                <p>Rumen bacteria adjust to the feed they receive most often. When silage is offered on Monday, forgotten on Tuesday and doubled on Wednesday, they cannot adapt. A livestock feed supplement manufacturer in San Salvador's market should ask about this routine first. Regular hours and similar quantities can improve digestion before any product is added.</p>
+                <p>The first rains bring welcome colour but little dry matter. Cattle that have eaten stalks for months may gorge on short, wet grass. Give hay or stover before turnout, limit the first grazing hours and wait until pasture has grown enough to recover. Ask a veterinarian about clostridial vaccination well before this change.</p>
+                <p>Silage should smell pleasantly sour and be free from slime and visible mould. Remove a fresh layer each day so that air does not spoil the face. Begin with a few kilograms per animal. If dung becomes very loose or intake falls, keep the amount steady for several days until the group settles.</p>
+                <p>Brewer's grain, bakery waste and molasses are sometimes available near the city. They can reduce feed cost, but moisture and quality change from load to load. Wet by-products heat and spoil quickly in this climate. Buy only what will be eaten in time and provide enough long fibre beside them.</p>
+                <p>Goats prefer varied leaves and small meals. Sheep graze closer to the ground and pick up more worms. Keep parasite records for each species and seek a dung test before treatment. A mixed farm must also store minerals separately, because sheep are easily affected by copper that cattle tolerate.</p>
+                <p>Yeast, enzymes and herbal rumen products can support a change for the number of days stated on the label. A 100 ml bloat product may be used in a mild case with veterinary advice. A severely swollen animal with difficult breathing needs a veterinarian immediately, as minutes can decide the outcome.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily nutrients, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after illness and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk. A livestock feed supplement has the best chance to help when the feeding change has a date and a written schedule.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, goats and sheep</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in San Salvador</h2>
-                <p>What did they get on Monday, Tuesday, Wednesday? A livestock feed supplement supplier in San Salvador looks at three days first. Species, weight, head.</p>
-                <p>Shops sell stalk choppers and silage bags. A livestock feed supplement belongs next to those, not beside the medicines.</p>
-                <p>Live yeast stays cool or stays away.</p>
-                <p>In the next pan:</p>
+                <p>List the old feed, new feed, start date and number of animals. A livestock feed supplement supplier in San Salvador can estimate the quantity for that period instead of quoting for a whole year.</p>
+                <p>Shops may offer a feeding calendar with each pack. A livestock feed supplement is easier to use correctly when customers can write down the first and last day.</p>
+                <p>Families with a few goats should ask for a size they can finish while it is fresh.</p>
+                <p>More options for ruminant owners:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills could stir <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed companies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their logo</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in San Salvador</h2>
-                <p>Yeast strain, enzymes, herbs, class, registration: importer. If you need a livestock feed supplement exporter in San Salvador, have it ready by April, ahead of the rains.</p>
-                <p>One cup further: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Plop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live cultures, enzymes and herbs need a separate look by the importer. Provide the species, claim and pack size if you need a livestock feed supplement exporter in San Salvador for a local or regional range.</p>
+                <p>Find out more under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning the move to silage or new grass? <a href="../contact-us.php" title="Contact Us">Tell us the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I start feeding silage?</span>
+                        <span>How should silage feeding begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A few kilos on the first day, more daily, full amount after about ten days. Throw spoiled layers away.</p>
+                        <p>Offer a few kilograms on the first day and increase the amount over about ten days. Remove all spoiled material.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is chopped cane still good the next day?</span>
+                        <span>Can chopped cane be kept until the next day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it ferments quickly. Chop only what you feed that day.</p>
+                        <p>It ferments quickly, so chop only the amount that will be eaten the same day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I stop the change halfway?</span>
+                        <span>What if animals scour during the change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then hold at that step for some days. A livestock feed supplement supplier in San Salvador should advise against going back and forth.</p>
+                        <p>Hold at a lower, steady level and look for other causes. A livestock feed supplement supplier in San Salvador should also recommend a vet if signs continue.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for ten cows?</span>
+                        <span>Are packs available for ten cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by dose and days. Contact us as a livestock feed supplement exporter in San Salvador.</p>
+                        <p>Quantity can be planned from dose and days. Contact us as a livestock feed supplement exporter in San Salvador with both figures.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I start feeding silage?",
+      "name": "How should silage feeding begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A few kilos on the first day, more daily, full amount after about ten days. Throw spoiled layers away."
+        "text": "Offer a few kilograms on the first day and increase the amount over about ten days. Remove all spoiled material."
       }
     },
     {
       "@type": "Question",
-      "name": "Is chopped cane still good the next day?",
+      "name": "Can chopped cane be kept until the next day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it ferments quickly. Chop only what you feed that day."
+        "text": "It ferments quickly, so chop only the amount that will be eaten the same day."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I stop the change halfway?",
+      "name": "What if animals scour during the change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then hold at that step for some days. A livestock feed supplement supplier in San Salvador should advise against going back and forth."
+        "text": "Hold at a lower, steady level and look for other causes. A livestock feed supplement supplier in San Salvador should also recommend a vet if signs continue."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for ten cows?",
+      "name": "Are packs available for ten cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by dose and days. Contact us as a livestock feed supplement exporter in San Salvador."
+        "text": "Quantity can be planned from dose and days. Contact us as a livestock feed supplement exporter in San Salvador with both figures."
       }
     }
   ]

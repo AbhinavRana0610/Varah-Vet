@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Kabul | Varah";
-  $description = "Livestock feed supplement range from India for Kabul flock owners, cattle and goat keepers, traders, vets and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range for Kabul flock owners, fattening units, traders and vets from Varah Healthcare, India: rumen, bloat, iron and stress care.";
   $keyword = "Livestock Feed Supplements manufacturer in Kabul,Livestock Feed Supplements supplier in Kabul,Livestock Feed Supplements exporter in Kabul,Third party manufacturing of livestock feed supplements in Kabul,Private label livestock feed supplements in Kabul";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Kabul</h1>
-                    <p class="vpro-product-subtitle">The Flock Sets Out Before Sunrise, and the Oldest Goat Goes First</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Flock and Cattle Owners</p>
 
                     <div class="vpro-product-features">
-                        <p>Bells, dust, a camel with a cooking pot, dogs as big as calves. Twice a year families move with their animals between the low plains and the high pastures, on paths that are older than any road. Nobody drives. They walk as fast as the lambs can. For flock owners, cattle and goat keepers, traders, vets and importers that need a livestock feed supplement manufacturer in Kabul, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep, goats and cattle from many provinces are traded through markets around Kabul. Animals arrive tired and thirsty, change owners and receive new feed on the same day. For flock owners, fattening units, traders, vets and importers that need a livestock feed supplement manufacturer in Kabul, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep, goats, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For dry range, stubble, straw and lucerne hay</li>
                             <li><i class="fas fa-check"></i> For long walks, winter, lambing and new grass</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Move</h2>
-                    <p class="vpro-science-desc">At the pace of the lambs.</p>
+                    <h2 class="vpro-science-title">Risk Points Between Market and Farm</h2>
+                    <p class="vpro-science-desc">Losses often begin during the first ten days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Well</h3>
-                                <p>The day is measured by it.</p>
+                                <h3>Transport</h3>
+                                <p>Long journeys reduce water and feed intake and lower resistance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pasture</h3>
-                                <p>Do not stay too long.</p>
+                                <h3>Mixed Groups</h3>
+                                <p>Animals from several places can bring infection to each other.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Saddlebag</h3>
-                                <p>A supplement. It must be light.</p>
+                                <h3>New Ration</h3>
+                                <p>Grain or lush fodder offered too quickly upsets the rumen.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Set Out,<br>Rest, Move On</h2>
+      <h2>Receive Animals<br>With Care</h2>
       <p>
-        Count them in the evening.
+        The first week should be quiet.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Set Out</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Know the condition beforehand.
+          Give clean water, dry hay and shelter before any grain.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest</h3>
+        <h3>Step 2: Separate</h3>
         <p>
-          Water, shade, rumination.
+          Hold new stock apart for two to three weeks and check it daily.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move On</h3>
+        <h3>Step 3: Adapt</h3>
         <p>
-          Leave some grass behind.
+          Bring in the fattening ration through small, regular increases.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>As Fast as the Slowest Lamb</h2>
-                <p>On the road everything has to be carried, and that makes people choosy. A livestock feed supplement manufacturer in Kabul's market would do well to picture this saddlebag. What earns a place in it? Perhaps a mineral, a small bottle against bloat, something for the rumen when the feed changes abruptly. Certainly not a carton of brochures.</p>
-                <p>In spring the flock goes from straw to young grass. For stomachs it's as if the season had changed overnight. Give some hay in the morning, let them graze for a short while, longer each day. Pulpy kidney and other clostridial diseases strike just then, so vaccinate in time on the vet's plan.</p>
-                <p>In autumn count on it that the weakest won't last the winter. Sell in time, as long as they have weight, and keep the feed for ewes in lamb.</p>
-                <p>PPR, foot-and-mouth and sheep pox travel along with flocks. New animals stay apart for two or three weeks. Report suspicion.</p>
-                <p>Bloat on the left with gasping needs a vet or someone trained, at once. The 100 ml bottle's for mild cases by its label. Watch copper with sheep in every product.</p>
-                <p>Pack the saddlebag. Everybody sits in a circle on the ground, in the middle lies an empty bag, and next to it a heap of everything that could be taken along: rope, knife, salt, hoof shears, medicine from last year, a sack of barley, minerals, a bottle for bloat, a vitamin powder, a transistor radio, needle and thread, a bell. The bag can be lifted by a boy of twelve, that's the only condition. He tests it. Now begin. Each puts in one thing and says when it was last used. The rope, yesterday. In. The hoof shears, twice on the last journey. In. The vitamin powder? Never opened, but it was a present. Out, or give it away. The medicine from last year has no label any more, and nobody knows what it's for, that can't come at all, it's dangerous. The radio leads to a long debate. In the end the boy lifts the bag, takes ten steps, puts it down and says: too heavy. Then it starts all over again, and this time they're more honest. Usually five or six things remain. Look at which ones. If there's a product from a tin among them, it has survived twice, and it's worth asking about it. Tie the bag up, hang it on the hook by the door, and put a list of the contents inside. When the flock sets off before sunrise, no one will have to search. The radio's coming too, by the way. The boy's carrying it himself.</p>
-                <p>Minerals are described at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak ones at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement must be worth carrying. Lift it.</p>
+                <h2>Supporting Animals Through Trade, Winter and New Pasture</h2>
+                <p>Fattening units near the city buy animals in very different condition. A livestock feed supplement manufacturer in Kabul's market should recommend a receiving plan before any product. On arrival, offer water and good hay, then look for coughing, diarrhoea, lameness and eye discharge. Stress or rumen support may be used for a few days where the label allows it, while sick animals go to a separate pen.</p>
+                <p>Peste des petits ruminants, foot-and-mouth disease and sheep pox can travel with traded animals. Quarantine is the simplest protection for the home flock. Use separate buckets and visit new animals last. A veterinarian can advise on vaccines and on the correct moment to join the groups.</p>
+                <p>Grain feeding needs patience. Start with a handful of barley per sheep, together with hay or straw, and increase it over about three weeks. Give two or more meals a day. Male animals also need clean water, salt and enough calcium in relation to phosphorus, because bladder stones are common on grain diets.</p>
+                <p>In spring, flocks change from dry straw to young grass. Feed hay in the morning and keep grazing periods short during the first days. Vaccination against enterotoxaemia should be finished earlier on the veterinarian's plan. A slow change also lowers the risk of loose dung, weight loss and bloat.</p>
+                <p>Before winter, compare the number of animals with the fodder in store. Selling weak or old stock in autumn, while it still has weight, leaves more feed for pregnant females and young animals. This decision protects a family's income better than buying additional tonics in February.</p>
+                <p>The 100 ml bloat product is meant for mild cases as its label describes. Heavy swelling, groaning or difficult breathing needs a veterinarian or trained field worker at once. Sheep owners must check copper in each product, and a cattle mineral should not be used for sheep unless the label names them.</p>
+                <p>For regular feeding, look at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Animals recovering after treatment are covered under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milk cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should have a clear start and finish, for example the first week after transport.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Kabul</h2>
-                <p>Tell a livestock feed supplement supplier in Kabul the species, flock size, seasonal route, feed in winter and weight of the pack that can be carried.</p>
-                <p>Traders at the bazaar should stock up before the flocks pass through. A livestock feed supplement that comes three weeks later finds nobody there.</p>
-                <p>Ask for halal evidence ingredient by ingredient where it's needed.</p>
-                <p>Also in the bag:</p>
+                <p>Let us know which animals you trade or feed, how they arrive and what ration follows. A livestock feed supplement supplier in Kabul can use that to recommend a rumen, stress or iron product, or none at all.</p>
+                <p>Flock owners who move with their animals need light packs. A livestock feed supplement for them should be resealable, easy to measure and resistant to dust.</p>
+                <p>Do not carry feed products together with animal medicines or chemicals.</p>
+                <p>Products for the wider flock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Traders could try <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a light travelling pack of their own</a>.</p>
+                <p>Traders may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock range under their own mark</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Kabul</h2>
-                <p>Law, sanctions, bank and carrier are checked by the buyer, strains, herbs and label by the importer. If you need a livestock feed supplement exporter in Kabul, start with that.</p>
-                <p>The next watering place is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was too heavy? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, enzymes and live yeast each need a line in the importer's ingredient review. To prepare for a livestock feed supplement exporter in Kabul, list the permitted ingredients and any limits given by the competent authority.</p>
+                <p>The full process is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Where do your animals come from? <a href="../contact-us.php" title="Contact Us">Give us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,21 +274,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should new animals do first?</span>
+                        <span>What should happen to newly bought animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Stay apart from the flock for two to three weeks and be watched for illness.</p>
+                        <p>Keep them apart from the flock for two to three weeks and watch for signs of illness every day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which product should a migrating flock carry?</span>
+                        <span>Which product should a moving flock carry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only what is truly used. A livestock feed supplement supplier in Kabul should ask about past problems before suggesting anything.</p>
+                        <p>Only what will really be used. A livestock feed supplement supplier in Kabul should ask about past problems first.</p>
                     </div>
                 </div>
 
@@ -321,18 +321,18 @@
     },
     {
       "@type": "Question",
-      "name": "What should new animals do first?",
+      "name": "What should happen to newly bought animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stay apart from the flock for two to three weeks and be watched for illness."
+        "text": "Keep them apart from the flock for two to three weeks and watch for signs of illness every day."
       }
     },
     {
       "@type": "Question",
-      "name": "Which product should a migrating flock carry?",
+      "name": "Which product should a moving flock carry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only what is truly used. A livestock feed supplement supplier in Kabul should ask about past problems before suggesting anything."
+        "text": "Only what will really be used. A livestock feed supplement supplier in Kabul should ask about past problems first."
       }
     },
     {

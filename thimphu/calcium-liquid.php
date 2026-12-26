@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Thimphu | Varah Healthcare";
-  $description = "Calcium liquid from India for Thimphu dairy groups, egg farms, vets, shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Thimphu milk groups, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Thimphu,Calcium Liquid supplier in Thimphu,Calcium Liquid exporter in Thimphu,Third party manufacturing of calcium liquid in Thimphu,Private label calcium liquid in Thimphu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Thimphu</h1>
-                    <p class="vpro-product-subtitle">The Target's as Big as a Tea Tray and Stands So Far Away You Can Hardly See It, the Archers Are Standing Right Next to It and Dancing</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Jersey Crosses and Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>A hundred and forty metres. Down there someone's pulling the bow, in a chequered robe, knee socks. The opponents are shouting that he can't see a thing, that his grandmother shoots better. His own people are waving scarves: here, a bit to the left! Whizz. Silence. Tock. And then they all stand in a row and dance, slowly, one leg, the other leg, for one single arrow. For dairy groups, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Thimphu, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Jersey crosses are valued in Bhutan for rich milk, and the Jersey breed is also known for a higher risk of milk fever. Family farms can prepare by identifying the right cow before calving. For milk groups, egg farms, vets and importers that need a calcium liquid manufacturer in Thimphu, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, containing vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> One arrow, well aimed</li>
+                            <li><i class="fas fa-check"></i> For selected cows near calving on veterinary advice</li>
+                            <li><i class="fas fa-check"></i> For laying hens where they are named on the label</li>
+                            <li><i class="fas fa-check"></i> Two strengths, 6000 mg and 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Bottles and containers from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Knee Socks, One Eye Shut</h2>
-                    <p class="vpro-science-desc">A bit to the left!</p>
+                    <h2 class="vpro-science-title">Milk Fever Risk in Small Herds</h2>
+                    <p class="vpro-science-desc">A cow's history is easy to note and very useful.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Target</h3>
-                                <p>One day, one cow. No bigger than that.</p>
+                                <h3>Breed and Age</h3>
+                                <p>Jersey crosses from the third calving onward deserve closer watching.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bow</h3>
-                                <p>Dry-cow feeding. It's drawn weeks ahead.</p>
+                                <h3>Milk Yield</h3>
+                                <p>High early production removes calcium from the blood quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scarves</h3>
-                                <p>A vet who sees from close up.</p>
+                                <h3>Previous Case</h3>
+                                <p>A cow that has had milk fever is more likely to have it again.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Aim,<br>Draw, Release</h2>
+      <h2>Three Tasks Around<br>the Day of Calving</h2>
       <p>
-        Whizz.
+        Agree on them before labour starts.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Aim</h3>
+        <h3>Step 1: Call</h3>
         <p>
-          Find out which cow, on which day.
+          Keep the veterinary centre's number and road directions ready.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Draw</h3>
+        <h3>Step 2: Assist</h3>
         <p>
-          Feed her rightly in the last three weeks.
+          Offer clean water, soft fodder and quiet shelter.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Assess</h3>
         <p>
-          Give it once she's calved, by the label.
+          Watch her walk, eat and swallow before giving any liquid.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Are You Aiming At?</h2>
-                <p>Some people shoot every day in the general direction of the cow. A calcium liquid manufacturer in Thimphu's market asks about the tea tray. Which cow? Fifth calf, a Jersey in her, twelve litres and more, maybe down once already. Jerseys are known for it. Which hour? The first after calving, as long as she's standing and swallowing. A second by the label. Finished, dance.</p>
-                <p>A hill cow with three litres isn't a target. Hay and salt with minerals are.</p>
-                <p>If she's lying down with cold ears and her head on her flank, then it's too late for the arrow. A vet or the livestock centre, a slow drip, a sack at her side so that she's upright, a blanket.</p>
-                <p>The bow's drawn three weeks before: hay and straw, no heaps of clover, a bit of bran, some sun, not fat. After calving, more of everything, step by step.</p>
-                <p>Layers: coarse grit in the afternoon, D3, light, layer feed. The liquid for days, if hens are on the label.</p>
-                <p>In 100 ml Calcium Gold has 6000 mg and Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari and Jivanti. The importer asks about the plants.</p>
-                <p>Whizz! That one went into the plum tree. The uncle's shooting, he's got eleven arrows and a blindfold, for the sake of excitement. Whizz: the washing. Whizz: the aunt's hat, without the aunt. Did I hit it? Take off the blindfold, says the grandmother. He sees nothing but meadow. Who's the target? Everyone! he says. The girl runs up there, it's a long way. She stands beside one of them, brown, a big tummy, and waves a scarf. This one! Number five! The vet's next to her, looking under the tail, she's holding up her hand: not yet. Not yet. He's trembling. Three weeks he's got to stand there like that, in the meantime there's hay. Now! There's something small and wet lying in the straw. Whizz. Tock. One. And in the evening one more, it's on the slip. They stand in a row, one leg, the other leg. The nephew's dancing along, he's the calf, he keeps falling over. An old archer could no longer see the target, and he went on coming. His grandson stood down there at the other end, right beside the board, and called his name. Just his name, over and over again. The old man turned his head a little, he drew. Everybody else had gone quite a way off. The boy hadn't moved.</p>
-                <p>The bow: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's one arrow, and another in the evening. Who's waving the scarf at yours?</p>
+                <h2>Safe Calcium Support on Hill Farms</h2>
+                <p>Family farms may have only one cow in milk, so a sudden collapse is a serious event. A calcium liquid manufacturer in Thimphu's market should explain prevention and warning signs as carefully as dosage. The most likely cases are older cows with good yields. A young local cow giving a small amount of milk usually does not need oral calcium.</p>
+                <p>The dry ration influences risk during the final weeks. Avoid heavy feeding of calcium-rich clover or legumes unless an adviser has balanced them. Give suitable grass hay or straw together with enough protein and the correct minerals. Cows should be neither thin nor fat when they calve, because both conditions can lead to further trouble.</p>
+                <p>Cool, unsteady cows need prompt attention. If the animal is alert and swallows normally, a vet may recommend an oral dose. Open the mouth gently, direct the liquid into the cheek and wait between small amounts. Never force the head upward. Coughing means that some of the fluid may be going the wrong way.</p>
+                <p>When a cow lies down and cannot rise, call the vet or livestock centre immediately. Keep her upright on the chest, using filled sacks as support, and cover her against cold wind. Do not give water, calcium or oil by mouth. Remote farms should ask in advance how emergency help can reach them after dark.</p>
+                <p>Egg producers should examine feed first when shells are weak. Layer feed must provide calcium, phosphorus and vitamin D3 in balance, and coarse limestone is useful late in the day. Old hens, disease and low feed intake can also reduce shell quality. A liquid course is suitable only when the product label covers hens.</p>
+                <p>Calcium Gold has the higher strength at 6000 mg per 100 ml. Calcium Xtrapower offers 3000 mg in the same volume. The herbal ingredients Shatavari and Jivanti should appear in the import review along with vitamins and minerals. A higher figure does not mean that every animal should receive that product.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the wider milking plan, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for regular minerals and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid has its best use when a likely shortage has been recognised early and the cow can still swallow safely.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Thimphu</h2>
-                <p>Which calf, how much Jersey, how many litres? A calcium liquid supplier in Thimphu stands next to the target for that. For hens cracks, age, grit.</p>
-                <p>The centre's often two hours away on foot. Calcium liquid belongs with the few cows on its list, and its number on the door.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>In the same quiver:</p>
+                <p>Milk groups may list cows by calving date, age and previous illness. A calcium liquid supplier in Thimphu can estimate a small reserve from this list and advise on pack size.</p>
+                <p>Village agents should know when not to sell a bottle. Calcium liquid must never delay a call for help if the animal is already down.</p>
+                <p>Stand containers upright in a frost-free cupboard and wipe the neck after use.</p>
+                <p>Match nearby products to the cow or flock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops might feather <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary shops can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">labels for their own calcium product</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Thimphu</h2>
-                <p>Bottles over mountain roads: partitions in the box, inner seals, upright. If you need a calcium liquid exporter in Thimphu, have it brought up before the frost.</p>
-                <p>A hundred and forty metres: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Glass, plastic and carton choices should be discussed for travel on hill roads. If you need a calcium liquid exporter in Thimphu, ask for storage limits and leak-test information before selecting the container.</p>
+                <p>Loading and document steps appear in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our guide to export supply</a>.</p>
+                <p>Are several cows close to calving? <a href="../contact-us.php" title="Contact Us">Discuss suitable packs</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows are at risk?</span>
+                        <span>Why are Jersey crosses watched more closely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Older ones, with much milk or Jersey blood, and any that've had it before. A vet makes the list.</p>
+                        <p>The Jersey breed has a higher milk fever risk, especially in older cows with strong milk production. Local breeding and diet also matter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I give it every day?</span>
+                        <span>Can calcium liquid be used every day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, around calving by the label. For every day there's fodder and a mineral mixture.</p>
+                        <p>It is intended for the period shown on the label, not as a permanent feed. Daily needs should be met by fodder and balanced minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>The cow can't get up. Help!</span>
+                        <span>What should be done if the cow cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet or the centre now, nothing by mouth. A calcium liquid supplier in Thimphu can't replace a drip.</p>
+                        <p>Give nothing by mouth and get veterinary help at once. A calcium liquid supplier in Thimphu cannot replace emergency treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What sizes are there?</span>
+                        <span>Which sizes can a dairy group order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Thimphu.</p>
+                        <p>Available sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Thimphu with expected calving numbers.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows are at risk?",
+      "name": "Why are Jersey crosses watched more closely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Older ones, with much milk or Jersey blood, and any that've had it before. A vet makes the list."
+        "text": "The Jersey breed has a higher milk fever risk, especially in older cows with strong milk production. Local breeding and diet also matter."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I give it every day?",
+      "name": "Can calcium liquid be used every day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, around calving by the label. For every day there's fodder and a mineral mixture."
+        "text": "It is intended for the period shown on the label, not as a permanent feed. Daily needs should be met by fodder and balanced minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "The cow can't get up. Help!",
+      "name": "What should be done if the cow cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet or the centre now, nothing by mouth. A calcium liquid supplier in Thimphu can't replace a drip."
+        "text": "Give nothing by mouth and get veterinary help at once. A calcium liquid supplier in Thimphu cannot replace emergency treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "What sizes are there?",
+      "name": "Which sizes can a dairy group order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Thimphu."
+        "text": "Available sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Thimphu with expected calving numbers."
       }
     }
   ]

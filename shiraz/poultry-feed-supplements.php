@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Shiraz | Varah";
-  $description = "Poultry feed supplements from India for Shiraz feed mills, layer and broiler farms, vets, wholesalers and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for Shiraz layer farms, broiler farms and feed mills. Varah Healthcare offers heat, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Shiraz,Poultry Feed Supplements supplier in Shiraz,Poultry Feed Supplements exporter in Shiraz,Third party manufacturing of poultry feed supplements in Shiraz,Private label poultry feed supplements in Shiraz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Shiraz</h1>
-                    <p class="vpro-product-subtitle">On the Roof Stands a Tower With Slits in It That Catches the Wind, Whichever Way It's Blowing, and Sends It Down Over a Pool Into the Room</p>
+                    <p class="vpro-product-subtitle">Heat, Water, Shell, Gut and Liver Support for Layer and Broiler Farms in Fars</p>
 
                     <div class="vpro-product-features">
-                        <p>Outside forty-four degrees, the dog's lying in the gutter. Inside, a room with blue tiles, a jug, somebody's asleep. There's no machine humming. You just feel something on your neck, cool, a little damp. The tower's got four shafts, one always swallows the wind and another lets the hot air out. If there's no wind at all it goes on working, a bit, because the sun's warming the one side. For feed mills, layer and broiler farms, vets, wholesalers and importers that need a poultry feed supplements manufacturer in Shiraz, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Long hot periods are a serious test for poultry farms in the lower parts of Fars, while upland houses have cold winter nights. Good ventilation and feed timing protect the flock before any product is used. For feed mills, layer and broiler farms, vets and importers that need a poultry feed supplements manufacturer in Shiraz, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and villages</li>
-                            <li><i class="fas fa-check"></i> For imported maize, soya, local barley, wheat, bran and by-products</li>
-                            <li><i class="fas fa-check"></i> For heat, dust, salty water, toxins, gut, liver and shells</li>
-                            <li><i class="fas fa-check"></i> Which way's the wind blowing?</li>
+                            <li><i class="fas fa-check"></i> For layer farms, broiler farms and local mills</li>
+                            <li><i class="fas fa-check"></i> Heat plans for hot districts</li>
+                            <li><i class="fas fa-check"></i> Vitamin, electrolyte, gut, liver and shell items</li>
+                            <li><i class="fas fa-check"></i> Toxin products chosen by laboratory result</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Blue Room at Noon</h2>
-                    <p class="vpro-science-desc">Feel that?</p>
+                    <h2 class="vpro-science-title">Signs of Heat Stress in Poultry</h2>
+                    <p class="vpro-science-desc">Act at the first sign and not after losses.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Slits</h3>
-                                <p>Air in. Clean them, or it stops.</p>
+                                <h3>Open Beaks and Raised Wings</h3>
+                                <p>Birds are trying to lose heat through breathing and air contact.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pool</h3>
-                                <p>Water. Cool, and not too salty.</p>
+                                <h3>Low Feed, High Water</h3>
+                                <p>Nutrient intake falls while droppings become wetter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hot Shaft</h3>
-                                <p>What must go out: heat, dust, ammonia.</p>
+                                <h3>Small Eggs and Thin Shells</h3>
+                                <p>Production changes can continue after the heat has passed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Catch,<br>Cool, Release</h2>
+      <h2>A Daily Plan<br>for Hot Weeks</h2>
       <p>
-        No humming.
+        Change the timetable before midday.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Catch</h3>
+        <h3>Step 1: Early Morning</h3>
         <p>
-          Use wind, shade, height, orientation.
+          Feed when birds are cool and check all fans.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cool</h3>
+        <h3>Step 2: Midday</h3>
         <p>
-          Pads and cold water, before noon.
+          Leave birds quiet, keep water cool and maximise air movement.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Evening</h3>
         <p>
-          Let hot air out at the top.
+          Offer feed again and record losses, eggs and water use.
         </p>
       </div>
     </div>
@@ -198,16 +198,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's It Going Out Again?</h2>
-                <p>People like to buy a fan that blows in. A poultry feed supplements manufacturer in Shiraz's market goes and stands at the other end and holds up a thread: is anything coming out? In dry heat wet pads are a marvel, ten, twelve degrees cooler, if they aren't caked up with lime. Have a look at them each Friday.</p>
-                <p>Water: five hundred litres an hour, how salty, how warm in the pipe? Flush at noon.</p>
-                <p>Then feed. In the heat they'll eat at five in the morning, at noon it's best to leave the troughs empty for some hours. The maize has travelled far: aflatoxin, fumonisin, a laboratory, reject what's bad. A binder takes up a part of certain ones, at low levels.</p>
-                <p>Afterwards, when there's been a finding: vitamins and electrolytes in heat, liver, gut, shell, for the days on the label.</p>
-                <p>Antibiotics: prescription, waiting time, egg and meat tests.</p>
-                <p>Newcastle and flu come round here again and again: vaccine, gate, nets, report.</p>
-                <p>Before ordering: buyer's advisers, bank, insurance, transport, then us.</p>
-                <p>Catch the wind. On the henhouse roof the uncle's built a tower from cardboard, he's put in a big hole at the top. Come in! he says to the wind. It comes in. It stays there, as there's no way out, and it gets warmer and warmer. The hens have their beaks open. The nephew's nose is dripping. Where's it going out? asks the girl. Out? She takes the bread knife, cuts a second one, on the other side, higher up. She's holding a thread to it. It hangs. It twitches. It's pointing outwards! And now a bowl of water under the first, says the grandmother, from the well, that's got a cloth hanging in it. Aah. Beaks shut. The vet's got a list for the afternoon: troughs empty from eleven till four, in the drinkers something with salts for three days, by the line, then clear water again. In the corner there's something greyish in the bin. She sniffs: off to the laboratory. The uncle's lying on the straw under the opening, with his arms spread out. It isn't humming, he says after a while. No, says the grandmother. The builders of those towers would first sit on a roof for a whole year, it's said, and watch the smoke of the chimneys. The client got impatient. Couldn't he begin with the wall at least? The master builder pointed over the town with his chin. I have begun, he said.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements don't make a draught. Which way's your thread pointing?</p>
+                <h2>Protecting Layers and Broilers From Heat</h2>
+                <p>Air moving over the birds is the first and most effective measure against heat. A poultry feed supplements manufacturer in Shiraz's market should ask how air enters and leaves the house. Dirty fan blades, blocked inlets and leaks beside cooling pads reduce air movement exactly where birds need it.</p>
+                <p>Clean pads can lower the air temperature noticeably in dry weather. Dust and lime form dry strips through which hot air passes. Check the wet surface from inside the house, clean the pump filter and replace damaged pads before summer. In humid weather their effect is smaller.</p>
+                <p>Feeding at noon produces extra body heat. Many farms leave feeders low or empty for a few hours and feed in the cooler morning and evening. Water must remain available all the time. The adviser should adjust this plan to bird age and house type.</p>
+                <p>Keep an emergency plan for power cuts with a tested generator, a list of helpers and enough stored water for the hottest day.</p>
+                <p>Vitamins, electrolytes or other water products may support birds for a few days. First add up the salt in the water and feed, since too much can worsen wet droppings. Do not combine several products without checking the labels.</p>
+                <p>Shell quality needs calcium, phosphorus, vitamin D3 and healthy intestines, but also enough feed. Give coarse limestone in the late afternoon. In older flocks, some decline is natural and no supplement can return shells to the level of young hens.</p>
+                <p>Maize and other grains should be sampled when they arrive. Laboratory tests may show aflatoxin, fumonisin or other toxins. A binder is selected for the toxin that was found and is used within its limits. Rejected grain must not be mixed into feed for older birds.</p>
+                <p>Newcastle disease and avian influenza spread through people, vehicles, wild birds and equipment. Keep gates closed, follow the vaccination plan and report unusual losses. Medicine is prescribed by a vet and needs a full withdrawal period.</p>
+                <p>Young birds are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and labelled layer calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements can shorten recovery after stress only when heat, air and water have been corrected.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -225,10 +225,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Shiraz</h2>
-                <p>Hold a thread up to the outlet, then write to us. A poultry feed supplements supplier in Shiraz would like to know where it's pointing. Age, number, water, maize test.</p>
-                <p>Mills would want dose per tonne and heat stability. Poultry feed supplements for villages want a spoon and a picture.</p>
-                <p>In the cool, shut.</p>
-                <p>In the same draught:</p>
+                <p>Tell us the house type, highest indoor temperature, bird age and water analysis. A poultry feed supplements supplier in Shiraz can then separate a cooling problem from a nutritional one.</p>
+                <p>Local mills may produce summer and winter formulas. Poultry feed supplements should be included in both calculations and not added later by guesswork.</p>
+                <p>Mark opened packs with the date and house number.</p>
+                <p>Other products for the flock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -237,7 +237,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might catch <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Local mills can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a seasonal poultry range</a>.</p>
             </div>
         </div>
     </section>
@@ -248,9 +248,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Shiraz</h2>
-                <p>We won't quote for shipment until your advisers and we ourselves have finished checking. If you need a poultry feed supplements exporter in Shiraz, you're welcome to ask for data sheets in the meantime.</p>
-                <p>Out at the top: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Feel that? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask which test data exist for a toxin product and which toxins were studied. A poultry feed supplements exporter in Shiraz should answer this clearly and leave the final decision on permitted use to the importer.</p>
+                <p>Packing and papers are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>How hot does your house become? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -266,41 +266,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Should I feed at noon in a heatwave?</span>
+                        <span>Should birds be fed at noon during a heatwave?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not. Empty troughs for some hours, then feed in the cool. Water all the time.</p>
+                        <p>Usually it is better to feed early and late. Cool water must be available throughout the day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why aren't my cooling pads working?</span>
+                        <span>Why do cooling pads lose their effect?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often lime, dust, a dry patch, or air leaking in elsewhere. Clean them and check the airflow.</p>
+                        <p>Lime, dust, dry areas and air leaks are common causes. Clean the pads and measure the airflow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do electrolytes suit salty water?</span>
+                        <span>Can electrolytes be used with salty water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after an analysis. A poultry feed supplements supplier in Shiraz should ask what's in there already.</p>
+                        <p>Only after an analysis. A poultry feed supplements supplier in Shiraz should ask how much salt is already present.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there proof for toxin products?</span>
+                        <span>What evidence is available for toxin products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask by toxin. Contact us as a poultry feed supplements exporter in Shiraz and we'll say what data exist.</p>
+                        <p>Ask by toxin and product. Contact us as a poultry feed supplements exporter in Shiraz, and we will state which data exist.</p>
                     </div>
                 </div>
             </div>
@@ -315,34 +315,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Should I feed at noon in a heatwave?",
+      "name": "Should birds be fed at noon during a heatwave?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not. Empty troughs for some hours, then feed in the cool. Water all the time."
+        "text": "Usually it is better to feed early and late. Cool water must be available throughout the day."
       }
     },
     {
       "@type": "Question",
-      "name": "Why aren't my cooling pads working?",
+      "name": "Why do cooling pads lose their effect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often lime, dust, a dry patch, or air leaking in elsewhere. Clean them and check the airflow."
+        "text": "Lime, dust, dry areas and air leaks are common causes. Clean the pads and measure the airflow."
       }
     },
     {
       "@type": "Question",
-      "name": "Do electrolytes suit salty water?",
+      "name": "Can electrolytes be used with salty water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after an analysis. A poultry feed supplements supplier in Shiraz should ask what's in there already."
+        "text": "Only after an analysis. A poultry feed supplements supplier in Shiraz should ask how much salt is already present."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there proof for toxin products?",
+      "name": "What evidence is available for toxin products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask by toxin. Contact us as a poultry feed supplements exporter in Shiraz and we'll say what data exist."
+        "text": "Ask by toxin and product. Contact us as a poultry feed supplements exporter in Shiraz, and we will state which data exist."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Tirana | Varah Healthcare";
-  $description = "Chick feed supplements from India for Tirana hatcheries, broiler growers, egg farms, yards and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Tirana hatcheries, poultry farms, shops and home keepers. Varah Healthcare offers early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Tirana,Chick Feed Supplements supplier in Tirana,Chick Feed Supplements exporter in Tirana,Third party manufacturing of chick feed supplements in Tirana,Private label chick feed supplements in Tirana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Tirana</h1>
-                    <p class="vpro-product-subtitle">Beside the Mountain Road Sits a Grandmother Knitting Socks, and Before She Sells You a Pair She Takes Hold of Your Foot and Feels How Cold It Is</p>
+                    <p class="vpro-product-subtitle">Vitamin and Liver Support for Chicks From Hatchery, Shop or Market</p>
 
                     <div class="vpro-product-features">
-                        <p>Thick wool, red patterns, they scratch. They're hanging on a line between two trees. You only wanted to take a photo. Sit down! Shoe off! She's got your foot in her lap, she shakes her head, tuts. Then she rummages in the bag, not the pretty ones, these. You drive on, and ten kilometres later you notice that you've stopped freezing, and you hadn't known you were. For hatcheries, broiler growers, egg farms, yards and importers that need a chick feed manufacturer in Tirana, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Chicks sold through shops and markets near Tirana may travel twice before they reach a brooder. Each journey costs warmth and water, so their first hours at home are important. For hatcheries, poultry farms, shops, home keepers and importers that need a chick feed manufacturer in Tirana, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India, for short use beside a complete starter.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, broiler sheds, egg farms and yards</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and village hens</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, poultry farms, shops and home keepers</li>
+                            <li><i class="fas fa-check"></i> Water-soluble vitamins for a few days</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support when advised</li>
+                            <li><i class="fas fa-check"></i> Small packs planned for small flocks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With One Shoe Off</h2>
-                    <p class="vpro-science-desc">Tut, tut.</p>
+                    <h2 class="vpro-science-title">Judging Chicks Before Purchase</h2>
+                    <p class="vpro-science-desc">Healthy birds are the best beginning.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Foot</h3>
-                                <p>Cold feet tell you more than the wall does.</p>
+                                <h3>Alert</h3>
+                                <p>They stand well, react to sound and have bright eyes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wool</h3>
-                                <p>Warm, dry litter. It goes under them.</p>
+                                <h3>Clean</h3>
+                                <p>The navel is closed and the rear is dry and free of dirt.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Not the Pretty Ones</h3>
-                                <p>Choose what works, not what glitters.</p>
+                                <h3>Even</h3>
+                                <p>Birds in one box are similar in size and strength.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Warm, Fit</h2>
+      <h2>Preparing a<br>Small Brooder</h2>
       <p>
-        Shoe off!
+        Everything should be warm before the chicks arrive.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Litter</h3>
         <p>
-          Hold a few feet against your cheek.
+          Spread five to ten centimetres of dry, dust-free shavings.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Warm</h3>
+        <h3>Step 2: Heat</h3>
         <p>
-          Heat floor and litter ahead of time.
+          Create a warm zone and a cooler zone, with the source fixed safely.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fit</h3>
+        <h3>Step 3: Water and Feed</h3>
         <p>
-          Suit heat and space to their age.
+          Use shallow drinkers and fresh starter within easy reach.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Felt Their Feet?</h2>
-                <p>Take ten chicks out of the box and hold their feet to your cheek. A chick feed manufacturer in Tirana's market swears by that. If they're cold the chicks are cold, whatever the thermometer says, and then they don't eat, they don't drink, and on day four they start to die, and somebody says: disease.</p>
-                <p>So wool first. Litter of shavings, a hand deep, dry, heated a day beforehand, thirty degrees at the floor itself and thirty-two to thirty-three just above it. On the coast it's damp, so ventilate even when it costs heat. In the hills sheets round the ring.</p>
-                <p>Then a drop to drink, crumbs on paper, light, quiet. Feel crops at night: soft and full.</p>
-                <p>In yards chicks often go out with a hen as early as April. A coop at night, a dry floor, starter feed, no kitchen scraps with salt.</p>
-                <p>The vitamins are for some days, after the van or a cold start, by the label. What's in the feed counts.</p>
-                <p>Newcastle vaccine for the twelve in the yard as well. Bird flu: wild birds away from the water, report deaths.</p>
-                <p>Shoe off! On the garden wall sits the grandmother with her knitting, in front of her nineteen yellow customers, in a row, barefoot. The uncle's the salesman. These with the gold! Take these! He's got eleven pairs with glitter on, they're made of tinfoil. Tut, says the grandmother. She takes the first one in her hand, she holds his toes to her cheek. Like ice. And the second one. And that one as well. Where've they been standing? On the tiles, says the uncle. They'd looked so nice there. The girl's already bringing shavings, a mountain of them, the lamp above it, till tomorrow. Now put them on it. One's lifting his foot, he's looking at it, he's putting it down again. Oh. The vet pours a little something into the drinker, for four mornings, since they'd been in the van all night, it's on the pack. In the evening the grandmother goes along the row again. Warm. Warm. Warm. Tut, that one's got two left ones. A driver had bought a pair up there, just to be rid of her. In winter his lorry broke down, on the pass, at night. He remembered the bag behind the seat. In the left one was a sock, in the right one was a sock too, and right down at the toe a walnut, wrapped in paper, with a cross on it for luck.</p>
-                <p>With warm feet: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Whose foot have you held today?</p>
+                <h2>Good Chick Care for Farms, Shops and Homes</h2>
+                <p>Shops have a special responsibility when they sell day-old birds. A box should stand away from draughts, sun and curious hands, and chicks need water if they wait for customers. A seller working with a chick feed manufacturer in Tirana can add a clear care sheet. It should explain heat, starter, water and hygiene before it mentions vitamins. Customers should also know which vaccines the chicks have already received and whom to call if birds fall ill.</p>
+                <p>At home, prepare the brooder on the day before. Newspaper is too slippery as a walking surface and can lead to spread legs. Dry wood shavings give better grip. Measure heat at the height of the chick. Birds spread evenly when they are comfortable, crowd together when cold and move away or pant when hot.</p>
+                <p>Check the feet as well as the thermometer. Hold a chick gently and touch its feet to your cheek. Cold feet mean that the litter needs warming. Do this with several birds, because one chick may have come from a cool corner. Reduce the heat step by step as feathers grow, following the guide for the breed. Wash your hands before and after every visit.</p>
+                <p>Use a complete starter suited to the type of bird. Kitchen scraps and cracked maize do not provide enough protein, vitamins or minerals for early growth. If the starter contains a coccidiostat, read whether it suits the species and whether vaccination has been given. Do not mix different medicated feeds.</p>
+                <p>Vitamins in water are useful mainly after transport or another short stress. A complete feed already covers normal needs. Follow the exact amount and number of days, replace the water daily and clean the drinker. More powder will not make weak chicks grow faster and may reduce drinking.</p>
+                <p>Bloody droppings, twisted necks, breathing sounds or several deaths need veterinary advice. Do not bring new chicks into the same room as older hens, since adult birds can carry infections without looking ill. Change footwear, use separate equipment and keep wild birds out.</p>
+                <p>When the flock is ready for the next feed, continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for the products that match its age. For the start, chick feed, warmth and clean water should remain simple and reliable.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Tirana</h2>
-                <p>Hold ten feet to your cheek, then call. A chick feed supplier in Tirana asks how many were cold. Number, breed, litter, water.</p>
-                <p>Chick sellers at the market have got one minute per customer. Chick feed vitamins need five words for that: four mornings, clean water.</p>
-                <p>Dry, dark, shut.</p>
-                <p>On the same line:</p>
+                <p>Tell us whether the product is for a hatchery, a commercial farm or resale to families. A chick feed supplier in Tirana can then plan sachets or larger packs with matching directions.</p>
+                <p>A family with ten chicks should not need a kitchen scale. Chick feed vitamins for this group require a measure that suits a small drinker.</p>
+                <p>Never store sachets above a heater or inside the brooder.</p>
+                <p>Later stages and other animals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Hatcheries might knit <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Hatcheries and shops can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded starter pack</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Tirana</h2>
-                <p>Vitamins A and D have maximum amounts in many rulebooks, counted together with the feed. The importer checks that. If you want a chick feed exporter in Tirana, we'll state content per gram and per litre.</p>
-                <p>Down the mountain road: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Shoe off? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Before choosing a design, let the importer check vitamin levels, carrier, claims and species. The chick feed exporter in Tirana's supply chain should provide the same data for every pack size.</p>
+                <p>See the sequence of steps under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To plan sachets for your customers, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I tell cold feet?</span>
+                        <span>How can cold feet be recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hold them to your cheek or lip. If several feel cool warm the floor before anything else.</p>
+                        <p>Touch the chick's feet to your cheek. If several birds feel cool, warm the litter before looking for another cause.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What litter's good?</span>
+                        <span>Which litter is suitable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry, dust-free shavings, a hand deep, warmed beforehand. No newspaper for walking on, it's slippery.</p>
+                        <p>Dry, dust-free wood shavings, five to ten centimetres deep and warmed in advance. Newspaper is too slippery as the main surface.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do yard chicks need vitamins?</span>
+                        <span>Do chicks in the yard need vitamins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With starter feed and warmth hardly. A chick feed supplier in Tirana should say that as well.</p>
+                        <p>Usually not when they receive complete starter and enough warmth. A chick feed supplier in Tirana should say this openly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you make sachets for markets?</span>
+                        <span>Can sachets be made for shops?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, small ones can be planned. Contact us as a chick feed exporter in Tirana.</p>
+                        <p>Small packs can be discussed for agreed quantities. Contact us as a chick feed exporter in Tirana with the planned dose.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I tell cold feet?",
+      "name": "How can cold feet be recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hold them to your cheek or lip. If several feel cool warm the floor before anything else."
+        "text": "Touch the chick's feet to your cheek. If several birds feel cool, warm the litter before looking for another cause."
       }
     },
     {
       "@type": "Question",
-      "name": "What litter's good?",
+      "name": "Which litter is suitable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry, dust-free shavings, a hand deep, warmed beforehand. No newspaper for walking on, it's slippery."
+        "text": "Dry, dust-free wood shavings, five to ten centimetres deep and warmed in advance. Newspaper is too slippery as the main surface."
       }
     },
     {
       "@type": "Question",
-      "name": "Do yard chicks need vitamins?",
+      "name": "Do chicks in the yard need vitamins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With starter feed and warmth hardly. A chick feed supplier in Tirana should say that as well."
+        "text": "Usually not when they receive complete starter and enough warmth. A chick feed supplier in Tirana should say this openly."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you make sachets for markets?",
+      "name": "Can sachets be made for shops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, small ones can be planned. Contact us as a chick feed exporter in Tirana."
+        "text": "Small packs can be discussed for agreed quantities. Contact us as a chick feed exporter in Tirana with the planned dose."
       }
     }
   ]

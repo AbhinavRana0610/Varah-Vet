@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Valletta | Varah Healthcare";
-  $description = "Calcium liquid from India for Valletta dairy farms, egg farms, vets, clinics and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Valletta dairy farms, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Valletta,Calcium Liquid supplier in Valletta,Calcium Liquid exporter in Valletta,Third party manufacturing of calcium liquid in Valletta,Private label calcium liquid in Valletta";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Valletta</h1>
-                    <p class="vpro-product-subtitle">The Stone of the Island Is as Soft as Cheese When It Comes Out of the Ground, You Can Cut It With a Saw, and Only Out in the Air Does It Grow Hard</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Listed Cows After Calving and for Layers Where Labelled</p>
 
                     <div class="vpro-product-features">
-                        <p>Honey-coloured, still damp, it smells of cellar. The men saw it into blocks, a grandfather carves a rose in it with a penknife. Then it's put in the sun. After a few months you can hammer on it. The whole city's made of it, lime from old sea creatures. If you build with it too soon it crumbles. For dairy farms, egg farms, vets, clinics and importers that need a calcium liquid manufacturer in Valletta, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A cow carries a large calcium reserve in her skeleton, yet she may still go down on the day of calving. The body needs time to release that reserve, while milk production begins at once. For dairy farms, egg farms, vets, clinics and importers that need a calcium liquid manufacturer in Valletta, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Soft for a day, then hard again</li>
+                            <li><i class="fas fa-check"></i> Short-term support during a period of high demand</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Quarry With a Saw</h2>
-                    <p class="vpro-science-desc">Like cheese.</p>
+                    <h2 class="vpro-science-title">Why Calcium Drops at Calving</h2>
+                    <p class="vpro-science-desc">Three processes happen at the same time.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Block</h3>
-                                <p>Bone. Lime is there, plenty of it.</p>
+                                <h3>Higher Demand</h3>
+                                <p>Colostrum and milk remove calcium from the blood within hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Damp Hour</h3>
-                                <p>The day of calving. She's soft then.</p>
+                                <h3>Delayed Supply</h3>
+                                <p>Bone and gut increase their contribution only gradually.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sun</h3>
-                                <p>Dry-cow care, vitamin D, time. It sets.</p>
+                                <h3>Lower Appetite</h3>
+                                <p>A cow that eats little takes in less calcium and magnesium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Prop, Harden</h2>
+      <h2>A Safe Dosing<br>Routine</h2>
       <p>
-        Don't lean on it.
+        Train every person who works at calving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Assess</h3>
         <p>
-          Choose the few cows that need a prop.
+          Use oral products only in a standing cow with normal swallowing.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Prop</h3>
+        <h3>Step 2: Dose Slowly</h3>
         <p>
-          Support them while they're soft.
+          Give small amounts and allow her to swallow between them.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Harden</h3>
+        <h3>Step 3: Recheck</h3>
         <p>
-          Let their own system set, and stop.
+          Look at her again within a few hours and note the result.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Has It Had Time to Harden?</h2>
-                <p>On an island of lime no one should run short of calcium, and yet cows go down. A calcium liquid manufacturer in Valletta's market explains it with the block: it's all there, only she can't get at it on that one day. Milk draws thirty, forty grams out of her, and the body needs hours to shift the switches.</p>
-                <p>Who's soft? The vet knows: from the third or fourth calf, high yielders, fat ones, those that lay down last time. For them a prop, a dose by mouth when she's calved, stands and swallows. One more by the label. The next day it's hard.</p>
-                <p>If she's down already she's crumbled. No prop holds then. A vet, a drip, slowly, a soft bed.</p>
-                <p>The sun, that's the three weeks before: hay with little potassium, magnesium, no lucerne ad lib, perhaps acid salts and a check on urine by the vet. And in dark sheds have vitamin D worked out.</p>
-                <p>Hens really need lime, daily, coarse, in the evening. In August they pant and shells get thin: cool water, wind. The liquid for days, if the label's got hens on it.</p>
-                <p>Calcium Gold: 6000 mg in 100 ml, Calcium Xtrapower: 3000 mg. With D3, B12, phosphorus, Shatavari and Jivanti. If those plants aren't possible there the importer has to know before anything's ordered.</p>
-                <p>Don't lean on it! In the yard there's a new wall, the uncle finished it this morning, with fresh stone. He's leaning against it, arms crossed, for the photograph. Crrrk. There's a uncle-shaped hole. It was still soft, says the grandmother. The cow, that's the aunt in a black and white sheet, had a calf an hour ago, she's standing just like that wall. Now everyone would like to prop her up, eleven people with eleven beams. One, says the vet. There. From the bottle, as much as it says, while she's standing. This evening another. The girl hangs up a sign: do not touch, wet. In the morning, tock, tock: hard. The other three walls had never needed one, they'd been standing in the sun since spring. An old stonemason had carved a rose over his front door when he was young, for his bride. It was soft then, his thumb had left a dent in the middle. Sixty years later he couldn't feel much in his fingers any more. Every evening when he came home he put his thumb there. It still fitted. That's how he knew he'd got the right door.</p>
-                <p>The sun: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a beam for one day and one evening. Who's still soft?</p>
+                <h2>Preventing Milk Fever in Housed Herds</h2>
+                <p>Buying calcium should not be the first step. Before contacting a calcium liquid manufacturer in Valletta, ask the vet to review last year's cases and the feeding before calving. If cows of every age and yield went down, the dry cow ration is a likely cause. If the problem was limited to older, high-yielding or overweight cows, a risk list and targeted oral support may be sufficient.</p>
+                <p>Imported hay should be tested for potassium before it is offered to dry cows. High potassium makes it harder to mobilise calcium. Lucerne hay brings extra calcium as well, so it generally suits cows in milk better. Magnesium intake also has to be adequate. Anionic salts are an option only when a professional calculates the ration and checks urine pH.</p>
+                <p>Cows that are kept indoors all year may receive little direct sun. The vitamin D supply then depends mainly on feed, premix and stored forage. An adviser should calculate the total, because both shortage and excess are harmful. The vitamin D3 in a calcium product must be included in that calculation.</p>
+                <p>A listed cow can receive the liquid after calving if she is standing, alert and swallowing. The label sets the amount and any repeat dose. Do not pour quickly or pull her head high. Fluid that reaches the lungs may cause fatal pneumonia.</p>
+                <p>Going down after calving is an emergency. A cow with cold ears, muscle tremor or a bent neck needs a vet immediately. Provide deep bedding, turn her onto her chest and support her there. Nothing may be given by mouth. Intravenous calcium requires slow administration and monitoring by a professional.</p>
+                <p>Calcium Xtrapower contains 3000 mg calcium per 100 ml, and Calcium Gold contains 6000 mg. The formulas also include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer must confirm whether these plants, vitamins and intended species are acceptable. For hens, coarse limestone in the evening remains the basis of good shells.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the ration, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers. Calcium liquid is meant for a short window and a selected group, not for routine use throughout the herd.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Valletta</h2>
-                <p>Which calf, how many litres, what hay before that? A calcium liquid supplier in Valletta knocks on the wall with those. For hens age, cracks, lime.</p>
-                <p>On an island a vet's never far. Calcium liquid's for the cows on the list, the phone's for the one that's lying down.</p>
-                <p>Shaded, shut, upright.</p>
-                <p>From the same quarry:</p>
+                <p>Useful facts are calvings per month, dry cow forage and the number of previous cases. A calcium liquid supplier in Valletta can then suggest a strength and a realistic quantity.</p>
+                <p>Clinics and co-ops may keep a small stock for members. Calcium liquid should be rotated by date and stored away from direct sun and hot vehicles.</p>
+                <p>Clean dosing equipment after each cow and dry it before storage.</p>
+                <p>Products linked with calcium supply:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Valletta</h2>
-                <p>Feeds that lower the risk of milk fever are a category with conditions of their own in the Union, for composition and wording. If you need a calcium liquid exporter in Valletta, let the importer hold ours against that.</p>
-                <p>Out of the quarry: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Hard? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Caps, seals and cartons must withstand a long journey and handling in warm ports. If you need a calcium liquid exporter in Valletta, request the packing description and ask the importer to approve the label at the same time.</p>
+                <p>Details of the process are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have a list of cows at risk? <a href="../contact-us.php" title="Contact Us">Discuss quantities with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do cows go down if there's calcium in their bones?</span>
+                        <span>Why do cows go down if there is calcium in their bones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Releasing it takes a day or so to get going. Some manage more slowly, and those are the ones at risk.</p>
+                        <p>Releasing it takes a day or more to reach full effect. Older and high-yielding cows adapt more slowly and are at greater risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is lime in the feed enough for hens?</span>
+                        <span>Is limestone in the feed enough for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually yes, if it's coarse and given in the evening. Look at heat and age as well.</p>
+                        <p>Usually yes, if it is coarse and available in the evening. Check heat, flock age and vitamin D3 as well.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down. Do I use the bottle?</span>
+                        <span>Can I give the liquid to a cow that is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, nothing by mouth. A calcium liquid supplier in Valletta has to tell you to ring a vet at once.</p>
+                        <p>No, give nothing by mouth. A calcium liquid supplier in Valletta must tell you to call a vet at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How's it packed?</span>
+                        <span>What pack sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Valletta.</p>
+                        <p>Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Valletta with your yearly use.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do cows go down if there's calcium in their bones?",
+      "name": "Why do cows go down if there is calcium in their bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Releasing it takes a day or so to get going. Some manage more slowly, and those are the ones at risk."
+        "text": "Releasing it takes a day or more to reach full effect. Older and high-yielding cows adapt more slowly and are at greater risk."
       }
     },
     {
       "@type": "Question",
-      "name": "Is lime in the feed enough for hens?",
+      "name": "Is limestone in the feed enough for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually yes, if it's coarse and given in the evening. Look at heat and age as well."
+        "text": "Usually yes, if it is coarse and available in the evening. Check heat, flock age and vitamin D3 as well."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down. Do I use the bottle?",
+      "name": "Can I give the liquid to a cow that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, nothing by mouth. A calcium liquid supplier in Valletta has to tell you to ring a vet at once."
+        "text": "No, give nothing by mouth. A calcium liquid supplier in Valletta must tell you to call a vet at once."
       }
     },
     {
       "@type": "Question",
-      "name": "How's it packed?",
+      "name": "What pack sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Valletta."
+        "text": "Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Valletta with your yearly use."
       }
     }
   ]

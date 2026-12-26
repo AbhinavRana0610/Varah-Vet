@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Isfahan | Varah";
-  $description = "Livestock feed supplement range from India for Isfahan sheep and goat flocks, cattle fatteners, vets and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range from India for Isfahan sheep, goat and beef farms. Varah Healthcare offers rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Isfahan,Livestock Feed Supplements supplier in Isfahan,Livestock Feed Supplements exporter in Isfahan,Third party manufacturing of livestock feed supplements in Isfahan,Private label livestock feed supplements in Isfahan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Isfahan</h1>
-                    <p class="vpro-product-subtitle">The Fat-Tailed Sheep Carries Its Savings Behind It</p>
+                    <p class="vpro-product-subtitle">Rumen, Iron, Bone and Stress Support for Dryland Sheep, Goats and Beef Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>When there is grass, it grows a cushion of fat at the back, broad and wobbling. When there is none, it lives off it, week after week, and the cushion gets smaller. It is a bank account you can feel with your hand. For sheep and goat flocks, cattle fatteners, vets and importers that need a livestock feed supplement manufacturer in Isfahan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Flocks in the dry country around Isfahan use stubble, sparse range and purchased barley, and their body condition changes strongly through the year. Regular checks show when support is needed. For sheep and goat owners, cattle fatteners, vets and importers that need a livestock feed supplement manufacturer in Isfahan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and calves</li>
-                            <li><i class="fas fa-check"></i> For dry range, straw, alfalfa, barley and beet pulp</li>
-                            <li><i class="fas fa-check"></i> For migration, mating, lambing and fattening</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats and beef cattle</li>
+                            <li><i class="fas fa-check"></i> For stubble, dry range and barley feeding</li>
+                            <li><i class="fas fa-check"></i> Body condition used as the main guide</li>
+                            <li><i class="fas fa-check"></i> Bloat support for mild cases by label</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Bank Statement</h2>
-                    <p class="vpro-science-desc">Feel, do not guess.</p>
+                    <h2 class="vpro-science-title">Body Condition Through the Year</h2>
+                    <p class="vpro-science-desc">Feel the loin, because wool hides thin ewes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Paid In</h3>
-                                <p>Spring grass, stubble.</p>
+                                <h3>Before Mating</h3>
+                                <p>Ewes in medium condition usually conceive better than thin ones.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Withdrawn</h3>
-                                <p>Winter, milk, twins.</p>
+                                <h3>Last Six Weeks of Pregnancy</h3>
+                                <p>The lambs grow quickly and the ewe needs denser feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Balance</h3>
-                                <p>Your hand on back and tail.</p>
+                                <h3>Weaning</h3>
+                                <p>Ewes should regain weight while feed is still affordable.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Save,<br>Check, Spend</h2>
+      <h2>Feeding Barley<br>Safely</h2>
       <p>
-        No overdraft.
+        The store must stay locked.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Save</h3>
+        <h3>Step 1: Begin</h3>
         <p>
-          Build condition in good months.
+          Offer a small amount after animals have eaten straw or hay.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Feel ten animals a month.
+          Raise it slowly over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Spend</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Feed in time before lambing.
+          Reduce the grain if dung softens or animals stop eating.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Living Off What Was Put By</h2>
-                <p>Flocks in the dry lands live by saving. The question isn't what a ewe weighs today but whether her balance will last until the next rain. A livestock feed supplement manufacturer in Isfahan's market has rumen, iron, bone and stress products that may support animals in particular weeks. They do not pay anything into the account. Fodder does that, and rest for the range.</p>
-                <p>Barley is the quickest way to feed and the quickest way to do harm. Introduced too fast, it causes acidosis, and a few sheep always get at the sack at night. Start with small amounts, always with straw or hay, and close the store.</p>
-                <p>Fattening lambs want a gentle rise over about two weeks, clean water and a vaccination plan from the vet against pulpy kidney. Yeast, enzymes and herbs may go along with the change by label.</p>
-                <p>In the last six weeks before lambing the lambs do most of their growing, while there is less and less room in the belly. So better feed, not simply more of it.</p>
-                <p>Copper poisons sheep silently. Before any new product add up all sources. Bloat with gasping needs the vet, and the 100 ml bottle is for mild cases by its label.</p>
-                <p>Go to the bank. Set up a table at the exit of the pen, with a cashier behind it who has clean hands and a thick book. The ewes come through one at a time. The cashier lays a hand on the loin, then on the tail, closes their eyes for a moment and calls out the balance, from one to five. Next to them someone writes it down. No looking, that's the rule, as the wool lies to you. A splendid fleece comes up to the counter, everyone nods approvingly, and the cashier says: one and a half. Silence. She's got twins inside her and has been overdrawn for weeks. Paint a dot on her. A scruffy one follows: three and a half. Well, well. After thirty ewes you draw a line and look at the book. How many are below two? They go into a pen of their own from tonight, where there's better hay and a little barley, without the bossy ones, who stand there with a balance of four and always have their heads in the trough first. That's a transfer, and it costs nothing. After a month the bank opens again, same table, same hand. Who's paid in? Who is still slipping? For those now the vet looks at teeth and worms, and then perhaps there's a reason for a supplement, for a certain time, with a note in the book. The cashier may wash. They've been smelling of lanolin since the morning, and have the softest hands in the village.</p>
-                <p>Minerals are kept at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak ones at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement isn't a deposit. What's the balance today?</p>
+                <h2>Supporting Flocks in a Dry Environment</h2>
+                <p>A flock owner in a dry area has to match animal numbers with the feed that is really available. A livestock feed supplement manufacturer in Isfahan's market can offer products for rumen, iron, bones and stress, but none of them replaces fodder. If the range is exhausted, reducing numbers early may protect both the ewes and the land.</p>
+                <p>Score the condition of about twenty ewes each month. Place your hand on the loin and feel how much muscle and fat covers the bones. Note the average and the share of thin animals. This simple record tells you when to feed, whom to separate and whether last month's change worked.</p>
+                <p>Stubble offers fallen grain for the first days and little more than straw later. Hungry sheep can eat too much grain at once, so limit time on a fresh field and provide water. Once the grain has gone, protein and minerals become the main shortage.</p>
+                <p>Goats browse and select leaves, while sheep graze lower and eat more grass. They should not be treated as one group when feed is short. Weaker goats are easily pushed away from a trough. Provide enough space and more than one feeding place.</p>
+                <p>Good range needs rest after grazing. If the same places are used every spring, the best plants disappear and purchased feed must fill the gap. Agree on grazing dates with neighbours where land is shared. A rested area gives more feed than a supplement can add, and healthier plants also protect the soil from wind.</p>
+                <p>Lambs for fattening need a slow introduction to barley, clean water and vaccination against pulpy kidney as advised by a vet. Yeast or enzymes can accompany the change if the label allows. Bloated lambs with laboured breathing need immediate veterinary help.</p>
+                <p>Cold nights and dusty transport add stress. Give shelter from wind, water on arrival and good hay before grain. Copper has to be checked in every product for sheep, including licks and compound feed, because poisoning may show no warning.</p>
+                <p>Minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is best planned for defined weeks such as weaning, transport or a change of ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Isfahan</h2>
-                <p>Give a livestock feed supplement supplier in Isfahan the flock size, condition scores, forage, barley amounts and lambing dates.</p>
-                <p>Fatteners add the arrival weight and the first two weeks' plan. A livestock feed supplement can be timed only when the calendar is known.</p>
-                <p>Mention any halal evidence that you need for single ingredients.</p>
-                <p>Other counters:</p>
+                <p>Share monthly condition scores, animal numbers, available feed and mating dates. A livestock feed supplement supplier in Isfahan can use the calendar to suggest when each product may help.</p>
+                <p>Village shops need packs that serve small flocks without long storage. A livestock feed supplement with a measuring cup is easier to use where no scale is available.</p>
+                <p>Keep grain, minerals and supplements in separate, closed containers.</p>
+                <p>Products for other animals and stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Flock associations might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a lambing pack of their own</a>.</p>
+                <p>Dealers can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small-ruminant packs in their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Isfahan</h2>
-                <p>Legal, bank and transport checks lie with the buyer, strains, herbs and label with the importer. If you need a livestock feed supplement exporter in Isfahan, please finish these first.</p>
-                <p>Then see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many are below two? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Plant ingredients and microorganisms should be listed by their exact names for the importer. If you need a livestock feed supplement exporter in Isfahan, send this requirement early so that the documents can be compared.</p>
+                <p>General terms are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How is your flock scoring this month? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I judge a woolly ewe's condition?</span>
+                        <span>How is the condition of a woolly ewe checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With your hand on the loin and tail, never by eye. Do it monthly on the same number of animals.</p>
+                        <p>By feeling the loin behind the last rib. Do this every month on the same number of animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How quickly can lambs go on to barley?</span>
+                        <span>How quickly can lambs be moved to barley?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Over about two weeks, always with fibre and water. A livestock feed supplement supplier in Isfahan can suggest rumen support alongside.</p>
+                        <p>Over two to three weeks, always with roughage and water. A livestock feed supplement supplier in Isfahan can suggest rumen support alongside.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sheep have products made for cattle?</span>
+                        <span>Can sheep use products made for cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the label includes sheep and the copper has been checked.</p>
+                        <p>Only if the label includes sheep and the copper content has been checked within the whole ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should I send for a recommendation?</span>
+                        <span>What information helps with a recommendation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Condition scores, ration and dates. Contact us as a livestock feed supplement exporter in Isfahan after your legal checks.</p>
+                        <p>Condition scores, ration and planned dates. Contact us as a livestock feed supplement exporter in Isfahan with these records.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I judge a woolly ewe's condition?",
+      "name": "How is the condition of a woolly ewe checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With your hand on the loin and tail, never by eye. Do it monthly on the same number of animals."
+        "text": "By feeling the loin behind the last rib. Do this every month on the same number of animals."
       }
     },
     {
       "@type": "Question",
-      "name": "How quickly can lambs go on to barley?",
+      "name": "How quickly can lambs be moved to barley?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Over about two weeks, always with fibre and water. A livestock feed supplement supplier in Isfahan can suggest rumen support alongside."
+        "text": "Over two to three weeks, always with roughage and water. A livestock feed supplement supplier in Isfahan can suggest rumen support alongside."
       }
     },
     {
       "@type": "Question",
-      "name": "Can sheep have products made for cattle?",
+      "name": "Can sheep use products made for cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the label includes sheep and the copper has been checked."
+        "text": "Only if the label includes sheep and the copper content has been checked within the whole ration."
       }
     },
     {
       "@type": "Question",
-      "name": "What should I send for a recommendation?",
+      "name": "What information helps with a recommendation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Condition scores, ration and dates. Contact us as a livestock feed supplement exporter in Isfahan after your legal checks."
+        "text": "Condition scores, ration and planned dates. Contact us as a livestock feed supplement exporter in Isfahan with these records."
       }
     }
   ]
