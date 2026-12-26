@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Asunción | Varah";
-  $description = "Animal feed supplements from India for Asunción importers, ranches, dairies, poultry and horse owners, supplied by Varah Healthcare with clear labels.";
+  $description = "Animal feed supplements from India for Asunción importers, ranch stores, cooperatives, cattle, dairy and poultry farms, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Asunción,Animal feed supplements supplier in Asunción,Animal feed supplements exporter in Asunción,Third party manufacturing of animal feed supplements in Asunción,Private label animal feed supplements in Asunción,Veterinary feed supplements Asunción";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Asunción</h1>
-                    <p class="vpro-product-subtitle">Everything Can Be Discussed Over One Straw</p>
+                    <p class="vpro-product-subtitle">Feed Supplements for Chaco Ranches, Eastern Farms, Dairies and Poultry Units</p>
 
                     <div class="vpro-product-features">
-                        <p>The tereré goes round: ice, herbs, one cup, one straw, and nobody hurries the person who is drinking. More ranch business is done in that circle than in most offices. For importers, dealers and farms that need an animal feed supplements manufacturer in Asunción, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Two very different livestock regions are supplied through the Paraguayan capital. The Chaco has large beef ranches, dry spells and cooperative dairies, while the eastern side has more rain, crops and smaller farms. For importers, ranch stores and cooperatives that need an animal feed supplements manufacturer in Asunción, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, ranch stores and cooperatives</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, horses and poultry</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Manufactured in India, with contents listed openly</li>
-                            <li><i class="fas fa-check"></i> Packs planned for heat, dust and long tracks</li>
+                            <li><i class="fas fa-check"></i> Packs planned for heat, dust and humidity</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Etiquette of the Circle</h2>
-                    <p class="vpro-science-desc">It applies to purchases too.</p>
+                    <h2 class="vpro-science-title">How Region Changes the Choice</h2>
+                    <p class="vpro-science-desc">Location, water and feed should be read together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Wait Your Turn</h3>
-                                <p>Hear what the animal needs first.</p>
+                                <h3>Central and Western Chaco</h3>
+                                <p>Dry grass, high heat and salty well water affect mineral planning.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Do Not Stir the Straw</h3>
-                                <p>Leave a working ration alone.</p>
+                                <h3>Eastern Pastures</h3>
+                                <p>Rain and warmth favour grass growth, but also ticks, worms and hoof problems.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Say Thank You to Stop</h3>
-                                <p>Know when you have had enough.</p>
+                                <h3>Crop Districts</h3>
+                                <p>Soya and maize by-products are available and need balanced use.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Pass, Listen</h2>
+      <h2>Collect the<br>Right Facts</h2>
       <p>
-        The ice will not last for ever.
+        A useful quotation starts with the farm.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Location</h3>
         <p>
-          Put the question in the cup.
+          Name the department, season and distance from the supply point.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pass</h3>
+        <h3>Step 2: Animals</h3>
         <p>
-          Let foreman, vet and cook each speak.
+          Give species, breed, age group, weight and number.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Ration</h3>
         <p>
-          The quiet one often has the answer.
+          List pasture, concentrate, water quality and any current lick.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Choosing Feed Products From the River to the Chaco</h2>
-                <p>Paraguay is two countries for a cow. East of the river there's red soil, rain and green pasture; to the west lies the Chaco, hot, thorny and either flooded or bone dry. An animal feed supplements manufacturer in Asunción's market has to ask which bank you are standing on. We produce in India and write down species, contents and daily amount, so that a ranch store on either side can judge for itself.</p>
-                <p>Your importer needs to confirm registration, product category, permitted ingredients, label text and claims with the Paraguayan authorities prior to any order. We answer technical questions with documents. Assurances over the fence, though sincerely meant, aren't documents.</p>
-                <p>Being inland, the country receives goods by river barge or by road through its neighbours. River levels rise and fall. So a sensible buyer keeps a reserve, asks a freight specialist about the season and never promises Saturday to anybody.</p>
-                <p>Forty degrees in a pick-up cab is unkind to vitamins. Store shaded and dry, off the floor, and take to the field only what will be used that week. A half-empty bag under a tarpaulin isn't stock. It's an experiment.</p>
-                <p>Directions may be wanted in Spanish, and a Guaraní explanation at the counter often works even better. Let a qualified person approve both, then print the daily amount large enough to be read from the saddle.</p>
-                <p>Hold a tereré tribunal. Sit five people in the shade, put the pack you intend to buy on a stool in the centre and start the cup. Only the person holding the cup may speak, and only about the pack, until the straw gurgles. The foreman asks who'll weigh it. The vet asks why it's needed. The bookkeeper asks what it costs per head. The cook wants to know if it attracts ants, which no one else had thought of. The cup returns to you, and you must answer all four or else pour again. After three rounds you have a decision, or no more ice, and either one is a proper result. Write it on the pack with a marker, along with the date. Next year the same five can sit down and judge how wise they were.</p>
-                <p>Beef herds continue to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, dairies to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and egg farms to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Let animal feed supplements go round the circle once before they go round the ranch. And don't stir the straw.</p>
+                <h2>Buying for Ranches, Dairies and Farm Stores</h2>
+                <p>A cow on natural Chaco grass cannot be fed like a dairy cow receiving silage and soya meal. An animal feed supplements manufacturer in Asunción's market should therefore separate range products from items meant for a trough. Intake control is the main difference. A measured powder works only when staff can offer the daily amount to the intended group.</p>
+                <p>Breeding herds depend on grass first. When rain fails or pastures are overstocked, energy and protein fall together, and no small pack can replace them. Ranch managers should check forage reserves before the dry winter months and decide early about weaning, sale or extra feed. A mineral then has a clear role within that plan.</p>
+                <p>Many cooperatives have technical teams that test forage and formulate rations. They will need composition per kilogram, inclusion rate and ingredient origin. Small stores usually need shorter directions and packs that customers can finish quickly. We can prepare different formats from an agreed formula where the market volume supports it.</p>
+                <p>Heat affects stock in the shop as well as cattle in the paddock. Vitamins and liquids should not remain in a closed vehicle or beside a sunny window. Keep them in shade, away from fertiliser and pesticides, and take only the needed quantity to the farm. Write the opening date on each container.</p>
+                <p>The Paraguayan importer has to confirm product registration, ingredients, claims and Spanish wording before an order is produced. Buyers linked with export beef should also review their customer requirements. Varah can provide technical information, but we do not present any item as already approved in Paraguay.</p>
+                <p>One order should not try to serve every species. Cattle products may be unsuitable for sheep because of copper, and poultry products have their own nutrient balance. Horses are important on many ranches, but should receive a supplement only where the label names them and the directions match their work and diet.</p>
+                <p>Beef producers can compare <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while milk producers should visit <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Poultry items are grouped under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements give clearer value when the farm records its problem, dose and result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Asunción</h2>
-                <p>Write to us with department, species, head count and season. An animal feed supplements supplier in Asunción must know if the order is for Chaco dust or for eastern mud, as the pack and the advice both change.</p>
-                <p>Add your importer, warehouse and yearly quantity. Animal feed supplements for ranches are bought in tonnes and for shops in handfuls, and we'd like to know which you are.</p>
-                <p>Choose one product to begin. The circle has time for others later.</p>
-                <p>Next round:</p>
+                <p>Please send the region, species, head count, basic feed and season. An animal feed supplements supplier in Asunción can use this information to suggest whether a powder, liquid or custom formula is worth reviewing.</p>
+                <p>Ranch stores may supply both large herds and backyard poultry. Animal feed supplements for these buyers need clearly different packs, daily measures and shelf positions.</p>
+                <p>Raise bags off the floor and protect them from roof leaks.</p>
+                <p>Browse by farm type:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, sheep and goats.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For grazing herds, by calculation.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cooperatives and farms.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery, with a vet.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                 </div>
-                <p>Ranch stores with a name of their own can study <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Cooperatives can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">supply under their existing brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Asunción</h2>
-                <p>We're in charge of production, tests and packing; your importer is in charge of registration, customs and sale. If you need an animal feed supplements exporter in Asunción, pass us the cup with one clear question in it.</p>
-                <p>The stages are set out at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Did anyone think of the ants? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The goods leave India only after agreed testing, packing and document checks. If you need an animal feed supplements exporter in Asunción, give the importer details and expected yearly volume at the beginning.</p>
+                <p>River and road planning is covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a product list and quotation, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India, and we have no warehouse or branch in Asunción.</p>
+                        <p>No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India. The authorised importer arranges local storage and distribution.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can labels be in Spanish?</span>
+                        <span>Can the label be prepared in Spanish?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, using an approved translation. Your importer must confirm the wording, species and claims before printing.</p>
+                        <p>Yes. We can prepare draft content, and the importer must approve the translation, species, claims and compulsory details.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a ranch store need to tell you?</span>
+                        <span>What should a ranch store tell you first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, region, volume and importer. An animal feed supplements supplier in Asunción can then suggest a short list.</p>
+                        <p>The species, region, main feed and expected volume. An animal feed supplements supplier in Asunción can then recommend a short list for review.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do river conditions affect an order?</span>
+                        <span>Can river levels affect freight?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They may change freight time and cost. Contact us as an animal feed supplements exporter in Asunción early, and ask your freight agent for current advice.</p>
+                        <p>Yes. They can change barge loading, time and cost. Contact us as an animal feed supplements exporter in Asunción early and consult your freight agent.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "Does Varah have a depot in Paraguay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India, and we have no warehouse or branch in Asunción."
+        "text": "No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India. The authorised importer arranges local storage and distribution."
       }
     },
     {
       "@type": "Question",
-      "name": "Can labels be in Spanish?",
+      "name": "Can the label be prepared in Spanish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, using an approved translation. Your importer must confirm the wording, species and claims before printing."
+        "text": "Yes. We can prepare draft content, and the importer must approve the translation, species, claims and compulsory details."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a ranch store need to tell you?",
+      "name": "What should a ranch store tell you first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, region, volume and importer. An animal feed supplements supplier in Asunción can then suggest a short list."
+        "text": "The species, region, main feed and expected volume. An animal feed supplements supplier in Asunción can then recommend a short list for review."
       }
     },
     {
       "@type": "Question",
-      "name": "How do river conditions affect an order?",
+      "name": "Can river levels affect freight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They may change freight time and cost. Contact us as an animal feed supplements exporter in Asunción early, and ask your freight agent for current advice."
+        "text": "Yes. They can change barge loading, time and cost. Contact us as an animal feed supplements exporter in Asunción early and consult your freight agent."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in La Paz | Varah";
-  $description = "Animal nutrition supplements from India for La Paz vets, farm shops, farms and importers from Varah Healthcare: iron, liver, vitamins, energy support.";
+  $description = "Animal nutrition supplements from India for La Paz vets, farm shops, farms and importers. Varah Healthcare offers iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in La Paz,Animal Nutrition Supplements supplier in La Paz,Animal Nutrition Supplements exporter in La Paz,Third party manufacturing of animal nutrition supplements in La Paz,Private label animal nutrition supplements in La Paz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in La Paz</h1>
-                    <p class="vpro-product-subtitle">The Shoeshiner Brushes Off the Mud Before He Opens the Tin</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Treatment or Hard Seasons</p>
 
                     <div class="vpro-product-features">
-                        <p>They sit along the avenue with small wooden boxes, their faces hidden under woollen masks, and look at the shoes of the people going by. First comes the brush, dry, hard. Then a damp rag. Then the cream, with two fingers. Then the cloth that cracks. Whoever puts polish on mud gets shiny mud. For vets, farm shops, farms and importers that need an animal nutrition supplements manufacturer in La Paz, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Weak and thin animals are common at the end of the highland dry season, but the reason is not always the same. Hunger, liver fluke, worms and altitude problems can look alike. For vets, farm shops, producer groups and importers that need an animal nutrition supplements manufacturer in La Paz, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, farm shops and producer groups</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After flukes, worms, birth or a hard dry season</li>
-                            <li><i class="fas fa-check"></i> Brush first, polish last</li>
+                            <li><i class="fas fa-check"></i> Support that follows diagnosis and treatment</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Little Box</h2>
-                    <p class="vpro-science-desc">Foot up here, please.</p>
+                    <h2 class="vpro-science-title">Common Reasons for Poor Condition</h2>
+                    <p class="vpro-science-desc">Each one needs a different answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Brush</h3>
-                                <p>Parasites, dirt, hunger: off.</p>
+                                <h3>Lack of Feed</h3>
+                                <p>Condition falls across the whole group from August until the rains.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rag</h3>
-                                <p>Treatment by the vet.</p>
+                                <h3>Liver Fluke</h3>
+                                <p>Cattle and sheep near wet ground may become thin, pale or swollen under the jaw.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Polish</h3>
-                                <p>Support, thinly applied.</p>
+                                <h3>Altitude Strain</h3>
+                                <p>Newly arrived cattle may tire easily and breathe with effort.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Brush,<br>Wipe, Polish</h2>
+      <h2>Diagnose, Treat<br>and Rebuild</h2>
       <p>
-        In this order.
+        Keep this order in every case.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Brush</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Clear away the cause.
+          Ask for a clinical examination and suitable dung or blood tests.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wipe</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Finish the treatment.
+          Use the medicine, dose and repeat date set by the veterinarian.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Polish</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Thin layer, set days.
+          Give good feed and a labelled supplement for a limited number of days.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do Not Polish Mud</h2>
-                <p>Round the big lake liver fluke's at home, in cattle and sheep, and in people as well. The animals stand in the shallows and eat the reeds, and with them the parasite. Whoever gives a liver tonic then is polishing mud. An animal nutrition supplements manufacturer in La Paz's market says: first dung test, vet, drug, and then the tonic can shine.</p>
-                <p>Don't eat raw watercress or reeds from such water yourself, and boil the drinking water.</p>
-                <p>Animals that live high up have more red blood cells by nature. Blood values from a lowland textbook don't fit here, and iron shouldn't be given on the strength of them. A vet with highland experience can judge that better.</p>
-                <p>After treatment, liver support, iron if it's proven, vitamins and energy may accompany the animal, for the species and days on the label.</p>
-                <p>September and October are the leanest months. What looks like illness then is often hunger, and helps itself out of the hay store, if there is one.</p>
-                <p>Anthrax, rabies: don't open the dead ones, don't touch anything that's drooling, and report it.</p>
-                <p>Open a shoeshine stand for goats. A wooden box, a stool, a brush, a rag, a tin, and the first customer's led up. The shoeshiner looks at her from the hooves upward, as they do, and says not a word. Brush: what comes off? Dung on her tail, so she's got scours. Ticks at the ear. Ribs, and those you can't brush off, they come from inside. He puts the brush down and holds out his hand: dung sample, please. The owner had already taken the lid off the tin with the polish, a fine smell, liver and vitamins. Lid back on! The queue's getting longer. Now there's a break in the film, as it takes two days for the vet to say it's flukes. Rag: the drug, by weight, once, and a second time later. Wipe thoroughly, under the soles too, that's the wet meadow, put up a fence. The goat's looking at you as if to say, well, at last. And now, in the third week, two fingers go into the tin. Thinly! For ten days. A thick layer doesn't shine any better, it just smears on your trousers. Then the cloth: crack, crack, that's good hay, and she really does begin to shine, round the eyes first of all. What does it cost? Brush and rag were three quarters of it. The owner pays and says he'd have thought it was the polish. That's what everyone thinks. The real man with the mask puts his box on his shoulder. He knows every shoe in this street, and hardly anybody knows his face.</p>
-                <p>Clean shoes go for a walk with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements wait in the tin until the mud's off. Is it?</p>
+                <h2>Recovery Support for Highland and Valley Animals</h2>
+                <p>Liver fluke is a well-known problem in the wet areas near Lake Titicaca. Snails living in shallow water and boggy ground help the parasite to spread, and animals swallow it with plants. An animal nutrition supplements manufacturer in La Paz's market must be clear that a liver tonic does not kill fluke. A veterinarian has to select the drug and the treatment dates.</p>
+                <p>People can catch the same parasite by eating raw water plants or drinking untreated water. Shops and field staff can pass on that advice when they discuss animal health. Fencing off the wettest areas and offering clean trough water help to lower the risk for cattle and sheep.</p>
+                <p>Blood results need local interpretation. Animals living at high altitude often have more red cells than those kept near sea level, so a normal range from a lowland source may mislead. Iron should be used only for a proven or strongly suspected need, and a veterinarian with highland experience is the right person to judge it.</p>
+                <p>When the whole group is thin, look at the hay store before the medicine shelf. A tonic does not supply enough energy to hold body weight. Reduce the number of animals early, feed pregnant and young stock separately, and offer the best forage to those that need it most.</p>
+                <p>After treatment, liver support, vitamins or energy products may have a useful role for a short period. Choose one item with a clear purpose. Several products given together may contain the same vitamins or trace minerals, which raises cost and can lead to excess.</p>
+                <p>Sudden death, fever, abortion, drooling or strange behaviour must be reported to a veterinarian or the animal health service. Do not open the carcass or touch the mouth of the animal, since anthrax and rabies are dangerous to people. Keep other animals and dogs away until help arrives.</p>
+                <p>Routine needs are covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, feed changes by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and milking cows by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements should be kept for the recovery stage, with the start date, end date and result written down.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in La Paz</h2>
-                <p>What counts for an animal nutrition supplements supplier in La Paz is region: lake, high plain or valleys. Then species, usual findings and packs.</p>
-                <p>Farm shops can stick a brush on the counter as a reminder. Animal nutrition supplements are sold with the question of when the last dung test was.</p>
-                <p>Keep liquids from freezing in the store.</p>
-                <p>In the little box:</p>
+                <p>Clinics can describe the region, species, usual findings and preferred pack. An animal nutrition supplements supplier in La Paz can then provide data on a small group of relevant products.</p>
+                <p>Shop staff should ask what the veterinarian found before making a sale. Animal nutrition supplements are not suitable as the first answer to fever, swelling or unexplained weight loss.</p>
+                <p>Liquids should be kept above freezing and away from strong sun.</p>
+                <p>Items used beside recovery feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Vets' groups may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a tin with their own lid</a>.</p>
+                <p>Veterinary groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in La Paz</h2>
-                <p>Is it feed or a veterinary product? The importer asks the authority. If you need an animal nutrition supplements exporter in La Paz, name region, species and item.</p>
-                <p>The next pair of shoes is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>What came off with the brush? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some formulas may be treated as feed and others as veterinary products. A buyer who needs an animal nutrition supplements exporter in La Paz should have each composition classified by the importer first.</p>
+                <p>The working steps appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For composition sheets, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does your liver product work against flukes?</span>
+                        <span>Do your liver products kill liver fluke?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Flukes need a drug from the vet. Our product can only support the animal afterwards.</p>
+                        <p>No. Fluke needs a veterinary drug. A liver supplement can only support nutrition after the correct treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are high blood values at altitude normal?</span>
+                        <span>Are high red cell counts normal at altitude?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often, as the body adapts. Let a vet with highland experience interpret them.</p>
+                        <p>They often reflect adaptation to thin air. A veterinarian with highland experience should interpret the result.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What helps in the lean months?</span>
+                        <span>What helps animals most in the lean months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Stored hay above all. An animal nutrition supplements supplier in La Paz should not sell tonics in its place.</p>
+                        <p>Stored forage and fewer mouths to feed. An animal nutrition supplements supplier in La Paz should explain this before offering a tonic.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sheep and cattle get the same item?</span>
+                        <span>Can cattle and sheep receive the same product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only by label, and sheep after a look at copper. Contact us as an animal nutrition supplements exporter in La Paz for the text.</p>
+                        <p>Only when the label includes both, and copper must be checked for sheep. Contact us as an animal nutrition supplements exporter in La Paz for label details.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does your liver product work against flukes?",
+      "name": "Do your liver products kill liver fluke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Flukes need a drug from the vet. Our product can only support the animal afterwards."
+        "text": "No. Fluke needs a veterinary drug. A liver supplement can only support nutrition after the correct treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "Are high blood values at altitude normal?",
+      "name": "Are high red cell counts normal at altitude?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, as the body adapts. Let a vet with highland experience interpret them."
+        "text": "They often reflect adaptation to thin air. A veterinarian with highland experience should interpret the result."
       }
     },
     {
       "@type": "Question",
-      "name": "What helps in the lean months?",
+      "name": "What helps animals most in the lean months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stored hay above all. An animal nutrition supplements supplier in La Paz should not sell tonics in its place."
+        "text": "Stored forage and fewer mouths to feed. An animal nutrition supplements supplier in La Paz should explain this before offering a tonic."
       }
     },
     {
       "@type": "Question",
-      "name": "Can sheep and cattle get the same item?",
+      "name": "Can cattle and sheep receive the same product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only by label, and sheep after a look at copper. Contact us as an animal nutrition supplements exporter in La Paz for the text."
+        "text": "Only when the label includes both, and copper must be checked for sheep. Contact us as an animal nutrition supplements exporter in La Paz for label details."
       }
     }
   ]

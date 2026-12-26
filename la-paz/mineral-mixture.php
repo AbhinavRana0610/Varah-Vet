@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in La Paz | Varah Healthcare";
-  $description = "Mineral mixture from India for La Paz farm shops, dairy, cattle, sheep and goat keepers, producer groups and importers from Varah Healthcare: calcium.";
+  $description = "Mineral mixture from India for La Paz dairies, cattle, sheep and goat keepers, shops and importers. Varah Healthcare supplies it in 1 to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in La Paz,Mineral Mixture supplier in La Paz,Mineral Mixture exporter in La Paz,Third party manufacturing of mineral mixture in La Paz,Private label mineral mixture in La Paz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in La Paz</h1>
-                    <p class="vpro-product-subtitle">The Salt Desert Is So White That the Sky Lies Down in It</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Highland and Valley Ruminants</p>
 
                     <div class="vpro-product-features">
-                        <p>After the rain there's a hand's breadth of water on ten thousand square kilometres of salt, and nobody can say where the ground stops. Men cut blocks out of it with axes and load them on lorries. Every cow in the country knows the taste. But salt is only salt, however far it reaches. For farm shops, dairy, cattle, sheep and goat keepers, producer groups and importers that need a mineral mixture manufacturer in La Paz, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Salt is easy to find in Bolivia, and many cattle and sheep receive it regularly. It provides sodium, but dry pasture may also be short of phosphorus and zinc. For farm shops, dairies, cattle, sheep and goat keepers, producer groups and importers that need a mineral mixture manufacturer in La Paz, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For bunch grass, barley, oats, straw and alfalfa</li>
+                            <li><i class="fas fa-check"></i> For bunch grass, barley, oats, straw and lucerne</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> White is a colour, not a complete list</li>
+                            <li><i class="fas fa-check"></i> Used beside salt, forage and clean water</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the White Plain</h2>
-                    <p class="vpro-science-desc">Sunglasses.</p>
+                    <h2 class="vpro-science-title">Salt and Minerals Are Different</h2>
+                    <p class="vpro-science-desc">Know what each source supplies.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Salt</h3>
-                                <p>Endless. Sodium, nothing more.</p>
+                                <h3>Common Salt</h3>
+                                <p>Supplies sodium and chloride and encourages animals to lick.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mirror</h3>
-                                <p>It looks like everything.</p>
+                                <h3>Lucerne (Alfalfa)</h3>
+                                <p>Supplies calcium and protein, but usually less phosphorus in proportion.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Little Bag</h3>
-                                <p>Calcium, phosphorus, zinc.</p>
+                                <h3>Mineral Mixture</h3>
+                                <p>Adds calcium, phosphorus, zinc and vitamins in a measured daily amount.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Look Again, Weigh</h2>
+      <h2>Calculate a<br>Daily Amount</h2>
       <p>
-        Do not get lost.
+        Use a scale before choosing a measuring cup.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          What is white in the trough?
+          List forage, concentrate, salt and any present mineral.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look Again</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          What does it really contain?
+          Measure the labelled grams for each class of animal.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Grams per animal, by label.
+          Check that every animal eats its share and none takes far too much.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do Not Get Lost in the White</h2>
-                <p>A salt block in the trough's reassuring, as it's big, white and gets licked. A mineral mixture manufacturer in La Paz's market has the thankless task of saying: that's right, and it isn't enough. Dry bunch grass has very little phosphorus in the winter months, and little protein too, and straw has even less.</p>
-                <p>Alfalfa brings calcium. Barley and bran bring phosphorus. Whoever has both, and in good amounts, needs less from the bag. In August most have neither.</p>
-                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, vitamins and lactobacillus. Customary are 40 to 50 grams a day for adult cattle, 20 to 25 for calves, sheep and goats, unless the label says otherwise.</p>
-                <p>In some mining areas water and soil contain lead, arsenic or other metals. No mineral gets that out again. Have water tested, and keep animals away from tailings and orange-coloured streams.</p>
-                <p>Copper has to be counted for sheep. Cameloids aren't on the label.</p>
-                <p>Go out on the salt. Spread a white sheet across the entire yard, and scatter on it, white on white, ten things: a salt block, chalk, lime, flour, sugar, plaster, a bone, washing powder, milk powder, and a small paper bag of mineral mixture, which is more of a grey. All of you put on sunglasses and walk slowly over it, and each has to bring back what a pregnant cow needs in August. From above everything looks alike! The first comes back with the salt block, proudly. Right, but it's one letter of the alphabet. The second has lime: calcium, that's another. The third's brought flour. Well, she'd be pleased. One's holding the washing powder, and everybody shouts, he drops it, that's a joke only as long as it's on the sheet. Label your tins at home! In the end someone finds the grey little bag, right at the edge, she'd nearly stepped on it. Now pour the finds out next to each other in rows and write above them what's in each: sodium, calcium, phosphorus, zinc. Salt has one tick. Lime has one. The bag has ticks nearly everywhere, but not under sodium to speak of. So salt and bag, both, side by side, that's the solution, and it fits in two bowls. Weigh out forty-five grams and look at it on your palm. That's August for one cow, one day. Fold the sheet up, for the hens are coming. In the real desert there are drivers who navigate by the mountains, because the white looks the same everywhere. If you only look down, you'll go round in circles.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture lies at the edge of the sheet. Did you nearly step on it?</p>
+                <h2>Closing Mineral Gaps in Dry Highland Diets</h2>
+                <p>Mature bunch grass and cereal straw contain little phosphorus, and the same feeds are poor in protein. A mineral mixture manufacturer in La Paz's market should explain both facts together. Minerals can fill one part of the shortage, while hay or another protein source must cover the other. Animals fed only straw will not recover through a mineral alone.</p>
+                <p>The highest need often appears during late pregnancy, early milk production and growth. A cow receiving plenty of lucerne may already have enough calcium. Another cow fed on straw and a little bran may need a different balance. For this reason, compare the full ration instead of giving the same amount to every farm.</p>
+                <p>Each kilogram of our product has 9000 mg zinc, along with 25.5% calcium, 12.75% phosphorus, vitamins and lactobacillus. The general daily guide for adult cattle is 40 to 50 grams. Calves, sheep and goats usually need 20 to 25 grams. Follow the product label when its direction is more specific.</p>
+                <p>Dry dairy cows close to calving need special attention. A mixture rich in calcium is often unsuitable in the last three weeks, because it can make the change at calving harder. Ask an adviser for a transition diet with the right mineral levels, then return to the normal programme after calving.</p>
+                <p>Sheep are sensitive to copper. Add up the copper from water, concentrate, drenches and minerals before using any product. Llamas and alpacas must not be given a cattle dose by guesswork. This mixture is formulated for ruminants such as cattle, sheep and goats, and camelids need separate specialist advice.</p>
+                <p>In some mining districts, water or soil may contain harmful metals. Keep animals away from mine waste and discoloured streams, and have suspicious water tested. A mineral product cannot remove lead, arsenic or other contamination. Changing the water source is the correct response when results are unsafe.</p>
+                <p>Milk producers can read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, while grazing herds can compare <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A mineral mixture gives useful support when the daily amount is known, salt is supplied correctly and enough forage is available.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For bunch grass, straw, barley and alfalfa</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in La Paz</h2>
-                <p>A mineral mixture supplier in La Paz should ask what's in your trough apart from salt, and at what altitude, for how many animals, and in which months.</p>
-                <p>Producer groups can store a pallet together. Mineral mixture for the dry season ought to be there by May.</p>
-                <p>Offer it separately from the salt, protected from hail.</p>
-                <p>More in the trough:</p>
+                <p>Send the altitude, main fodder, salt type, species and number of animals. A mineral mixture supplier in La Paz can use this information to compare the standard formula with a custom one.</p>
+                <p>Producer groups may buy together and divide stock by household. Mineral mixture in original small packs keeps its label and batch code, which are often lost when a large sack is opened.</p>
+                <p>Place troughs under cover, away from hail, rain and mud.</p>
+                <p>Products for the wider feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Producer groups can get <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bag with their own mountain</a>.</p>
+                <p>Groups can also discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in La Paz</h2>
-                <p>Levels, culture, species, registration and label are checked by the importer. If you need a mineral mixture exporter in La Paz, state pack, volume and month.</p>
-                <p>At the horizon there's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who had the washing powder? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Before ordering, the importer should review nutrient levels, vitamins, the lactobacillus culture and the label. If you need a mineral mixture exporter in La Paz, state the pack, total weight and planned sales season.</p>
+                <p>Dispatch steps can be found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare the formula with your ration, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is salt from the salt flats enough for my cattle?</span>
+                        <span>Is salt from the salt flats enough for cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It covers sodium. Calcium, phosphorus and zinc have to come from feed or a mixture.</p>
+                        <p>No. It mainly supplies sodium and chloride. Calcium, phosphorus and zinc must come from feed or a suitable mineral.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is phosphorus shortest?</span>
+                        <span>When is phosphorus likely to be shortest?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the dry months on old grass and straw, roughly from June to October.</p>
+                        <p>Usually on old grass and straw in the dry season. A forage test and veterinary advice can confirm the need.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is water near mines a problem?</span>
+                        <span>Can minerals make polluted water safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be. Have it tested, as a mineral mixture supplier in La Paz cannot offer anything against metals.</p>
+                        <p>No. A mineral mixture supplier in La Paz should advise testing the water and changing the source if necessary.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I offer it in the open?</span>
+                        <span>How can small farms offer the mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In a covered trough, by group and label, next to the salt. Contact us as a mineral mixture exporter in La Paz about pack sizes.</p>
+                        <p>Weigh the daily amount and mix it with a little feed in a covered trough. Contact us as a mineral mixture exporter in La Paz about pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is salt from the salt flats enough for my cattle?",
+      "name": "Is salt from the salt flats enough for cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It covers sodium. Calcium, phosphorus and zinc have to come from feed or a mixture."
+        "text": "No. It mainly supplies sodium and chloride. Calcium, phosphorus and zinc must come from feed or a suitable mineral."
       }
     },
     {
       "@type": "Question",
-      "name": "When is phosphorus shortest?",
+      "name": "When is phosphorus likely to be shortest?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the dry months on old grass and straw, roughly from June to October."
+        "text": "Usually on old grass and straw in the dry season. A forage test and veterinary advice can confirm the need."
       }
     },
     {
       "@type": "Question",
-      "name": "Is water near mines a problem?",
+      "name": "Can minerals make polluted water safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be. Have it tested, as a mineral mixture supplier in La Paz cannot offer anything against metals."
+        "text": "No. A mineral mixture supplier in La Paz should advise testing the water and changing the source if necessary."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I offer it in the open?",
+      "name": "How can small farms offer the mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a covered trough, by group and label, next to the salt. Contact us as a mineral mixture exporter in La Paz about pack sizes."
+        "text": "Weigh the daily amount and mix it with a little feed in a covered trough. Contact us as a mineral mixture exporter in La Paz about pack sizes."
       }
     }
   ]

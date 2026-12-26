@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Asunción | Varah Healthcare";
-  $description = "Mineral mixture from India for Asunción dairies, beef cattle, goats and checked sheep from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture from India for Asunción ranch stores, dairies, cattle, sheep and goat farms and importers. Varah Healthcare offers 1 to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Asunción,Mineral Mixture supplier in Asunción,Mineral Mixture exporter in Asunción,Third party manufacturing of mineral mixture in Asunción,Private label mineral mixture in Asunción";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Asunción</h1>
-                    <p class="vpro-product-subtitle">A Cow With a Bone in Her Mouth Is Asking Politely</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Measured Trough Feeding</p>
 
                     <div class="vpro-product-features">
-                        <p>She stands in the pasture chewing on something white, with a thoughtful look, and it is not gum. The grass had left something out, and she has noticed before you. For dairies, ranches, goat and sheep farms, dealers and importers that need a mineral mixture manufacturer in Asunción, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Phosphorus shortage is common on many tropical pastures, but the way cattle receive minerals is as important as the formula. A dairy trough and an open range lick need different products. For dairies, ranch stores, cattle, sheep and goat keepers, mills and importers that need a mineral mixture manufacturer in Asunción, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows, beef groups, goats and calves</li>
                             <li><i class="fas fa-check"></i> For pasture, silage, cane and crop residues</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Measured in feed; not a self-service salt lick</li>
+                            <li><i class="fas fa-check"></i> Measured in feed, not offered as an uncontrolled lick</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Translation From the Cow</h2>
-                    <p class="vpro-science-desc">Grammar simplified.</p>
+                    <h2 class="vpro-science-title">Factors That Change Mineral Intake</h2>
+                    <p class="vpro-science-desc">Check them before setting the dose.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bone in Mouth</h3>
-                                <p>Phosphorus may be short.</p>
+                                <h3>Water Salt</h3>
+                                <p>Cattle drinking saline water may refuse a salty mineral or take in too much sodium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Licking Soil</h3>
-                                <p>Salt, or something else, is missing.</p>
+                                <h3>Trough Access</h3>
+                                <p>Strong animals can take most of the mixture when space is limited.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Staring at You</h3>
-                                <p>The trough is empty again.</p>
+                                <h3>Concentrate</h3>
+                                <p>A commercial feed may already contain part of the daily requirement.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sample,<br>Subtract, Serve</h2>
+      <h2>Decide How It<br>Will Be Fed</h2>
       <p>
-        Every day at the same hour.
+        The delivery method comes before the order.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sample</h3>
+        <h3>Step 1: Trough</h3>
         <p>
-          Grass, water, and the lick in use.
+          Spread the daily group amount evenly through feed.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Subtract</h3>
+        <h3>Step 2: Pasture</h3>
         <p>
-          Need minus what is already there.
+          Ask a range nutritionist for a lick made to limit intake.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Weighed and mixed into feed.
+          Compare weekly use, animal number and body condition.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals on Red Soil and in the Dry Chaco</h2>
-                <p>Phosphorus shortage is an old acquaintance on tropical pastures, and ranchers here generally know it by name. A mineral mixture manufacturer in Asunción's market must therefore be exact. Grazing herds are normally supplied through a salt-based lick, formulated so that cattle limit themselves. Ours is a mixture to be weighed into feed. If you have a trough and a group that comes to it every day, we can talk. For three thousand head on open range you need another kind of product, and advice from a range nutritionist.</p>
-                <p>The composition stands as follows: 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with vitamins and lactobacillus. As a general guide a cow gets 40 to 50 grams a day, and a calf, goat or sheep 20 to 25. A dairy group of sixty would use up to three kilograms daily. Check it against the premix that's already in the concentrate.</p>
-                <p>Bone chewing can lead to botulism, and then the question is no longer about minerals. Remove bones and carcasses, vaccinate as your vet advises, and correct the diet. All three. Cattle are very thorough at finding the one that you left out.</p>
-                <p>In parts of the Chaco the water itself is salty. Animals might refuse a salty lick or take in too much sodium. Have the water tested before you design anything, since the well could be your largest mineral supplier.</p>
-                <p>Sheep call for the copper check. Bulls and rams on grain need calcium and phosphorus in proportion, with an eye on urinary stones. Keep bags off the ground, closed, away from ants and afternoon storms.</p>
-                <p>Learn the language. For a week every rider carries a small notebook titled dictionary, and puts down whatever cattle do with their mouths that isn't eating grass. Licks the post. Chews a bone. Eats bark. Drinks for a very long time. Tongue in the nostril, though that's nothing, it's only Tuesday. Beside each go the place, the group and the number of animals. On Saturday translate it together with the vet. In the south paddock bones, forty cows, all with calves: forage test, and clear away the remains. By the old well long drinking and no interest in salt: test the water. At the yard bark chewing: they're bored and want hay. Send off two samples and wait. When the results come, enter them in the last column. After a year you'll speak it quite fluently, though with an accent, at which the older cows will smile.</p>
-                <p>For milk read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for beef <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for calving dairy cows <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Weigh out mineral mixture for those who eat from a trough. Then gently take the bone away from her. She has made her point.</p>
+                <h2>Mineral Supply for Dairy Groups and Grazing Cattle</h2>
+                <p>This product is best suited to groups that can receive a measured amount in feed. A mineral mixture manufacturer in Asunción's market should make that clear to ranch buyers. Large herds on open pasture usually need a specially designed salt lick with controlled intake. Putting a concentrated mixture into an open trough can leave timid cows without enough while others eat too much.</p>
+                <p>The formula contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in every kilogram, together with vitamins and lactobacillus. General daily guidance is 40 to 50 grams per adult cow and 20 to 25 grams per calf, sheep or goat. Sixty adult dairy cows would therefore use about 2.4 to 3 kilograms a day.</p>
+                <p>Phosphorus-deficient cattle may grow slowly, breed poorly or chew bones. The same signs can come from low energy, parasites or another disease. Blood samples, pasture analysis and local history provide a better answer than appearance alone. Phosphorus is most useful when animals also receive enough energy and protein to grow.</p>
+                <p>Bone chewing exposes cattle to botulism. Remove remains from pastures and water points, ask the veterinarian about vaccination and correct the mineral supply. All three measures are needed in a risk area. Do not collect and grind unknown bones for feeding.</p>
+                <p>Well water in parts of the Chaco can contain a high amount of salt and other minerals. Test it before mixing sodium with the product or choosing a lick. Hot weather increases drinking, which also increases mineral intake from water. Provide better water when the result is outside the suitable range for livestock.</p>
+                <p>Check copper from all feeds before using a mineral for sheep. Dry dairy cows near calving may need a different ration because a calcium-rich mixture can be unsuitable at that stage. Male sheep and goats on grain also need a proper calcium to phosphorus ratio to reduce urinary stones.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk herds, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for beef systems and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows at calving. A mineral mixture is easiest to manage when it is weighed, mixed evenly and checked against water and feed analysis.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For trough-fed cattle and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Asunción</h2>
-                <p>Tell a mineral mixture supplier in Asunción how the animals are fed before how many there are. Trough, creep feeder, milking parlour or open range: only the first three suit a weighed product.</p>
-                <p>Attach water and forage tests and the label of the lick that's being used. Mineral mixture and lick together might be too much of a good thing.</p>
-                <p>Dairy cooperatives can plan by group and by month, in larger packs, with a dry store.</p>
-                <p>More of the vocabulary:</p>
+                <p>Tell us how the animals are fed before giving the head count. A mineral mixture supplier in Asunción needs to know whether they use a parlour, creep feeder, trough or open range point.</p>
+                <p>Mills can compare the formula with their current premix and concentrate. Mineral mixture must be included in the full calculation, especially when several branches use different basic feeds.</p>
+                <p>Keep troughs dry and move bags away from ants and storm water.</p>
+                <p>Products for complete ration planning:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk production.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with separate minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives and mills can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack under their name</a>.</p>
+                <p>Ranch suppliers and mills can review <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Asunción</h2>
-                <p>The importer must confirm mineral limits, vitamins, live bacteria and permitted species. If you need a mineral mixture exporter in Asunción, describe feeding method, water and present supplement.</p>
-                <p>What comes after is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which word was new to you? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Local registration should consider nutrient levels, vitamins, the live culture and directions. When asking for a mineral mixture exporter in Asunción, attach the current feed label and a water test if available.</p>
+                <p>Pallet and document details are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare the formula with your ration, <a href="../contact-us.php" title="Contact Us">send your data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can this be put out as a free-choice lick?</span>
+                        <span>Can this product be used as a free-choice range lick?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is meant to be weighed into feed. Range licks need salt levels designed to control intake, so ask a range nutritionist.</p>
+                        <p>It is intended for measured feeding. A range nutritionist should design a lick with suitable salt and controlled intake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do cattle chew bones?</span>
+                        <span>Why might cattle chew old bones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often because phosphorus is low. Remove the bones, vaccinate against botulism on advice and correct the diet.</p>
+                        <p>Phosphorus shortage is one common reason. Remove the bones, review the diet and discuss botulism vaccination with a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a dairy group of sixty need?</span>
+                        <span>How much do sixty dairy cows need each day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Up to about 3 kg daily at 50 g each. A mineral mixture supplier in Asunción should first count the minerals in the concentrate.</p>
+                        <p>About 2.4 to 3 kilograms by the general guide. A mineral mixture supplier in Asunción should first subtract minerals already in the concentrate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does salty water matter?</span>
+                        <span>Does salty water affect mineral feeding?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, it changes salt and total mineral intake. Contact us as a mineral mixture exporter in Asunción with a water test.</p>
+                        <p>Yes. It changes sodium and total mineral intake. Contact us as a mineral mixture exporter in Asunción with the water analysis.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can this be put out as a free-choice lick?",
+      "name": "Can this product be used as a free-choice range lick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is meant to be weighed into feed. Range licks need salt levels designed to control intake, so ask a range nutritionist."
+        "text": "It is intended for measured feeding. A range nutritionist should design a lick with suitable salt and controlled intake."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do cattle chew bones?",
+      "name": "Why might cattle chew old bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often because phosphorus is low. Remove the bones, vaccinate against botulism on advice and correct the diet."
+        "text": "Phosphorus shortage is one common reason. Remove the bones, review the diet and discuss botulism vaccination with a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a dairy group of sixty need?",
+      "name": "How much do sixty dairy cows need each day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Up to about 3 kg daily at 50 g each. A mineral mixture supplier in Asunción should first count the minerals in the concentrate."
+        "text": "About 2.4 to 3 kilograms by the general guide. A mineral mixture supplier in Asunción should first subtract minerals already in the concentrate."
       }
     },
     {
       "@type": "Question",
-      "name": "Does salty water matter?",
+      "name": "Does salty water affect mineral feeding?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, it changes salt and total mineral intake. Contact us as a mineral mixture exporter in Asunción with a water test."
+        "text": "Yes. It changes sodium and total mineral intake. Contact us as a mineral mixture exporter in Asunción with the water analysis."
       }
     }
   ]

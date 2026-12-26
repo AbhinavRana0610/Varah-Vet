@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Asunción | Varah Healthcare";
-  $description = "Calcium liquid from India for Asunción dairies, cooperatives, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3, B12.";
+  $description = "Calcium liquid from India for Asunción dairies, cooperatives, vets, egg farms and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Asunción,Calcium Liquid supplier in Asunción,Calcium Liquid exporter in Asunción,Third party manufacturing of calcium liquid in Asunción,Private label calcium liquid in Asunción";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Asunción</h1>
-                    <p class="vpro-product-subtitle">Crickets, a Lantern, and Two Front Feet</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Dairy Cows and Labelled Use in Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>The night is as warm as a bath. Behind the milking shed a lantern swings from a branch, thousands of insects are reading by it, and beneath stands a cow who wishes everyone would go away. For dairies, cooperatives, layer farms and importers that need a calcium liquid manufacturer in Asunción, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A fresh cow that looks weak on a hot day may have heat stress, low calcium or another illness. The correct response depends on an examination, not on guesswork. For dairies, cooperatives, vets, egg farms and importers that need a calcium liquid manufacturer in Asunción, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For high-yielding cows on a vet's list</li>
                             <li><i class="fas fa-check"></i> For layers under label directions</li>
                             <li><i class="fas fa-check"></i> Calcium Gold 6000 mg, Xtrapower 3000 mg per 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, stored in the shade</li>
+                            <li><i class="fas fa-check"></i> Available from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Lantern</h2>
-                    <p class="vpro-science-desc">Look, but do not crowd her.</p>
+                    <h2 class="vpro-science-title">Separate Heat Stress From Milk Fever</h2>
+                    <p class="vpro-science-desc">Similar weakness can have different causes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Two Feet and a Nose</h3>
-                                <p>The right way up. Breathe out.</p>
+                                <h3>Heat Stress</h3>
+                                <p>Fast breathing and drooling often affect several cows in the same area.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>One Foot Only</h3>
-                                <p>Something is folded. Call.</p>
+                                <h3>Milk Fever</h3>
+                                <p>Cold ears, wobbling or a turned neck may appear soon after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Nothing After an Hour</h3>
-                                <p>Also call.</p>
+                                <h3>Other Illness</h3>
+                                <p>Fever, infection, injury or pain also needs a full veterinary check.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shade,<br>Water, Watch</h2>
+      <h2>Use a Written<br>Fresh-Cow Plan</h2>
       <p>
-        Even at midnight.
+        Every worker should know the emergency number.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shade</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          For tomorrow. The sun will be back.
+          Identify risk cows and review the final three weeks of feed.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Buckets of it, near her head.
+          Confirm that the cow stands, reacts, eats and swallows.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Afterwards</h3>
         <p>
-          Ears, eyes, legs, appetite.
+          Watch appetite, movement and milk, then complete the record.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calcium and Calving in the Heat</h2>
-                <p>A hot cow lies down a lot, breathes fast and looks miserable, and so does a cow who's running out of calcium. A calcium liquid manufacturer in Asunción's market should help people to tell one from the other rather than reach for a bottle. Heat improves with shade, wind and water. Low calcium shows in weak legs, cold ears on a hot night, a dry nose and a turned-in neck, and then the vet is needed.</p>
-                <p>Have cows at risk listed beforehand by a vet: older ones, heavy milkers, those who went down last time. If a listed cow is up, alert and swallowing, follow the plan and the label. If she isn't, put nothing in her mouth. Prop her on her chest, shade her and don't leave her.</p>
-                <p>Beef cows on the range seldom belong on that list. If one can't get up after calving, think of nerve injury, thinness, botulism or bad luck, and get a vet's opinion. She doesn't need a guess that comes with a funnel.</p>
-                <p>Lick troughs before calving should be reviewed. What suits a grazing herd isn't automatically right for a dairy cow three weeks from her date. A nutritionist can plan the dry-cow diet for less than you'd lose in a single night.</p>
-                <p>For layers begin with coarse lime, hen age, feed intake and heat. Calcium Gold has 6000 mg in 100 ml and Xtrapower 3000 mg. Keep both out of the pick-up, where they'd be cooked by lunchtime.</p>
-                <p>Play the crickets. They stop chirping when somebody walks past, so each silence means something's happened. Make a rule out of it for the calving night: the watcher sits still at a distance, and every time the crickets fall silent looks at the cow, looks at the clock and writes one line. Ten twenty, tail up. Eleven five, water bag. Eleven thirty, two feet, one nose, crickets most impressed. After birth they'll start up again, and that's precisely when people go to bed. Don't. Stay for another hour of concert. She should get up, lick, drink and take an interest in food. If she's still down when the moon reaches the water tower, stop writing and telephone. The morning milker finds the sheet with twelve lines on it, and knows more than he'd have learned from an hour's talk. Only the last one is hard to read. A beetle landed on it.</p>
-                <p>From here go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, for eggs, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Close the calcium liquid firmly, since ants like the sweetness. Then blow out the lantern. A thousand readers will be disappointed.</p>
+                <h2>Calcium Support for Dairy Herds in a Hot Climate</h2>
+                <p>High-yielding older cows need the closest observation in the days around calving. A calcium liquid manufacturer in Asunción's market should ask for lactation number, milk yield and earlier milk fever before discussing drums. Routine dosing of every cow uses product without improving the transition diet. The herd veterinarian can prepare a list of animals that may benefit.</p>
+                <p>Range beef cows are less likely to suffer from classic milk fever than high-yielding dairy cows. When one cannot rise after calving, nerve damage, hip injury, thinness, infection or botulism may be responsible. Do not assume that calcium is the answer. Provide shade, safe footing and veterinary care.</p>
+                <p>A suitable cow for oral calcium is alert, standing and able to swallow. Give small amounts through the side of the mouth and allow time between swallows. The label states the dose and interval. Stop immediately if she coughs, shakes violently or appears unable to control her tongue.</p>
+                <p>Never put liquid into a cow that is lying down or dull. It can enter her lungs. Support her on her breastbone, protect her from strong sun and turn her as directed until the veterinarian arrives. Intravenous calcium can disturb the heart and must be given with proper monitoring.</p>
+                <p>The final dry period needs its own ration. Lucerne, a calcium-rich lick or fresh-cow concentrate may be unsuitable at that time. A nutritionist should balance calcium, phosphorus, potassium and magnesium, with clean water and shade always available. Changes should be completed gradually before the expected calving date.</p>
+                <p>In every 100 ml, Calcium Gold supplies 6000 mg calcium and Calcium Xtrapower supplies 3000 mg. Both products contain Shatavari, Jivanti, phosphorus, vitamin D3 and vitamin B12. In layers, first check feed intake, limestone, age and heat, then consider the liquid only if the label names hens.</p>
+                <p>For related planning, visit <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid can support selected standing animals, while correct dry-cow feeding and prompt veterinary care remain more important.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Asunción</h2>
-                <p>Cooperatives can collect the number of listed cows by month from their vets. A calcium liquid supplier in Asunción may then plan one shared stock, cool and in date, for all of the members.</p>
-                <p>Shops ought to ask dairy or beef before they sell. Calcium liquid for a healthy range cow is mostly a donation.</p>
-                <p>Layer farms should give house temperature and water use, because hens drink twice as much in January and the dose follows the water.</p>
-                <p>When the crickets resume:</p>
+                <p>Cooperatives can provide expected calvings, number of risk cows and past cases by month. A calcium liquid supplier in Asunción can use this to discuss pack size without encouraging excess stock.</p>
+                <p>A veterinary shop should ask whether the buyer keeps dairy or beef cattle. Calcium liquid is rarely a routine need for healthy range cows after calving.</p>
+                <p>Do not leave bottles in parked vehicles or direct sunlight.</p>
+                <p>Products for calving and laying plans:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily balance.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Cooperatives may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium line of their own</a>.</p>
+                <p>Cooperatives may choose <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle carrying their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Asunción</h2>
-                <p>Ask the authority about species, herbs, strength and claims for each version. If you need a calcium liquid exporter in Asunción, state how many listed cows and layers you wish to cover.</p>
-                <p>The next steps are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What does your last line say? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks herbal ingredients, vitamins, species and registration before the liquid is offered for sale. If you need a calcium liquid exporter in Asunción, ask for composition, closure and carton details together.</p>
+                <p>Read about moisture and heat protection under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing</a>.</p>
+                <p>To discuss either strength, <a href="../contact-us.php" title="Contact Us">send your enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How can I tell heat stress from low calcium?</span>
+                        <span>How can heat stress and low calcium be told apart?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Shade and water ease heat. Weakness, staggering, cold ears or a turned neck after calving call for a vet at once.</p>
+                        <p>Heat stress often affects several cows and improves with cooling. Weakness around calving needs prompt veterinary assessment, as both can occur together.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do beef cows need calcium after calving?</span>
+                        <span>Do beef cows need calcium after every calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely as routine. A beef cow that cannot rise needs an examination, since many other causes are possible.</p>
+                        <p>No, routine use is rarely justified. A beef cow that cannot stand needs examination for several possible causes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How should a cooperative store it?</span>
+                        <span>How should a cooperative store calcium liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Shaded, dated and in one known place. A calcium liquid supplier in Asunción can advise on quantity and shelf life.</p>
+                        <p>Keep it shaded, dated and tightly closed. A calcium liquid supplier in Asunción can advise on quantity and label storage limits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does the dose for layers change in summer?</span>
+                        <span>Should the layer dose change in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water intake rises, so recalculate by label. Contact us as a calcium liquid exporter in Asunción with litres per thousand birds.</p>
+                        <p>Water intake may rise, so a poultry adviser should calculate the dose. Contact us as a calcium liquid exporter in Asunción for label information.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How can I tell heat stress from low calcium?",
+      "name": "How can heat stress and low calcium be told apart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shade and water ease heat. Weakness, staggering, cold ears or a turned neck after calving call for a vet at once."
+        "text": "Heat stress often affects several cows and improves with cooling. Weakness around calving needs prompt veterinary assessment, as both can occur together."
       }
     },
     {
       "@type": "Question",
-      "name": "Do beef cows need calcium after calving?",
+      "name": "Do beef cows need calcium after every calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely as routine. A beef cow that cannot rise needs an examination, since many other causes are possible."
+        "text": "No, routine use is rarely justified. A beef cow that cannot stand needs examination for several possible causes."
       }
     },
     {
       "@type": "Question",
-      "name": "How should a cooperative store it?",
+      "name": "How should a cooperative store calcium liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shaded, dated and in one known place. A calcium liquid supplier in Asunción can advise on quantity and shelf life."
+        "text": "Keep it shaded, dated and tightly closed. A calcium liquid supplier in Asunción can advise on quantity and label storage limits."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the dose for layers change in summer?",
+      "name": "Should the layer dose change in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water intake rises, so recalculate by label. Contact us as a calcium liquid exporter in Asunción with litres per thousand birds."
+        "text": "Water intake may rise, so a poultry adviser should calculate the dose. Contact us as a calcium liquid exporter in Asunción for label information."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Santiago | Varah";
-  $description = "Dairy cattle feed supplements supplier in Santiago: Varah Healthcare, India, offers energy, calcium and udder items for dairies, co-ops and vets.";
+  $description = "Dairy cattle feed supplements manufacturer in Santiago: Varah Healthcare, India, offers energy, calcium, udder and breeding items for farms and co-ops.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Santiago,Dairy Cattle Feed Supplements supplier in Santiago,Dairy Cattle Feed Supplements exporter in Santiago,Third party manufacturing of dairy cattle feed supplements in Santiago,Private label dairy cattle feed supplements in Santiago";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Santiago</h1>
-                    <p class="vpro-product-subtitle">A Tall Glass, a Dried Peach That Has Been Swimming in Syrup All Night, and Cooked Wheat Right Up to the Top, Eaten With a Spoon</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Southern Pasture Herds and Housed Central Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>From a cart, in January, in thirty-four degrees. Is it a drink? Is it lunch? You begin with the spoon, then you drink, then you spoon again, and at the end there's the peach stone, you turn that over in your mouth until the bus comes. The wheat was cooked in the morning. The peach was dried the summer before last. Leave out one of the three and people ask for their money back. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Santiago, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Chile has seasonal grazing dairies in the wet south and more intensive housed herds in warmer central areas. Both need good forage, but their risks appear at different times. For dairy farms, co-ops, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Santiago, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For southern grazing herds, housed herds and small cheese dairies</li>
                             <li><i class="fas fa-check"></i> For ryegrass, clover, maize silage, hay, beet and concentrate</li>
                             <li><i class="fas fa-check"></i> For spring calving, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Syrup, wheat, peach. All three</li>
+                            <li><i class="fas fa-check"></i> Separate advice for grazing and housed herds</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Cart, in the Heat</h2>
-                    <p class="vpro-science-desc">With a spoon, please.</p>
+                    <h2 class="vpro-science-title">Milk Records and Possible Feed Questions</h2>
+                    <p class="vpro-science-desc">A change in one figure needs further checks.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Syrup</h3>
-                                <p>Spring grass. Sweet, and quickly gone.</p>
+                                <h3>Lower Fat</h3>
+                                <p>Review pasture fibre, concentrate per meal and time spent eating.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wheat</h3>
-                                <p>Silage, fibre. It gives her hold.</p>
+                                <h3>Lower Protein</h3>
+                                <p>Check total energy intake, forage quality and stage of lactation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Peach</h3>
-                                <p>Body reserves, dried off last season.</p>
+                                <h3>Uneven Yield</h3>
+                                <p>Compare water access, health, heat and differences between groups.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Soak,<br>Cook, Fill</h2>
+      <h2>Follow Cows<br>Through the Season</h2>
       <p>
-        Overnight.
+        Body condition connects each stage.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Soak</h3>
+        <h3>Step 1: Autumn</h3>
         <p>
-          Get the dry cow ready in good time.
+          Assess cows before drying off and plan winter forage.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cook</h3>
+        <h3>Step 2: Calving</h3>
         <p>
-          Have fibre and energy to hand.
+          Manage minerals, feed changes and close observation.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Spring Grazing</h3>
         <p>
-          Then let the grass flow over it.
+          Balance young pasture with fibre, energy and safe grazing times.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There Any Wheat in Yours?</h2>
-                <p>In September in the south it's all syrup. A dairy cattle feed supplements manufacturer in Santiago's market knows those herds: they calve, they go out into lush ryegrass, the milk shoots up, the dung's like soup, and in week six the fat drops, and hardly one's in heat. There's no wheat in that glass.</p>
-                <p>So a few kilos of hay or silage before they go out, maize for energy, concentrate shared out by milk, after three weeks of getting used to it. Check magnesium in cool wet weather.</p>
-                <p>The peach is body condition at dry-off: three to three and a quarter, neither a barrel nor a rack.</p>
-                <p>Protected fat can be worth it for high yielders, some weeks from calving. Do the sums against the milk price, they pay here by solids.</p>
-                <p>In the middle region with housed cows: heat in January, shade, fans, water, feed at night.</p>
-                <p>Udder: teats, liners, a test before antibiotics, with a vet. Our udder item's feed, no treatment.</p>
-                <p>Spoon it. On the garden table there are seven glasses, the uncle's serving. He's poured in syrup, to the brim, golden, gorgeous. The nephew drinks it straight off. Another! After the third he's running round the shed. After the fourth he's lying underneath it. Hold my tummy, he says. That was the second week of October, says the vet. Out with it, start again. Wheat, says the grandmother, that has to have been cooking since this morning. Has it? The uncle looks into the sky. The girl has. Three spoonfuls into the glass. Then syrup, up to there. And the peach? He's got a fresh one, he squeezes it in, squelch. No, a dried one, it had to be laid down last autumn, that's when she wasn't giving milk, that's when nobody was looking. The girl's got a jar full of those too. Now for the two big ones that give the most there's a teaspoon of something on top, for ten weeks, it says. The nephew spoons, drinks, spoons, and sits still on his chair. For an hour. The uncle's still got the stone in his cheek. There's a cart by the bus station that's only there from December to February. Nobody knows what the man does for the rest of the year. A woman asked him that once, over her glass. He pointed at the peach.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Out to grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the teaspoon on top. What did you lay down last autumn?</p>
+                <h2>Dairy Feeding on Pasture and in Barns</h2>
+                <p>Southern pasture can grow quickly after winter, just as many cows reach early lactation. Young ryegrass has plenty of water and protein but may contain too little effective fibre. A dairy cattle feed supplements manufacturer in Santiago's market should ask about pasture height, hay, silage and concentrate per milking. Milk fat gives one useful sign, although it cannot identify the cause alone.</p>
+                <p>Introduce spring pasture over two to three weeks. Feed some hay or silage before grazing and divide concentrate into smaller meals. Magnesium needs attention during cool, wet periods, particularly on heavily fertilised grass. A cow that trembles, falls or has convulsions may have grass tetany and needs an emergency veterinary visit.</p>
+                <p>Body condition should be checked before cows are dried off. A medium score of around 3 to 3.25 on a five-point scale is a common target at calving. Very fat cows are more likely to eat poorly and develop ketosis. Thin cows have fewer reserves for milk and breeding.</p>
+                <p>High-yielding cows may use protected fat during early lactation, provided the basic ration has enough fibre and protein. Compare the cost with the value of milk solids and body condition. Fat should be introduced under a nutritionist's advice, and we do not promise a fixed rise in either milk fat or yield.</p>
+                <p>Central herds can suffer during hot, dry afternoons. Provide shade, moving air, clean water and fresh feed in cooler hours. Long waiting times at milking add to heat stress. Housed cows also need dry beds, enough feeding space and a ration that cannot be sorted easily.</p>
+                <p>Clean liners, suitable vacuum, teat dipping and bacterial testing form the base of mastitis control. Our udder product is a feed supplement, not an antibiotic. Uterine and breeding products should be considered only after a veterinarian has checked infection, body condition and service timing.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to compare daily nutrients, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows near calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> during a feed change. Dairy cattle feed supplements bring more value when milk, forage and health records are reviewed together.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to grazing and housed herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Santiago</h2>
-                <p>Condition at calving, fat and protein, kilos of hay before turnout: a dairy cattle feed supplements supplier in Santiago spoons those out first. Litres, breed, system.</p>
-                <p>Co-ops could look at tank results together with the field adviser. Dairy cattle feed supplements then go where the fat's falling.</p>
-                <p>Cool. Fat cakes in a January shed.</p>
-                <p>From the same cart:</p>
+                <p>Please include region, housing or grazing system, calving months, milk solids and present ration. A dairy cattle feed supplements supplier in Santiago can then discuss an item for a defined cow group.</p>
+                <p>Co-ops can compare results from farms with similar pasture. Dairy cattle feed supplements should be tested through records and not selected only because a neighbouring herd uses them.</p>
+                <p>Store liquids at the labelled temperature and close powder packs promptly.</p>
+                <p>Products for different dairy stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops could fill <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a glass of their own</a>.</p>
+                <p>Dairy groups may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own branded supplement</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Santiago</h2>
-                <p>Fat source, registration, Spanish text: the importer clears it. If you need a dairy cattle feed supplements exporter in Santiago, plan in March for the calvings of July to September.</p>
-                <p>With a long spoon: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>All three? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs to review animal-derived materials, additives, plant ingredients and claims. If you need a dairy cattle feed supplements exporter in Santiago, state which item is required and whether the farms graze or feed indoors.</p>
+                <p>Shipping files are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss a co-op or farm group, <a href="../contact-us.php" title="Contact Us">send your dairy data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why does milk fat fall in spring?</span>
+                        <span>Why can milk fat fall during spring grazing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Lush grass has little fibre. Offer hay or silage before grazing, and limit grain per meal.</p>
+                        <p>Young pasture may provide too little effective fibre. Review hay, silage, grazing time and the amount of concentrate fed at each meal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What condition should a cow calve in?</span>
+                        <span>What body condition is suitable at calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About three to three and a quarter out of five. Fat cows fall ill more often, thin ones milk less.</p>
+                        <p>A medium score of about 3 to 3.25 out of five is a common target. Your adviser may set a more precise goal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does protected fat pay on grass?</span>
+                        <span>Does protected fat always pay on pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sometimes for high yielders. A dairy cattle feed supplements supplier in Santiago should do the sums with solids prices.</p>
+                        <p>No. A dairy cattle feed supplements supplier in Santiago should compare milk solids, body condition, ration and product cost first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a data sheet in Spanish?</span>
+                        <span>Can you provide technical information in Spanish?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It's prepared from the approved text. Contact us as a dairy cattle feed supplements exporter in Santiago.</p>
+                        <p>Draft content can be prepared for approval by your importer. Contact us as a dairy cattle feed supplements exporter in Santiago with the item name.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why does milk fat fall in spring?",
+      "name": "Why can milk fat fall during spring grazing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lush grass has little fibre. Offer hay or silage before grazing, and limit grain per meal."
+        "text": "Young pasture may provide too little effective fibre. Review hay, silage, grazing time and the amount of concentrate fed at each meal."
       }
     },
     {
       "@type": "Question",
-      "name": "What condition should a cow calve in?",
+      "name": "What body condition is suitable at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About three to three and a quarter out of five. Fat cows fall ill more often, thin ones milk less."
+        "text": "A medium score of about 3 to 3.25 out of five is a common target. Your adviser may set a more precise goal."
       }
     },
     {
       "@type": "Question",
-      "name": "Does protected fat pay on grass?",
+      "name": "Does protected fat always pay on pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sometimes for high yielders. A dairy cattle feed supplements supplier in Santiago should do the sums with solids prices."
+        "text": "No. A dairy cattle feed supplements supplier in Santiago should compare milk solids, body condition, ration and product cost first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a data sheet in Spanish?",
+      "name": "Can you provide technical information in Spanish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's prepared from the approved text. Contact us as a dairy cattle feed supplements exporter in Santiago."
+        "text": "Draft content can be prepared for approval by your importer. Contact us as a dairy cattle feed supplements exporter in Santiago with the item name."
       }
     }
   ]

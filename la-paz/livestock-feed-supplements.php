@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in La Paz | Varah";
-  $description = "Livestock feed supplement range from India for La Paz sheep, goat and cattle keepers, producer groups, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for La Paz sheep, goat and cattle keepers, vets and importers from Varah Healthcare, India: rumen, bloat and iron support.";
   $keyword = "Livestock Feed Supplements manufacturer in La Paz,Livestock Feed Supplements supplier in La Paz,Livestock Feed Supplements exporter in La Paz,Third party manufacturing of livestock feed supplements in La Paz,Private label livestock feed supplements in La Paz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in La Paz</h1>
-                    <p class="vpro-product-subtitle">Potatoes Are Laid Out in the Frost, Trodden On, and Keep for Ten Years</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support Through the Highland Year</p>
 
                     <div class="vpro-product-features">
-                        <p>In June, when the nights are coldest, families spread their harvest on the grass. Frost by night, sun by day, and in the morning everyone walks over them barefoot and presses the water out. What's left is black, light as cork, and will feed somebody a decade from now. For sheep, goat and cattle keepers, producer groups, vets and importers that need a livestock feed supplement manufacturer in La Paz, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep and cattle on the Altiplano move from green summer grazing to coarse bunch grass, stubble and stored hay. Valley animals face other changes, including fresh lucerne and more ticks. For sheep, goat and cattle keepers, producer groups, vets and importers that need a livestock feed supplement manufacturer in La Paz, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep, goats, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For bunch grass, barley, oats, stubble and valley fodder</li>
-                            <li><i class="fas fa-check"></i> For the dry months, frost, transport and wet alfalfa</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For dry months, frost, transport and wet lucerne</li>
+                            <li><i class="fas fa-check"></i> For planned feed changes and difficult months</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Frosty Grass</h2>
-                    <p class="vpro-science-desc">Shoes off.</p>
+                    <h2 class="vpro-science-title">Three Periods That Need Planning</h2>
+                    <p class="vpro-science-desc">Look ahead by season.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Frost</h3>
-                                <p>Make use of the season.</p>
+                                <h3>First Green Growth</h3>
+                                <p>Hungry animals may scour or bloat when they leave dry feed too quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Feet</h3>
-                                <p>Work, done in time.</p>
+                                <h3>Frost Months</h3>
+                                <p>Grass loses protein, and pregnant ewes begin to use body reserves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sack</h3>
-                                <p>Stores. Better than any tin.</p>
+                                <h3>Transport</h3>
+                                <p>Animals moved between valley and highland face new air, feed and parasites.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Spread,<br>Tread, Store</h2>
+      <h2>Make Every<br>Change Gradual</h2>
       <p>
-        In June.
+        The rumen needs days, and sometimes weeks.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Spread</h3>
+        <h3>Step 1: Keep Fibre</h3>
         <p>
-          Count what there is.
+          Offer hay or clean straw before and during the change.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tread</h3>
+        <h3>Step 2: Add Slowly</h3>
         <p>
-          Preserve it while you can.
+          Increase the new feed in small steps over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Store</h3>
+        <h3>Step 3: Check Daily</h3>
         <p>
-          Share it out by the month.
+          Look at the left flank, dung, appetite and chewing.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Has Stored, Has</h2>
-                <p>People who invented a way of keeping potatoes for ten years needn't be told about keeping stores. A livestock feed supplement manufacturer in La Paz's market would like to see the same with fodder: barley and oats, cut in March, dried, covered, weighed. If the store's empty in September, no yeast in the world will help a rumen.</p>
-                <p>With coarse bunch grass and straw, protein's scarce. Some alfalfa hay or a bit of cake makes the grass usable in the first place. A rumen product comes third, for a feed change, transport down into the valley, or the first weeks on something new.</p>
-                <p>The first green after the rains, and above all wet alfalfa, blows sheep and cattle up. Hay first, short grazing, dew gone. The 100 ml bottle's for mild bloat by its label. Gasping and tight: vet, now.</p>
-                <p>When sheep or cattle go up from the valleys, give them weeks to get used to the air. In the other direction ticks and heat are waiting for animals which know neither.</p>
-                <p>Check copper for sheep. Llamas and alpacas aren't on the labels.</p>
-                <p>Tread potatoes. If there's frost, do it outside, and if there isn't, a freezer drawer will do as a start. Lay out thirty of them on a cloth, and every one's a week of the year in which there's too much: green barley in February, stubble in April, the surplus from the market. The family takes off its shoes. It's cold as hell. You tread, squelch, the water's running between your toes, and with every one somebody calls out what's to become of it: hay, silage in a barrel, dried leaves, sold in time for barley. When you've finished, they're lying there small and wrinkled and there aren't many of them any more. That's right, water weighs a lot. Now set out twelve bowls, the months, and share them out. January to May gets none, they've got it green. June one. July two. August, September, October, four each, for that's when the wind whistles across the grass and there's nothing on it. November: oh, there's only one left. Who'd have thought that November would be so long? So tread out ten more, or sell two sheep in August, while they've still got weight. This is the moment at which you all go quiet, with blue feet. Put a small stone in the September bowl for a rumen product, if you'd like to try it, next to the four potatoes, not in their place. Then into the kitchen, feet in warm water. Grandmother's cooking soup from potatoes that are older than the youngest granddaughter. You taste nothing but potato and a bit of time.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's the stone in the bowl. How full's September?</p>
+                <h2>Fodder, Rumen Health and Seasonal Stress</h2>
+                <p>The best time to prepare for September is the forage harvest. A livestock feed supplement manufacturer in La Paz's market should first ask how much barley hay, oat hay and lucerne is in store. As a rough guide, a sheep eats about one kilogram of dry feed each day, with more or less according to size and condition. Ten sheep can therefore need around 900 kilograms for three months.</p>
+                <p>Dry bunch grass gives fibre but very little protein. Rumen microbes work poorly on it unless some protein is supplied from lucerne hay or another suitable feed. Yeast, enzymes or herbs may support digestion during a change. They do not turn straw into a complete ration.</p>
+                <p>When the first rains bring new growth, let animals eat dry fodder in the morning and allow only short grazing at first. Wet young lucerne deserves extra caution. The 100 ml bloat product is for mild cases under its label and veterinary advice. A tight flank with laboured breathing is an emergency.</p>
+                <p>Pregnant ewes should be sorted by body condition about six weeks before lambing. Thin ewes and those carrying twins need better hay and possibly a measured concentrate. Sudden loss of appetite, weakness or poor vision late in pregnancy may indicate a serious energy shortage, so call a veterinarian the same day.</p>
+                <p>Movement between altitudes is demanding. Animals travelling uphill need quiet handling and time to adapt. Those going down to warm valleys may meet ticks and diseases for the first time. Ask a veterinarian about tests, vaccination and tick control before the truck is booked. Provide water and hay after unloading, before any rich feed.</p>
+                <p>Copper intake must be added up for sheep, including minerals, concentrate and any drench. Do not assume that an item for cattle is suitable for them. Llamas and alpacas also need separate advice and may receive a product only where its label names them.</p>
+                <p>For daily minerals, see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Animals recovering from illness are covered under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should support a defined change and then be reviewed, while stored forage remains the main protection.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in La Paz</h2>
-                <p>Tell a livestock feed supplement supplier in La Paz about altitude, species, numbers, stores in June, and the animals' movements over the year.</p>
-                <p>Producer groups can order together in autumn. A livestock feed supplement that comes in December has missed the lean months.</p>
-                <p>Small, light packs suit people who carry them home.</p>
-                <p>From the store:</p>
+                <p>A livestock feed supplement supplier in La Paz will need the species, average weight, altitude, fodder stock and expected feed change. The month matters too, since orders must allow for sea and road transport.</p>
+                <p>Producer groups can combine their needs before the dry season. Each livestock feed supplement should still be divided into packs that one household can carry, store and finish in time.</p>
+                <p>Protect herbs, enzymes and yeast from damp and direct sun.</p>
+                <p>Products for sheep, goat and cattle keepers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Producer groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dry-season pack of their own</a>.</p>
+                <p>Groups with many members can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in La Paz</h2>
-                <p>Strains, herbs, species, registration and label are cleared by the importer. If you need a livestock feed supplement exporter in La Paz, send us your twelve bowls.</p>
-                <p>On the next field you'll find <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Are your feet warm again? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and plant extracts may each need separate review by the importer. If you need a livestock feed supplement exporter in La Paz, ask for the exact composition before planning the season.</p>
+                <p>The order of work is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss a feed change or producer group, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much hay do ten sheep need for the lean months?</span>
+                        <span>How much hay do ten sheep need for three months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rough guide one kilo each a day, so about nine hundred kilos for three months. Adjust it with your adviser.</p>
+                        <p>About 900 kilograms at one kilogram each per day. Body size, wastage and hay quality can change the figure.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does yeast help with coarse bunch grass?</span>
+                        <span>Can yeast make coarse grass a better feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps a little, if protein is supplied as well. A livestock feed supplement supplier in La Paz should talk about that first.</p>
+                        <p>It may support the rumen a little, but protein is usually the first need. Good lucerne hay can help to supply it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can the products be used for llamas?</span>
+                        <span>Can one product be used for cattle and llamas?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, not unless the label names them. A camelid vet has to decide.</p>
+                        <p>Only where the label names both. A livestock feed supplement supplier in La Paz should refer camelid questions to a specialist veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should we order for the dry season?</span>
+                        <span>When should a dry-season order be planned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In March or April, given the long way. Contact us as a livestock feed supplement exporter in La Paz with numbers.</p>
+                        <p>Several months ahead, since registration, freight and transit take time. Contact us as a livestock feed supplement exporter in La Paz with your numbers.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much hay do ten sheep need for the lean months?",
+      "name": "How much hay do ten sheep need for three months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rough guide one kilo each a day, so about nine hundred kilos for three months. Adjust it with your adviser."
+        "text": "About 900 kilograms at one kilogram each per day. Body size, wastage and hay quality can change the figure."
       }
     },
     {
       "@type": "Question",
-      "name": "Does yeast help with coarse bunch grass?",
+      "name": "Can yeast make coarse grass a better feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps a little, if protein is supplied as well. A livestock feed supplement supplier in La Paz should talk about that first."
+        "text": "It may support the rumen a little, but protein is usually the first need. Good lucerne hay can help to supply it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can the products be used for llamas?",
+      "name": "Can one product be used for cattle and llamas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, not unless the label names them. A camelid vet has to decide."
+        "text": "Only where the label names both. A livestock feed supplement supplier in La Paz should refer camelid questions to a specialist veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "When should we order for the dry season?",
+      "name": "When should a dry-season order be planned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In March or April, given the long way. Contact us as a livestock feed supplement exporter in La Paz with numbers."
+        "text": "Several months ahead, since registration, freight and transit take time. Contact us as a livestock feed supplement exporter in La Paz with your numbers."
       }
     }
   ]

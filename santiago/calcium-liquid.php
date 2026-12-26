@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Santiago | Varah Healthcare";
-  $description = "Calcium liquid from India for Santiago dairies, egg farms, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Santiago dairies, vets, egg farms, wholesalers and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Santiago,Calcium Liquid supplier in Santiago,Calcium Liquid exporter in Santiago,Third party manufacturing of calcium liquid in Santiago,Private label calcium liquid in Santiago";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Santiago</h1>
-                    <p class="vpro-product-subtitle">On the Island in the Middle of the Ocean They Say the Stone Giants Walked by Themselves, and With Three Ropes It Turns Out They Can</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Xtrapower for Calving Plans and Labelled Use in Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Everybody used to think of rollers, sledges, thousands of slaves. The old people shook their heads: they walked. Nobody listened. Then a few researchers cast one in concrete, four tonnes. A rope left, a rope right, one behind. Heave, ho. It leaned over, swung round, and took a step. Like a fridge that you're moving by yourself. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Santiago, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Many southern dairy herds calve during a busy period in late winter and early spring. Staff need to identify risk cows before the busiest weeks begin. For dairies, vets, egg farms, wholesalers and importers that need a calcium liquid manufacturer in Santiago, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> As long as it stands, it can walk</li>
+                            <li><i class="fas fa-check"></i> Order planned well before the calving season</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Rope in Your Hand</h2>
-                    <p class="vpro-science-desc">Heave. Ho.</p>
+                    <h2 class="vpro-science-title">Milk Fever or Grass Tetany</h2>
+                    <p class="vpro-science-desc">Both conditions need prompt veterinary care.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Left and Right</h3>
-                                <p>Magnesium and dry-cow feed. A balance.</p>
+                                <h3>Milk Fever</h3>
+                                <p>Usually appears close to calving, with weakness, cold ears and reduced awareness.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rope Behind</h3>
-                                <p>Calcium, for the wobbly moment.</p>
+                                <h3>Grass Tetany</h3>
+                                <p>Low magnesium may cause excitement, trembling, falling and convulsions.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>On Its Face</h3>
-                                <p>Down. Then ropes are no use. Vet.</p>
+                                <h3>Mixed Problems</h3>
+                                <p>Some cows have more than one mineral disorder or an infection at the same time.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rope,<br>Rock, Step</h2>
+      <h2>Organise the<br>Calving Shift</h2>
       <p>
-        All together.
+        Clear duties reduce delays at night.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rope</h3>
+        <h3>Step 1: List Cows</h3>
         <p>
-          Agree a dry-cow plan with a vet.
+          Mark age, earlier cases, condition and expected calving date.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rock</h3>
+        <h3>Step 2: Prepare Supplies</h3>
         <p>
-          Watch her over calving, day and night.
+          Place lights, clean equipment and veterinary contacts in one location.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step</h3>
+        <h3>Step 3: Hand Over</h3>
         <p>
-          Dose the listed ones while they stand.
+          Record what each cow ate, received and showed before staff leave.
         </p>
       </div>
     </div>
@@ -204,16 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is She Still Standing?</h2>
-                <p>Along the old roads on the island lie the ones that fell. They're lying there on their faces still. A calcium liquid manufacturer in Santiago's market thinks of August nights in the south: rain, forty calvings a week, someone with a torch. The cow with cold ears that's swaying is one you can still help easily. In the morning she's on her face.</p>
-                <p>Rope left: dry cows off rich young grass with its potassium, hay instead. Rope right: magnesium, and acidic salts if the adviser works them out, urine pH. Condition medium.</p>
-                <p>The rope behind's for the ones the vet's put on the list: from the third calf on, high yield, once down before. By mouth, standing, swallowing, at calving and again as the label says.</p>
-                <p>Down: a vet, slowly into the vein, prop her up on her chest, turn her.</p>
-                <p>Staggers in cold wet spring weather is magnesium. A vet, fast.</p>
-                <p>Hens: complete feed, coarse limestone in the afternoon, D3, water. The liquid's for some days of heat, if hens are on it.</p>
-                <p>Calcium Gold has 6000 mg calcium in 100 ml, Calcium Xtrapower 3000 mg, plus D3, B12, phosphorus, Shatavari, Jivanti. The importer clears the plants with the service.</p>
-                <p>Pull. On the lawn stands the old wardrobe, that's the giant, somebody's painted a nose on it. The uncle's going to push it over to the shed, on his own, from behind, with his shoulder. Hnnng. It tips. It tips! CRASH. On its nose. Now there are four of them tugging at it, and it won't budge. You need the vet for that, says the vet, and that takes an hour and it's expensive. Up with it. Ropes, says the grandmother. The girl left, the nephew right. Not at the same time! In turns. Heave: it leans, it swings round on one foot. Ho: on the other. It's walking! It wobbles along past the plum tree like a gentleman on his way home. At the edge of the terrace there's a step, that's the night she calves. It sways. Behind! calls the vet, and the uncle holds on to the third rope, that one's only for here, a tug, a second one twelve hours after. It stands. It thinks for a bit. It goes on. All of them are sweating, and nobody had to lift anything. The islanders have a word for that walk, there's a children's rhyme with it. When the concrete one had done its first few metres people cheered and hugged one another. An old man had been standing at the side the whole time, his hands behind his back. They asked him what he thought of it. Nice, he said. A bit slow.</p>
-                <p>Left and right: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the rope behind. Who's got hold of it at three in the morning?</p>
+                <h2>Seasonal Calving and Responsible Calcium Use</h2>
+                <p>The need for oral calcium should be planned from last season's records. A calcium liquid manufacturer in Santiago's market can ask how many mature cows had milk fever, what they ate before calving and when the cases occurred. Third-lactation and older cows with high yield usually deserve closer attention than healthy heifers. The veterinarian should decide which animals enter the risk group.</p>
+                <p>Dry cows should not receive large amounts of lush, potassium-rich pasture before calving. Suitable hay or silage, balanced magnesium and the correct energy level are important. Some farms use a negative DCAD ration, which requires mineral analysis and urine pH checks. It should be calculated by a dairy nutritionist, not copied from another herd.</p>
+                <p>Oral calcium is an option for a selected cow that stands, responds and swallows. Give it carefully inside the cheek and allow normal swallowing. Read the label before a second dose. Keep her with clean water, feed and dry footing, and check again for signs of milk fever.</p>
+                <p>A cow that is down needs an urgent veterinary visit and no liquid by mouth. Roll her onto her breastbone, provide a dry surface and protect her from cold rain. Do not lift or drag her carelessly. Calcium into the vein must be given by a trained person who can monitor the heart.</p>
+                <p>Magnesium problems can appear when cows graze young grass in cool, wet weather. Excitement, twitching, stiff steps or convulsions require emergency care. Oral calcium is not the correct answer to grass tetany. Ask the adviser to check magnesium, potassium and salt before the next group moves to spring pasture.</p>
+                <p>In each 100 ml, Calcium Gold provides 6000 mg calcium and Calcium Xtrapower provides 3000 mg. Shatavari and Jivanti are the herbs in both formulas, together with phosphorus, vitamin D3 and B12. Egg farms should first check age, coarse limestone, light and disease, then use the liquid only when hens are named on the label.</p>
+                <p>Compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> when planning transition feed, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for eggs. Calcium liquid can support chosen animals, but preparation during the dry period does more to prevent problems across the herd.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -231,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Santiago</h2>
-                <p>How many went down last August, in which lactation? With that a calcium liquid supplier in Santiago knows where the ropes are missing. For hens weeks, grit.</p>
-                <p>Practices need it before the calving season, not in it. Calcium liquid should be in the van by June.</p>
-                <p>Free from frost, dark, shut.</p>
-                <p>Along the same road:</p>
+                <p>Please send calving months, cow numbers, previous milk fever cases and dry cow feed. A calcium liquid supplier in Santiago can use this to discuss timing, strength and pack size.</p>
+                <p>Veterinary practices should arrange stock before the seasonal rush begins. Calcium liquid also needs a written use guide that explains when a cow must not be drenched.</p>
+                <p>Keep bottles upright and protect labels from damp dairy rooms.</p>
+                <p>Items for transition and egg production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -243,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can walk with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -254,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Santiago</h2>
-                <p>The herbs, class, registration, Spanish directions: importer. If you need a calcium liquid exporter in Santiago, begin in January, so that it's all cleared by winter.</p>
-                <p>Step by step: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Heave? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The Chilean importer must review plant ingredients, vitamins, species and claims before supply. If you need a calcium liquid exporter in Santiago, start well ahead of the calving season to allow for approval and sea freight.</p>
+                <p>Liquid packing is included in the information on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare the two strengths, <a href="../contact-us.php" title="Contact Us">write to Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -272,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What are early signs?</span>
+                        <span>What are the early signs of milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cold ears, swaying, restless, not eating soon after calving. Call a vet while she's still up.</p>
+                        <p>Cold ears, unsteady steps, restlessness and reduced appetite near calving are common signs. Call a veterinarian before the cow goes down.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I drench a cow that's lying down?</span>
+                        <span>May a cow lying down be drenched?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, she may choke. A calcium liquid supplier in Santiago should say that loud and clear.</p>
+                        <p>No, because she may inhale the liquid. A calcium liquid supplier in Santiago should tell staff to seek veterinary help immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is staggers the same thing?</span>
+                        <span>Is grass tetany the same as milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that's low magnesium, and an emergency. A vet has to treat it.</p>
+                        <p>No. Grass tetany involves low magnesium and is also an emergency. A veterinarian must identify and treat it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I order for August?</span>
+                        <span>When should stock for late-winter calving be planned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In summer, because of registration and sailing. Contact us as a calcium liquid exporter in Santiago.</p>
+                        <p>Several months ahead because approval, production and freight take time. Contact us as a calcium liquid exporter in Santiago with the calving calendar.</p>
                     </div>
                 </div>
             </div>
@@ -321,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are early signs?",
+      "name": "What are the early signs of milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cold ears, swaying, restless, not eating soon after calving. Call a vet while she's still up."
+        "text": "Cold ears, unsteady steps, restlessness and reduced appetite near calving are common signs. Call a veterinarian before the cow goes down."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I drench a cow that's lying down?",
+      "name": "May a cow lying down be drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, she may choke. A calcium liquid supplier in Santiago should say that loud and clear."
+        "text": "No, because she may inhale the liquid. A calcium liquid supplier in Santiago should tell staff to seek veterinary help immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Is staggers the same thing?",
+      "name": "Is grass tetany the same as milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that's low magnesium, and an emergency. A vet has to treat it."
+        "text": "No. Grass tetany involves low magnesium and is also an emergency. A veterinarian must identify and treat it."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I order for August?",
+      "name": "When should stock for late-winter calving be planned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In summer, because of registration and sailing. Contact us as a calcium liquid exporter in Santiago."
+        "text": "Several months ahead because approval, production and freight take time. Contact us as a calcium liquid exporter in Santiago with the calving calendar."
       }
     }
   ]

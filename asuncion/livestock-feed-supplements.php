@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Asunción | Varah";
-  $description = "Livestock feed supplement range from India for Asunción ranches, feedlots, sheep and goat farms from Varah Healthcare: rumen, bloat, iron, bone, stress.";
+  $description = "Livestock feed supplement range for Asunción beef ranches, feedlots, vets and importers from Varah Healthcare, India: rumen, bloat, iron and stress.";
   $keyword = "Livestock Feed Supplements manufacturer in Asunción,Livestock Feed Supplements supplier in Asunción,Livestock Feed Supplements exporter in Asunción,Third party manufacturing of livestock feed supplements in Asunción,Private label livestock feed supplements in Asunción";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Asunción</h1>
-                    <p class="vpro-product-subtitle">More Cattle Than People, and Better Attended</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Beef and Mixed Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>There are roughly two cows for every citizen here, and on Sundays, when the asado is lit, the balance is discussed at length. For ranches, feedlots, sheep and goat farms, dealers and importers that need a livestock feed supplement manufacturer in Asunción, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Paraguayan cattle may spend most of their lives on pasture and then enter a feedlot, travel a long distance or face a severe dry spell. Each stage needs a different feeding plan. For ranches, feedlots, sheep and goat keepers, vets and importers that need a livestock feed supplement manufacturer in Asunción, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Nelore, Brahman, Brangus and local cattle</li>
                             <li><i class="fas fa-check"></i> For Chaco grasses, eastern pasture and feedlots</li>
                             <li><i class="fas fa-check"></i> For weaning, trucking, drought and flood</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress groups</li>
+                            <li><i class="fas fa-check"></i> Used beside good forage, water and shade</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How an Asador Thinks</h2>
-                    <p class="vpro-science-desc">Fire is mostly waiting.</p>
+                    <h2 class="vpro-science-title">Critical Moments in Beef Production</h2>
+                    <p class="vpro-science-desc">Plan feed and water before moving animals.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Build the Coals</h3>
-                                <p>Condition before weaning.</p>
+                                <h3>Weaning</h3>
+                                <p>Calves lose intake when they meet dust, noise and unfamiliar water together.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Mind the Distance</h3>
-                                <p>Too close burns, too far dries.</p>
+                                <h3>Feedlot Entry</h3>
+                                <p>Rapid grain feeding may cause acidosis, lameness and poor appetite.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Leave It Alone</h3>
-                                <p>Turn once. Not every minute.</p>
+                                <h3>Long Transport</h3>
+                                <p>Heat, crowding and thirst reduce weight and increase disease risk.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Spread, Hold Steady</h2>
+      <h2>Receive Cattle<br>Step by Step</h2>
       <p>
-        Nobody rushes ribs.
+        Quiet handling supports better intake.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Start with forage and water.
+          Offer shade, clean water and space after unloading.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Spread</h3>
+        <h3>Step 2: Rebuild</h3>
         <p>
-          Same access for the last in line.
+          Feed palatable hay before grain and check every animal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold Steady</h3>
+        <h3>Step 3: Adapt</h3>
         <p>
-          Change nothing without reason.
+          Increase concentrate gradually with enough long fibre.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Beef Cattle Through Drought, Flood and Truck</h2>
-                <p>The best supplement on many ranches is a gate, closed at the right moment. Grass that rests grows again, and grass that's gnawed in October has nothing for December. A livestock feed supplement manufacturer in Asunción's market is happy to come second to the gate. After that, yeast, enzymes or herbs might support a rumen that has to cope with dry stalks or with a feedlot ration.</p>
-                <p>Weaned calves shout for three days, and lose weight for ten if there's dust, no shade and an unfamiliar trough. Wean on to good grass, put an old cow in as aunt, have fresh water where they already know it. A stress product has its place alongside this, by label.</p>
-                <p>In the feedlot everything depends on steps. Increase grain over about three weeks, keep long fibre, feed at the same hour and read the trough each morning. Empty and licked, or half full and sour, are two different letters. Acidosis is what happens to those who don't open their mail.</p>
-                <p>Trucks out of the Chaco drive for many hours in the heat. Load at night, not too full, with rested animals. On arrival offer water and hay, then peace. Don't greet them with grain, noise and a needle all within an hour.</p>
-                <p>If a beast bloats on young legumes or grain, be quick to tell mild from serious. Alert and comfortable: a labelled product can be considered. In distress: vet, now. And botulism from old bones is prevented by vaccination and by clearing carcasses, not from a sack.</p>
-                <p>Hold a Sunday parliament. Two cows per head, so each guest at the asado represents two: draw their ear-tag numbers from a hat before the salad. During the week the member must visit them, and on the following Sunday report, prior to touching the meat. What did they weigh, or how did they look? Where did they drink? Did they lie in shade at two o'clock? Aunt Blanca's pair is excellent, thank you, although the trough on the north side is leaking. Cousin Rubén didn't go. He knows nothing and gets only salad. The boy's cow has a cough, and he mimics it well enough for the vet at the end of the table to put down his fork. In a quarter of an hour the assembly has inspected twenty animals, two troughs and a fence. No motion's passed. But the coals are ready by now, and the attendance in this parliament, one hears, is far better than in others.</p>
-                <p>Minerals for the range are found at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, sick animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and calves at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Give a livestock feed supplement over a steady heat. And don't turn it every minute.</p>
+                <h2>Feeding Cattle From Pasture to Feedlot</h2>
+                <p>Pasture management decides how much support a ranch must buy. A livestock feed supplement manufacturer in Asunción's market should ask about stocking rate, grass height and stored forage first. Resting a paddock allows plants to recover, while constant grazing weakens the best grasses. A rumen product cannot replace grass that is no longer there.</p>
+                <p>Calves settle better after weaning when they stay in a familiar area with good forage and clean water. Low-stress methods can reduce walking and noise. Train them to use the feed trough before transport if possible. Stress support may be useful for a short labelled period, but dust, heat and poor water must also be corrected.</p>
+                <p>Feedlot diets need a planned step-up over about three weeks. Begin with plenty of roughage and raise grain in measured stages. Feed at regular times, read the bunk and avoid giving a very large meal after animals have been without feed. Dullness, loose sour dung and lameness may indicate acidosis.</p>
+                <p>Load cattle during a cooler part of the day and follow welfare rules for space and travel time. On arrival, provide water and hay before concentrate. Delay demanding work unless a veterinarian advises immediate treatment. Keep new animals separate and record their origin, vaccines and signs of illness.</p>
+                <p>Old bones and carcasses can expose cattle to botulism, especially where phosphorus is low. Remove remains safely, supply suitable minerals and discuss vaccination with the veterinarian. Rumen herbs or yeast do not prevent botulism. Clostridial vaccination also needs attention before stock enter richer feed.</p>
+                <p>The 100 ml bloat product may assist a mild case under its label and professional advice. Difficult breathing or a very tight abdomen needs urgent care. Sheep products require a copper check, and any animal intended for export beef should receive only items allowed by the buyer programme.</p>
+                <p>Compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for measured trough feeding, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for young calves where the label applies. A livestock feed supplement should support a known feed change, not cover up poor pasture or rushed management.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Asunción</h2>
-                <p>Describe one group from gate to gate: age, weight, grass, trough, truck and month. A livestock feed supplement supplier in Asunción can point at the hour where support might make sense, and at those where it wouldn't.</p>
-                <p>Feedlots should add ration steps and dung photographs. A livestock feed supplement can't be fitted to a ration that changes with the driver.</p>
-                <p>Ranch stores do well to stock ahead of weaning and ahead of the drought, as after both everyone comes on the same day.</p>
-                <p>Also around the fire:</p>
+                <p>Useful details are age, average weight, current forage, next ration, travel plan and number of animals. A livestock feed supplement supplier in Asunción can then judge whether rumen, bloat or stress support is relevant.</p>
+                <p>Feedlots should provide their ration steps and expected mixing rate. A livestock feed supplement intended for total feed must spread evenly and remain within the nutritionist's limits.</p>
+                <p>Keep opened yeast products dry and within the labelled temperature.</p>
+                <p>Other products for cattle systems:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For grazing cattle and goats, by plan.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and liver.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, as labelled.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
                 </div>
-                <p>Ranch suppliers can talk to us about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sacks with their own brand</a>.</p>
+                <p>Feed mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a feedlot or weaning range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Asunción</h2>
-                <p>Yeast, enzymes and botanicals must be checked by your importer, and beef export programmes may add rules of their own. If you need a livestock feed supplement exporter in Asunción, tell us where the beef is going.</p>
-                <p>Procedure is explained at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who got only salad? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Check the ingredient list against local law and export-beef requirements. A ranch or mill looking for a livestock feed supplement exporter in Asunción should send both sets of requirements before a product is selected.</p>
+                <p>The next steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss a weaning or feedlot group, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How fast can cattle go on to feedlot grain?</span>
+                        <span>How quickly can cattle move to feedlot grain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually in gradual steps over about three weeks, with enough fibre. Follow your nutritionist and read the trough daily.</p>
+                        <p>The change usually takes about three weeks, with measured increases and enough fibre. A nutritionist should set the exact steps.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What prevents botulism on range?</span>
+                        <span>How can botulism risk be reduced on pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Vaccination, clean water, carcass removal and correct phosphorus supply, planned by a vet. No rumen additive does it.</p>
+                        <p>Remove carcasses and bones, provide safe water, correct phosphorus shortage and ask a veterinarian about vaccination.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need to know about a group?</span>
+                        <span>What information is needed for a cattle group?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weight, feed, transport and season. A livestock feed supplement supplier in Asunción can then talk about purpose and pack.</p>
+                        <p>Age, weight, feed, travel and season. A livestock feed supplement supplier in Asunción can use these to suggest a relevant product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are products allowed for export beef?</span>
+                        <span>Can these items be used for export cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check your buyer's programme and the law. Contact us as a livestock feed supplement exporter in Asunción for full ingredient lists.</p>
+                        <p>Check national rules and the buyer programme first. Contact us as a livestock feed supplement exporter in Asunción for complete ingredient information.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How fast can cattle go on to feedlot grain?",
+      "name": "How quickly can cattle move to feedlot grain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually in gradual steps over about three weeks, with enough fibre. Follow your nutritionist and read the trough daily."
+        "text": "The change usually takes about three weeks, with measured increases and enough fibre. A nutritionist should set the exact steps."
       }
     },
     {
       "@type": "Question",
-      "name": "What prevents botulism on range?",
+      "name": "How can botulism risk be reduced on pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Vaccination, clean water, carcass removal and correct phosphorus supply, planned by a vet. No rumen additive does it."
+        "text": "Remove carcasses and bones, provide safe water, correct phosphorus shortage and ask a veterinarian about vaccination."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need to know about a group?",
+      "name": "What information is needed for a cattle group?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weight, feed, transport and season. A livestock feed supplement supplier in Asunción can then talk about purpose and pack."
+        "text": "Age, weight, feed, travel and season. A livestock feed supplement supplier in Asunción can use these to suggest a relevant product."
       }
     },
     {
       "@type": "Question",
-      "name": "Are products allowed for export beef?",
+      "name": "Can these items be used for export cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check your buyer's programme and the law. Contact us as a livestock feed supplement exporter in Asunción for full ingredient lists."
+        "text": "Check national rules and the buyer programme first. Contact us as a livestock feed supplement exporter in Asunción for complete ingredient information."
       }
     }
   ]

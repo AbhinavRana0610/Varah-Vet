@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Sucre | Varah";
-  $description = "Animal feed supplements from India for Sucre importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Sucre importers, feed mills, farm shops, dairies, goat and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Sucre,Animal feed supplements supplier in Sucre,Animal feed supplements exporter in Sucre,Third party manufacturing of animal feed supplements in Sucre,Private label animal feed supplements in Sucre,Veterinary feed supplements Sucre";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Sucre</h1>
-                    <p class="vpro-product-subtitle">The City Has Had Four Names in Its Life, and When an Old Man Asks You the Way He Might Be Using Any One of Them</p>
+                    <p class="vpro-product-subtitle">Cattle, Sheep, Goat and Poultry Supplements for the Farms of Chuquisaca</p>
 
                     <div class="vpro-product-features">
-                        <p>First it was called after silver, then after a people, then after a place where there'd been a bridge or a head, nobody's quite sure, and in the end after a general. It's always been the same square, the same pigeons. The postman knows all four. On an envelope from 1905 there are two at once, and it arrived. For importers, feed mills and farms that need an animal feed supplements manufacturer in Sucre, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Sucre is a trading centre for mixed farms spread over the hills and river valleys of Chuquisaca. Maize, barley, goats, working oxen and small dairies often belong to the same household. For importers, feed mills, associations and farm shops that need an animal feed supplements manufacturer in Sucre, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, associations and farm shops</li>
                             <li><i class="fas fa-check"></i> For valley dairies, highland sheep, goats, oxen and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Four names, one square</li>
+                            <li><i class="fas fa-check"></i> Plain labels with species, dose and batch</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On a Bench Under the Palms</h2>
-                    <p class="vpro-science-desc">Which one do you mean?</p>
+                    <h2 class="vpro-science-title">Main Farming Areas Around Sucre</h2>
+                    <p class="vpro-science-desc">The same product will not suit all of them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Name</h3>
-                                <p>Tonic, vitamin, booster. It says little.</p>
+                                <h3>Hill Farms</h3>
+                                <p>Goats, sheep and oxen live on scrub, stubble and maize stalks for months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Square</h3>
-                                <p>What's in it. That stays the same.</p>
+                                <h3>River Valleys</h3>
+                                <p>Irrigation gives lucerne and green maize to small dairy herds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Postman</h3>
-                                <p>A label that everybody can find by.</p>
+                                <h3>Eastern Lowlands</h3>
+                                <p>The hot Chaco side of the department keeps beef cattle, pigs and maize.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Compare, Agree</h2>
+      <h2>Read the Label<br>Before Buying</h2>
       <p>
-        That's here, sir.
+        A good product can be described in one minute.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Species</h3>
         <p>
-          What do your neighbours call it?
+          Check that the animal you keep is named.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Compare</h3>
+        <h3>Step 2: Contents</h3>
         <p>
-          Read the contents, not the front.
+          Look for the amount of each main nutrient per kilogram or per 100 ml.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Agree</h3>
+        <h3>Step 3: Use</h3>
         <p>
-          Write one name down, with a dose.
+          Find the daily amount, number of days and storage advice.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Do They Call It Where You Live?</h2>
-                <p>Up in the hills they ask for the white powder, in the valley for the fattener, in the shop for the one with the bull. An animal feed supplements manufacturer in Sucre's market has to find out which square's meant. Often it's three names for lime. Sometimes one name for three different things, and that's worse.</p>
-                <p>So turn the sack round. Which species? How much of what per kilo? How many grams a day? Until when? If there's nothing there leave it on the shelf.</p>
-                <p>Before that there's the fodder: barley hay, oats, maize stalks, lucerne where there's water, and from August to November practically nothing. That's when most of the weight's lost. Put away chopped maize or hay in April, and you'll have saved more than any bag could give back.</p>
-                <p>The importer registers with the farm health service, product by product, with composition, certificates, Spanish label. We supply the papers from our side.</p>
-                <p>Vaccines, worms, liver fluke by the irrigation ditches: vet.</p>
-                <p>Llamas, pigs, mules, guinea pigs: they aren't on our labels.</p>
-                <p>Read it out. In the shed there are eleven sacks, and the uncle's known them for years. That's Paco, he says, that's the Strong One, that's Grandfather's, that's the one from the fair. What's in Paco? asks the girl. Paco, he says. She turns it round. Lime. And the Strong One? Lime, with sugar. Grandfather's hasn't got anything on it but a mouse hole. The vet sits down on the one from the fair. It crunches. How many animals have you got, how heavy, what do they eat? He tells her. She writes on a piece of card, in big letters: WHAT, FOR WHOM, HOW MUCH, UNTIL WHEN. The grandmother empties, sorts, sweeps. In the end three tins are left, and there's a new one, which says what it is. Can't we still call it something? asks the uncle, rather quietly. They think about it. Paco the Second, says the nephew. That's written underneath, small. On an old street corner here two of the names are still up, one above the other, enamel and tile. A tourist wanted to know which one was right. The lady from the kiosk had a look, as if for the first time. It depends who's waiting for you there, she said.</p>
-                <p>With a clear name: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements have to say what, for whom, how much. What's Paco called at yours?</p>
+                <h2>Clear Product Choice for Mixed Farms</h2>
+                <p>In local markets one popular name may be used for lime, salt or a complete mineral. An animal feed supplements manufacturer in Sucre's market should clear up that confusion with a readable composition. Compare the amount of each nutrient, not the colour of the powder or the picture on the bag. If the species or daily quantity is missing, the buyer cannot use the product safely.</p>
+                <p>The feed year is short. Most growth follows the summer rains, and the hillsides offer little from August until about November. Chopping and storing maize stalks, barley hay and lucerne after harvest reduces the loss of weight later. A shop that gives this advice in April is more helpful than one that sells a tonic in October.</p>
+                <p>Work animals need separate attention. An ox pulling a plough uses far more energy than one at rest, yet both may be offered the same dry stalks. Good hay, some concentrate, clean water and rest between working days come first. A mineral or other supplement is considered after that.</p>
+                <p>Goats often look healthy because they can choose leaves from shrubs. Heavy grazing pressure and long dry periods still reduce milk, growth and kidding results. Keep no more animals than the land and stored fodder can support in the driest month, treat parasites after a dung test and provide minerals that the label permits for goats.</p>
+                <p>Llamas, mules and guinea pigs are common on some farms, but directions for cattle cannot be transferred to them. Choose a product for these animals only where the label names them. Store feeds for different species apart, with the original label still attached to each pack.</p>
+                <p>Your Bolivian importer should ask the competent authority about registration, product category, Spanish wording and import conditions. Our part is to provide the formula, specification, batch analysis and draft label content. We do not claim that any item in our range has local approval.</p>
+                <p>Ruminant farms can start by comparing <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Mills and egg farms will find more under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are a sound purchase when the buyer knows what is missing, how much is needed and when to stop.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Sucre</h2>
-                <p>Tell us the name you use, and what you want it to do. An animal feed supplements supplier in Sucre can then find the square. Species, head, fodder, importer.</p>
-                <p>Shops sell to people from ten valleys. Animal feed supplements need simple Spanish there, and a picture of the right animal.</p>
-                <p>Dry, off the ground, away from mice.</p>
-                <p>Round the same square:</p>
+                <p>Write down the local name of the product, the result expected and the species. An animal feed supplements supplier in Sucre can use this to find the correct item and explain what it actually contains.</p>
+                <p>Farm shops receive customers from many valleys on market days. Animal feed supplements should therefore have simple directions, small pack choices and a clear picture of the correct animal.</p>
+                <p>Sell the oldest batch first and keep all bags away from walls.</p>
+                <p>Main product groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a fifth name, your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Associations may also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Sucre</h2>
-                <p>All of it's made in India, and that's on every pack. If you need an animal feed supplements exporter in Sucre, use the same product name in the registration, on the invoice and on the sack.</p>
-                <p>Round the corner: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Paco? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every order is manufactured in India and prepared for the importer named in the documents. If you need an animal feed supplements exporter in Sucre, share the registration requirements before asking for a final quotation.</p>
+                <p>The full process appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To ask about composition or packs, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there a factory in Bolivia?</span>
+                        <span>Is there a Varah factory in Bolivia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production is at Pilkhani, Saharanpur, Uttar Pradesh, India. An authorised importer must handle entry and sale in Bolivia.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise a decent label?</span>
+                        <span>What should a good feed supplement label show?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, contents, dose, batch, dates, maker, importer. If one's missing ask.</p>
+                        <p>It should show species, ingredients, nutrient amounts, dose, batch code, dates, storage, manufacturer and responsible importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What helps most in the dry months?</span>
+                        <span>What is most useful before the dry months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Stored fodder. An animal feed supplements supplier in Sucre should talk about that in April.</p>
+                        <p>Stored fodder. An animal feed supplements supplier in Sucre should discuss hay and maize stalks before recommending a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need to quote?</span>
+                        <span>How can we request a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Sucre with those.</p>
+                        <p>Contact us as an animal feed supplements exporter in Sucre with species, item, pack, yearly quantity and importer details.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there a factory in Bolivia?",
+      "name": "Is there a Varah factory in Bolivia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production is at Pilkhani, Saharanpur, Uttar Pradesh, India. An authorised importer must handle entry and sale in Bolivia."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I recognise a decent label?",
+      "name": "What should a good feed supplement label show?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, contents, dose, batch, dates, maker, importer. If one's missing ask."
+        "text": "It should show species, ingredients, nutrient amounts, dose, batch code, dates, storage, manufacturer and responsible importer."
       }
     },
     {
       "@type": "Question",
-      "name": "What helps most in the dry months?",
+      "name": "What is most useful before the dry months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stored fodder. An animal feed supplements supplier in Sucre should talk about that in April."
+        "text": "Stored fodder. An animal feed supplements supplier in Sucre should discuss hay and maize stalks before recommending a product."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need to quote?",
+      "name": "How can we request a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Sucre with those."
+        "text": "Contact us as an animal feed supplements exporter in Sucre with species, item, pack, yearly quantity and importer details."
       }
     }
   ]

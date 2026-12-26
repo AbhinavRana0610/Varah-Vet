@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Asunción | Varah";
-  $description = "Poultry feed supplements from India for Asunción layer and broiler farms, mills and importers from Varah Healthcare: toxin, gut, liver, shell, vitamins.";
+  $description = "Poultry feed supplements from India for Asunción feed mills, layers, broilers, vets and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Asunción,Poultry Feed Supplements supplier in Asunción,Poultry Feed Supplements exporter in Asunción,Third party manufacturing of poultry feed supplements in Asunción,Private label poultry feed supplements in Asunción";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Asunción</h1>
-                    <p class="vpro-product-subtitle">Siesta Is Compulsory. The Hens Voted for It.</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Hot-Climate Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>Between noon and three even the dogs in this town have stopped having opinions. In the hen house beaks are open, wings are lifted, and the only thing working is the fan. For layer and broiler farms, mills and importers that need a poultry feed supplements manufacturer in Asunción, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Local maize and soya give Paraguayan poultry farms a strong feed base. Heat, grain damage and incorrect soya processing can still reduce growth and egg quality. For feed mills, layer farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Asunción, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For layers, broilers, breeders and yard flocks</li>
-                            <li><i class="fas fa-check"></i> For maize and soya grown next door</li>
+                            <li><i class="fas fa-check"></i> For rations based on maize and soya</li>
                             <li><i class="fas fa-check"></i> For heat, toxins, gut, liver and shell questions</li>
-                            <li><i class="fas fa-check"></i> Used at cool hours and for fixed periods</li>
+                            <li><i class="fas fa-check"></i> Used for a clear purpose and fixed period</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Rules of the Hen Siesta</h2>
-                    <p class="vpro-science-desc">Please do not disturb.</p>
+                    <h2 class="vpro-science-title">Quality Checks for Maize and Soya</h2>
+                    <p class="vpro-science-desc">Local supply still needs regular testing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>No Feed at Noon</h3>
-                                <p>Digesting makes heat.</p>
+                                <h3>Maize</h3>
+                                <p>Test moisture, broken grain, aflatoxin and fumonisin by lot.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cold Water Throughout</h3>
-                                <p>Flush the lines at eleven.</p>
+                                <h3>Soya</h3>
+                                <p>Check urease and protein solubility to assess heat treatment.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>No Visitors</h3>
-                                <p>Fluttering costs lives.</p>
+                                <h3>Finished Feed</h3>
+                                <p>Inspect mixing, pellet quality, dust, odour and storage temperature.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rise Early,<br>Rest, Resume</h2>
+      <h2>Protect Feed Intake<br>in Summer</h2>
       <p>
-        The hens keep the timetable.
+        Use cooler hours and clean equipment.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rise Early</h3>
+        <h3>Step 1: Early Morning</h3>
         <p>
-          Feed at four, before the sun.
+          Provide fresh feed and confirm that all fans and drinkers work.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest</h3>
+        <h3>Step 2: Afternoon</h3>
         <p>
-          Fans, water and quiet.
+          Avoid disturbance and keep air moving over the birds.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Resume</h3>
+        <h3>Step 3: Evening</h3>
         <p>
-          Feed again when shadows are long.
+          Check losses, water use and the amount of feed left.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Running Poultry Houses in Maize and Soya Country</h2>
-                <p>Good maize and soya practically grow up to the farm gate here. That's an enormous advantage, and it makes people careless. A poultry feed supplements manufacturer in Asunción's market would test the maize even so. Drought-stressed grain can bring aflatoxin, and wet harvests bring fumonisin. Choose binders to fit the report and the birds, and turn down lots which no binder should ever have to meet.</p>
-                <p>Soya must be properly heated. Underdone it upsets the gut, overdone it loses lysine. Ask the crusher or the laboratory for urease and solubility figures. A gut supplement can't cook beans.</p>
-                <p>Summer decides the year. Shift feeding to the early and late hours, reduce density, clean the fans and check that water at the end of the line is still cool. Electrolytes or vitamins are only for times and amounts that your vet or label states, and won't replace a broken fan.</p>
-                <p>Shells grow thin when hens pant, since breath carries off what the shell needs. Large-particle lime in the evening, cooler nights and possibly a labelled shell or liver product can help. Moving the egg trays more gently helps too.</p>
-                <p>Keep wild birds, visitors and borrowed crates out, stick to the vaccination plan and report sudden losses. Avian influenza travels along the great wetlands without a passport.</p>
-                <p>Take the siesta with them. One day in January bring a deck chair, a hat and a jug of tereré into the hen house at noon, and stay until three. No telephone. You'll be bored for twenty minutes, and then you begin to notice. The fan by the third pillar moves air above the hens, not through them. The drinkers at the end make a hissing sound with no water in it. The hens over there are standing, the ones here are lying, and between the two there is a stripe of sunlight coming through one missing tile. At half past one you yourself have stopped sweating evenly. Write nothing down till you're outside, and then write fast. You'll have seven items, none of which appear in any report, because reports are drawn up in the morning. Mend the tile, turn the fan, clear the line. Sit there again next week, a bit longer. If you should nod off, take it as a certificate of good ventilation.</p>
-                <p>Arrivals are dealt with at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and layer calcium by label at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Give poultry feed supplements in the cool hours and for a stated number of days. Shh. It's ten to three.</p>
+                <h2>Feed Quality and Heat Control for Poultry</h2>
+                <p>Good crop districts can still produce poor lots after drought, insects or a wet harvest. A poultry feed supplements manufacturer in Asunción's market should ask for current toxin results before suggesting a binder. Aflatoxin and fumonisin do not respond equally to every product. Severely contaminated grain has to be rejected, because no binder can make it safe.</p>
+                <p>Soya needs correct heating. Too little heat leaves substances that disturb digestion, while too much heat damages lysine and other amino acids. Ask the crusher for quality results and compare them with laboratory checks. A gut product is unlikely to solve wet litter caused by poorly processed soya.</p>
+                <p>Summer management begins with airflow, cooling, bird density and water. Feed more in the early morning and evening when birds are willing to eat. Electrolytes or vitamins may support a flock during a limited heat period if the dose suits its water intake. Keep the salt level of the full ration in view.</p>
+                <p>Panting can weaken eggshells because it upsets the acid and base balance in the blood of the hen. Low feed intake, age, disease and insufficient calcium may add to the problem. Offer coarse limestone in the correct part of the day, collect eggs often and handle trays gently. Use a labelled shell product only for a measured need.</p>
+                <p>Water lines need a regular cleaning record. Vitamins, sugar and minerals may leave deposits where bacteria grow. Test the solution in a small container, check that filters stay clear and flush the line at the end of the course. Do not mix products unless their directions allow it. Write the course dates on the shed record.</p>
+                <p>Biosecurity includes clean vehicles, limited visitors, vaccination and protection from wild birds. Send sick or freshly dead birds for examination when losses rise. Antibiotics must be prescribed by a veterinarian, and withdrawal times must be followed before eggs or meat are sold.</p>
+                <p>Young flocks have their own page under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids are covered under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> may suit layers if named on the label. Poultry feed supplements should answer a tested question and be reviewed after a stated period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Asunción</h2>
-                <p>Send maize and soya results from two harvests, plus peak house temperature and bird age. A poultry feed supplements supplier in Asunción can distinguish a feed problem from a January problem using these.</p>
-                <p>Mills should specify inclusion per tonne and what's in the premix already. Poultry feed supplements in double dose don't bring double benefit. They bring a headache.</p>
-                <p>Book supplies before summer, not in the middle of the siesta.</p>
-                <p>Awake in the other rooms:</p>
+                <p>Send maize and soya tests, bird age, peak shed temperature and the change in production. A poultry feed supplements supplier in Asunción can then separate raw material questions from heat or disease problems.</p>
+                <p>Mills should list everything already included in the premix. Poultry feed supplements added at another point must be calculated in the same formula to prevent double use.</p>
+                <p>Rotate feed quickly and keep silos clean before new grain arrives.</p>
+                <p>Other items for poultry farms and mills:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For brooding.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, sheep and goats.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never hens.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                 </div>
-                <p>Mills and distributors might develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range of their own</a>.</p>
+                <p>Feed companies can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded poultry line</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Asunción</h2>
-                <p>Residue limits and export-meat conditions belong on the importer's list too. If you need a poultry feed supplements exporter in Asunción, send test reports and the rules you have to follow.</p>
-                <p>See the sequence at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What did you notice at half past one? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every binder, enzyme, vitamin and plant extract has its own review requirements. If you need a poultry feed supplements exporter in Asunción, request mixing data and full composition before local registration begins.</p>
+                <p>Document preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss feed or water products, <a href="../contact-us.php" title="Contact Us">send your flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When should hens be fed in extreme heat?</span>
+                        <span>When should layers be fed during extreme heat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mainly very early and late in the day, with cool water always available. Adjust the schedule with your adviser.</p>
+                        <p>Offer more feed in the early morning and evening. Keep cool water available all day and change the schedule with your adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which soya tests are useful?</span>
+                        <span>Which tests help to judge soya meal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Urease activity and protein solubility indicate under- or overheating. Ask your supplier or laboratory before blaming the birds.</p>
+                        <p>Urease activity and protein solubility can indicate under-processing or overheating. Crude protein alone does not show this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you recommend a toxin binder without tests?</span>
+                        <span>Can a toxin binder be chosen without a grain test?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It would be a guess. A poultry feed supplements supplier in Asunción should ask for maize results and bird type first.</p>
+                        <p>That would be guesswork. A poultry feed supplements supplier in Asunción should ask for current results and the type of bird.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They may support, but airflow, density and water decide. Contact us as a poultry feed supplements exporter in Asunción for label facts.</p>
+                        <p>They may support birds, but airflow, density and water are more important. Contact us as a poultry feed supplements exporter in Asunción for product data.</p>
                     </div>
                 </div>
             </div>
@@ -313,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When should hens be fed in extreme heat?",
+      "name": "When should layers be fed during extreme heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mainly very early and late in the day, with cool water always available. Adjust the schedule with your adviser."
+        "text": "Offer more feed in the early morning and evening. Keep cool water available all day and change the schedule with your adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "Which soya tests are useful?",
+      "name": "Which tests help to judge soya meal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Urease activity and protein solubility indicate under- or overheating. Ask your supplier or laboratory before blaming the birds."
+        "text": "Urease activity and protein solubility can indicate under-processing or overheating. Crude protein alone does not show this."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you recommend a toxin binder without tests?",
+      "name": "Can a toxin binder be chosen without a grain test?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It would be a guess. A poultry feed supplements supplier in Asunción should ask for maize results and bird type first."
+        "text": "That would be guesswork. A poultry feed supplements supplier in Asunción should ask for current results and the type of bird."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Do electrolytes solve heat stress?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They may support, but airflow, density and water decide. Contact us as a poultry feed supplements exporter in Asunción for label facts."
+        "text": "They may support birds, but airflow, density and water are more important. Contact us as a poultry feed supplements exporter in Asunción for product data."
       }
     }
   ]

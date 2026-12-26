@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier, Asunción | Varah";
-  $description = "Animal nutrition supplements manufacturer in Asunción's market: Varah Healthcare offers iron, liver, vitamin and energy support made in India.";
+  $description = "Animal nutrition supplements manufacturer in Asunción: Varah Healthcare, India, offers iron, liver and vitamin support for vets, shops and importers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Asunción,Animal Nutrition Supplements supplier in Asunción,Animal Nutrition Supplements exporter in Asunción,Third party manufacturing of animal nutrition supplements in Asunción,Private label animal nutrition supplements in Asunción";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Asunción</h1>
-                    <p class="vpro-product-subtitle">There Is a Herb for That. There Is Also a Vet.</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Animals Recovering From Illness</p>
 
                     <div class="vpro-product-features">
-                        <p>At the market the herb women pound roots in wooden mortars, and for every complaint they have a leaf, a bark and an anecdote. A steer with a fever would do better with a thermometer. For clinics, ranches, stables and importers that need an animal nutrition supplements manufacturer in Asunción, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Ticks, parasites, drought and hot-weather transport can all weaken livestock in Paraguay. Fast diagnosis is essential because some causes are life-threatening. For veterinary clinics, agro-vet shops, ranches and importers that need an animal nutrition supplements manufacturer in Asunción, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary clinics, agro-vet shops and ranches</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and horses</li>
-                            <li><i class="fas fa-check"></i> For tick country, drought and convalescence</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> For recovery after ticks, parasites, drought or illness</li>
                             <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy and immunity</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Into the Mortar</h2>
-                    <p class="vpro-science-desc">Pound well before use.</p>
+                    <h2 class="vpro-science-title">Cases That Need a Veterinarian First</h2>
+                    <p class="vpro-science-desc">Do not lose time with a tonic.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rumour</h3>
-                                <p>Crush first. It is mostly air.</p>
+                                <h3>Tick Fever</h3>
+                                <p>Fever, pale or yellow membranes and dark urine need urgent diagnosis.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Symptom</h3>
-                                <p>Keep whole, and describe it.</p>
+                                <h3>Maggot Wounds</h3>
+                                <p>Clean treatment and correct reporting are needed where screwworm is suspected.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cause</h3>
-                                <p>What is left at the bottom.</p>
+                                <h3>Nervous Signs</h3>
+                                <p>Staggering, drooling or difficulty swallowing may indicate rabies.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Gather,<br>Grind, Prescribe</h2>
+      <h2>Use Products<br>at the Right Stage</h2>
       <p>
-        The third is reserved for vets.
+        Treatment and recovery are separate tasks.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Gather</h3>
+        <h3>Step 1: Emergency</h3>
         <p>
-          Temperature, gums, dung, ticks, time.
+          Isolate the animal and call the veterinarian.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Grind</h3>
+        <h3>Step 2: Stabilise</h3>
         <p>
-          Separate fact from opinion.
+          Follow the prescribed medicine, fluid and handling plan.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Prescribe</h3>
+        <h3>Step 3: Recover</h3>
         <p>
-          Treatment first, support second.
+          Improve feed and add suitable support for a limited period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>From Tick Fever to Full Recovery</h2>
-                <p>In tick country pale gums tell a long story quickly. Anaplasmosis and babesiosis destroy blood, and they need diagnosis and medicine from a vet the same day. An animal nutrition supplements manufacturer in Asunción's market comes in afterwards, when the patient is on its feet and has to make new blood. Iron, vitamins, liver support and good feed have a job then. On day one they are merely in the way.</p>
-                <p>Drought in the Chaco thins an entire herd at once. The answer is an early decision: sell, move, wean, or buy feed before everybody else does. Energy supplements used with care can help certain groups. They can't carry a thousand head on their backs across September.</p>
-                <p>Vampire bats bite, and rabies follows them. A cow that staggers, bellows strangely or can't swallow must not be handled with bare hands. Don't put your arm in her mouth to look for a bone. Call the veterinary service, and ask about vaccination.</p>
-                <p>Foot-and-mouth rules protect a whole nation's beef trade. Report blisters, lameness and drooling at once and stop all movement. Nutritional products have nothing to say in that conversation.</p>
-                <p>Horses work hard here and sweat harder. Water, salt, shade and rest are first aid. For anything else, whether a tucked-up belly, a cough or a poor coat, get a finding prior to a flask.</p>
-                <p>Open your own herb stall. Set up a table with nine small bowls and write on each one a remedy somebody has suggested for the sick steer: iron, vitamin syrup, garlic, a cousin's injection, prayer, more salt, less salt, a red ribbon, the vet. Every adviser has to sit behind their bowl and tell the customers, meaning the rest of the family, what precisely it does, for which disease, and how they know. The garlic becomes vague quite early. The injection turns out not to have a label. Prayer makes the honest point that it can be combined with anything. The vet, by telephone, asks for the temperature, and there is a silence, since no one had taken it. Close the stall and take the temperature. Of the nine bowls keep three. The ribbon may be tied to the gate, so that the vet will find the house.</p>
-                <p>Everyday support is described at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and for cows in milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Use animal nutrition supplements after the diagnosis, till the agreed date. The herb women will understand. They, too, ask where it hurts.</p>
+                <h2>Support After Ticks, Parasites and Drought</h2>
+                <p>Anaplasmosis and babesiosis destroy red blood cells and can kill cattle quickly. An animal nutrition supplements manufacturer in Asunción's market must not present iron as a treatment. A veterinarian needs to identify the disease, prescribe the drug and decide whether further care is needed. Iron and vitamins may be considered later, when the animal is stable and the need is clear.</p>
+                <p>Tick control should fit the season, pasture and local resistance. Using one chemical repeatedly or applying too little can make the problem worse. Ask for tests where resistance is suspected and follow withdrawal times for meat and milk. Animals brought from areas with a different tick exposure need particular attention.</p>
+                <p>Drought causes a different kind of weakness. The entire group becomes thin when pasture no longer supplies enough energy and protein. Early weaning, sale or suitable purchased feed may protect the breeding cows. Vitamin products cannot provide the kilograms of dry matter missing from each day. Separate thin first-calf heifers from strong cows, because they lose the most when feed is short. Check body condition every month and act before the animals become too weak to travel or calve safely.</p>
+                <p>Wounds should be checked often in warm weather. Maggots may show that a specialised parasite is present, and local veterinary advice is needed. Newborn navels, dehorning wounds and tick bites are common entry points. A nutritional supplement can support recovery but does not remove maggots or infection.</p>
+                <p>Vampire bats can transmit rabies in rural areas. Never put a hand into the mouth of a drooling or staggering animal to look for an object. Keep people away and call the veterinary service. Suspected foot-and-mouth disease must also be reported immediately, and animals must not be moved.</p>
+                <p>Liver, energy and vitamin products should be selected by species and recovery stage. Read the complete label, avoid using several similar items together and write down the last day. If appetite, colour or strength does not improve, the original diagnosis should be reviewed.</p>
+                <p>Everyday mineral needs belong under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, ration changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and milk herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are useful when they follow a diagnosis and support a feeding plan that the farm can maintain.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Asunción</h2>
-                <p>Agro-vet shops should tell us about tick seasons, common cases and who gives advice at the counter. An animal nutrition supplements supplier in Asunción can help to separate support items from the shelf of medicines.</p>
-                <p>Ask for composition and species, and get the claims approved. Animal nutrition supplements sold as a cure for tick fever would harm both the steer and the shop.</p>
-                <p>Order for the season ahead and rotate by date, as heat shortens tempers and vitamins alike.</p>
-                <p>Once the mortar is washed:</p>
+                <p>Clinics can list common cases, species and the stage at which support is needed. An animal nutrition supplements supplier in Asunción can provide relevant composition data without presenting the products as medicines.</p>
+                <p>Agro-vet shops should keep emergency advice visible at the counter. Animal nutrition supplements must not delay care for fever, dark urine, nervous signs or severe weakness.</p>
+                <p>Protect vitamin products from light, heat and repeated opening.</p>
+                <p>Products for planned recovery:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Clinics and distributors may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinic groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own nutritional label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Asunción</h2>
-                <p>Your technical adviser should have the first look and the last word. If you need an animal nutrition supplements exporter in Asunción, send us their questions before your purchase plan.</p>
-                <p>More on procedure at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Which three bowls did you keep? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer decides with the competent authority whether an item is feed or a veterinary product. If you need an animal nutrition supplements exporter in Asunción, request the ingredient list before selecting a pack.</p>
+                <p>Technical preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export work</a>.</p>
+                <p>To request product information, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Anaplasmosis and babesiosis need veterinary medicine. Iron and vitamins may be considered during recovery.</p>
+                        <p>No. Tick fever needs veterinary diagnosis and medicine. Iron may be considered during recovery if a shortage is identified.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should I do if a cow staggers or drools?</span>
+                        <span>What should I do if a cow drools and staggers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep your hands out of her mouth, isolate her and call the veterinary service, as rabies and other serious diseases are possible.</p>
+                        <p>Keep your hands away from her mouth, separate her safely and call the veterinary service. Rabies is one possible cause.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How should shops store vitamins in summer?</span>
+                        <span>How should shops store vitamins in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cool, dark and dated. An animal nutrition supplements supplier in Asunción can state the limits for each product.</p>
+                        <p>Use a cool, dark place and follow the label limits. An animal nutrition supplements supplier in Asunción can provide storage details for each item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are these products for horses too?</span>
+                        <span>Can one item be used for every species?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only those that name horses. Contact us as an animal nutrition supplements exporter in Asunción for the species on each label.</p>
+                        <p>Only for species named on the label. Contact us as an animal nutrition supplements exporter in Asunción for the correct directions.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "Can iron treat tick fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Anaplasmosis and babesiosis need veterinary medicine. Iron and vitamins may be considered during recovery."
+        "text": "No. Tick fever needs veterinary diagnosis and medicine. Iron may be considered during recovery if a shortage is identified."
       }
     },
     {
       "@type": "Question",
-      "name": "What should I do if a cow staggers or drools?",
+      "name": "What should I do if a cow drools and staggers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep your hands out of her mouth, isolate her and call the veterinary service, as rabies and other serious diseases are possible."
+        "text": "Keep your hands away from her mouth, separate her safely and call the veterinary service. Rabies is one possible cause."
       }
     },
     {
       "@type": "Question",
-      "name": "How should shops store vitamins in summer?",
+      "name": "How should shops store vitamins in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cool, dark and dated. An animal nutrition supplements supplier in Asunción can state the limits for each product."
+        "text": "Use a cool, dark place and follow the label limits. An animal nutrition supplements supplier in Asunción can provide storage details for each item."
       }
     },
     {
       "@type": "Question",
-      "name": "Are these products for horses too?",
+      "name": "Can one item be used for every species?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only those that name horses. Contact us as an animal nutrition supplements exporter in Asunción for the species on each label."
+        "text": "Only for species named on the label. Contact us as an animal nutrition supplements exporter in Asunción for the correct directions."
       }
     }
   ]

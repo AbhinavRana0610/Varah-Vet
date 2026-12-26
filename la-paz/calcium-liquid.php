@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in La Paz | Varah Healthcare";
-  $description = "Calcium liquid from India for La Paz dairies, highland families, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for La Paz dairies, vets, egg farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower in several sizes.";
   $keyword = "Calcium Liquid manufacturer in La Paz,Calcium Liquid supplier in La Paz,Calcium Liquid exporter in La Paz,Third party manufacturing of calcium liquid in La Paz,Private label calcium liquid in La Paz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in La Paz</h1>
-                    <p class="vpro-product-subtitle">Down to the Jungle It Is Three Thousand Metres, and You Brake Before the Bend</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>From the snowy pass a narrow road drops into the green steam, on one side rock, on the other nothing. Cyclists ride it for fun. The guide checks the brakes at the top, on each bicycle, and says: short pulls, before the bend, not in it. For dairies, highland families, vets, layer farms and importers that need a calcium liquid manufacturer in La Paz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most low-yielding highland cows calve without extra calcium. The need is greater among older, higher-yielding Holstein and Brown Swiss crosses, especially when they are fed much lucerne before calving. For dairies, vets, egg farms and importers that need a calcium liquid manufacturer in La Paz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Short pulls, at the right moment</li>
+                            <li><i class="fas fa-check"></i> For chosen animals and a limited time</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Pass</h2>
-                    <p class="vpro-science-desc">Helmet on.</p>
+                    <h2 class="vpro-science-title">Decide by Risk</h2>
+                    <p class="vpro-science-desc">Not every cow needs the bottle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Straight</h3>
-                                <p>Dry weeks. Check the brakes.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers and creole cows with modest milk yield.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bend</h3>
-                                <p>Calving. Now, and briefly.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Third-calf and older cows, heavy milkers and cows with earlier milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Valley</h3>
-                                <p>Milk. Let it roll.</p>
+                                <h3>Emergency</h3>
+                                <p>Any cow that is down, dull, cold or unable to swallow.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Check,<br>Pull, Release</h2>
+      <h2>Prepare Before<br>the Calving Date</h2>
       <p>
-        Eyes on the road.
+        Cold nights leave little time for searching.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Check</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Risk, ration, vet's number.
+          Mark risk cows with the veterinarian during the dry period.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pull</h3>
+        <h3>Step 2: Equip</h3>
         <p>
-          By label, standing cows only.
+          Have a blanket, light, clean water and emergency number ready.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Stop after the bend.
+          Check standing, swallowing and appetite before any oral product.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Before the Bend, Not in It</h2>
-                <p>When a cow's skidding already, meaning she's down with cold ears, a brake won't help. A calcium liquid manufacturer in La Paz's market looks at the straight before it: what did she get in the last three weeks? A lot of alfalfa, which is rich in calcium and potassium, can make calving more dangerous of all things, since her body gets out of the habit of fetching calcium from her bones. Oat or barley hay's often better in that time. Ask a vet.</p>
-                <p>The bend's calving. Cows with a lot of milk, in their third lactation or later, or with a history, may be given the liquid there, if they're standing and swallowing. Into the cheek pouch, in short sips, dose and interval by the label.</p>
-                <p>Down and dazed: vet, at once. Breastbone, blanket, straw bales against the wind, for at night it goes far below zero up here. Nothing by mouth.</p>
-                <p>A creole cow with five litres rolls down without brakes. That's a relief, and it saves money.</p>
-                <p>Hens at altitude have their own troubles with shells, as dry air pulls water out of the egg. Look at age, light, lime, health and the label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Ride it down. You need a slope, a toy bicycle or a small cart, and a track of chalk with one sharp bend, behind which lies a mattress. On the cart sits an egg, that's the cow. First run without brakes: it's lovely until the bend, then it flies straight on, on to the mattress. Good that there's one. Second run: someone's holding a string at the back and pulls the whole time, from the top right to the bottom. The cart crawls, stops, and doesn't even get to the bend. That's the family who start with the bottle four weeks before and don't leave off for six weeks after. Third run: let it roll, let it roll, now, short pull! Again! And let go. The egg goes round the bend, wobbles, sits there and rolls on into the flat. Cheers. Now draw your calendar next to the chalk line: where's the bend, which day, which cow? At the top on the straight you write what's got to be checked: string, ration, telephone, frost blanket. Which of your eggs have no need of a string at all? Put them on without one, look, they're lighter, they go round by themselves. Every person in the house has a go at holding the string once, even the one who's always at work when something's calving. At the end somebody makes an omelette out of the first run. The guide on the real road always counts his people at the bottom.</p>
-                <p>Down in the valley there's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a short pull. Which bend is next?</p>
+                <h2>Safe Use of Oral Calcium Around Calving</h2>
+                <p>The final three weeks before calving have a strong effect on calcium balance. Lucerne contains a lot of calcium and often potassium as well, and heavy feeding at this stage can make the change to milk production harder. A calcium liquid manufacturer in La Paz's market should ask about this ration first. Oat or barley hay is often easier to fit into a dry cow diet, with an adviser setting the balance.</p>
+                <p>A cow on the veterinary risk list may receive oral calcium around calving if she is standing, alert and swallowing normally. Give the liquid slowly into the side of the mouth, let her swallow and keep her head in a natural position. The label decides the amount and the time of any second dose.</p>
+                <p>A cow that cannot stand must receive nothing by mouth. She may inhale the liquid and develop fatal pneumonia. Call a veterinarian at once, support her on her breastbone and protect her from frost and wind with bedding and a blanket. Intravenous treatment needs trained hands and careful monitoring.</p>
+                <p>Do not continue calcium for weeks as a general tonic. It has a specific purpose over a short period, while the daily ration should supply minerals during the rest of lactation. Record which cows received it and whether any became ill, so the prevention plan can be improved next season.</p>
+                <p>Egg farms have different questions. Thin shells may follow old age, disease, lack of coarse calcium, poor feed intake or short day length. Dry highland air also makes eggs lose weight faster in storage. Use a liquid for hens only when the label includes them and the main cause has been examined.</p>
+                <p>The two strengths are Calcium Gold, with 6000 mg calcium per 100 ml, and Calcium Xtrapower, with 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti, with packs from 500 ml to 20 litres. The importer must check herbs, vitamins, species and claims before sale in Bolivia.</p>
+                <p>Plan the dry period with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for laying flocks. Calcium liquid is a short, targeted aid within a prevention plan led by feeding and veterinary advice.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in La Paz</h2>
-                <p>Dry cow feed, breeds, litres and altitude: those four tell a calcium liquid supplier in La Paz whether there's any bend at all.</p>
-                <p>Farm shops up here should have a frost-free corner. Calcium liquid that's been frozen shouldn't go over the counter.</p>
-                <p>Half-litre bottles are enough for families.</p>
-                <p>Along the route:</p>
+                <p>Useful details are breed, milk yield, dry cow feed, number of calvings and previous cases. With them, a calcium liquid supplier in La Paz can discuss strength and pack size without overselling.</p>
+                <p>Small farms may need only a few 500 ml bottles. Calcium liquid in larger drums is more practical for clinics or bigger dairies that can keep it clean and in date.</p>
+                <p>Keep containers closed, upright and safe from freezing nights.</p>
+                <p>Related items for calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Milk plants might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Milk plants can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in La Paz</h2>
-                <p>Registration, herbs, vitamins, species and claims are checked by the importer. If you need a calcium liquid exporter in La Paz, tell us strength, size and altitude.</p>
-                <p>After the next bend there's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who held the string? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquid cartons face sea heat first and mountain frost later. A buyer who needs a calcium liquid exporter in La Paz should ask for cap, leakage and carton checks that reflect this route.</p>
+                <p>Packing questions are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For strengths and label data, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why can alfalfa before calving be a problem?</span>
+                        <span>Why can lucerne be a problem before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is rich in calcium and potassium, which makes the change at calving harder. A vet or nutritionist can suggest other hay.</p>
+                        <p>It supplies much calcium and often potassium. This can make it harder for the cow to release her own calcium when milk begins.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long should calcium be given?</span>
+                        <span>How long is oral calcium given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only for the hours or days on the label. A calcium liquid supplier in La Paz should not sell a six-week course.</p>
+                        <p>Only for the period on the label, usually around calving. A calcium liquid supplier in La Paz should not recommend continuous use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does cold make milk fever worse?</span>
+                        <span>What should I do with a cow that is down in the cold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A cow that is down loses heat fast. Protect her from wind and call the vet at once.</p>
+                        <p>Give nothing by mouth. Prop her on her breastbone, keep her warm and call a veterinarian immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can bottles burst at altitude?</span>
+                        <span>Can a bottle that has frozen still be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Filled and closed properly they should hold. Contact us as a calcium liquid exporter in La Paz about suitable packing.</p>
+                        <p>Do not use it until its condition has been checked. Contact us as a calcium liquid exporter in La Paz with the batch code.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why can alfalfa before calving be a problem?",
+      "name": "Why can lucerne be a problem before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is rich in calcium and potassium, which makes the change at calving harder. A vet or nutritionist can suggest other hay."
+        "text": "It supplies much calcium and often potassium. This can make it harder for the cow to release her own calcium when milk begins."
       }
     },
     {
       "@type": "Question",
-      "name": "How long should calcium be given?",
+      "name": "How long is oral calcium given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only for the hours or days on the label. A calcium liquid supplier in La Paz should not sell a six-week course."
+        "text": "Only for the period on the label, usually around calving. A calcium liquid supplier in La Paz should not recommend continuous use."
       }
     },
     {
       "@type": "Question",
-      "name": "Does cold make milk fever worse?",
+      "name": "What should I do with a cow that is down in the cold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A cow that is down loses heat fast. Protect her from wind and call the vet at once."
+        "text": "Give nothing by mouth. Prop her on her breastbone, keep her warm and call a veterinarian immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Can bottles burst at altitude?",
+      "name": "Can a bottle that has frozen still be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Filled and closed properly they should hold. Contact us as a calcium liquid exporter in La Paz about suitable packing."
+        "text": "Do not use it until its condition has been checked. Contact us as a calcium liquid exporter in La Paz with the batch code."
       }
     }
   ]
