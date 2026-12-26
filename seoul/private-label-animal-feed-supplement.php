@@ -203,7 +203,7 @@
                 <p>The feeding stage must be visible because the consequences are real. A vitamin-rich calf product may be unsuitable for fattening steers on a controlled programme. A goat owner needs an amount per goat, not a fraction of a cattle dose. Clear limits on the front of the pack reduce mistakes and complaints.</p>
                 <p>Permission and trademark run beside product development. The importer checks each ingredient, the class and all claims. Your trademark adviser examines the name in Korean and Latin letters. Agree in writing who will hold the registration, because a later change of partner can otherwise become difficult.</p>
                 <p>Unit packs are popular where labour is short and accuracy matters. They also use more material and need a powder that flows evenly. Test the fill weight across a full run, not on ten hand-filled samples. For larger herds, a resealable pouch with a level scoop may be cheaper and create less waste.</p>
-                <p>Quality comparisons are easier when both sides use the same rules. Fix nutrient ranges, moisture, appearance, contaminant limits, test methods and storage conditions in the specification. Agree that a sealed sample of every batch is kept. If a customer laboratory finds another value, the sample and the batch record allow a calm and technical answer.</p>
+                <p>Quality comparisons are easier when both sides use the same rules. Fix nutrient ranges, moisture, appearance, contaminant limits, test methods and storage conditions in the specification. Keep a sealed pack of every batch in your own store. If a customer laboratory finds another value, the sample and the batch record allow a calm and technical answer.</p>
                 <p>A cooperative can learn a great deal from its members before the launch. Ask a few of them to open, measure and store the sample as usual. Collect comments about smell, dust, wording and pack size. Correct the common points together, then approve the final artwork with a signature and date. The same members can report on the first sales batch.</p>
                 <p>Begin with one item from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A private label animal feed supplement gains a loyal market when every pack gives the same dose and the promise on the label stays modest.</p>
                 <ul class="vwb-benefits">
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Compare method, sampling and the retained sample. The accepted tolerance should already be written in the specification.</p>
+                        <p>Compare method, sampling and the batch analysis. The accepted tolerance should already be written in the specification.</p>
                     </div>
                 </div>
 
@@ -324,7 +324,7 @@
       "name": "What if another laboratory finds a different value?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare method, sampling and the retained sample. The accepted tolerance should already be written in the specification."
+        "text": "Compare method, sampling and the batch analysis. The accepted tolerance should already be written in the specification."
       }
     },
     {

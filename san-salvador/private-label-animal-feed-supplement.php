@@ -203,7 +203,7 @@
                 <p>Co-operatives have a useful advantage because they know their members by district. They can compare milk records, soil types and common feeds before choosing a mineral or dairy product. Farm shops can collect the questions customers ask in different months. This information is more reliable than copying the most colourful pack on a competitor's shelf.</p>
                 <p>A simple pack can still look professional. Use strong material, a clear species name, readable text and a closure that works after repeated opening. Print the country of origin openly. Fine gold details add cost but do not protect the product. In coastal or damp areas, money is better spent on a suitable liner.</p>
                 <p>Registration and trademark work should run alongside sample testing. The company named as responsible must approve the formula, Spanish directions and claims with qualified advice. Do not use words that promise a cure or certain production gains. If sales in another Central American country are planned, check that market before the artwork is fixed.</p>
-                <p>Once a sample is accepted, its specification becomes the standard for later batches. Varah Healthcare tests raw materials, controls mixing, analyses the batch and applies a code. A retained sample helps both sides to investigate a complaint. You can also arrange an independent analysis at a laboratory of your choice.</p>
+                <p>Once a sample is accepted, its specification becomes the standard for later batches. Varah Healthcare tests raw materials, controls mixing, analyses the batch and applies a code. The batch record helps both sides to investigate a complaint. You can also arrange an independent analysis at a laboratory of your choice.</p>
                 <p>Think about the working life of an opened pack. A farmer with three goats and a farmer with thirty cows cannot use the same quantity at the same speed. Two sizes may be justified, but each additional size increases printing and stock costs. Begin with the size that serves most of the intended customers.</p>
                 <p>Possible products are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A private label animal feed supplement gains trust slowly, through the same contents and clear service in every season.</p>
                 <ul class="vwb-benefits">
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Compare the specification, batch analysis and retained sample. You may also have an independent laboratory test the product.</p>
+                        <p>Compare the specification, batch analysis and approved sample. You may also have an independent laboratory test the product.</p>
                     </div>
                 </div>
 
@@ -316,7 +316,7 @@
       "name": "How can we check what the pack contains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare the specification, batch analysis and retained sample. You may also have an independent laboratory test the product."
+        "text": "Compare the specification, batch analysis and approved sample. You may also have an independent laboratory test the product."
       }
     },
     {

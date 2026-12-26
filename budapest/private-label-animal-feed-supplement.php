@@ -246,7 +246,7 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Private Label Animal Feed Supplement Exporter in Budapest</h2>
-                <p>Printing starts only after your written approval of sample and text. A private label animal feed supplement exporter in Budapest should also confirm how long retained samples and batch records are kept.</p>
+                <p>Printing starts only after your written approval of sample and text. A private label animal feed supplement exporter in Budapest should also confirm how batch records are organised.</p>
                 <p>Shipping is arranged as described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
                 <p>What should your product do? <a href="../contact-us.php" title="Contact Us">Describe it to us</a> or call +91-8475070000.</p>
             </div>

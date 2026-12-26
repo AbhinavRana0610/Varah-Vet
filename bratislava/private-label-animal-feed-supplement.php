@@ -225,7 +225,7 @@
                 <h2>Private Label Animal Feed Supplement Supplier in Bratislava</h2>
                 <p>For a first assessment, a private label animal feed supplement supplier in Bratislava needs the target animal, purpose, preferred ingredients, pack size, countries, yearly volume and importer.</p>
                 <p>Appoint one person to approve text and artwork. A private label animal feed supplement project loses most time when several versions of a label are circulating.</p>
-                <p>Keep a retained sample of every batch at your own premises as well.</p>
+                <p>Keep a sample of every batch at your own premises.</p>
                 <p>Products suitable for your label:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long are retained samples kept?</span>
+                        <span>How long should we keep a sample of each batch?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For the period fixed in the agreement. Contact us as a private label animal feed supplement exporter in Bratislava to settle it before production.</p>
+                        <p>At least until the shelf life of that batch has ended. Contact us as a private label animal feed supplement exporter in Bratislava to settle it before production.</p>
                     </div>
                 </div>
             </div>
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "How long are retained samples kept?",
+      "name": "How long should we keep a sample of each batch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the period fixed in the agreement. Contact us as a private label animal feed supplement exporter in Bratislava to settle it before production."
+        "text": "At least until the shelf life of that batch has ended. Contact us as a private label animal feed supplement exporter in Bratislava to settle it before production."
       }
     }
   ]

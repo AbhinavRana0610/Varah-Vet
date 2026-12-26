@@ -75,7 +75,7 @@
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed companies, advisers and veterinary firms</li>
                             <li><i class="fas fa-check"></i> Products built around a known ration gap</li>
-                            <li><i class="fas fa-check"></i> Retained sample from every batch</li>
+                            <li><i class="fas fa-check"></i> Test results linked to every batch code</li>
                             <li><i class="fas fa-check"></i> Label claims limited to what can be shown</li>
                         </ul>
                     </div>
@@ -203,7 +203,7 @@
                 <p>Legal and commercial checks come before design. The buyer's advisers confirm whether the project is allowed, and the importer explains the registration route. Without these answers we do not prepare production, since a formula without a market permit has no use.</p>
                 <p>Samples should go to people who will be critical. Ask a feed mixer operator whether the powder creates dust. Ask a dairy worker whether the scoop reaches the bottom of the bucket. Ask a shop owner whether the pack stands upright on the shelf. Small complaints at this point are valuable.</p>
                 <p>The Persian label is approved by the importer or registration holder. Halal wording can be used only if accepted evidence exists for that exact item. Terms such as miracle, cure and organic are left out unless they can be legally supported. India is named as the country of manufacture.</p>
-                <p>Quality remains stable when both sides use the same reference. We test each batch against the agreed limits and keep a retained sample. You compare a new delivery with your own sealed sample before it is distributed. A deviation is discussed with batch code, photograph and storage history.</p>
+                <p>Quality remains stable when both sides use the same reference. We test each batch against the agreed limits and record the results. You compare a new delivery with your own sealed sample before it is distributed. A deviation is discussed with batch code, photograph and storage history.</p>
                 <p>Prepare a short technical sheet for your sales team before the launch. It should explain the purpose, species, dose, storage and limits of the product on one page. Add three questions that staff must ask before they recommend it. Farmers notice quickly whether a seller understands the product or only repeats the name.</p>
                 <p>Price depends on the formula, raw materials, pack, print quantity and order volume. A cheaper formula may need a larger daily amount, so always compare the cost per animal per day and not only the price per kilogram.</p>
                 <p>Typical starting products are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A private label animal feed supplement is successful when advisers recommend it because the figures are clear and the quality does not change.</p>

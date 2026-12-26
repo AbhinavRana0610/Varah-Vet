@@ -186,7 +186,7 @@
         </div>
         <h3>Step 3: Batch</h3>
         <p>
-          Produce to the approved standard with a retained sample.
+          Produce, test and code to the approved standard.
         </p>
       </div>
     </div>

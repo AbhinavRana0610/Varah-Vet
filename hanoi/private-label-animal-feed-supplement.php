@@ -186,7 +186,7 @@
         </div>
         <h3>Step 3: Produce</h3>
         <p>
-          Fill the approved batch, code it and retain samples for comparison.
+          Fill the approved batch, code it and record the test results.
         </p>
       </div>
     </div>

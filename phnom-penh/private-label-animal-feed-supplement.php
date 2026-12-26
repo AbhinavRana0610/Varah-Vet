@@ -186,7 +186,7 @@
         </div>
         <h3>Step 3: Trace</h3>
         <p>
-          Print a batch code and keep a retained sample.
+          Print a batch code and link it to the test results.
         </p>
       </div>
     </div>

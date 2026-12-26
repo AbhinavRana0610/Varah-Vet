@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By batch code, retained sample and photographs. A private label animal feed supplement supplier in Tokyo should agree on this procedure beforehand.</p>
+                        <p>By batch code, test record and photographs. A private label animal feed supplement supplier in Tokyo should agree on this procedure beforehand.</p>
                     </div>
                 </div>
 
@@ -332,7 +332,7 @@
       "name": "How are complaints handled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By batch code, retained sample and photographs. A private label animal feed supplement supplier in Tokyo should agree on this procedure beforehand."
+        "text": "By batch code, test record and photographs. A private label animal feed supplement supplier in Tokyo should agree on this procedure beforehand."
       }
     },
     {

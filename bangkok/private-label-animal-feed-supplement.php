@@ -186,7 +186,7 @@
         </div>
         <h3>Step 3: Batch</h3>
         <p>
-          Produce to the approved specification and retain a reference sample.
+          Produce to the approved specification and record every batch code.
         </p>
       </div>
     </div>

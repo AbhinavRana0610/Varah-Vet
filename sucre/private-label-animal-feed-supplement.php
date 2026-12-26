@@ -225,7 +225,7 @@
                 <h2>Private Label Animal Feed Supplement Supplier in Sucre</h2>
                 <p>For a clear proposal, send the target valley or production system, animal, purpose, price range, pack and yearly quantity. A private label animal feed supplement supplier in Sucre can compare several formats from that brief.</p>
                 <p>The local approval process and artwork should run in the right order. A private label animal feed supplement can lose time and money if new claims are added after the technical file has been submitted.</p>
-                <p>Keep one signed sample with you and one reference at Varah.</p>
+                <p>Keep one signed sample with you and send us its version number.</p>
                 <p>Formats that can be discussed:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>

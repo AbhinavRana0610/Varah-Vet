@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Both sides should keep one with date and signature. Contact us as a private label animal feed supplement exporter in Tallinn to arrange it.</p>
+                        <p>You should keep it with date and signature. Contact us as a private label animal feed supplement exporter in Tallinn to arrange it.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "Who keeps the reference sample?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both sides should keep one with date and signature. Contact us as a private label animal feed supplement exporter in Tallinn to arrange it."
+        "text": "You should keep it with date and signature. Contact us as a private label animal feed supplement exporter in Tallinn to arrange it."
       }
     }
   ]

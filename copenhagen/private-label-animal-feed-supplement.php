@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With a written specification, tests for every batch and retained samples. Tolerances should be agreed before the first order.</p>
+                        <p>With a written specification, tests for every batch and coded batch records. Tolerances should be agreed before the first order.</p>
                     </div>
                 </div>
 
@@ -316,7 +316,7 @@
       "name": "How do you keep batches consistent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a written specification, tests for every batch and retained samples. Tolerances should be agreed before the first order."
+        "text": "With a written specification, tests for every batch and coded batch records. Tolerances should be agreed before the first order."
       }
     },
     {
