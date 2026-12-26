@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Naypyidaw | Varah Healthcare";
-  $description = "Mineral mixture from India for Naypyidaw cattle, dairy, goat and sheep keepers, mills, farm shops and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Naypyidaw cattle, oxen, goat and dairy farms, shops and importers: calcium, phosphorus, zinc and vitamins from Varah.";
   $keyword = "Mineral Mixture manufacturer in Naypyidaw,Mineral Mixture supplier in Naypyidaw,Mineral Mixture exporter in Naypyidaw,Third party manufacturing of mineral mixture in Naypyidaw,Private label mineral mixture in Naypyidaw";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Naypyidaw</h1>
-                    <p class="vpro-product-subtitle">A Leaf of Gold Is So Thin That It Melts on Your Finger if You Breathe on It</p>
+                    <p class="vpro-product-subtitle">Daily Calcium, Phosphorus and Zinc Support for Cattle and Goats on Crop Residues</p>
 
                     <div class="vpro-product-features">
-                        <p>In the workshop four men beat with sledgehammers on a packet of deerskin, in time, for five hours. A coconut shell with a hole in it sinks in a bucket of water, and that's the clock. In the end one gram's become a hundred leaves. Pilgrims press them on the statue, one after another, until it's lost its shape. For cattle, dairy, goat and sheep keepers, mills, farm shops and importers that need a mineral mixture manufacturer in Naypyidaw, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Cattle and goats in central Myanmar live for months on straw, stalks and dry grazing that contain few useful minerals. Shortages develop slowly and may be noticed only when calves stay small or cows fail to breed. For farms, shops, vets, feed mills and importers that need a mineral mixture manufacturer in Naypyidaw, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, oxen, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For rice straw, haulm, sorghum and dry-zone browse</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A thin leaf, every single day</li>
+                            <li><i class="fas fa-check"></i> Measured daily amounts for steady use</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Gold Beaters' Yard</h2>
-                    <p class="vpro-science-desc">Four men, one beat.</p>
+                    <h2 class="vpro-science-title">Signs That Deserve a Check</h2>
+                    <p class="vpro-science-desc">Have the animal examined as well.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Leaf</h3>
-                                <p>A daily dose. Thin and light.</p>
+                                <h3>Chewing Bones</h3>
+                                <p>Often linked with low phosphorus, and dangerous because of botulism.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Statue</h3>
-                                <p>Bone. Layer upon layer.</p>
+                                <h3>Slow Growth</h3>
+                                <p>May reflect low minerals, protein shortage or worms.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coconut Clock</h3>
-                                <p>Habit. It sinks, you begin again.</p>
+                                <h3>Late Breeding</h3>
+                                <p>Can result from poor condition, minerals or uterine disease.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Beat,<br>Lay On, Press</h2>
+      <h2>Make Minerals Part<br>of the Daily Ration</h2>
       <p>
-        In time.
+        Regular use matters more than large doses.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Beat</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Work out the right amount.
+          Find the gram amount held by the spoon you will use.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lay On</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Give it each day with feed.
+          Combine it with bran or oilcake so that every animal gets its share.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Press</h3>
+        <h3>Step 3: Protect</h3>
         <p>
-          Make sure each one gets hers.
+          Tie the bag shut and hang it in a dry place.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One Leaf Cannot Be Seen</h2>
-                <p>If you lay on one leaf nothing changes. After years there are centimetres. A mineral mixture manufacturer in Naypyidaw's market has the same difficulty in explaining: forty-five grams today does nothing you can see. Forty-five grams for two hundred days makes calves, hooves, straight backs.</p>
-                <p>In the dry zone there's little to be had from the soil. Straw's poor in phosphorus and zinc, and its silica makes digesting harder. Goats on thorn bushes get on best. Oxen that work sweat out salt and need it back. If they're chewing bones it's high time, for that way botulism comes.</p>
-                <p>Our mixture's got 25.5% calcium, 12.75% phosphorus, 9000 mg zinc in each kilogram, vitamins, lactobacillus. General guide: adult cattle 40 to 50 grams a day, calves, goats and sheep 20 to 25. Small local cattle and goats rather less, as the health worker says.</p>
-                <p>Salt separately, a pinch in the bran. Copper for sheep has to be checked. Buffaloes: ask a vet. Not for hens or pigs.</p>
-                <p>It keeps for as long as it's dry. In the rains that means hung up, tied shut, in tins.</p>
-                <p>Gild a cow. She's made of cardboard and she's leaning against the well, brown, dull, and next to her there's a stack of leaves cut out of yellow paper. Each evening, when the coconut shell sinks in the bucket, somebody's allowed to stick one on. Glug. The first evening: one leaf, on the hip. You can't even see it. That's no use, says the nephew, and wants to paste on the whole stack at one go, then she'll be gold by tomorrow! He does it. The paste won't hold it, the lot slides off, and it's lying in the mud. In a real cow that's the runs, says the vet, and the money's gone. So one after the other. Glug. Glug. On the ninth evening nobody can remember whose turn it was. The uncle says yours, the aunt says yours. A gap. The grandmother scratches a list into the wall of the well, with names. Glug. After sixty days there's a shimmer on her back. After a hundred and twenty the neighbour asks whether she's new. And real gold, the calf, comes in February. At the statue in the great temple the leaves have built up as thick as a hand. The face is left free and washed at four every morning, by a monk, with sandalwood water. The towels are given to people waiting. There's always a queue.</p>
-                <p>Milk's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, the plough and straw at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's one leaf each evening. Glug: whose turn is it?</p>
+                <h2>Mineral Nutrition on Straw and Dry Grazing</h2>
+                <p>Mineral feeding seldom gives a visible change within a few days. A mineral mixture manufacturer in Naypyidaw's market should make this clear at the beginning. Bone growth, breeding and hoof condition respond over months when a true shortage is corrected. Farmers should agree a daily routine and keep notes on calves, heat dates and body condition.</p>
+                <p>Dry-zone soils and mature crop residues often provide little phosphorus. Straw also contains silica and is hard to digest. Legume haulm and tree leaves supply more calcium, whereas bran brings phosphorus. The best mixture for a farm therefore depends on the whole ration. A forage analysis or advice from a veterinarian can reduce guesswork.</p>
+                <p>Varah's mineral mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, together with vitamins and lactobacillus. General daily guidance is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, goats and sheep. Many local animals are light in weight, so an adviser may recommend a smaller amount.</p>
+                <p>Working oxen also lose salt in sweat. Offer clean common salt separately, with enough water at all times. Do not increase the mineral powder merely to supply more salt. Weekly doses given in one meal are unsuitable as well, since they may disturb digestion and much of the mineral can pass through unused.</p>
+                <p>Remove old bones and carcasses from grazing land. Animals searching for phosphorus may chew them and develop botulism, which causes weakness and often death. A cow that cannot rise or swallow needs immediate veterinary help and must not be drenched. Mineral supplementation reduces the craving over time but does not treat poisoning.</p>
+                <p>Some groups need special care. Sheep require a check of copper from every feed source. High-yielding cows in the last three weeks before calving may need a different mineral with less calcium. Buffalo owners should ask a veterinarian about the amount. The product is made for ruminants and must not be mixed into poultry feed.</p>
+                <p>Milk herds can compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, working cattle <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows near birth <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture given in the correct small amount each day supports the ration in a way that occasional heavy feeding cannot.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, haulm, sorghum and browse diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Naypyidaw</h2>
-                <p>How many animals, how heavy, do they work, do they get salt? From that a mineral mixture supplier in Naypyidaw reckons up a season.</p>
-                <p>For villages it's one-kilo bags, for dairies ten and twenty. Mineral mixture sold loose from an open sack in the monsoon isn't worth the money.</p>
-                <p>Print the list for ticking off on the back of the pack.</p>
-                <p>More to lay on:</p>
+                <p>Count adult cattle, calves, goats and sheep separately and tell us the main fodder. A mineral mixture supplier in Naypyidaw can calculate the approximate monthly need from these numbers.</p>
+                <p>One or two animals need a small pack, while mills and dairies may use 20 kg bags. Mineral mixture should be ordered in amounts that can be stored dry until finished.</p>
+                <p>Mark a cup for the correct gram weight and keep it inside the container.</p>
+                <p>Other support for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Farm shops might want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral in their own gold</a>.</p>
+                <p>Mills can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Naypyidaw</h2>
-                <p>Legal check, sanctions, bank and transport by your own advisers. Culture, copper, class and label by the importer. If you need a mineral mixture exporter in Naypyidaw, we'll do the sums for the season while you wait.</p>
-                <p>The hammering goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Glug? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our specification lists nutrient values and ingredients for the importer's assessment. Buyers who need a mineral mixture exporter in Naypyidaw should also check culture content, heavy metal limits and label language with the authority.</p>
+                <p>Legal and transport conditions are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate a season's requirement, <a href="../contact-us.php" title="Contact Us">send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I give a week's amount at once?</span>
+                        <span>Can I give one week's amount at once?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It upsets the gut, and most of it passes through. Give it daily.</p>
+                        <p>No. It can upset digestion and much of it may be wasted. Give the measured amount every day.</p>
                     </div>
                 </div>
 
@@ -284,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, because they sweat. Offer salt freely with plenty of water, besides the minerals.</p>
+                        <p>Yes, because they lose it in sweat. Offer salt separately with plenty of clean water.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long until I notice something?</span>
+                        <span>How long until I notice a difference?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often two to four months. A mineral mixture supplier in Naypyidaw should not promise it sooner.</p>
+                        <p>It may take two to four months if a shortage is present. A mineral mixture supplier in Naypyidaw should not promise a quick change.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for two oxen for a season?</span>
+                        <span>How much do two oxen need each month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 45 grams each about 2.7 kilos a month. Contact us as a mineral mixture exporter in Naypyidaw for pack sizes.</p>
+                        <p>At 45 grams each per day, about 2.7 kg. Contact us as a mineral mixture exporter in Naypyidaw for available pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I give a week's amount at once?",
+      "name": "Can I give one week's amount at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It upsets the gut, and most of it passes through. Give it daily."
+        "text": "No. It can upset digestion and much of it may be wasted. Give the measured amount every day."
       }
     },
     {
@@ -330,23 +330,23 @@
       "name": "Do working oxen need more salt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, because they sweat. Offer salt freely with plenty of water, besides the minerals."
+        "text": "Yes, because they lose it in sweat. Offer salt separately with plenty of clean water."
       }
     },
     {
       "@type": "Question",
-      "name": "How long until I notice something?",
+      "name": "How long until I notice a difference?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often two to four months. A mineral mixture supplier in Naypyidaw should not promise it sooner."
+        "text": "It may take two to four months if a shortage is present. A mineral mixture supplier in Naypyidaw should not promise a quick change."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for two oxen for a season?",
+      "name": "How much do two oxen need each month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 45 grams each about 2.7 kilos a month. Contact us as a mineral mixture exporter in Naypyidaw for pack sizes."
+        "text": "At 45 grams each per day, about 2.7 kg. Contact us as a mineral mixture exporter in Naypyidaw for available pack sizes."
       }
     }
   ]

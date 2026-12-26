@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Dhaka | Varah";
-  $description = "Dairy cattle feed supplements from India for Dhaka dairy farms, milk cooperatives, vets and importers from Varah Healthcare: energy, calcium.";
+  $description = "Dairy cattle feed supplements from India for Dhaka dairy farms, milk cooperatives, vets and importers: energy, calcium and udder support from Varah.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Dhaka,Dairy Cattle Feed Supplements supplier in Dhaka,Dairy Cattle Feed Supplements exporter in Dhaka,Third party manufacturing of dairy cattle feed supplements in Dhaka,Private label dairy cattle feed supplements in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">Mishti Doi in a Clay Pot, and the Pot Drinks Too</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Crossbred and Local Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>It sets overnight, brown at the edge, sweet, so firm that you can turn the pot upside down. The clay sucks up the water, that is the trick. The best is from Bogura, people in Bogura say. For dairy farms, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Dhaka, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk for the capital comes from peri-urban farms and from districts such as Sirajganj and Pabna, where crossbred cows are kept on rice straw, cut grass and concentrate. Heat, limited land and floods make steady feeding difficult. For dairy farms, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Dhaka, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding products from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For crossbred Holsteins, Pabna and Red Chittagong cows</li>
-                            <li><i class="fas fa-check"></i> For rice straw, Napier, maize silage, bran and oilcake</li>
-                            <li><i class="fas fa-check"></i> For heat, floods and the weeks round calving</li>
-                            <li><i class="fas fa-check"></i> Two cows or two hundred: the dose is per cow</li>
+                            <li><i class="fas fa-check"></i> For rations of rice straw, Napier, maize silage, bran and oilcake</li>
+                            <li><i class="fas fa-check"></i> For heat, floods and the weeks around calving</li>
+                            <li><i class="fas fa-check"></i> Doses calculated per cow for small and large herds</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Setting Overnight</h2>
-                    <p class="vpro-science-desc">Do not shake it.</p>
+                    <h2 class="vpro-science-title">Limits on Milk Production</h2>
+                    <p class="vpro-science-desc">Find the main limit before buying a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>Feed and water.</p>
+                                <h3>Low Fodder</h3>
+                                <p>Straw fills the rumen but supplies little protein or energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Culture</h3>
-                                <p>Cleanliness and routine.</p>
+                                <h3>Heat Load</h3>
+                                <p>Crossbred cows eat less from April to September.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Clay Pot</h3>
-                                <p>Draws off what is too much.</p>
+                                <h3>Early Lactation</h3>
+                                <p>Fresh cows lose condition when milk rises faster than intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Boil,<br>Stir, Leave</h2>
+      <h2>Feed the Cow<br>by Stage</h2>
       <p>
-        Cover with a cloth.
+        The same cow has different needs through the year.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Boil</h3>
+        <h3>Step 1: Dry Period</h3>
         <p>
-          Slowly, for a long time.
+          Straw and grass, moderate concentrate, suitable minerals and a dry pen.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Fresh Cow</h3>
         <p>
-          A steady ration, daily.
+          Good fodder, gradual concentrate and close observation for three weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Leave</h3>
+        <h3>Step 3: Mid Lactation</h3>
         <p>
-          Let the cow lie down.
+          A steady ration matched to litres, with daily minerals.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Straw Is Not a Ration</h2>
-                <p>The country lives on rice, and so do the cows, at least on what's left of it. Rice straw fills the belly and holds next to nothing. A dairy cattle feed supplements manufacturer in Dhaka's market has to say this before mentioning a tub. A plot of Napier at the edge of the field, cut young, maize silage in bags, mustard oilcake, bran: this is what makes milk. Those with little land can grow grass along dykes, roads and canals.</p>
-                <p>Crossbred cows with fifteen or twenty litres suffer in the heat of May more than their owners suspect. Fans, wet sacks, bathing twice, water all day long, feeding in the evening. That costs less than the litres that would otherwise be missing.</p>
-                <p>In flood years green fodder goes under for weeks. Silage in plastic bags on the platform is a kind of insurance, and treated straw another. Have someone from the livestock office show you how.</p>
-                <p>After calving good milkers are often thin. Then a vet might recommend dairy cattle feed supplements such as energy or calcium for some days. For FMD and lumpy skin disease there are vaccines, for mastitis there's a vet.</p>
-                <p>Milk goes sour quickly here. Clean pots, a short way, a cool place, honest water content.</p>
-                <p>Turn the pot upside down. In the evening the cooperative's sitting in the yard, and in front of everybody there's a small clay pot in which they've mixed yesterday's ration, in miniature: a handful of straw, a pinch of bran, water. Now turn it over! If it holds together it was a good one. The first pot: plop. Straw falls out and water runs into the owner's sandals. Laughter. The second: plop. The third belongs to Rahima, who's got two cows and gives more to the collection point than others with four. She turns it over, and nothing falls out. Dead silence. What's in there? She lists it on her fingers: Napier, chopped to a thumb's length, cut at forty days. A bit of straw, for chewing. Mustard cake, half a kilo per cow. Bran. Minerals, a spoon. And I squeeze everything together with my hands so that they can't pick anything out. Every day? Every day. Who chops it? My husband, since he saw the numbers. Everybody looks at the husband, he looks into his pot. The following week eleven people come to see the strip of grass behind her house, it isn't wider than a rickshaw. They all take home cuttings, and they go in along the canal. In two months the pots are turned over once more. Not a straw falls. And at the end there's a different pot going round, with a brown edge, from Bogura. You don't turn that one over. Although you could.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Stir in dairy cattle feed supplements when the pot holds. Who's licked the edge?</p>
+                <h2>Dairy Feeding on Small Landholdings</h2>
+                <p>Rice straw is the base of most dairy rations in Bangladesh, and its limits have to be stated openly. A dairy cattle feed supplements manufacturer in Dhaka's market cannot replace missing fodder with powder. Young Napier, maize silage, legume leaves, wheat bran and mustard oilcake provide the nutrients for milk. Supplements fill the smaller gaps that remain once this base is in place.</p>
+                <p>Land for fodder is scarce, yet narrow strips can still be productive. Napier cuttings grow along canals, roads and field edges and can be cut roughly every six weeks in the growing season. Chopping reduces waste. Maize silage in sealed bags lets a farmer store feed from the dry season and gives a reserve for the flood months.</p>
+                <p>Crossbred cows giving fifteen litres or more suffer in humid heat. Fans, roof insulation, regular bathing with moving air and water available all day help to protect intake. Offer the larger share of feed in the early morning and evening. An energy product should be considered only after cooling and fodder quality have been improved.</p>
+                <p>After calving, high-yielding cows are often thin. Bypass fat can add energy without extra starch, but it needs enough fibre and protein beside it. Raise concentrate over two to three weeks to protect the rumen. Our energy, calcium and breeding products are used for a stated number of days as the label or a veterinarian directs.</p>
+                <p>Udder health begins with clean, dry floors, washed hands, a complete milking and teat dipping. The udder product in our range is a feed supplement and does not treat mastitis. Clots, swelling, fever or a sudden fall in milk call for a veterinarian, and milk from treated cows must be kept back for the stated period.</p>
+                <p>Failure to conceive also has several causes. Low body condition, poor heat detection, uterine infection, worms and mineral shortage can look alike to the owner. Keep dates of calving, heat and insemination for every cow. A veterinarian can then decide whether a breeding or uterine supplement is worthwhile. Vaccination against foot-and-mouth and lumpy skin disease follows local advice.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements give the clearest result when milk, feed and body condition are recorded before and after use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family cows and larger dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Dhaka</h2>
-                <p>Cooperatives, let a dairy cattle feed supplements supplier in Dhaka have number of cows, litres, green fodder in kilos, and the hottest month. That makes the list short.</p>
-                <p>Vets should name the stage. Dairy cattle feed supplements for all cows at all times are just expensive bran.</p>
-                <p>Go for packs for two cows and thirty days.</p>
-                <p>In other clay pots:</p>
+                <p>Cooperatives should send the number of milking cows, average litres, green fodder per cow and hottest months. A dairy cattle feed supplements supplier in Dhaka can then suggest a short, suitable list.</p>
+                <p>Field staff can group cows into dry, fresh and later lactation. Dairy cattle feed supplements bought for all cows at once usually add cost without a clear purpose.</p>
+                <p>Packs that last one cow about a month are easier to dose and store.</p>
+                <p>Products used on dairy farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For good milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Cooperatives can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their emblem</a>.</p>
+                <p>Milk companies can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a> for member farms.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Dhaka</h2>
-                <p>Registration and Bangla directions are the importer's job, need is the vet's. If you need a dairy cattle feed supplements exporter in Dhaka, tell us how many kilos of green she gets.</p>
-                <p>It goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did yours hold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bangla directions, registration and claims are settled by the importer before sale. If you need a dairy cattle feed supplements exporter in Dhaka, include herd size and present ration in your enquiry.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for the order of work.</p>
+                <p>Would you like product data for your vet? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How can I grow fodder without land?</span>
+                        <span>How can I grow fodder with little land?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Along dykes, canals and paths, with Napier cuttings. Even a narrow strip cut every 40 days helps two cows.</p>
+                        <p>Plant Napier cuttings along canals, paths and field edges. Even a narrow strip that is cut regularly can help feed two cows.</p>
                     </div>
                 </div>
 
@@ -282,17 +282,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps when thin after calving with high milk. A dairy cattle feed supplements supplier in Dhaka would ask a vet and look at the ration.</p>
+                        <p>Possibly when she is thin after calving and gives much milk. A dairy cattle feed supplements supplier in Dhaka should ask about the ration first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why does milk fall in May?</span>
+                        <span>Why does milk fall in the hot months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Heat reduces appetite. Cool the cow and feed in the evening. Contact us as a dairy cattle feed supplements exporter in Dhaka about support after that.</p>
+                        <p>Heat reduces appetite, so cool the cow and feed in the evening. Contact us as a dairy cattle feed supplements exporter in Dhaka for product details.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How can I grow fodder without land?",
+      "name": "How can I grow fodder with little land?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Along dykes, canals and paths, with Napier cuttings. Even a narrow strip cut every 40 days helps two cows."
+        "text": "Plant Napier cuttings along canals, paths and field edges. Even a narrow strip that is cut regularly can help feed two cows."
       }
     },
     {
@@ -326,15 +326,15 @@
       "name": "When does a crossbred cow need an energy product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps when thin after calving with high milk. A dairy cattle feed supplements supplier in Dhaka would ask a vet and look at the ration."
+        "text": "Possibly when she is thin after calving and gives much milk. A dairy cattle feed supplements supplier in Dhaka should ask about the ration first."
       }
     },
     {
       "@type": "Question",
-      "name": "Why does milk fall in May?",
+      "name": "Why does milk fall in the hot months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heat reduces appetite. Cool the cow and feed in the evening. Contact us as a dairy cattle feed supplements exporter in Dhaka about support after that."
+        "text": "Heat reduces appetite, so cool the cow and feed in the evening. Contact us as a dairy cattle feed supplements exporter in Dhaka for product details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Dhaka | Varah Healthcare";
-  $description = "Calcium liquid from India for Dhaka dairy farms, vets, layer farms, pharmacies and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3.";
+  $description = "Calcium liquid from India for Dhaka dairy farms, vets, layer farms and importers: Calcium Gold and Calcium Xtrapower with D3 from Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Dhaka,Calcium Liquid supplier in Dhaka,Calcium Liquid exporter in Dhaka,Third party manufacturing of calcium liquid in Dhaka,Private label calcium liquid in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">The River Has Moved House Again During the Night</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Where there was a field yesterday, the Padma is flowing today, and three kilometres further on a new island has surfaced. People who live here do not trust any map that is older than a year. They look every morning. That is also how you find a cow that is about to calve. For dairies, vets, layer farms, pharmacies and importers that need a calcium liquid manufacturer in Dhaka, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Higher milk yields from crossbreeding have made calcium shortage around calving a real concern for many dairies in Bangladesh. Careful selection of cows is more useful than giving every animal a bottle. For dairies, vets, layer farms, pharmacies and importers that need a calcium liquid manufacturer in Dhaka, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For crossbred high milkers on a vet's list</li>
-                            <li><i class="fas fa-check"></i> For layers, when label and feed check agree</li>
+                            <li><i class="fas fa-check"></i> For layers, where the label and feed check agree</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml for one cow, 20 litres for a farm</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Reading the Bank</h2>
-                    <p class="vpro-science-desc">It crumbles from below.</p>
+                    <h2 class="vpro-science-title">Judging a Cow After Calving</h2>
+                    <p class="vpro-science-desc">Her posture shows what is safe.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Firm</h3>
-                                <p>She stands, eats, licks the calf.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral support may suit a cow at risk that swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cracks</h3>
-                                <p>She sways, ears cold.</p>
+                                <h3>Unsteady, Cold Ears</h3>
+                                <p>Early milk fever is possible, so call a vet without waiting.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Gone</h3>
-                                <p>She is down. Call now.</p>
+                                <h3>Lying and Dull</h3>
+                                <p>An emergency. Give nothing by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Mark, Act</h2>
+      <h2>Prepare for<br>Calving</h2>
       <p>
-        Each morning anew.
+        Start three weeks before the due date.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: List</h3>
         <p>
-          At every cow close to calving.
+          Mark older, high-yielding and previously affected cows with your vet.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mark</h3>
+        <h3>Step 2: Move</h3>
         <p>
-          The ones at risk, with the vet.
+          Provide a raised, dry, clean place with light and space.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Early, and by the label.
+          Check the cow several times in the first two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Look Every Morning</h2>
-                <p>With crossbreeding came milk, and with milk came milk fever. A calcium liquid manufacturer in Dhaka's market has to tell both sorts of cow apart. The small local one with two litres scarcely ever needs a bottle. The black-and-white one with twenty litres, fourth calf, on rice straw with a lot of bran, might. The vet marks her, and the oral product's given at calving by label, if she's standing, awake and swallowing.</p>
-                <p>If she's down, cold, with her neck twisted into an S, then there's one number to ring and nothing to pour in. Hold her upright on her breastbone, pack straw round her, out of the rain. Many a cow was drowned by well-meant help with a bamboo tube.</p>
-                <p>Before calving she should get straw and grass, few oilcakes with salt, minerals as advised and no fattening. Move her to a dry, high place, which in the monsoon is half the battle.</p>
-                <p>Layers: thin shells in May are heat. Lime in grit form in the evening, fans, cool water, a denser ration. Snail and mussel shell from the river does well, if it's clean and heated. Afterwards perhaps the liquid for some days, if hens are on the label.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000. D3, B12, phosphorus, Shatavari and Jivanti are in both.</p>
-                <p>Draw the map anew. On the wall of the cowshed hangs a slate, and every morning at six the daughter of the house rubs it out and draws the shed again. That's a quarter of an hour of work, and her brother finds it silly. They're the same cows as yesterday! Are they? She draws: Lali by the pillar. Kajol by the trough. Moyna, wait, Moyna was by the trough yesterday, and today she's standing at the very back, on her own, tail a bit to one side. Yesterday's map would've been wrong. She draws an island round Moyna, with waves. The vet's put a red dot against Moyna for weeks, fourth calf, eighteen litres. So: father, straw, lamp, bottle ready, telephone charged. At ten she sways briefly, stands, calves, a bull, too bad, but a beautiful one. She drinks a bucket of warm water, licks, and gets the bottle, slowly, just as planned. By midday she's back at the trough. On the slate the island's still there. The brother stands in front of it and looks at it for a while. Next morning at six he's there before his sister, with the chalk. Lali by the pillar. Kajol. He stops. Where's the goat? There's never been a goat on the map. Now there is one, she's standing on the roof. Outside the river's flowing past, a bit further left than yesterday.</p>
-                <p>Then come <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid goes back to the high shelf, closed. Rub it out. Six o'clock tomorrow.</p>
+                <h2>Safe Use of Oral Calcium</h2>
+                <p>Risk varies greatly between cows. A calcium liquid manufacturer in Dhaka's market should separate the small local cow giving two litres from the crossbred in her fourth lactation giving twenty. The first rarely needs calcium support. The second may benefit from an oral product at calving, provided a veterinarian agrees and she is standing, alert and able to swallow.</p>
+                <p>Feeding before calving has a strong influence. Too much calcium in the last three weeks can slow the cow's own ability to release calcium from bone. Give straw and grass, avoid large amounts of legume fodder and calcium-rich mineral, and keep her from becoming fat. A veterinarian or nutritionist can advise on magnesium and the right dry-cow mineral.</p>
+                <p>A cow that lies down with cold ears and her neck turned to the side needs urgent veterinary help. Prop her on her breastbone with straw bales or sacks and protect her from rain. Traditional drenching through a bamboo tube is dangerous here, because liquid can run into the lungs. Calcium given into a vein also requires a trained person.</p>
+                <p>The monsoon makes calving places wet and dirty. A raised platform with dry straw lowers the danger of slipping, udder infection and chilling. Flooded farms should move cows close to calving early, while roads are still passable. Keep the number of the nearest veterinarian on the shed wall, together with the expected calving dates.</p>
+                <p>Thin eggshells in layer sheds often appear during the hottest weeks. Hens eat less, so calcium intake falls as well. Provide cool water, moving air and coarse limestone or clean shell grit in the afternoon. Check hen age, vitamin D3 and disease before using a liquid, and use it only if the label names hens.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer should confirm how the herbs, vitamins and claims are classified in Bangladesh before a label is printed or stock is ordered.</p>
+                <p>For the rest of lactation, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Egg farms can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs in a planned calving routine, stored within reach and used by people who know when to call a veterinarian instead.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Dhaka</h2>
-                <p>Give a calcium liquid supplier in Dhaka breed, litres, number of red dots and season. Then you'll be ordering bottles for cows, not for the shelf.</p>
-                <p>Pharmacies could stick a sentence on: not for a cow lying down. Calcium liquid sells no worse with it, and saves some.</p>
-                <p>Layer farms add bird numbers and litres of water.</p>
-                <p>New islands:</p>
+                <p>Tell us the number of high-yielding cows, expected calving months and earlier milk fever cases. A calcium liquid supplier in Dhaka can then discuss strength and pack size.</p>
+                <p>Pharmacies should ask whether the cow is standing before a sale is made. Calcium liquid sold for a cow that is down can delay the help she needs.</p>
+                <p>Protect bottles from sunlight and close them after each measured dose.</p>
+                <p>Related products for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Distributors can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles bearing their name</a>.</p>
+                <p>Clinics and dealers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Dhaka</h2>
-                <p>Herbs, species, strength, registration, Bangla: first the importer, then the bottle. If you need a calcium liquid exporter in Dhaka, tell us cow or hen.</p>
-                <p>More on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where's your goat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Heavy liquid containers need leak checks, upright loading and strong cartons, especially if goods are reloaded at the border. A buyer looking for a calcium liquid exporter in Dhaka should agree these details in the quotation.</p>
+                <p>Transport preparation is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Need the label details? <a href="../contact-us.php" title="Contact Us">Ask us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Liquid easily runs into the lungs, especially if a cow is weak or lying down. Never force it; call a vet.</p>
+                        <p>Liquid can run into the lungs, especially if a cow is weak or lying down. Never force it, and call a vet.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Clean, heat, dry and crush coarsely, then offer in the evening. A calcium liquid supplier in Dhaka would suggest this before a bottle.</p>
+                        <p>Clean, heat, dry and crush it coarsely, then offer it in the afternoon. A calcium liquid supplier in Dhaka should suggest this before a bottle.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>On a raised, dry, clean spot with light. Contact us as a calcium liquid exporter in Dhaka about products for cows on a vet's list.</p>
+                        <p>In a raised, dry, clean and well-lit place. Contact us as a calcium liquid exporter in Dhaka about products for cows chosen by a vet.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Why is a bamboo drench dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Liquid easily runs into the lungs, especially if a cow is weak or lying down. Never force it; call a vet."
+        "text": "Liquid can run into the lungs, especially if a cow is weak or lying down. Never force it, and call a vet."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "How do I prepare river shell for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clean, heat, dry and crush coarsely, then offer in the evening. A calcium liquid supplier in Dhaka would suggest this before a bottle."
+        "text": "Clean, heat, dry and crush it coarsely, then offer it in the afternoon. A calcium liquid supplier in Dhaka should suggest this before a bottle."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Where should calving take place in the monsoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On a raised, dry, clean spot with light. Contact us as a calcium liquid exporter in Dhaka about products for cows on a vet's list."
+        "text": "In a raised, dry, clean and well-lit place. Contact us as a calcium liquid exporter in Dhaka about products for cows chosen by a vet."
       }
     }
   ]

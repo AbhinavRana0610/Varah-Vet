@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Naypyidaw | Varah";
-  $description = "Growth promoter supplements from India for Naypyidaw broiler farms, calf keepers, vets and importers from Varah Healthcare: poultry liquid, Calf Expert.";
+  $description = "Growth promoter supplements from India for Naypyidaw poultry farms, calf rearers and importers: amino acid liquid and Calf Expert by Varah Healthcare.";
   $keyword = "Growth Promoter Supplements manufacturer in Naypyidaw,Growth Promoter Supplements supplier in Naypyidaw,Growth Promoter Supplements exporter in Naypyidaw,Third party manufacturing of growth promoter supplements in Naypyidaw,Private label growth promoter supplements in Naypyidaw";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Naypyidaw</h1>
-                    <p class="vpro-product-subtitle">The Puppet Has Eighteen Strings, and When He Lifts One Finger, She Shrugs Her Shoulders</p>
+                    <p class="vpro-product-subtitle">Two Nutritional Formulas for Young Stock, One for Birds and One for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>Behind a bamboo screen stand the players, you see only their hands. A white horse gallops, a spirit flies in, and then the princess dances, down to the ankles, down to the fingertips. In olden days actors had to learn from her, not the other way about. If one string's hanging loose, she drags a foot. For broiler farms, calf keepers, vets, shops and importers that need a growth promoter supplements manufacturer in Naypyidaw, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Slow growth usually has more than one cause, from an unbalanced ration to heat, parasites or too little milk. Finding the main limit saves money and protects the animals. For poultry farms, calf rearers, vets, shops and importers that need a growth promoter supplements manufacturer in Naypyidaw, VARAH HEALTHCARE offers a nutrient liquid for poultry and the separate herbal product Calf Expert for calves from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Eighteen strings, and we hold one</li>
+                            <li><i class="fas fa-check"></i> Used after feed, water and health have been checked</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Behind the Bamboo Screen</h2>
-                    <p class="vpro-science-desc">Mind the strings.</p>
+                    <h2 class="vpro-science-title">Limits on Healthy Growth</h2>
+                    <p class="vpro-science-desc">Check the most common ones first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Main Strings</h3>
-                                <p>Milk or feed, water, health.</p>
+                                <h3>Broilers</h3>
+                                <p>Low protein, high temperature, crowding, wet litter or disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fine Strings</h3>
-                                <p>Air, space, light, hours, calm.</p>
+                                <h3>Calves</h3>
+                                <p>Too little colostrum or milk, dirty water, ticks and worms.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Loose One</h3>
-                                <p>Find it. She is dragging a foot.</p>
+                                <h3>Both</h3>
+                                <p>Irregular feeding and frequent changes of ingredients.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lift,<br>Try, Tie</h2>
+      <h2>Find the Cause<br>of Slow Growth</h2>
       <p>
-        With one finger.
+        Work through one change at a time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lift</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Check strings one at a time.
+          Measure a fair sample and compare it with age and breed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Try</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          See which one moves nothing.
+          Improve the clearest weakness in feed, housing or health.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tie</h3>
+        <h3>Step 3: Reassess</h3>
         <p>
-          Fix that one, then dance.
+          Weigh again after one or two weeks before buying more.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which String Is Loose?</h2>
-                <p>If the foot's dragging it's no help to pull harder on the head. A growth promoter supplements manufacturer in Naypyidaw's market gets asked for the strong string that lifts everything. It doesn't exist. There are eighteen of them, and what's in our hand is a thin one.</p>
-                <p>With birds it's called a nutrient liquid: soya protein hydrolysate, amino acids, vitamins, for poultry. With calves it's Calf Expert, herbal, with vitamins and minerals, 500 ml and 1 litre. No antibiotic, no hormone's on the lists. Growth promoter's a word from our website's menu. What stands on the label is decided by the importer.</p>
-                <p>In broilers of forty days on broken rice and a bit of cake it's usually the protein string. On good purchased feed it's more often heat, space or litter.</p>
-                <p>With calves behind an ox cart it's milk. The cow gives four litres, the family takes three. Then leaves, haulm, clean water, ticks, worms after a test.</p>
-                <p>Pigs, kids, lambs, buffalo calves: not on our labels.</p>
-                <p>Pull the strings. The nephew's lying on the grass and he's the calf, limp, and there are eight of you standing round him, each with a thread tied to him somewhere. On the word everyone lifts. One foot stays lying there. Which is it? Let go, all of you, and now singly. Milk, says the aunt, and pulls: his head comes up, a bit. Only a bit? How much is he getting? A litre. Then your string's too long, shorten it to three! Up comes the head. Water: hand, good. Shade: other hand. Ticks: he scratches himself, someone picks off seven. Worms: nothing moves. The thread isn't tied to anything! When did we last do a test? Never. The vet ties a knot. Sleep, space, company, fine. Now all together, gently. He's getting up! He's standing, he's staggering, he even does a little step sideways, everybody claps. And then there's one string left hanging down that nobody's holding, a red one. That's the bottle, says the vet, he's had scours, somebody can hold that for two weeks, with one finger. In the real theatre the puppets are put away in a fixed order after the show, never the demon next to the princess, or they'd quarrel in the night. The old players say good night to them. Quietly, so that the audience doesn't hear.</p>
-                <p>Main strings: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are the red one. Whose isn't tied to anything?</p>
+                <h2>What These Growth Products Can and Cannot Do</h2>
+                <p>Growth depends on the first nutrient or condition that runs short. A growth promoter supplements manufacturer in Naypyidaw's market should help buyers identify that limit before offering a bottle. If broilers receive broken rice with little protein, amino acids may be part of the answer. If the house is overheated, the same product will change very little.</p>
+                <p>Our poultry liquid contains soya protein hydrolysate, amino acids and vitamins. It is intended only for birds and only for the period given in its directions. It should be mixed in clean water and used up while fresh. A complete broiler feed may already meet these needs, so check the feed label before adding more.</p>
+                <p>Calf Expert is a different formula made with herbs, vitamins and minerals. It comes in 500 ml and 1 litre bottles for calves. It cannot replace colostrum, milk, fluid therapy or medicine. On a farm where a cow gives little milk, the family should decide clearly how much is left for the calf every day.</p>
+                <p>Calves need colostrum as early as possible and then regular milk at the same times. Clean water and tender leaves or starter can be offered from the first weeks. Pen floors should stay dry in the rainy season. A veterinarian or health worker should check calves that cough, have diarrhoea or carry many ticks.</p>
+                <p>The heading growth promoter can be misunderstood as meaning a drug. Neither formula lists an antibiotic or a hormone. The importer must confirm the permitted product name, classification and claims for Myanmar. We do not promise a certain weight, and labels should not suggest that growth will occur without adequate feed.</p>
+                <p>Results should be measured fairly. Use the same scale and the same time of day, and weigh birds from several parts of the house. Calf girth can be measured with a tape when no scale is available. Record deaths, feed use and illness beside weight, because heavier survivors can hide a serious flock problem.</p>
+                <p>For birds, continue with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calves that have been weaned may need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are optional support after the main cause of slow growth has been dealt with.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Naypyidaw</h2>
-                <p>Go through your strings out loud and tell a growth promoter supplements supplier in Naypyidaw which one's loose. Bird or calf, age, weight, feed.</p>
-                <p>Shops get asked about pigs every hour. Growth promoter supplements from us haven't any label for those.</p>
-                <p>Two bottles, two hooks on the wall.</p>
-                <p>More strings:</p>
+                <p>Write poultry or calves at the top of your enquiry and add age and number. A growth promoter supplements supplier in Naypyidaw will then send the correct composition.</p>
+                <p>Shops should not offer either bottle for goats, pigs or adult cattle unless its label names them. Growth promoter supplements with similar packs should be placed on separate shelves.</p>
+                <p>Keep a separate measuring cup for each product and rinse it after use.</p>
+                <p>Products for healthy development:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A gentler name's tied on through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Another suitable product title may be planned under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Naypyidaw</h2>
-                <p>Name, class and claims go through the importer, and the question of law, sanctions and payment through your own advisers, before that. If you need a growth promoter supplements exporter in Naypyidaw, tell us which of the two it's about.</p>
-                <p>Behind the screen lies <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Good night, princess. <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Both formulas require their own review of ingredients and wording. If you need a growth promoter supplements exporter in Naypyidaw, provide the importer's questions about herbs, amino acids and vitamins.</p>
+                <p>Go to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for the complete list of checks.</p>
+                <p>To receive the composition, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I find the loose string?</span>
+                        <span>How do I find the reason for slow growth?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Change one thing at a time and weigh after a week. If nothing moves, it was another one.</p>
+                        <p>Check feed, water, heat, space and disease, then change one thing at a time. Weigh the animals again before the next change.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What can I add to broken rice for broilers?</span>
+                        <span>What can be added to broken rice for broilers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Soya or good fish meal and tested sesame cake, by a formula. The liquid comes well after that.</p>
+                        <p>Soya, sound fish meal and tested sesame cake can add protein within a calculated formula. A liquid product comes later.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is Calf Expert for buffalo calves?</span>
+                        <span>Is Calf Expert suitable for buffalo calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label must say so. A growth promoter supplements supplier in Naypyidaw should send you to a vet for that.</p>
+                        <p>Only if the label includes them. A growth promoter supplements supplier in Naypyidaw should check this and refer you to a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does the liquid contain antibiotics?</span>
+                        <span>Does the poultry liquid contain antibiotics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None is listed. Contact us as a growth promoter supplements exporter in Naypyidaw for the composition.</p>
+                        <p>None is listed in the formula. Contact us as a growth promoter supplements exporter in Naypyidaw for the full composition.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I find the loose string?",
+      "name": "How do I find the reason for slow growth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Change one thing at a time and weigh after a week. If nothing moves, it was another one."
+        "text": "Check feed, water, heat, space and disease, then change one thing at a time. Weigh the animals again before the next change."
       }
     },
     {
       "@type": "Question",
-      "name": "What can I add to broken rice for broilers?",
+      "name": "What can be added to broken rice for broilers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soya or good fish meal and tested sesame cake, by a formula. The liquid comes well after that."
+        "text": "Soya, sound fish meal and tested sesame cake can add protein within a calculated formula. A liquid product comes later."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Calf Expert for buffalo calves?",
+      "name": "Is Calf Expert suitable for buffalo calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label must say so. A growth promoter supplements supplier in Naypyidaw should send you to a vet for that."
+        "text": "Only if the label includes them. A growth promoter supplements supplier in Naypyidaw should check this and refer you to a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the liquid contain antibiotics?",
+      "name": "Does the poultry liquid contain antibiotics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None is listed. Contact us as a growth promoter supplements exporter in Naypyidaw for the composition."
+        "text": "None is listed in the formula. Contact us as a growth promoter supplements exporter in Naypyidaw for the full composition."
       }
     }
   ]

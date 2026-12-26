@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Dhaka | Varah Healthcare";
-  $description = "Mineral mixture from India for Dhaka dairy, cattle, buffalo and goat farms, pharmacies and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Dhaka cattle, buffalo, goat and dairy farms, vets and importers: calcium, phosphorus, zinc and vitamins from Varah.";
   $keyword = "Mineral Mixture manufacturer in Dhaka,Mineral Mixture supplier in Dhaka,Mineral Mixture exporter in Dhaka,Third party manufacturing of mineral mixture in Dhaka,Private label mineral mixture in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">A Land Made Entirely of What Others Have Lost</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw-Based Rations in Bangladesh</p>
 
                     <div class="vpro-product-features">
-                        <p>A billion tonnes of silt a year: the Himalayas come floating by, grain by grain, and settle here. Three harvests grow on it, and with every one something is carried off that no river brings back quickly. For dairy, cattle, buffalo and goat farms, pharmacies and importers that need a mineral mixture manufacturer in Dhaka, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Rice straw, cut grass and bran keep millions of cattle and goats alive in Bangladesh, but they do not supply minerals in the right balance. Slow growth and irregular heat can follow. For farms, cooperatives, vets, feed mills and importers that need a mineral mixture manufacturer in Dhaka, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one powder made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows, buffaloes, goats, calves and checked sheep</li>
+                            <li><i class="fas fa-check"></i> For cows, buffaloes, goats, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For rice straw, Napier, bran, rice polish and oilcake</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> 1 kg lasts one cow about three weeks</li>
+                            <li><i class="fas fa-check"></i> 1 kg lasts one adult cow about three weeks</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Silt in the Hand</h2>
-                    <p class="vpro-science-desc">Rub it between your fingers.</p>
+                    <h2 class="vpro-science-title">Mineral Supply From Local Feeds</h2>
+                    <p class="vpro-science-desc">Each feed leaves a different gap.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Fine</h3>
-                                <p>It holds a lot of water.</p>
+                                <h3>Rice Straw</h3>
+                                <p>Low in phosphorus and zinc, with silica and oxalate that reduce its value.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Used</h3>
-                                <p>Three harvests a year.</p>
+                                <h3>Bran and Rice Polish</h3>
+                                <p>Rich in phosphorus but poor in calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Short of Zinc</h3>
-                                <p>Rice knows it. Cows too.</p>
+                                <h3>Green Fodder</h3>
+                                <p>More useful minerals, although supply falls in floods and winter.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Settle,<br>Measure, Give</h2>
+      <h2>Calculate, Mix<br>and Continue</h2>
       <p>
-        Let the water clear.
+        A small daily amount works best.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Settle</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          Look calmly at the feed.
+          Count animals and add up minerals in purchased feed.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Forty grams is a small handful.
+          Stir the powder evenly into bran or concentrate.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give</h3>
+        <h3>Step 3: Continue</h3>
         <p>
-          Each day, in moist feed.
+          Give it daily and review condition and breeding after some months.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Rice Straw Cannot Give</h2>
-                <p>Agronomists here have known for decades that the soils are short of zinc, and spread it on their rice. In the cow's trough there's straw from the same field, but nobody spreads anything there. A mineral mixture manufacturer in Dhaka's market can point to this gap: zinc, phosphorus, calcium. Straw also contains silica and oxalate, which bind calcium. Cows that don't come into heat, heifers that mature late, lick walls and chew on ropes might be showing that. A vet should look, as worms and hunger do the same.</p>
-                <p>There's 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in the kilo, along with vitamins and lactobacillus. As a general amount 40 to 50 grams a day for a cow or buffalo and 20 to 25 for a calf, goat or sheep. With a Black Bengal goat of twenty kilos an adviser would go lower. Salt's given separately.</p>
-                <p>Bran and rice polish are full of phosphorus, though part of it's hard to use. Those who feed plenty of them primarily need calcium. Do the sums.</p>
-                <p>The powder draws water. A tin with a lid, rice in a little cloth against the damp, spoon stays dry. Lumps: ask first.</p>
-                <p>Sheep after a copper check, hens never from this bag.</p>
-                <p>Let it settle. Everybody brings a glass of water from their own field or ditch, brown as tea, and sets it on the long table. Now nobody's allowed to knock it. While they wait, the field officer asks: what's floating in there? The Himalayas, says a boy. Correct. And what are we taking out again? They list it: aman rice, boro rice, mustard, straw for the cow, dung for the stove. For the stove? That's right, they burn it, since wood's expensive. So it doesn't go back on the field either. Pause. The water's become clearer at the top, at the bottom lies a finger of fine grey. It looks rich, says an old woman, and it was, my grandfather had no sacks of anything. But he only had one harvest. The officer puts a tiny spoon next to the glasses, with white powder on it, that's zinc for a hectare, that's how little it is. And for a cow? Even less, you can barely see it. It's in here, together with calcium and phosphorus, forty grams, look, a small handful. A small one, she closes the boy's hand round it. With the evening feed, moist, daily. That's what floated off to other people, so to speak. In the meantime the glasses have settled completely. You can see through them to the other side, where someone's cow has put her head over the fence and is licking the table.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for fattening and goats <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Give mineral mixture by the small handful. Don't knock the table.</p>
+                <h2>Daily Minerals for Cattle, Buffaloes and Goats</h2>
+                <p>Zinc shortage is well known in intensively farmed rice soils, and straw from such land may also contain little zinc. A mineral mixture manufacturer in Dhaka's market can point to this link, but testing is still useful. Rough skin, poor hooves and low fertility may reflect a shortage. Worms, hunger and uterine infection can produce similar signs.</p>
+                <p>The mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep and goats receive 20 to 25 grams. A Black Bengal goat is small, so ask an adviser whether a lower amount is suitable.</p>
+                <p>Farmers who feed plenty of bran or rice polish should look at calcium first. These feeds bring phosphorus, although part of it is not easily available and the balance with calcium is poor. Oilcakes add protein and further phosphorus. Adding up the whole ration avoids paying twice for a nutrient that is already present.</p>
+                <p>Heifers that mature late and cows that do not show heat are common reasons for buying minerals. Improvement is possible only where a shortage is part of the cause. Give enough fodder, control parasites and ask a veterinarian to examine the cow. Mineral feeding should then continue every day for several months, with breeding dates recorded.</p>
+                <p>Pregnant dairy cows need a separate decision in the last three weeks. A calcium-rich mineral is often unsuitable just before calving, because it may raise the risk of milk fever in high-yielding cows. Ask a veterinarian about a dry-cow mineral. Return to the normal mixture after calving, when milk production increases calcium needs.</p>
+                <p>Humidity can harden a powder within days if the bag stays open. Use a closed tin or bucket, a dry spoon and a shelf away from the wall. Salt is given separately with free access to water. Sheep need a copper check, and the mixture must not be fed to poultry, whose needs are different.</p>
+                <p>Milk producers can also read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, fattening farms <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and farmers with fresh cows <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture costs little per day, but its value depends on correct weighing and regular feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For rice straw diets and hard-working soils</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Dhaka</h2>
-                <p>How much straw, how much green, how much bran, how many animals: with these four a mineral mixture supplier in Dhaka can work out grams and days.</p>
-                <p>Pharmacies can mark a spoon at forty grams and give it away. Mineral mixture by guesswork is either a waste or useless.</p>
-                <p>NGOs: show one village cow with a calendar on the wall. That convinces more people than a talk.</p>
-                <p>In other glasses:</p>
+                <p>Give us the species, number of animals, main feeds and preferred pack. A mineral mixture supplier in Dhaka can calculate monthly quantity from these details.</p>
+                <p>Village dealers may prefer 1 kg packs with a measuring spoon, while dairies often choose larger bags. Mineral mixture in either size should carry the same clear daily guide.</p>
+                <p>Rotate stock carefully during the monsoon and inspect opened bags.</p>
+                <p>Products used beside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For good milkers at risk, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Dairy groups may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a one-kilo pack of their own</a>.</p>
+                <p>Cooperatives and mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Dhaka</h2>
-                <p>Live bacteria, minerals, species and Bangla text go through registration with the importer. If you need a mineral mixture exporter in Dhaka, tell us pack size and months.</p>
-                <p>Downriver there's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What settled in your glass? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A complete analysis helps the importer compare the product with local requirements. Companies looking for a mineral mixture exporter in Dhaka should also state the pack size and Bangla label content they expect.</p>
+                <p>Border and packing steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Shall we calculate your monthly need? <a href="../contact-us.php" title="Contact Us">Send herd numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Many soils under intensive rice are short of it, and so is the straw. A vet or lab can confirm it in your animals.</p>
+                        <p>Many soils under intensive rice are short of zinc, and straw may be too. A vet or laboratory can check the feed and the animals.</p>
                     </div>
                 </div>
 
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps, if a lack is the cause. Have hunger, worms and womb problems checked first.</p>
+                        <p>Perhaps, if a shortage is the cause. Have feeding, worms and uterine problems checked first.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>One cow at 40 to 50 grams uses it in 20 to 25 days. A mineral mixture supplier in Dhaka can calculate for goats by weight.</p>
+                        <p>One adult cow at 40 to 50 grams a day uses it in 20 to 25 days. A mineral mixture supplier in Dhaka can calculate for goats by weight.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It brings phosphorus but little calcium. Contact us as a mineral mixture exporter in Dhaka, and let an adviser balance the ration.</p>
+                        <p>No. It brings phosphorus but little calcium. Contact us as a mineral mixture exporter in Dhaka and ask an adviser to balance the ration.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Why could cows here lack zinc?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many soils under intensive rice are short of it, and so is the straw. A vet or lab can confirm it in your animals."
+        "text": "Many soils under intensive rice are short of zinc, and straw may be too. A vet or laboratory can check the feed and the animals."
       }
     },
     {
@@ -330,7 +330,7 @@
       "name": "My cow does not come into heat. Will minerals help?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps, if a lack is the cause. Have hunger, worms and womb problems checked first."
+        "text": "Perhaps, if a shortage is the cause. Have feeding, worms and uterine problems checked first."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "How long does one kilo last?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One cow at 40 to 50 grams uses it in 20 to 25 days. A mineral mixture supplier in Dhaka can calculate for goats by weight."
+        "text": "One adult cow at 40 to 50 grams a day uses it in 20 to 25 days. A mineral mixture supplier in Dhaka can calculate for goats by weight."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Is bran enough as a mineral source?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It brings phosphorus but little calcium. Contact us as a mineral mixture exporter in Dhaka, and let an adviser balance the ration."
+        "text": "No. It brings phosphorus but little calcium. Contact us as a mineral mixture exporter in Dhaka and ask an adviser to balance the ration."
       }
     }
   ]

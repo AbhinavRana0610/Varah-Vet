@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in London | Varah Healthcare";
-  $description = "Mineral mixture from India for London importers, mills, British dairy, beef, goat and sheep farms and merchants from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture for London importers and British cattle, sheep and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in London,Mineral Mixture supplier in London,Mineral Mixture exporter in London,Third party manufacturing of mineral mixture in London,Private label mineral mixture in London";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in London</h1>
-                    <p class="vpro-product-subtitle">The Pearly King Sewed Thirty Thousand Buttons on One Suit</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Calculated Ruminant Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>A street sweeper once picked up mother-of-pearl buttons from the gutter and sewed them on, one after another, moons, anchors, hearts, until there was no cloth left to see. The suit weighs as much as a child. He wears it on Sundays, for charity, and walks rather slowly. For mills, dairy, beef, goat and sheep farms, merchants and importers that need a mineral mixture manufacturer in London, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>British cattle may receive minerals through compound feed, buckets, boluses, licks and drenches at the same time. Other groups on home-grown forage may receive too little. For mills, dairy, beef, goat and sheep farms, merchants and importers that need a mineral mixture manufacturer in London, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grass, silage, hay, straw and roots</li>
+                            <li><i class="fas fa-check"></i> For dairy, beef, goat and copper-checked sheep farms</li>
+                            <li><i class="fas fa-check"></i> For hay, straw, cereals and tested grass silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Sew on what is missing, and stop</li>
+                            <li><i class="fas fa-check"></i> Custom formulas considered for suitable volumes</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With Needle and Thread</h2>
-                    <p class="vpro-science-desc">Thimble on.</p>
+                    <h2 class="vpro-science-title">Elements That Need Separate Attention</h2>
+                    <p class="vpro-science-desc">One bag cannot solve every shortage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Cloth</h3>
-                                <p>Forage. It carries everything.</p>
+                                <h3>Magnesium</h3>
+                                <p>Needed daily in the spring risk period through a suitable product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Button</h3>
-                                <p>One mineral, one gap.</p>
+                                <h3>Cobalt and Selenium</h3>
+                                <p>Low in some areas and best confirmed by testing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Too Many</h3>
-                                <p>She walks slowly, or worse.</p>
+                                <h3>Copper</h3>
+                                <p>Can be deficient in cattle and poisonous for sheep.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Sew, Weigh</h2>
+      <h2>Check the Whole<br>Mineral Supply</h2>
       <p>
-        Knot at the back.
+        Photographs of all labels make this easier.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Gather</h3>
         <p>
-          Find the bare patches.
+          Collect data from feed, buckets, boluses and drenches.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sew</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Fill them, one by one.
+          Use forage and blood results where a shortage is suspected.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh</h3>
+        <h3>Step 3: Balance</h3>
         <p>
-          Add up the whole suit.
+          Choose the amount that completes the ration without excess.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Heavy Is the Suit?</h2>
-                <p>Many British cattle wear a pearly suit without anybody knowing. Buttons in the cake, buttons in the bucket, a bolus, a drench, a lick, and minerals over the silage. A mineral mixture manufacturer in London's market would like to put the suit on the scales before sewing on one more.</p>
-                <p>The law does so as well. For zinc, copper, selenium, iodine and others there are maximum contents for the whole ration. With 9000 mg zinc per kilogram ours has to be reckoned in by an adviser. If there's no room for it, leave it.</p>
-                <p>Besides that it has 25.5% calcium, 12.75% phosphorus, vitamins and lactobacillus, whose strain has to be authorised here. The general guide's 40 to 50 grams a day for adult cattle and 20 to 25 for calves, sheep and goats, provided that the importer confirms that for the British label.</p>
-                <p>What's bare differs from place to place. In parts of the west molybdenum locks up the copper, in the north cobalt's lacking, on many farms selenium. Or nothing. Grass from well-fertilised fields often has phosphorus enough, and more of it only ends up in the river.</p>
-                <p>With sheep copper's the button that kills. Some breeds are especially sensitive.</p>
-                <p>Weigh a suit. On the kitchen table lies an old jacket, for a dairy cow, size extra large, and next to it a tin of buttons. Everyone fetches the labels of whatever she gets, and sews, or sticks on with tape, which is quicker, one button for every hundred milligrams of zinc. Cake: tick, tick, tick, along the collar. Minerals on the silage: a whole sleeve. Then somebody remembers the bucket by the gate. And the bolus from September, what was in that? Rummage, rummage, in the bin for paper. Zinc as well. By now the thing's glittering like a Christmas tree, and the smallest puts it on and falls over. Now the adviser takes a ruler: up to here's what she needs, up to here is what's allowed, and you're here. Oh. Off with the bucket, off with the sleeve! What's left's a quiet jacket with a few good buttons on it, and right at the back, between the shoulder blades, there's a bare patch, which nobody had noticed under all that glitter. Selenium. One button. The savings are entered in the farm accounts, and the bucket's now used for the dog's water. The real kings and queens hand their titles down in the family, one for each borough. They all do their own sewing. Ask them how long it takes, and they'll say: ten years, love, and mind the draught.</p>
-                <p>Milkers go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks and sucklers to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's for bare patches. Have you had yours on the scales?</p>
+                <h2>Preventing Both Shortage and Excess</h2>
+                <p>More minerals do not always mean better health. A mineral mixture manufacturer in London should first ask what cattle or sheep already receive. A slow-release bolus is easily forgotten because nobody feeds it each day. When another bucket and a mineralised concentrate are added, zinc, copper, iodine or selenium can exceed the need and sometimes the legal limit.</p>
+                <p>The analysis of our product shows 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg. It also contains vitamins and lactobacillus. As a general guide, adult cattle are given 40 to 50 grams each day, while calves, sheep and goats are given 20 to 25 grams. Your adviser and importer must check whether these amounts suit the ration and the British label. Weigh the first portions instead of estimating them, since a heaped scoop can hold much more than a level one.</p>
+                <p>This mixture is mainly a source of calcium and phosphorus. It is not intended to prevent grass staggers, and it does not list cobalt or selenium as main nutrients. A farm with one of these problems needs a different product. Staff at the counter should explain this clearly, because the wrong product leaves animals unprotected.</p>
+                <p>Copper shortage may be caused by low copper in forage or by molybdenum, iron and sulphur that reduce its availability. Coat colour is only a weak clue. The vet can use blood or liver samples from several animals. Never treat a mixed group of cattle and sheep with one copper product. The treatment that follows depends on which of these causes has been found.</p>
+                <p>Sheep, particularly Texels, need a complete copper calculation before receiving any mineral. Poisoning may appear suddenly after months of storage in the liver. Store cattle minerals where sheep cannot reach them, and clean shared equipment. The mixture is also unsuitable for poultry, because their diets need another mineral balance.</p>
+                <p>Phosphorus should be fed according to need. Grass from well-fertilised fields, cereals and rapeseed meal may already supply enough. Surplus phosphorus is lost in manure and can harm rivers and lakes. Dry cows shortly before calving usually need a specially designed mineral and should not receive a calcium-rich mixture without advice. Manure and soil results help the adviser to decide whether this type of mixture is suitable at all.</p>
+                <p>Milking cows are covered in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and sheep in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving support in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture has a clear task when an analysis shows that calcium, phosphorus or zinc is missing.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For grass, silage, hay and root diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in London</h2>
-                <p>Every label there is on the farm, photographed: that's the best post a mineral mixture supplier in London can get. Along with species, breed, numbers, forage analysis.</p>
-                <p>Mills reckon it into the total and give us the maximum for zinc. Mineral mixture for sheep without checked copper isn't something we'd offer.</p>
-                <p>Outdoors it needs a trough with a lid.</p>
-                <p>In the button tin:</p>
+                <p>Send photographs of feed and mineral labels, together with species and forage results. A mineral mixture supplier in London can then help to identify double supply.</p>
+                <p>Mills should give their maximum value for zinc and other trace elements. Mineral mixture for sheep must also be checked for copper in every batch.</p>
+                <p>Outdoor feeders need a roof and regular cleaning.</p>
+                <p>Products that complete a feeding plan:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef cattle.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Merchants could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral cut to their region</a>.</p>
+                <p>Mills and merchants can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own mineral formula</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in London</h2>
-                <p>Total zinc, strain, species, sheep statement, label: the importer sews on these five buttons. If you need a mineral mixture exporter in London, ask us for the certificate of analysis to begin with.</p>
-                <p>The procession moves on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who fell over? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Total zinc, bacterial strain, vitamins, species and label are central points of the British review. If you need a mineral mixture exporter in London, request specification and batch analysis together.</p>
+                <p>Shipping is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Would you like us to check your labels? <a href="../contact-us.php" title="Contact Us">Send them here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can cattle get too many minerals?</span>
+                        <span>Can cattle receive too many minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Bolus, bucket, cake and powder add up, and some elements are poisonous in excess or limited by law.</p>
+                        <p>Yes. Boluses, buckets, compound feed and powders add up, and some elements are poisonous in excess.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which breeds of sheep are sensitive to copper?</span>
+                        <span>Which sheep are sensitive to copper?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Texels and some primitive breeds are known for it. Ask your vet about yours.</p>
+                        <p>All sheep need care, and Texels are especially sensitive. Your vet can advise on other breeds in your flock.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do well-fertilised fields need phosphorus in the mineral?</span>
+                        <span>Does fertilised grass provide enough phosphorus?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often little. A mineral mixture supplier in London should look at the forage analysis first.</p>
+                        <p>It often supplies a large part of the need. A mineral mixture supplier in London should look at the forage analysis first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you leave out an element?</span>
+                        <span>Can one element be reduced or left out?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As an agreed formula, given enough volume. Contact us as a mineral mixture exporter in London with your total.</p>
+                        <p>This may be possible in an agreed formula with enough volume. Contact us as a mineral mixture exporter in London with the desired values.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can cattle get too many minerals?",
+      "name": "Can cattle receive too many minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Bolus, bucket, cake and powder add up, and some elements are poisonous in excess or limited by law."
+        "text": "Yes. Boluses, buckets, compound feed and powders add up, and some elements are poisonous in excess."
       }
     },
     {
       "@type": "Question",
-      "name": "Which breeds of sheep are sensitive to copper?",
+      "name": "Which sheep are sensitive to copper?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Texels and some primitive breeds are known for it. Ask your vet about yours."
+        "text": "All sheep need care, and Texels are especially sensitive. Your vet can advise on other breeds in your flock."
       }
     },
     {
       "@type": "Question",
-      "name": "Do well-fertilised fields need phosphorus in the mineral?",
+      "name": "Does fertilised grass provide enough phosphorus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often little. A mineral mixture supplier in London should look at the forage analysis first."
+        "text": "It often supplies a large part of the need. A mineral mixture supplier in London should look at the forage analysis first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you leave out an element?",
+      "name": "Can one element be reduced or left out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As an agreed formula, given enough volume. Contact us as a mineral mixture exporter in London with your total."
+        "text": "This may be possible in an agreed formula with enough volume. Contact us as a mineral mixture exporter in London with the desired values."
       }
     }
   ]

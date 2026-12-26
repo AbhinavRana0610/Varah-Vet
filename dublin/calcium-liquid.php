@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Dublin | Varah Healthcare";
-  $description = "Calcium liquid from India for Dublin dairy farms, vets, layer farms, merchants and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Dublin importers, Irish dairy farms, vets, merchants and egg farms: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Dublin,Calcium Liquid supplier in Dublin,Calcium Liquid exporter in Dublin,Third party manufacturing of calcium liquid in Dublin,Private label calcium liquid in Dublin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Dublin</h1>
-                    <p class="vpro-product-subtitle">The Ha'penny Bridge: You Paid Once, and Only to Cross</p>
+                    <p class="vpro-product-subtitle">Calcium Support for Selected Cows During Spring Calving and for Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>A light iron arch over the Liffey, white, a little steep. For a hundred years it cost a halfpenny, and there was a turnstile at each end. Nobody paid to stand about on it. For dairy farms, vets, layer farms, merchants and importers that need a calcium liquid manufacturer in Dublin, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>When a large part of the herd calves within a few weeks, staff need to know in advance which cows are at risk. Dry cow silage, magnesium and body condition deserve attention well before calcium is given by mouth. For dairy farms, vets, layer farms, merchants and importers that need a calcium liquid manufacturer in Dublin, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For older cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A short bridge between two solid banks</li>
+                            <li><i class="fas fa-check"></i> For risk cows in the spring calving plan</li>
+                            <li><i class="fas fa-check"></i> For layers only when the approved label includes them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
+                            <li><i class="fas fa-check"></i> Pack sizes between 500 ml and 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Across the Liffey</h2>
-                    <p class="vpro-science-desc">Keep to the left.</p>
+                    <h2 class="vpro-science-title">Cows to List Before Calving</h2>
+                    <p class="vpro-science-desc">Discuss each cow on the list with the vet.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>South Bank</h3>
-                                <p>Dry cow. Ration sorted.</p>
+                                <h3>Older Cows</h3>
+                                <p>The risk usually increases from the third calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Arch</h3>
-                                <p>Calving and a day after.</p>
+                                <h3>Previous Cases</h3>
+                                <p>Cows with earlier milk fever need close supervision.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>North Bank</h3>
-                                <p>Fresh cow. Grass and meal.</p>
+                                <h3>Cows on High-Potassium Silage</h3>
+                                <p>Their calcium regulation may respond too slowly.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pay,<br>Cross, Go On</h2>
+      <h2>Three Tasks for<br>the Calving Team</h2>
       <p>
-        No loitering.
+        Share the plan with everyone on duty.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pay</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Only for cows that must cross.
+          Correct the dry cow diet and prepare the risk list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cross</h3>
+        <h3>Step 2: During</h3>
         <p>
-          Standing, swallowing, by label.
+          Provide a clean pen and call for help early if calving stops.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go On</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Off to feed and water.
+          Check that the cow rises, eats, drinks and passes dung.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Two Banks and an Arch</h2>
-                <p>A bridge without banks is a piece of iron in a river. The banks are the dry period and the first weeks of milk, and they're made of silage, magnesium, condition and calm. A calcium liquid manufacturer in Dublin's market sells the arch, nothing more. It's for the cow from the third calf on who's had it before, or who's too fat, or on high-potassium silage, and whom the vet has put on the list.</p>
-                <p>She gets it at calving by mouth if she's on her feet, warm, and swallows properly, in the amount and at the intervals on the label. If she's down, with cold ears and an S in her neck, she needs the vet and a vein. Roll her on to her breastbone, wedge her with bales, rug on, nothing into her mouth.</p>
-                <p>If more than one in twenty goes down in spring, the fault's in the banks. Have the silage tested for potassium and magnesium, and look at what the dry cows weigh.</p>
-                <p>For hens, soft shells are mostly age, light, heat, disease or fine lime. Coarse limestone in the afternoon. After that maybe the liquid for a while, provided that species and use are allowed. Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg.</p>
-                <p>Both contain D3, B12, phosphorus, Shatavari and Jivanti. In the EU the importer has to have the herbs and the vitamin level checked before anything else.</p>
-                <p>Set up a toll. Two chairs in the yard with a broom across them, that's the turnstile, and somebody with a cap sits beside it. On one side stand all the cows calving this month, as cards with their numbers. To cross, each has to give a reason, and one of you speaks for her. Number 14: second calf, fit, never had anything. What do you want with a bottle? Eh, just in case. The cap shakes its head. She walks round by O'Connell Bridge, it's broad and free. Number 87: sixth calf, went down last February at four in the morning. Pass. A halfpenny. Number 31's fat. Is that a reason? Ask the vet, put her to one side. In the end there are perhaps four cards on the arch, out of thirty. Count the bottles you were about to order. Quite. Now the toll-keeper turns round and looks at the banks: is the silage tested, is there magnesium in the water, are the calving pens dry? If a bank's crumbling, then the cap comes off and out comes a shovel. In March you go through the cards again: who crossed, who should have, who never needed to. The old toll was abolished in 1919, by the way. The bridge is still there, and people do loiter on it. Cows, please, no.</p>
-                <p>On the far side <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> are waiting, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A halfpenny for the calcium liquid, and over you go. Next!</p>
+                <h2>Prevention, Safe Dosing and Emergency Care</h2>
+                <p>The calcium balance at calving depends mainly on what happened during the dry period. A calcium liquid manufacturer in Dublin or any other place cannot correct unsuitable silage on the calving day. Have dry cow forage tested for potassium, calcium and magnesium. The adviser can then choose straw, another silage or a suitable dry cow mineral.</p>
+                <p>Aim to dry cows off in the condition in which they should calve. Very fat cows eat less around calving, while thin cows have fewer reserves for milk production. Feed space and lying comfort also influence intake. A general calcium-rich mixture should not be added in the last weeks unless it forms part of a calculated plan.</p>
+                <p>Oral calcium suits a risk cow that is standing, warm, alert and able to swallow. Hold her head without lifting it high. Put the liquid into the side of the mouth in small amounts and give her time. If she coughs, stop. The number of doses and the interval are taken from the label.</p>
+                <p>A cow that has gone down may show cold ears, a dry muzzle or a bent neck. Call the vet immediately. Help her to rest on her breastbone with a bale for support if this can be done safely. Fluid given by mouth could enter her lungs, and calcium injected too quickly into a vein can stop the heart.</p>
+                <p>If more than one cow in twenty develops milk fever, the prevention plan needs review. Look at forage analysis, magnesium intake, age and condition for all cases together. Buying more bottles does not remove the cause. The vet can also look for cows with low blood calcium that do not yet show signs.</p>
+                <p>In each 100 ml, Calcium Gold supplies 6000 mg of calcium and Calcium Xtrapower half as much, 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti complete both recipes. Under EU rules, the importer checks the herbs, vitamin level and any claim about milk fever. For hens, coarse limestone and correct lighting remain the first measures.</p>
+                <p>Continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for milking rations and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg shells. Calcium liquid is a planned aid for selected animals and never a substitute for urgent treatment.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Dublin</h2>
-                <p>Bring four cards and not thirty to a calcium liquid supplier in Dublin: cow, calf number, history, vet's note. The order follows from that.</p>
-                <p>Merchants can lay a risk checklist next to the till. Calcium liquid then goes to those who need it.</p>
-                <p>Keep frost and sun away from it.</p>
-                <p>On both banks:</p>
+                <p>Report the number of cows, calving months and milk fever cases from last season. A calcium liquid supplier in Dublin can suggest a suitable strength and quantity from this information.</p>
+                <p>Merchants can hand out a simple risk checklist. Calcium liquid is then bought for named cows and not for the whole herd by habit.</p>
+                <p>Keep containers above freezing and out of sunlight.</p>
+                <p>Useful products for calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Merchants may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own name</a>.</p>
+                <p>Vet groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium bottles with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Dublin</h2>
-                <p>Herbs, vitamins, species and claims are for the importer to have checked under EU law. If you need a calcium liquid exporter in Dublin, tell us how many cards got across.</p>
-                <p>Onwards to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who paid? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A complete ingredient list and sample label are needed for the EU review. If you need a calcium liquid exporter in Dublin, order early enough for these checks to be finished before spring.</p>
+                <p>Bottle packing is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Have you listed your risk cows? <a href="../contact-us.php" title="Contact Us">Ask for product details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows are at highest risk?</span>
+                        <span>Which cows have the highest risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Older, high-yielding or over-fat cows and those with a history, especially on high-potassium silage. Your vet decides.</p>
+                        <p>Older cows, high producers, fat cows and earlier cases need attention, especially when dry cow silage is high in potassium.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is calcium by mouth an alternative to the vet?</span>
+                        <span>Can oral calcium replace a visit from the vet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A cow that is down needs a vet. Oral products are for cows that stand and swallow normally.</p>
+                        <p>No. A cow that is down needs veterinary care. Oral products are only for cows that stand and swallow normally.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if many cows go down in one spring?</span>
+                        <span>What if many cows develop milk fever in one spring?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at the dry cow diet first. A calcium liquid supplier in Dublin should not simply sell more bottles.</p>
+                        <p>Examine the dry cow diet and mineral supply. A calcium liquid supplier in Dublin should not simply recommend more bottles.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are the herbs in it allowed here?</span>
+                        <span>Are the herbal ingredients allowed in Ireland?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That has to be confirmed by the importer. Contact us as a calcium liquid exporter in Dublin for the full ingredient list.</p>
+                        <p>The importer must confirm this under EU rules. Contact us as a calcium liquid exporter in Dublin for the complete ingredient list.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows are at highest risk?",
+      "name": "Which cows have the highest risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Older, high-yielding or over-fat cows and those with a history, especially on high-potassium silage. Your vet decides."
+        "text": "Older cows, high producers, fat cows and earlier cases need attention, especially when dry cow silage is high in potassium."
       }
     },
     {
       "@type": "Question",
-      "name": "Is calcium by mouth an alternative to the vet?",
+      "name": "Can oral calcium replace a visit from the vet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A cow that is down needs a vet. Oral products are for cows that stand and swallow normally."
+        "text": "No. A cow that is down needs veterinary care. Oral products are only for cows that stand and swallow normally."
       }
     },
     {
       "@type": "Question",
-      "name": "What if many cows go down in one spring?",
+      "name": "What if many cows develop milk fever in one spring?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at the dry cow diet first. A calcium liquid supplier in Dublin should not simply sell more bottles."
+        "text": "Examine the dry cow diet and mineral supply. A calcium liquid supplier in Dublin should not simply recommend more bottles."
       }
     },
     {
       "@type": "Question",
-      "name": "Are the herbs in it allowed here?",
+      "name": "Are the herbal ingredients allowed in Ireland?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That has to be confirmed by the importer. Contact us as a calcium liquid exporter in Dublin for the full ingredient list."
+        "text": "The importer must confirm this under EU rules. Contact us as a calcium liquid exporter in Dublin for the complete ingredient list."
       }
     }
   ]

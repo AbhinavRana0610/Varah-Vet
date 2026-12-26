@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Dublin | Varah";
-  $description = "Dairy cattle feed supplements from India for Dublin dairy advisers, farms, vets, co-ops and importers from Varah Healthcare: energy, calcium, udder care.";
+  $description = "Dairy cattle feed supplements supplier in Dublin: Varah Healthcare, India, offers energy, calcium, udder and breeding products for Irish dairy herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Dublin,Dairy Cattle Feed Supplements supplier in Dublin,Dairy Cattle Feed Supplements exporter in Dublin,Third party manufacturing of dairy cattle feed supplements in Dublin,Private label dairy cattle feed supplements in Dublin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Dublin</h1>
-                    <p class="vpro-product-subtitle">It Takes 119.5 Seconds to Pour, and Nobody May Rush It</p>
+                    <p class="vpro-product-subtitle">Support for Spring-Calving Herds From Calving Through the Breeding Season</p>
 
                     <div class="vpro-product-features">
-                        <p>First three quarters, at an angle. Then it is put down, and everyone looks at it: brown clouds sinking, although they ought to rise. Then the last quarter. Impatient people get a bad pint and a look. For dairy farms, advisers, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Dublin, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Most Irish dairy herds calve in spring to match milk production with grass growth. This concentrates calving, turnout and breeding into a few demanding months. For dairy farms, advisers, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Dublin, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For spring calvers and winter milk herds</li>
-                            <li><i class="fas fa-check"></i> For grazed grass, silage, meal and clover swards</li>
-                            <li><i class="fas fa-check"></i> For calving, turnout, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> Let it settle before you top it up</li>
+                            <li><i class="fas fa-check"></i> For spring-calving and autumn-calving herds</li>
+                            <li><i class="fas fa-check"></i> For grazed grass, silage, barley and dairy concentrate</li>
+                            <li><i class="fas fa-check"></i> For calving, early lactation and the breeding period</li>
+                            <li><i class="fas fa-check"></i> Nutrient data for your adviser's calculation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Two-Part Pour</h2>
-                    <p class="vpro-science-desc">Hands off for a minute.</p>
+                    <h2 class="vpro-science-title">Three Demanding Months</h2>
+                    <p class="vpro-science-desc">Plan support before the first cow calves.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Three Quarters</h3>
-                                <p>Grass, silage, water, comfort.</p>
+                                <h3>February</h3>
+                                <p>Calving begins while many cows still depend on silage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Settling</h3>
-                                <p>Wait, watch, measure.</p>
+                                <h3>March</h3>
+                                <p>Turnout brings wet ground, young grass and changing intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Top</h3>
-                                <p>A supplement, if there is room.</p>
+                                <h3>April</h3>
+                                <p>Cows approach peak milk as preparation for breeding begins.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tilt,<br>Settle, Top</h2>
+      <h2>A Seasonal Plan<br>for the Herd</h2>
       <p>
-        No spoon.
+        Prepare it during the dry period.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tilt</h3>
+        <h3>Step 1: December</h3>
         <p>
-          Bring in one change gently.
+          Analyse silage and score the body condition of dry cows.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Settle</h3>
+        <h3>Step 2: Calving</h3>
         <p>
-          Two weeks. Leave it alone.
+          Check fresh cows daily and record those that eat poorly.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Top</h3>
+        <h3>Step 3: Before Breeding</h3>
         <p>
-          Only what is still short.
+          Examine problem cows and review energy supply.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Spring Rush, Poured Slowly</h2>
-                <p>From February to April everything happens at once: calving, no sleep, wet paddocks, the first grass, and by late April the bull or the straw. A dairy cattle feed supplements manufacturer in Dublin's market ought to be sending less paper in those weeks, not more. Which cow, which week, which gap? If it doesn't fit on the back of a calving card, it's too long.</p>
-                <p>Before calving the potassium in the silage decides a lot. Ground that's had slurry all winter gives silage that favours milk fever. An analysis in December and some magnesium by the adviser's plan save nights.</p>
-                <p>At turnout there's tetany: lush, fast grass, a cold wet week, older cows. Magnesium has to go in daily through water, meal or dusting, and that's a routine, not a rescue.</p>
-                <p>Thin fresh cows can lose out in a grazing herd. Here dairy cattle feed supplements for energy have a place, on the vet's or nutritionist's advice. For the breeding season condition score's worth more than any bottle.</p>
-                <p>Low cell counts come from clean roads, clean clusters and dry cow decisions made with the vet. Our udder product isn't an antibiotic.</p>
-                <p>Pour a pint of cow. Take a glass jug, brown sugar for the grass, oats for the silage, rice for the meal, and pour three quarters of it full, at an angle, in the proportions your herd's getting this week. Set it down on the kitchen table. Now comes the hard bit. For two whole minutes no one's allowed to add anything or say what they'd add. Just look. How much brown is there really, now you see it from the side? Is the rice layer thicker than you'd have admitted to the adviser? Somebody's hand will be twitching towards the shelf with the small tins, that's perfectly normal, hold on to it. When the two minutes are up, each person says one sentence beginning with: there's room for. Not: I read about. If there's room for more brown, the topper and the measuring plate are out in the porch, and that's free. If the oats look thin, it's bales. And only if the glass is right, and there's a finger's width left at the top, does something from a tin go in, levelled off with a knife. Then date and cow numbers on a sticker. In a fortnight, same table. If anybody comes along in the meantime and wants to stir it, let them stand out in the yard for 119.5 seconds. The view's grand.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Top up with dairy cattle feed supplements last. Has it settled? Not yet. Now.</p>
+                <h2>Feeding Cows Through the Spring Peak</h2>
+                <p>Spring leaves little time for complicated instructions. A dairy cattle feed supplements manufacturer in Dublin or abroad should state clearly which cow needs a product, from which day and for how long. The best time to agree on this is the dry period. Farm staff can then follow a short written plan instead of making a new decision during every calving.</p>
+                <p>Silage for dry cows should be tested for minerals as well as energy. Forage from land that received much slurry or potash may be high in potassium and can increase the danger of milk fever. A dry cow mineral with adequate magnesium is the normal basis. Thin and fat cows need separate attention several weeks before they are due.</p>
+                <p>Fresh spring grass is digestible, but intake may be limited by rain, short grazing time or a small allowance. Some cows lose condition as milk rises. Concentrate and silage should be adjusted first. An energy supplement can be discussed for selected fresh cows when the adviser has calculated the difference between need and intake.</p>
+                <p>Grass tetany can kill a cow with hardly any warning. Cold, wet weather, fast-growing grass and older cows increase the danger. Magnesium must be eaten each day during the risk period, through water, concentrate or another reliable method. Our general mineral mixture is not intended for this task. A cow with staggering or convulsions needs a vet at once.</p>
+                <p>Clean farm roadways, careful milking and prompt sampling keep cell counts under control. The udder product is a nutritional item and cannot replace dry cow treatment, a teat sealant or medicine. Decisions about these belong to the farm and its vet. Milk purchasers may ask for details of all products used on the farm. Keep the label and purchase date of each item for such questions.</p>
+                <p>Good submission rates depend on condition, feet, uterine health and heat detection. Mark cows that had a difficult calving, retained cleaning or discharge and have them examined before breeding begins. Uterine and breeding supplements may support a plan for suitable cows. We do not promise that they will improve pregnancy results.</p>
+                <p>Calving is covered in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and changes of feed in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be ordered before spring and used only for the cows and dates in the herd plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to grazing and housed herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Dublin</h2>
-                <p>Advisers can send a dairy cattle feed supplements supplier in Dublin a silage analysis with minerals, calving pattern, milk solids and last spring's cases.</p>
-                <p>Then we compare with the present mineral. Dairy cattle feed supplements that double one up are struck out.</p>
-                <p>Co-ops should plan stock for January and not for March.</p>
-                <p>Also on the counter:</p>
+                <p>Send silage results, expected calving dates, herd size and health problems from last spring. A dairy cattle feed supplements supplier in Dublin can use this to exclude unsuitable items.</p>
+                <p>Co-ops should review demand in December and arrange delivery before the calving peak. Dairy cattle feed supplements are of little use when they arrive in May.</p>
+                <p>Mark opened packs with the date and keep directions in the milking parlour.</p>
+                <p>Other items for the dairy herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Co-ops may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own crest</a>.</p>
+                <p>Co-ops may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy products under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Dublin</h2>
-                <p>EU category, permitted additives, import conditions and label are the importer's to confirm. If you need a dairy cattle feed supplements exporter in Dublin, attach the silage sheet.</p>
-                <p>More's on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How's the pour? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer has to clear additives, ingredient origin and claims under EU rules. If you need a dairy cattle feed supplements exporter in Dublin, attach the latest silage report to your enquiry.</p>
+                <p>Further stages are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>When do your first cows calve? <a href="../contact-us.php" title="Contact Us">Send us the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How can I lower milk fever in a grazing herd?</span>
+                        <span>How can milk fever be reduced in a grazing herd?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Test dry cow silage for potassium, follow a magnesium plan and keep cows in fair condition. Treat risk cows with your vet.</p>
+                        <p>Test dry cow silage, supply magnesium, control condition and agree on a plan for risk cows with your vet.</p>
                     </div>
                 </div>
 
@@ -272,27 +272,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Daily magnesium in the danger weeks, by water, meal or dusting. A cow in fits needs a vet at once.</p>
+                        <p>A reliable daily magnesium source during the risk period. A cow with staggering or convulsions needs emergency veterinary care.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is an energy supplement sensible?</span>
+                        <span>When is extra energy useful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For thin fresh cows, on advice. A dairy cattle feed supplements supplier in Dublin should ask about grass allowance first.</p>
+                        <p>For fresh cows with a calculated energy gap. A dairy cattle feed supplements supplier in Dublin should ask about grass intake and condition first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does your udder product replace dry cow therapy?</span>
+                        <span>Does the udder product replace dry cow therapy?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. That decision is your vet's. Contact us as a dairy cattle feed supplements exporter in Dublin for what is in the granules.</p>
+                        <p>No, that decision belongs to your vet. Contact us as a dairy cattle feed supplements exporter in Dublin for the composition.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How can I lower milk fever in a grazing herd?",
+      "name": "How can milk fever be reduced in a grazing herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Test dry cow silage for potassium, follow a magnesium plan and keep cows in fair condition. Treat risk cows with your vet."
+        "text": "Test dry cow silage, supply magnesium, control condition and agree on a plan for risk cows with your vet."
       }
     },
     {
@@ -318,23 +318,23 @@
       "name": "What prevents grass tetany?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Daily magnesium in the danger weeks, by water, meal or dusting. A cow in fits needs a vet at once."
+        "text": "A reliable daily magnesium source during the risk period. A cow with staggering or convulsions needs emergency veterinary care."
       }
     },
     {
       "@type": "Question",
-      "name": "When is an energy supplement sensible?",
+      "name": "When is extra energy useful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For thin fresh cows, on advice. A dairy cattle feed supplements supplier in Dublin should ask about grass allowance first."
+        "text": "For fresh cows with a calculated energy gap. A dairy cattle feed supplements supplier in Dublin should ask about grass intake and condition first."
       }
     },
     {
       "@type": "Question",
-      "name": "Does your udder product replace dry cow therapy?",
+      "name": "Does the udder product replace dry cow therapy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. That decision is your vet's. Contact us as a dairy cattle feed supplements exporter in Dublin for what is in the granules."
+        "text": "No, that decision belongs to your vet. Contact us as a dairy cattle feed supplements exporter in Dublin for the composition."
       }
     }
   ]

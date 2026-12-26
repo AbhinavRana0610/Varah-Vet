@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Ho Chi Minh | Varah Healthcare";
-  $description = "Calcium liquid from India for Ho Chi Minh dairies, vets, layer farms, dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Ho Chi Minh dairy farms, layer farms, vets and importers: Calcium Gold and Calcium Xtrapower from Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Ho Chi Minh,Calcium Liquid supplier in Ho Chi Minh,Calcium Liquid exporter in Ho Chi Minh,Third party manufacturing of calcium liquid in Ho Chi Minh,Private label calcium liquid in Ho Chi Minh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ho Chi Minh</h1>
-                    <p class="vpro-product-subtitle">At Four O'Clock the Sky Falls Down, and by Five It Is Over</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Cows at Risk and Layers, With Clear Limits on Use</p>
 
                     <div class="vpro-product-features">
-                        <p>In the wet season you can almost set a watch by it. The air goes still, somebody shouts, plastic capes appear out of nowhere, and for forty minutes it rains as if a tank had burst. Then the sun comes out and the street steams. For dairies, vets, layer farms, dealers and importers that need a calcium liquid manufacturer in Ho Chi Minh, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium shortage after calving develops quickly, particularly in older cows with high milk yields. Heat before calving can make the risk greater because cows eat less. For dairy farms, layer farms, vets, distributors and importers that need a calcium liquid manufacturer in Ho Chi Minh, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, both with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A cape for the shower, not for the whole year</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Weather Report</h2>
-                    <p class="vpro-science-desc">Look up.</p>
+                    <h2 class="vpro-science-title">Before You Give an Oral Dose</h2>
+                    <p class="vpro-science-desc">All three answers must be yes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Still Air</h3>
-                                <p>The last days before calving.</p>
+                                <h3>Is She Standing?</h3>
+                                <p>A cow that is down needs a veterinarian and nothing by mouth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Downpour</h3>
-                                <p>Calving, and a day after it.</p>
+                                <h3>Is She Alert?</h3>
+                                <p>Dullness, trembling or cold ears can be signs of milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Steam</h3>
-                                <p>She eats again. Fold the cape.</p>
+                                <h3>Can She Swallow?</h3>
+                                <p>Coughing or fluid at the nose means that dosing must stop.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Carry,<br>Wear, Fold</h2>
+      <h2>Calcium Planning<br>on a Dairy Farm</h2>
       <p>
-        Under the seat, always.
+        Use past records to prepare.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Carry</h3>
+        <h3>Step 1: Four Weeks Before</h3>
         <p>
-          Have it ready before the date.
+          List cows due, their age, last yield and earlier calving problems.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wear</h3>
+        <h3>Step 2: Three Weeks Before</h3>
         <p>
-          By label, standing cow only.
+          Move them to a suitable dry-cow ration with shade.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fold</h3>
+        <h3>Step 3: Calving Day</h3>
         <p>
-          Stop when the shower has passed.
+          Observe, record and support only the selected cows.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Short, Heavy Shower</h2>
-                <p>The calcium shortage at calving is like the four o'clock rain. It comes at a known time, is violent for a while and then goes. A calcium liquid manufacturer in Ho Chi Minh's market sells the cape. If you have it ready you hardly get wet, if you go looking for it when the drops are falling you are too late, and if you wear it in January you only look odd.</p>
-                <p>Who needs one? Older cows with high yields, and those who have had milk fever before. In small herds of crossbreds that is often one cow in the year. Your vet can name her.</p>
-                <p>The cow has to be on her feet and able to swallow. Pour in small portions at the corner of the mouth, let her finish, keep the head level. One that is down, cold-eared or confused gets no liquid but a vet, straight away, and a shoulder to keep her on her breastbone.</p>
-                <p>In great heat cows eat less before calving, and that's when the trouble starts. Shade, water and fresh fodder in the last three weeks are the roof over the whole matter.</p>
-                <p>In layer houses thin shells peak in the hottest weeks. Air and cool water first, then coarse limestone in the afternoon, then a look at age and health. Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Hold a rain drill. Hang a plastic cape on a hook in the milking shed, a real one, in the ugliest colour that can be found, and attach the names of the listed cows to it with clothes pegs. At a moment nobody expects, someone calls out: rain! From now on a stopwatch is running. Where's the bottle? Who has the key? Is the label facing the front, and does anybody know the amount without asking? Who holds her head, who pours, who writes? Do it with a jug of water and a bucket instead of a cow. The first time takes nine minutes, there are three people in each other's way, and the bottle turns out to be behind the paint tins. Move the bottle to the hook beside the cape. Write the amount on the wall in figures as big as a hand. Again: rain! Two minutes ten. That will do. Then practise the second half as well, which is always forgotten: the sun's out. Somebody has to call that too, on the day that the label or the vet says, and then the cape is folded and the peg removed. Fold it up. Under the seat with it, until next time.</p>
-                <p>After the rain <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> are on duty, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Is the calcium liquid hanging on the hook? Then you may enjoy the weather.</p>
+                <h2>Oral Calcium in a Dairy and Layer Programme</h2>
+                <p>Routine use for every cow is seldom necessary on small farms. A calcium liquid manufacturer in Ho Chi Minh's market should ask for age, milk yield and previous milk fever. First-calf heifers have a much lower risk than older high producers. A veterinarian can use this information to decide which cows may receive oral support around calving.</p>
+                <p>Hot weather before birth reduces appetite and makes the change to lactation harder. Provide shade, airflow, cool water and fresh forage throughout the last three weeks. Calcium-rich mineral and large amounts of legume fodder may be unsuitable at this time. A nutritionist should check calcium, magnesium and potassium in the dry-cow ration.</p>
+                <p>When a selected cow is standing and swallowing normally, give the liquid slowly into the side of the mouth. Keep her head close to its natural position and allow time between swallows. Do not pull the tongue. Stop if she coughs. The label gives the amount and interval, and a stronger or repeated dose is not automatically better.</p>
+                <p>A cow lying down with cold ears needs veterinary treatment immediately. Support her on her breastbone, protect her from heat and keep the airway clear. Oral liquid may enter the lungs and cause severe pneumonia. The veterinarian may give calcium into a vein while checking the heart. This task is not suitable for untrained staff.</p>
+                <p>In layer houses, thin shells need a wider check. High temperature, low feed intake, fine limestone, old age, infection and poor vitamin D3 supply can all contribute. Improve cooling and offer coarse calcium in the afternoon first. Use a calcium product in water only if hens are named, and clean the drinking line afterwards.</p>
+                <p>The two products differ in strength. Calcium Gold supplies 6000 mg calcium per 100 ml and Calcium Xtrapower supplies 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are found in both. The importer has to check how these herbs and vitamins are treated under Vietnamese product rules.</p>
+                <p>For regular dairy feeding, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Layer farms can also compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should be ready before calving begins, together with written directions and the veterinarian's telephone number.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ho Chi Minh</h2>
-                <p>Give a calcium liquid supplier in Ho Chi Minh the number of listed cows, or of laying hens, and say whether you want bottles or larger cans.</p>
-                <p>Dealers may put a cape on the wall as a reminder. Calcium liquid is bought before the season and not during the downpour.</p>
-                <p>Keep it out of the sun and close it well.</p>
-                <p>When it clears up:</p>
+                <p>Send the number of calvings, average milk and earlier cases, or the number and age of hens. A calcium liquid supplier in Ho Chi Minh can then discuss strength and pack size.</p>
+                <p>Farms with few calvings usually need small bottles that are finished quickly. Calcium liquid in larger containers is more practical where trained staff use it regularly.</p>
+                <p>Store containers in shade and clean the measuring cup after every use.</p>
+                <p>Feeding products to consider next:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the newborn calf, by label.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                 </div>
-                <p>Distributors can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own brand</a>.</p>
+                <p>Vet groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ho Chi Minh</h2>
-                <p>Herbs, vitamins, species and claims are cleared by the Vietnamese importer first. If you need a calcium liquid exporter in Ho Chi Minh, name strength, size and quantity.</p>
-                <p>Shelter is available at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many minutes did you need? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Sea transport requires sealed caps, strong outer cartons and enough shelf life after clearance. Importers looking for a calcium liquid exporter in Ho Chi Minh should ask for a packing sample and the herbal ingredient details.</p>
+                <p>Shipping information is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare the two strengths, <a href="../contact-us.php" title="Contact Us">request the data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually small bottles. Contact us as a calcium liquid exporter in Ho Chi Minh for the available sizes.</p>
+                        <p>Usually small bottles that are used up quickly. Contact us as a calcium liquid exporter in Ho Chi Minh for the available sizes.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "Which pack suits a farm with ten cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually small bottles. Contact us as a calcium liquid exporter in Ho Chi Minh for the available sizes."
+        "text": "Usually small bottles that are used up quickly. Contact us as a calcium liquid exporter in Ho Chi Minh for the available sizes."
       }
     }
   ]

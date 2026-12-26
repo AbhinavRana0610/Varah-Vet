@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in London | Varah";
-  $description = "Livestock feed supplement range from India for London importers, British sheep, beef and goat farms, merchants and vets from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range for London importers and British sheep, beef and goat farms by Varah Healthcare, India: rumen, bloat and iron support.";
   $keyword = "Livestock Feed Supplements manufacturer in London,Livestock Feed Supplements supplier in London,Livestock Feed Supplements exporter in London,Third party manufacturing of livestock feed supplements in London,Private label livestock feed supplements in London";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in London</h1>
-                    <p class="vpro-product-subtitle">The Cab Driver Has Twenty-Five Thousand Streets in His Head</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support Through the British Grazing Year</p>
 
                     <div class="vpro-product-features">
-                        <p>For three years they ride round on a moped with a clipboard on the handlebars, in all weathers, and learn: left into, right into, forward along. Then an examiner in a jacket asks for the way from one hospital to another. Nobody's allowed to look at a screen. For sheep, beef and goat farms, merchants, vets, mills and importers that need a livestock feed supplement manufacturer in London, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>British sheep and beef farms move through grass, aftermath, roots, hay and housing within one year. Each change affects the rumen, and wet weather adds problems with parasites and feet. For sheep, beef and goat farms, merchants, vets, mills and importers that need a livestock feed supplement manufacturer in London, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hill and lowland sheep, sucklers, stores and goats</li>
-                            <li><i class="fas fa-check"></i> For grass, roots, silage, hay and creep</li>
-                            <li><i class="fas fa-check"></i> For turnout, weaning, housing, lambing and lorries</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For lowland and hill sheep, beef cattle and goats</li>
+                            <li><i class="fas fa-check"></i> For grass, silage, hay, fodder beet, straw and barley</li>
+                            <li><i class="fas fa-check"></i> For turnout, root crops, weaning and housing</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Moped</h2>
-                    <p class="vpro-science-desc">Hood up.</p>
+                    <h2 class="vpro-science-title">Risk Points in the Feeding Year</h2>
+                    <p class="vpro-science-desc">Put them on the farm calendar.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Route</h3>
-                                <p>The year's feed, field by field.</p>
+                                <h3>Turnout</h3>
+                                <p>Rapid spring growth supplies little fibre and may include much clover.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Diversion</h3>
-                                <p>Weather. Know a second way.</p>
+                                <h3>Winter Roots</h3>
+                                <p>Fodder beet contains a large amount of sugar and needs slow introduction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fare</h3>
-                                <p>What each change costs.</p>
+                                <h3>Weaning</h3>
+                                <p>Loss of milk and mixing with new animals reduce intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ride,<br>Learn, Recite</h2>
+      <h2>Manage Each<br>Feed Transition</h2>
       <p>
-        Left into, right into.
+        Use the same routine for cattle and sheep.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ride</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Walk your ground each week.
+          Fill animals with hay before the first grazing or meal.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Learn</h3>
+        <h3>Step 2: Limit</h3>
         <p>
-          Where it goes wrong, and when.
+          Control time or amount during the first days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Recite</h3>
+        <h3>Step 3: Extend</h3>
         <p>
-          Plan A and plan B, by heart.
+          Increase only while dung, appetite and behaviour remain normal.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Left Into Turnips, Right Into Hay</h2>
-                <p>A good shepherd's got the year in his head as a cabbie has his streets. From tupping along autumn grass, over roots in January, hay on frosty days, left into lambing. A livestock feed supplement manufacturer in London's market can't replace that knowledge. It can offer something for a couple of junctions where it's often jammed: weaning, turnout, the lorry.</p>
-                <p>Roots are such a junction. Sheep that come hungry on to fodder beet or turnips get acidosis. Hay first, an hour to begin with, longer over ten days. Yeast and herbs may go along with that, if the strains are permitted here. They aren't a shortcut.</p>
-                <p>Turnout to clover: bloat. Gasping, tight on the left's an emergency for the vet. The 100 ml bottle's for mild cases by its label.</p>
-                <p>Weaned suckled calves need vaccine in time, creep before, low walls between them and mum. Pneumonia's cheaper to prevent than to treat.</p>
-                <p>Copper: no guesswork with sheep, and note the breed, as some take up more than others. Worms are resistant to many drenches here, so count eggs before and after. Suspected bluetongue or scab has to be reported where the rules say so.</p>
-                <p>Take the examination. The candidate sits on a hay bale in a borrowed jacket, and opposite sits the oldest on the farm with the calendar on his knees. From weaning to sale, please, he says. The candidate shuts her eyes. Leave ewes at the bank field, left into aftermath, ten days, right into creep, forward along rape. Comply with hay! shouts someone from the back. Quiet at the back. She corrects herself: comply with hay, one hour, then two. Forward to fifteenth of October, set down at the market on the right. The examiner nods. And if the rape's failed? She opens her eyes. That wasn't on the clipboard. Um. Back to aftermath, U-turn? Can't, that's been eaten. Long pause. Then: left into the neighbour's stubble turnips, he owes us for the ram. The examiner writes something down, very slowly, as they do. Next. From lambing to turnout, avoiding the wet meadow, for that's where the fluke lives. Everybody has a go, and for each junction you write down on the wall what usually jams there. Three times somebody says rumen, in October, in January, in April. So that's where a small product might get in, for days, not for miles. The real drivers have a bigger bit in their brain for it afterwards, researchers have measured that. The shepherd wants to know where he can have his looked at.</p>
-                <p>Along the kerb: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for grams, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for patients, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milkers. A livestock feed supplement gets in at the junction and out again soon after. And if the rape fails?</p>
+                <h2>Safe Feeding on Grass, Roots and Winter Rations</h2>
+                <p>Experience of land and stock remains the basis of good feeding. A livestock feed supplement manufacturer in London or abroad can support individual periods, but cannot plan them without local information. Tell us which feed the animals leave, which one they enter and how many days are available. A supplement is of little use when hungry animals change overnight.</p>
+                <p>Fodder beet and turnips supply useful winter energy. Their sugar can cause acidosis if sheep or cattle eat too much at the start. Give fibre first, allow short access and increase it over ten days or longer. Animals need a dry lying area and constant water. Yeast products do not replace this adaptation and require authorisation for the species.</p>
+                <p>Clover pastures can cause bloat, especially when animals enter them hungry and the leaves are wet. Observe the group several times during the first days. A 100 ml bloat product may help in a mild case when its label allows it. Severe swelling, distress or laboured breathing means an emergency call to the vet.</p>
+                <p>Suckled calves should learn to eat creep feed before weaning. Quiet separation, vaccination at the correct time and good air in the building reduce later pneumonia. A stress product can accompany the first days, if suitable, while the farm checks temperature and appetite. Purchased calves should be kept apart from the existing group.</p>
+                <p>Sheep breeds differ in the way they store copper, and Texels are known for greater sensitivity. Check all feeds before using a product developed for cattle. In some areas, low cobalt or copper is a separate problem. A local vet can combine blood results with grazing history and avoid both shortage and poisoning.</p>
+                <p>Drench resistance is present in many sheep flocks. Egg counts before and after treatment show whether a product still works. Quarantine new animals and plan grazing with a vet or adviser. Iron may support recovery from confirmed anaemia, but it does not kill worms. Lameness in the flock also needs a diagnosis before any purchase.</p>
+                <p>For routine minerals, see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Recovery products are under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milking herds are covered by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should fit into the farm calendar and finish when the transition is complete.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in London</h2>
-                <p>Recite your year to a livestock feed supplement supplier in London, with the three places where it jams, and add numbers and breeds.</p>
-                <p>Merchants up north and out west sell to hill farms with quad bikes. A livestock feed supplement for them has to fit on the rack.</p>
-                <p>Give the strain number that's authorised here if you've got it to hand.</p>
-                <p>Next fares:</p>
+                <p>List the main feed changes, animal numbers, breeds and months. A livestock feed supplement supplier in London can use this calendar to propose timing and pack size.</p>
+                <p>Hill farms may need smaller packs that are easy to carry. Each livestock feed supplement should remain readable and closed in wet weather.</p>
+                <p>Rotate live products carefully because their shelf life is limited.</p>
+                <p>Related items for sheep, beef and goats:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Breed societies might fancy <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a tub with their own badge</a>.</p>
+                <p>Merchants can offer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock range under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in London</h2>
-                <p>Yeast strain, enzymes, plants, species, claims: the importer drives through the list with British feed law in hand. If you need a livestock feed supplement exporter in London, ask for the list a season ahead.</p>
-                <p>The meter's running at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did she pass? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strain, enzyme type and plant extracts require confirmation under British feed law. If you need a livestock feed supplement exporter in London, begin this check well before the season of sale.</p>
+                <p>The remaining steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Which feed change comes next? <a href="../contact-us.php" title="Contact Us">Send your calendar</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I move sheep on to fodder beet safely?</span>
+                        <span>How can sheep be moved safely on to fodder beet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fill them with hay, allow a short time, and extend it over ten days or more. Always leave them a run-back.</p>
+                        <p>Offer hay first, begin with a short grazing time and extend it over ten days or more. Keep a dry run-back area.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one product cover hill and lowland flocks?</span>
+                        <span>Does one product suit hill and lowland flocks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely, since copper, cobalt and feed differ. A livestock feed supplement supplier in London should ask where they graze.</p>
+                        <p>Often it does not, because copper, cobalt and forage differ. Check the diet and local risk for each flock.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do about drench resistance?</span>
+                        <span>What should be done about drench resistance?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Count eggs before and after, and plan with a vet. No supplement replaces that.</p>
+                        <p>Use egg counts and a plan from your vet. A livestock feed supplement supplier in London cannot offer a feed product as a replacement.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there small packs for smallholders?</span>
+                        <span>Can smallholders obtain small packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be agreed with an importer. Contact us as a livestock feed supplement exporter in London with sizes and numbers.</p>
+                        <p>Pack size can be agreed with an importer. Contact us as a livestock feed supplement exporter in London with the expected volume.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I move sheep on to fodder beet safely?",
+      "name": "How can sheep be moved safely on to fodder beet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fill them with hay, allow a short time, and extend it over ten days or more. Always leave them a run-back."
+        "text": "Offer hay first, begin with a short grazing time and extend it over ten days or more. Keep a dry run-back area."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one product cover hill and lowland flocks?",
+      "name": "Does one product suit hill and lowland flocks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely, since copper, cobalt and feed differ. A livestock feed supplement supplier in London should ask where they graze."
+        "text": "Often it does not, because copper, cobalt and forage differ. Check the diet and local risk for each flock."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do about drench resistance?",
+      "name": "What should be done about drench resistance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Count eggs before and after, and plan with a vet. No supplement replaces that."
+        "text": "Use egg counts and a plan from your vet. A livestock feed supplement supplier in London cannot offer a feed product as a replacement."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there small packs for smallholders?",
+      "name": "Can smallholders obtain small packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be agreed with an importer. Contact us as a livestock feed supplement exporter in London with sizes and numbers."
+        "text": "Pack size can be agreed with an importer. Contact us as a livestock feed supplement exporter in London with the expected volume."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Dhaka | Varah Healthcare";
-  $description = "Chick feed supplements from India for Dhaka hatcheries, broiler farms, women's groups and importers from Varah Healthcare: early vitamins, liver support.";
+  $description = "Chick feed supplements from India for Dhaka hatcheries, broiler farms, layer farms and importers: early vitamins and liver support from Varah Healthcare.";
   $keyword = "Chick Feed Supplements manufacturer in Dhaka,Chick Feed Supplements supplier in Dhaka,Chick Feed Supplements exporter in Dhaka,Third party manufacturing of chick feed supplements in Dhaka,Private label chick feed supplements in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">A Boat Full of Ducklings, and One Man With a Stick</p>
+                    <p class="vpro-product-subtitle">Early Vitamins, Liver Support and Brooding Advice for Bangladeshi Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>In the haor country the duck keeper pushes his boat through flooded rice, and in front of him swim two thousand, chattering, like a carpet that keeps changing its mind. In the evening he calls, and they come. It started with a basket and a hurricane lamp. For hatcheries, farms, women's groups and importers that need a chick feed manufacturer in Dhaka, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Day-old chicks leave hatcheries for farms in every district of Bangladesh, often travelling for many hours by road. They arrive thirsty and sensitive to heat, cold and dirty water. For hatcheries, broiler sheds, layer farms, dealers and importers that need a chick feed manufacturer in Dhaka, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India for short use beside complete starter feed.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For broiler sheds, layer farms and village groups</li>
-                            <li><i class="fas fa-check"></i> For day-old chicks after a hot or bumpy journey</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a jug, a tank or a bamboo drinker</li>
+                            <li><i class="fas fa-check"></i> For day-old chicks after a long journey</li>
+                            <li><i class="fas fa-check"></i> Water-soluble vitamins for a few days</li>
                             <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Lamp</h2>
-                    <p class="vpro-science-desc">Keep the wick low.</p>
+                    <h2 class="vpro-science-title">First Checks on Arrival</h2>
+                    <p class="vpro-science-desc">Complete them within the first hour.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>In the Basket</h3>
-                                <p>Fifty, warm and packed.</p>
+                                <h3>Water</h3>
+                                <p>Clean and at room temperature, with enough drinkers for all chicks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Ring</h3>
-                                <p>Room, water, feed.</p>
+                                <h3>Heat</h3>
+                                <p>About 32 to 33 degrees at chick level, then reduced each week.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Field</h3>
-                                <p>Not until much later.</p>
+                                <h3>Feed</h3>
+                                <p>Fresh starter on paper and in shallow trays near the water.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Count, Call</h2>
+      <h2>Prepare the Shed<br>Before Delivery</h2>
       <p>
-        So that they know you.
+        Do this the day before.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: Clean</h3>
         <p>
-          The brooder, a day ahead.
+          Wash, dry and disinfect the house, trays and drinkers.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Warm</h3>
         <p>
-          In the evening, each evening.
+          Heat the floor and litter before the boxes are opened.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Call</h3>
+        <h3>Step 3: Assign</h3>
         <p>
-          The same sound for feed.
+          Name one person to manage curtains, heat and water at night.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The First Week Under the Lamp</h2>
-                <p>Tens of millions of chicks travel through this country each month, by night coach, on the roof of a van, in a box on a motorbike. After that they're thirsty. A chick feed manufacturer in Dhaka's market should have the arrival in mind: water within minutes, clean, with vitamins by label for the first days if the journey was a long one, starter on paper, heat spread evenly. That and not the size of the pack decides about the losses.</p>
-                <p>May's too hot for a brooder at noon, January's cold and foggy at five in the morning. Curtains up and down several times a day, somebody has to be assigned to that.</p>
-                <p>Litter made of rice husk gets damp in the monsoon. Stir it, replace it, sprinkle a bit of lime underneath. Damp litter means coccidia, and red droppings mean vet.</p>
-                <p>Buy from hatcheries that write something down: date, breed, vaccination. Avian influenza, Newcastle, Gumboro are at home here. A dealer who throws in a sachet instead of a vaccination card isn't doing you any favours.</p>
-                <p>Ducklings drink more and get wet more easily. Some chick feeds contain substances that are not for them. Read the label or ask.</p>
-                <p>Practise calling. The women's group's got five hundred chicks, ten sheds with fifty each, and the oldest, who grew up on a duck boat, says: before anything else, they have to know you. So each picks a call. One says tui-tui-tui. One clicks her tongue. One sings the first line from a film song, only the first, she can't remember the rest. For three days they only call when there's feed or fresh water, never just like that. On the fourth evening there's a test. Shed one: tui-tui-tui, and fifty come running. Shed two: click, fifty. Shed three: the song. Forty-one come. They look. The other nine are sitting in the corner, puffed up. How nice that they didn't come, says the old woman, or you wouldn't have noticed it until tomorrow. The corner's damp, there's a hole in the curtain. Dry husk, a patch on the hole, the lamp a little lower, the vet looks at droppings the next morning. For those nine it's a separate box, water with vitamins, by label, that is, for three more days. On Sunday it's the song again. Forty-nine. And the fiftieth? She comes too, with a slight delay, she's got a limp, and dignity. Somebody asks the old woman what her own call used to be, for two thousand ducks. She stands up, puts her hand to her mouth. The whole village comes running. And a dog.</p>
-                <p>When they're bigger, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> follows, for broilers <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins stop on the day stated. Tui-tui-tui. Who's missing?</p>
+                <h2>Good Brooding Through Heat, Fog and Rain</h2>
+                <p>Losses in the first week often begin during transport. A chick feed manufacturer in Dhaka's market should put arrival care ahead of the product. Unload quickly, place chicks close to drinkers and offer starter without delay. After a long or hot journey, vitamins in clean water may help for the few days given on the label.</p>
+                <p>The weather asks for different work in each season. In April and May the shed may already be warm enough at midday, so extra heat can harm. In January, fog and cold nights call for steady brooding and careful curtain control. Watch the birds, because crowding shows cold or draught, and panting shows heat.</p>
+                <p>Rice husk is cheap and useful as litter, but it becomes damp quickly in the monsoon. Stir it daily, repair leaking drinkers and replace wet patches. Damp litter encourages coccidiosis and ammonia. Bloody droppings, ruffled feathers or sudden deaths need a veterinarian, and a vitamin product is not the answer.</p>
+                <p>Buy chicks from a hatchery that records breed, hatch date and vaccination. Newcastle disease, infectious bursal disease and avian influenza are all present in Bangladesh, so the vaccination plan has to come from a veterinarian. Keep medicines and vitamins out of vaccine water unless the vaccine maker or veterinarian states that the mixture is safe.</p>
+                <p>Water quality deserves its own check. Tube wells may contain iron, and surface water can carry germs, especially after floods. Clean the tank and drinkers every day. Mix only the amount of vitamin solution that chicks will finish within a few hours, then return to plain water. Old solution becomes a place where bacteria grow.</p>
+                <p>Feel the crops of about one hundred chicks on the day after arrival. Nearly all should be full and soft. If many are empty, look first at light, heat, feeder space and drinker height. Record deaths, water use and weight at seven days, since these figures show whether the next batch needs a different start.</p>
+                <p>Older birds are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and amino acid support for broilers appears under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins should stop on the day stated, while warmth, starter feed and dry litter continue to do the main work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Dhaka</h2>
-                <p>Hatcheries can ask a chick feed supplier in Dhaka for a sachet per hundred chicks, to go in each box with directions in Bangla.</p>
-                <p>Groups buy together through a dealer. Chick feed vitamins in a kilo tub split ten ways are nobody's responsibility.</p>
-                <p>Before the fog and before the heat are the best times to stock up.</p>
-                <p>For the rice fields later:</p>
+                <p>Please give chick numbers, bird type, travel time and drinker system. A chick feed supplier in Dhaka can then suggest a pack that is finished while still fresh.</p>
+                <p>Dealers can add a brooding card in Bangla to each sale. Chick feed products are used more safely when the farmer also has a table for heat and water.</p>
+                <p>Store sachets away from sunlight, moisture and poultry medicines.</p>
+                <p>Products for young and growing birds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
                 </div>
-                <p>Hatcheries can print <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own name on the sachet</a>.</p>
+                <p>Hatcheries may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">arrival sachets with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Dhaka</h2>
-                <p>Registration, vitamins and Bangla directions are cleared by the importer. If you want a chick feed exporter in Dhaka, state chicks per box and journey time.</p>
-                <p>Follow the boat to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>What's your call? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamin products lose strength when they are kept hot for long periods, so shelf life and transport season should be discussed together. A buyer looking for a chick feed exporter in Dhaka can request both details with the composition.</p>
+                <p>The process is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>When is your next placement? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What should chicks get right after a night journey?</span>
+                        <span>What should chicks get after a night journey?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cool, clean water immediately, warmth, and feed on paper. Vitamins by label can help for a few days.</p>
+                        <p>Clean water immediately, warmth and starter on paper. Vitamins may help for a few days if the label is followed.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Call them to feed and count who does not come. Look at droppings and posture, and ring a vet.</p>
+                        <p>Look for birds that stay apart, do not eat, breathe with difficulty or have dirty vents. Call a vet when several are affected.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Stir daily, replace wet spots, mend drinkers and manage curtains. Contact us as a chick feed exporter in Dhaka for nutrition, not for litter treatment.</p>
+                        <p>Stir it daily, replace wet spots and repair drinkers. Contact us as a chick feed exporter in Dhaka for nutrition products, not for litter treatment.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What should chicks get right after a night journey?",
+      "name": "What should chicks get after a night journey?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cool, clean water immediately, warmth, and feed on paper. Vitamins by label can help for a few days."
+        "text": "Clean water immediately, warmth and starter on paper. Vitamins may help for a few days if the label is followed."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "How do I notice sick chicks early?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call them to feed and count who does not come. Look at droppings and posture, and ring a vet."
+        "text": "Look for birds that stay apart, do not eat, breathe with difficulty or have dirty vents. Call a vet when several are affected."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "How is rice husk litter kept dry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stir daily, replace wet spots, mend drinkers and manage curtains. Contact us as a chick feed exporter in Dhaka for nutrition, not for litter treatment."
+        "text": "Stir it daily, replace wet spots and repair drinkers. Contact us as a chick feed exporter in Dhaka for nutrition products, not for litter treatment."
       }
     }
   ]

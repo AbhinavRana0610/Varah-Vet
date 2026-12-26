@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Dhaka | Varah";
-  $description = "Growth promoter supplements from India for Dhaka farms, pharmacies, distributors and importers from Varah Healthcare: herbal Calf Expert, poultry liquid.";
+  $description = "Growth promoter supplements from India for Dhaka broiler farms, calf rearers, vets and importers: poultry nutrient liquid and Calf Expert from Varah.";
   $keyword = "Growth Promoter Supplements manufacturer in Dhaka,Growth Promoter Supplements supplier in Dhaka,Growth Promoter Supplements exporter in Dhaka,Third party manufacturing of growth promoter supplements in Dhaka,Private label growth promoter supplements in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,13 +68,13 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">Thirteen Centimetres of Tiger, Swimming</p>
+                    <p class="vpro-product-subtitle">Amino Acid Liquid for Poultry and Calf Expert for Calves, Without Listed Hormones</p>
 
                     <div class="vpro-product-features">
-                        <p>In the Sundarbans the cubs are born blind, in a tangle of roots, between two tides. At three months they are swimming behind their mother through salt water. Nobody pushes them, but she always looks round. For farms, pharmacies, distributors and importers that need a growth promoter supplements manufacturer in Dhaka, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>The term growth promoter needs a careful explanation in Bangladesh, where steroids and antibiotics have been misused in livestock. The two products described here are nutritional. For calf rearers, broiler farms, feed companies, vets and importers that need a growth promoter supplements manufacturer in Dhaka, VARAH HEALTHCARE offers an amino acid and vitamin liquid for poultry and the herbal product Calf Expert for calves.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> A nutrient liquid just for poultry</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid for poultry only</li>
                             <li><i class="fas fa-check"></i> For crossbred calves, broilers and Sonali birds</li>
                             <li><i class="fas fa-check"></i> No steroid, hormone or antibiotic in the listed formulas</li>
                         </ul>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between Two Tides</h2>
-                    <p class="vpro-science-desc">She looks round.</p>
+                    <h2 class="vpro-science-title">Two Products With Separate Uses</h2>
+                    <p class="vpro-science-desc">Read the species on each label.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>High Water</h3>
-                                <p>Milk, warmth, protection.</p>
+                                <h3>Poultry Liquid</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins for birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Low Water</h3>
-                                <p>First steps, first green.</p>
+                                <h3>Calf Expert</h3>
+                                <p>Herbs, vitamins and minerals for calves, in 500 ml and 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Swimming</h3>
-                                <p>On its own, but not alone.</p>
+                                <h3>Fattening Bulls</h3>
+                                <p>Neither product is meant for them, or for adult goats.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hide,<br>Follow, Swim</h2>
+      <h2>Support Growth<br>Step by Step</h2>
       <p>
-        Mud up to the whiskers.
+        Nutrition starts with the basics.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hide</h3>
+        <h3>Step 1: Care</h3>
         <p>
-          A dry, quiet corner.
+          Provide clean housing, warmth, water and disease control.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Follow</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Learn to eat beside mother.
+          Give enough milk, starter or complete broiler feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Swim</h3>
+        <h3>Step 3: Weigh</h3>
         <p>
-          Weaned when ready.
+          Measure a sample regularly before changing the plan.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Word That Has Been Misused</h2>
-                <p>Under growth promoter a lot of nasty things have been sold here: steroids for bulls, antibiotics by the spoonful for broilers. A growth promoter supplements manufacturer in Dhaka's market has to draw a thick line. In the two formulas in this range neither steroids nor hormones nor antibiotics are listed. We send the composition, your importer can have it tested, and it's they who clarify whether this name may be used at all.</p>
-                <p>Calf Expert's a herbal product with vitamins and minerals in bottles of 500 ml and 1 litre, for calves by label. Crossbred calves grow well if they get two litres of colostrum soon after birth, then enough milk, water, tender grass, starter, and a platform that doesn't get wet. If the milk's all sold no herb will help.</p>
-                <p>The liquid for poultry consists of soya protein hydrolysate, amino acids and vitamins. If the broiler feed's a proper one it needs little on top. If it's been stretched with rice polish, fix that first.</p>
-                <p>Weigh ten birds every week. Farmers who do this argue less with the dealer.</p>
-                <p>Scours, pneumonia and worms in calves are for the vet. Goats and fattening bulls aren't on either label.</p>
-                <p>Swim along. In the pond behind the house the children are playing tide. The big sister's the tigress, on her hands and knees at the edge, the little ones are the cubs, and the task's to get to the other side, over roots, that's to say over their brothers' legs. Rule: the tigress sets the speed, and at every third step she has to look round. First go: she forgets. By the time she's at the other side two of them are stuck in the mud, and one's eating a guava. Second go: three steps, look. Three steps, look. The smallest isn't keeping up? Then two steps. They arrive, all four, brown up to the ears. Their mother's been watching, with a bucket in her hand, on her way to the calf. She stops. When did I last look round? She turns, goes back and squats beside him. He's five weeks old, he should be at the grass by now, but he's standing in front of the basket and can't get over the rim, it's too high. She puts it on the ground. He eats. It was that simple, and it'd been like that for days. From now on every third trip with the bucket's got a look in it, and in the notebook there's a column with an eye. What's this for? the vet wants to know. Tiger, she says. He nods as though he'd understood, listens to its lungs and writes down something for the bottle: how much, till when. By the end of the monsoon the calf's following her everywhere. She doesn't have to look round any more. She does it anyway.</p>
-                <p>Later there's <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements swim behind and not in front. Three steps. Look.</p>
+                <h2>Clear Information About Growth Products</h2>
+                <p>Buyers have good reason to ask what is inside the bottle. A growth promoter supplements manufacturer in Dhaka's market should provide the complete composition and let the importer arrange independent tests. No steroid, hormone or antibiotic is listed in either formula. The importer must also confirm whether the words growth promoter may be used on a label in Bangladesh.</p>
+                <p>Calf growth starts with colostrum. A crossbred calf should receive about ten per cent of its body weight during the first day, with the first feed as soon as possible after birth. On farms that sell nearly all the milk, calves stay small for a simple reason. A herbal supplement cannot replace the energy and protein in milk.</p>
+                <p>Calf Expert contains herbs, vitamins and minerals. It can be considered for calves that already receive enough milk, starter, green fodder and water. A dry raised floor is important during the rains, when navel infection, pneumonia and diarrhoea become more common. Scouring calves need fluids and veterinary care first.</p>
+                <p>The product for birds is a liquid with soya protein hydrolysate, amino acids and vitamins. It may suit a short period when broilers or Sonali birds need nutritional support. Check the main feed first. If it has been diluted with rice polish or broken rice, correct the formula, because a small amount of liquid cannot balance a poor feed.</p>
+                <p>Weighing makes the decision clearer. Select at least ten broilers from different parts of the shed each week, or measure calves with a tape on the same day of the month. Compare the result with the breed guide and the feed used. When only a few animals fall behind, look for illness, competition or parasites.</p>
+                <p>Fattening bulls are often mentioned in enquiries, but neither product is intended for them. Bulls need several months of fodder, balanced concentrate and worm control. Dealers should refuse requests for quick weight before Eid, and they should keep unknown tablets and injections off the same shelf as feed supplements.</p>
+                <p>After weaning, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> are more relevant for cattle. Bird owners can compare <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements have a limited nutritional role, and honest directions help the farmer to use them properly.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Dhaka</h2>
-                <p>Distributors ought to demand composition and batch analysis from a growth promoter supplements supplier in Dhaka, and hang the no steroid sentence beside it, once it's been checked.</p>
-                <p>Broiler farmers add weekly weights and the feed label. Growth promoter supplements are number five after feed, water, air and vaccines.</p>
-                <p>Pharmacies: calves here, birds there, bulls neither.</p>
-                <p>Between the roots:</p>
+                <p>State clearly whether the order is for calves or for birds. A growth promoter supplements supplier in Dhaka must keep composition, dose and label separate for the two products.</p>
+                <p>Vets may want to review ingredients before recommending an item. Growth promoter supplements should then be used for a set period, with weight and health written down.</p>
+                <p>Mark shelves by species so that the bottles are not confused.</p>
+                <p>Products to compare by age and species:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                 </div>
-                <p>For a cleaner name go to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>The name on the pack can be reviewed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Dhaka</h2>
-                <p>The importer gets name, class, tests and registration clarified. If you need a growth promoter supplements exporter in Dhaka, say calf or chicken, and send the questions from the lab as well.</p>
-                <p>Downstream is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>When did you last look round? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our listed formulas can be sent for laboratory testing in Bangladesh if the importer wishes. If you need a growth promoter supplements exporter in Dhaka, request the two composition sheets and settle the product name first.</p>
+                <p>The order of work is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you need the ingredient list? <a href="../contact-us.php" title="Contact Us">Ask for it here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Do not count on it. A growth promoter supplements supplier in Dhaka can only offer nutrients that fill a small gap.</p>
+                        <p>We make no such promise. A growth promoter supplements supplier in Dhaka can offer nutrients that support a sound feeding plan.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About a tenth of its weight in the first hours, in two feeds. Contact us as a growth promoter supplements exporter in Dhaka about later support.</p>
+                        <p>About a tenth of its weight on the first day, starting soon after birth. Contact us as a growth promoter supplements exporter in Dhaka about later support.</p>
                     </div>
                 </div>
             </div>
@@ -332,7 +332,7 @@
       "name": "Does the poultry liquid make broilers ready earlier?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not count on it. A growth promoter supplements supplier in Dhaka can only offer nutrients that fill a small gap."
+        "text": "We make no such promise. A growth promoter supplements supplier in Dhaka can offer nutrients that support a sound feeding plan."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "How much colostrum does a crossbred calf need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About a tenth of its weight in the first hours, in two feeds. Contact us as a growth promoter supplements exporter in Dhaka about later support."
+        "text": "About a tenth of its weight on the first day, starting soon after birth. Contact us as a growth promoter supplements exporter in Dhaka about later support."
       }
     }
   ]

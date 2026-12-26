@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Taipei | Varah Healthcare";
-  $description = "Calcium liquid from India for Taipei egg farm suppliers, dairies, vets and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower drinks.";
+  $description = "Calcium liquid from India for Taipei importers, layer farms, dairies and vets: Calcium Gold and Calcium Xtrapower with vitamin D3 from Varah.";
   $keyword = "Calcium Liquid manufacturer in Taipei,Calcium Liquid supplier in Taipei,Calcium Liquid exporter in Taipei,Third party manufacturing of calcium liquid in Taipei,Private label calcium liquid in Taipei";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Taipei</h1>
-                    <p class="vpro-product-subtitle">On the North Coast Stands a Queen Made of Stone, Her Neck Gets Thinner Every Year, and a Guard Makes Sure Nobody Touches Her</p>
+                    <p class="vpro-product-subtitle">Short-Term Calcium Support for Layers and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>A head with a bun, a fine nose, chin held high. Wind and sea took thousands of years over it. Now the neck's a metre and a bit round, and it's getting less, a finger every few years. People argue: should they paint something on, put a dome over her? Until then there's a man standing there in a hat, and he says kindly: not so close, please. For egg farm suppliers, dairies, vets, wholesalers and importers that need a calcium liquid manufacturer in Taipei, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Eggshell strength and calving health both depend on calcium, but hens and cows use it in different ways. The feeding plan has to be checked before a liquid is added for either species. For layer farms, dairies, vets and importers that need a calcium liquid manufacturer in Taipei, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus, Shatavari and Jivanti.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> The head's beautiful. Look at the neck</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Queen, in the Wind</h2>
-                    <p class="vpro-science-desc">Not so close, please.</p>
+                    <h2 class="vpro-science-title">Check the Hen as Well as the Egg</h2>
+                    <p class="vpro-science-desc">Bones and shells use the same calcium supply.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Head</h3>
-                                <p>The yield. Everyone takes photos of it.</p>
+                                <h3>Shell</h3>
+                                <p>Record thin, cracked and misshapen eggs by house and hen age.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Neck</h3>
-                                <p>Bone. It carries it all, and gets thinner.</p>
+                                <h3>Keel Bone</h3>
+                                <p>A bent or soft keel can show a long-term problem.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Guard</h3>
-                                <p>Someone who measures, once a week.</p>
+                                <h3>Feed</h3>
+                                <p>Test calcium, phosphorus, vitamin D3 and limestone particle size.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Measure,<br>Shelter, Shore Up</h2>
+      <h2>Choose the Right<br>Calcium Support</h2>
       <p>
-        A finger.
+        Each option has a different purpose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Measure</h3>
+        <h3>Step 1: Coarse Limestone</h3>
         <p>
-          Weigh shells, and note who's staggering.
+          Remains in the gizzard and supplies calcium during the night.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shelter</h3>
+        <h3>Step 2: Dry-Cow Ration</h3>
         <p>
-          Coarse grit, D3, cool air, right dry feed.
+          Prepares the cow to regulate calcium after birth.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Shore Up</h3>
+        <h3>Step 3: Oral Liquid</h3>
         <p>
-          Add the liquid for the days on the label.
+          Offers short support to suitable animals as directed.
         </p>
       </div>
     </div>
@@ -204,13 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Thick's the Neck?</h2>
-                <p>A layer at seventy weeks still lays nearly every day. Admirable, everyone says. A calcium liquid manufacturer in Taipei's market feels her keel bone: bent. She's been taking the shell out of her own bones, because the lime in the feed's fine as flour and gone by midnight. So half to two thirds coarse, from the late afternoon on. D3 with a date. Light, evenly. And cool: with thirty-five degrees and ninety per cent humidity she pants, eats less, and the shells get thin from that as well.</p>
-                <p>The liquid's for days, not for ever: a heatwave, a move, after illness. In the drinking water, by the label, if it names hens, and with flushed lines.</p>
-                <p>With dairy cows it's the day of calving. The vet makes a list: third calf and more, big yields, once down before. For them a dose by mouth, standing, swallowing, and repeated by the label. Three weeks beforehand a proper dry-cow ration. If she's lying there and cold: vet, vein.</p>
-                <p>Calcium Gold: 6000 mg a 100 ml. Calcium Xtrapower: 3000 mg. In both D3, B12, phosphorus, Shatavari, Jivanti. The importer first asks what those two plants make of it here: feed or drug.</p>
-                <p>Not so close. In the front garden stands the uncle's snow queen, she's made of flour paste, on a neck as thin as a bottle, with a very big head on it. He's still putting curls on. Splendid! The nephew's the guard, he's got a hat on, he's holding up a tape measure: down there it's getting thinner. Never mind, look at the nose! Another curl. She nods. She shouldn't be nodding. Off with the curls, says the grandmother. The vet's kneeling down below, she's putting coarse stuff round it, grain by grain, every evening, since at night it dries best. A sunshade over it, a fan. This week, the week with the thirty-seven degrees, the girl brushes something on it as well, runny, white, five days long, by the label, then she washes out the brush and puts it away. Measure. A finger more. The uncle's allowed one curl. A small one, at the back. Not so close, says the nephew. One guard had stood there for eighteen years. In the evening, when the last bus had gone, he did his rounds, and at the end he stood in front of her. No one saw it but a fisherman. He took his hat off, and held it up beside her neck, on the side the wind was coming from.</p>
-                <p>Every evening: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's five days with a brush. Who's measuring at yours?</p>
+                <h2>Managing Calcium in Layer Houses and Dairies</h2>
+                <p>Older layers still form shells regularly, although their ability to absorb calcium declines. A calcium liquid manufacturer in Taipei's market should ask about hen age and limestone before suggesting a water product. Around half to two thirds of added limestone is often supplied as coarse particles for mature layers. The exact share belongs in a nutritionist's formula and depends on breed and age.</p>
+                <p>Eggshell formation continues through the night. Coarse particles eaten in the afternoon stay longer in the gizzard and remain available for this work. Check that hens actually receive them and that they do not separate in the feeder. Enough vitamin D3, balanced phosphorus and a stable lighting programme are necessary as well.</p>
+                <p>During humid summer weather hens pant and eat less, so shell quality can fall within days. Improve airflow, keep water cool and feed when the house is less hot. A liquid product may be considered for a limited period if its label includes hens. Clean the line before and after use, and do not mix it with vaccine water.</p>
+                <p>For dairy cows, the main preparation takes place during the last three weeks before calving. A suitable low-calcium or specially balanced ration should be designed by a nutritionist. Normal mineral powder or lucerne may supply too much calcium in this period. Cows in their third or later lactation and those with past milk fever deserve closer observation.</p>
+                <p>An oral product is suitable only for a selected cow that stands, is alert and swallows normally. Give a small amount at a time and follow the label interval. A cow lying down with cold ears needs immediate veterinary treatment. Do not drench her or try to lift her by force, as either action can cause serious injury.</p>
+                <p>Calcium Gold provides 6000 mg calcium in 100 ml. The Xtrapower version provides 3000 mg in the same volume. D3, B12, phosphorus, Shatavari and Jivanti are part of both formulas. The importer should clarify how these two herbs and any related claims are treated in Taiwan before approving a label.</p>
+                <p>Layer farms can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Dairies should compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> by production stage. Calcium liquid is meant for a defined need and period, and it cannot replace a balanced ration for hens or dry cows.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -228,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Taipei</h2>
-                <p>Cracked eggs, age, grain size of the lime, house temperature: a calcium liquid supplier in Taipei gets the tape measure out. For cows the list and litres.</p>
-                <p>Suppliers sell most in July. Calcium liquid should go out with a leaflet about coarse lime at five in the afternoon.</p>
-                <p>Shaded, below thirty degrees.</p>
-                <p>On the same coast:</p>
+                <p>Layer farms should send age, bird number, shell losses and limestone details. A calcium liquid supplier in Taipei needs different facts from dairies, including calvings and earlier milk fever.</p>
+                <p>Choose a bottle or drum according to the course length. Calcium liquid that remains open for months may become dirty or lose quality, even when the expiry date has not passed.</p>
+                <p>Rinse measuring tools with clean water and let them dry.</p>
+                <p>Useful products beside calcium support:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
@@ -240,7 +241,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Wholesalers might shore up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary wholesalers can review <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium label of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -251,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Taipei</h2>
-                <p>Two plants, two strengths, two species: send that to the importer as a table. If you need a calcium liquid exporter in Taipei, we'll fill it in with you.</p>
-                <p>Along the coast: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A finger? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for the full herbal and vitamin composition before import classification. Companies looking for a calcium liquid exporter in Taipei should also agree cap type, carton strength and shelf life for the sea journey.</p>
+                <p>The shipping plan is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare Gold and Xtrapower, <a href="../contact-us.php" title="Contact Us">request both data sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How coarse should the lime be?</span>
+                        <span>How coarse should limestone for layers be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Two to four millimetres for half to two thirds of it, offered in the afternoon.</p>
+                        <p>Particles of about two to four millimetres are commonly used. Ask your nutritionist for the correct share by age and breed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I check a hen's bones?</span>
+                        <span>How do I check a hen's keel bone?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Run a finger along the keel. If it's bent or soft look at lime, D3 and age.</p>
+                        <p>Hold the hen calmly and feel along the breastbone. If many are bent or soft, review calcium, D3, housing and age with a vet.</p>
                     </div>
                 </div>
 
@@ -293,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, for days, by the label. A calcium liquid supplier in Taipei should say so.</p>
+                        <p>No, only for the days on the label. A calcium liquid supplier in Taipei should first ask about the regular feed.</p>
                     </div>
                 </div>
 
@@ -303,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer has to clear it. Contact us as a calcium liquid exporter in Taipei for the full list.</p>
+                        <p>The importer must check this with the authority. Contact us as a calcium liquid exporter in Taipei for the full ingredient list.</p>
                     </div>
                 </div>
             </div>
@@ -318,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How coarse should the lime be?",
+      "name": "How coarse should limestone for layers be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two to four millimetres for half to two thirds of it, offered in the afternoon."
+        "text": "Particles of about two to four millimetres are commonly used. Ask your nutritionist for the correct share by age and breed."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I check a hen's bones?",
+      "name": "How do I check a hen's keel bone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Run a finger along the keel. If it's bent or soft look at lime, D3 and age."
+        "text": "Hold the hen calmly and feel along the breastbone. If many are bent or soft, review calcium, D3, housing and age with a vet."
       }
     },
     {
@@ -337,7 +338,7 @@
       "name": "Is it for the whole laying period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, for days, by the label. A calcium liquid supplier in Taipei should say so."
+        "text": "No, only for the days on the label. A calcium liquid supplier in Taipei should first ask about the regular feed."
       }
     },
     {
@@ -345,7 +346,7 @@
       "name": "Are the herbs accepted here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer has to clear it. Contact us as a calcium liquid exporter in Taipei for the full list."
+        "text": "The importer must check this with the authority. Contact us as a calcium liquid exporter in Taipei for the full ingredient list."
       }
     }
   ]

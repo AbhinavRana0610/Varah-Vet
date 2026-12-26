@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Naypyidaw | Varah Healthcare";
-  $description = "Calcium liquid from India for Naypyidaw layer farms, dairies, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Naypyidaw dairy farms, egg farms, vets and importers: Calcium Gold and Calcium Xtrapower from Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Naypyidaw,Calcium Liquid supplier in Naypyidaw,Calcium Liquid exporter in Naypyidaw,Third party manufacturing of calcium liquid in Naypyidaw,Private label calcium liquid in Naypyidaw";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Naypyidaw</h1>
-                    <p class="vpro-product-subtitle">He Stands on One Leg at the End of the Boat, Wraps the Other Round the Oar, and Rows</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Laying Hens and Selected Cows Around Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>Both hands are free for the net. The leg does the work, from the hip, a long slow curve through the water plants. The boat's as narrow as a coffin. Tourists hold their breath every time. He's been doing it since he was five, and has fallen in, he says, about a hundred times, all of them before he was seven. For layer farms, dairies, vets, farm shops and importers that need a calcium liquid manufacturer in Naypyidaw, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Extreme heat in central Myanmar reduces feed intake in laying hens and dairy cows at the time when calcium needs remain high. Cooling and a correct ration come first, followed by a measured product where it is needed. For egg farms, dairies, vets and importers that need a calcium liquid manufacturer in Naypyidaw, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Balance first, then the oar</li>
+                            <li><i class="fas fa-check"></i> From 500 ml bottles to 20 litre packs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the End of the Boat</h2>
-                    <p class="vpro-science-desc">Do not wobble.</p>
+                    <h2 class="vpro-science-title">Causes of Thin Eggshells</h2>
+                    <p class="vpro-science-desc">Look at these before adding a liquid.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Standing Leg</h3>
-                                <p>Bone. It bears everything.</p>
+                                <h3>Heat</h3>
+                                <p>Panting hens eat less feed and make weaker shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rowing Leg</h3>
-                                <p>Blood calcium. Always moving.</p>
+                                <h3>Fine Limestone</h3>
+                                <p>Powder passes through quickly and is not available during the night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Boat</h3>
-                                <p>Heat, age, feed. It rocks.</p>
+                                <h3>Age or Disease</h3>
+                                <p>Older flocks and some infections also produce poor shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stand,<br>Balance, Row</h2>
+      <h2>Plan Calcium Use<br>for Hens and Cows</h2>
       <p>
-        From the hip.
+        The two species need separate directions.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stand</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Give lime and minerals daily.
+          Review feed, water, age, health and the species on the label.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Balance</h3>
+        <h3>Step 2: Measure</h3>
         <p>
-          Shade, water, a dry-cow diet.
+          Calculate the exact daily amount and prepare it fresh for birds.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Row</h3>
+        <h3>Step 3: Stop</h3>
         <p>
-          Use the bottle in rough water.
+          Finish on the stated day and look at the result.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Rocking the Boat?</h2>
-                <p>You can hold out a hand to somebody who's wobbling. It's better if nobody rocks. A calcium liquid manufacturer in Naypyidaw's market asks about the waves first, and with hens in this dry heat there are three big ones: forty-one degrees in April, water that's warm, and lime which is far too fine or isn't there at all.</p>
-                <p>Whitewash the roof, feed at four in the morning and in the evening, keep the water in clay jars or in the shade. Coarse grit from limestone or river shells in the afternoon. Is the flock old? Then it's old. Then a liquid can steady things for a few days, as the poultry label says.</p>
-                <p>Village cows that suckle a calf almost never need any. Crossbreds with fifteen litres and more, from the third calf, can go down on the first night. The vet decides beforehand, and it's by mouth, standing, swallowing.</p>
-                <p>If she's down with cold ears: vet or trained worker with an infusion. Nothing in her mouth.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, and both have D3, B12, phosphorus, Shatavari and Jivanti. The importer clears registration and herbs, after your advisers have cleared the law.</p>
-                <p>Row. In the yard there's a plank on a round log, that's the boat, and you've got to stand on it on one leg and do a circle in the air with the other. It works! Two seconds, three. Now the others are the lake. The aunt's April, she's blowing at him with a fan, hot, in the face. He sways. The nephew's the old flock and is sitting down heavily on the far end of the plank. Hey! The girl's sprinkling something under his foot, as fine as flour. What's that? The lime from the last delivery. It's slippery as anything! Splat. All right, again, but this time you're allowed to send one of the three away before you start. He thinks. The lime. She sweeps it off and scatters coarse grit, that gives a foothold. Second go: he's standing, swaying, he's standing. April's still blowing. Hang up a wet cloth in front of her! Now it's only the old one at the other end, and he stays, he'll be sold after the festival. And there, in the last bend, when it wobbles badly, the grandfather holds out a hand to him, quite briefly, five days, and takes it away again. Off he rows. Out on the real lake they grow tomatoes on floating beds and moor them with bamboo poles, so they don't drift off to the neighbour. It's happened. It took a week to agree whose they were.</p>
-                <p>Hens find their footing at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cows at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's a hand for a few days. Who's sitting on the plank?</p>
+                <h2>Calcium Support in Hot Weather</h2>
+                <p>Shell problems on egg farms often increase from March to May. A calcium liquid manufacturer in Naypyidaw's market should begin by checking house temperature, drinking water and limestone size. Hens need air movement, shade over the roof and cool water. Feeding early in the morning and again when the evening becomes cooler helps to protect calcium intake.</p>
+                <p>Coarse limestone or clean crushed shell remains in the gizzard and releases calcium while the eggshell forms at night. Very fine powder does this less well. Offer part of the coarse material in the afternoon. Check vitamin D3 and phosphorus in the complete feed. A liquid may be used for a short period when hens are named in its directions.</p>
+                <p>Local cows that produce only enough milk for a calf rarely develop milk fever. Crossbred cows with higher yields, older cows and animals with a previous case deserve more attention. A veterinarian can select them before calving. The liquid is suitable only for a cow that stands, is fully awake and swallows without difficulty.</p>
+                <p>The feeding plan in the last three weeks affects how well a cow uses calcium after birth. Large amounts of calcium-rich mineral at this stage are often unsuitable. Good grass or hay, limited legume fodder, shade and constant water provide a better start. Advice on magnesium or special dry-cow minerals should come from someone who knows the ration.</p>
+                <p>If a cow is down with cold ears, a dry nose or a bent neck, call for trained help immediately. Keep her resting on her breastbone and out of the sun. Do not pour water, oil or calcium into her mouth. Calcium infusion can affect the heart, so it must be given by a competent person who observes the animal.</p>
+                <p>Calcium Gold has 6000 mg calcium in every 100 ml, while Calcium Xtrapower has 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are present in both products. An importer should check classification and permitted wording, and the full legal and transport review must be finished before supply is considered.</p>
+                <p>Hen keepers can compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and dairy farmers can read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid is a short measure within good feeding, with separate instructions for birds and cows.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Naypyidaw</h2>
-                <p>Which three waves are you getting? Tell a calcium liquid supplier in Naypyidaw, with the age of the flock, the kind of lime, water temperature. For cows calves and litres.</p>
-                <p>Egg farms on the highway order for March to May. Calcium liquid ought to be there in February.</p>
-                <p>A canister that's stood in the sun is no bargain.</p>
-                <p>Also on the lake:</p>
+                <p>For poultry, send hen number, age and tank volume. For cattle, send expected calvings and past cases. A calcium liquid supplier in Naypyidaw needs this difference to discuss the right pack.</p>
+                <p>Vets may prefer bottles for single cows, whereas egg farms often need larger containers. Calcium liquid should always be measured with a marked cup and not from the cap by eye.</p>
+                <p>Write the opening date on every bottle or container.</p>
+                <p>Products for the daily ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Egg traders may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their name</a>.</p>
+                <p>Dealers can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Naypyidaw</h2>
-                <p>First, law, sanctions, bank and carrier, by your own advisers. Second, species, herbs and label, by the importer. If you need a calcium liquid exporter in Naypyidaw, send both answers along with the quantity.</p>
-                <p>The boat glides over to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Splat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles need tight caps, inner protection and upright storage throughout transport. Businesses seeking a calcium liquid exporter in Naypyidaw should agree these points only after legal and carrier approval.</p>
+                <p>Order conditions are found on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For strength, dose and pack information, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I cool drinking water without electricity?</span>
+                        <span>How can drinking water be kept cool without electricity?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Clay jars, shade, wet sacks round the tank, and fresh water at noon.</p>
+                        <p>Shade the tank and pipes, cover the tank with wet sacks and replace warm water with fresh water around noon.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use crushed river shells?</span>
+                        <span>Can crushed river shells be used for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, washed, dried and coarse. Fine powder passes through the hen too quickly.</p>
+                        <p>Yes, when washed, heated, dried and coarsely crushed. Fine powder passes through the bird too quickly.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever. A calcium liquid supplier in Naypyidaw should ask for litres and earlier trouble.</p>
+                        <p>Usually not if she gives little milk. A calcium liquid supplier in Naypyidaw should ask about yield, age and earlier cases.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which bottle for five hundred hens?</span>
+                        <span>Which bottle suits five hundred hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That follows from dose and days. Contact us as a calcium liquid exporter in Naypyidaw and we work it out from the label.</p>
+                        <p>This follows from the dose and number of days on the label. Contact us as a calcium liquid exporter in Naypyidaw for a calculation.</p>
                     </div>
                 </div>
             </div>
@@ -319,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I cool drinking water without electricity?",
+      "name": "How can drinking water be kept cool without electricity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clay jars, shade, wet sacks round the tank, and fresh water at noon."
+        "text": "Shade the tank and pipes, cover the tank with wet sacks and replace warm water with fresh water around noon."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use crushed river shells?",
+      "name": "Can crushed river shells be used for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, washed, dried and coarse. Fine powder passes through the hen too quickly."
+        "text": "Yes, when washed, heated, dried and coarsely crushed. Fine powder passes through the bird too quickly."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "Does my village cow need calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever. A calcium liquid supplier in Naypyidaw should ask for litres and earlier trouble."
+        "text": "Usually not if she gives little milk. A calcium liquid supplier in Naypyidaw should ask about yield, age and earlier cases."
       }
     },
     {
       "@type": "Question",
-      "name": "Which bottle for five hundred hens?",
+      "name": "Which bottle suits five hundred hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That follows from dose and days. Contact us as a calcium liquid exporter in Naypyidaw and we work it out from the label."
+        "text": "This follows from the dose and number of days on the label. Contact us as a calcium liquid exporter in Naypyidaw for a calculation."
       }
     }
   ]

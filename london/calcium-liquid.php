@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in London | Varah Healthcare";
-  $description = "Calcium liquid from India for London importers, dairy farms, vets, layer farms and merchants from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for London importers, British dairy farms, vets, merchants and egg farms: Calcium Gold and Calcium Xtrapower by Varah.";
   $keyword = "Calcium Liquid manufacturer in London,Calcium Liquid supplier in London,Calcium Liquid exporter in London,Third party manufacturing of calcium liquid in London,Private label calcium liquid in London";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in London</h1>
-                    <p class="vpro-product-subtitle">They Put an Old Penny on the Pendulum, and the Great Clock Keeps Time</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Xtrapower for Planned Use Around Calving and in Lay</p>
 
                     <div class="vpro-product-features">
-                        <p>High up behind the four white dials swings a pendulum as heavy as a small horse. If the clock's losing, a man climbs the stairs and lays one old penny on top of it. In a day that makes less than half a second. He writes it down and climbs back down. For dairy farms, vets, layer farms, merchants and importers that need a calcium liquid manufacturer in London, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Cows that calve from rich autumn grass often face a higher risk of milk fever. The right preparation starts with forage and magnesium, while oral calcium is reserved for selected cows. For dairy farms, vets, layer farms, merchants and importers that need a calcium liquid manufacturer in London, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A penny, not a sack of coins</li>
+                            <li><i class="fas fa-check"></i> For cows on the vet's risk list</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label permits</li>
+                            <li><i class="fas fa-check"></i> Two strengths: 6000 mg and 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> From 500 ml bottles to 20 litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Behind the Dials</h2>
-                    <p class="vpro-science-desc">Three hundred steps.</p>
+                    <h2 class="vpro-science-title">Signs After Calving</h2>
+                    <p class="vpro-science-desc">Staff should know what each stage requires.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pendulum</h3>
-                                <p>The dry cow diet. Heavy, steady.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Observe appetite, water intake and the calf.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Penny</h3>
-                                <p>A dose for one cow, noted.</p>
+                                <h3>Slow or Unsteady</h3>
+                                <p>Ask the vet promptly, since the condition can worsen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chime</h3>
-                                <p>She stands up and eats.</p>
+                                <h3>Lying and Dull</h3>
+                                <p>Give nothing by mouth and call for emergency help.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Place, Record</h2>
+      <h2>Prepare for<br>the Calving Season</h2>
       <p>
-        Then down again.
+        Complete these tasks several weeks ahead.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          Is she slow after calving?
+          Study last year's cases and the forage for dry cows.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Place</h3>
+        <h3>Step 2: Train</h3>
         <p>
-          Give what the label says.
+          Show staff how to recognise risk and give liquids safely.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Record</h3>
+        <h3>Step 3: Follow Up</h3>
         <p>
-          Cow, hour, amount, result.
+          Check each fresh cow at fixed times and keep notes.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does a Penny Weigh?</h2>
-                <p>What's nice about the penny is that it's so small, and that somebody enters it in a book. A calcium liquid manufacturer in London's market would like its bottle to be used like that. The clockwork itself runs on the dry cow diet, and if that's wrong you can pile up coins until the pendulum's touching the ceiling.</p>
-                <p>British herds often find milk fever in cows that were on lush autumn grass before calving. Move them on to something meaner, sort out the magnesium, watch condition. An adviser can also calculate a proper transition diet.</p>
-                <p>Who gets the penny? Those the vet has on the list: third calf and up, high yield, previous cases. Standing, alert, swallowing, at the side of the mouth, amount and interval by the label.</p>
-                <p>Cold ears, an S in the neck, lying down: that's the vet, and nothing goes in the mouth, because a dull cow breathes it in.</p>
-                <p>In Great Britain a feed intended to reduce the risk of milk fever is subject to conditions of its own. If our item fits them, and if both the herbs are permitted, is for the importer to find out.</p>
-                <p>Layers: age, light, disease, heat, grit, and afterwards the label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Hang up a pendulum in the parlour. A brick on a long cord from the beam, and somebody gives it a push. Count the swings in a minute: twenty-two. On the wall you write what the brick's made of, that's three weeks of dry cow feed, magnesium, space and a clean box. Now everyone's allowed to try something with a coin. Stick one on top with a bit of putty and count again. Twenty-two. Another. Still twenty-two, as near as you can tell. It's so little! says the boy, and gets the jar with the change in it, and tapes the whole lot to the string. That's what it looks like if you pour in a whole case because you're frightened. Take the jar off. Now shorten the cord by a hand: twenty-five. Aha! It wasn't the coins, it was the length, and it's the length that's set in the three weeks beforehand. And who needs a penny in spite of that? Take the calving list, and put one, a real one, on the name of each cow that the vet's worried about. There are three out of nineteen. When she's calved and she's had her dose, the penny moves across to the other column, with the time. At the end of the month count both columns.</p>
-                <p>The clockwork's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, eggshells are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a penny. How many are lying on your list?</p>
+                <h2>Reducing Milk Fever Risk in British Herds</h2>
+                <p>Dry cow feeding should be corrected before a farm buys a large stock of bottles. A calcium liquid manufacturer in London or India has little influence on a cow that has grazed unsuitable forage for three weeks. Lush grass can be high in potassium and low in magnesium. Leaner forage, a suitable mineral and controlled body condition reduce the pressure at calving.</p>
+                <p>The adviser can choose between several transition diets. Some include straw and maize silage, while others use anionic salts and urine pH checks. These methods must not be mixed without a calculation. A general mineral that is rich in calcium is also a poor choice immediately before calving unless the nutritionist has deliberately included it.</p>
+                <p>Oral products may be used for older cows, previous cases and other animals chosen by the vet. The cow has to stand, look alert and swallow. Place the bottle at the side of the mouth, keep the head level and give small amounts. Follow the label for the next dose and do not add another calcium product on the same day without advice.</p>
+                <p>A bent neck, cold ears, muscle weakness or an inability to rise requires immediate veterinary attention. Keep the cow on her breastbone if it is safe to do so and protect her from slippery ground and bad weather. Do not drench her. Injected calcium also has risks and belongs under veterinary direction.</p>
+                <p>Calcium Gold supplies 6000 mg of calcium in 100 ml, and Calcium Xtrapower supplies 3000 mg in the same volume. Each formula also includes vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti. The importer has to confirm the status of the herbs and the intended use in Great Britain before sale.</p>
+                <p>Thin egg shells may follow age, heat, infection, poor light or a mistake in the feed. Check whether hens receive enough coarse limestone and whether feed intake has fallen. A short course of liquid can be considered if laying hens are named on the label. Continuous use without a calculation could unbalance the diet.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the wider dairy ration, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for laying flocks. Calcium liquid should be stored where trained staff can find it, with the farm protocol beside it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in London</h2>
-                <p>The number of pennies per hundred calvings is what a calcium liquid supplier in London would like to hear, along with what the dry cows eat.</p>
-                <p>Merchants hold a small stock near the big dairy areas and note expiry dates. Calcium liquid for hens is ordered separately, with its own label.</p>
-                <p>No bottle is offered for sale before the importer has cleared it.</p>
-                <p>In the clock tower:</p>
+                <p>Let us know the number of calvings, previous cases and dry cow ration. A calcium liquid supplier in London can estimate a sensible quantity from these figures.</p>
+                <p>Merchants should check stock before each busy calving period. Calcium liquid with a short remaining shelf life is better reported early than sold late.</p>
+                <p>Avoid frost, strong heat and damaged seals.</p>
+                <p>Products for calving, minerals and laying hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Vet groups may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with a face of their own</a>.</p>
+                <p>Veterinary buying groups can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in London</h2>
-                <p>Purpose, herbs, vitamin levels, species: until the importer has ticked these the pendulum doesn't move. If you need a calcium liquid exporter in London, we'll send the data for each tick.</p>
-                <p>The next flight of stairs is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who fetched the jar? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should compare vitamin levels, herbs, species and calving claims with British requirements. If you need a calcium liquid exporter in London, ask for the full composition of each strength.</p>
+                <p>Information on leak protection is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>When will your main calving group start? <a href="../contact-us.php" title="Contact Us">Give us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do cows on autumn grass get milk fever?</span>
+                        <span>Why can autumn grass increase milk fever risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is often rich in potassium and calcium and short of magnesium, which upsets the switch at calving. Leaner forage helps.</p>
+                        <p>It may be rich in potassium and short of magnesium, which makes it harder for the cow to regulate calcium at calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I dose her again after an hour?</span>
+                        <span>May I repeat the dose after an hour?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the label gives that interval. If she gets worse, call the vet instead.</p>
+                        <p>Only if the label gives that interval. If the cow becomes weaker, call the vet and stop drenching.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it a licensed veterinary medicine?</span>
+                        <span>Is the product a licensed veterinary medicine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is a supplement. A calcium liquid supplier in London must keep to feed wording.</p>
+                        <p>No, it is a feed supplement. A calcium liquid supplier in London must not present it as treatment for milk fever.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which details do you need for a price?</span>
+                        <span>What is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Item, bottle size, number and importer. Contact us as a calcium liquid exporter in London with cows and hens listed apart.</p>
+                        <p>State strength, container size, number of packs and importer. Contact us as a calcium liquid exporter in London and list cows and hens separately.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do cows on autumn grass get milk fever?",
+      "name": "Why can autumn grass increase milk fever risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is often rich in potassium and calcium and short of magnesium, which upsets the switch at calving. Leaner forage helps."
+        "text": "It may be rich in potassium and short of magnesium, which makes it harder for the cow to regulate calcium at calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I dose her again after an hour?",
+      "name": "May I repeat the dose after an hour?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the label gives that interval. If she gets worse, call the vet instead."
+        "text": "Only if the label gives that interval. If the cow becomes weaker, call the vet and stop drenching."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it a licensed veterinary medicine?",
+      "name": "Is the product a licensed veterinary medicine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is a supplement. A calcium liquid supplier in London must keep to feed wording."
+        "text": "No, it is a feed supplement. A calcium liquid supplier in London must not present it as treatment for milk fever."
       }
     },
     {
       "@type": "Question",
-      "name": "Which details do you need for a price?",
+      "name": "What is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Item, bottle size, number and importer. Contact us as a calcium liquid exporter in London with cows and hens listed apart."
+        "text": "State strength, container size, number of packs and importer. Contact us as a calcium liquid exporter in London and list cows and hens separately."
       }
     }
   ]

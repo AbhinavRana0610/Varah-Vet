@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Naypyidaw | Varah";
-  $description = "Poultry feed supplements from India for Naypyidaw feed mills, layer and broiler farms, vets, shops and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Naypyidaw feed mills, broiler and layer farms, shops and importers: toxin, gut and shell support from Varah.";
   $keyword = "Poultry Feed Supplements manufacturer in Naypyidaw,Poultry Feed Supplements supplier in Naypyidaw,Poultry Feed Supplements exporter in Naypyidaw,Third party manufacturing of poultry feed supplements in Naypyidaw,Private label poultry feed supplements in Naypyidaw";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Naypyidaw</h1>
-                    <p class="vpro-product-subtitle">The Tea Leaves Are Not for Drinking, You Eat Them, With Peanuts, Garlic, Sesame and a Lot of Crunch</p>
+                    <p class="vpro-product-subtitle">Feed and Water Products for Aflatoxin Risk, Heat, Gut Health and Eggshells</p>
 
                     <div class="vpro-product-features">
-                        <p>A round lacquer box with compartments. In the middle dark green, fermented, bitter, moist. Round about: roasted beans, fried garlic, peanuts, dried shrimps, toasted sesame. You take a pinch from each with three fingers and mix it in the palm of your hand. Students eat it before exams to stay awake. For feed mills, layer and broiler farms, vets, shops and importers that need a poultry feed supplements manufacturer in Naypyidaw, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry feed in Myanmar often combines maize and broken rice with soya, sesame cake, groundnut cake or fish meal. These ingredients can be good value, but quality changes from lot to lot in a warm climate. For feed mills, broiler and layer farms, shops and importers that need a poultry feed supplements manufacturer in Naypyidaw, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mills, highway farms, shops and village flocks</li>
-                            <li><i class="fas fa-check"></i> For maize, broken rice, groundnut and sesame cake, fish meal</li>
+                            <li><i class="fas fa-check"></i> For mills, commercial farms, shops and village flocks</li>
+                            <li><i class="fas fa-check"></i> For maize, broken rice, oilcakes and fish meal</li>
                             <li><i class="fas fa-check"></i> For aflatoxin, heat, gut, liver, shells and water</li>
-                            <li><i class="fas fa-check"></i> Each thing in its compartment</li>
+                            <li><i class="fas fa-check"></i> Directions matched to feed or drinking water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Lacquer Box</h2>
-                    <p class="vpro-science-desc">Three fingers only.</p>
+                    <h2 class="vpro-science-title">Know Your Feed Ingredients</h2>
+                    <p class="vpro-science-desc">Each has strengths and limits.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Middle</h3>
-                                <p>Good feed. All else goes with it.</p>
+                                <h3>Broken Rice</h3>
+                                <p>Good energy, but too little protein for growing birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Peanut</h3>
-                                <p>Protein, and a risk: check it.</p>
+                                <h3>Sesame Cake</h3>
+                                <p>Supplies methionine but is low in lysine.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Garlic Chip</h3>
-                                <p>A supplement. Crisp, and rare.</p>
+                                <h3>Fish Meal</h3>
+                                <p>Useful protein, provided salt, sand and freshness are checked.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Open,<br>Pinch, Mix</h2>
+      <h2>Quality Control<br>Before Mixing</h2>
       <p>
-        In your palm.
+        Reject problems at the gate.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Open</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Inspect every ingredient alone.
+          Smell, look and feel for heat, insects, lumps and mould.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pinch</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Weigh small things properly.
+          Measure moisture and check risk lots for aflatoxin.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mix</h3>
+        <h3>Step 3: Separate</h3>
         <p>
-          Combine what truly belongs.
+          Store each ingredient dry, labelled and away from the wall.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is in Which Compartment?</h2>
-                <p>As long as each thing's lying in its place you can see if the peanuts have gone off. Once it's mixed you can't. A poultry feed supplements manufacturer in Naypyidaw's market recommends looking into the compartments before you mix, for groundnut cake and maize are favourite homes for aflatoxin in warm countries.</p>
-                <p>Smell, look, test, by the lot. Whatever's mouldy isn't fed, not to ducks either, they're the most sensitive of all. A binder can take off part of what's below the limit, for some toxins.</p>
-                <p>Broken rice is clean energy with little protein. Sesame cake's got methionine and lacks lysine. Fish meal: salt and sand. A formula by somebody who can do sums saves you two tins.</p>
-                <p>Heat of over forty: roof, wind, cool water, feed at four in the morning. Salts and vitamins by label if they're panting.</p>
-                <p>Shells: grit, age, D3, disease. Antibiotics only by a vet, with a waiting time. If many die, report it, don't sell them.</p>
-                <p>Set the table. The box is a muffin tin, in the hole in the middle there's feed, and in the others whatever's supposed to go with it, and before anybody mixes they've got to go round once. The nephew sniffs. Maize: like bread. Broken rice: of nothing. Peanut cake: hm. Again. Hm! Everyone sniffs, the grandmother breaks a piece in two, and inside there's a greenish thread, like a spider's. That compartment's emptied, and not on to the compost, where the ducks are, says the vet. So what's going to be the protein now? Sesame, and a bit of fish, he works it out on the back of the calendar. On. Next hole: a white powder, with nothing written on it. What's that? Salt, says the uncle. Sugar, says the aunt. The boy licks it. Baking powder! It gets a label. There, and then at the edge there's a tiny compartment with something brown: binder, one kilo to the tonne, for the maize that's below the limit but not at zero. A pinch, on the scales, not by eye. And now you may mix. Everybody puts it in their palms, tips it in, crunch. It's got to be crunchy to the last. In old times when two kingdoms made peace, they ate this together. Judges put it in front of the quarrelling parties after the verdict. If you ate some, you'd accepted it. If you didn't, the trial went on.</p>
-                <p>Young ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements have the smallest compartment. What does your peanut smell of?</p>
+                <h2>From Raw Ingredients to a Balanced Flock Ration</h2>
+                <p>A supplement works only as well as the feed around it. A poultry feed supplements manufacturer in Naypyidaw's market should therefore ask for the full formula. A mixture based on broken rice may lack lysine, methionine, minerals and vitamins at the same time. Correcting the main ingredients is often less costly than adding several separate products to the water.</p>
+                <p>Maize and groundnut cake are important sources of aflatoxin risk. Dry crops quickly, store them on pallets and test lots from wet harvests. Mouldy material should not be given to any bird. A binder may reduce the effect of some toxins at low levels, but its result differs by toxin, dose and product.</p>
+                <p>Ducks react to very small amounts of aflatoxin, and ducklings are especially sensitive. They need clean feed and a product label that clearly includes ducks. Chicken doses should not be copied for ducks, quail or geese. Mixed farms should keep feed stores apart and mark every bag with the species and production date.</p>
+                <p>Heat can stop broilers from eating during a large part of the day. Improve the roof, open the sides, add fans where electricity permits and provide cool water. Feed at dawn and after the hottest hours. Electrolytes and vitamins may support birds for a short time if their directions and the salt in the ration allow it.</p>
+                <p>Layer farms should compare shell problems with hen age, limestone size, vitamin D3, water intake and recent illness. Gut and liver products may be used in a planned recovery period. Constantly changing products makes it impossible to see what helped. Keep daily figures for feed, water, eggs, broken shells and deaths.</p>
+                <p>Bird flu and Newcastle disease can move with people, vehicles, cages and live birds. Limit visitors, use separate footwear and keep village chickens outside commercial houses. Report many sudden deaths and do not sell the remaining birds before advice is received. Antibiotics are only for use under veterinary direction with the full withdrawal period.</p>
+                <p>Early care is covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should match the ration, the bird and a problem that has been identified by observation or testing.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Naypyidaw</h2>
-                <p>Draw the box and write what's in each hole. That's what a poultry feed supplements supplier in Naypyidaw needs, along with age, number, heat and water.</p>
-                <p>Mills give tonnes and mixing time. Poultry feed supplements measured in grams get mixed with a kilo of maize first, so they spread evenly.</p>
-                <p>Nothing without a name goes in the tin.</p>
-                <p>In the outer ring:</p>
+                <p>Send bird type, age, number, ration and main concern. A poultry feed supplements supplier in Naypyidaw can then decide whether product data or a feed analysis is the better next step.</p>
+                <p>Small additions must be premixed with a carrier before they enter the main mixer. Poultry feed supplements poured straight into a tonne of feed may remain in one part of the batch.</p>
+                <p>Clean mixers and drinking lines after each change of product.</p>
+                <p>Items for different flock needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills and shops can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a compartment with their own name</a>.</p>
+                <p>Mills may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a premix or additive under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Naypyidaw</h2>
-                <p>Your advisers clear law, sanctions, money and transport first, and then the importer clears registration, species and claims. If you need a poultry feed supplements exporter in Naypyidaw, enclose the toxin results.</p>
-                <p>Pass the box to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crunch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Village shops are normally supplied through an authorised importer and not by direct orders. Companies that need a poultry feed supplements exporter in Naypyidaw should first complete the legal, payment and transport review.</p>
+                <p>Requirements are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss your present formula, <a href="../contact-us.php" title="Contact Us">send the ingredient list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why are ducks more at risk than hens?</span>
+                        <span>Why are ducks at higher risk from mouldy feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They react to far smaller amounts of aflatoxin. Never give them suspect cake or maize.</p>
+                        <p>They react to much smaller amounts of aflatoxin than chickens. Never give them suspect maize or oilcake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I mix a few grams into a tonne?</span>
+                        <span>How can a few grams be mixed into a tonne?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In steps: first into one kilo, then into ten, then into the mixer.</p>
+                        <p>Premix in steps, first with one kilo of feed, then with ten, and then add this to the mixer.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A poultry feed supplements supplier in Naypyidaw should tell you to throw it out.</p>
+                        <p>No. A poultry feed supplements supplier in Naypyidaw should tell you to reject mouldy or contaminated cake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you sell to village shops?</span>
+                        <span>Do you sell directly to village shops?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through the importer. Contact us as a poultry feed supplements exporter in Naypyidaw for small packs.</p>
+                        <p>Supply is arranged through the importer. Contact us as a poultry feed supplements exporter in Naypyidaw about small pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why are ducks more at risk than hens?",
+      "name": "Why are ducks at higher risk from mouldy feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They react to far smaller amounts of aflatoxin. Never give them suspect cake or maize."
+        "text": "They react to much smaller amounts of aflatoxin than chickens. Never give them suspect maize or oilcake."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I mix a few grams into a tonne?",
+      "name": "How can a few grams be mixed into a tonne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In steps: first into one kilo, then into ten, then into the mixer."
+        "text": "Premix in steps, first with one kilo of feed, then with ten, and then add this to the mixer."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Can a binder make bad groundnut cake usable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A poultry feed supplements supplier in Naypyidaw should tell you to throw it out."
+        "text": "No. A poultry feed supplements supplier in Naypyidaw should tell you to reject mouldy or contaminated cake."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you sell to village shops?",
+      "name": "Do you sell directly to village shops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through the importer. Contact us as a poultry feed supplements exporter in Naypyidaw for small packs."
+        "text": "Supply is arranged through the importer. Contact us as a poultry feed supplements exporter in Naypyidaw about small pack sizes."
       }
     }
   ]

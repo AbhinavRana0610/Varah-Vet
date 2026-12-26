@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Dublin | Varah Healthcare";
-  $description = "Mineral mixture from India for Dublin merchants, beef, dairy, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Dublin importers and Irish cattle, sheep and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Dublin,Mineral Mixture supplier in Dublin,Mineral Mixture exporter in Dublin,Third party manufacturing of mineral mixture in Dublin,Private label mineral mixture in Dublin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Dublin</h1>
-                    <p class="vpro-product-subtitle">Bog, Limestone and Granite, and Forty Kinds of Green on Top</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins Based on Forage and Blood Results</p>
 
                     <div class="vpro-product-features">
-                        <p>Under the Wicklow heather there is granite, under the midlands limestone, and in between bog that has swallowed butter, swords and the odd king. The grass looks the same everywhere. The analysis does not. For beef, dairy, goat and sheep farms, merchants and importers that need a mineral mixture manufacturer in Dublin, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Irish soils differ over short distances, and so do the minerals in grass and silage. A product that is useful on one farm may be unnecessary or unsuitable on the next. For beef, dairy, goat and sheep farms, merchants and importers that need a mineral mixture manufacturer in Dublin, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a mixture made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grazed grass, silage, straw and home barley</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Zinc counted against the EU limit for the whole ration</li>
+                            <li><i class="fas fa-check"></i> For beef, dairy, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For silage, hay, straw and barley-based rations</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus in the formula</li>
+                            <li><i class="fas fa-check"></i> Alternative nutrient levels discussed by volume</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Below the Green</h2>
-                    <p class="vpro-science-desc">Bring a spade.</p>
+                    <h2 class="vpro-science-title">What Laboratory Results Can Show</h2>
+                    <p class="vpro-science-desc">Use them with the health history of the herd.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Limestone</h3>
-                                <p>Plenty of calcium. Often too much moly.</p>
+                                <h3>High Molybdenum</h3>
+                                <p>It can reduce copper supply to cattle even when forage copper looks adequate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Granite</h3>
-                                <p>Thin soil, poor in many things.</p>
+                                <h3>Selenium</h3>
+                                <p>Many areas are low, but a few places contain harmful amounts.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Bog</h3>
-                                <p>Keeps butter. Gives little.</p>
+                                <h3>High Potassium</h3>
+                                <p>It can interfere with magnesium uptake in grazing and dry cows.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dig,<br>Test, Add</h2>
+      <h2>Read Results<br>Before You Buy</h2>
       <p>
-        Mind the bog.
+        Ask an adviser to explain values and units.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dig</h3>
+        <h3>Step 1: Forage</h3>
         <p>
-          Soil, grass and silage samples.
+          Test grass or silage for major and trace minerals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Animal</h3>
         <p>
-          Blood too, where it matters.
+          Take blood or liver samples if the vet recommends them.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Add</h3>
+        <h3>Step 3: Ration</h3>
         <p>
-          The difference, in grams.
+          Compare the shortage with every feed already in use.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Same Green, Different Ground</h2>
-                <p>Two farms ten miles apart can have opposite problems. On one, molybdenum ties up the copper and calves turn rusty. On the other, selenium's too low, or, in a few spots, poisonously high. A mineral mixture manufacturer in Dublin's market shouldn't pretend that one bag suits both. Get grass and silage analysed for minerals, have some bloods taken, then compare.</p>
-                <p>Our mixture's a calcium and phosphorus mixture, with 25.5% and 12.75%, and it brings 9000 mg zinc per kilogram, vitamins and lactobacillus. At 40 to 50 grams for a cow that's a good 400 mg zinc a day, which has to be counted into the total, since the EU limits it. It isn't a magnesium product for tetany, nor a pre-calver mineral. Those who need one should buy one.</p>
-                <p>It may suit cattle on straw, late hay or barley without a balancer. General amounts are 40 to 50 grams a day for adults, 20 to 25 for calves, sheep and goats.</p>
-                <p>For sheep add up the copper first. Every year some die of a well-meant bucket.</p>
-                <p>Lactobacillus in feed is an additive in the EU, with strain and species. The importer has to check that before a pallet moves.</p>
-                <p>Take a core. You need a clear plastic tube, or a tall glass, and you fill it from the bottom up with the ground of your farm, as you know it: grey for limestone, sparkling for granite, brown for peat, and on top a finger of green. Stand it next to the glasses of the neighbours. No two are alike, though all of you say our land when you talk about it. Now everyone lays beside their glass the mineral bags they've bought this year, as empty packets. Look along the row. Do the bags differ as much as the glasses? As a rule there's the same blue bag in front of all of them, because the lorry was in the area. So swap: put your bag beside the glass it was made for. That takes some thought, for you'd need to know what's lacking in it. Does anyone? One person will pull a folded lab sheet from their jacket, coffee stains and all, and for this evening they're the richest farmer in the parish. Pass it round. The others order a test, that's a few bags' worth, once. Next year you stand the glasses in a row again, with the sheets underneath, and then you'll see different bags, fewer, or in front of one glass none at all. The peat goes back in the garden. If there's butter in it, share it out.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for stock <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture comes after the lab sheet. Which green are you?</p>
+                <h2>Matching the Mixture to the Farm</h2>
+                <p>Two neighbouring farms may need different minerals because soil, fertiliser and concentrate are not the same. A mineral mixture manufacturer in Dublin should ask for laboratory values before recommending a rate. Grass analysis shows the possible supply, while blood or liver samples help to explain what has reached the animal. Neither should be read without the rest of the ration.</p>
+                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kg. Vitamins and lactobacillus are added. The general amount is 40 to 50 grams a day for adult cattle and 20 to 25 grams for a calf, sheep or goat. At the upper cattle rate, this supplies 450 mg of zinc daily, which must be included in the EU limit for the total ration.</p>
+                <p>The formula may suit cattle on straw, mature hay or barley without a mineral balancer. These feeds can leave a gap in calcium, and straw is also low in phosphorus. If a compound feed already supplies both elements, an additional mixture may bring no benefit. The adviser should also check phosphorus rules and manure nutrients on the farm.</p>
+                <p>Grass tetany needs a different approach. Animals must eat enough magnesium every day in the risk period, and this product is not made for that purpose. It is also not a pre-calving mineral. High calcium shortly before calving can increase the chance of milk fever unless a specialist has designed the whole diet around it.</p>
+                <p>Copper requires care on every mixed farm. Cattle may lack it because of high molybdenum, while sheep on the same holding can be poisoned by a cattle mineral. Read the batch analysis and count all sources. Texel sheep are especially sensitive. Remove open cattle buckets before sheep enter a field or shed.</p>
+                <p>Mix powder with a small amount of concentrate before adding it to the main feed. Give every animal enough space and discard feed that has become wet or mouldy. If minerals are offered separately, stronger cattle may eat too much and others none. Weekly use divided by animal number gives a simple control.</p>
+                <p>Milking herds should continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and sheep with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows near calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture is most useful when laboratory results and ration data point to the same gap.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, late hay and unbalanced barley</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Dublin</h2>
-                <p>Grass and silage minerals, bloods, meal label, species: with these a mineral mixture supplier in Dublin can say whether this bag fits your glass.</p>
-                <p>Merchants might carry three minerals for three kinds of ground. Mineral mixture for the whole county suits only the lorry.</p>
-                <p>In a damp shed keep it on a pallet and closed.</p>
-                <p>In the same parish:</p>
+                <p>Provide forage minerals, blood results, concentrate label and animal type. A mineral mixture supplier in Dublin can check whether the standard formula deserves further consideration.</p>
+                <p>Merchants may need several products for different soils and seasons. Mineral mixture should not be sold as one answer for all farms in a county.</p>
+                <p>Keep bags on a dry pallet and close them after use.</p>
+                <p>Products to consider with mineral supply:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own name</a>.</p>
+                <p>Co-ops can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral formula for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Dublin</h2>
-                <p>Zinc level, strain, vitamins, species and label are matched with EU rules by the importer. If you need a mineral mixture exporter in Dublin, attach a lab sheet, stains welcome.</p>
-                <p>The way over's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Bog or limestone? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer reviews zinc level, lactobacillus strain, vitamins and copper statement under EU rules. If you need a mineral mixture exporter in Dublin, include a recent laboratory report with your enquiry.</p>
+                <p>Shipping steps are found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you have grass or silage results? <a href="../contact-us.php" title="Contact Us">Send them to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is this a pre-calving mineral?</span>
+                        <span>Is this mixture suitable before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It is rich in calcium and phosphorus. Dry cows usually need a magnesium-based plan from your adviser.</p>
+                        <p>Usually not, because it is rich in calcium. Dry cows need a magnesium-based plan from an adviser.</p>
                     </div>
                 </div>
 
@@ -284,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that takes daily magnesium. Use a product made for it in the danger weeks.</p>
+                        <p>No. Use a suitable daily magnesium product during the risk period and call a vet for affected cows.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I stay within EU zinc limits?</span>
+                        <span>How can we stay within the EU zinc limit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Add up all sources in the ration. A mineral mixture supplier in Dublin should ask for every label before naming a rate.</p>
+                        <p>Add all zinc sources in the ration. A mineral mixture supplier in Dublin should request the feed labels before naming a rate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to Texel sheep?</span>
+                        <span>Can Texel sheep receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after copper in the whole diet and blood have been checked. Contact us as a mineral mixture exporter in Dublin for the analysis.</p>
+                        <p>Only after the copper content of the entire diet has been checked. Contact us as a mineral mixture exporter in Dublin for the analysis.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is this a pre-calving mineral?",
+      "name": "Is this mixture suitable before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It is rich in calcium and phosphorus. Dry cows usually need a magnesium-based plan from your adviser."
+        "text": "Usually not, because it is rich in calcium. Dry cows need a magnesium-based plan from an adviser."
       }
     },
     {
@@ -330,23 +330,23 @@
       "name": "Does it prevent grass tetany?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that takes daily magnesium. Use a product made for it in the danger weeks."
+        "text": "No. Use a suitable daily magnesium product during the risk period and call a vet for affected cows."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I stay within EU zinc limits?",
+      "name": "How can we stay within the EU zinc limit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add up all sources in the ration. A mineral mixture supplier in Dublin should ask for every label before naming a rate."
+        "text": "Add all zinc sources in the ration. A mineral mixture supplier in Dublin should request the feed labels before naming a rate."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to Texel sheep?",
+      "name": "Can Texel sheep receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after copper in the whole diet and blood have been checked. Contact us as a mineral mixture exporter in Dublin for the analysis."
+        "text": "Only after the copper content of the entire diet has been checked. Contact us as a mineral mixture exporter in Dublin for the analysis."
       }
     }
   ]

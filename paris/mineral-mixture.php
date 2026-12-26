@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Paris | Varah Healthcare";
-  $description = "Mineral mixture from India for Paris feed firms, dairy, beef, sheep and goat farms, wholesalers and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture for Paris importers and French cattle, sheep and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Paris,Mineral Mixture supplier in Paris,Mineral Mixture exporter in Paris,Third party manufacturing of mineral mixture in Paris,Private label mineral mixture in Paris";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Paris</h1>
-                    <p class="vpro-product-subtitle">The Nose Sits in the Middle of Three Hundred Little Bottles, and the Best One Smells of Drains</p>
+                    <p class="vpro-product-subtitle">A Calcium, Phosphorus and Zinc Mineral With Vitamins for Ruminants</p>
 
                     <div class="vpro-product-features">
-                        <p>It's called an organ, a semicircle of shelves, and she sits there as if she were going to play. Rose, wet stone, burnt sugar. One drop of this, a tenth of a drop of that. And at the very bottom left something she only touches with a glass rod. Pure, it's unbearable. Without it the rose is as flat as wallpaper. For feed firms, dairy, beef, sheep and goat farms, wholesalers and importers that need a mineral mixture manufacturer in Paris, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral supply on French farms depends on forage, soil and the amount of compound feed. A dairy cow may already receive minerals from several products, while a suckler cow on straw may receive hardly any. For feed companies, cattle, sheep and goat farms, wholesalers and importers that need a mineral mixture manufacturer in Paris, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grass, hay, maize silage, straw and cereals</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A tenth of a drop can be too much</li>
+                            <li><i class="fas fa-check"></i> For dairy, suckler, beef, goat and copper-checked sheep farms</li>
+                            <li><i class="fas fa-check"></i> For hay, straw, silage and home-grown cereals</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus in the formula</li>
+                            <li><i class="fas fa-check"></i> Adjusted formulas possible for agreed volumes</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Perfume Organ</h2>
-                    <p class="vpro-science-desc">Do not breathe on it.</p>
+                    <h2 class="vpro-science-title">Typical Sources of Minerals on a Farm</h2>
+                    <p class="vpro-science-desc">Several of them can supply the same element.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Base Note</h3>
-                                <p>Calcium, phosphorus. They last.</p>
+                                <h3>Compound Feed</h3>
+                                <p>Often includes trace elements, vitamins and calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Heart</h3>
-                                <p>Zinc, copper. In milligrams.</p>
+                                <h3>Licks and Boluses</h3>
+                                <p>Easy to forget when the daily total is calculated.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drain</h3>
-                                <p>Selenium. Needed, and poisonous.</p>
+                                <h3>Forage</h3>
+                                <p>Lucerne supplies calcium, while straw contains few minerals.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Smell,<br>Dose, Blend</h2>
+      <h2>Calculate the<br>Daily Total</h2>
       <p>
-        On a strip of paper.
+        A simple table is enough for the first check.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Smell</h3>
+        <h3>Step 1: List</h3>
         <p>
-          What does the ration hold?
+          Write each feed and its daily amount in one column.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dose</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          Weigh in tenths, not spoons.
+          Convert label values into grams or milligrams per animal.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Blend</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          Mix evenly, then leave it be.
+          Check the sum against need and legal maximum.
         </p>
       </div>
     </div>
@@ -204,13 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Already in the Bottle?</h2>
-                <p>If a perfume's finished you don't drip any more in. A mineral mixture manufacturer in Paris's market finds that hard to say, but on many farms the bottle's full: premix in the concentrate, a lick bucket, a bolus in the rumen, plus a drench. Zinc's counted four times, selenium three.</p>
-                <p>The Union has ceilings for zinc, copper, selenium and some others in the total ration, for the animal's sake and for the soil's. With 9000 mg zinc per kilogram ours has to be reckoned in with a sharp pencil. Along with it there's 25.5% calcium, 12.75% phosphorus, vitamins and lactobacillus. The general guide's 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep, and if your adviser gets to a smaller number that's the one that counts.</p>
-                <p>It makes sense where farm-grown forage and cereals are fed with nothing added. Straw rations need more of it, lucerne has calcium enough. Phosphorus, too, only by calculation, on account of the water.</p>
-                <p>Culture and additives have to be authorised, which the importer clears. Sheep: read the copper. Hens, pigs, horses: no.</p>
-                <p>Compose. The aunt's sitting on a stool, round her in a semicircle there are thirty jam jars, and in her hand's a paper strip. Eyes shut! The uncle's holding the first one under her nose: hay. Mm, sun, a bit dusty, not much phosphorus. Second: maize silage, sour, round, nothing in it, she says, lots of energy and nothing behind it. Third: the concentrate. She wrinkles her brow. There's something in there already. Zinc! And... she sniffs again, drain. Selenium. The nephew's standing there with a bucket: I've got a mineral here, shall I tip it in? Drip, says the aunt. How many drops are missing? The vet reckons it up on the strip: phosphorus two, zinc half a one. Half! He'd got a ladle in his hand. They look for the pipette. For the heifers on straw behind the wood, on the other hand, who are getting nothing at all, it's forty-five grams, the lot, it's empty there, the strip smells of paper. Two strips, two names, two spoons. The girl blows on them until they're dry. The great nose is said to have refused to eat garlic for thirty years. On her last day she had a sandwich brought up, with salami, onions, everything. She sat down at the organ, bit into it, and said: at last, a composition.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Straw and changeover: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's for strips that smell of paper. What's in your concentrate already?</p>
+                <h2>Choosing a Mineral for French Forage Rations</h2>
+                <p>The first question is whether another product is needed at all. A mineral mixture manufacturer in Paris should ask for the labels of compound feed, licks, boluses and drenches. Zinc or selenium may appear in all four. When the calculation shows that the need has been met, an additional mineral costs money and can take the ration above a legal limit.</p>
+                <p>Our mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kg, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep or goats 20 to 25 grams. A nutritionist may recommend less. That individual advice takes priority over a general table.</p>
+                <p>Straw, late hay and home-grown cereals are typical rations where a gap can occur. Straw is low in most minerals, and cereals provide phosphorus but very little calcium. Lucerne supplies plenty of calcium. This is why two neighbouring farms with similar cattle may need different products, or different quantities of the same one. Ask for a new forage analysis each season instead of copying last year's result.</p>
+                <p>European rules set maximum levels for zinc, copper, selenium and other trace elements in the complete ration. They protect animals and reduce the load on soil. The importer also has to verify the authorisation of the lactobacillus strain. We provide the composition, and a formula with less zinc can be examined for larger orders.</p>
+                <p>Phosphorus supports bone, appetite and fertility, but surplus amounts leave the animal in manure and may reach rivers. Include rapeseed meal, cereals and bran in the calculation. Farms with a high livestock density should discuss the phosphorus level with their adviser before ordering this type of mixture.</p>
+                <p>Dairy and meat sheep are sensitive to copper, and deaths may occur months after the excess began. Check the analysis and all other feeds. The mixture is made for ruminants and is unsuitable for poultry. Cows in the last weeks before calving usually need a special mineral with less calcium.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for the days around calving. A mineral mixture should be reviewed whenever a new forage is opened or the compound feed changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For farm-grown forage and cereal diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -228,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Paris</h2>
-                <p>Every jar in the semicircle, please, with its label: a mineral mixture supplier in Paris can't add up otherwise. Forage analysis, species, stage, head.</p>
-                <p>Feed firms have formulas of their own and may need us only as a contract maker. Mineral mixture to your specification's possible, if the volume's right.</p>
-                <p>Print the zinc figure large.</p>
-                <p>In other flasks:</p>
+                <p>Send forage results, feed labels, species and number of animals. A mineral mixture supplier in Paris can then see whether calcium, phosphorus and zinc are really missing.</p>
+                <p>Feed companies can request production to their own specification. Mineral mixture for this purpose is quoted according to formula, volume and pack.</p>
+                <p>Fix a measuring cup to the storage bin and check its content by weight.</p>
+                <p>Other products for ruminant rations:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -240,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Your own composition begins at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills can place <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -251,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Paris</h2>
-                <p>Additive status, ceilings, culture, copper, French label: the importer and your adviser. If you need a mineral mixture exporter in Paris, start with the complete specification, drain note included.</p>
-                <p>The scent leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Half a drop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Trace element forms, strain identity and copper content belong in the first data request. If you need a mineral mixture exporter in Paris, let the importer and nutritionist read the complete specification.</p>
+                <p>Transport details are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>What does the ration contain today? <a href="../contact-us.php" title="Contact Us">Send us the labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I know my ration already has enough?</span>
+                        <span>How do I know whether the ration has enough minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Collect every label, multiply by daily grams, compare with need and ceiling. Your adviser has a sheet for it.</p>
+                        <p>Add up all sources by daily amount and compare the total with need and maximum. Your adviser can confirm the result.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a version with less zinc?</span>
+                        <span>Can you make a version with less zinc?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It could be made to order. A mineral mixture supplier in Paris should ask for your totals first.</p>
+                        <p>It can be considered for an agreed volume. A mineral mixture supplier in Paris should ask for the ration totals first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can horses have it?</span>
+                        <span>Is the mixture suitable for poultry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is not labelled for them.</p>
+                        <p>No, it is made for ruminants. Hens and chicks need minerals in quite different proportions.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does 45 grams a day come to for thirty heifers?</span>
+                        <span>How much do thirty heifers need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About forty kilos a month. Contact us as a mineral mixture exporter in Paris for pack and pallet.</p>
+                        <p>At 45 grams each per day, about 40 kg. Contact us as a mineral mixture exporter in Paris for pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -318,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I know my ration already has enough?",
+      "name": "How do I know whether the ration has enough minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Collect every label, multiply by daily grams, compare with need and ceiling. Your adviser has a sheet for it."
+        "text": "Add up all sources by daily amount and compare the total with need and maximum. Your adviser can confirm the result."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a version with less zinc?",
+      "name": "Can you make a version with less zinc?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It could be made to order. A mineral mixture supplier in Paris should ask for your totals first."
+        "text": "It can be considered for an agreed volume. A mineral mixture supplier in Paris should ask for the ration totals first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can horses have it?",
+      "name": "Is the mixture suitable for poultry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is not labelled for them."
+        "text": "No, it is made for ruminants. Hens and chicks need minerals in quite different proportions."
       }
     },
     {
       "@type": "Question",
-      "name": "What does 45 grams a day come to for thirty heifers?",
+      "name": "How much do thirty heifers need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About forty kilos a month. Contact us as a mineral mixture exporter in Paris for pack and pallet."
+        "text": "At 45 grams each per day, about 40 kg. Contact us as a mineral mixture exporter in Paris for pack sizes."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Ho Chi Minh | Varah Healthcare";
-  $description = "Mineral mixture from India for Ho Chi Minh dealers, dairy, cattle, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Ho Chi Minh cattle, goat, sheep and dairy farms, mills and importers: calcium, phosphorus, zinc and vitamins from Varah.";
   $keyword = "Mineral Mixture manufacturer in Ho Chi Minh,Mineral Mixture supplier in Ho Chi Minh,Mineral Mixture exporter in Ho Chi Minh,Third party manufacturing of mineral mixture in Ho Chi Minh,Private label mineral mixture in Ho Chi Minh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Ho Chi Minh</h1>
-                    <p class="vpro-product-subtitle">On the Salt Fields by the Coast They Rake the Sea Into Heaps</p>
+                    <p class="vpro-product-subtitle">Balanced Minerals for Rations of Straw, Elephant Grass, Cassava and By-Products</p>
 
                     <div class="vpro-product-features">
-                        <p>Where the city district meets the sea, workers draw water into shallow basins and leave the rest to the sun. In the evening white cones stand in rows, so regular that they look drawn with a ruler. For dairy, cattle, goat and sheep farms, dealers and importers that need a mineral mixture manufacturer in Ho Chi Minh, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A salt block hangs in many cattle sheds in southern Vietnam, yet salt supplies little apart from sodium and chloride. Cows, growing cattle and goats also need calcium, phosphorus and zinc in measured amounts. For farms, feed mills, vets, dealers and importers that need a mineral mixture manufacturer in Ho Chi Minh, VARAH HEALTHCARE supplies these minerals with vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and sheep by label</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For rice straw, grass, cassava and fruit by-products</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Salt is not the same as minerals</li>
+                            <li><i class="fas fa-check"></i> Used beside salt, not instead of it</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Edge of the Basin</h2>
-                    <p class="vpro-science-desc">Barefoot, please.</p>
+                    <h2 class="vpro-science-title">What the Main Feeds Provide</h2>
+                    <p class="vpro-science-desc">Use this as a starting point for analysis.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Sea Water</h3>
-                                <p>Everything is in it, thinly.</p>
+                                <h3>Cassava Products</h3>
+                                <p>Mostly energy, with little protein and phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Salt</h3>
-                                <p>One mineral. White and cheap.</p>
+                                <h3>Rice Bran</h3>
+                                <p>Plenty of phosphorus, but not enough calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rest</h3>
-                                <p>Phosphorus, zinc. Not in the heap.</p>
+                                <h3>Fruit Residues</h3>
+                                <p>Water, sugar and fibre, with a low mineral supply.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Draw,<br>Dry, Rake</h2>
+      <h2>Work Out the Amount<br>You Need</h2>
       <p>
-        Evenly.
+        Simple calculations prevent waste.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Draw</h3>
+        <h3>Step 1: Add</h3>
         <p>
-          Collect facts on the ration.
+          Count minerals in concentrate, salt blocks and premixes.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dry</h3>
+        <h3>Step 2: Subtract</h3>
         <p>
-          Reduce them to one gap.
+          Compare the total with the need for age, weight and milk.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rake</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          The same measure for each animal.
+          Give the remaining amount by the label, every day.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>White Is Not One Thing</h2>
-                <p>In many sheds hangs a block of salt, and the owner says that minerals are taken care of. A mineral mixture manufacturer in Ho Chi Minh's market must disagree politely. Salt supplies sodium and chlorine. Calcium, phosphorus and zinc are different matters, and in rations of straw and cassava they are exactly what tends to be short, phosphorus above all.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, plus vitamins and lactobacillus. Generally, adult cattle take 40 to 50 grams a day, and calves, sheep and goats 20 to 25. Go by the label, and count what the purchased concentrate has in it.</p>
-                <p>Salt water has been creeping further up the delta in dry years. Where well or canal water tastes salty, have it tested, for animals drink less of it and take in sodium they do not need.</p>
-                <p>Fruit by-products such as pineapple peel bring sugar and water but hardly any minerals. They fill the trough and not the bones.</p>
-                <p>Sheep are sensitive to copper, so look at all their feeds before you begin. Poultry and pigs need other products.</p>
-                <p>Rake salt. Lay a black cloth on the table and pour out on it, side by side, five small white or pale heaps: kitchen salt, limestone powder, our mineral mixture, rice flour and washing powder. Give each a number and then ask your best customers which one a cow needs. Everybody taps on something without hesitation. The flour gets a remarkable number of votes. It shows how much we do by colour. Now they're allowed to touch, to rub it between their fingers, and to smell, but not to taste, on account of number five. The votes shift. At last you turn over the cards with the contents, and read them out: this one is sodium and nothing else. This is calcium alone. This has calcium, phosphorus, zinc and vitamins, and there's a daily amount in grams. This is for cakes. And that is for shirts. Then weigh out fifty grams of number three on to a leaf and pass it from hand to hand. Feel it: it's so little. That's one cow, one day. Next to it put what people had been giving as a handful, usually nearly twice as much, or a third. Finally, rake the correct heaps in a line, one for each cow at home, evenly, as they do on the salt fields. Is somebody short? Add. Has someone got a mountain? Take some off. That is what a week ought to look like, every morning, in a straight line. Sweep it up afterwards and don't mix them. The washing powder goes back into the kitchen before the grandmother starts baking.</p>
-                <p>Milk is with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, the rumen with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture stands beside the salt and doesn't replace it. Which number would you have picked?</p>
+                <h2>Matching Minerals to Southern Rations</h2>
+                <p>Owners sometimes believe that a salt lick covers all mineral needs. A mineral mixture manufacturer in Ho Chi Minh's market should explain the difference. Sodium supports normal body functions, while calcium and phosphorus are needed for bones, milk and growth. Zinc contributes to skin, hooves and immunity. A powder mixed into feed also makes individual intake easier to control.</p>
+                <p>Each kilogram of our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, with added vitamins and lactobacillus. The general daily guide is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. Subtract minerals already supplied by commercial concentrate before giving the full amount.</p>
+                <p>Rations change with the season. More grass is available during the rains, although it may contain a lot of water. Straw and stored by-products become more important in the dry months. When feeds change, mineral supply changes as well. Reviewing the ration at these times is more accurate than using the same amount throughout the year.</p>
+                <p>Parts of the Mekong Delta experience salt intrusion during the dry season. Drinking water may contain high sodium even when farmers do not notice it at first. Test suspicious wells or canals and seek another source if necessary. A mineral mixture cannot make unsuitable water safe, and extra salt should not be offered without advice.</p>
+                <p>Milk production increases calcium and phosphorus requirements, whereas the period just before calving follows different rules. Calcium-rich products are often unsuitable for high-yielding cows during the last three weeks of pregnancy. Ask a nutritionist about a dry-cow mineral, and return to the regular programme after calving when the cow is eating normally.</p>
+                <p>Sheep need a full copper check, including feed made for cattle or poultry. This powder is intended for ruminants and should not be used in poultry rations. Store the bag above floor level and close it after each measure. Do not use lumps with a musty smell, and record the batch number if you report a concern.</p>
+                <p>Dairy owners can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and goat farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and calving managers with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture works beside salt and good forage, with the daily amount based on the actual feeds in the shed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to straw, grass and by-product rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Ho Chi Minh</h2>
-                <p>To advise you, a mineral mixture supplier in Ho Chi Minh should know the roughage, by-products, concentrate label and whether a salt block is used.</p>
-                <p>Dealers could set out the five heaps on the counter. Mineral mixture then explains itself.</p>
-                <p>Humidity turns open bags to stone, so sell sizes that are finished within weeks.</p>
-                <p>More heaps on the cloth:</p>
+                <p>Give the species, body weight, milk yield and quantity of every feed. A mineral mixture supplier in Ho Chi Minh can then estimate the monthly requirement and discuss pack options.</p>
+                <p>Dealers can stock small packs for goat owners and larger bags for cattle farms. Mineral mixture needs a scoop marked in grams, because spoon sizes in homes vary widely.</p>
+                <p>Write the opening date on the bag during the rainy season.</p>
+                <p>More products for cattle and goats:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Distributors can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bucket with their own label</a>.</p>
+                <p>Feed companies can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral recipe under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Ho Chi Minh</h2>
-                <p>Levels, live culture, species and label text are confirmed by the Vietnamese importer. If you need a mineral mixture exporter in Ho Chi Minh, mention pack size and tonnage.</p>
-                <p>The path along the basins leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Number three or number five? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer can compare the full analysis with Vietnamese requirements for feed materials and additives. When you need a mineral mixture exporter in Ho Chi Minh, state the preferred bag size and any laboratory method required.</p>
+                <p>Read about transport and labels under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate minerals for your herd, <a href="../contact-us.php" title="Contact Us">send the feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Have it tested and ask an adviser. A mineral mixture supplier in Ho Chi Minh cannot correct unsuitable drinking water.</p>
+                        <p>Have it tested and ask an adviser. A mineral mixture supplier in Ho Chi Minh cannot correct unsuitable drinking water with a powder.</p>
                     </div>
                 </div>
 
@@ -330,7 +330,7 @@
       "name": "What if our water is salty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Have it tested and ask an adviser. A mineral mixture supplier in Ho Chi Minh cannot correct unsuitable drinking water."
+        "text": "Have it tested and ask an adviser. A mineral mixture supplier in Ho Chi Minh cannot correct unsuitable drinking water with a powder."
       }
     },
     {

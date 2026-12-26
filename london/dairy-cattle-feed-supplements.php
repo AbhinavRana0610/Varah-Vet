@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in London | Varah";
-  $description = "Dairy cattle feed supplements from India for London importers, British dairy farms, vets, mills and merchants from Varah Healthcare: energy and udder.";
+  $description = "Dairy cattle feed supplements supplier in London: Varah Healthcare, India, offers energy, calcium, udder and breeding support for British dairy herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in London,Dairy Cattle Feed Supplements supplier in London,Dairy Cattle Feed Supplements exporter in London,Third party manufacturing of dairy cattle feed supplements in London,Private label dairy cattle feed supplements in London";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in London</h1>
-                    <p class="vpro-product-subtitle">Three Tiers of Cake, and the Rule Is to Start at the Bottom</p>
+                    <p class="vpro-product-subtitle">Support for British Herds on Grass, Silage and Parlour Concentrate</p>
 
                     <div class="vpro-product-features">
-                        <p>The stand arrives. Finger sandwiches below, scones in the middle, and up on top something pink with a violet on it. Every child looks at the top. Every aunt says, bottom first. By the time you've got up there you hardly want the pink one any more. For dairy farms, vets, mills, merchants and importers that need a dairy cattle feed supplements manufacturer in London, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>British dairy farms include grazing herds in the wet west, housed high-yielding cows and robotic units. Their common challenge is to keep fresh cows eating while milk output rises. For dairy farms, vets, mills, merchants and importers that need a dairy cattle feed supplements manufacturer in London, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For housed, grazing and robot-milked herds</li>
-                            <li><i class="fas fa-check"></i> For grass silage, maize, spring grass and parlour cake</li>
-                            <li><i class="fas fa-check"></i> For calving, early milk, fertility and drying off</li>
-                            <li><i class="fas fa-check"></i> Bottom tier first</li>
+                            <li><i class="fas fa-check"></i> For grazing, housed and robotic dairy herds</li>
+                            <li><i class="fas fa-check"></i> For grass silage, maize, cereals and rapeseed meal</li>
+                            <li><i class="fas fa-check"></i> For calving, spring grass, housing and breeding</li>
+                            <li><i class="fas fa-check"></i> Composition supplied for ration calculation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Little Table</h2>
-                    <p class="vpro-science-desc">Elbows in.</p>
+                    <h2 class="vpro-science-title">Basics to Check Before Buying</h2>
+                    <p class="vpro-science-desc">They affect intake more than most additives.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bottom Tier</h3>
-                                <p>Forage, space, water, bed.</p>
+                                <h3>Feed Space</h3>
+                                <p>Low-ranking cows lose out when the barrier is crowded.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Middle Tier</h3>
-                                <p>Protein, starch, minerals.</p>
+                                <h3>Lying Time</h3>
+                                <p>Comfortable cubicles support rumination and foot health.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Top Tier</h3>
-                                <p>A supplement, small and pink.</p>
+                                <h3>Water</h3>
+                                <p>Troughs must refill quickly when many cows leave the parlour.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pour,<br>Climb, Stop</h2>
+      <h2>Improve Intake,<br>Then Fill the Gap</h2>
       <p>
-        Milk or lemon?
+        Make one planned change at a time.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pour</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Give every cow room to eat.
+          Look at feed access, cow comfort and refusals.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Climb</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          One tier after another.
+          Analyse each silage clamp and check dry matter regularly.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stop</h3>
+        <h3>Step 3: Target</h3>
         <p>
-          When she has had enough.
+          Use a supplement for the cow group that needs it.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Pink One Can Wait</h2>
-                <p>The top tier photographs well, and that's the trouble with it. A dairy cattle feed supplements manufacturer in London's market sells things from up there, and it's only decent to ask how the sandwiches are. Is there a feed space for every cow? Can she lie down for eleven hours? Does the trough at the crossover fill as quickly as they drink?</p>
-                <p>British silage is mostly good and now and then dreadful, and the date in May decides which. An analysis per clamp costs less than a bag of anything.</p>
-                <p>Spring grass in the west comes at a gallop: rich, wet, with little fibre and little magnesium. Buffer feed, magnesium by the vet's or adviser's plan, and calm. Staggers kill quickly.</p>
-                <p>For fresh cows that eat well but milk harder than they eat, an energy source or bypass fat can come into the calculation. A nutritionist does the sum, all fats included, and the importer checks the ingredients for Great Britain.</p>
-                <p>Mastitis: gloves, dry wipes, one per cow, dip, liners changed when they're due, and a culture. Our udder item's a feed product and no antibiotic. Milk buyers ask about medicines, so keep the two well apart in the records.</p>
-                <p>Hold an afternoon tea for the cows. In the farm office there's a cake stand, three plates, and paper cakes to be cut out. Write on them whatever gets done for the herd, and put each one on the plate where it belongs. The herdswoman starts: feed pushed up six times. Bottom. Scraped cubicles, bottom. Rumen-protected something, brought by a gentleman with a tie, top. A yeast, top. Another thing from the same gentleman, top as well. Now look at the stand from the side. It's leaning. There are five pink ones up there and below, between two sandwiches, you can see the china. Aunt comes in, that's the vet, sits down, and won't touch anything until there's something on the bottom plate. How many trough places for how many cows? Sixty for eighty. Ah. She pours herself a tea and waits. So somebody writes twenty places on a slip and lays it down there, and it takes up half the plate. After that lying time, as there are two rows of beds with hardly any sand in them. The stand's upright now. Then you're allowed to choose from the top, one each, and it turns out that people only want one between them: the energy for those three weeks after calving, for those that need it. The rest goes back in the box. The violet's real sugar, by the way. Nobody has ever eaten it first and been happy.</p>
-                <p>The day she calves is dealt with at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the grams at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, change of feed at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements sit up by the violet. Can you see any china?</p>
+                <h2>From Spring Grass to Winter Housing</h2>
+                <p>The most useful question is which part of the present ration has failed. A dairy cattle feed supplements manufacturer in London or India cannot judge this from milk yield alone. Clamp analysis, dry matter intake, body condition and the records of fresh cows give a much better picture. Sometimes the solution is more space at the feed barrier and no new product at all.</p>
+                <p>Spring grass is energy-rich, wet and low in fibre. It can also be short of available magnesium, especially after potash or slurry applications. Grass staggers develops quickly, and a cow with tremors or convulsions is an emergency for the vet. Magnesium has to be supplied every day during the risk period, using a product made for this purpose. Our standard mineral mixture is not that product.</p>
+                <p>High-yielding cows cannot always eat enough energy after calving. Rumen-protected fat is one option when starch is already high. The nutritionist should include it in the complete ration and watch fat, protein and body condition. The importer checks source materials and permitted use in Great Britain before the item is supplied to a dairy farm.</p>
+                <p>Autumn housing brings a sudden change from grass to silage and concentrate. Introduce the winter ration over two to three weeks and keep some long fibre available. If buildings are warm and humid, open the ventilation instead of closing it. Cows need fresh air even when it is raining outside.</p>
+                <p>Mastitis control begins with clean beds, consistent milking and a working machine. The udder product in our range is nutritional and contains no treatment promise. Clinical cases should be sampled and handled under the vet's plan. Milk buyers may also ask about every medicine and feed, so records for the two should be kept apart.</p>
+                <p>Breeding results reflect energy balance, foot health, heat detection and recovery of the uterus. Cows with discharge or no visible heat need an examination first. A uterine or breeding supplement may be discussed afterwards. We make no claim that it will raise conception rate, because too many other factors influence the result.</p>
+                <p>Calving products are described under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, mineral amounts under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and rumen support under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be reviewed with the next silage analysis or whenever the cows move to another feeding system.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to housed and grazing herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in London</h2>
-                <p>What a dairy cattle feed supplements supplier in London wants to hear about first is feed space, lying time and clamp analysis. Yield comes fourth.</p>
-                <p>Mills state what's already in the parlour cake. Dairy cattle feed supplements get added up with it, line by line, up to the legal maximum.</p>
-                <p>Robot herds ask whether an item flows through the feeder.</p>
-                <p>On the stand:</p>
+                <p>Useful data includes clamp analysis, yield, days in milk and feed space. A dairy cattle feed supplements supplier in London can then ask precise questions about the remaining gap.</p>
+                <p>Mills should disclose which minerals and fats are already in the parlour concentrate. Dairy cattle feed supplements have to be calculated together with them.</p>
+                <p>Robotic farms should ask about particle size and flow.</p>
+                <p>Products for calving, milking and feed changes:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Producer groups may look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
+                <p>Milk groups and mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-label dairy products</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in London</h2>
-                <p>Class, authorised additives, claims and entry documents are the importing business's to settle. If you need a dairy cattle feed supplements exporter in London, begin with the composition of one item.</p>
-                <p>More's served at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who took the pink one? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Category, additive status and claims are settled by the importing feed business. If you need a dairy cattle feed supplements exporter in London, request the composition of one product and complete that check first.</p>
+                <p>Further steps are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which cow group concerns you most? <a href="../contact-us.php" title="Contact Us">Tell us about it</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much trough space does a cow need?</span>
+                        <span>How much feed space does a dairy cow need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Enough for all to eat at once is a good aim, commonly given as about 60 to 75 cm each. Ask your adviser for your breed.</p>
+                        <p>Aim for enough space so that all cows can eat together. About 60 to 75 cm per cow is commonly advised, depending on size and system.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What protects against grass staggers?</span>
+                        <span>How is grass staggers prevented?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A daily magnesium source by plan, fibre, and no sudden change. A cow with cramps is an emergency for the vet.</p>
+                        <p>Provide daily magnesium in the risk period, offer fibre and avoid sudden changes. A cow with convulsions needs a vet at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do milk buyers accept these items?</span>
+                        <span>Will milk buyers accept these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask them. A dairy cattle feed supplements supplier in London should give you a composition sheet for that.</p>
+                        <p>Ask your buyer before use. A dairy cattle feed supplements supplier in London should provide the composition sheet for that enquiry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which cows should get extra energy?</span>
+                        <span>Which cows may need extra energy?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fresh ones that eat but lose condition, after a calculation. Contact us as a dairy cattle feed supplements exporter in London with their number.</p>
+                        <p>Fresh cows that eat but still lose condition may benefit after a ration check. Contact us as a dairy cattle feed supplements exporter in London with the herd details.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much trough space does a cow need?",
+      "name": "How much feed space does a dairy cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enough for all to eat at once is a good aim, commonly given as about 60 to 75 cm each. Ask your adviser for your breed."
+        "text": "Aim for enough space so that all cows can eat together. About 60 to 75 cm per cow is commonly advised, depending on size and system."
       }
     },
     {
       "@type": "Question",
-      "name": "What protects against grass staggers?",
+      "name": "How is grass staggers prevented?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A daily magnesium source by plan, fibre, and no sudden change. A cow with cramps is an emergency for the vet."
+        "text": "Provide daily magnesium in the risk period, offer fibre and avoid sudden changes. A cow with convulsions needs a vet at once."
       }
     },
     {
       "@type": "Question",
-      "name": "Do milk buyers accept these items?",
+      "name": "Will milk buyers accept these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask them. A dairy cattle feed supplements supplier in London should give you a composition sheet for that."
+        "text": "Ask your buyer before use. A dairy cattle feed supplements supplier in London should provide the composition sheet for that enquiry."
       }
     },
     {
       "@type": "Question",
-      "name": "Which cows should get extra energy?",
+      "name": "Which cows may need extra energy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fresh ones that eat but lose condition, after a calculation. Contact us as a dairy cattle feed supplements exporter in London with their number."
+        "text": "Fresh cows that eat but still lose condition may benefit after a ration check. Contact us as a dairy cattle feed supplements exporter in London with the herd details."
       }
     }
   ]

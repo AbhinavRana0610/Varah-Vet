@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Dhaka | Varah";
-  $description = "Livestock feed supplement range from India for Dhaka pharmacies, cattle, buffalo and goat farms, NGOs and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range for Dhaka cattle fatteners, goat and buffalo keepers and importers from Varah Healthcare: rumen, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Dhaka,Livestock Feed Supplements supplier in Dhaka,Livestock Feed Supplements exporter in Dhaka,Third party manufacturing of livestock feed supplements in Dhaka,Private label livestock feed supplements in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">Before Eid the Whole City Smells of Hay</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Cattle, Buffaloes and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>Overnight there are cattle everywhere: under the flyover, in front of the bank, tied to a traffic light. They wear garlands made of paper, children feed them bananas, and the bank clerk is stroking a bull for the first time in his life. For cattle, buffalo and goat farms, pharmacies, NGOs and importers that need a livestock feed supplement manufacturer in Dhaka, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Seasonal cattle fattening, goat keeping and buffalo rearing all depend on a healthy rumen and a steady ration. In Bangladesh that ration often changes with the harvest, the flood season and the date of Eid-ul-Azha. For fattening farms, goat keepers, vets, dealers and importers that need a livestock feed supplement manufacturer in Dhaka, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress products from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Red Chittagong, Pabna, crossbreds, buffaloes and Black Bengal goats</li>
                             <li><i class="fas fa-check"></i> For straw, Napier, molasses, bran and rice polish</li>
-                            <li><i class="fas fa-check"></i> For honest fattening, floods and transport</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For planned fattening, floods and transport</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Cattle Market</h2>
-                    <p class="vpro-science-desc">Touch him. Go on.</p>
+                    <h2 class="vpro-science-title">Main Risks When the Ration Changes</h2>
+                    <p class="vpro-science-desc">Most problems begin with speed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Dewy Nose</h3>
-                                <p>He is well.</p>
+                                <h3>Too Much Bran</h3>
+                                <p>Large meals of bran, rice polish or grain can make the rumen acid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Dent Stays in the Flesh</h3>
-                                <p>Water. Something was cheated.</p>
+                                <h3>Wrong Urea Mix</h3>
+                                <p>Uneven or excessive urea can poison cattle quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>He Chews</h3>
-                                <p>That is the best sign of all.</p>
+                                <h3>Flood Feeding</h3>
+                                <p>Wet, muddy or mouldy fodder upsets digestion and carries parasites.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Buy,<br>Settle, Feed</h2>
+      <h2>A Fattening Plan<br>of Three to Four Months</h2>
       <p>
-        Slowly does it.
+        Healthy weight gain needs time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Buy</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          Healthy, not just big.
+          Examine, vaccinate and deworm as advised, then feed good roughage.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Settle</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Rest, water, worming on advice.
+          Raise concentrate in small steps over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Maintain</h3>
         <p>
-          Three to four honest months.
+          Keep feeding times, water, shade and minerals constant.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fat in Four Months, Not in Four Days</h2>
-                <p>There's an ugly trick: steroid tablets that make a bull swell up like a balloon within weeks. They ruin his kidneys and harm the person who eats him, and they're illegal. A livestock feed supplement manufacturer in Dhaka's market has no part in this and won't list such a thing. The honest way takes ninety to a hundred and twenty days: worming by test, green fodder, straw with urea and molasses strictly by the livestock office's instructions, bran, oilcake, water, shade.</p>
-                <p>In that time the rumen has to change over. Rice polish and bran in heaps make it sour, so raise them in steps over two weeks. Yeast, enzymes and herbs can assist, by label. This is where our products have their place, and it's a modest one.</p>
-                <p>Black Bengal goats have twins or triplets and weigh as much as a schoolbag. Leaves of jackfruit, ipil-ipil, dhaincha, a slatted platform against the damp, PPR vaccination. Dose by weight, please.</p>
-                <p>Buffaloes need a wallow or a shower. In the floods everything goes on to the raised platform with silage and dry straw.</p>
-                <p>For light bloat there's the 100 ml bottle by label, for bad bloat a vet, at once. Someone with bulls on the road for a day should stop, water them and let them rest.</p>
-                <p>Go to market with your thumb. A father, his son and an uncle are looking for a bull, and the uncle wants the biggest. There he stands, shiny, enormous, round as a cushion. The son's learned something at school and presses his thumb into the bull's thigh. He counts to five and takes it away. The hollow stays there. Like in dough, he says aloud. The dealer coughs. Uncle, do that again. Another hollow. The bull's breathing fast, his nose is dry, he isn't chewing. They go on. Next one: big, black, beautiful horns. Thumb. It springs back, but he's got diarrhoea down to his hocks, since yesterday he's been fed three kilos of rice polish so he'd look full. On. At the far end there's a woman with one single bull, brown, medium, he's lying down and chewing. Thumb: springs back like a tyre. Dewy nose. What did you feed him? She lists it: Napier from the dyke, straw, bran, for a week in the beginning something for the rumen, this pack here, look. Tablets? She looks at the son as if he'd insulted her mother. A hundred and ten days, she says. I've written it down.  The father pays the woman, and the son's allowed to hold the rope. The bull walks along between the buses, garland round his neck, and at the traffic light he chews.</p>
-                <p>For minerals <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement passes the thumb test. Press. One, two, three.</p>
+                <h2>Responsible Fattening and Everyday Rumen Care</h2>
+                <p>Steroids are sometimes misused to make bulls look heavier before sale. They damage the animal, create a food safety risk and are illegal in fattening. A livestock feed supplement manufacturer in Dhaka's market must keep well away from such practice. Sound fattening takes roughly ninety to one hundred and twenty days and relies on fodder, concentrate, clean water, shade and worm control.</p>
+                <p>Rice straw can be improved with urea and molasses, but the method must be exact. The local livestock office can demonstrate the correct quantities, mixing and storage time. Treated straw must never be given to calves, and hungry animals should be introduced to it slowly. Keep urea bags away from cattle, since a small amount eaten directly can kill.</p>
+                <p>Rice polish and wheat bran are widely available, although they are often fed in one large meal. Divide concentrate into at least two feeds and offer roughage first. A yeast, enzyme or herbal rumen product may support animals during the change if the label suits them. It will not correct a ration that has too little fibre.</p>
+                <p>Black Bengal goats have small bodies and frequent twins or triplets. Leaves from jackfruit and ipil-ipil trees, grass and a little concentrate suit them well, although ipil-ipil should form only part of the ration. Slatted floors protect their feet and lungs during the rains. Every dose should be based on weight.</p>
+                <p>Buffaloes on coastal chars and river islands need water for wallowing, shade and safe ground during storms. Store dry straw and silage on a raised platform before the flood season. After high water, inspect fodder for mud and mould, and ask the veterinary service about clostridial disease and haemorrhagic septicaemia vaccines.</p>
+                <p>Mild bloat may be supported with the 100 ml bloat product when label and veterinarian allow it. If the left side is tight and breathing is laboured, call a vet at once. During long journeys to city markets, bulls need stops, water, footing and space. They should rest on arrival before they receive any concentrate.</p>
+                <p>Regular minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery products under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk support under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can help an animal through a feed change, while its final condition depends on the whole fattening period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Dhaka</h2>
-                <p>Fattening groups can tell a livestock feed supplement supplier in Dhaka weight, days until Eid, straw, green, bran and water. If there are fewer than sixty days left, we'll be honest about that.</p>
-                <p>Pharmacies who refuse steroids openly win customers. A livestock feed supplement next to a sign saying so stands in good company.</p>
-                <p>NGOs: packs for one bull and for ten goats, not for a herd.</p>
-                <p>Beside the rope:</p>
+                <p>Describe the animals, starting weight, present feed and days until sale. A livestock feed supplement supplier in Dhaka can then see which rumen or mineral product matches the plan.</p>
+                <p>Dealers should keep fattening advice honest and written. A livestock feed supplement must not be sold with a promise of fast weight or used beside unknown tablets.</p>
+                <p>Order before the fattening season so that registration and delivery are complete.</p>
+                <p>Products for meat animals and goats:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Brands that would like to stand for honest fattening can see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a rumen product with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Dhaka</h2>
-                <p>Strains, herbs, species and Bangla text are checked by the importer. If you need a livestock feed supplement exporter in Dhaka, order it four months before the feast.</p>
-                <p>The market moves on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did the dent stay? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Products containing yeast, enzymes or plant extracts need a full composition for the importer's review. If you need a livestock feed supplement exporter in Dhaka, tell us which items your authority classes as feed.</p>
+                <p>Read more under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning the next fattening season? <a href="../contact-us.php" title="Contact Us">Share your needs</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Swollen, dull, breathing fast, and a finger dent that stays. Do not buy; ask a vet at the market.</p>
+                        <p>Swelling, dullness, fast breathing and a finger mark that stays are warning signs. Do not buy it, and ask a vet at the market.</p>
                     </div>
                 </div>
 
@@ -284,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much time does honest fattening need?</span>
+                        <span>How much time does proper fattening need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About three to four months. A livestock feed supplement supplier in Dhaka can support the feed change, not replace the time.</p>
+                        <p>About three to four months. A livestock feed supplement supplier in Dhaka can support the feed change but cannot shorten the time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is urea straw safe?</span>
+                        <span>Is urea-treated straw safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with exact preparation shown by the livestock office, never for calves. Contact us as a livestock feed supplement exporter in Dhaka for rumen products by label.</p>
+                        <p>Only when prepared exactly as the livestock office shows, and never for calves. Contact us as a livestock feed supplement exporter in Dhaka for rumen products.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "How do I recognise a bull given steroids?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Swollen, dull, breathing fast, and a finger dent that stays. Do not buy; ask a vet at the market."
+        "text": "Swelling, dullness, fast breathing and a finger mark that stays are warning signs. Do not buy it, and ask a vet at the market."
       }
     },
     {
@@ -329,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "How much time does honest fattening need?",
+      "name": "How much time does proper fattening need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About three to four months. A livestock feed supplement supplier in Dhaka can support the feed change, not replace the time."
+        "text": "About three to four months. A livestock feed supplement supplier in Dhaka can support the feed change but cannot shorten the time."
       }
     },
     {
       "@type": "Question",
-      "name": "Is urea straw safe?",
+      "name": "Is urea-treated straw safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with exact preparation shown by the livestock office, never for calves. Contact us as a livestock feed supplement exporter in Dhaka for rumen products by label."
+        "text": "Only when prepared exactly as the livestock office shows, and never for calves. Contact us as a livestock feed supplement exporter in Dhaka for rumen products."
       }
     }
   ]

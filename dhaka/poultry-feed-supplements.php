@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Dhaka | Varah";
-  $description = "Poultry feed supplements from India for Dhaka feed mills, layer and broiler farms, distributors and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements from India for Dhaka feed mills, broiler, layer and Sonali farms: toxin, gut, liver and shell support from Varah Healthcare.";
   $keyword = "Poultry Feed Supplements manufacturer in Dhaka,Poultry Feed Supplements supplier in Dhaka,Poultry Feed Supplements exporter in Dhaka,Third party manufacturing of poultry feed supplements in Dhaka,Private label poultry feed supplements in Dhaka";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Dhaka</h1>
-                    <p class="vpro-product-subtitle">Biryani in Old Dhaka: the Lid Is Sealed With Dough</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Vitamin Support for Broilers, Layers and Sonali Birds</p>
 
                     <div class="vpro-product-features">
-                        <p>At five in the morning they light the fire, at ten the pots are standing in rows in the street, sealed all the way round. No one lifts a lid to check. The cook puts his ear to it and says: now. For layer and broiler farms, mills, distributors and importers that need a poultry feed supplements manufacturer in Dhaka, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Commercial broilers, layers and Sonali chickens supply much of the affordable protein in Bangladesh, and margins on many farms are thin. Any added product must address a measured problem. For feed mills, poultry farms, vets, dealers and importers that need a poultry feed supplements manufacturer in Dhaka, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mills, broilers, layers and Sonali birds</li>
-                            <li><i class="fas fa-check"></i> For maize, soya, rice polish and oilcakes</li>
-                            <li><i class="fas fa-check"></i> For monsoon mould, May heat, gut and shells</li>
-                            <li><i class="fas fa-check"></i> Seal it properly, then trust it</li>
+                            <li><i class="fas fa-check"></i> For feed mills, broilers, layers and Sonali birds</li>
+                            <li><i class="fas fa-check"></i> For feeds based on maize, soya and rice polish</li>
+                            <li><i class="fas fa-check"></i> For damp storage, heat, gut health and shells</li>
+                            <li><i class="fas fa-check"></i> Formats for feed mixing or drinking water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Ear to the Pot</h2>
-                    <p class="vpro-science-desc">What do you hear?</p>
+                    <h2 class="vpro-science-title">Where Poultry Farms Lose Money</h2>
+                    <p class="vpro-science-desc">Check records before adding an item.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bubbling</h3>
-                                <p>All is well. Leave it.</p>
+                                <h3>Damp Feed</h3>
+                                <p>Maize and rice polish spoil quickly from June to October.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Hissing</h3>
-                                <p>Too hot. Air!</p>
+                                <h3>Hot Sheds</h3>
+                                <p>Birds eat less, grow more slowly and lay thinner shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Nothing</h3>
-                                <p>Nobody is eating. Go in.</p>
+                                <h3>Disease</h3>
+                                <p>Weak biosecurity costs more than any supplement can return.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Layer,<br>Seal, Listen</h2>
+      <h2>Record, Test<br>and Compare</h2>
       <p>
-        Hands off the lid.
+        Change one factor at a time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Layer</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          Right ingredients, right order.
+          Note feed, water, deaths, eggs and weight every day or week.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Seal</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Dry store, closed bags.
+          Check ingredients, water or birds when a figure changes.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          The flock reports every day.
+          Use a product in one shed and keep another as it is.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Thin Margins, Thick Air</h2>
-                <p>Chicken's the meat of ordinary people here, and the farmer earns a few taka per kilo, in some months less than nothing. A poultry feed supplements manufacturer in Dhaka's market has to put up with the question: what will this give me back? If we can't say which figure's supposed to improve, by how much and how you'd see it, then don't buy it.</p>
-                <p>Between June and October maize gets mouldy in the sack. Moisture meter at the gate, smaller lots, pallets, turnover within weeks. Rice polish goes rancid after a fortnight. Poultry feed supplements against toxins or for the liver support feed that's been stored decently. They don't rescue anything.</p>
-                <p>The number of antibiotics in small sheds worries the whole country. We offer no replacement for treatment and no cocktail for prevention. Clean water, dry litter, vaccination and fewer birds per square metre bring antibiotics down. A gut product by label can stand beside this.</p>
-                <p>In May you need fans, wet sacks, night feeding, electrolytes before the heat. In January it's curtains, without suffocating them.</p>
-                <p>Avian influenza's endemic. Boots, footbath, no birds from the market into the shed, report deaths.</p>
-                <p>Listen at the pot. At eleven at night, when it's quiet, the farmer and his neighbour stand in front of the closed shed with their ears against the tin wall. Not a word. What do you hear? Rustling. A low murmur. Now and then a drinker clicks. That's a good pot, says the neighbour. They walk on to his. Ear to the wall. There's something different: a rattle, very fine, like rice in a tin. That's them breathing. Since when? He'd thought it was the fan. They go in without a light, crouch down. The air bites. It's the ammonia, it's sitting right down at the height of the birds, and standing up you hardly notice it. All the curtains are shut because of the fog. The neighbour opens the top by a hand's breadth. The next morning the vet's there with a swab, he doesn't guess. The litter's turned over, a wet strip under line two's taken out. And in the bag from the shop, which he'd bought for the cough, there's a gut product with a chilli on it. That goes back. For a week they go round every night at eleven, first to one, then to the other, ears to the tin. On the sixth night it's murmuring at his place too. Now! says the farmer, like the cook. The two of them stand in the fog and grin. A light goes on in the house. Is that burglars? his wife calls out. No, he calls, we're listening to the biryani.</p>
-                <p>Chicks: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Broiler amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Calcium: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Put poultry feed supplements in before it's sealed. Shh. Eleven o'clock.</p>
+                <h2>Practical Support for Low-Margin Poultry Farms</h2>
+                <p>Farmers are right to ask what a product will return. A poultry feed supplements manufacturer in Dhaka's market should name the figure that may improve, how it will be measured and how long the period of use lasts. Feed conversion, shell breakage or mortality can be compared between sheds. A general promise of better health gives no basis for a decision.</p>
+                <p>Storage is a major risk in the rainy season. Maize with too much moisture can heat up and grow mould, and rice polish turns rancid within a few weeks. Use a moisture meter at purchase, buy smaller lots, keep sacks on pallets and use older stock first. A toxin binder can support a control programme, but mouldy feed should be rejected.</p>
+                <p>The heat of April and May calls for early feeding, extra drinkers, moving air and lower stocking density. Electrolytes and vitamins can be offered for a short period according to the label. Check the salt already present in feed and water. Curtains should protect birds from cold in January without trapping moisture and ammonia.</p>
+                <p>Overuse of antibiotics is a serious concern in small poultry units. Feed supplements are not a replacement for a prescribed treatment and should never be sold as one. Vaccination, clean water, dry litter, rodent control and rest between flocks reduce disease pressure. Gut or liver products may have a place during recovery, once a veterinarian has made a diagnosis.</p>
+                <p>Avian influenza is established in Bangladesh, so daily biosecurity matters. Keep separate boots and clothes for each shed, clean egg trays and crates, and do not bring birds back from a live market. Unusual deaths must be reported to the livestock office. Carcasses should not be sold, thrown into water or fed to fish.</p>
+                <p>Layer farms can check shell quality through age, calcium particle size, vitamin D3, water intake and disease history. Sonali birds grow more slowly than broilers, so their feed plan and product period should be calculated separately. Ducks need their own label directions and are very sensitive to aflatoxin in maize and oilcakes.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first days, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for extra calcium. Poultry feed supplements deserve a place on the farm only when records show that they do the job for which they were bought.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Dhaka</h2>
-                <p>To a poultry feed supplements supplier in Dhaka give birds, age, feed cost per bird, the loss that bothers you most, and what's been tried already.</p>
-                <p>Mills need rate, heat stability, batch papers and a price per tonne of finished feed. Poultry feed supplements are bought here with a calculator, rightly.</p>
-                <p>Distributors shouldn't sell mixtures of antibiotic and vitamin as a tonic.</p>
-                <p>In the next pots:</p>
+                <p>Send bird type, age, number, feed source and the change seen in your records. A poultry feed supplements supplier in Dhaka can use this to suggest products or advise testing first.</p>
+                <p>Mills should run a mixing check with the actual premix and mixer. Poultry feed supplements used at low rates need even distribution through the whole batch.</p>
+                <p>Never combine several water products without label or veterinary approval.</p>
+                <p>Poultry products to compare:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry item with their name</a>.</p>
+                <p>Feed mills and dealers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own poultry brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Dhaka</h2>
-                <p>Permitted additives, registration, halal question and Bangla text belong to the importer. If you need a poultry feed supplements exporter in Dhaka, tell us what you can hear at eleven.</p>
-                <p>The rest's on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Murmur or rattle? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Binders, enzymes, vitamins and plant extracts may be assessed in different ways. If you need a poultry feed supplements exporter in Dhaka, ask for the full composition before the importer applies for approval.</p>
+                <p>Packing and documents are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which figure do you want to improve? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does a rattle at night mean?</span>
+                        <span>What does noisy breathing at night mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Birds may have a breathing problem from ammonia or infection. Air the shed and call a vet for diagnosis.</p>
+                        <p>It can be caused by ammonia, dust or infection. Improve ventilation and ask a vet to examine the birds.</p>
                     </div>
                 </div>
 
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if a loss you can name gets smaller. A poultry feed supplements supplier in Dhaka should help you calculate that.</p>
+                        <p>Only if it reduces a loss you can measure. A poultry feed supplements supplier in Dhaka should help you compare cost and result.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About two weeks in humid heat. Smell it. Contact us as a poultry feed supplements exporter in Dhaka about products for sound feed.</p>
+                        <p>Only a short time in humid heat, so buy small fresh lots. Contact us as a poultry feed supplements exporter in Dhaka about products for sound feed.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does a rattle at night mean?",
+      "name": "What does noisy breathing at night mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Birds may have a breathing problem from ammonia or infection. Air the shed and call a vet for diagnosis."
+        "text": "It can be caused by ammonia, dust or infection. Improve ventilation and ask a vet to examine the birds."
       }
     },
     {
@@ -332,7 +332,7 @@
       "name": "Does an additive pay off for a small shed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if a loss you can name gets smaller. A poultry feed supplements supplier in Dhaka should help you calculate that."
+        "text": "Only if it reduces a loss you can measure. A poultry feed supplements supplier in Dhaka should help you compare cost and result."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "How long may rice polish be stored?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About two weeks in humid heat. Smell it. Contact us as a poultry feed supplements exporter in Dhaka about products for sound feed."
+        "text": "Only a short time in humid heat, so buy small fresh lots. Contact us as a poultry feed supplements exporter in Dhaka about products for sound feed."
       }
     }
   ]

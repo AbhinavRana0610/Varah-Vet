@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in London | Varah";
-  $description = "Growth promoter supplements from India for London importers, calf rearers, broiler farms and vets from Varah Healthcare: Calf Expert, poultry liquid.";
+  $description = "Growth promoter supplements supplier in London: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert, without listed antibiotics.";
   $keyword = "Growth Promoter Supplements manufacturer in London,Growth Promoter Supplements supplier in London,Growth Promoter Supplements exporter in London,Third party manufacturing of growth promoter supplements in London,Private label growth promoter supplements in London";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in London</h1>
-                    <p class="vpro-product-subtitle">The Giant Leek Is Measured With a Ring, and the Grower Sleeps Beside It</p>
+                    <p class="vpro-product-subtitle">Nutritional Products for Poultry and Calves, Without Listed Antibiotics or Hormones</p>
 
                     <div class="vpro-product-features">
-                        <p>On the allotment behind the railway they've been competing for sixty years. The man with the flat cap talks to his leek, shades it with an umbrella, and won't say what's in the watering can. On show day a steward comes with a ring gauge. He isn't interested in the can. For calf rearers, broiler farms, vets, merchants and importers that need a growth promoter supplements manufacturer in London, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>In Britain, antibiotics and hormones may not be used as growth promoters. Farms improve growth through early nutrition, disease prevention and good housing, with permitted feed products in a supporting role. For calf rearers, broiler farms, vets, merchants and importers that need a growth promoter supplements manufacturer in London, VARAH HEALTHCARE offers a poultry liquid and the separate herbal product Calf Expert from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> We tell you what is in the can</li>
+                            <li><i class="fas fa-check"></i> For calf rearers, broiler farms and merchants</li>
+                            <li><i class="fas fa-check"></i> Calf Expert in 500 ml and 1 litre bottles</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid developed for poultry only</li>
+                            <li><i class="fas fa-check"></i> Name and wording checked for the British market</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Allotment</h2>
-                    <p class="vpro-science-desc">Do not touch the leek.</p>
+                    <h2 class="vpro-science-title">Two Species, Two Compositions</h2>
+                    <p class="vpro-science-desc">Read the label before opening either product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Soil</h3>
-                                <p>Colostrum, milk, bed, air.</p>
+                                <h3>Calves</h3>
+                                <p>Calf Expert combines herbs with vitamins and minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Can</h3>
-                                <p>The product. Contents declared.</p>
+                                <h3>Poultry</h3>
+                                <p>The liquid provides soya protein hydrolysate, amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ring</h3>
-                                <p>Scales or tape. It settles it.</p>
+                                <h3>Other Stock</h3>
+                                <p>Neither product is offered for lambs, kids or piglets.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dig,<br>Water, Measure</h2>
+      <h2>Build Growth<br>From the Start</h2>
       <p>
-        Hush, he is sleeping.
+        Early errors are difficult to recover later.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dig</h3>
+        <h3>Step 1: Begin Well</h3>
         <p>
-          Prepare before the birth.
+          Provide tested colostrum or a properly heated brooder.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: Stay Healthy</h3>
         <p>
-          The same, every day.
+          Keep air fresh, bedding dry and equipment clean.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Measure</h3>
+        <h3>Step 3: Check Progress</h3>
         <p>
-          With a gauge, not by eye.
+          Weigh a sample and compare it with the target for age.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is in the Watering Can?</h2>
-                <p>Growers of show vegetables make a secret of it. A growth promoter supplements manufacturer in London's market mustn't. So, out with it: in the poultry liquid there are soya protein hydrolysate, amino acids and vitamins. Calf Expert is a herbal supplement with vitamins and minerals. There's no antibiotic listed and no hormone, both of which have been forbidden for growth in Britain for many years.</p>
-                <p>The words growth promoter come from an old heading on our website. On a British label they'd be awkward, to put it mildly. The importer has to find another name and check the claims, herbs and vitamin levels.</p>
-                <p>Calf Expert comes in 500 ml and 1 litre, for calves. Beside it: colostrum within a few hours, tested with a refractometer, six litres of milk and more, straw deep enough for the legs to disappear in, fresh air over their heads.</p>
-                <p>The liquid's for birds. In a commercial compound feed there's rarely anything missing that it could add.</p>
-                <p>Lambs, kids, pigs, stores: not on the label, so no.</p>
-                <p>Put on a leek show for calves. Six pens, six growers, and each looks after his own calf for eight weeks and is allowed to keep his little secrets, provided he writes them down in a sealed envelope. There's gossip across the fence. One warms the milk to exactly the same temperature, with a thermometer in his breast pocket. One's put a jacket on hers. One of them has a can with a cloth over it and winks. On show day a steward comes from outside, the vet's receptionist, with tape and ring, and she doesn't want to hear any stories. Pen one, plus thirty-eight. Pen two, plus forty-four. The can with the cloth: thirty-one. He takes his cap off. Now the envelopes are opened and read aloud. The winner with forty-four: teat bucket washed twice a day, eight litres, straw every morning. That's all? That's all. Disappointed murmuring. And in the envelope of the man with the can there are five things in it, among them something for poultry, and he'd forgotten one evening feed a week, because of the darts. Next year everyone does what pen two did, and only one of them gets one thing extra, with the label read out, so that you can see something. The leek came third, by the way. It'd had a fright from a freight train.</p>
-                <p>After weaning they're on <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, birds on <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements belong in an open envelope. What does yours say?</p>
+                <h2>Lawful Growth Support for Calves and Broilers</h2>
+                <p>The product category is an international trading term and may be misleading on a British pack. A growth promoter supplements manufacturer in London would need another description, and the same is true for our goods. The importer examines composition, category and claims. We openly state the ingredients of both products so that this work can be done before any purchase.</p>
+                <p>Neither formula lists antibiotics or hormones. The poultry product is a source of soya protein hydrolysate, amino acids and vitamins. Calf Expert contains herbs, vitamins and minerals. These lists do not automatically establish legal approval, since every ingredient must also be acceptable for the species and intended use in Great Britain.</p>
+                <p>Calves need clean, good-quality colostrum soon after birth. About ten per cent of body weight is a common first target, which means four litres for a calf of 40 kg. Use a refractometer and record who fed it. Later growth depends on enough milk replacer, regular mixing temperature and clean equipment.</p>
+                <p>Pneumonia can reduce growth long after the cough has disappeared. Fresh air has to pass above the calves without a strong draught at lying level. Deep straw, sensible group size and vaccination on veterinary advice help prevention. A calf with fever or rapid breathing needs treatment, and no growth supplement should postpone it. Lung damage is permanent in some animals, so early action is worth far more than late feeding support.</p>
+                <p>For broilers, the first week has a strong influence on final weight. Check crop fill, litter temperature, light and water. Commercial feed is already balanced for amino acids, so an extra liquid may bring no measurable benefit. If the vet or nutritionist sees a reason, keep the course short and compare it with an untreated group. Record feed intake and losses for both groups as well as weight.</p>
+                <p>Merchants should train staff to ask for species, age, diet and health history. A customer who wants faster growth may really need advice on scours, coccidia or lack of trough space. Calf and poultry products belong on separate shelves. Their labels must be visible from the front, especially when bottle sizes are similar.</p>
+                <p>Weaned calves can continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> where a need exists. Bird products are described under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements should be evaluated with accurate weights and full costs.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in London</h2>
-                <p>To a growth promoter supplements supplier in London kindly write calf or bird, litres of milk, weights so far, and what's under the cloth at present.</p>
-                <p>Merchants had better not use the old name in the shop. Growth promoter supplements suggest things to customers here that nobody sells and nobody may.</p>
-                <p>The new wording comes from the responsible feed business.</p>
-                <p>In the other beds:</p>
+                <p>Tell us whether you rear calves or birds and include age, feed and weight records. A growth promoter supplements supplier in London should provide only the relevant data sheet.</p>
+                <p>Use a neutral product name in customer material. Growth promoter supplements can suggest substances that are prohibited in Britain.</p>
+                <p>Final wording must come from the responsible feed business.</p>
+                <p>Items for later growth stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A name that suits Britain can be drafted with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A compliant name can be prepared with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">our private label support</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in London</h2>
-                <p>Both envelopes, the calf one and the bird one, go to the importer opened, with every ingredient. If you need a growth promoter supplements exporter in London, that's how we start.</p>
-                <p>The path between the sheds leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who came third? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Both products need an ingredient review by the importer. If you need a growth promoter supplements exporter in London, request the calf sheet and poultry sheet as separate documents.</p>
+                <p>Next steps are available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Which animals are you rearing? <a href="../contact-us.php" title="Contact Us">Contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Antibiotics and hormones for growth are not. Ours lists neither, but the importer must still clear name and contents.</p>
+                        <p>Antibiotics and hormones for growth are banned. Our nutritional products list neither, but the importer must still clear contents and name.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I check colostrum quality?</span>
+                        <span>How can colostrum quality be checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With a refractometer, which costs little. Ask your vet for the target figure.</p>
+                        <p>A refractometer gives a quick reading. Ask your vet for the target value and record the result.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much milk is generous?</span>
+                        <span>How much milk should a calf receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Six to eight litres a day are common for dairy calves in the first weeks. A growth promoter supplements supplier in London should ask about that first.</p>
+                        <p>Six litres or more a day is common for young dairy calves. A growth promoter supplements supplier in London should ask about the milk plan first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will you put a growth figure on the pack?</span>
+                        <span>Will the label promise a daily gain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Contact us as a growth promoter supplements exporter in London for composition, and measure your own calves.</p>
+                        <p>No. Contact us as a growth promoter supplements exporter in London for composition, and measure the result in your own group.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "Are growth promoters legal in Britain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Antibiotics and hormones for growth are not. Ours lists neither, but the importer must still clear name and contents."
+        "text": "Antibiotics and hormones for growth are banned. Our nutritional products list neither, but the importer must still clear contents and name."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I check colostrum quality?",
+      "name": "How can colostrum quality be checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a refractometer, which costs little. Ask your vet for the target figure."
+        "text": "A refractometer gives a quick reading. Ask your vet for the target value and record the result."
       }
     },
     {
       "@type": "Question",
-      "name": "How much milk is generous?",
+      "name": "How much milk should a calf receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Six to eight litres a day are common for dairy calves in the first weeks. A growth promoter supplements supplier in London should ask about that first."
+        "text": "Six litres or more a day is common for young dairy calves. A growth promoter supplements supplier in London should ask about the milk plan first."
       }
     },
     {
       "@type": "Question",
-      "name": "Will you put a growth figure on the pack?",
+      "name": "Will the label promise a daily gain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Contact us as a growth promoter supplements exporter in London for composition, and measure your own calves."
+        "text": "No. Contact us as a growth promoter supplements exporter in London for composition, and measure the result in your own group."
       }
     }
   ]
