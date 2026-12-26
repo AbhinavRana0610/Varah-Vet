@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Skopje</h1>
-                    <p class="vpro-product-subtitle">By the Old Lake They Make Pearls Out of Ground Shell and the Scales of a Little Fish, and Only Two Families Know What's in the Pot</p>
+                    <p class="vpro-product-subtitle">Targeted Oral Calcium for Dairy Cows and Labelled Use in Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>A bead of shell, white, dull. On a stick, into the emulsion, out, let it dry, polish it. Again. And again, seven, eight times. After each coat you see hardly anything. At some point it begins to glow from inside, like milk with a lamp behind it. The recipe? The old man smiles, and pushes a drawer shut with his knee. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Skopje, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Lucerne-rich rations are useful for milking cows but can create difficulties when fed close to calving. Preventing milk fever starts with the dry-cow ration, not with a bottle. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Skopje, VARAH HEALTHCARE supplies Calcium Gold and Calcium Xtrapower from India in two calcium strengths.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Our recipe is on the label</li>
+                            <li><i class="fas fa-check"></i> For at-risk dairy cows selected by a vet</li>
+                            <li><i class="fas fa-check"></i> For layers when hens appear on the label</li>
+                            <li><i class="fas fa-check"></i> A choice of 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> From half-litre bottles to 20-litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Workbench by the Lake</h2>
-                    <p class="vpro-science-desc">Which coat's that?</p>
+                    <h2 class="vpro-science-title">Risk Factors Around Calving</h2>
+                    <p class="vpro-science-desc">More than one may apply to the same cow.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Shell Bead</h3>
-                                <p>Bone and limestone. It has to be there.</p>
+                                <h3>Forage</h3>
+                                <p>Large amounts of lucerne in the final weeks bring calcium and potassium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coats</h3>
-                                <p>Daily feeding, layer upon layer.</p>
+                                <h3>Age and Yield</h3>
+                                <p>Risk increases with later calvings and high milk production.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Last Dip</h3>
-                                <p>A dose, at one moment, for shine.</p>
+                                <h3>Condition</h3>
+                                <p>Overweight cows often eat less around calving and fall ill more easily.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bead,<br>Dip, Dry</h2>
+      <h2>Separate, Prepare<br>and Support</h2>
       <p>
-        Seven times.
+        The calendar matters as much as the dose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bead</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          Get the base ration and grit right.
+          Move dry cows to their own pen three weeks before calving.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dip</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Dose cows on the list at calving.
+          Feed a ration calculated for that stage.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dry</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Wait, watch, and do not overdo it.
+          Offer oral calcium only where the vet sees a need.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There a Bead Inside?</h2>
-                <p>If you dip a pea it stays a pea. A calcium liquid manufacturer in Skopje's market gets asked if the liquid would do instead of everything else. No. It's the outermost coat. Underneath there has to be the slow work: with cows three weeks before calving without lucerne, on hay, a bit of maize silage, magnesium, acidic salts from a nutritionist who has the urine tested. With hens a complete feed, coarse limestone from four o'clock, D3 with a valid date, light, cool water.</p>
-                <p>Lucerne's the pride of the valleys here, and it's the very thing that's wrong for the dry cow, there's too much calcium and potassium in it. She can have it again on the day after calving.</p>
-                <p>The last coat: for those on the vet's list, from the third calving, high yield, down last year. By mouth, standing, swallowing, at calving and again following the label.</p>
-                <p>If she's lying there, cold, with her neck twisted: vet, vein, slowly. Ewes: also a vet, they're not on this label.</p>
-                <p>Calcium Gold has 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. No secret, so the importer can have the plants and the category checked.</p>
-                <p>Dip. On the kitchen table there's a pot with something shimmering in it, the uncle's made it himself, from nail varnish. He's dipping: a pea, a cork, a potato. Pearls! He hangs them round the aunt's neck. By evening the pea's shrivelled, and the potato's sprouting. What's inside, that's what counts, says the grandmother, and puts a real bead in front of him, round, heavy, of shell. That was three weeks' work, says the vet. The girl's got the stick. In, out. Now it has to dry, on the line with a peg. The uncle wants to go straight on. No. After the sixth coat it's still as dull as a tooth. Now she looks at the calendar: tonight, she says, for number seven. The nephew's holding the lamp. In, slowly, let it drip, out. At noon the next day a thin one more, and that was it, the jar's shut, though there's plenty in it. The uncle's got his nose right up to it. It's got a window in it! he whispers. That's you, says the aunt. The two families are on very polite terms. They live on the same street. Once the power failed, and the one of them was standing there in the middle of the sixth coat with no light. The other one came over, with a lamp. He held it for two hours, with his back to the pot.</p>
-                <p>The coats beneath: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the seventh. Pea or bead?</p>
+                <h2>Milk Fever Prevention on Lucerne and Hay Rations</h2>
+                <p>Calcium passes from blood into milk very quickly once milk production begins. A calcium liquid manufacturer in Skopje's market should explain why the cow's own bone reserves matter. During the last dry weeks, her body needs the right conditions to release calcium. Large amounts of lucerne can work against this process, partly because of its calcium and partly because of its potassium.</p>
+                <p>Low-potassium grass hay, some maize silage and suitable magnesium are common parts of a dry-cow plan. Anionic salts can be useful when a nutritionist calculates them and urine pH is checked. They taste unpleasant to many cows, so feed intake has to be watched. A family herd without testing facilities may choose a simpler ration with veterinary advice.</p>
+                <p>On calving day, attention should turn to behaviour. A cow that eats, drinks and walks normally may need no additional product. One with several earlier calvings, high yield or previous milk fever may be on the vet's oral calcium list. Give the measured product slowly, only while she can stand and swallow, and follow the label for the interval.</p>
+                <p>A cow with a bent neck, cold body or loss of balance can decline quickly. Do not give food, drink or calcium to a cow that lies helpless. Call the vet, support her on her chest if this can be done safely and protect her from cold ground. Intravenous treatment needs skill and heart monitoring.</p>
+                <p>Laying hens have a separate calcium plan. They require a complete layer feed, vitamin D3, suitable light and coarse limestone, especially in the afternoon. A liquid can serve for a limited period when hens are named on the label. Weak shells may also come from age, heat, disease or damaged feed.</p>
+                <p>Each 100 ml of Calcium Gold carries 6000 mg calcium, while Calcium Xtrapower carries 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti complete the listed formula. Importers should submit the two herbs by botanical name and confirm which nutritional claims are acceptable.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the months around calving, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers. Calcium liquid has its best place as a short measure inside a prepared feeding plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Skopje</h2>
-                <p>What do your dry cows get, is there lucerne in it? A calcium liquid supplier in Skopje holds the bead up to the light. For hens grit, age, light.</p>
-                <p>Pharmacies in the country get by with half litres. Calcium liquid for egg farms goes in canisters, by the dosing pump.</p>
-                <p>Frost-free, dark.</p>
-                <p>On the same string:</p>
+                <p>Information on dry-cow forage, herd age and last year's cases is more useful than herd size alone. A calcium liquid supplier in Skopje can use it to discuss the two strengths and likely order volume.</p>
+                <p>Rural pharmacies may prefer small bottles, whereas egg farms use larger containers. Calcium liquid should be sold with instructions for the exact species and not transferred to another bottle.</p>
+                <p>Prevent freezing during winter storage.</p>
+                <p>Products to read about next:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might polish <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary wholesalers can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product in their packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Skopje</h2>
-                <p>The full list of ingredients goes to the importer, and from there to the agency. If you need a calcium liquid exporter in Skopje, have the two herbs named by their Latin names.</p>
-                <p>From the lakeside: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Dull? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Winter deliveries need frost protection, and summer deliveries need shade. If you need a calcium liquid exporter in Skopje, agree the season, container size and carton strength together with the import category.</p>
+                <p>General dispatch information is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do your dry cows receive lucerne? <a href="../contact-us.php" title="Contact Us">Describe the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>May dry cows eat lucerne?</span>
+                        <span>Can cows eat lucerne before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not in the last three weeks. Hay with little potassium and calcium is right for them.</p>
+                        <p>It is usually limited or removed in the last three weeks. A nutritionist can suggest a safer forage mix.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is the formula secret?</span>
+                        <span>Can the importer see the full formula?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. What has to be declared is declared, and your importer gets the specification.</p>
+                        <p>Yes. The composition and specification are provided for the import and label review.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use it all winter for hens?</span>
+                        <span>Can hens receive the liquid all winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, just for the days on the label. A calcium liquid supplier in Skopje should look at feed and light first.</p>
+                        <p>No, only for the period on the label. A calcium liquid supplier in Skopje should first ask about feed, light and hen age.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it suit a ewe before lambing?</span>
+                        <span>Can it be used for ewes before lambing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It isn't labelled for sheep. Contact us as a calcium liquid exporter in Skopje for cows and hens, and a vet for her.</p>
+                        <p>Not unless the label names them. Contact us as a calcium liquid exporter in Skopje about cattle or hens, and call a vet for a sick ewe.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "May dry cows eat lucerne?",
+      "name": "Can cows eat lucerne before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not in the last three weeks. Hay with little potassium and calcium is right for them."
+        "text": "It is usually limited or removed in the last three weeks. A nutritionist can suggest a safer forage mix."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the formula secret?",
+      "name": "Can the importer see the full formula?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. What has to be declared is declared, and your importer gets the specification."
+        "text": "Yes. The composition and specification are provided for the import and label review."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use it all winter for hens?",
+      "name": "Can hens receive the liquid all winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, just for the days on the label. A calcium liquid supplier in Skopje should look at feed and light first."
+        "text": "No, only for the period on the label. A calcium liquid supplier in Skopje should first ask about feed, light and hen age."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it suit a ewe before lambing?",
+      "name": "Can it be used for ewes before lambing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It isn't labelled for sheep. Contact us as a calcium liquid exporter in Skopje for cows and hens, and a vet for her."
+        "text": "Not unless the label names them. Contact us as a calcium liquid exporter in Skopje about cattle or hens, and call a vet for a sick ewe."
       }
     }
   ]

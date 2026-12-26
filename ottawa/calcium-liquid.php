@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Ottawa | Varah Healthcare";
-  $description = "Calcium liquid from India for Ottawa dairy farms, vets, egg producers, farm stores and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid supplier in Ottawa: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for dairy farms, vets and egg producers.";
   $keyword = "Calcium Liquid manufacturer in Ottawa,Calcium Liquid supplier in Ottawa,Calcium Liquid exporter in Ottawa,Third party manufacturing of calcium liquid in Ottawa,Private label calcium liquid in Ottawa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ottawa</h1>
-                    <p class="vpro-product-subtitle">In the Tower Somebody Plays Fifty-Three Bells With His Fists, and the Biggest Weighs Ten Tonnes</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Fresh Cow and Layer Programmes</p>
 
                     <div class="vpro-product-features">
-                        <p>It isn't a machine. There's a small room up there with a bench, and a person in shirtsleeves hits wooden levers with the side of his hand and treads pedals. A wire runs up from each to a clapper. Below on the lawn they're eating sandwiches and think it's the clock. He wears cycling gloves, for his little fingers. For dairy farms, vets, egg producers, stores and importers that need a calcium liquid manufacturer in Ottawa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A calving cow needs extra calcium at once, while her body may take a day or longer to adjust. Good preparation, quick observation and correct product selection reduce unnecessary drenching. For dairy farms, veterinary clinics, egg producers and importers that need a calcium liquid manufacturer in Ottawa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> One note, at the right moment</li>
+                            <li><i class="fas fa-check"></i> Storage temperature confirmed before winter freight</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up in the Bell Chamber</h2>
-                    <p class="vpro-science-desc">Cover your ears.</p>
+                    <h2 class="vpro-science-title">Risk Before and After Calving</h2>
+                    <p class="vpro-science-desc">Not every cow needs the same calcium plan.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Great Bell</h3>
-                                <p>Bone. Heavy, slow to swing.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers rarely develop clinical milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wires</h3>
-                                <p>Hormones, vitamin D, magnesium.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Older cows, high producers and cows with an earlier case.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small Bell</h3>
-                                <p>A dose. Quick, bright, brief.</p>
+                                <h3>Emergency</h3>
+                                <p>A cow that is down, dull or unable to swallow.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tune,<br>Strike, Damp</h2>
+      <h2>Oral Calcium<br>Decision Guide</h2>
       <p>
-        With the fist.
+        Agree on this guide with the herd veterinarian.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tune</h3>
+        <h3>Step 1: Review History</h3>
         <p>
-          Prepare her for three weeks.
+          Check age, last calving, dry cow ration and earlier disease.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Strike</h3>
+        <h3>Step 2: Examine Now</h3>
         <p>
-          Give it at the marked hour.
+          Look for normal standing, alertness, swallowing and appetite.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Damp</h3>
+        <h3>Step 3: Choose the Route</h3>
         <p>
-          Stop. Let the big one ring on.
+          Follow the vet's plan and never drench a recumbent cow.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Does the Big One Start to Swing?</h2>
-                <p>Ten tonnes don't move at the first blow. If the udder asks for calcium on the day of calving it takes a day or two before bone lets go of it. A calcium liquid manufacturer in Ottawa's market would like to talk about the wires, for that's where the delay is: magnesium, too much potassium, no anions, too little vitamin D.</p>
-                <p>Many herds here have a dry-cow programme with urine tests. If it works few cows go down. For older ones and those that have been down before the vet may plan calcium by mouth, for standing cows that swallow. It has to be decided what: bolus, gel or liquid. A cow that's flat out gets an infusion.</p>
-                <p>Egg producers: complete feed with coarse limestone, vitamin D, right light, and age plays a part. In a cold house hens drink less, and then the liquid stays in the pipe. By the poultry label and only for days.</p>
-                <p>Calcium Gold's got 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. In both there's D3, B12, phosphorus, Shatavari and Jivanti. Whether the two herbs may be fed in Canada is question number one for the importer.</p>
-                <p>Protect it from frost.</p>
-                <p>Play. The bells are saucepans, eleven of them, hung in the cellar stairway, and right at the bottom there's the tin bath. That's the big one. The nephew's got oven gloves on and hits a lever, that's a wooden spoon on a string. Ding! Lovely. Now the bath, everybody wants to hear that. He pulls. Nothing. He pulls harder. It's nodding, but not making a sound yet. Patience, says the bell-ringer, that's the uncle, it's got to get going, you should have begun three weeks ago. Three weeks? What's holding it up? The girl runs along the string with a torch: here's a jersey hanging on it, that's the potassium from the hay. Off. Here it's slack, magnesium. Tighten. The cow calves, there, now, on the first floor. Everybody looks at the bath. It's swinging, not enough yet. So in the meantime the little saucepan, ding, one dose, says the vet, and twelve hours later once more, ding. And then, down below, so that the jam jars tremble: BONG. There it is. Hands off the little one now! It's ringing by itself, it'll go on for ten months. The aunt comes down and asks if anybody's hurt. From the real tower it's said you can tell when the ringer's in love. The tourists don't notice. The gardeners do, they prune in time to it.</p>
-                <p>Three weeks before, there's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. For hens there's <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the little saucepan. Is there a jersey hanging on your string?</p>
+                <h2>Calcium Management for Cold Climate Farms</h2>
+                <p>Milk fever prevention begins in the dry cow group. A calcium liquid manufacturer in Ottawa's market should ask whether the herd uses a low-calcium, low-potassium or anionic ration. Urine pH may help to check an anionic programme, but it must be interpreted by an adviser. Adding a calcium-rich supplement without that information can work against the plan.</p>
+                <p>Some veterinarians use calcium boluses, gels or liquids for selected cows after calving. The right form depends on the animal, handling skill and label. Liquid must be given slowly to a cow that stands and swallows. Forceful drenching, a raised head or a struggling cow can send fluid into the lungs and cause severe illness.</p>
+                <p>A cow lying flat needs help immediately. Support her on her chest if this can be done safely, keep the area dry and protect her from freezing wind. Call the veterinarian and offer nothing by mouth. Calcium given into a vein can cause dangerous heart rhythm changes and is not an unsupervised farm task.</p>
+                <p>Layer houses need a different approach. A complete layer feed with correct calcium, phosphorus and vitamin D3 should provide the foundation. Coarse limestone supports the hen during the night. Lighting faults, an ageing flock, respiratory disease or low feed intake can also reduce shell quality, so a calcium test alone may miss the reason.</p>
+                <p>Water intake may fall in a cool poultry house, which also changes the amount of any product taken through water. Calculate from the measured consumption and use the product only if hens are named on the label. Clean the line before and after the course. Keep pipes and containers from freezing.</p>
+                <p>Per 100 ml, Calcium Gold contains 6000 mg calcium, whereas Calcium Xtrapower contains 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are listed in both. The Canadian importer must confirm whether the botanicals, label claims and intended species are acceptable before purchase.</p>
+                <p>The wider close-up plan can include <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Egg farms should also compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs in a written protocol that states which animals receive it, how they are checked and when the veterinarian is called.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ottawa</h2>
-                <p>Urine pH, potassium in the hay, cases by lactation: that's what a calcium liquid supplier in Ottawa asks about. For hens the feed label and house temperature.</p>
-                <p>Stores will have customers with goats. Calcium liquid with cows on the label's for cows.</p>
-                <p>No deliveries between December and March without heating.</p>
-                <p>More levers:</p>
+                <p>Send expected calvings, lactation numbers and earlier milk fever cases. A calcium liquid supplier in Ottawa can discuss volume, but the herd veterinarian should decide which cows enter the programme.</p>
+                <p>Egg producers should state bird numbers, daily water use and the feed analysis. Calcium liquid may be unnecessary when the main ration can be corrected at the mill.</p>
+                <p>Do not use a container that has frozen until its condition is confirmed.</p>
+                <p>Products around calving and egg production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Dealers might chime in with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles of their own</a>.</p>
+                <p>Distributors may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label for their own market</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ottawa</h2>
-                <p>Herbs, registration, two languages, claims: that's for the importer. If you need a calcium liquid exporter in Ottawa, ask us for a composition with botanical names.</p>
-                <p>Ding, it's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Can you still hear? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Winter transport can damage a liquid before it reaches the farm. Confirm frost protection, carton strength and storage limits with a calcium liquid exporter in Ottawa before the freight method is selected.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export planning page</a> for the complete order.</p>
+                <p>For a specification sheet, <a href="../contact-us.php" title="Contact Us">send your request</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do cows need a day or two to release calcium?</span>
+                        <span>Why does calcium balance change slowly after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Bone reacts to hormones slowly. Feeding in the weeks before calving decides how quickly.</p>
+                        <p>The cow needs time to increase absorption and release calcium from bone. A suitable close-up ration helps prepare these processes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do heifers need calcium at their first calving?</span>
+                        <span>Do first-calf heifers need routine calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely. Risk rises with age and yield. Your vet knows the herd.</p>
+                        <p>Usually not. The risk of milk fever rises with age and yield, so follow the herd veterinarian's plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it be sold here without the herbs?</span>
+                        <span>Can the formula be made without herbs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That would be a different formula. A calcium liquid supplier in Ottawa can discuss it for a sensible volume.</p>
+                        <p>That would be a new formula. A calcium liquid supplier in Ottawa can review it when the target and yearly volume are known.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is the best month for shipping?</span>
+                        <span>Which months suit a liquid shipment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>April to October. Speak to us as a calcium liquid exporter in Ottawa in the winter before.</p>
+                        <p>Months with a low frost risk are easier. Plan early with us as a calcium liquid exporter in Ottawa and confirm the whole inland route.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do cows need a day or two to release calcium?",
+      "name": "Why does calcium balance change slowly after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bone reacts to hormones slowly. Feeding in the weeks before calving decides how quickly."
+        "text": "The cow needs time to increase absorption and release calcium from bone. A suitable close-up ration helps prepare these processes."
       }
     },
     {
       "@type": "Question",
-      "name": "Do heifers need calcium at their first calving?",
+      "name": "Do first-calf heifers need routine calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely. Risk rises with age and yield. Your vet knows the herd."
+        "text": "Usually not. The risk of milk fever rises with age and yield, so follow the herd veterinarian's plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Can it be sold here without the herbs?",
+      "name": "Can the formula be made without herbs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That would be a different formula. A calcium liquid supplier in Ottawa can discuss it for a sensible volume."
+        "text": "That would be a new formula. A calcium liquid supplier in Ottawa can review it when the target and yearly volume are known."
       }
     },
     {
       "@type": "Question",
-      "name": "When is the best month for shipping?",
+      "name": "Which months suit a liquid shipment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "April to October. Speak to us as a calcium liquid exporter in Ottawa in the winter before."
+        "text": "Months with a low frost risk are easier. Plan early with us as a calcium liquid exporter in Ottawa and confirm the whole inland route."
       }
     }
   ]

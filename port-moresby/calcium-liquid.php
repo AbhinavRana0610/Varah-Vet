@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Port Moresby | Varah";
-  $description = "Calcium liquid from India for Port Moresby layer farms, dairies, vets, farm stores and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Port Moresby: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for layer farms, dairies and importers.";
   $keyword = "Calcium Liquid manufacturer in Port Moresby,Calcium Liquid supplier in Port Moresby,Calcium Liquid exporter in Port Moresby,Third party manufacturing of calcium liquid in Port Moresby,Private label calcium liquid in Port Moresby";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Port Moresby</h1>
-                    <p class="vpro-product-subtitle">There Is a Bird That Buries Its Eggs in Warm Volcanic Sand, Goes Away, and Never Turns Round</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layers and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>An egg almost as long as the bird's own foot, laid in a hole as deep as an arm. Sand over it, done. The volcano does the sitting. Weeks later the ground stirs, something digs its way up with its back, shakes itself, and flies off on the same day. Nobody shows it how. All it needs had to be in the egg already. For layer farms, dairies, vets, stores and importers that need a calcium liquid manufacturer in Port Moresby, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg farms around the capital work with high temperatures for most of the year, and thin shells are a frequent complaint. Heat, feed quality and hen age should be checked before a liquid is chosen. For layer farms, dairies, vets and importers that need a calcium liquid manufacturer in Port Moresby, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> What is not in the hen is not in the egg</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Warm Sand</h2>
-                    <p class="vpro-science-desc">Dig with care.</p>
+                    <h2 class="vpro-science-title">Causes of Weak Egg Shells</h2>
+                    <p class="vpro-science-desc">A calcium shortage is only one of several possibilities.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Large Egg</h3>
-                                <p>The demand. It is made overnight.</p>
+                                <h3>Heat</h3>
+                                <p>Panting hens eat less and have more difficulty forming strong shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Warm Ground</h3>
-                                <p>Feed, grit, D3, cool air.</p>
+                                <h3>Feed</h3>
+                                <p>Old layer feed may have lost vitamin D, and broiler feed lacks calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Extra Handful</h3>
-                                <p>A liquid, for a few poor days.</p>
+                                <h3>Age and Health</h3>
+                                <p>Shells become thinner late in lay and during some infections.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dig,<br>Measure, Cover</h2>
+      <h2>Correct Shell Quality<br>Step by Step</h2>
       <p>
-        An arm deep.
+        Allow several days before judging each change.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dig</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Find the reason for thin shells.
+          Count cracked eggs and note hen age, feed date and house temperature.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Weigh feed, grit and water.
+          Provide fresh layer feed, coarse grit, shade, air and cool water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cover</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Bridge the days that are left.
+          Use a calcium product for the labelled days if a need remains.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Was in It Before?</h2>
-                <p>By the time the egg's lying there it's too late. A calcium liquid manufacturer in Port Moresby's market is asked for thicker shells by the day after tomorrow, and has to say that shell's built during the night from what the hen picked up in the afternoon. So there's coarse grit from three o'clock, of limestone or of clean, crushed sea shells, there are plenty of those here.</p>
-                <p>Along with that: layer feed, not broiler feed that happened to be cheaper. A bag that's reached the store by ship, truck and boat may be older than it looks, and vitamin D fades away. Read the date.</p>
-                <p>The heat in the city does the rest. Hens that pant lay thin shells. Wind, shade, cool water, feed early.</p>
-                <p>When all that's right a liquid may help out for some days, by the poultry label.</p>
-                <p>Beef cows on stations need none at calving. In the few dairies the vet picks out older ones, standing and swallowing. A cow that's down needs an infusion.</p>
-                <p>In Calcium Gold there are 6000 mg in 100 ml, in Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari, Jivanti. Whether the plants, the species, the papers are all right the importer finds out from the authority.</p>
-                <p>Dig for it. The sandpit's been in the sun since morning, and in it, says the girl, eight eggs are buried, each as deep as your arm. The uncle's lying on his stomach, his ear in the sand. He pulls out the first one: it's a balloon, white, full of water. Careful! It's wobbling. Plop. That's what they've been laying at your place since Tuesday, says the vet. Why? The nephew's digging further down, for it must be somewhere underneath. There's a yoghurt pot: empty, on it it says grit. Beneath that a label: best before last March. New bag. Pot full. A roof made of palm leaves. Then they bury the next one, and go and have lunch, that's the night. Now we wait. Shall we pour something over it, meanwhile? asks the uncle, bottle at the ready. Five days, says the vet, a measured amount, till the new bag's come. In the afternoon they dig again. This one's hard. He knocks it against his forehead: tock! Ow. The people who live by the volcano dig for them, too, in the early morning, and only take from one patch at a time. Every so often one digs itself out right between their feet, looks at them, and is gone.</p>
-                <p>The warm ground's at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cattle at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's a handful for five days. Tock or plop?</p>
+                <h2>Calcium Support for Hens and Cows</h2>
+                <p>A laying hen needs a new supply of calcium for every egg, and much of the shell is formed overnight. A calcium liquid manufacturer in Port Moresby's market should therefore begin with the main layer feed. If it is fresh and correctly balanced, it provides most of the requirement. Coarse limestone or clean, crushed sea shell offered in the afternoon remains in the gizzard and releases calcium during the night.</p>
+                <p>Imported feed may already have spent weeks in transit and storage. Vitamin D3, which hens need to absorb calcium, declines over time in hot conditions. Read the production date, buy quantities that will be used quickly and keep bags off the floor. Feed intended for broilers contains too little calcium for hens in lay.</p>
+                <p>House design has a direct effect on shells. Open sides, a reflective roof, shade trees and moving air help birds to lose heat. Shaded pipes keep drinking water cooler. Feeding early and late in the day supports intake. These improvements help the whole flock and continue to work after a course of liquid has ended.</p>
+                <p>A liquid calcium can be considered for a short, stressful period if poultry are named on the label. Clean the drinking line, measure the amount for the water the hens will drink that day and prepare it fresh. Rinse the line at the end. Do not combine it with medicines or other additives without professional advice.</p>
+                <p>Dairy cows are few in this market, but the principle is important. Give oral calcium only when the cow stands, looks alert and swallows normally. Older cows and those with earlier milk fever are the usual risk group. A cow that is down needs a veterinarian and must not be given liquid by mouth.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Both list vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer must confirm that the herbal ingredients, species directions and claims are acceptable before the product is offered for sale.</p>
+                <p>More flock products are shown under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, while cattle keepers can compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid works as a short addition to a sound ration and cannot replace layer feed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Port Moresby</h2>
-                <p>The date on the feed bag, the age of the hens, grit yes or no: a calcium liquid supplier in Port Moresby digs for those three.</p>
-                <p>Layer farms take canisters. Calcium liquid for stores with a few backyard hens as customers comes in the half litre, with the hen drawn large.</p>
-                <p>Keep it out of the sun and off the concrete.</p>
-                <p>Also in the sand:</p>
+                <p>Tell us the number of hens, their age, the feed used and the share of cracked eggs. A calcium liquid supplier in Port Moresby can then calculate a pack size for the labelled period.</p>
+                <p>Large layer houses may prefer canisters, while stores usually need bottles. Calcium liquid should be shaken before use and measured with a clean, marked container.</p>
+                <p>Close the cap firmly and keep the product out of sunlight.</p>
+                <p>Related products for layers and cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Egg farms could mark it with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Egg businesses can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Port Moresby</h2>
-                <p>Plants, species, permit and directions go past the authority first. If you need a calcium liquid exporter in Port Moresby, have the importer ask about the two herbs by their botanical names.</p>
-                <p>A bit deeper lies <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Something stirring? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids add weight and can leak if they are packed badly. Discuss carton strength, cap seals and pallet height with a calcium liquid exporter in Port Moresby before the freight quotation is requested.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how export orders are prepared</a> for the next steps.</p>
+                <p>For strengths, pack sizes and label text, <a href="../contact-us.php" title="Contact Us">ask Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I use sea shells as grit?</span>
+                        <span>Can sea shells be used as grit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, washed, dried and crushed to a few millimetres. They must not smell.</p>
+                        <p>Yes, if they are washed, dried and crushed to a suitable size. They should be free of sand, salt residue and smell.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do shells get thin although I feed well?</span>
+                        <span>Why are shells thin although the feed is good?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often it is heat, old feed or the hens' age. Check the date on the bag.</p>
+                        <p>Heat, stale feed, hen age or disease may be involved. Check each point before adding more calcium.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do station cows need it at calving?</span>
+                        <span>Do station cows need liquid calcium at calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever. A calcium liquid supplier in Port Moresby should point to phosphorus and pasture.</p>
+                        <p>Usually not. A calcium liquid supplier in Port Moresby should first ask about phosphorus, pasture and body condition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which size for five hundred layers?</span>
+                        <span>Which pack suits five hundred layers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A canister or a few bottles, by label days. Contact us as a calcium liquid exporter in Port Moresby for the sum.</p>
+                        <p>It depends on the labelled dose and days. As a calcium liquid exporter in Port Moresby's market, we can work out the quantity.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I use sea shells as grit?",
+      "name": "Can sea shells be used as grit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, washed, dried and crushed to a few millimetres. They must not smell."
+        "text": "Yes, if they are washed, dried and crushed to a suitable size. They should be free of sand, salt residue and smell."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do shells get thin although I feed well?",
+      "name": "Why are shells thin although the feed is good?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often it is heat, old feed or the hens' age. Check the date on the bag."
+        "text": "Heat, stale feed, hen age or disease may be involved. Check each point before adding more calcium."
       }
     },
     {
       "@type": "Question",
-      "name": "Do station cows need it at calving?",
+      "name": "Do station cows need liquid calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever. A calcium liquid supplier in Port Moresby should point to phosphorus and pasture."
+        "text": "Usually not. A calcium liquid supplier in Port Moresby should first ask about phosphorus, pasture and body condition."
       }
     },
     {
       "@type": "Question",
-      "name": "Which size for five hundred layers?",
+      "name": "Which pack suits five hundred layers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A canister or a few bottles, by label days. Contact us as a calcium liquid exporter in Port Moresby for the sum."
+        "text": "It depends on the labelled dose and days. As a calcium liquid exporter in Port Moresby's market, we can work out the quantity."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Port Vila | Varah";
-  $description = "Livestock feed supplement range from India for Port Vila beef plantations, goat keepers, vets, stores and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement supplier in Port Vila: Varah Healthcare, India, offers rumen, bloat, iron, bone and stress support for cattle and goats.";
   $keyword = "Livestock Feed Supplements manufacturer in Port Vila,Livestock Feed Supplements supplier in Port Vila,Livestock Feed Supplements exporter in Port Vila,Third party manufacturing of livestock feed supplements in Port Vila,Private label livestock feed supplements in Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">They Brought the Cattle In to Mow the Grass Under the Coconuts, and One Day the Mowers Were Worth More Than the Nuts</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Plantation Livestock</p>
 
                     <div class="vpro-product-features">
-                        <p>Rows of palms up to the horizon, and in between it's green, waist-high. Nobody wanted to cut it, so they let a few white cattle in. They ate, trod, dunged, and the nuts could be found again. The price of copra fell. The cattle got fat. A butcher came from the capital and tasted. For beef plantations, smallholders, goat keepers, vets, stores and importers that need a livestock feed supplement manufacturer in Port Vila, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle under coconut palms have shade and fresh forage in good seasons, but palm density, storms and overgrazing can reduce the feed available. Goats may browse plants that cattle leave. For plantations, smallholders, vets and importers that need a livestock feed supplement manufacturer in Port Vila, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress products from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For plantation herds, smallholders, goats and calves</li>
                             <li><i class="fas fa-check"></i> For shade grass, legumes, copra meal and tree fodder</li>
                             <li><i class="fas fa-check"></i> For storms, dry months, boat trips and finishing</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> Chosen for one stage of feeding or handling</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between the Palms</h2>
-                    <p class="vpro-science-desc">Mind your head.</p>
+                    <h2 class="vpro-science-title">Pasture Decisions Under Palms</h2>
+                    <p class="vpro-science-desc">Good grazing reduces the need for bought feed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Mower</h3>
-                                <p>A rumen. It wants grass, in time.</p>
+                                <h3>Stocking</h3>
+                                <p>Match cattle numbers to light, rainfall, soil and regrowth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Row</h3>
-                                <p>Paddocks. Eat, move on, rest.</p>
+                                <h3>Rest</h3>
+                                <p>Move cattle before favourite plants are grazed to the ground.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Falling Nut</h3>
-                                <p>An upset. It comes from above.</p>
+                                <h3>Legumes</h3>
+                                <p>Maintain a safe mix of grass and protein-rich plants.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Graze,<br>Move, Rest</h2>
+      <h2>Feed Safely After<br>a Disruption</h2>
       <p>
-        Row by row.
+        Use familiar feed whenever possible.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Graze</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          At knee height, not hip height.
+          Remove spoiled feed, poisonous plants, wire and storm debris.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Move</h3>
+        <h3>Step 2: Offer</h3>
         <p>
-          On to the next in a few days.
+          Provide clean water and long forage before concentrate.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rest</h3>
+        <h3>Step 3: Increase</h3>
         <p>
-          Four weeks until you return.
+          Raise new feed in small steps and watch dung and appetite.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How High Is It Now?</h2>
-                <p>Your boots will tell you more than any brochure. A livestock feed supplement manufacturer in Port Vila's market sells to people who've got grass all year round, and asks: up to the ankle, the knee or the hip? At the hip it's straw standing up. At the ankle it's worn out, and weeds move in. At the knee you make beef.</p>
-                <p>In the shade of the palms there's less growing, so fewer animals per hectare. Legumes in it bring protein. With young wet legumes bloat's possible: hay or old grass beforehand, short grazing.</p>
-                <p>There are upsets all the same: a cyclone turns the pasture over, salt spray burns it, then for weeks there's nothing but banana trunks and coconut leaves. Two days on a boat. A change to finishing with copra meal, slowly, over two to three weeks, always with fibre.</p>
-                <p>For such days yeast, enzymes, herbs or something for stress may help, if they're permitted. Mild bloat: there's a 100 ml bottle, on advice. If she's gasping: vet at once.</p>
-                <p>Beef buyers want to know what was fed. Keep a notebook.</p>
-                <p>Mow. On the lawn there are fourteen standard lamps, those are palms, and in between the uncle's crawling on all fours with a pair of nail scissors, he's the herd. Snip. Snip. He stays where he is, it's nice there. After an hour that patch's bald, and everywhere else it's up to his ears. Move on! calls the girl, and stretches a clothes line. He looks at her sadly, crawls on. Snip. Knee-high, juicy, this is better. Behind him it's getting green again, if you wait. Suddenly, bonk: a coconut, that's a tennis ball, from above, on the back of his neck. That's the storm. The line's down, the lamps are lying about, the grass is gone. What's he to eat? The nephew drags up leaves, dry stuff, half a banana trunk, not too much of that. His stomach's gurgling. Eight days of something for the rumen, says the vet, from the small packet, stirred into a bit of copra, and water that isn't salty. Then the first new blades come up, and he wants to pounce on it. Slowly! Hay first, one hour, out again. On day twenty he's back between the lamps, snip, snip, and nobody's had to push. White cattle and palms go so well together that there's hardly a postcard without them. An old planter used to say he'd got two harvests from one field, one that falls down and one that lies down.</p>
-                <p>In the trough: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms, with a vet: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's for the week of the tennis ball. Ankle, knee or hip?</p>
+                <h2>Feeding Cattle and Goats Through Changing Conditions</h2>
+                <p>Shade changes the amount and type of grass under coconut palms. A livestock feed supplement manufacturer in Port Vila's market should ask about palm age, light and stocking before estimating a daily product. A dense stand will not feed as many animals as an open, well-managed pasture. Observe regrowth and move cattle early to prevent bare ground.</p>
+                <p>Legumes can improve protein supply and support soil fertility. They should be mixed with grass and grazed carefully when lush. Leucaena needs a gradual introduction because of mimosine, while young wet legumes may cause bloat. Offer hay or mature grass first and do not release hungry cattle into a rich paddock for the whole day.</p>
+                <p>Copra meal can assist a finishing group when it is fresh and correctly balanced. Increase it over two to three weeks and keep enough long fibre in the diet. Yeast or an enzyme may be reviewed for this change if permitted. Mouldy, rancid or storm-wet meal should be discarded and kept away from all animals.</p>
+                <p>After a cyclone, cattle may be offered banana stems, tree leaves or other emergency forage. These feeds contain much water or vary in quality, so they cannot replace the normal ration for long. Ask a livestock officer about poisonous branches. Clean water, fences and removal of wire deserve immediate attention.</p>
+                <p>A 100 ml bloat product may have a place in an assessed mild case. Severe swelling and difficult breathing are an emergency. Remove the group from the suspected pasture and call for help. Do not force liquid into an animal that is struggling, lying down or unable to swallow.</p>
+                <p>Sea transport adds thirst, crowding and unfamiliar feed. Rest animals before loading, provide safe footing and offer water as soon as conditions allow. Beef buyers should be shown the composition of any stress, bone or iron product before use. Goats and sheep require separate label checks, including copper in cattle feeds.</p>
+                <p>Daily minerals are covered in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery needs in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should bridge a defined change until pasture, appetite and normal feeding have returned.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, goats and sheep</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Port Vila</h2>
-                <p>Height of grass, head per hectare, last storm: with those a livestock feed supplement supplier in Port Vila can picture it. Weight and buyer too.</p>
-                <p>Plantations would do well to have one emergency crate. A livestock feed supplement for the time after a cyclone has to be on the island before it.</p>
-                <p>Sealed, on a shelf, inland.</p>
-                <p>Further along the row:</p>
+                <p>Tell a livestock feed supplement supplier in Port Vila about pasture shade, animal numbers, forage plants and the next transport or finishing date. This gives more information than the breed name alone.</p>
+                <p>Plantation managers can prepare a small emergency store before the cyclone season. A livestock feed supplement in that store should be dated, dry and chosen in advance with an adviser.</p>
+                <p>Do not leave bags beneath palms or in an open boat.</p>
+                <p>Products for beef cattle and goats:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle and goat minerals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Co-ops could plant <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Plantation groups may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own approved pack</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Port Vila</h2>
-                <p>Yeast strain, enzymes, herbs, permit, and what the beef buyer accepts: importer and farm clear it together. If you need a livestock feed supplement exporter in Port Vila, order the crate in July.</p>
-                <p>At the end of the row: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Bonk? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Beef buyers and biosecurity staff may review the same formula for different reasons. Obtain full ingredient names from the livestock feed supplement exporter in Port Vila and share them with both before use.</p>
+                <p>Order documents are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For help with a feeding change, <a href="../contact-us.php" title="Contact Us">describe the situation</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How many cattle per hectare under palms?</span>
+                        <span>How many cattle can graze one hectare under palms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often one to two, by shade, soil and rain. Your livestock officer knows local figures.</p>
+                        <p>It varies with shade, soil, rainfall and pasture management. Ask the local livestock office for a figure based on your area.</p>
                     </div>
                 </div>
 
@@ -278,27 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cut leaves, banana stems in moderation, stored hay, and clean fresh water above all.</p>
+                        <p>Use clean stored hay, safe cut grass and approved tree leaves. Banana stems can form a limited part, but fresh water comes first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will beef buyers accept your products?</span>
+                        <span>Will beef buyers accept these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask them with the composition. A livestock feed supplement supplier in Port Vila cannot answer for them.</p>
+                        <p>They must decide after seeing the composition. A livestock feed supplement supplier in Port Vila cannot give approval for another company.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What belongs in an emergency crate?</span>
+                        <span>What belongs in an emergency feed store?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A rumen item, minerals and salt, perhaps bloat support. Contact us as a livestock feed supplement exporter in Port Vila for a list.</p>
+                        <p>Plan water, dry forage, salt and suitable minerals first. As a livestock feed supplement exporter in Port Vila's market, we can provide data on labelled rumen items.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How many cattle per hectare under palms?",
+      "name": "How many cattle can graze one hectare under palms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often one to two, by shade, soil and rain. Your livestock officer knows local figures."
+        "text": "It varies with shade, soil, rainfall and pasture management. Ask the local livestock office for a figure based on your area."
       }
     },
     {
@@ -324,23 +324,23 @@
       "name": "What can cattle eat after a cyclone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cut leaves, banana stems in moderation, stored hay, and clean fresh water above all."
+        "text": "Use clean stored hay, safe cut grass and approved tree leaves. Banana stems can form a limited part, but fresh water comes first."
       }
     },
     {
       "@type": "Question",
-      "name": "Will beef buyers accept your products?",
+      "name": "Will beef buyers accept these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask them with the composition. A livestock feed supplement supplier in Port Vila cannot answer for them."
+        "text": "They must decide after seeing the composition. A livestock feed supplement supplier in Port Vila cannot give approval for another company."
       }
     },
     {
       "@type": "Question",
-      "name": "What belongs in an emergency crate?",
+      "name": "What belongs in an emergency feed store?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A rumen item, minerals and salt, perhaps bloat support. Contact us as a livestock feed supplement exporter in Port Vila for a list."
+        "text": "Plan water, dry forage, salt and suitable minerals first. As a livestock feed supplement exporter in Port Vila's market, we can provide data on labelled rumen items."
       }
     }
   ]

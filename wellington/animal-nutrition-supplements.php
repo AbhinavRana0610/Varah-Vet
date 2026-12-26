@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">Under the Museum There Are a Hundred and Fifty Fat Cushions of Rubber With a Core of Lead, so That When the Ground Shakes the House Just Sways Along</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support During Recovery, on Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>You can go down into the cellar and look through a pane of glass: gray blocks like layer cake, the whole building's sitting on them. Somebody here thought it up. The earth can move by half a yard, and up there the cups stay on the shelf. You can't stop a quake. But you can see to it that not everything breaks. For vets, clinics, rural stores and importers that need an animal nutrition supplements manufacturer in Wellington, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Sheep and cattle can lose strength through worms, facial eczema, a hard lambing or a wet winter. Treatment comes first in every case, and nutritional support has its place afterwards. For vets, clinics, rural stores and importers that need an animal nutrition supplements manufacturer in Wellington, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary clinics, rural stores, co-ops and importers</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After calving, lambing, parasites, trucking or a hard winter</li>
-                            <li><i class="fas fa-check"></i> The cups stay on the shelf</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry as the label states</li>
+                            <li><i class="fas fa-check"></i> After calving, lambing, parasites, transport or a hard winter</li>
+                            <li><i class="fas fa-check"></i> A named purpose and an end date for each product</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Cellar Behind Glass</h2>
-                    <p class="vpro-science-desc">It's swaying.</p>
+                    <h2 class="vpro-science-title">Conditions That Need a Vet First</h2>
+                    <p class="vpro-science-desc">A supplement must not delay treatment.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Quake</h3>
-                                <p>Illness. That's a matter for the vet.</p>
+                                <h3>Twin-Bearing Ewes Off Their Feed</h3>
+                                <p>Pregnancy toxaemia and low calcium look alike, and both are urgent.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cushions</h3>
-                                <p>Condition, reserves, calm. Laid beforehand.</p>
+                                <h3>Skin Damage and Restlessness in Autumn</h3>
+                                <p>Facial eczema injures the liver before the skin shows it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cups</h3>
-                                <p>Milk, lambs, fertility. They ought to survive.</p>
+                                <h3>Pale Eyelids and Weakness</h3>
+                                <p>Barber's pole worm can cause heavy blood loss in warm, moist weather.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Sway, Check</h2>
+      <h2>Diagnose, Treat<br>and Rebuild</h2>
       <p>
-        Hold the shelf.
+        Recovery is easier to manage in clear stages.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Build condition before the hard weeks.
+          Use an examination, blood sample or faecal egg count.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sway</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Support her while the vet's treating.
+          Follow the veterinary plan, including withholding periods.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Check</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Afterwards go over what's been cracked.
+          Provide good feed, shelter and one suitable supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Are They Standing On?</h2>
-                <p>A ewe with twins in a storm in September: whether she gets through was settled in June. An animal nutrition supplements manufacturer in Wellington's market puts cushions first: condition three by scanning, more for multiples, shelter belts, booster vaccines before lambing, feet.</p>
-                <p>If it does shake: sleepy sickness, staggers, milk fever in ewes, facial eczema in autumn with a liver that's burnt out. That's for a vet, straight away. For eczema you prevent with spore counts and zinc given at an exact rate, and zinc in excess is itself a poison, so never two sources at once.</p>
-                <p>Afterwards comes the inspection. What's broken? The liver? Blood, because of barber's pole worm up north? Then by advice and by the label something that helps with rebuilding: energy, vitamins, liver support, iron with proven anaemia. For days, and then look again.</p>
-                <p>Selenium, copper, cobalt: only by test. A vet knows what's been injected already.</p>
-                <p>They're feeds and not remedies. Whether they need registering there the importer asks.</p>
-                <p>It's swaying! The kitchen's got the hiccups. The uncle's standing in the doorway with eleven cups in his arms, he's saving them. Crash. Ten. Crash. The ewe, that's the nephew in a fleece hat, lies down in front of the stove, she's got twins in her and hasn't eaten since yesterday. And you're looking after cups! The grandmother's under the table with the girl, she's got the phone. The vet comes through the rain, that's sweet stuff first, right away, she says, and that's medicine. All night. In the morning the ground's still. Two lambs. She's standing on wobbly legs. Now let's see what's cracked, says the vet, and she goes over her with her hands. So: that bottle, for the energy, ten days, as it says. And next year? The grandmother's sawing up an old tyre. Cushions, she says. Better grass from June, a hedge, a needle before lambing. She puts bits of rubber under the dresser too. The uncle glues ten cups. An engineer had thought out those blocks at his desk, with pads of rubber he'd cut up himself. Many years later he was visiting friends at the other end of the country when the earth began to shake at night. Everybody ran out. He sat on the stairs with his hand on the wall. Come on! they shouted. In a moment, he said. I just want to know if she's nervous.</p>
-                <p>Cushions: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come after the quake. What have you laid down there?</p>
+                <h2>Nutritional Support After Illness and Stress</h2>
+                <p>Resistance to disease and bad weather is built months before a crisis. An animal nutrition supplements manufacturer in Wellington's market should first ask about body condition, scanning results, shelter and vaccination. A ewe carrying twins needs steady feeding through late pregnancy and a clostridial booster before lambing if the veterinary plan includes one. Bottles bought in the middle of a September storm cannot make up for a poor winter.</p>
+                <p>Facial eczema shows the limits of supplements. The damage comes from a fungal toxin on pasture in warm, humid weather, mainly in the North Island. Prevention uses spore counts, careful grazing and zinc at an exact rate worked out with a veterinarian. Zinc in excess is poisonous. The zinc in our mineral mixture is a normal nutrient level and must not be used as an eczema programme.</p>
+                <p>After such an illness, the vet may advise shade, a low-stress paddock and good quality feed. Liver support can be considered where the product label names the species and the importer has cleared the ingredients. It assists feeding during recovery and does not repair a badly damaged liver. Some animals will not be fit to keep, and a blood test helps with that decision.</p>
+                <p>Iron is useful when tests show a shortage or after heavy blood loss. It does not remove worms. Lambs should be drenched according to egg counts and veterinary advice, with a check that the drench has worked, because resistant parasites are a serious problem in New Zealand. Feeding for new blood comes after that.</p>
+                <p>Trace elements belong in the same careful discussion. Selenium, copper and cobalt shortages occur in parts of the country, but many animals have already been treated. A second dose based on guesswork can be fatal. Test results and the farm's treatment record should be on the table before any product is chosen.</p>
+                <p>The importer decides with the authorities how each item is classified. Oral nutrition products may be exempt from registration on conditions, or may need it, depending on ingredients and claims. Statements about curing or preventing disease should stay off the label.</p>
+                <p>For daily use, look at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are for a limited recovery period, followed by another check of the animal.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Wellington</h2>
-                <p>What was it, what's been treated, what has she had already this year? An animal nutrition supplements supplier in Wellington goes over the walls with that. Species, weight.</p>
-                <p>Clinics see farms in autumn for scanning and bloods. Animal nutrition supplements for spring could be decided on then, calmly.</p>
-                <p>Dark, cool, dry.</p>
-                <p>In the same cellar:</p>
+                <p>Please give the species, weight, diagnosis and treatment already used. An animal nutrition supplements supplier in Wellington can then state whether a product in the range is relevant and send its composition.</p>
+                <p>Clinics can plan their spring list when autumn blood and scanning results arrive. Animal nutrition supplements chosen at that time are matched to findings and not to an emergency.</p>
+                <p>Store bottles in a cool, dark, dry cupboard and note the opening date.</p>
+                <p>Related products for clinics:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might cushion <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Veterinary groups may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Wellington</h2>
-                <p>Oral nutrition products can fall under the same act as veterinary medicines there, or be exempt from registration on conditions. If you need an animal nutrition supplements exporter in Wellington, your importer asks which.</p>
-                <p>Well padded: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Swaying? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamins, iron salts and plant extracts can each raise a different import question. If you need an animal nutrition supplements exporter in Wellington, have the full ingredient list reviewed before discussing quantities.</p>
+                <p>Document preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Do you need composition data for a clinic? <a href="../contact-us.php" title="Contact Us">Request it here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My ewe's stopped eating before lambing. What now?</span>
+                        <span>My ewe has stopped eating before lambing. What should I do?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet at once. It may be sleepy sickness or a lack of calcium, and hours count.</p>
+                        <p>Call a vet at once. Pregnancy toxaemia or low calcium may be the cause, and a few hours can matter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give zinc against facial eczema from your mix?</span>
+                        <span>Can your mineral mixture protect against facial eczema?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. That needs an exact rate and plan. An animal nutrition supplements supplier in Wellington has to send you to a vet.</p>
+                        <p>No. That needs an exact zinc plan. An animal nutrition supplements supplier in Wellington should refer you to a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long do I support her afterwards?</span>
+                        <span>How long should recovery support continue?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The days on the label, then have her checked again. Don't just carry on.</p>
+                        <p>For the period on the label or as your vet advises. Then have the animal checked again.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply clinics?</span>
+                        <span>Can clinics buy from you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Wellington.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Wellington with the products you want reviewed.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My ewe's stopped eating before lambing. What now?",
+      "name": "My ewe has stopped eating before lambing. What should I do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet at once. It may be sleepy sickness or a lack of calcium, and hours count."
+        "text": "Call a vet at once. Pregnancy toxaemia or low calcium may be the cause, and a few hours can matter."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give zinc against facial eczema from your mix?",
+      "name": "Can your mineral mixture protect against facial eczema?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. That needs an exact rate and plan. An animal nutrition supplements supplier in Wellington has to send you to a vet."
+        "text": "No. That needs an exact zinc plan. An animal nutrition supplements supplier in Wellington should refer you to a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "How long do I support her afterwards?",
+      "name": "How long should recovery support continue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The days on the label, then have her checked again. Don't just carry on."
+        "text": "For the period on the label or as your vet advises. Then have the animal checked again."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply clinics?",
+      "name": "Can clinics buy from you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Wellington."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Wellington with the products you want reviewed."
       }
     }
   ]

@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">Across the Streets in the Suburbs by the Sea There's a Blue Line Painted, and Everybody Knows: If the Earth Shakes for a Long Time You Walk Up to There, and Then You're Safe</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for At-Risk Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Between a hedge and a letterbox, thick and blue, right across the tarmac. Below it perhaps the wave comes. Above it, no. School classes practise it, holding hands, with a teddy. You needn't go up the whole mountain. You just have to know where the line is, and set off in good time. For dairy farms, egg farms, vets, rural stores and importers that need a calcium liquid manufacturer in Wellington, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A New Zealand spring herd calves over a short period, often at night and in poor weather. Staff need a simple list showing which cows may need calcium and which need a vet. For vets, dairy farms, rural stores, egg producers and importers that need a calcium liquid manufacturer in Wellington, VARAH HEALTHCARE makes two Indian products, Calcium Gold and Calcium Xtrapower. Both combine calcium with phosphorus, vitamins D3 and B12 and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Up to the line, not up the mountain</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows chosen with a vet</li>
+                            <li><i class="fas fa-check"></i> For layers only if the label names them</li>
+                            <li><i class="fas fa-check"></i> Two strengths, 6000 mg and 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Tarmac With a Teddy</h2>
-                    <p class="vpro-science-desc">We're over it.</p>
+                    <h2 class="vpro-science-title">Cows to Watch at Calving</h2>
+                    <p class="vpro-science-desc">Prepare the list before the first calf arrives.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Long Shake</h3>
-                                <p>Calving. You don't wait and see then.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Older cows, Jerseys, very fat or thin cows and earlier milk fever cases.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Blue Line</h3>
-                                <p>The dose on the label. That's how far.</p>
+                                <h3>Suitable for Oral Use</h3>
+                                <p>Only a cow that stands, is alert and swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Below the Line</h3>
-                                <p>She's down. That's the vet's area now.</p>
+                                <h3>Veterinary Emergency</h3>
+                                <p>A cow that is down, cold or has a twisted neck.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Know,<br>Go, Stop</h2>
+      <h2>Mark, Check<br>and Record</h2>
       <p>
-        Hold hands.
+        A short routine works better on busy nights.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Know</h3>
+        <h3>Step 1: Mark</h3>
         <p>
-          Mark cows at risk before the season.
+          Use tail paint or a tag to show cows on the vet's risk list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Go</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Act right after calving, don't hesitate.
+          Make sure she is steady on her feet and drinks normally.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stop</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          At the label's line you're done.
+          Write down the cow number, amount and hour of each dose.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do You Know Where the Line Is?</h2>
-                <p>In August thirty calve in one night, it's pouring, and someone's pouring calcium into anything on four legs. A calcium liquid manufacturer in Wellington's market would like coloured tail paint, blue: that's a cow at risk. Fourth calving on, Jersey, fat or thin, down last year. She gets a dose, when she's calved, she's standing and swallowing. Then one more by the label. That's the line.</p>
-                <p>Many farms dust the colostrum mob with lime flour on the grass. Before calving that's wrong, afterwards it can be right, and magnesium before and after is what matters most. The vet or adviser sets the rates. Effluent paddocks are full of potassium, so don't put springers there.</p>
-                <p>If one's down, cold, with a bent neck: below the line. Under the skin or into the vein, that's done by a vet or on their instructions. Nothing down her throat.</p>
-                <p>Hens: oyster grit in the late afternoon, all year.</p>
-                <p>Calcium Gold: 6000 mg in 100 ml. Calcium Xtrapower: 3000 mg. With D3, B12, phosphorus and the two herbs Shatavari and Jivanti, and the border will want to know about those before anything else.</p>
-                <p>We're over it! The uncle's painted a line across the yard, he had eleven tins of blue, so there are eleven lines. Everybody's running. Which one? The cow, that's the aunt in a black and white sheet, calved ten minutes ago, she's trembling a bit. The uncle's pouring: up to the first, up to the second, up to the seventh! She's coughing, she's had enough. Stop, says the grandmother. She scrubs away ten. One's left, that's the one on the bottle, says the vet, she holds it up against the light: there. The girl's got a list, blue dot, that one, that one there, not her, not her. In the evening again to the same line. The others stand on the hill with hay and look on. Towards morning somebody's lying down after all, behind the hedge, cold. Nobody pours anything. The girl runs, the vet's there with a needle, slowly, quietly, and after a quarter of an hour there's a burp, and she's up. In one street the line ran right past an old man's gate. His house was just above it. When the drill was on he'd put a table out, with squash and biscuits. One night it really did shake, for a long time. They all came up in dressing gowns, a hundred people, in the dark. There was a light on. He was standing there in his pyjamas, buttering bread. No wave came. Nobody went home before breakfast.</p>
-                <p>Above the line: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid goes up to there. Who's got a blue dot?</p>
+                <h2>Calcium Management in Spring Herds</h2>
+                <p>Milk fever is common in older pasture cows because calving coincides with a sudden demand for calcium. A calcium liquid manufacturer in Wellington's market should explain that most prevention takes place before calving. Condition, feed and magnesium in the last weeks influence how well a cow releases calcium from her own bones. A bottle on the day supports only part of that process.</p>
+                <p>Springer cows should generally not receive extra calcium, including lime flour on pasture. Magnesium is the usual priority before calving, and calcium is added for the colostrum group afterwards if the adviser recommends it. Paddocks that receive dairy effluent can be high in potassium and are a poor choice for cows close to calving. A veterinarian or nutritionist should set the rates.</p>
+                <p>Oral calcium is meant for selected cows. After calving, look at the animal first. One that is up, bright and swallowing well can be given the labelled amount slowly, without lifting her head high. Repeat the dose only when the label or vet says so. Liquid forced into a weak cow can end up in her lungs.</p>
+                <p>A cow that is lying down and cannot rise needs a veterinarian, and nothing should be given by mouth. If possible, support her on her chest, sheltered from wind and rain. Calcium under the skin or into a vein is a veterinary procedure or is done under a vet's instructions, because calcium run too fast into a vein can stop the heart.</p>
+                <p>Ewes can also suffer from low calcium, often near lambing or after yarding. The signs resemble pregnancy toxaemia. They need a prompt veterinary opinion, and a product labelled for cows should not be used as a guess.</p>
+                <p>Egg farms should rely on complete layer feed and coarse shell grit, with the liquid reserved for short periods and only if the label names hens. The two products differ in strength: 6000 mg calcium per 100 ml in Calcium Gold, 3000 mg in Calcium Xtrapower. Each also contains phosphorus, vitamin D3, B12 and two herbs, Shatavari and Jivanti, which will need attention in the biosecurity review.</p>
+                <p>Plan daily feeding with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid is useful for the right cow at the right time, as one part of a written calving plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Wellington</h2>
-                <p>Calving spread, breed, which paddock the springers are in: a calcium liquid supplier in Wellington paints the line by that. For hens age, grit.</p>
-                <p>Clinics run calving evenings in June. Calcium liquid could be shown there with one cow and one line.</p>
-                <p>Cool, dark, frost-free.</p>
-                <p>In the same street:</p>
+                <p>Tell us how many cows calve, over which weeks, their breed and the number treated for milk fever last year. A calcium liquid supplier in Wellington can use this to suggest a strength, a pack and a realistic order quantity.</p>
+                <p>Vets can show the routine to farm staff before calving starts. Calcium liquid should be stored next to the risk list, with the clinic's telephone number on the wall.</p>
+                <p>Protect full and part-used containers from frost and heat.</p>
+                <p>Related pages for spring calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>A clinic label is possible through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Wellington</h2>
-                <p>It's possible that only a version without herbs gets past the border. If you need a calcium liquid exporter in Wellington, ask us for both compositions straight away.</p>
-                <p>Up the hill: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Over it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Plant ingredients may decide whether a formula can enter. If you need a calcium liquid exporter in Wellington, send the full composition for review first and ask us about a custom formula if the herbs are a difficulty.</p>
+                <p>Liquid packing is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>When does your herd start calving? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Should I treat all fresh cows?</span>
+                        <span>Should every fresh cow be treated?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Your vet decides by herd. Usually it's older ones, Jerseys and those with a history.</p>
+                        <p>Not automatically. Your vet can define the risk group, often older cows, Jerseys and earlier cases.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is lime flour good before calving?</span>
+                        <span>Is lime flour useful before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rule not. Before calving magnesium's in the foreground, calcium comes after it.</p>
+                        <p>Generally not. Extra calcium at that stage can work against the cow, while magnesium is usually the priority.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down in the paddock. The bottle?</span>
+                        <span>A cow is down in the paddock. Can I use the bottle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Wellington has to say: vet, and nothing by mouth.</p>
+                        <p>No. A calcium liquid supplier in Wellington must refer you to a vet, and nothing may be given by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Wellington.</p>
+                        <p>Between 500 ml and 20 litres per pack. Contact us as a calcium liquid exporter in Wellington with the number of cows on your risk list.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Should I treat all fresh cows?",
+      "name": "Should every fresh cow be treated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your vet decides by herd. Usually it's older ones, Jerseys and those with a history."
+        "text": "Not automatically. Your vet can define the risk group, often older cows, Jerseys and earlier cases."
       }
     },
     {
       "@type": "Question",
-      "name": "Is lime flour good before calving?",
+      "name": "Is lime flour useful before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rule not. Before calving magnesium's in the foreground, calcium comes after it."
+        "text": "Generally not. Extra calcium at that stage can work against the cow, while magnesium is usually the priority."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down in the paddock. The bottle?",
+      "name": "A cow is down in the paddock. Can I use the bottle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Wellington has to say: vet, and nothing by mouth."
+        "text": "No. A calcium liquid supplier in Wellington must refer you to a vet, and nothing may be given by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Wellington."
+        "text": "Between 500 ml and 20 litres per pack. Contact us as a calcium liquid exporter in Wellington with the number of cows on your risk list."
       }
     }
   ]

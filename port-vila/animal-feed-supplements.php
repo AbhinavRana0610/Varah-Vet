@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Port Vila | Varah";
-  $description = "Animal feed supplements from India for Port Vila importers, farm stores, beef, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements supplier in Port Vila: Varah Healthcare, India, makes cattle, goat, sheep and poultry products for importers and farms.";
   $keyword = "Animal feed supplements manufacturer in Port Vila,Animal feed supplements supplier in Port Vila,Animal feed supplements exporter in Port Vila,Third party manufacturing of animal feed supplements in Port Vila,Private label animal feed supplements in Port Vila,Veterinary feed supplements Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">Three Metres Under Water There Is a Post Office, With a Counter, a Postman in Fins, and Proper Opening Hours</p>
+                    <p class="vpro-product-subtitle">Supplements for Vanuatu Beef Plantations, Goat Keepers and Egg Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>You swim down holding your breath, a plastic postcard in your hand. A little yellow flag's up, so someone's in. He takes the card, looks at the address, and embosses it, because ink would run. Then he nods, bubbles, next please. A week or two later it's lying on a doormat in Norway, dry. For importers, farm stores and farms that need an animal feed supplements manufacturer in Port Vila, VARAH HEALTHCARE makes cattle, goat and poultry products at Saharanpur, India.</p>
+                        <p>Port Vila, on the island of Efate, is the capital of Vanuatu and a main centre for imported farm supplies. From here goods may travel again by small ship to other islands, so pack size and moisture protection matter. For importers, farm stores and producers that need an animal feed supplements manufacturer in Port Vila, VARAH HEALTHCARE makes cattle, goat, sheep and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, farm stores, co-ops and plantations</li>
                             <li><i class="fas fa-check"></i> For beef cattle, calves, goats, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, import permits checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Write it so that it survives the water</li>
+                            <li><i class="fas fa-check"></i> Packs suited to onward transport between islands</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Counter Below</h2>
-                    <p class="vpro-science-desc">Hold your breath.</p>
+                    <h2 class="vpro-science-title">Where Supplements May Be Needed</h2>
+                    <p class="vpro-science-desc">Pasture and records show whether a real gap exists.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Card</h3>
-                                <p>Your question. Short, waterproof.</p>
+                                <h3>Pasture Cattle</h3>
+                                <p>Minerals and salt may be enough when green forage is plentiful.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Address</h3>
-                                <p>Which animal, on which island.</p>
+                                <h3>Small Flocks</h3>
+                                <p>Fresh complete feed matters more than several extra additives.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Embossed Stamp</h3>
-                                <p>A label that no rain can wash off.</p>
+                                <h3>After Severe Weather</h3>
+                                <p>Animals need water, safe forage and shelter before concentrates.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Write,<br>Dive, Stamp</h2>
+      <h2>Plan an Island<br>Order</h2>
       <p>
-        One breath.
+        Small quantities still need full preparation.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Write</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Put the problem in two lines.
+          Name the animals, islands, present feed and expected monthly use.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dive</h3>
+        <h3>Step 2: Permit</h3>
         <p>
-          Go down to the real cause.
+          The importer obtains biosecurity conditions for each product.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stamp</h3>
+        <h3>Step 3: Pack</h3>
         <p>
-          Confirm animal, dose and days.
+          Choose sealed units that can be carried, stored and used on time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Can You Say It in One Breath?</h2>
-                <p>Whoever's got to hold his breath doesn't tell long stories. An animal feed supplements manufacturer in Port Vila's market likes that kind of post: thirty steers under palms, thin since August, no trough. Or: two hundred layers, thin shells, feed's come by boat. More isn't needed for a first answer.</p>
-                <p>The country's got eighty islands and good beef, grown on grass, which is known for it. That's worth protecting. A lot of herds need nothing but pasture, water and minerals, and we'll say so. Alongside there are layer farms near town, goats on the dry side, village hens everywhere. Pigs, with their tusks, have a rank of their own here. None of our labels is meant for them.</p>
-                <p>The importer clears it with the biosecurity office: permit, conditions, certificates, what's valid for cultures, plant powders, animal ingredients. Anyone who sells beef abroad also asks his buyer what the cattle may be given.</p>
-                <p>We send composition, specification and an analysis for each batch.</p>
-                <p>Sick animals: livestock officer, vet, not a parcel from us.</p>
-                <p>Post something. The rain barrel's the sea, at the bottom sits a garden gnome with a rubber stamp round his neck, that's the postman, and everybody's allowed one go. The uncle takes a deep breath, puts his head in, and begins: so it was like this, last year, when my brother-in-law... Blub blub blub. He comes up, purple. The gnome hasn't understood a word. Shorter, says the girl. The nephew writes his with a waxed pencil on a yoghurt lid: cow thin. In he goes. The gnome looks at it. Which cow? Up again, air. Under it he writes: ten, no salt, three months of dry grass. Down. Now the vet, who's holding the gnome's hand under the water, turns the lid over and presses the stamp on: minerals, one scoop, each day, not for hens. He comes up with it, it's dripping, and you can still read every letter. The uncle wants another try. He practises. In the end his whole brother-in-law fits into six words, and nothing's missing. Off the coast here the real postman's got a tank on his back. He says fish are the worst customers. They come right up to the counter, look at you for a long time with their mouths open, and then they haven't got a stamp.</p>
-                <p>Often in the post: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements need an address. What's on your yoghurt lid?</p>
+                <h2>Useful Supplements for Farms Across Vanuatu</h2>
+                <p>Vanuatu is known for beef raised on pasture, often on land shared with coconut palms. Many of these cattle need good grazing, clean water and minerals more than a long list of products. An animal feed supplements manufacturer in Port Vila's market should be willing to say when a supplement is unnecessary. Money may be better spent on fencing, legume seed or an additional water trough.</p>
+                <p>Biosecurity Vanuatu and any other competent authority must be consulted by the importer before goods are ordered. Questions may concern herbs, lactobacillus, yeast, animal-derived ingredients, certificates and pallets. A product that is sold in India is not automatically allowed to enter. Varah can provide the specification and ingredient information needed for the enquiry.</p>
+                <p>Producers who supply beef for export have another check to make. Their buyer may keep a list of permitted feeds and records. Show the full composition to that buyer before use, especially if cattle are part of an organic or special pasture programme. Do not rely on a front label or a verbal assurance.</p>
+                <p>The country has more than 80 islands, and transport to an outer island can be irregular. Order according to real use and keep a modest reserve. Pack units should be manageable on a small vessel and protected from salt spray. Mark every carton with the product, batch and expiry date so that opened loads can still be identified.</p>
+                <p>Heat and humidity shorten the life of vitamins once a pack has been opened. Use a dry store with a raised floor, shade and air movement. Avoid moving powder into an unmarked drum. If a smaller container is needed, buy a suitable small pack with its own label and directions.</p>
+                <p>Animals with fever, nerve signs, severe diarrhoea or sudden collapse need a veterinarian or livestock officer. Keep movement to a minimum while help is arranged. Supplements can support nutrition after a cause has been found, but they do not treat infectious disease and should not cover its signs.</p>
+                <p>Beef producers can compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while egg farms may begin at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements should be chosen for one confirmed need and stopped or changed when that need has passed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Port Vila</h2>
-                <p>Six words are enough for an animal feed supplements supplier in Port Vila: animal, number, feed, month, island, importer.</p>
-                <p>Stores on outer islands get their goods by coastal ship, sometimes a month apart. Animal feed supplements for them must be able to wait and to get wet.</p>
-                <p>Pictures on the pack help in every language.</p>
-                <p>In the postbag:</p>
+                <p>An animal feed supplements supplier in Port Vila should be told which islands will receive the goods, how they will travel and how long each store takes to sell a carton.</p>
+                <p>Co-operatives can collect small orders before contacting the importer. Animal feed supplements for several farms may then be packed under one plan while keeping each unit sealed.</p>
+                <p>Check cartons for salt water before accepting delivery.</p>
+                <p>Ranges for pasture and poultry farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>Your own postmark comes with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Stores with regular sales can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own product label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Port Vila</h2>
-                <p>Everything's made and tested in India. An authorised importer brings it in. If you need an animal feed supplements exporter in Port Vila, begin with a small mixed order, once the permit's there.</p>
-                <p>Forwarded to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Blub? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>All goods are prepared in India for the authorised buyer. If you need an animal feed supplements exporter in Port Vila, send the import conditions, quantity and final island before asking for a complete quotation.</p>
+                <p>Our page on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a> explains the sequence.</p>
+                <p>Contact us through <a href="../contact-us.php" title="Contact Us">this enquiry page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you manufacture in Vanuatu?</span>
+                        <span>Does Varah manufacture in Vanuatu?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. The manufacturing site is Pilkhani, Saharanpur, Uttar Pradesh, India. Varah has no branch or stock in Vanuatu.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do grass-fed cattle need supplements at all?</span>
+                        <span>Do pasture-fed cattle always need supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often only minerals and salt, sometimes nothing. An animal feed supplements supplier in Port Vila should tell you so.</p>
+                        <p>No. Good pasture, water and minerals may be sufficient. An animal feed supplements supplier in Port Vila should first ask for evidence of a shortage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have products for pigs?</span>
+                        <span>Can the products be used for pigs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Pigs are not on our labels here.</p>
+                        <p>Only where the particular label names pigs. Mineral mixture is for ruminants, and the growth liquid is for poultry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you serve outer islands?</span>
+                        <span>Can goods be supplied to outer islands?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Your importer sends goods on. Contact us as an animal feed supplements exporter in Port Vila and we pack for two sea trips.</p>
+                        <p>The importer arranges local distribution. As an animal feed supplements exporter in Port Vila's market, we can discuss packing for a second sea journey.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you manufacture in Vanuatu?",
+      "name": "Does Varah manufacture in Vanuatu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. The manufacturing site is Pilkhani, Saharanpur, Uttar Pradesh, India. Varah has no branch or stock in Vanuatu."
       }
     },
     {
       "@type": "Question",
-      "name": "Do grass-fed cattle need supplements at all?",
+      "name": "Do pasture-fed cattle always need supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often only minerals and salt, sometimes nothing. An animal feed supplements supplier in Port Vila should tell you so."
+        "text": "No. Good pasture, water and minerals may be sufficient. An animal feed supplements supplier in Port Vila should first ask for evidence of a shortage."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have products for pigs?",
+      "name": "Can the products be used for pigs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Pigs are not on our labels here."
+        "text": "Only where the particular label names pigs. Mineral mixture is for ruminants, and the growth liquid is for poultry."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you serve outer islands?",
+      "name": "Can goods be supplied to outer islands?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your importer sends goods on. Contact us as an animal feed supplements exporter in Port Vila and we pack for two sea trips."
+        "text": "The importer arranges local distribution. As an animal feed supplements exporter in Port Vila's market, we can discuss packing for a second sea journey."
       }
     }
   ]

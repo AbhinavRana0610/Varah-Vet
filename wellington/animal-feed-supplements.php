@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Wellington | Varah";
-  $description = "Animal feed supplements from India for Wellington importers, rural stores, dairy, beef, sheep, goat and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Wellington importers, rural stores, dairy, beef, sheep, goat and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Wellington,Animal feed supplements supplier in Wellington,Animal feed supplements exporter in Wellington,Third party manufacturing of animal feed supplements in Wellington,Private label animal feed supplements in Wellington,Veterinary feed supplements Wellington";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">The Hills Are So Steep That Hundreds of Houses Have Got a Little Cable Car of Their Own From the Garage up to the Front Door, for Grandmother, the Shopping and the Dog</p>
+                    <p class="vpro-product-subtitle">Cattle, Sheep, Goat and Poultry Products for New Zealand's Pasture Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>A box on a rail, a button, a hum. The milk's going up, and the postman's sending a parcel. On moving day the sofa rode by itself, with a lamp on it. Every one of those things has a plate on the wall: maximum two persons. If you put the freezer in along with uncle it stops halfway, in the ferns, in the wind. For importers, rural stores and farms that need an animal feed supplements manufacturer in Wellington, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Most New Zealand livestock live on grazed pasture, so a supplement has a narrow job: to fill a gap that a feed test, blood test or body condition check has already shown. For importers, rural stores and farms that need an animal feed supplements manufacturer in Wellington, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India. Biosecurity clearance and any import permit come before the first order.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, rural stores, mills and co-ops</li>
+                            <li><i class="fas fa-check"></i> For importers, rural stores, feed mills and co-ops</li>
                             <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Maximum two persons. Choose</li>
+                            <li><i class="fas fa-check"></i> Made in India, with entry rules checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Composition and batch data for the import review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Rail Above the Ferns</h2>
-                    <p class="vpro-science-desc">Hmmm.</p>
+                    <h2 class="vpro-science-title">Know What Stock Already Receive</h2>
+                    <p class="vpro-science-desc">Pasture animals often get trace elements from several sources.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rail</h3>
-                                <p>Pasture. Everything here runs on grass.</p>
+                                <h3>Pasture</h3>
+                                <p>Good ryegrass and clover meet much of the need for energy and protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Plate</h3>
-                                <p>A limit. Every trace element's got one.</p>
+                                <h3>Existing Treatments</h3>
+                                <p>Drenches, injections, boluses, licks and fertiliser may already contain trace elements.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>A supplement. Small, sent up with a purpose.</p>
+                                <h3>The Remaining Gap</h3>
+                                <p>What is still short is often one nutrient in one season.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Load,<br>Press, Rise</h2>
+      <h2>Test, Add Up<br>and Decide</h2>
       <p>
-        Not the freezer.
+        Three steps keep a supplement useful and safe.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Load</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Choose the one or two things that count.
+          Ask a vet for blood or liver samples and take a herbage test.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Press</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Start when stock really need them.
+          List every product the animals have had since autumn.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rise</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Watch the climb, and unload at the top.
+          Choose one item for the gap and set a review date.
         </p>
       </div>
     </div>
@@ -198,13 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Really Got to Go Up?</h2>
-                <p>Drench with selenium, pour-on with copper, a bullet with cobalt, a lick, fertiliser with trace elements in it: that's a very full cable car. An animal feed supplements manufacturer in Wellington's market would like to see what's riding already before anything's put on top. Selenium twice, copper twice, and she's stuck in the ferns, or dead.</p>
-                <p>So blood or liver samples through the vet, a herbage test, and a list of everything that's gone into them since autumn. Most of the feed's grass here, and good grass does most things by itself. What's left over's often one element, at one time of year.</p>
-                <p>The country guards its borders closely, for farming depends on it. Before anything comes in the importer finds out from the ministry whether there's an import standard for this item, whether it has to be registered, what about ingredients from plants and animals. We've got no clearance and don't claim one.</p>
-                <p>Horses, deer, alpacas, pigs, dogs, bees: they aren't on our labels.</p>
-                <p>Hmmm. Up to the house goes a box on a rail, the uncle built it, from a bathtub. He's loaded: the freezer, eleven sacks, the piano, himself. On top the sheep, that's the nephew in a fleece hat, is holding on tight. Button. Hmm... clonk. They're hanging in the ferns, it's blowing, the piano's playing by itself. What's got to go up? calls the grandmother from above. Everything! What have you had this year already? she asks the sheep. He counts on his hooves: the drench, the one behind the ear, the capsule. The girl's writing. The vet's got the blood results: there's enough of that one, plenty of that. This one's missing. One. So everybody out, freezer, piano, uncle, down the steps. In the bathtub there's one small tin and the sheep. Hmmm, all the way to the top. The uncle comes on foot, he's got ferns in his hair. An old man's legs wouldn't do the hundred and sixty steps any more, and he'd never wanted one of those contraptions. His neighbour built his own, and somehow the rail turned out so that it stopped at both doors. A miscalculation, he said. In the evenings there was sometimes a plate in it, going up, with foil on, still warm, and sometimes one coming down, washed.</p>
-                <p>Room for one: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are the milk and not the piano. What's riding up already?</p>
+                <h2>Choosing Supplements for Farms in the Lower North Island and Beyond</h2>
+                <p>Wellington is a buying and administrative centre, while the stock are in the Wairarapa, Horowhenua and farther north and south. An animal feed supplements manufacturer in Wellington's market should therefore ask which district the goods are meant for. A Wairarapa sheep and beef farm that dries out in January has different needs from a wetter dairy farm on the west coast, even though both depend on ryegrass and clover for most of the year.</p>
+                <p>Biosecurity is the first commercial question. The importer asks the Ministry for Primary Industries whether an import health standard covers the item, whether a permit is needed and what treatment or certificates are required. A separate check decides if the product must be registered or can be sold under an exemption. Varah holds no New Zealand approval and does not claim one, so no order should be placed before these answers are in writing.</p>
+                <p>Selenium and copper need special care. Many farms already supply them by drench, injection, bolus or fertiliser, and a second source can poison stock. Sheep are the most sensitive to copper. Before a new mineral goes on the shelf, staff should ask what the animals have received this year and send doubtful cases to a veterinarian.</p>
+                <p>The farming calendar runs opposite to India's. Cows and ewes in the lower North Island mainly calve and lamb between late winter and spring, mating follows, and feed is often short again in late summer. An importer who starts the ingredient review early in the year has a better chance of having stock ready for spring than one who begins in July.</p>
+                <p>A short range is easier to clear and to explain. One ruminant mineral, one rumen product and one or two poultry items cover the most common enquiries. Each needs its own ingredient review, so a list of twenty products means twenty sets of questions. Further lines can follow once the first ones have been accepted.</p>
+                <p>Supplements do not replace pasture. If cows are thin because the paddocks are bare, they need silage, hay, meal or a lower stocking rate. If animals are ill, they need a diagnosis. Rural stores that say this openly keep the trust of their customers.</p>
+                <p>Compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant feeding, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen and stress support and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal feed supplements are worth their cost on pasture farms when a test shows the need and the dose is measured.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -222,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Wellington</h2>
-                <p>Blood test, list of treatments, head: an animal feed supplements supplier in Wellington looks in the bathtub first. Species, season, importer.</p>
-                <p>Rural stores keep records of who's bought what. Animal feed supplements with the same element in them twice would be spotted at the till.</p>
-                <p>Dry, dated, off the floor.</p>
-                <p>On the same rail:</p>
+                <p>Send the species, district, season, expected yearly quantity and importer's name. An animal feed supplements supplier in Wellington can then point to the few products that fit and provide their composition.</p>
+                <p>Stores that sell to both commercial farms and lifestyle blocks need clear pack directions. Animal feed supplements for six sheep and for six hundred cows cannot carry the same instructions.</p>
+                <p>Keep bags off the floor, dry and away from rodents.</p>
+                <p>Compare products by purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -234,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your name on the button: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Rural retailers can also ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Wellington</h2>
-                <p>Our goods come from a single site in India, with tests for every batch. If you need an animal feed supplements exporter in Wellington, the border question comes first, before samples too.</p>
-                <p>Down to the garage: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Two persons? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>All goods are produced and batch tested in India. If you need an animal feed supplements exporter in Wellington, let your importer settle the biosecurity question before samples are sent, because samples may also need clearance.</p>
+                <p>The working order is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which stock and district do you supply? <a href="../contact-us.php" title="Contact Us">Send us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -273,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My stock get a drench with selenium. Can I add a mineral?</span>
+                        <span>My stock already get selenium in a drench. Can I add a mineral?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only once the vet's added everything up. Too much selenium's deadly.</p>
+                        <p>Ask your vet to add up every source first. Too much selenium can kill animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does stock on good pasture need?</span>
+                        <span>Do animals on good pasture need a supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often very little. An animal feed supplements supplier in Wellington should ask for a test before selling.</p>
+                        <p>Often they need very little. An animal feed supplements supplier in Wellington should ask for test results before recommending one.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quote?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Wellington with those.</p>
+                        <p>Species, product, yearly volume, pack size and importer. Contact us as an animal feed supplements exporter in Wellington with these details.</p>
                     </div>
                 </div>
             </div>
@@ -320,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "My stock get a drench with selenium. Can I add a mineral?",
+      "name": "My stock already get selenium in a drench. Can I add a mineral?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only once the vet's added everything up. Too much selenium's deadly."
+        "text": "Ask your vet to add up every source first. Too much selenium can kill animals."
       }
     },
     {
       "@type": "Question",
-      "name": "What does stock on good pasture need?",
+      "name": "Do animals on good pasture need a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often very little. An animal feed supplements supplier in Wellington should ask for a test before selling."
+        "text": "Often they need very little. An animal feed supplements supplier in Wellington should ask for test results before recommending one."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quote?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Wellington with those."
+        "text": "Species, product, yearly volume, pack size and importer. Contact us as an animal feed supplements exporter in Wellington with these details."
       }
     }
   ]

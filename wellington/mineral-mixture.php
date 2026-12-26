@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Wellington | Varah Healthcare";
-  $description = "Mineral mixture from India for Wellington dairy, beef, sheep and goat farms, co-ops, rural stores and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Wellington dairy, beef, sheep and goat farms and importers from Varah Healthcare: calcium, phosphorus, zinc, vitamins.";
   $keyword = "Mineral Mixture manufacturer in Wellington,Mineral Mixture supplier in Wellington,Mineral Mixture exporter in Wellington,Third party manufacturing of mineral mixture in Wellington,Private label mineral mixture in Wellington";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">On the Best-Looking Grass in the Country Sheep Once Starved With Full Bellies, for Decades Nobody Knew Why, and What Was Missing Weighed Less Than a Grain of Dust</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Pasture, Crop and Silage Feeding</p>
 
                     <div class="vpro-product-features">
-                        <p>Knee-high, green, volcanic soil. After a few months they stood there like shadows. The farmers called it bush sickness and drove them somewhere else, and they got better. Iron, people thought, and sometimes that worked and sometimes it didn't. In the end somebody noticed that the iron that worked was dirty. In the dirt was cobalt. For dairy, beef, sheep and goat farms, co-ops, rural stores and importers that need a mineral mixture manufacturer in Wellington, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral levels in New Zealand pasture vary with soil, fertiliser and season. A supplement is worthwhile when tests show a shortage and the animals can be given a measured amount. For dairy, beef, sheep and goat farms, rural stores, feed mills and importers that need a mineral mixture manufacturer in Wellington, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For ryegrass, clover, crops, silage, maize and meal</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Green isn't the same as complete</li>
+                            <li><i class="fas fa-check"></i> For pasture, winter crops, silage, hay and meal</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
+                            <li><i class="fas fa-check"></i> Custom formulas can be discussed after testing</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Knee-High Grass Among Shadows</h2>
-                    <p class="vpro-science-desc">But it's so green!</p>
+                    <h2 class="vpro-science-title">Minerals to Check in New Zealand</h2>
+                    <p class="vpro-science-desc">Local history and tests belong together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Full Belly</h3>
-                                <p>It tells you nothing about traces.</p>
+                                <h3>Selenium and Cobalt</h3>
+                                <p>Low in several districts and often supplied by other means.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dirty Iron</h3>
-                                <p>Look at what really worked, and why.</p>
+                                <h3>Copper</h3>
+                                <p>Short in some cattle, yet dangerous to sheep in excess.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grain of Dust</h3>
-                                <p>A trace. Too little's bad, so is too much.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Low in fodder beet, so long winter feeding needs a review.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Doubt,<br>Test, Trace</h2>
+      <h2>Sample, Calculate<br>and Feed</h2>
       <p>
-        It was the dirt.
+        Work from results, not from habit.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Doubt</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Don't trust the colour of the grass.
+          Test herbage and blood or liver as the vet advises.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Take blood, liver and herbage samples.
+          Add fertiliser, drench, bolus, meal and mineral together.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Trace</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Give the missing element at a set rate.
+          Give the measured amount where every animal can reach it.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Missing From Your Green?</h2>
-                <p>The story's old, and still worth telling, since soils there haven't changed: cobalt's low in places, selenium in many, copper too, particularly where there's molybdenum. A mineral mixture manufacturer in Wellington's market tells you first what ours isn't. It isn't a cobalt or selenium cure. It's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, with vitamins and lactobacillus.</p>
-                <p>Whom does it suit? Animals that get something in a trough each day: goats in a shed, calves on meal, cows on lots of maize, which lacks calcium and sodium. In general 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats, sheep. Hill sheep that nobody sees for a month need another way, a drench, a capsule, topdressing, ask your vet.</p>
-                <p>Before calving no extra calcium, but magnesium. During the eczema season zinc's given at a set rate, so count ours in, and don't use it instead.</p>
-                <p>Sheep and copper: tests first, always.</p>
-                <p>Horses, deer, hens, pigs: no.</p>
-                <p>But it's so green! The uncle's lying in the meadow, he's put a bit in his mouth himself. The sheep, that's the nephew in a fleece hat, is standing next to him like a coat hanger. Eat! says the uncle, eleven hours a day, more! He's eating. He's getting thinner. The grandmother looks at the grass. She looks at the sheep. She walks across to the neighbour's, there it's yellow, and there stands a fat one. What's over there that isn't here? The girl's got a bag, she picks some from each, she writes on it. The vet draws blood. For two weeks everybody's guessing. Then a piece of paper comes. A grain of dust, says the vet, look, that's how much, and she shows them her fingertip, there's nothing on it. He gets that, in a drench, measured, that's from her cupboard, not from our tin. And the goat in the shed over there, who's fed on maize, she's to have our tin, a spoon a day. In a month the nephew's hat's too small. The uncle's licking his fingertip. A man had spent his life looking for that sickness, he'd boiled a mountain of ore in a shed, sorted it, weighed it. When he'd found it he drove out to a farm where he'd been as a young man, and where they'd had to kill all of them. The old farmer was leaning on the gate. He didn't say anything about it. He opened the gate. They're yours to count, he said.</p>
-                <p>Crops: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Thin ones: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's for those who eat from a trough. What's in your bag?</p>
+                <h2>Matching Minerals to Pasture and Season</h2>
+                <p>A shortage in one valley may not exist in the next. A mineral mixture manufacturer in Wellington's market should ask for herbage or blood results before suggesting an amount. Fertiliser with selenium or cobalt, trace element boluses and mineralised drenches are widely used in New Zealand, so the label of a new product tells only part of the story. The total from every source is what the animal receives.</p>
+                <p>Our standard product lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General guidance is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. A nutritionist should compare these amounts with pasture, crop and meal before feeding begins.</p>
+                <p>The mixture does not list magnesium, selenium, cobalt or copper among its main values. It is therefore not a programme against grass staggers, white muscle disease or bush sickness. Its zinc level is nutritional and does not protect against facial eczema. Farms with those risks need a separate plan from a veterinarian.</p>
+                <p>Calcium is helpful in milk but can be unsuitable just before calving. Dry cows in their last weeks should normally receive a different mineral plan, with magnesium as the usual focus. After calving the ration can be reviewed again. Keep bags for springers and milking cows clearly apart, so that a relief milker does not confuse them.</p>
+                <p>Feeding method decides whether the product works. It can be mixed with meal, spread on silage or offered to housed goats in a trough. Loose powder in an open paddock is soon lost to wind and rain. Hill country sheep that are seldom handled may be better served by another form of supplementation chosen with the vet.</p>
+                <p>Lactobacillus is a live culture, and the importer has to ask whether that strain is acceptable at the border. A formula without it can be discussed. The source of phosphorus should also be declared, because material of animal origin raises further rules.</p>
+                <p>Crop and rumen support is found under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, recovery items under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cow products under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture earns its place when it answers a tested shortage without repeating what stock already receive.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For trough-fed stock on grass, maize and meal</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Wellington</h2>
-                <p>Blood and herbage tests, trough or no trough: a mineral mixture supplier in Wellington looks at those before the colour. Species, head.</p>
-                <p>Stores have maps of which soils lack what. Mineral mixture belongs beside them with a note: for daily feeders.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>On the same grass:</p>
+                <p>Please provide species, head count, main feed, test results and other mineral treatments. A mineral mixture supplier in Wellington can then compare the standard formula with a custom one.</p>
+                <p>Dairy goat farms can feed measured amounts easily, while extensive sheep farms cannot. Mineral mixture should be offered to customers who have a trough, feed pad or mixer.</p>
+                <p>Reseal bags quickly, because damp air makes minerals cake.</p>
+                <p>Products to consider with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might trace <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Wellington</h2>
-                <p>A blend with cobalt and selenium at rates for there could be looked at, but then it needs checking all over again. If you need a mineral mixture exporter in Wellington, bring the vet's figures.</p>
-                <p>In the bag: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>So green? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The live culture, vitamins and phosphate source are the likely points in an import review. If you need a mineral mixture exporter in Wellington, ask us for these details before requesting a final quotation.</p>
+                <p>The document sequence is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have herbage or blood results? <a href="../contact-us.php" title="Contact Us">Share them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there cobalt in your mixture?</span>
+                        <span>Does the mixture prevent grass staggers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It isn't among our listed main values. If your sheep need cobalt ask your vet for a proven way.</p>
+                        <p>No. Staggers is linked to low magnesium and needs its own programme from a vet or adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it suit sheep out on the hills?</span>
+                        <span>Can sheep have it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if they eat from a trough every day. A mineral mixture supplier in Wellington should tell you honestly.</p>
+                        <p>Only after a copper check of the batch and all other feeds. The general guide for sheep is 20 to 25 grams a day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use it in the facial eczema season?</span>
+                        <span>Can the lactobacillus be left out?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Count its zinc in, and leave the eczema programme to your vet. Never double up.</p>
+                        <p>A formula without it can be discussed. A mineral mixture supplier in Wellington should offer that question early in the review.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for sixty goats a month?</span>
+                        <span>How much do 100 dairy cows need each month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 36 to 45 kilos by the general guide. Contact us as a mineral mixture exporter in Wellington.</p>
+                        <p>About 120 to 150 kilos by the general guide. Contact us as a mineral mixture exporter in Wellington with your ration.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there cobalt in your mixture?",
+      "name": "Does the mixture prevent grass staggers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It isn't among our listed main values. If your sheep need cobalt ask your vet for a proven way."
+        "text": "No. Staggers is linked to low magnesium and needs its own programme from a vet or adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it suit sheep out on the hills?",
+      "name": "Can sheep have it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if they eat from a trough every day. A mineral mixture supplier in Wellington should tell you honestly."
+        "text": "Only after a copper check of the batch and all other feeds. The general guide for sheep is 20 to 25 grams a day."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use it in the facial eczema season?",
+      "name": "Can the lactobacillus be left out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Count its zinc in, and leave the eczema programme to your vet. Never double up."
+        "text": "A formula without it can be discussed. A mineral mixture supplier in Wellington should offer that question early in the review."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for sixty goats a month?",
+      "name": "How much do 100 dairy cows need each month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 36 to 45 kilos by the general guide. Contact us as a mineral mixture exporter in Wellington."
+        "text": "About 120 to 150 kilos by the general guide. Contact us as a mineral mixture exporter in Wellington with your ration."
       }
     }
   ]

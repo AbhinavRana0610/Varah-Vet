@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Port Vila | Varah Healthcare";
-  $description = "Calcium liquid from India for Port Vila egg farms, dairy keepers, vets, farm stores and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Port Vila: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for egg farms, dairy keepers and vets.";
   $keyword = "Calcium Liquid manufacturer in Port Vila,Calcium Liquid supplier in Port Vila,Calcium Liquid exporter in Port Vila,Third party manufacturing of calcium liquid in Port Vila,Private label calcium liquid in Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">From a Tower of Branches He Dives Head First, With Two Vines at His Ankles, and His Hair Is to Brush the Earth</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Egg Producers and Dairy Keepers</p>
 
                     <div class="vpro-product-features">
-                        <p>Thirty metres high, tied together without a nail. An old man has chosen the vines, for each jumper his own, by weight, by height, by how much sap there is in them. A hand too long and it's over. A hand too short and he swings into the frame. Beneath they've been digging the soil till it's loose. Then he claps. For egg farms, dairy keepers, vets, stores and importers that need a calcium liquid manufacturer in Port Vila, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Small egg farms near Port Vila need fresh layer feed, cool birds and a dependable source of coarse calcium. Dairy keepers face a different question around calving, when only selected cows may need support. For farms, vets, stores and importers that need a calcium liquid manufacturer in Port Vila, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> The length is measured beforehand</li>
+                            <li><i class="fas fa-check"></i> Product strength chosen by label and advice</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Foot of the Tower</h2>
-                    <p class="vpro-science-desc">Is the soil loose?</p>
+                    <h2 class="vpro-science-title">Choose by Animal and Situation</h2>
+                    <p class="vpro-science-desc">A higher figure is not automatically the better choice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tower</h3>
-                                <p>Bones. Built up over months.</p>
+                                <h3>Egg Flock</h3>
+                                <p>Begin with complete feed, grit, water, shade and light.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Vine</h3>
-                                <p>Reserves. Neither short nor dry.</p>
+                                <h3>Standing Dairy Cow</h3>
+                                <p>Use oral support only when it fits the calving plan.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Loose Earth</h3>
-                                <p>A liquid. For a softer landing.</p>
+                                <h3>Cow Unable to Rise</h3>
+                                <p>Obtain veterinary help and do not offer liquid by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Choose,<br>Measure, Loosen</h2>
+      <h2>Prepare the<br>Correct Dose</h2>
       <p>
-        Then he claps.
+        The label is the reference for every use.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Choose</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          Which animal is really at risk?
+          Confirm species, product strength, body weight or bird number.
         </p>
       </div>
 
@@ -175,7 +175,7 @@
         </div>
         <h3>Step 2: Measure</h3>
         <p>
-          Dose by label, not by courage.
+          Use a marked container and the stated amount of clean water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Loosen</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Prepare the days round the jump.
+          Record the last day and clean all equipment afterwards.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Long Is Your Vine?</h2>
-                <p>Nobody measures it during the fall. A calcium liquid manufacturer in Port Vila's market is often asked at that very moment: she's down, what now? Now the vet, with an infusion. A bottle by mouth would be dangerous, since she can't swallow properly.</p>
-                <p>Before that there's a lot to do. In the dry weeks not too fat, not too much potassium from slurry grass, magnesium. The vet writes down who's at risk: older cows with a lot of milk, those who've been down before. For them a dose by mouth, standing, swallowing, at the time on the label. Beef cows under palms almost never need one.</p>
-                <p>More often it's about hens. Coarse grit in the afternoon, coral limestone's suitable if it's clean and has the right size. Fresh layer feed, for a bag that's come by two ships may be old. Shade, wind, cool water.</p>
-                <p>For a hot week the liquid can back up the shells, by the poultry label, and then that's it.</p>
-                <p>6000 mg in 100 ml is what Calcium Gold has, and Calcium Xtrapower 3000 mg. D3, B12, phosphorus, Shatavari and Jivanti are in both. The importer clears plants, species and permit.</p>
-                <p>Measure. On the climbing frame stands the nephew with two dressing-gown cords round his ankles, and down below there are eleven cushions. He wants to go. Clap, clap! Halt, says the grandmother, and holds a cord against him, once up, once down, lets it swing. Too long, by one nose. She cuts it. How heavy are you today? He's had pancakes. She cuts off another finger's width. The uncle's lying on the cushions, trying them out: soft, soft, ouch. There's a toy car under it. That's the week before calving, says the girl, somebody's put her on the best grass by the slurry tank. Take it out. Shake up the cushions. And that small one at the front, just where his nose'll come down? The vet lays it out exactly, it's flat, the size of a hand: two doses, twelve hours apart, for this one here, she's in her fifth calving. For the little girl who wants to jump from the first step there isn't one, she doesn't need it. She sulks. Now, clap, clap. He lets himself fall, everybody breathes in, the cords go tight, ffft, and his fringe brushes the smallest cushion. Exactly. The first to jump, they say, was a woman who was running away from her husband. He followed her up the tree. She'd tied something round her ankles and hadn't mentioned it.</p>
-                <p>Loose earth's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the small cushion at the front. Who's measured her?</p>
+                <h2>Layer Shells, Calving and Correct Calcium Use</h2>
+                <p>When cracked eggs increase, count them by flock and by collection time. A calcium liquid manufacturer in Port Vila's market should first ask whether the birds are eating the correct layer feed. Broken shells can also come from rough nests, late collection or old hens. A liquid will not repair these management problems.</p>
+                <p>Clean, dry coral limestone or shell in suitable coarse pieces may be used where its collection is allowed. Rinse away salt and reject dirty or fine powdery material. Offer grit separately so hens can take it as shells are formed. Complete feed must continue to provide phosphorus, vitamin D3, protein and energy.</p>
+                <p>Hot, humid weather reduces feed intake. Provide a high, shaded roof, open sides and drinkers that do not stand in the sun. A calcium product may support hens for a short labelled period, provided the rest of the diet has been checked. Too much calcium for young pullets or non-laying birds can be harmful.</p>
+                <p>Dairy cows need planning in the weeks before calving. Do not give a calcium-rich supplement routinely to a dry cow without advice. A veterinarian can select cows at risk by age, yield and past milk fever. Oral use is limited to an animal that stands and swallows, with the amount given slowly.</p>
+                <p>If a cow lies down, trembles, bends her neck or becomes cold, call for help at once. Support her on her breastbone if safe and keep her shaded and dry. Do not pour anything into her mouth, even if she received a dose earlier. The animal needs an examination and possibly treatment into a vein by a professional.</p>
+                <p>In every 100 ml, Calcium Gold provides 6000 mg calcium and Calcium Xtrapower provides 3000 mg. Phosphorus, vitamin D3, B12, Shatavari and Jivanti also appear in both products. The importer should obtain approval for the plant ingredients, species directions and label before purchase.</p>
+                <p>For the basic diet see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid should be used only when animal, timing and strength agree with the label and the professional advice received.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Port Vila</h2>
-                <p>Hen or cow? A calcium liquid supplier in Port Vila measures from there. Age, number, grit, or calving number and feed, please.</p>
-                <p>For most stores the half litre's right. Calcium liquid by the canister pays only if a layer farm's nearby.</p>
-                <p>Keep it out of the sun, in a crate, up high.</p>
-                <p>More vines:</p>
+                <p>Give a calcium liquid supplier in Port Vila the number of layers or cows, the labelled days of use and the storage space. This helps to avoid a container that remains open too long.</p>
+                <p>Egg farms with small water tanks should prepare fresh daily amounts. Calcium liquid may settle, so follow mixing directions and check nipples or drinkers for blockage.</p>
+                <p>Keep measuring cups away from chemicals and medicines.</p>
+                <p>Products for hens and house cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Stores may tie on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Farm stores can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a clear local bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Port Vila</h2>
-                <p>Herbs, species, papers, conditions: the biosecurity office decides, the importer asks. If you need a calcium liquid exporter in Port Vila, a mixed box with both strengths will do for a start.</p>
-                <p>On to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>, feet first.</p>
-                <p>Clap, clap? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Botanical ingredients and liquid packing should be reviewed together. Ask the calcium liquid exporter in Port Vila for plant names, carton weight, storage limits and bottle choices before the permit is requested.</p>
+                <p>Transport questions are addressed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export supply page</a>.</p>
+                <p>To compare the two strengths, <a href="../contact-us.php" title="Contact Us">request product details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>May I give calcium by mouth to a cow lying down?</span>
+                        <span>May oral calcium be given to a cow lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, she may choke. Call the vet, who can give it into the vein.</p>
+                        <p>No. She may inhale the liquid. Call a veterinarian and keep her supported, shaded and dry while you wait.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is crushed coral good grit?</span>
+                        <span>Is crushed coral suitable as hen grit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Clean, dry and lentil-sized, yes. Take it only where that is allowed.</p>
+                        <p>Clean, salt-free pieces of the correct size can be used where collection is allowed. They do not replace complete layer feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strength do I need?</span>
+                        <span>Which strength should be chosen?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By label and vet's advice. A calcium liquid supplier in Port Vila should not simply sell the stronger one.</p>
+                        <p>Follow the species label and professional advice. A calcium liquid supplier in Port Vila should not select a product only by its higher calcium figure.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does an open bottle keep?</span>
+                        <span>How long can an opened bottle be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label says. Contact us as a calcium liquid exporter in Port Vila for sizes that get used up in time.</p>
+                        <p>Follow the period on the label. Contact us as a calcium liquid exporter in Port Vila for a pack that suits your daily use.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "May I give calcium by mouth to a cow lying down?",
+      "name": "May oral calcium be given to a cow lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, she may choke. Call the vet, who can give it into the vein."
+        "text": "No. She may inhale the liquid. Call a veterinarian and keep her supported, shaded and dry while you wait."
       }
     },
     {
       "@type": "Question",
-      "name": "Is crushed coral good grit?",
+      "name": "Is crushed coral suitable as hen grit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clean, dry and lentil-sized, yes. Take it only where that is allowed."
+        "text": "Clean, salt-free pieces of the correct size can be used where collection is allowed. They do not replace complete layer feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strength do I need?",
+      "name": "Which strength should be chosen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By label and vet's advice. A calcium liquid supplier in Port Vila should not simply sell the stronger one."
+        "text": "Follow the species label and professional advice. A calcium liquid supplier in Port Vila should not select a product only by its higher calcium figure."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does an open bottle keep?",
+      "name": "How long can an opened bottle be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label says. Contact us as a calcium liquid exporter in Port Vila for sizes that get used up in time."
+        "text": "Follow the period on the label. Contact us as a calcium liquid exporter in Port Vila for a pack that suits your daily use."
       }
     }
   ]

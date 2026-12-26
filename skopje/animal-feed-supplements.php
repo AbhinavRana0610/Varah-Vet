@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Skopje | Varah";
-  $description = "Animal feed supplements from India for Skopje importers, feed mills, sheep, dairy, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Skopje importers, feed mills, farm pharmacies and sheep, dairy, goat and poultry farms, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Skopje,Animal feed supplements supplier in Skopje,Animal feed supplements exporter in Skopje,Third party manufacturing of animal feed supplements in Skopje,Private label animal feed supplements in Skopje,Veterinary feed supplements Skopje";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Skopje</h1>
-                    <p class="vpro-product-subtitle">In September the Whole Town Smells of Roasted Peppers, on Every Balcony Somebody's Turning Them, and Forty Kilos Make Eleven Jars</p>
+                    <p class="vpro-product-subtitle">Winter Feeding and Year-Round Support for Sheep, Dairy, Goat and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Red, long, sweet, a car boot full. On to the hot plate, till the skin's black, into a bag, let them sweat, peel them. Fingers like after an accident. Then into the big pan with oil, and stir, six hours, with a paddle, until you can see the bottom behind it. Neighbours come by with spoons. In February a jar's opened, and it's September in the kitchen. For importers, feed mills and farms that need an animal feed supplements manufacturer in Skopje, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Farms in North Macedonia plan around long periods of stored feed in winter and dry heat in summer. Hay, lucerne, straw and grain supply most of the ration, and their quality changes from valley to valley. For importers, feed mills, co-ops and farm pharmacies that need an animal feed supplements manufacturer in Skopje, VARAH HEALTHCARE produces cattle, sheep, goat and poultry supplements at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm pharmacies</li>
-                            <li><i class="fas fa-check"></i> For mountain sheep, dairies, goats, beef and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, approval and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> September decides about February</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, dairies, beef and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with import conditions confirmed by the importer</li>
+                            <li><i class="fas fa-check"></i> Specifications supplied before a quotation is accepted</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Balcony, With Black Fingers</h2>
-                    <p class="vpro-science-desc">Taste this.</p>
+                    <h2 class="vpro-science-title">What the Farm Year Demands</h2>
+                    <p class="vpro-science-desc">Plan each season before it begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Car Boot</h3>
-                                <p>Hay, silage, grain. Bought while cheap.</p>
+                                <h3>Autumn</h3>
+                                <p>Count hay, test its quality and buy minerals before housing starts.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Paddle</h3>
-                                <p>Work. Nothing replaces six hours of it.</p>
+                                <h3>Late Winter</h3>
+                                <p>Ewes near lambing need more energy at the time feed quality is lowest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pinch of Salt</h3>
-                                <p>A supplement. At the end, and little.</p>
+                                <h3>Summer</h3>
+                                <p>Heat, dry pasture and water supply limit intake in the lowlands.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Roast,<br>Stir, Fill</h2>
+      <h2>Count, Analyse<br>and Choose</h2>
       <p>
-        Eleven jars.
+        The hay store is the best starting point.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Roast</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Get your fodder in while it's good.
+          Compare kilos of forage with animals and housing days.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Analyse</h3>
         <p>
-          Put a balanced ration together.
+          Check protein, fibre and minerals in the main forage.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Choose</h3>
         <p>
-          Add what is missing, close it, date it.
+          Select one supplement for the shortage that remains.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's in Your Cellar?</h2>
-                <p>In February everyone wants to buy a jar, and nobody had time in September. An animal feed supplements manufacturer in Skopje's market notices it by the calls: the hay's run out, the ewes are thin, lambing's in three weeks, what have you got? A pinch of salt. For that you'd need a pan.</p>
-                <p>So September. How many ewes, how many days in the barn, how many kilos of hay? Is it leafy, or was it left standing until August? Lucerne from the valley, maize, barley, straw. Water in the dry summer up there. Then we can look for what isn't in there: mostly phosphorus, zinc, selenium in places, vitamins by the end of winter.</p>
-                <p>With layers and broilers it's maize, soya, heat in July.</p>
-                <p>The importer asks at the food and veterinary agency: which category, does the manufacturer have to be listed, which certificates, which additives by which name, what in Macedonian on the label? The rules here are drawing nearer to those of the European Union. We supply composition, specification, batch analysis, and claim no approval that we haven't got.</p>
-                <p>Sheep pox, goat plague, brucellosis, bluetongue, bird flu: vet, report.</p>
-                <p>Pigs, horses, donkeys: not on our labels.</p>
-                <p>Stir. On the balcony stands the uncle with one single pepper. He's got a jar, a big one, and a lovely label with a ribbon. The pepper's in it, right at the bottom. That's going to be enough, he says. In February they're sitting round it, six people with bread. Everyone's got a red dot. Oh dear, says the vet, and counts: that's how much hay there was. In September the next year the girl drags him out of bed at five. The market! The boot's full, the back seat's full, the nephew's sitting under peppers. They roast, peel, they've got tears in their eyes. The grandmother's got the paddle and won't give it to anyone. Now? asks the uncle, with the salt cellar. Not yet. Four o'clock. Now? No. At six you can see the bottom. Now, says she. How much? He holds out his hand, and she wipes half of it off again, it says so on the packet. It'd have been too much for them. Eleven jars, a date on each. Then February comes, and it's snowing, and nobody says anything for quite some time. A student took a jar along to the north, to a hall of residence with one kitchen for forty. She opened it on the first Sunday. They came out of all the doors, one after another. In spring there was a hot plate on that balcony too.</p>
-                <p>The pinch: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements don't fill any jars. How many peppers have you got?</p>
+                <h2>Planning Supplements for Farms in North Macedonia</h2>
+                <p>The most useful purchase in February is often decided in September. An animal feed supplements manufacturer in Skopje's market should ask how much hay is in the barn, when it was cut and how many animals it has to feed. A ewe may need about one and a half to two kilos of hay a day, and more around lambing. If the store is short, extra forage and grain come before any supplement.</p>
+                <p>Feeds differ across the country. Lucerne from irrigated valleys brings protein and plenty of calcium. Late-cut mountain hay is coarse and may be low in phosphorus and zinc. Barley and wheat bran supply phosphorus but little calcium. Straw fills the stomach and offers few nutrients. A farm that knows its main forage can avoid buying the wrong mineral.</p>
+                <p>Poultry and intensive dairy units have a different calendar. They need consistent feed every day, tested maize and good ventilation in July and August. Supplements for these farms should fit the full recipe used by the mill. Adding a second vitamin or mineral source without a calculation can raise costs or exceed a safe level.</p>
+                <p>The importer checks the legal position with the Food and Veterinary Agency. Questions may cover the feed category, permitted additives, the status of the production site, certificates and label language. North Macedonia is a candidate for European Union membership and has been bringing many rules closer to those of the Union, but it is not a member. Only the current national answer counts, and Varah claims no approval there.</p>
+                <p>Disease control remains a veterinary task. Abortions, sudden deaths, skin lesions or several sick animals must be reported and investigated. Vaccination and testing plans for sheep, cattle and poultry cannot be replaced by vitamins or herbs. Sellers should say this plainly to customers.</p>
+                <p>Farm pharmacies can improve results by offering the right product before the season starts. A small autumn range of ruminant minerals, vitamins and rumen support is easier to explain than a crowded shelf in late winter. Each pack should show species, daily amount and storage advice in the required language.</p>
+                <p>For more detail, open <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements bring the best return when forage has been counted and tested, and the purchase fills a known gap.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Skopje</h2>
-                <p>Hay in kilos, days in the barn, head. With that an animal feed supplements supplier in Skopje goes down into the cellar. Then species, importer.</p>
-                <p>Farm pharmacies sell most in February. Animal feed supplements would do more good if they were on the counter in October.</p>
-                <p>Dry, frost-free, with a date.</p>
-                <p>Next to the jars:</p>
+                <p>List your species, numbers, forages, housing period and importer. An animal feed supplements supplier in Skopje can then compare suitable formulas instead of sending a general catalogue.</p>
+                <p>Buyers in the capital often serve both mountain sheep farms and lowland dairies. Animal feed supplements for these groups should be separated by dose, season and pack size.</p>
+                <p>Keep stock dry and protected from frost.</p>
+                <p>Start with the matching product page:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a ribbon of your own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Farm pharmacies may also develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Skopje</h2>
-                <p>We produce and test in India. If you need an animal feed supplements exporter in Skopje, let the importer ask the agency in spring, then something can be standing in the cellar by autumn.</p>
-                <p>From balcony to balcony: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A spoon? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our site in India mixes, tests, packs and codes the goods. If you need an animal feed supplements exporter in Skopje, begin the import enquiry in spring so that autumn stock is not delayed by open questions.</p>
+                <p>Follow the full order process on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which season do you want to prepare for? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there a plant in North Macedonia?</span>
+                        <span>Is there a Varah plant in North Macedonia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much hay does a ewe need for the winter?</span>
+                        <span>How much winter hay does a ewe need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About one and a half to two kilos a day, more before and after lambing. Reckon 120 to 150 days in the hills.</p>
+                        <p>Often one and a half to two kilos a day, depending on size and hay quality. Needs rise in late pregnancy and milk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>The hay's run out. Which product helps?</span>
+                        <span>Which product replaces hay when the store is empty?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None. An animal feed supplements supplier in Skopje should send you off for hay, straw and grain first.</p>
+                        <p>None. An animal feed supplements supplier in Skopje should advise you to secure forage and suitable grain first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I ask?</span>
+                        <span>When should autumn products be requested?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In spring for autumn. Contact us as an animal feed supplements exporter in Skopje with species and importer.</p>
+                        <p>Ideally in spring, to allow time for checks. Contact us as an animal feed supplements exporter in Skopje with species and quantity.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there a plant in North Macedonia?",
+      "name": "Is there a Varah plant in North Macedonia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production takes place at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "How much hay does a ewe need for the winter?",
+      "name": "How much winter hay does a ewe need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About one and a half to two kilos a day, more before and after lambing. Reckon 120 to 150 days in the hills."
+        "text": "Often one and a half to two kilos a day, depending on size and hay quality. Needs rise in late pregnancy and milk."
       }
     },
     {
       "@type": "Question",
-      "name": "The hay's run out. Which product helps?",
+      "name": "Which product replaces hay when the store is empty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None. An animal feed supplements supplier in Skopje should send you off for hay, straw and grain first."
+        "text": "None. An animal feed supplements supplier in Skopje should advise you to secure forage and suitable grain first."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I ask?",
+      "name": "When should autumn products be requested?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In spring for autumn. Contact us as an animal feed supplements exporter in Skopje with species and importer."
+        "text": "Ideally in spring, to allow time for checks. Contact us as an animal feed supplements exporter in Skopje with species and quantity."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Port Moresby | Varah";
-  $description = "Dairy cattle feed supplements supplier in Port Moresby: Varah Healthcare, India, offers energy, calcium, udder and breeding support for dairy herds.";
+  $description = "Dairy cattle feed supplements supplier in Port Moresby: Varah Healthcare, India, offers energy, calcium, udder and breeding support for small herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Port Moresby,Dairy Cattle Feed Supplements supplier in Port Moresby,Dairy Cattle Feed Supplements exporter in Port Moresby,Third party manufacturing of dairy cattle feed supplements in Port Moresby,Private label dairy cattle feed supplements in Port Moresby";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Port Moresby</h1>
-                    <p class="vpro-product-subtitle">One Long String, Looped by Hand for Three Months, and in the Bag Go Ten Kilos of Sweet Potato, or a Baby</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Small Dairy Herds on Tropical Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>No knot, no needle, no beginning that you could find. She rolls the thread on her thigh, loops as she walks, on the bus, during meetings. Empty, it's as small as a hat. Full, it hangs from her forehead down to her hips, and stretches, and stretches, and in there somebody's asleep. For small dairies, station herds, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Port Moresby, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairying in Papua New Guinea is a small activity, carried on by a few commercial herds, institutions and families with house cows. Heat, humid weather and fast-ageing grass limit milk more than breed does. For farms, vets and importers that need a dairy cattle feed supplements manufacturer in Port Moresby, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the few dairies, house cows and mission herds</li>
-                            <li><i class="fas fa-check"></i> For tropical grass, legumes, copra and palm kernel meal</li>
-                            <li><i class="fas fa-check"></i> For wet heat, dry months, ticks, calving and breeding</li>
-                            <li><i class="fas fa-check"></i> It stretches, but only as far as the string goes</li>
+                            <li><i class="fas fa-check"></i> For small dairies, institutional herds and house cows</li>
+                            <li><i class="fas fa-check"></i> For tropical grass, legumes, copra meal and palm kernel meal</li>
+                            <li><i class="fas fa-check"></i> For wet heat, dry months, calving and breeding</li>
+                            <li><i class="fas fa-check"></i> Selected by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bus, Looping</h2>
-                    <p class="vpro-science-desc">Do not pull.</p>
+                    <h2 class="vpro-science-title">What Limits Milk in a Hot Lowland Climate</h2>
+                    <p class="vpro-science-desc">Work through these points before buying a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Loop</h3>
-                                <p>One day of good feeding.</p>
+                                <h3>Grass Age</h3>
+                                <p>Leafy regrowth feeds a cow far better than tall, stemmy grass.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Row</h3>
-                                <p>A lactation, made of such days.</p>
+                                <h3>Heat Load</h3>
+                                <p>Cows rest and eat less when nights stay warm and shade is short.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Load</h3>
-                                <p>Milk. The bag gives what it can.</p>
+                                <h3>Mineral Supply</h3>
+                                <p>Leached soils often produce forage with little phosphorus or sodium.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Roll,<br>Loop, Load</h2>
+      <h2>A Feeding Plan<br>by Stage</h2>
       <p>
-        Three months.
+        The same cow has different needs through the year.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Roll</h3>
+        <h3>Step 1: Dry Period</h3>
         <p>
-          Make the basic thread strong.
+          Keep body condition steady and avoid excess calcium close to calving.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Loop</h3>
+        <h3>Step 2: Early Lactation</h3>
         <p>
-          Add one steady day after another.
+          Offer the best forage, clean water and a measured concentrate.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Load</h3>
+        <h3>Step 3: Later Lactation</h3>
         <p>
-          Ask for more milk only then.
+          Reduce extras and concentrate on breeding and condition.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Loop Was Dropped?</h2>
-                <p>If you drop one you don't notice it until there's a potato rolling down the hill. A dairy cattle feed supplements manufacturer in Port Moresby's market is talking to very few herds, for most of the milk here comes as powder in a tin. Whoever milks all the same does it with stubbornness, and every loop has to be right.</p>
-                <p>Grass first. In the tropics it's old within five weeks and then it's mostly stalk. Cut or graze it young, with legumes in it. Copra and palm kernel meal are close by, and good, if they don't smell rancid or mouldy. Minerals, for the soils are washed out. Shade, wind, water.</p>
-                <p>Fat powder's a decorative border for herds with high yields. We rarely recommend it here.</p>
-                <p>Crossbreds with some tropical blood take ticks and heat better than pure ones.</p>
-                <p>Mastitis: vet, dry standing, clean hands, foremilk. Our udder item's a feed. Milk's to be boiled or pasteurised.</p>
-                <p>Loop it. On the steps they're sitting beside each other, the grandmother, the girl, and the uncle, who's been given wool, bright orange, so that everybody can see what he's doing. One loop, one day: grass, water, scoop, milking. He's quick. He's already at day thirty when the others are at eight. Finished! He puts in the first sweet potato. Plop, it falls through, on to his foot. The grandmother pulls his net apart and looks through it. Here, she says. And here. And that's one you could walk through with a cow. What was on day eleven? He thinks. A birthday. And who watered her? Silence. Day nineteen? That's when the copra was off, but I gave it to her all the same. Undo it. He undoes it, orange right across the yard, the cat's delighted. Again, with the girl counting: water, yes, scoop, yes. It takes till the evening of the third day. On the edge, where the string's thin, that's the first few weeks after calving, the vet twists in a second one, just for that stretch, and then it goes on with one. Now the potatoes. Three, four, five. It's getting longer and longer, and it holds. Nobody carries it in their hand, the band goes across the forehead, that's how you've got both free, for the next one. In the highlands you can tell by the pattern who's married whom. And if a girl leaves home she's got four generations of string on her back, and a comb in it.</p>
-                <p>The thin stretch is at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the daily thread at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, stomachs at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the second string for a few weeks. What happened on day eleven?</p>
+                <h2>Feeding Dairy Cows in Papua New Guinea</h2>
+                <p>With only a small number of dairy cows in the country, each one receives close attention and her records are easy to keep. A dairy cattle feed supplements manufacturer in Port Moresby's market should ask for those records first. Calving date, daily milk, forage, concentrate and past illness show whether a cow needs energy, minerals, a health check or simply younger grass.</p>
+                <p>Tropical grass grows quickly and loses quality just as fast. Cutting or grazing at four to five weeks normally gives more leaf and better digestibility than waiting for bulk. A legume in the pasture adds protein. Cut-and-carry herds should chop long stems, offer feed several times a day and remove what has heated in the trough.</p>
+                <p>Copra meal and palm kernel meal are practical concentrates where they are fresh. Introduce either one over two to three weeks, together with enough long fibre. Palm kernel meal is dry and gritty, so cows may take time to accept it. Discard any batch that smells rancid or shows mould, because damp oilseed meal can contain toxins that harm the cow and pass into milk.</p>
+                <p>Cooling is part of nutrition. Shade, moving air and drinking water close to the resting area allow a cow to eat through more of the day. Milking in the cool hours helps as well. Crossbred cattle with some tropical blood usually cope better with heat and ticks than pure temperate breeds, although their peak yield is lower.</p>
+                <p>Bypass fat is meant for herds that already eat a balanced ration and still lose condition at high yield. That situation is uncommon on small tropical farms. Most owners will gain more from better forage, salt and phosphorus. We suggest asking an adviser to calculate the ration before any energy product is ordered.</p>
+                <p>The udder product in the range is a feed supplement and does not treat mastitis. Clots, a hot quarter or a sick cow require a veterinarian, and milk must be withheld as directed during medicine use. Clean hands, dry standing and foremilk checks reduce new cases. Milk for people should be boiled or pasteurised.</p>
+                <p>Look at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily use and at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows that a vet considers at risk around calving. Rumen products appear with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be added one at a time, so that the effect on milk and condition can be seen.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small and station dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Port Moresby</h2>
-                <p>How old's the grass, how many litres, when's the next calving? That's how a dairy cattle feed supplements supplier in Port Moresby feels along the string.</p>
-                <p>With so few herds it's worth ordering together. Dairy cattle feed supplements for three farms can come in one consignment through one importer.</p>
-                <p>Off the ground, off the wall, lid shut.</p>
-                <p>More thread:</p>
+                <p>A dairy cattle feed supplements supplier in Port Moresby can advise more precisely when the enquiry lists cows in milk, average yield, forage type and calving dates.</p>
+                <p>Several small herds may combine their needs in one order through the same importer. Dairy cattle feed supplements in moderate pack sizes are then easier to divide and store.</p>
+                <p>Close bags after every use and keep liquids in the shade.</p>
+                <p>Products chosen by dairy keepers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Stores may loop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pattern of their own</a>.</p>
+                <p>Dealers may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Port Moresby</h2>
-                <p>Fat origin, quarantine conditions, permit, label: the importer has these cleared. If you need a dairy cattle feed supplements exporter in Port Moresby, one mineral and one calcium item are plenty for the first time.</p>
-                <p>The string goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Plop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Origin statements are important for anything fed to milking cows. Importers in need of a dairy cattle feed supplements exporter in Port Moresby should tell us which declarations and certificates the permit requires.</p>
+                <p>Documents and loading are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Send your herd details through <a href="../contact-us.php" title="Contact Us">the contact page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is a small dairy possible in this climate?</span>
+                        <span>Can dairy cows do well in this climate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with crossbreds, young grass, shade and clean water. Yields stay modest.</p>
+                        <p>Yes, with suitable crossbreds, young forage, shade and ample water. Yields are usually lower than in cool regions.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is copra meal good for cows?</span>
+                        <span>Is copra meal suitable for dairy cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In moderation, if fresh. Rancid or mouldy meal must be thrown out.</p>
+                        <p>Yes, in a balanced ration and introduced gradually. It must be fresh, dry and free from mould or rancid smell.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do we need bypass fat?</span>
+                        <span>Do small herds need bypass fat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever here. A dairy cattle feed supplements supplier in Port Moresby should check grass and minerals first.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Port Moresby should first review forage, water and minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we order with other farms?</span>
+                        <span>Can several farms place one order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through one importer. Contact us as a dairy cattle feed supplements exporter in Port Moresby with a joint list.</p>
+                        <p>Yes, through one authorised importer. Send us the joint list as your dairy cattle feed supplements exporter in Port Moresby.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is a small dairy possible in this climate?",
+      "name": "Can dairy cows do well in this climate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with crossbreds, young grass, shade and clean water. Yields stay modest."
+        "text": "Yes, with suitable crossbreds, young forage, shade and ample water. Yields are usually lower than in cool regions."
       }
     },
     {
       "@type": "Question",
-      "name": "Is copra meal good for cows?",
+      "name": "Is copra meal suitable for dairy cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In moderation, if fresh. Rancid or mouldy meal must be thrown out."
+        "text": "Yes, in a balanced ration and introduced gradually. It must be fresh, dry and free from mould or rancid smell."
       }
     },
     {
       "@type": "Question",
-      "name": "Do we need bypass fat?",
+      "name": "Do small herds need bypass fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever here. A dairy cattle feed supplements supplier in Port Moresby should check grass and minerals first."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Port Moresby should first review forage, water and minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we order with other farms?",
+      "name": "Can several farms place one order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through one importer. Contact us as a dairy cattle feed supplements exporter in Port Moresby with a joint list."
+        "text": "Yes, through one authorised importer. Send us the joint list as your dairy cattle feed supplements exporter in Port Moresby."
       }
     }
   ]

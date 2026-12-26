@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Wellington | Varah Healthcare";
-  $description = "Chick feed supplements from India for Wellington hatcheries, broiler growers, egg farms, lifestyle blocks and importers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplements from India for Wellington hatcheries, broiler growers, egg farms and small blocks from Varah Healthcare: vitamins and liver care.";
   $keyword = "Chick Feed Supplements manufacturer in Wellington,Chick Feed Supplements supplier in Wellington,Chick Feed Supplements exporter in Wellington,Third party manufacturing of chick feed supplements in Wellington,Private label chick feed supplements in Wellington";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,12 +68,12 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">In the Middle of the City They've Put a Fence Round a Whole Valley, So Fine That Not Even a Mouse Can Get Through, and Before They Let You In You Have to Turn Out Your Bag</p>
+                    <p class="vpro-product-subtitle">Early Vitamins and Liver Support Beside Warmth, Clean Water and Complete Starter</p>
 
                     <div class="vpro-product-features">
-                        <p>Eight and a half kilometres, over two metres high, a curved metal rim on top because cats can climb. Inside it's been getting louder ever since. Birds that had been gone for a century are nesting there again, and by now they fly over into the gardens and steal strawberries. At the gate: please check your bag for mice. Everybody laughs. Then they look after all. For hatcheries, broiler growers, egg farms, lifestyle blocks and importers that need a chick feed manufacturer in Wellington, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>A chick that is warm, dry and drinking on its first day has a good start. Cold draughts, long transport and predators are common problems on farms and small blocks. For hatcheries, broiler growers, egg farms, lifestyle blocks and importers that need a chick feed manufacturer in Wellington, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and small blocks</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, broiler growers, egg farms and small blocks</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and heritage breeds</li>
                             <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
                             <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Gate With an Open Bag</h2>
-                    <p class="vpro-science-desc">No mice?</p>
+                    <h2 class="vpro-science-title">Brooder Basics for a Windy Climate</h2>
+                    <p class="vpro-science-desc">Check these before the chicks arrive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fence</h3>
-                                <p>Mesh. Stoats get through a finger-wide gap.</p>
+                                <h3>Warmth</h3>
+                                <p>Measure on the litter, where the chicks sit, and not on the wall.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bag</h3>
-                                <p>Boots, crates, hands. That's how germs ride in.</p>
+                                <h3>Draughts</h3>
+                                <p>Block wind at floor level but keep fresh air moving higher up.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Loud Valley</h3>
-                                <p>Warm, fed, safe. You can hear it.</p>
+                                <h3>Security</h3>
+                                <p>Use fine mesh that stops rats, stoats, ferrets and cats.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fence,<br>Empty, Listen</h2>
+      <h2>Prepare, Settle<br>and Watch</h2>
       <p>
-        And the side pocket?
+        The first day needs the most attention.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fence</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Close every gap wider than a fingertip.
+          Heat the brooder in advance and clean drinkers and feeders.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Empty</h3>
+        <h3>Step 2: Settle</h3>
         <p>
-          Clean and check all that comes inside.
+          Place chicks by the water and scatter crumbs on paper.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Learn the sound of chicks that are well.
+          Check crops, warmth and behaviour that evening.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Looked in Your Bag?</h2>
-                <p>Brooder perfect, ninety-nine chicks, and in the morning there are four lying there with a bite in the neck. A chick feed manufacturer in Wellington's market begins with the fence: mesh with thirteen millimetres at the most, dug in, no gap under the door. Rats, stoats, ferrets, the neighbour's cat.</p>
-                <p>Then the bag: own boots, clean crates, rearing them all in and all out, no visitors who keep hens.</p>
-                <p>Then inside: thirty-two to thirty-three degrees at chick height, about three less a week, no draught, and in that town there's always one. Dry shavings, untreated. Water and crumbs within a step. After a day feel crops.</p>
-                <p>Vitamins in the water for a few days if they've come by courier, by the label. Then plain. Starter's got them in it. A coccidiostat in starter or a vaccine, one of the two, ask your vet, and keep such feed away from horses and dogs.</p>
-                <p>Several deaths at once: ring the exotic disease hotline or your vet.</p>
-                <p>No mice? In front of the kitchen there's a fence, the uncle's built it, three metres high, out of eleven bed frames. Nobody gets in there! A stoat walks through between two bars, it isn't even ducking. In the box nineteen yellow ones duck. Stop! The girl's got it by the tail, out. The grandmother holds her finger up against the bars: that's how big a hole may be, no, smaller. Fine mesh all round, and a board along the bottom. Now the uncle wants to go in and look. Bag, says the aunt. He turns it out: a sandwich, string, a feather from the neighbour's hen, mud. Boots off, hands. In he goes, in socks. It's warm, it's rustling. The vet's put something in the water for four mornings, they'd been on the ferry. They're cheeping, that's the right cheeping, she says, listen, not the shrill one. The uncle sits down and learns it. In the evening he checks his own trouser pockets. A pair of rare birds had flown over the fence and built a nest in the garden of an old man who was hard of hearing. The rangers were worried, no fence, cats everywhere. He stopped mowing. He locked his gate and went in and out by the window, for six weeks, at eighty-three. On the day they fledged there was a crowd on the pavement. I'm told it was very loud, he said afterwards, and beamed.</p>
-                <p>When they're singing: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. How wide's your widest gap?</p>
+                <h2>Raising Strong Chicks from the First Day</h2>
+                <p>Vitamins cannot correct a cold floor. A chick feed manufacturer in Wellington's market should begin with the brooder, because wind and damp are frequent in the region. About 32 to 33 degrees at chick height is a usual starting point. Lower it by roughly 3 degrees each week if the birds stay evenly spread. Chicks in a heap are cold, and chicks along the outer edge are too hot.</p>
+                <p>Predators kill quickly in rural districts. Stoats, ferrets, rats and cats can enter through a small gap at a door, floor or pipe. Use strong mesh with holes of about 12 millimetres or less, bury the lower edge and check the shed in the evening. Feed spills should be cleared, since they attract rodents, which then attract larger hunters.</p>
+                <p>Good access to feed and water prevents many early losses. Each chick should find both within a short walk. Crumbled starter on paper, bright light and shallow drinkers help on the first day. By the next morning, nearly all crops should be full and soft. If many are empty, check water temperature, light and heat before looking for a product. Note the result on a card by the door, together with deaths and water use.</p>
+                <p>Early vitamins may help after a courier journey, a delay or a stressful hatch. Mix a new solution each morning, use it for the days stated on the label and then return to plain water. Complete starter feed already contains vitamins. A long extra course can lead to excess, especially of vitamins A and D.</p>
+                <p>Coccidiosis is a common risk on damp litter. Some farms use vaccinated chicks, others use starter with a coccidiostat, and the two methods can work against each other. A veterinarian or the hatchery should advise. Medicated poultry feed must be kept away from horses and dogs, for which some ingredients are dangerous.</p>
+                <p>New birds should be kept apart from older ones, with separate boots and clean crates. If several chicks die suddenly or show breathing trouble, call a vet or the national exotic pest and disease hotline. Wash hands after handling birds, as healthy chicks can carry Salmonella.</p>
+                <p>Later stages are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins have done their work once the birds are eating, drinking and spreading out well.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Wellington</h2>
-                <p>Mesh size, wind direction, how they came: a chick feed supplier in Wellington puts a finger to the bars first. Number, breed, vaccines.</p>
-                <p>Hatcheries could send a scrap of the right mesh with each order. Chick feed vitamins won't bring back one that's been bitten.</p>
-                <p>Dry, dark, shut.</p>
-                <p>In the same valley:</p>
+                <p>Tell us the breed, number, travel time and type of drinker. A chick feed supplier in Wellington can suggest a pack that will be finished while the product is still fresh.</p>
+                <p>Hatcheries can enclose a one-page guide to heat, mesh and water. Chick feed vitamins are of little use to a customer who has not prepared the brooder.</p>
+                <p>Keep packs sealed, dry and out of strong light.</p>
+                <p>Products for the following weeks:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Hatcheries might let <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a> take wing.</p>
+                <p>Hatcheries may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">starter vitamins under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Wellington</h2>
-                <p>What are the vitamins carried on? Lactose, starch, rice hulls, that border asks about every one. If you want a chick feed exporter in Wellington, we'll name the carrier along with the vitamins.</p>
-                <p>Bag open: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>No mice? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The carrier matters as much as the vitamin, because lactose, starch or rice hulls may each be questioned. If you are looking for a chick feed exporter in Wellington, request the complete list, including carriers, for the import review.</p>
+                <p>Further steps are found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>When do your next chicks arrive? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What mesh keeps stoats out?</span>
+                        <span>Which mesh keeps stoats out?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Holes of about thirteen millimetres or less, dug in and with no gap at doors and corners.</p>
+                        <p>Strong mesh with holes of about 12 millimetres or less, buried at the base and without gaps at doors.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise content chicks?</span>
+                        <span>How can I tell that chicks are comfortable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Soft, even cheeping, spread out, crops full. Shrill and constant means cold, hungry or frightened.</p>
+                        <p>They spread out evenly, make soft sounds and have full crops. Loud, constant cheeping means something is wrong.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do they need vitamins and medicated starter?</span>
+                        <span>Can vitamins replace a coccidiostat or vaccine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those are two different things. A chick feed supplier in Wellington should send you to a vet for the second.</p>
+                        <p>No. A chick feed supplier in Wellington should send you to a vet or hatchery for that choice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there small packs?</span>
+                        <span>Are small packs possible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sachets can be planned. Contact us as a chick feed exporter in Wellington.</p>
+                        <p>Sachet sizes can be discussed. Contact us as a chick feed exporter in Wellington with the litres of water used each day.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What mesh keeps stoats out?",
+      "name": "Which mesh keeps stoats out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Holes of about thirteen millimetres or less, dug in and with no gap at doors and corners."
+        "text": "Strong mesh with holes of about 12 millimetres or less, buried at the base and without gaps at doors."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I recognise content chicks?",
+      "name": "How can I tell that chicks are comfortable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soft, even cheeping, spread out, crops full. Shrill and constant means cold, hungry or frightened."
+        "text": "They spread out evenly, make soft sounds and have full crops. Loud, constant cheeping means something is wrong."
       }
     },
     {
       "@type": "Question",
-      "name": "Do they need vitamins and medicated starter?",
+      "name": "Can vitamins replace a coccidiostat or vaccine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those are two different things. A chick feed supplier in Wellington should send you to a vet for the second."
+        "text": "No. A chick feed supplier in Wellington should send you to a vet or hatchery for that choice."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there small packs?",
+      "name": "Are small packs possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sachets can be planned. Contact us as a chick feed exporter in Wellington."
+        "text": "Sachet sizes can be discussed. Contact us as a chick feed exporter in Wellington with the litres of water used each day."
       }
     }
   ]

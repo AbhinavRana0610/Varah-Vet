@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Port Moresby | Varah Healthcare";
-  $description = "Chick feed supplements from India for Port Moresby chick sellers, village broiler growers, farm stores and importers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplier in Port Moresby: Varah Healthcare, India, offers early vitamins and liver support for chick sellers, growers and farm stores.";
   $keyword = "Chick Feed Supplements manufacturer in Port Moresby,Chick Feed Supplements supplier in Port Moresby,Chick Feed Supplements exporter in Port Moresby,Third party manufacturing of chick feed supplements in Port Moresby,Private label chick feed supplements in Port Moresby";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Port Moresby</h1>
-                    <p class="vpro-product-subtitle">The Cassowary's Father Sits for Fifty Days, Hardly Eats, and Then Leads the Striped Ones About for Nine Months</p>
+                    <p class="vpro-product-subtitle">Vitamins and Liver Support for Broiler Chicks, Pullets and Village Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>As tall as a man, a helmet on its head, a kick that breaks ribs. Everyone in the forest makes way for it. And it's the one sitting there on green eggs, for seven weeks, without getting up much, thin, awake. The mother's long gone. When they've hatched they run between his legs, with yellow and brown stripes, and he picks up fruit and drops it in front of them. For chick sellers, village growers, stores and importers that need a chick feed manufacturer in Port Moresby, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Many families in Papua New Guinea raise broilers from boxes of day-old chicks that may travel by aircraft, truck or boat. The first hours after arrival have a strong influence on survival. For chick sellers, growers, stores and importers that need a chick feed manufacturer in Port Moresby, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India, for short use in clean drinking water.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For boxes of fifty, layer pullets and village hens</li>
                             <li><i class="fas fa-check"></i> For broilers that travel by plane, truck or boat</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between Big Legs</h2>
-                    <p class="vpro-science-desc">Stay close.</p>
+                    <h2 class="vpro-science-title">What Chicks Need on Arrival</h2>
+                    <p class="vpro-science-desc">Prepare everything before the box is collected.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sitting</h3>
-                                <p>Warmth, ready before they come.</p>
+                                <h3>Warmth</h3>
+                                <p>A dry, draught-free ring with a warm area and a cooler edge.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dropped Fruit</h3>
-                                <p>Feed and water, shown to each.</p>
+                                <h3>Water</h3>
+                                <p>Clean, shallow drinkers that chicks can reach at once.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Kick</h3>
-                                <p>Hygiene. Nothing gets past him.</p>
+                                <h3>Starter Feed</h3>
+                                <p>Fresh crumbs spread on paper for the first day.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Show, Guard</h2>
+      <h2>The First Week<br>With New Chicks</h2>
       <p>
-        Fifty days.
+        Simple checks catch problems early.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Day One</h3>
         <p>
-          Heat the room the day before.
+          Dip a few beaks in water and check crops in the evening.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Show</h3>
+        <h3>Step 2: Days Two to Four</h3>
         <p>
-          Dip beaks, scatter feed.
+          Use vitamins only for the labelled period and refresh water daily.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Guard</h3>
+        <h3>Step 3: Day Seven</h3>
         <p>
-          Keep out rats, damp and visitors.
+          Weigh ten birds, widen the ring and reduce the heat.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Is Sitting at Two in the Morning?</h2>
-                <p>Fifty chicks in a box cost a family a good part of their savings. A chick feed manufacturer in Port Moresby's market is therefore talking to somebody who's got no thermometer, no power at night, and a great deal to lose. That calls for a father who stays sitting.</p>
-                <p>The box has often come by plane and then on the back of a truck. Have warmth ready beforehand: a small round enclosure of cardboard, dry shavings, a lamp or a pot of charcoal outside the ring with fresh air above, never in a closed room, the fumes kill. In the highlands the nights are cold.</p>
-                <p>First clean water, then feed. Vitamins may go into it, after the long journey, for the days on the label. Mix afresh in the morning.</p>
-                <p>Proper starter crumbs, not grated sweet potato. After three weeks change slowly.</p>
-                <p>Every batch out together, then clean, and leave it empty for two weeks. Vaccines and medicines by a vet's advice. Lots of deaths: call the livestock office.</p>
-                <p>Take over. The nephew's sitting in the middle of the veranda in his grandmother's black feather boa, with a colander on his head, and under his knees there are fifty yellow ping-pong balls. How long now? asks the uncle. Fifty days. He's been there for eight minutes. An itch. Don't get up! says the girl. The night's coming, that's the sheet, and with it comes the cold: three balls roll off, towards the edge. With his foot he fetches them back. A rat! That's the uncle's hand in a sock, it's crawling up over the step. Dock, a kick. Ow! Good father, says the vet. In the morning they're thirsty. He takes a ball, dips it in the saucer, puts it back, takes the next one. Forty-seven to go. In the first saucer there's something yellowish stirred in, that's for the ones who came by plane, till Thursday, then plain water. An aunt comes to visit, straight from her own hens, with boots on: can I have a look? He gets up to his full height, colander, boa, everything. She stays outside. On day fifty, that's after lunch, they roll off by themselves, down the steps, into the grass, and he runs after them and doesn't know where to put his arms. In the forest the seeds of some trees will only sprout when they've been through a cassowary. People there know that, and if there's a tree standing in an impossible place, they say, father was here.</p>
-                <p>When the stripes have faded it's on to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are in the saucer till Thursday. Who's got tonight?</p>
+                <h2>Raising Chicks in the Lowlands and Highlands</h2>
+                <p>Brooding conditions change with altitude. Nights in the Highlands can be cold, while lowland afternoons may be hotter than chicks can bear. A chick feed manufacturer in Port Moresby's market should advise owners to watch the birds and measure temperature at their height. About 32 to 33 degrees is a common start, lowered little by little as feathers grow.</p>
+                <p>Heating must be safe for people as well as chicks. Charcoal and other burning fuels release carbon monoxide, which has no smell and can kill in a closed room. Use them only with constant fresh air and never in a place where someone sleeps. Lamps need a firm fixing above the litter so that they cannot fall and start a fire.</p>
+                <p>Chicks lose water during a long journey. Offer clean water first, then feed soon afterwards. A vitamin product may be added for the few days given on its label. Fifty chicks drink only a small volume on the first day, so prepare a little at a time and replace it before it becomes warm or dirty.</p>
+                <p>Starter feed cannot be replaced by grated sweet potato, cassava or rice. These supply energy but far too little protein, vitamins and minerals for a young broiler. Buy crumbs with a recent production date and close the bag after each use. Stretching the feed usually leads to uneven birds and a later sale.</p>
+                <p>Crowding causes wet litter, dirty drinkers and pecking. Enlarge the ring every few days and keep wood shavings loose and dry. Raise all birds as one batch, then remove the litter, wash the house and leave it empty before the next box arrives. Hens from the yard should be kept away from the brooder.</p>
+                <p>Vaccines and medicines need advice from a veterinarian or the chick supplier. Swollen heads, blood in droppings, twisted necks or a sudden rise in deaths should be reported to the livestock office. Vitamins cannot stop an infection, and moving sick birds may carry it to neighbouring flocks.</p>
+                <p>Growing birds are covered by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins have a short task at the beginning, and good starter, warmth and clean water continue the work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Port Moresby</h2>
-                <p>Where does the box come from, how many hours, how cold's the night? A chick feed supplier in Port Moresby asks like a father.</p>
-                <p>Whoever sells chicks could lay a sachet in the box. Chick feed vitamins for fifty, with a drawing of a bucket, would suit exactly.</p>
-                <p>Take the box out of the sun at the airstrip.</p>
-                <p>Also in the forest:</p>
+                <p>Please state how many boxes are sold per month, the travel time and the usual drinker size. A chick feed supplier in Port Moresby can use this to select a sachet or bottle.</p>
+                <p>Stores could hand out a one-page brooding guide with each box. Chick feed vitamins are then more likely to be used at the right strength and for the right number of days.</p>
+                <p>Keep opened packs tightly closed in a cool, dry place.</p>
+                <p>Products for young and growing birds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                 </div>
-                <p>Chick sellers might add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet with their own helmet on it</a>.</p>
+                <p>Chick sellers can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Port Moresby</h2>
-                <p>Vitamins and carriers, permit, English directions: cleared by the importer. If you want a chick feed exporter in Port Moresby, give us boxes per week.</p>
-                <p>Down the forest path: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Dock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Even a small vitamin sachet requires an ingredient check at import. A buyer who needs a chick feed exporter in Port Moresby should send the permit conditions together with the planned pack size.</p>
+                <p>Stages and documents are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For sachet or bottle options, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with plenty of fresh air. In a closed room its gas kills chicks and people.</p>
+                        <p>Only with plenty of fresh air and outside the chick ring. In a closed room its fumes can kill birds and people.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many litres do fifty chicks drink on day one?</span>
+                        <span>How much water do fifty chicks need on day one?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About one to two. Mix small amounts and change them often.</p>
+                        <p>Roughly one to two litres, depending on heat. Prepare small amounts and change them often.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is sweet potato enough for broilers?</span>
+                        <span>Is sweet potato enough for broiler chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it lacks protein. A chick feed supplier in Port Moresby should recommend starter crumbs.</p>
+                        <p>No, it contains too little protein. A chick feed supplier in Port Moresby should recommend a complete starter feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a sachet for one box?</span>
+                        <span>Can you pack a sachet for one box of chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be made. Contact us as a chick feed exporter in Port Moresby with the number of boxes.</p>
+                        <p>Pack size can be discussed. As a chick feed exporter in Port Moresby's market, we need the target number of birds and yearly quantity.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "Is charcoal safe for warming chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with plenty of fresh air. In a closed room its gas kills chicks and people."
+        "text": "Only with plenty of fresh air and outside the chick ring. In a closed room its fumes can kill birds and people."
       }
     },
     {
       "@type": "Question",
-      "name": "How many litres do fifty chicks drink on day one?",
+      "name": "How much water do fifty chicks need on day one?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About one to two. Mix small amounts and change them often."
+        "text": "Roughly one to two litres, depending on heat. Prepare small amounts and change them often."
       }
     },
     {
       "@type": "Question",
-      "name": "Is sweet potato enough for broilers?",
+      "name": "Is sweet potato enough for broiler chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it lacks protein. A chick feed supplier in Port Moresby should recommend starter crumbs."
+        "text": "No, it contains too little protein. A chick feed supplier in Port Moresby should recommend a complete starter feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a sachet for one box?",
+      "name": "Can you pack a sachet for one box of chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be made. Contact us as a chick feed exporter in Port Moresby with the number of boxes."
+        "text": "Pack size can be discussed. As a chick feed exporter in Port Moresby's market, we need the target number of birds and yearly quantity."
       }
     }
   ]

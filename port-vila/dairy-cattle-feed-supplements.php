@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Port Vila | Varah";
-  $description = "Dairy cattle feed supplements from India for Port Vila dairy keepers, resorts, vets and importers from Varah Healthcare: energy, calcium, udder care.";
+  $description = "Dairy cattle feed supplements supplier in Port Vila: Varah Healthcare, India, offers energy, calcium, udder and breeding support for small dairies.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Port Vila,Dairy Cattle Feed Supplements supplier in Port Vila,Dairy Cattle Feed Supplements exporter in Port Vila,Third party manufacturing of dairy cattle feed supplements in Port Vila,Private label dairy cattle feed supplements in Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">The Women Stand Up to Their Waists in the Sea and Beat It, and It Sounds Like Thunder, Rain and Horses</p>
+                    <p class="vpro-product-subtitle">Feeding, Calving and Udder Support for Small Herds and House Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Skirts of leaves, flowers in their hair, a half circle. The first one cups her hand and hits the water: boom. The next slices: tsh. Then all together, faster, deeper, spray everywhere, and there's a melody in it. If one gets out of time you hear it straight away, and it's only water again. For dairy keepers, resorts, vets, stores and importers that need a dairy cattle feed supplements manufacturer in Port Vila, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk production in Vanuatu is limited, and a dairy herd may consist of only a few crossbred cows. Simple daily care, leafy forage and reliable water usually offer more milk than complicated feeding. For dairy keepers, vets, stores and importers that need a dairy cattle feed supplements manufacturer in Port Vila, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For small dairies, house cows and crossbred herds</li>
                             <li><i class="fas fa-check"></i> For island grass, legumes, copra meal and cut fodder</li>
-                            <li><i class="fas fa-check"></i> For wet heat, storms, ticks, calving and breeding</li>
-                            <li><i class="fas fa-check"></i> Hit the same water at the same time</li>
+                            <li><i class="fas fa-check"></i> For wet heat, storms, calving and breeding</li>
+                            <li><i class="fas fa-check"></i> Small numbers with individual cow records</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up to the Waist</h2>
-                    <p class="vpro-science-desc">Boom. Tsh.</p>
+                    <h2 class="vpro-science-title">Daily Priorities for a Few Cows</h2>
+                    <p class="vpro-science-desc">Regular care can be managed without expensive equipment.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Deep Beat</h3>
-                                <p>Grass and water, each single day.</p>
+                                <h3>Forage</h3>
+                                <p>Offer enough young grass and safe tree fodder through the day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Quick Slice</h3>
-                                <p>Milking. Clean, calm, on the hour.</p>
+                                <h3>Water</h3>
+                                <p>Clean the trough and keep it shaded and constantly supplied.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spray</h3>
-                                <p>A supplement. It shines on top.</p>
+                                <h3>Observation</h3>
+                                <p>Watch appetite, dung, udder, walking and time spent lying down.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stand,<br>Strike, Listen</h2>
+      <h2>Prepare for the<br>Milking Season</h2>
       <p>
-        Together.
+        Begin before the cow calves.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stand</h3>
+        <h3>Step 1: Before Calving</h3>
         <p>
-          Get a firm footing: fodder first.
+          Discuss condition, minerals and earlier illness with a veterinarian.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Strike</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Keep milking and feeding in time.
+          Provide a clean area, quiet supervision and prompt colostrum.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: After Calving</h3>
         <p>
-          Hear at once when one is late.
+          Raise concentrate slowly and keep a simple milk record.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Was Late This Morning?</h2>
-                <p>A cow's got a better clock than you have. A dairy cattle feed supplements manufacturer in Port Vila's market can sell a bag, but it can't get up at five. Milk's rare here, most of it comes by ship. Whoever keeps ten cows for hotels or a village has customers who notice every day that's missing.</p>
-                <p>The deep beat's fodder. Tropical grass, grazed at four to five weeks, not at nine. Legume trees, such as leucaena or gliricidia, a third at most and slowly. Copra meal, fresh, for some protein. Water, as much as she wants, in the shade. Minerals, for the old coral soils lack all sorts of things.</p>
-                <p>Fat powder's spray. It's for herds that give a great deal, and they're hardly to be found on these islands.</p>
-                <p>Before a cyclone: move the cows off the coast, cut trees near the shed, store water, fodder for a week.</p>
-                <p>Udders: dry hands, foremilk, dip, vet for clots. Our udder product is a feed and no more. Boil or pasteurise.</p>
-                <p>Drum. In the paddling pool there are five of them, water up to their knees, sleeves rolled up. The grandmother gives the beat: boom, that's the grass, at six. The aunt: tsh, that's milking, quarter past. The nephew: glug, water. The girl: tick, the scoop of minerals, quite small. Boom tsh glug tick. Boom tsh glug tick. That's a cow, says the vet, and shuts her eyes, nine litres. The uncle's allowed to join in. He's brought a beach ball, that's something with energy from a shiny brochure, and smacks it into the middle. SPLASH. Everybody's wet, nobody's got the beat any more. The cow says: moo? Again without a ball. Boom. Tsh. ... Where's glug? The nephew's looking at a dragonfly. Hear that? asks the grandmother, there's a hole in it, that's a litre and a half. He goes red and hits. After ten minutes the thing's running by itself, the neighbours are leaning over the fence, and the uncle's found his part, he does it with one finger, plip, once a round: that's writing the litres down. Up in the northern islands, where it comes from, they learn it as girls while washing clothes. There are pieces for whales and for a waterfall. When they finish they let their hands sink, and for a while nobody claps, since the sea's carrying on.</p>
-                <p>Calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, tick's at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, bloat's at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are spray on a good beat. Where's your glug?</p>
+                <h2>Small Dairy Feeding on Pacific Islands</h2>
+                <p>A small dairy depends on routine. A dairy cattle feed supplements manufacturer in Port Vila's market should first ask when the cows are fed, watered and milked. Offering grass late in the day or allowing the trough to run dry can lower milk even when a good product is used. Write the daily jobs down so that another person can follow them.</p>
+                <p>Grass that is leafy and freshly cut supports better intake than old growth. Use a grazing or cutting rotation and allow plants to recover. Leucaena and gliricidia can contribute protein, but they must be introduced slowly and combined with grass. Leucaena contains mimosine, so an adviser should set a safe share when cattle are not used to it.</p>
+                <p>Copra meal may add protein and energy where fresh supplies are available. Smell and inspect each bag. Oil that has turned rancid lowers acceptance, and mould may produce toxins. Weigh the daily serving and divide it between meals. A sudden increase can upset the rumen, even if the ingredient is natural and locally known.</p>
+                <p>Most low-yielding cows have no need for bypass fat. Money is generally better used for forage, minerals and housing. If a cow loses condition, check her teeth, parasites, milk output, feet and access to feed. Energy support should follow that review and fit into a calculated ration.</p>
+                <p>Cyclone preparation belongs in the dairy plan. Clear loose materials, identify higher ground and store clean water and dry forage for several days. After the storm, remove cattle from damaged trees, wire and flooded feed. Restart the normal ration in stages if intake has been low.</p>
+                <p>The udder supplement supports nutrition and does not cure mastitis. Check foremilk, wash hands, use clean cloths and keep the cow standing on dry ground after milking. A hot, hard quarter or a sick animal needs veterinary treatment. Do not use milk during the withdrawal period, and heat milk properly before people drink it.</p>
+                <p>More detail on daily minerals is under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving questions are covered by <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, and rumen support by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should make an existing routine better and not more difficult to follow.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small island dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Port Vila</h2>
-                <p>What time do you milk, what do they eat, how many litres? With those a dairy cattle feed supplements supplier in Port Vila can hear the beat.</p>
-                <p>There's no need for a pallet here. Dairy cattle feed supplements for ten cows fit in a few boxes with other goods from the same importer.</p>
-                <p>Put them up high, in case the sea comes.</p>
-                <p>More voices:</p>
+                <p>The most helpful details for a dairy cattle feed supplements supplier in Port Vila are cow numbers, milk per day, calving date, available fodder and the person who will feed the product.</p>
+                <p>Resorts, schools and neighbours may buy milk from one small herd. Dairy cattle feed supplements and any medicines should therefore be entered in the same dated feeding notebook.</p>
+                <p>Hang dose instructions where they can be read during milking.</p>
+                <p>Products to consider with small dairies:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>A dairy may strike up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of its own</a>.</p>
+                <p>Local stores may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a simple dairy pack</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Port Vila</h2>
-                <p>Fat origin, permit, conditions: the importer asks the biosecurity office. If you need a dairy cattle feed supplements exporter in Port Vila, plan for the months without storms.</p>
-                <p>In time to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Splash? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mixed cartons may be useful where few cows need each item. Ask the dairy cattle feed supplements exporter in Port Vila about available pack sizes after the importer has cleared the chosen ingredients.</p>
+                <p>Steps for shipping appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export arrangements</a>.</p>
+                <p>To ask about a small dairy product, <a href="../contact-us.php" title="Contact Us">send herd information</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much leucaena can a cow have?</span>
+                        <span>How much leucaena can a cow eat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No more than about a third of her fodder, built up slowly. Ask your livestock officer.</p>
+                        <p>A common upper guide is about one third of forage after gradual introduction. Ask a livestock officer to set a safer lower amount for cattle that are not adapted.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is fat powder worth it for ten house cows?</span>
+                        <span>Is fat powder worthwhile for ten house cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly. A dairy cattle feed supplements supplier in Port Vila should suggest younger grass and minerals.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Port Vila should first look at grass quality, water, minerals and health.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do cows need before a cyclone?</span>
+                        <span>How should cows be prepared for a cyclone?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>High ground away from trees, stored water and fodder for about a week.</p>
+                        <p>Move them to safe ground away from weak trees and structures. Store clean water and enough dry forage for several days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you sell by the box?</span>
+                        <span>Can different products be ordered in small numbers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, in mixed goods. Contact us as a dairy cattle feed supplements exporter in Port Vila to put one together.</p>
+                        <p>The importer can request a mixed plan. As a dairy cattle feed supplements exporter in Port Vila's market, we confirm pack options and minimum quantities in writing.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much leucaena can a cow have?",
+      "name": "How much leucaena can a cow eat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No more than about a third of her fodder, built up slowly. Ask your livestock officer."
+        "text": "A common upper guide is about one third of forage after gradual introduction. Ask a livestock officer to set a safer lower amount for cattle that are not adapted."
       }
     },
     {
       "@type": "Question",
-      "name": "Is fat powder worth it for ten house cows?",
+      "name": "Is fat powder worthwhile for ten house cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly. A dairy cattle feed supplements supplier in Port Vila should suggest younger grass and minerals."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Port Vila should first look at grass quality, water, minerals and health."
       }
     },
     {
       "@type": "Question",
-      "name": "What do cows need before a cyclone?",
+      "name": "How should cows be prepared for a cyclone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "High ground away from trees, stored water and fodder for about a week."
+        "text": "Move them to safe ground away from weak trees and structures. Store clean water and enough dry forage for several days."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you sell by the box?",
+      "name": "Can different products be ordered in small numbers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, in mixed goods. Contact us as a dairy cattle feed supplements exporter in Port Vila to put one together."
+        "text": "The importer can request a mixed plan. As a dairy cattle feed supplements exporter in Port Vila's market, we confirm pack options and minimum quantities in writing."
       }
     }
   ]

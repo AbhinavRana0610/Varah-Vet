@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Skopje | Varah";
-  $description = "Livestock feed supplement range from India for Skopje sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Skopje sheep, goat, beef and dairy farms, vets and importers from Varah Healthcare: rumen and bloat.";
   $keyword = "Livestock Feed Supplements manufacturer in Skopje,Livestock Feed Supplements supplier in Skopje,Livestock Feed Supplements exporter in Skopje,Third party manufacturing of livestock feed supplements in Skopje,Private label livestock feed supplements in Skopje";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Skopje</h1>
-                    <p class="vpro-product-subtitle">On a Bare Hill There Are Stone Seats, Nearly Four Thousand Years Old, and From Them You See the Sun Come Up in Exactly the Right Notch</p>
+                    <p class="vpro-product-subtitle">Feed-Change Support for Mountain Pasture, Stubble, Winter Housing and Fattening</p>
 
                     <div class="vpro-product-features">
-                        <p>Up there it's windy, there's thyme. Someone cut notches in the rock on the other side. On the shortest day it rises in that one, on the longest in that one there, and in the middle, twice a year, in the third. So on the hill a man sat and knew: now. Now sow, now up the mountain with the sheep, now down. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Skopje, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep and cattle may move between barn hay, spring grass, summer mountain pasture, stubble and autumn lucerne in a single year. Every move alters the work of the rumen. For sheep, goat, beef and dairy farms, vets, pharmacies and importers that need a livestock feed supplement manufacturer in Skopje, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mountain flocks, goats, beef, dairies, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For summer pasture, stubble, lucerne, hay, straw and barley</li>
-                            <li><i class="fas fa-check"></i> For the way up, the way down, housing and fattening</li>
-                            <li><i class="fas fa-check"></i> Sit down, and wait for the notch</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, beef, dairies, calves and lambs</li>
+                            <li><i class="fas fa-check"></i> For mountain pasture, stubble, lucerne, hay, straw and barley</li>
+                            <li><i class="fas fa-check"></i> For turnout, return from pasture, housing and fattening</li>
+                            <li><i class="fas fa-check"></i> Prepared before each movement date</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Stone Seat at Dawn</h2>
-                    <p class="vpro-science-desc">There it comes.</p>
+                    <h2 class="vpro-science-title">High-Risk Dates in the Flock Calendar</h2>
+                    <p class="vpro-science-desc">Prepare about two weeks ahead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Notch</h3>
-                                <p>A date. Fixed, and known long before.</p>
+                                <h3>Spring Turnout</h3>
+                                <p>Young grass contains much water and protein but little fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seat</h3>
-                                <p>Looking ahead. Two weeks, in peace.</p>
+                                <h3>Stubble Grazing</h3>
+                                <p>Spilled grain can cause acidosis on the first day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sun</h3>
-                                <p>New feed. Slow at first, then bright.</p>
+                                <h3>Return in Autumn</h3>
+                                <p>Thin animals, parasites and wet lucerne need separate checks.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Sight, Set Out</h2>
+      <h2>Inspect, Prepare<br>and Release</h2>
       <p>
-        Before sunrise.
+        Use the same order for every pasture move.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Take time to plan the changes.
+          Check feet, teeth, condition, dung and vaccination records.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sight</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Mark the start two weeks before.
+          Feed hay and begin the new feed in small amounts.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Set Out</h3>
+        <h3>Step 3: Release</h3>
         <p>
-          Then go, a little further each day.
+          Limit grazing hours and observe the group closely.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Notch Is It in Today?</h2>
-                <p>In the hills here a year's got four gates. A livestock feed supplement manufacturer in Skopje's market would sit down in front of each a fortnight early. Going up in May: vaccinated against clostridia, feet trimmed, hay in the morning, an hour of green, then two. Down again in October: dung tests, teeth, thin ones out of the flock. Stubble in July: spilt grain, that's a trap, send them in with full bellies and count the hours. Barn in November: hay, and air.</p>
-                <p>Lucerne on the stalk's a gate of its own: never hungry, never wet, never after frost, or they'll blow up.</p>
-                <p>Fattening lambs: barley in steps, straw, water, for three weeks.</p>
-                <p>In that fortnight yeast, enzymes or herbs may be a support, by the label. For mild bloat the 100 ml bottle, on advice. If she's standing there gasping, vet, at once.</p>
-                <p>Bladder stones with ram lambs: calcium, salt, water. Sheep and copper: check every label. Donkeys, shepherd dogs: no.</p>
-                <p>Sit down. On the slope behind the shed there's a garden chair, the grandmother's in it, with a blanket, at five in the morning. The uncle's asleep. On the opposite wall the girl's made three marks with a file. Now the sun's a finger to the right of the one with the sheep on. Not yet, says the grandmother, and gets the hoof knife out. The uncle comes at nine. It's spring! Forty sheep, that's to say the nephew forty times, run into the lucerne, it's wet, it's as high as a knee. By noon he's a balloon, and he's floating over the plum tree on a string. The vet lets the air out. That was fourteen days too early and forty too many hours, she says. Again. On the chair. A finger. Every morning they get straw first, then the gate's open for the length of a song, then of two. The girl's strewing something from a little box into the trough, from the second morning till the eleventh. Then the sun's sitting exactly in the notch, as if somebody'd put it there. Gate open. The nephew walks out and stays on the ground. The place was only found a few years ago, by a man who'd gone looking for shards. He'd sat down for a rest. He wondered why the stone was so comfortable. He looked up to see what whoever had made it had been looking at. Then he stayed sitting there until the next morning.</p>
-                <p>At all the gates: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from the second morning till the eleventh. How many fingers are there to go?</p>
+                <h2>Moving Flocks and Herds Between Seasonal Feeds</h2>
+                <p>The date on which a flock leaves the barn is known long before the first animal walks out. A livestock feed supplement manufacturer in Skopje's market should encourage farms to use that time. Two weeks of preparation can include hoof care, parasite tests, separation of thin animals and small amounts of fresh feed. A product bought on the morning of the move has little chance to help.</p>
+                <p>Spring grass needs a gradual start. Give hay before grazing and begin with a short period, increasing it over two to three weeks. Sudden feeding can lead to loose dung, bloat or clostridial disease. Vaccination needs to be completed early enough to give protection. A veterinarian should set the timing and check which vaccine is suitable.</p>
+                <p>Stubble fields can look poor from the road, although a strip of spilled barley is enough to harm hungry sheep. Walk the field first, fill the flock with hay and limit the first visit. Keep water nearby. Dullness, bloating or watery dung after grain requires fast veterinary advice, because acidosis can become fatal.</p>
+                <p>Lucerne is also risky when wet, very young or damaged by frost. Do not release hungry animals onto it. The 100 ml bloat product may support a mild case under advice. An animal that struggles to breathe or falls down is a veterinary emergency. Other members of the group should be moved away from the crop at once.</p>
+                <p>Fattening lambs need a slow increase in barley, always with roughage and water. Rams and male lambs can develop bladder stones if minerals are unbalanced, so calcium, phosphorus, salt and water should be checked. Rumen herbs, yeast or enzymes may assist adaptation where the label and import rules allow them.</p>
+                <p>Sheep products need a copper check every time. Cattle feed, licks and minerals may contain levels that are unsafe for them. Store products apart and return leftover feed to the correct bin. Use on any other animal depends on the species named on that particular label.</p>
+                <p>Regular minerals are covered in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, treatment recovery in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk herds in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can support a dated plan, but the shepherd still controls time, roughage and stocking.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Skopje</h2>
-                <p>The four dates, and the altitude. A livestock feed supplement supplier in Skopje sits down beside you for that. Head, weight, what's growing.</p>
-                <p>Co-ops could send a message round fourteen days before the way up. A livestock feed supplement can be fetched on the same day as the vaccine.</p>
-                <p>Dry, yeast in the cool.</p>
-                <p>From the same hill:</p>
+                <p>Provide the pasture dates, altitude, flock size, average weight and next feed. A livestock feed supplement supplier in Skopje can match a dose period to the planned change.</p>
+                <p>Co-ops can remind members several weeks before mountain grazing begins. A livestock feed supplement should be collected together with written feeding steps and not as a separate quick fix.</p>
+                <p>Keep yeast products cool and dry as stated on the pack.</p>
+                <p>Other pages for sheep and cattle farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills could mark <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills may prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded ruminant range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Skopje</h2>
-                <p>Yeasts and enzymes are additives with numbers, herbs have a list of their own: importer. If you need a livestock feed supplement exporter in Skopje, plan for the October gate rather than for May.</p>
-                <p>On the horizon: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Now? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enzymes, yeast and herbs may be assessed one by one before import. If you need a livestock feed supplement exporter in Skopje, start early enough to receive an answer before the next pasture season.</p>
+                <p>The import file is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>When will your animals change pasture? <a href="../contact-us.php" title="Contact Us">Let us have the date</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I put sheep on lucerne?</span>
+                        <span>How can sheep start on lucerne?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Full bellies, dry plants, minutes at first, then longer every day. Never after a frost.</p>
+                        <p>Feed hay first, use dry plants and allow only a short time. Increase it over two to three weeks and never use frosted lucerne.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is stubble dangerous?</span>
+                        <span>What is dangerous about stubble?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Spilt grain is. Give hay beforehand, limit hours, look at the dung.</p>
+                        <p>Spilled grain can cause acidosis. Check the field, fill the flock with roughage and limit the first visit.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I vaccinate against clostridia?</span>
+                        <span>When should clostridial vaccines be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About a month before the change, by your vet's plan. A livestock feed supplement supplier in Skopje can't replace that.</p>
+                        <p>Your vet sets the date, early enough for protection before a feed change. A livestock feed supplement supplier in Skopje cannot replace vaccination.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a pack for two hundred ewes?</span>
+                        <span>Can a pack be planned for a large flock?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Skopje.</p>
+                        <p>Yes, dose and feeding days can guide the size. Contact us as a livestock feed supplement exporter in Skopje with the number of ewes.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I put sheep on lucerne?",
+      "name": "How can sheep start on lucerne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Full bellies, dry plants, minutes at first, then longer every day. Never after a frost."
+        "text": "Feed hay first, use dry plants and allow only a short time. Increase it over two to three weeks and never use frosted lucerne."
       }
     },
     {
       "@type": "Question",
-      "name": "Is stubble dangerous?",
+      "name": "What is dangerous about stubble?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Spilt grain is. Give hay beforehand, limit hours, look at the dung."
+        "text": "Spilled grain can cause acidosis. Check the field, fill the flock with roughage and limit the first visit."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I vaccinate against clostridia?",
+      "name": "When should clostridial vaccines be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About a month before the change, by your vet's plan. A livestock feed supplement supplier in Skopje can't replace that."
+        "text": "Your vet sets the date, early enough for protection before a feed change. A livestock feed supplement supplier in Skopje cannot replace vaccination."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a pack for two hundred ewes?",
+      "name": "Can a pack be planned for a large flock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Skopje."
+        "text": "Yes, dose and feeding days can guide the size. Contact us as a livestock feed supplement exporter in Skopje with the number of ewes."
       }
     }
   ]

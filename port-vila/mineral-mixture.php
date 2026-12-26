@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Port Vila | Varah Healthcare";
-  $description = "Mineral mixture from India for Port Vila beef plantations, goat keepers, dairies, farm stores and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture supplier in Port Vila: Varah Healthcare, India, offers calcium, phosphorus, zinc and vitamins for plantation cattle, goats and sheep.";
   $keyword = "Mineral Mixture manufacturer in Port Vila,Mineral Mixture supplier in Port Vila,Mineral Mixture exporter in Port Vila,Third party manufacturing of mineral mixture in Port Vila,Private label mineral mixture in Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">The Blue Hole in the Forest Is So Clear Because the Rain Took Years to Get Through the Limestone</p>
+                    <p class="vpro-product-subtitle">Daily Mineral Support for Pasture Cattle, Goats and Copper-Checked Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>You push the leaves aside, and there it is, blue, as if someone had left a light on down there. Ten metres deep, and you can count the twigs at the bottom. The rain had fallen on the mountain, seeped in, trickled through old coral, left everything behind, taken a little lime with it. Children jump off a rope into it. For beef plantations, goat keepers, dairies, stores and importers that need a mineral mixture manufacturer in Port Vila, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Vanuatu has young volcanic soils as well as ground formed from coral limestone. Pasture on these areas can supply very different amounts of calcium, phosphorus and trace minerals. For plantations, goat keepers, dairies, stores and importers that need a mineral mixture manufacturer in Port Vila, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For shade grass, legumes, copra meal and tree fodder</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Look right down to the bottom</li>
+                            <li><i class="fas fa-check"></i> Custom ratio considered from forage results</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Rope Over the Water</h2>
-                    <p class="vpro-science-desc">Can you see the bottom?</p>
+                    <h2 class="vpro-science-title">Local Factors in Mineral Planning</h2>
+                    <p class="vpro-science-desc">A regional average is only a starting point.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Limestone</h3>
-                                <p>Calcium. Here there is often enough.</p>
+                                <h3>Coral Limestone</h3>
+                                <p>Calcium may be plentiful while phosphorus or zinc needs review.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What It Holds Back</h3>
-                                <p>Phosphorus, zinc, iron. Locked up.</p>
+                                <h3>Volcanic Ash</h3>
+                                <p>Contaminated forage can expose animals to too much fluoride.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Clear View</h3>
-                                <p>An analysis. No more guessing.</p>
+                                <h3>Coconut Pasture</h3>
+                                <p>Shade and plant mix change the minerals eaten by the herd.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Seep,<br>Filter, Fill</h2>
+      <h2>Make Every Bag<br>Count</h2>
       <p>
-        Drop by drop.
+        Protect the product and calculate what cattle consume.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Seep</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          Take samples of soil and grass.
+          Match forage or blood results with the product analysis.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Filter</h3>
+        <h3>Step 2: Shelter</h3>
         <p>
-          See which elements are lacking.
+          Use a roofed trough on firm ground away from flood water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Reconcile</h3>
         <p>
-          Top up daily, by small amounts.
+          Check stock used against animal days at each refill.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Got Stuck in the Stone?</h2>
-                <p>Clear water's lovely, but there isn't much in it. A mineral mixture manufacturer in Port Vila's market looks at the ground: on raised coral there's a lot of lime, and it holds on to phosphorus, zinc, manganese and iron. On young volcanic ash it's different again, there the grass may be rich, or there may be too much fluorine after an eruption. So two farms on one island can have two different gaps.</p>
-                <p>The signs: late heat, dull hair, cracked hooves, chewing on bones and wood. Then test grass and soil, or blood through the livestock office, as the lab may be abroad.</p>
-                <p>Our mixture's got 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. As a general guide 40 to 50 grams a day for adult cattle, and 20 to 25 for calves, goats and sheep. If there's lime enough your adviser may choose something with more phosphorus. Then we'll talk about a formula of its own.</p>
-                <p>In the paddock: a roofed trough, mixed with salt, count the bags. Away from the water, so they'll walk.</p>
-                <p>The importer clears the culture and the permit. Sheep: check copper. Hens and pigs: no.</p>
-                <p>Look inside. The kitchen sink's full, at the bottom lie five marbles, and above it hangs the nephew by his arms from the clothes airer. What do you see? Everything! he cries, blue! Count, says the girl. Calcium, that's the white one, a fat one, it's there. There's another white one. Phosphorus? He squints. Where's that got to? The uncle's tipped in a cup of ash for fun, and now nobody can see a thing. That's what it's like when you guess, says the vet. Wait. It's settling. Slowly the bottom appears. Phosphorus is stuck in the sponge, that's the coral, and it's not letting go of it. She squeezes: nothing. So you've got to bring that one, from outside, in a scoop, and every day, or the sponge'll have it again. Plop, a red marble. Zinc, plop, tiny, you can hear it more than see it. Another white one? asks the uncle, and he's holding a whole handful. No! It's full of white. The nephew lets go of the airer, splash, and now it's all on the ceiling. They start again from the beginning. On the way to the blue holes you paddle up a small river, under trees, for half an hour, in brown water. Then there's a line, straight across, as if drawn with a ruler. In front of it you can't see your hand. Behind it you're flying.</p>
-                <p>Grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture brings what the stone's kept. Which marble's missing?</p>
+                <h2>Mineral Balance on Coral and Volcanic Islands</h2>
+                <p>A mineral shortage often develops slowly. A mineral mixture manufacturer in Port Vila's market should ask about calving, growth, bone chewing, pasture and soil before naming the gap. Rough hair or weak fertility may also result from worms, poor protein or disease. Forage testing helps to show whether calcium, phosphorus, zinc or another nutrient deserves attention.</p>
+                <p>Our mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, plus vitamins and lactobacillus. The usual general guide is 40 to 50 g per adult cattle each day and 20 to 25 g per calf, sheep or goat. Adjust the plan with an adviser after counting other mineral sources.</p>
+                <p>On coral soils, extra calcium may not be the first requirement. A formula with a different phosphorus share may fit better, although this needs analysis and a practical production quantity. Do not copy the mineral from a neighbouring island if its soil, pasture and cattle group are different.</p>
+                <p>Fresh volcanic ash can wear teeth and contaminate water and forage. Some ash also contains harmful fluoride. Move animals to clean feed where possible, cover water and call the livestock office. A calcium or mineral product must not be presented as an answer to fluoride poisoning or as permission to keep grazing contaminated land.</p>
+                <p>Large groups need several feeding points so that timid animals can eat. Salt may help regulate intake, but clean drinking water must always be available. If consumption jumps, look at salt level, pasture, weather and animal numbers. If the mix becomes hard, wet or mouldy, replace it instead of breaking it into smaller lumps.</p>
+                <p>Copper should be checked before the mixture is given to sheep. Dry dairy cows also need advice because a calcium-rich mineral is often unsuitable shortly before calving. The product is for ruminants, not poultry. Importers should confirm the lactobacillus strain, while beef exporters should show the formula to their buyer.</p>
+                <p>Related needs are described under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture deserves regular use only after the shortage, intake and total ration have been considered together.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For coral and volcanic soils alike</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Port Vila</h2>
-                <p>Coral or ash? A mineral mixture supplier in Port Vila would like to know that first. Then grass, head, signs, and what the cattle are sold for.</p>
-                <p>Plantations count in pallets, villages in kilos. Mineral mixture in both sizes can come in the same container.</p>
-                <p>Under a roof, on wood, tied up.</p>
-                <p>Other pools:</p>
+                <p>Before asking a mineral mixture supplier in Port Vila for a yearly price, calculate animal days, present salt use and dry storage. This avoids ordering a pallet that cannot be used before expiry.</p>
+                <p>Small farms may choose packs from 1 kg upward, while plantations can use larger bags. Mineral mixture must stay in its labelled container until it is measured into the trough or ration.</p>
+                <p>Lift bags above possible flood level before the storm season.</p>
+                <p>Products to pair with a mineral plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops may fill <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral in their own name</a>.</p>
+                <p>Farm groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Port Vila</h2>
-                <p>Culture, phosphate source, vitamins, permit and the beef buyer's wishes: importer and farm. If you need a mineral mixture exporter in Port Vila, send a grass analysis along, if there is one.</p>
-                <p>Upstream to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Plop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Phosphorus source, vitamin carriers and live lactobacillus all belong in the permit application. Ask your mineral mixture exporter in Port Vila for complete data and allow the authority to make its decision before loading.</p>
+                <p>See the order steps at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export and packing information</a>.</p>
+                <p>For a herd calculation, <a href="../contact-us.php" title="Contact Us">send your cattle numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do cattle on coral soil need more calcium?</span>
+                        <span>Do cattle on coral soil need extra calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often not. Phosphorus and zinc are more likely to be short. Test before you choose.</p>
+                        <p>Not always. Forage may already contain enough, while phosphorus or zinc can be low. Test before selecting the ratio.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does volcanic ash do to cattle?</span>
+                        <span>What can volcanic ash do to cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It wears teeth and can bring too much fluorine. Wash fodder, move stock and ask the livestock office.</p>
+                        <p>It can wear teeth and may add harmful fluoride to feed and water. Move cattle if possible and contact the livestock office.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can the formula have more phosphorus?</span>
+                        <span>Can the phosphorus level be changed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly, to order. A mineral mixture supplier in Port Vila needs an analysis for that.</p>
+                        <p>A custom ratio may be possible. A mineral mixture supplier in Port Vila needs forage results, species, target intake and yearly quantity.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for forty cattle for three months?</span>
+                        <span>How much do forty cattle use in three months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 160 kilos at 45 grams a day. Contact us as a mineral mixture exporter in Port Vila for packs.</p>
+                        <p>About 162 kg at 45 g each for ninety days. Contact us as a mineral mixture exporter in Port Vila for matching pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do cattle on coral soil need more calcium?",
+      "name": "Do cattle on coral soil need extra calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often not. Phosphorus and zinc are more likely to be short. Test before you choose."
+        "text": "Not always. Forage may already contain enough, while phosphorus or zinc can be low. Test before selecting the ratio."
       }
     },
     {
       "@type": "Question",
-      "name": "What does volcanic ash do to cattle?",
+      "name": "What can volcanic ash do to cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It wears teeth and can bring too much fluorine. Wash fodder, move stock and ask the livestock office."
+        "text": "It can wear teeth and may add harmful fluoride to feed and water. Move cattle if possible and contact the livestock office."
       }
     },
     {
       "@type": "Question",
-      "name": "Can the formula have more phosphorus?",
+      "name": "Can the phosphorus level be changed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly, to order. A mineral mixture supplier in Port Vila needs an analysis for that."
+        "text": "A custom ratio may be possible. A mineral mixture supplier in Port Vila needs forage results, species, target intake and yearly quantity."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for forty cattle for three months?",
+      "name": "How much do forty cattle use in three months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 160 kilos at 45 grams a day. Contact us as a mineral mixture exporter in Port Vila for packs."
+        "text": "About 162 kg at 45 g each for ninety days. Contact us as a mineral mixture exporter in Port Vila for matching pack sizes."
       }
     }
   ]

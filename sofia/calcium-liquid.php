@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Sofia</h1>
-                    <p class="vpro-product-subtitle">On the Mountain Behind the City There's a River Made of Boulders as Big as Cars, It Doesn't Move, and Underneath You Can Hear Water</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Fresh Cows and Label-Listed Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Take the bus to the last stop. Then it's lying there between the firs, grey, broad, two kilometres long: a river of stone. Rounded like loaves. Children jump from one to the next. If you lie flat on your stomach and put your ear into a gap there's a gurgling, down there, cold, quick. You don't see it. But on that water the whole lot once came down. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Sofia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever prevention depends on what happens during the last weeks before calving and on careful observation afterwards. A liquid can support selected animals, while an emergency needs a vet. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Sofia, VARAH HEALTHCARE supplies Calcium Gold and Calcium Xtrapower from India for review under EU feed rules.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Put your ear to the gap</li>
+                            <li><i class="fas fa-check"></i> For fresh cows with a risk identified by the vet</li>
+                            <li><i class="fas fa-check"></i> For hens in lay only where the label includes them</li>
+                            <li><i class="fas fa-check"></i> Calcium content of 6000 mg or 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> 500 ml bottles up to 20-litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Stomach on the Boulders</h2>
-                    <p class="vpro-science-desc">Can you hear it?</p>
+                    <h2 class="vpro-science-title">The First 48 Hours After Calving</h2>
+                    <p class="vpro-science-desc">Watch the cow several times each day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Boulders</h3>
-                                <p>Bone. Tonnes of it, standing still.</p>
+                                <h3>Normal</h3>
+                                <p>She stands, eats, drinks, chews and responds to her calf.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gurgling</h3>
-                                <p>Calcium in the blood. Little, and quick.</p>
+                                <h3>Doubtful</h3>
+                                <p>Cold ears, trembling or weak appetite require a quick call to the vet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dry Gap</h3>
-                                <p>Milk fever. Suddenly it's silent.</p>
+                                <h3>Emergency</h3>
+                                <p>A cow that cannot rise must not receive anything by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Jump,<br>Listen, Pour</h2>
+      <h2>Prevent, Observe<br>and Respond</h2>
       <p>
-        Flat on your stomach.
+        Oral calcium is the smaller part of the plan.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Jump</h3>
+        <h3>Step 1: Prevent</h3>
         <p>
-          Go from cow to cow before calving.
+          Use a close-up ration calculated for calcium and potassium.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Feel ears, watch gait and appetite.
+          Check rising, walking, ears, appetite and milk.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Top up those on the list, in time.
+          Follow the vet's plan for oral support or urgent treatment.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Still Gurgling Down There?</h2>
-                <p>The stone's no use to her if nothing flows. A calcium liquid manufacturer in Sofia's market would like you to keep the water running, three weeks before: a dry-cow ration with no lucerne, not much potassium, magnesium in it, a middling condition, acidic salts if the nutritionist's planned it that way, and urine tested weekly.</p>
-                <p>Then listen, on the day and the two after. Cold ears, a stagger, leaves her feed: that's when it's getting quieter. For the ones on the vet's list, older cows, big milkers, repeat cases, there's a dose by mouth at calving and once more, by the label. She has to be standing, and swallowing by herself.</p>
-                <p>If she's lying there with her head on her side it's silent. Then only a vet and a slow drip.</p>
-                <p>Buffalo: rarely, and by a vet, as the label doesn't name them all.</p>
-                <p>Hens: complete feed, coarse limestone in the late afternoon, D3, light, cool water. The liquid just for some days in heat, if hens are on it.</p>
-                <p>In 100 ml Calcium Gold there are 6000 mg calcium, in Calcium Xtrapower 3000 mg, and D3, B12, phosphorus, Shatavari and Jivanti besides. Under Union rules the importer has to clear those two plants, the category, and what may be said about milk fever at all.</p>
-                <p>Listen. Behind the shed the uncle's got a heap of rocks, three metres high, he's proud of it. The nephew's lying on top with his ear to it. It's gone quiet, he says. Quiet's good, says the uncle. No, says the grandmother. The girl moves a stone aside: down there the hose has been kinked, for a day already. Unkink it. It's gurgling, but only a bit. That's the sixth one, says the vet, looking at the list, calved at three, she's still standing, look, though she's swaying. So a jug poured in, here, in this gap, slowly. And another at three this afternoon. Then lie down again and listen. Glug. Glugglug. He'd like to pour in the whole barrel, so as to have some in store. It runs off, says the girl, you can't store it, you've only got to not kink it. A geologist takes her students up there each autumn. She has them jump first, then sit, then lie down. No talking for five minutes. One of them wrote in his report: age ten thousand years, granite-like, rounded where it lies. And at the bottom, in pencil: it's humming something. She gave him full marks, and wrote next to it: yes.</p>
-                <p>To keep it running: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's two jugs in one gap. Who's got their ear to it?</p>
+                <h2>Supporting Calcium Balance in Fresh Cows</h2>
+                <p>A cow does not prevent milk fever by storing extra calcium shortly before birth. A calcium liquid manufacturer in Sofia's market should make that point before offering a product. Too much calcium in the dry-cow ration can reduce her ability to draw on bone reserves when milk production starts. Lucerne and high-potassium forage therefore need special caution during the last three weeks.</p>
+                <p>The nutritionist may use grass hay, controlled minerals, magnesium or anionic salts, depending on the herd. Urine pH helps to monitor an anionic ration. Feeding space and dry-matter intake are just as important, because cows that eat poorly before calving enter lactation at a disadvantage. The plan should be written for the whole close-up group.</p>
+                <p>After birth, selected cows may receive oral calcium when the vet advises it. The animal must be on her feet, alert and able to swallow without coughing. Pour slowly with the head in a natural position. Check the label before repeating the dose. Giving several calcium products together may cause an excess or delay proper treatment.</p>
+                <p>If a cow is down, cold, drowsy or has her neck turned to one side, call the vet at once. No liquid should be poured into her mouth. Provide dry bedding and support her on her chest where possible. Intravenous calcium can cause heart problems when used wrongly and belongs in trained hands.</p>
+                <p>Weak eggshells require a separate check. Compare hen age, vitamin D3, complete feed, light, water and coarse limestone. High summer temperatures can reduce feed and calcium intake. A liquid product may be considered for a short labelled period, but directions for hens or dairy cows must never be applied to beef cattle, sheep or buffalo.</p>
+                <p>Calcium Gold contains 6000 mg and Calcium Xtrapower 3000 mg calcium per 100 ml. Both formulas include phosphorus, vitamin D3, B12, Shatavari and Jivanti. In the Union, the importer checks these ingredients, the feed category and any permitted wording about milk fever.</p>
+                <p>For the full plan, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Laying farms can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should be kept ready for selected animals, together with a telephone number for urgent veterinary help.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Sofia</h2>
-                <p>The list, the dry-cow ration, last year's cases: a calcium liquid supplier in Sofia lies down beside you with those. For hens cracks, age, grit.</p>
-                <p>A practice with twenty small herds needs half litres, an egg farm canisters. Calcium liquid ought to be ordered to match.</p>
-                <p>Above freezing, dark.</p>
-                <p>Along the stone river:</p>
+                <p>We need the dry-cow ration, number of calvings, breed and past cases. A calcium liquid supplier in Sofia can compare that information with the two strengths and available packs.</p>
+                <p>Clinics with many small herds often need bottles, while layer farms may need containers. Calcium liquid orders should reflect both use and opening time, not only the lowest price per litre.</p>
+                <p>Prevent both freezing and strong summer heat.</p>
+                <p>Further help for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might bottle <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">labels carrying their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Sofia</h2>
-                <p>For feeds that are meant to lower the risk of milk fever the Union has particular conditions. Let your importer read those first. If you need a calcium liquid exporter in Sofia, we'll send the composition for it.</p>
-                <p>Down to the last stop: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Glug? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Union law sets particular conditions for feeds linked with milk fever risk. If you need a calcium liquid exporter in Sofia, ask your importer to review the formula and wording against those conditions before a claim is printed.</p>
+                <p>The dispatch order is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you keep a list of at-risk cows? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can calcium be stored by giving more?</span>
+                        <span>Can a cow store calcium by eating more before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. The body lets the surplus go. What counts is that she can draw on her own bones.</p>
+                        <p>Not in the way many people expect. Excess calcium then can make it harder to use bone reserves when milk begins.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How soon do I have to act?</span>
+                        <span>How quickly should a shaking fresh cow be checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At the first swaying, within hours. If she's down call the vet immediately.</p>
+                        <p>At once. Call the vet, especially if she is cold, weak or cannot swallow normally.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May the label mention milk fever?</span>
+                        <span>Can the label refer to milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only under the Union's conditions. A calcium liquid supplier in Sofia should leave the wording to the importer.</p>
+                        <p>Only where Union conditions are met. A calcium liquid supplier in Sofia should follow the importer's approved text.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have both strengths?</span>
+                        <span>Are both strengths available in large containers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, 6000 and 3000 mg per 100 ml. Contact us as a calcium liquid exporter in Sofia for the sheets.</p>
+                        <p>Ask by product and pack, as the range runs up to 20 litres. Contact us as a calcium liquid exporter in Sofia for current specifications.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can calcium be stored by giving more?",
+      "name": "Can a cow store calcium by eating more before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The body lets the surplus go. What counts is that she can draw on her own bones."
+        "text": "Not in the way many people expect. Excess calcium then can make it harder to use bone reserves when milk begins."
       }
     },
     {
       "@type": "Question",
-      "name": "How soon do I have to act?",
+      "name": "How quickly should a shaking fresh cow be checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At the first swaying, within hours. If she's down call the vet immediately."
+        "text": "At once. Call the vet, especially if she is cold, weak or cannot swallow normally."
       }
     },
     {
       "@type": "Question",
-      "name": "May the label mention milk fever?",
+      "name": "Can the label refer to milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only under the Union's conditions. A calcium liquid supplier in Sofia should leave the wording to the importer."
+        "text": "Only where Union conditions are met. A calcium liquid supplier in Sofia should follow the importer's approved text."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have both strengths?",
+      "name": "Are both strengths available in large containers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, 6000 and 3000 mg per 100 ml. Contact us as a calcium liquid exporter in Sofia for the sheets."
+        "text": "Ask by product and pack, as the range runs up to 20 litres. Contact us as a calcium liquid exporter in Sofia for current specifications."
       }
     }
   ]

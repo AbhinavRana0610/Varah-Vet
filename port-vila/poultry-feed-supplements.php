@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Port Vila | Varah";
-  $description = "Poultry feed supplements from India for Port Vila egg farms, broiler growers, farm stores, vets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements supplier in Port Vila: Varah Healthcare, India, offers toxin, gut, liver, shell and vitamin support for local flocks.";
   $keyword = "Poultry Feed Supplements manufacturer in Port Vila,Poultry Feed Supplements supplier in Port Vila,Poultry Feed Supplements exporter in Port Vila,Third party manufacturing of poultry feed supplements in Port Vila,Private label poultry feed supplements in Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">At the Crater Rim There Is a Number on a Board, From Nought to Four, and It Says How Near You May Go Today</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Vitamin Products for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>Every few minutes it clears its throat. Then red lumps fly up, slowly, turn over, and fall back with a slap. In the dark, people are standing in a row, ash between their teeth. Someone sits in a hut with a needle that trembles, and calls through each morning: one. Or two. At three nobody goes up. For egg farms, broiler growers, stores, vets and importers that need a poultry feed supplements manufacturer in Port Vila, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Egg and broiler farms in Vanuatu often use feed that has travelled a long distance. Safe storage, small deliveries and daily observation help protect its value. For egg farms, broiler growers, stores, vets and importers that need a poultry feed supplements manufacturer in Port Vila, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For egg farms, small broiler growers and village flocks</li>
                             <li><i class="fas fa-check"></i> For shipped feed, copra meal, cassava and maize</li>
                             <li><i class="fas fa-check"></i> For toxins, wet heat, gut, liver, shells and water</li>
-                            <li><i class="fas fa-check"></i> Read the number each morning</li>
+                            <li><i class="fas fa-check"></i> Matched to daily flock numbers</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Hut With the Needle</h2>
-                    <p class="vpro-science-desc">What does it say?</p>
+                    <h2 class="vpro-science-title">A Simple Daily Flock Chart</h2>
+                    <p class="vpro-science-desc">Five figures are enough to notice many early changes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Nought and One</h3>
-                                <p>Normal. Feed, water, look, write.</p>
+                                <h3>Feed and Water</h3>
+                                <p>Record both, since water often changes before feed intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Two</h3>
-                                <p>Less eaten or laid. Find out why.</p>
+                                <h3>Eggs or Weight</h3>
+                                <p>Count eggs daily or weigh a broiler sample each week.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Three and Four</h3>
-                                <p>Deaths. Stop, shut, call.</p>
+                                <h3>Deaths and Heat</h3>
+                                <p>Write the number and the warmest house temperature.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Read,<br>Post, Act</h2>
+      <h2>Respond to a<br>Sudden Change</h2>
       <p>
-        Each morning.
+        Check common causes before changing the ration.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Read</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Feed, water, eggs, dead birds.
+          Inspect feeders, drinkers, litter, roof, light and bird behaviour.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Post</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Write the number on the door.
+          Use yesterday's figures, feed date and recent visitor record.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Contact</h3>
         <p>
-          Do what belongs to that number.
+          Call an officer or vet if losses rise or birds appear ill.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Number Is It Today?</h2>
-                <p>The mountain never erupts without having trembled. A poultry feed supplements manufacturer in Port Vila's market suggests a board on the shed door. If they're drinking more than yesterday, eating less, laying three per cent fewer, then it's a two, and you've got a day or two to look. Without a board you'll see it at four.</p>
-                <p>Two usually has dull reasons: a blocked drinker, a new bag, heat, a rat, the lamp. Feed comes a long way by sea and stands in the damp. So check the date, smell it, have it tested if in doubt. Copra meal grows mould quickly. A binder can hold back some of certain toxins at a low level. A mouldy bag's a four.</p>
-                <p>Shells: grit in pieces, and wind at noon.</p>
-                <p>Liver and gut products are there for a set time after a cause has been found, by the label.</p>
-                <p>Four: many deaths at once. Gate shut, boots stay here, ring the biosecurity office. The islands are free of bad poultry diseases, and it's birds, boxes and boots that bring them.</p>
-                <p>Read the needle. On the shed door hangs the board, on a hook, and the nephew's the volcanologist, with a colander and swimming goggles. Every morning at seven he puts his ear to the wall. One! Everyone has breakfast. One. One. On Thursday the needle's shaking, that's a chopstick on a string: water a third more. Two! The uncle wants to evacuate, he's already got a hen under each arm. At two you look, says the girl, and she does. Drinker? Runs. Bag? The same one. Roof? A sheet of tin's shifted, and now the sun's shining on ninety hens from ten o'clock on. They push it back. Friday: one and a half. The vet, who's had a look at a liver, writes under it: nine days of something in the water, by the label, for there was a bad bag in it in May. Nought to one. The uncle's allowed to put the hens down. On Sunday they practise four, once, for real: gate shut, sign up, boots in the tub, telephone number on the wall, the uncle calls it out loud and gets it wrong. Again. Now he knows it. The people at the foot of the mountain say you've got to talk to him, politely. He's been burning for eight hundred years at least. A captain saw the glow from the sea and steered towards it, as he thought that somebody was at home.</p>
-                <p>The very young: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements belong to a two whose reason's been found. What's on your door?</p>
+                <h2>Protecting Feed and Birds in a Humid Island Climate</h2>
+                <p>A feed bag may be sound on arrival and spoil within days on a damp floor. A poultry feed supplements manufacturer in Port Vila's market should ask about storage before offering a binder or vitamin. Use pallets, close the bag after feeding and protect the store from blowing rain. Throw away wet, hot or mouldy feed.</p>
+                <p>Aflatoxin may be present even when mould is difficult to see. Maize and copra meal deserve testing when their history is doubtful. A binder can help with certain toxins at limited levels, but it does not return poor feed to its original quality. Never dilute a visibly mouldy bag with fresh feed and give it to birds.</p>
+                <p>Daily numbers provide an early warning. If water use drops, check the pump, pipe and temperature before adding a tonic. If egg numbers fall for two days, review heat, lighting, feed age and bird health. Several products started at once make it impossible to know what helped or caused a new problem.</p>
+                <p>Broilers reach a point where extra weight costs more than its selling value. Agree on a sale plan while birds are young, and weigh them each week. Dense houses become hot and wet as birds grow, so adjust space and drinkers. An amino acid liquid cannot make up for a late sale or poor feed access.</p>
+                <p>Layers need shade, moving air, a calcium source and secure nests. Shells may weaken in older birds, during heat or after a feed error. Pale combs, loose droppings or poor appetite need examination. A gut, shell or liver product should be linked to the finding and limited to its labelled period.</p>
+                <p>An unusual number of deaths is a biosecurity event until an officer advises otherwise. Close the farm to visitors, hold birds, eggs, feed and litter, and call the authority. Do not send sick birds to market or another island. Supplements should not be used to delay this report.</p>
+                <p>Use <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for early rearing, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for poultry amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for a suitable shell need. Poultry feed supplements should follow the daily chart and a confirmed reason, not a sales routine.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Port Vila</h2>
-                <p>Send the last ten numbers off your door, says a poultry feed supplements supplier in Port Vila. If there aren't any, begin tomorrow. Age, feed and flock size come with it.</p>
-                <p>There are no big mills here. Poultry feed supplements should therefore go into the water, or by hand into fifty kilos.</p>
-                <p>Order for three months, not twelve.</p>
-                <p>Other readings:</p>
+                <p>A poultry feed supplements supplier in Port Vila can give better guidance when you send age, bird count, feed type, daily water, egg figures or weights and the date of the change.</p>
+                <p>Small farms may need to mix a powder by hand. Poultry feed supplements should first be spread evenly through a small amount of feed, then blended into the larger batch at the labelled rate.</p>
+                <p>Wash and dry the mixing container after every product.</p>
+                <p>Options for local layers and broilers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                 </div>
-                <p>Stores could hang up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a board of their own</a>.</p>
+                <p>Egg businesses may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small poultry brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Port Vila</h2>
-                <p>Permit, ingredients, claims, conditions: importer. If you need a poultry feed supplements exporter in Port Vila, ask for small packs with a long date.</p>
-                <p>Along the crater rim to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>One and a half? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer must know whether an item is mixed in feed or water and what every ingredient does. Ask the poultry feed supplements exporter in Port Vila for this information before the permit form is completed.</p>
+                <p>Packing for sea travel is covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>To discuss flock records, <a href="../contact-us.php" title="Contact Us">send the latest figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which figures should I note each day?</span>
+                        <span>Which flock figures should be recorded daily?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed, water, eggs, deaths and the noon temperature. Five numbers, two minutes.</p>
+                        <p>Record feed, water, eggs, deaths and the highest house temperature. Broilers should also be weighed as a sample every week.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is a drop in lay serious?</span>
+                        <span>When does a fall in egg numbers need attention?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Three to five per cent for two days deserves a search, more or any deaths a call.</p>
+                        <p>Investigate a fall of a few percent that lasts two days. Any sharp drop, illness or unusual deaths requires immediate professional advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a cure for bird diseases?</span>
+                        <span>Do you supply cures for poultry diseases?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A poultry feed supplements supplier in Port Vila offers nutrition, and a vet treats.</p>
+                        <p>No. A poultry feed supplements supplier in Port Vila offers nutritional products. Diagnosis and treatment belong to a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I mix products by hand?</span>
+                        <span>Can a powder be mixed by hand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In small amounts, by premixing with a kilo of feed. Contact us as a poultry feed supplements exporter in Port Vila for steps.</p>
+                        <p>Yes, for a small batch when the label permits it. Premix it with about one kilogram of feed, and ask us as a poultry feed supplements exporter in Port Vila for directions.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which figures should I note each day?",
+      "name": "Which flock figures should be recorded daily?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed, water, eggs, deaths and the noon temperature. Five numbers, two minutes."
+        "text": "Record feed, water, eggs, deaths and the highest house temperature. Broilers should also be weighed as a sample every week."
       }
     },
     {
       "@type": "Question",
-      "name": "When is a drop in lay serious?",
+      "name": "When does a fall in egg numbers need attention?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three to five per cent for two days deserves a search, more or any deaths a call."
+        "text": "Investigate a fall of a few percent that lasts two days. Any sharp drop, illness or unusual deaths requires immediate professional advice."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a cure for bird diseases?",
+      "name": "Do you supply cures for poultry diseases?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A poultry feed supplements supplier in Port Vila offers nutrition, and a vet treats."
+        "text": "No. A poultry feed supplements supplier in Port Vila offers nutritional products. Diagnosis and treatment belong to a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I mix products by hand?",
+      "name": "Can a powder be mixed by hand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In small amounts, by premixing with a kilo of feed. Contact us as a poultry feed supplements exporter in Port Vila for steps."
+        "text": "Yes, for a small batch when the label permits it. Premix it with about one kilogram of feed, and ask us as a poultry feed supplements exporter in Port Vila for directions."
       }
     }
   ]

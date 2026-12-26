@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Port Vila | Varah Healthcare";
-  $description = "Chick feed supplements from India for Port Vila chick importers, egg farms, village keepers, farm stores and buyers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplier in Port Vila: Varah Healthcare, India, offers early vitamins with liver and kidney support for chick importers and egg farms.";
   $keyword = "Chick Feed Supplements manufacturer in Port Vila,Chick Feed Supplements supplier in Port Vila,Chick Feed Supplements exporter in Port Vila,Third party manufacturing of chick feed supplements in Port Vila,Private label chick feed supplements in Port Vila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,12 +68,12 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Port Vila</h1>
-                    <p class="vpro-product-subtitle">When the Great Wind Comes They Crawl Into a House Whose Roof Reaches the Ground, and Which Bends Instead of Breaking</p>
+                    <p class="vpro-product-subtitle">Vitamin and Liver Support for Day-Old Chicks and Growing Pullets</p>
 
                     <div class="vpro-product-features">
-                        <p>No walls that the wind could push at. Only a thatched back, low, like an animal lying down, posts buried deep, everything bound with vine. Inside it's dark, there are sixty people, three dogs, hens. It howls, creaks, gives, comes back. Beside it a concrete house loses its tin. In the morning someone lifts the mat at the entrance. For chick importers, egg farms, village keepers, stores and importers that need a chick feed manufacturer in Port Vila, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Day-old chicks may reach Vanuatu by air and then continue to a small farm by road or boat. Warmth, water and a complete starter must be ready before their boxes are opened. For chick importers, egg farms, village keepers and stores that need a chick feed manufacturer in Port Vila, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For flown-in chicks, small layer farms and village hens</li>
+                            <li><i class="fas fa-check"></i> For day-old chicks, small layer farms and village hens</li>
                             <li><i class="fas fa-check"></i> For broilers, pullets and local broods</li>
                             <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
                             <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Low Roof</h2>
-                    <p class="vpro-science-desc">Pull in your feet.</p>
+                    <h2 class="vpro-science-title">Equipment for a Small Brooder</h2>
+                    <p class="vpro-science-desc">A simple setup must be clean, safe and dependable.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Low Back</h3>
-                                <p>A brooder. Small, tight, no gust.</p>
+                                <h3>Heat Source</h3>
+                                <p>Use a secure heater and prepare a backup for power cuts.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bound Posts</h3>
-                                <p>Warmth, water, feed, all secured.</p>
+                                <h3>Dry Floor</h3>
+                                <p>Provide clean shavings and replace wet patches at once.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mat Lifted</h3>
-                                <p>Fresh air, bit by bit.</p>
+                                <h3>Protected Space</h3>
+                                <p>Keep out rats, cats, wild birds and older hens.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bind,<br>Crawl In, Lift</h2>
+      <h2>Receive and Settle<br>the Chicks</h2>
       <p>
-        Before the wind.
+        Calm handling saves warmth and energy.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bind</h3>
+        <h3>Step 1: Open</h3>
         <p>
-          Set it all up a day ahead.
+          Count chicks near the warm ring and remove weak ones for care.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Crawl In</h3>
+        <h3>Step 2: Drink</h3>
         <p>
-          Bring them in warm and quick.
+          Offer clean water before any long inspection of the group.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lift</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Open up a little more each day.
+          Put starter close to them and check crops later that day.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Rattles When It Blows?</h2>
-                <p>Many chicks here come by plane, from another country, with a permit and a price that makes you swallow. A chick feed manufacturer in Port Vila's market advises putting the money into the first night. A low, small nest with a ring of cardboard, dry shavings, thirty-two degrees on the floor. And a second source of heat, for when the power goes.</p>
-                <p>Lay a hand on the litter, not in the air. Look from above: spread out, or in a heap?</p>
-                <p>Rainwater from the tank's often fine, but boil it if there are leaves and birds on the roof. After the flight, vitamins in it, for the days on the label, freshly mixed each morning.</p>
-                <p>Then lift the mat: three degrees less each week, more air. Damp's as bad as cold.</p>
-                <p>In the storm season: feed for three weeks in a drum with a lid, water, charcoal outside the room, never inside it.</p>
-                <p>Vaccines and medicines from a vet. If lots die: call the biosecurity office, bury nothing without having asked.</p>
-                <p>Crawl in. The dining table's got blankets hanging down to the floor on all sides, tied round with a dressing-gown cord. The storm's the aunt with a hairdryer, two saucepan lids and a real passion for it. In! The girl, the nephew, eleven ping-pong balls in a hat, and the uncle, who doesn't quite fit, his feet are sticking out. Whooo! Clang! Pull your feet in! Where's it draughty? There, by his feet. Is it warm? The bottle in the middle, wrapped in a sock. The light goes out. That was the fuse, says the aunt, honestly. Second bottle! They've got it ready, that's what the girl was checked on yesterday. The balls are lying round it, evenly, none's on top of another. For drinking there's a lid with something in it that tastes a bit of vitamins, today, tomorrow, the day after. Whooo. The uncle's asleep. In the morning the vet lifts the blanket, one hand's breadth, no more. How many? Eleven. It's a bit stuffy. Tomorrow two hands. In the week after they fold back the entire side. On one island a cyclone had flattened nearly everything, school, clinic, church. The old houses were standing there with their hair ruffled. An engineer came to measure them, and asked where the plans were. They showed him a grandfather. He'd got them in his fingers, he said, and besides, you've got to talk to the posts.</p>
-                <p>When all the sides are up it's <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are in the lid for three days. Where's your second bottle?</p>
+                <h2>Early Care After an Air or Sea Journey</h2>
+                <p>Journey time can use up a chick's early reserves. A chick feed manufacturer in Port Vila's market should ask how long birds spend in their boxes and whether they arrive during the hot part of the day. Collect them promptly, keep air moving in the vehicle and avoid leaving boxes in sun or rain.</p>
+                <p>Begin near 32 to 33 degrees at chick height, then lower the heat step by step as feathers develop. A tight pile suggests cold, while panting at the edge suggests excess heat. Even resting is a better sign. Prepare for power cuts with wrapped hot-water bottles or another safe heat source.</p>
+                <p>Never move a charcoal stove into an enclosed brooder. It can produce deadly carbon monoxide. Curtains also need an opening for fresh air. Chicks release moisture, and a warm but airless room soon has wet litter and ammonia. Repair leaking drinkers and stir loose, dry shavings where needed.</p>
+                <p>Rainwater can be suitable when the roof, gutters and tank are clean and the water is treated. Boil and cool a small supply if its safety is uncertain and no other treatment is available. Vitamins can be mixed for the labelled days, then plain water should return.</p>
+                <p>Use a complete starter with a recent date. Copra meal, cassava or kitchen scraps do not contain a suitable balance for very young birds. Store the feed in a closed drum on a raised platform. Buy enough to cover a delayed vessel, but not so much that it becomes old.</p>
+                <p>Village hens may carry disease without looking ill, so distance between age groups is important. Work with chicks first and older birds later, use clean footwear and prevent borrowed cages from entering the brooder. Vaccines need correct storage and local veterinary advice. Several sudden deaths should be reported before any birds are moved.</p>
+                <p>When chicks are ready for another feed, compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins are most suitable as a short addition to complete starter, clean water and a well-managed brooder.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Port Vila</h2>
-                <p>Power cut: what do you do? That's what a chick feed supplier in Port Vila asks first. Then flight, number, breed, water.</p>
-                <p>Those who bring in chicks for others could give each buyer a sachet. Chick feed vitamins for twenty-five birds would be small enough.</p>
-                <p>In the drum with a lid, together with the feed.</p>
-                <p>Also under the roof:</p>
+                <p>Please give the number of chicks in each batch, usual journey and litres of water used. A chick feed supplier in Port Vila can look for a pack that will be finished while it is fresh.</p>
+                <p>Stores may sell starter, drinkers and safe heaters together. Chick feed vitamins should be offered after these basic items have been arranged, with written directions for the exact age group.</p>
+                <p>Write the opening date on every sachet box.</p>
+                <p>Products for the later poultry stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                 </div>
-                <p>Chick sellers might bind in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet of their own</a>.</p>
+                <p>Chick importers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an own-brand vitamin sachet</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Port Vila</h2>
-                <p>Vitamins, carriers, permit, languages: that's for the importer. If you want a chick feed exporter in Port Vila, order before November.</p>
-                <p>Through the entrance to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Whooo? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A sachet is a separate pack format and may need its own minimum quantity. Discuss this with the chick feed exporter in Port Vila after the formula and permit conditions have been checked.</p>
+                <p>Find shipping information on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for overseas orders</a>.</p>
+                <p>For early vitamin options, <a href="../contact-us.php" title="Contact Us">send your chick numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I keep chicks warm in a power cut?</span>
+                        <span>How can chicks stay warm during a power cut?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Wrapped hot-water bottles, a smaller ring, a cloth over part of it, and always some air.</p>
+                        <p>Use wrapped hot-water bottles, reduce the ring size and cover only part of it. Fresh air must still reach the chicks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is tank water safe for day-olds?</span>
+                        <span>Is tank water safe for day-old chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If the roof and tank are clean. When in doubt boil it and let it cool.</p>
+                        <p>It can be if the tank is clean and the water is treated. Boil and cool drinking water when safety is uncertain.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do flown-in chicks need vitamins?</span>
+                        <span>Do chicks need vitamins after a flight?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For a few days they can be useful. A chick feed supplier in Port Vila should put warmth and water first.</p>
+                        <p>A short labelled course may help. A chick feed supplier in Port Vila should still put warmth, plain water access and starter feed first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I get a sachet for twenty-five chicks?</span>
+                        <span>Can a sachet be made for twenty-five chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is possible with enough volume. Contact us as a chick feed exporter in Port Vila.</p>
+                        <p>It can be considered with enough yearly volume. Contact us as a chick feed exporter in Port Vila with the target water amount.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I keep chicks warm in a power cut?",
+      "name": "How can chicks stay warm during a power cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wrapped hot-water bottles, a smaller ring, a cloth over part of it, and always some air."
+        "text": "Use wrapped hot-water bottles, reduce the ring size and cover only part of it. Fresh air must still reach the chicks."
       }
     },
     {
       "@type": "Question",
-      "name": "Is tank water safe for day-olds?",
+      "name": "Is tank water safe for day-old chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the roof and tank are clean. When in doubt boil it and let it cool."
+        "text": "It can be if the tank is clean and the water is treated. Boil and cool drinking water when safety is uncertain."
       }
     },
     {
       "@type": "Question",
-      "name": "Do flown-in chicks need vitamins?",
+      "name": "Do chicks need vitamins after a flight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For a few days they can be useful. A chick feed supplier in Port Vila should put warmth and water first."
+        "text": "A short labelled course may help. A chick feed supplier in Port Vila should still put warmth, plain water access and starter feed first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I get a sachet for twenty-five chicks?",
+      "name": "Can a sachet be made for twenty-five chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is possible with enough volume. Contact us as a chick feed exporter in Port Vila."
+        "text": "It can be considered with enough yearly volume. Contact us as a chick feed exporter in Port Vila with the target water amount."
       }
     }
   ]

@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">Every Farmer Here Has a Coil of Number Eight Wire, With It They've Mended Fences, Gates, Milking Machines and a Marriage, and They're Proud of It</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Spring-Calving Pasture Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Four millimetres, galvanised. An exhaust hangs from it, a radio plays because of it, somebody's straightened a pair of glasses with it. That's an attitude: what have we got lying about, and what could it do? On an island at the end of the world the spare part comes in six weeks. But a good fence is still a matter of posts. For dairy farms, sharemilkers, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Wellington, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>In a spring-calving herd, feed demand rises quickly while the grass is still growing slowly. Those few weeks influence condition, milk and the next mating. For dairy farms, sharemilkers, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Wellington, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For pasture dairies, sharemilkers, co-ops and goat milk by advice</li>
-                            <li><i class="fas fa-check"></i> For ryegrass and clover, silage, maize, fodder beet and meal</li>
-                            <li><i class="fas fa-check"></i> For spring calving, mating, summer dry and drying off</li>
-                            <li><i class="fas fa-check"></i> What have we got lying about?</li>
+                            <li><i class="fas fa-check"></i> For pasture dairies, sharemilkers, co-ops and vets</li>
+                            <li><i class="fas fa-check"></i> For herds on ryegrass, clover, silage, maize, beet and meal</li>
+                            <li><i class="fas fa-check"></i> For calving, early lactation, mating and drying off</li>
+                            <li><i class="fas fa-check"></i> A feed budget first, then a product</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Shed With a Coil of Wire</h2>
-                    <p class="vpro-science-desc">That'll hold.</p>
+                    <h2 class="vpro-science-title">Pressure Points in the Dairy Year</h2>
+                    <p class="vpro-science-desc">Each period needs its own check.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Posts</h3>
-                                <p>Grass, water, tracks. They carry it all.</p>
+                                <h3>Early Spring</h3>
+                                <p>Cow demand rises before pasture growth has caught up.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wire</h3>
-                                <p>A quick fix. Good for a short stretch.</p>
+                                <h3>Mating</h3>
+                                <p>Cows that lost much condition after calving are slower to cycle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gap</h3>
-                                <p>Early spring: demand is up, grass isn't yet.</p>
+                                <h3>Late Summer</h3>
+                                <p>Dry pasture, heat and facial eczema can reduce intake and milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Walk,<br>Find, Mend</h2>
+      <h2>Measure, Budget<br>and Support</h2>
       <p>
-        Four millimetres.
+        Decisions are better with figures from the paddock.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Walk</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Go round the farm and measure grass weekly.
+          Walk the farm and record pasture cover every week.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Find</h3>
+        <h3>Step 2: Budget</h3>
         <p>
-          See where feed falls short of demand.
+          Compare feed supply with cow demand for the coming weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Bridge that gap, and take the wire off again.
+          Use a suitable product for a set period, with an end date.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's Your Fence Sagging?</h2>
-                <p>Three hundred cows calving in six weeks, and it's August, raining sideways, and the grass is growing at a crawl. A dairy cattle feed supplements manufacturer in Wellington's market knows that that's the hole. First the posts: condition score at calving five, for heifers five and a half, on the scale up to ten that they use there. Feed saved from autumn. Colostrum cows separate, once a day milking for thin ones.</p>
-                <p>Then wire. Energy for a short time may be silage, meal, or now and then a protected fat, if the sum with the milk price comes out right. On most pasture farms fat isn't the first thing. Magnesium's compulsory almost, dusted or in the water, on the vet's rate.</p>
-                <p>Fodder beet: transition over two weeks, grams by the day, or you'll lose cows to acidosis.</p>
-                <p>By mating in October the ones that aren't cycling show what was missing in August. Udder: teat spray, stripping, culture. Our udder item's a feed and cures nothing.</p>
-                <p>Dairy companies have lists of what suppliers may use. Ask before opening anything.</p>
-                <p>That'll hold! The uncle's got the coil on his shoulder, there's a gale. The gate's hanging, he's wiring it. The cow, that's the nephew in a black and white sheet, has got a hollow flank, it's August, he's wiring him too, round the middle, eleven turns, so he doesn't fall apart. Uncle, says the nephew, I'm hungry. Off with it, says the grandmother. She's got a stick with marks on it and pokes it in the grass. Up to here. That's not enough for all of them, not till September. So the girl opens the silage from the good summer, and those five thin ones get milked just once a day and stand behind the hedge. White powder over the grass because of staggers. For him, says the vet, there's a ladle out of the tin, for some weeks, till the grass has overtaken him, if the factory's got it on its list. It has. In October the grass is up to his belly. He's jumping over the fence. The uncle rolls the wire up again, for next time. A farmer had mended his wife's glasses with a bit of that wire, forty years ago, on their honeymoon, just until Monday. They got a new pair on the Monday, and more later on, with gold, with stripes. After she'd died he found a case at the back of the drawer. On the hinge there was a twist, quite rusty. Till Monday, he said out loud, in the kitchen.</p>
-                <p>Posts: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Beet: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are wire until the grass comes. Where's it sagging?</p>
+                <h2>Feeding Pasture Cows from Calving to Mating</h2>
+                <p>Body condition at calving decides much of what follows. New Zealand advisers usually aim for a score of about 5 for mature cows and 5.5 for first and second calvers on the local scale of 1 to 10. A dairy cattle feed supplements manufacturer in Wellington's market should ask about condition in May and June, because thin cows can gain weight in late lactation or when dry, but hardly ever just after calving.</p>
+                <p>The spring feed gap is first a pasture question. Saved autumn grass, silage, a slower rotation and once-a-day milking for thin cows are the usual tools. Meal or protected fat can supply extra energy to selected cows for some weeks, provided the milk price covers the cost. The importer must also check the origin of any fat, as ruminant protein may not be fed to ruminants in New Zealand.</p>
+                <p>Magnesium deserves its own plan. Cows on lush spring grass are at risk of grass staggers, and magnesium is commonly dusted on pasture or added to water before and after calving. A veterinarian or adviser sets the rate. A cow that staggers, twitches or goes down needs urgent veterinary treatment, not a feed supplement.</p>
+                <p>Fodder beet has become a common winter crop, and it can cause fatal acidosis when it is introduced too quickly. Start with a small weighed allowance, raise it in steps over two to three weeks and always feed fibre beside it. Beet is also low in phosphorus, so a long feeding period should be reviewed by a nutritionist.</p>
+                <p>Mastitis control depends on clean teats, a sound milking routine and treatment based on a milk culture. The udder product in our range is a feed supplement and does not treat mastitis. Uterine and breeding items have the same limit. Cows with discharge, fever or no heat should be examined before mating starts.</p>
+                <p>Dairy companies set their own conditions for what suppliers may feed. Farmers should ask their company before opening any new product and keep the label and batch number with the farm records. Importers can save time by having the composition sheet ready for that question.</p>
+                <p>Daily minerals are covered under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, cows at risk around calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and crop changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements work best as one line in the feed budget, with a start date and an end date.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to pasture and spring-calving dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Wellington</h2>
-                <p>Pasture cover, calving date, condition: a dairy cattle feed supplements supplier in Wellington walks along the fence with those. Cow numbers, solids.</p>
-                <p>Farm advisers draw feed budgets in July. Dairy cattle feed supplements would be a line in it with a last day.</p>
-                <p>Dry, shut, away from rats.</p>
-                <p>From the same shed:</p>
+                <p>Useful details are herd size, calving date, condition score, pasture cover and bought feed. A dairy cattle feed supplements supplier in Wellington can use them to separate calving products from those for mating or later milk.</p>
+                <p>Farm advisers often draw up feed budgets in winter. Dairy cattle feed supplements are easiest to judge at that stage, before the calving shed becomes busy.</p>
+                <p>Store liquids away from frost and sun, and close bags after use.</p>
+                <p>Products used beside dairy rations:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might wire up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Co-ops can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy range under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Wellington</h2>
-                <p>Season runs the other way round there: goods for August have to leave India in May at the latest. If you need a dairy cattle feed supplements exporter in Wellington, count back from calving.</p>
-                <p>In a coil: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>That'll hold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods for an August calving have to be reviewed, made and shipped months earlier. If you need a dairy cattle feed supplements exporter in Wellington, count back from the calving date and add time for biosecurity questions.</p>
+                <p>Packing and documents are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning for next spring? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is a protected fat worth it on pasture?</span>
+                        <span>Is protected fat worthwhile on pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only in some weeks and at some prices. Do a feed budget first, and compare it with silage or meal.</p>
+                        <p>Sometimes, for selected cows and at a suitable milk price. Compare it with silage and meal in a feed budget first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I introduce fodder beet?</span>
+                        <span>How should cows start on fodder beet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A kilo of dry matter to begin with, a bit more every other day, about two weeks, with fibre always.</p>
+                        <p>With about a kilo of dry matter, raised in small steps over two to three weeks, and always with fibre.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I use it if I supply a dairy company?</span>
+                        <span>Can I use a product if I supply a dairy company?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask the company first. A dairy cattle feed supplements supplier in Wellington should remind you of that.</p>
+                        <p>Ask the company first. A dairy cattle feed supplements supplier in Wellington should give you the full composition for that check.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I order for spring?</span>
+                        <span>When should spring products be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In autumn there, around April. Contact us as a dairy cattle feed supplements exporter in Wellington.</p>
+                        <p>Begin the import review in summer or early autumn. Contact us as a dairy cattle feed supplements exporter in Wellington with your calving date.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is a protected fat worth it on pasture?",
+      "name": "Is protected fat worthwhile on pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only in some weeks and at some prices. Do a feed budget first, and compare it with silage or meal."
+        "text": "Sometimes, for selected cows and at a suitable milk price. Compare it with silage and meal in a feed budget first."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I introduce fodder beet?",
+      "name": "How should cows start on fodder beet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A kilo of dry matter to begin with, a bit more every other day, about two weeks, with fibre always."
+        "text": "With about a kilo of dry matter, raised in small steps over two to three weeks, and always with fibre."
       }
     },
     {
       "@type": "Question",
-      "name": "May I use it if I supply a dairy company?",
+      "name": "Can I use a product if I supply a dairy company?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask the company first. A dairy cattle feed supplements supplier in Wellington should remind you of that."
+        "text": "Ask the company first. A dairy cattle feed supplements supplier in Wellington should give you the full composition for that check."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I order for spring?",
+      "name": "When should spring products be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In autumn there, around April. Contact us as a dairy cattle feed supplements exporter in Wellington."
+        "text": "Begin the import review in summer or early autumn. Contact us as a dairy cattle feed supplements exporter in Wellington with your calving date."
       }
     }
   ]

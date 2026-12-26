@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">On Sunday Evenings a Whole Country Used to Sit in Front of the Television and Watch One Person With a Whistle and a Dog Trying to Get Three Sheep Into a Pen</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Crop and Pasture Changes</p>
 
                     <div class="vpro-product-features">
-                        <p>Not a word from the audience. Three sheep, a slope, a gate that's far too small. The dog's lying flat in the grass, only his ears are moving. A whistle, soft: a step to the left. Lie down. Wait. If he runs at them they'll be off in three directions. If he does nothing they'll eat. The last yard takes the longest. For sheep, beef, dairy and goat farms, rural stores, vets and importers that need a livestock feed supplement manufacturer in Wellington, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Kale, fodder beet, spring clover, hay and silage can all appear in the same farm year. Each change asks the rumen to adjust, and most losses happen when it is rushed. For sheep, beef, dairy and goat farms, rural stores, vets and importers that need a livestock feed supplement manufacturer in Wellington, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep, beef, dairies, goats, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For ryegrass, clover, plantain, brassica, beet, hay and silage</li>
-                            <li><i class="fas fa-check"></i> For weaning, winter crops, spring flush, yarding and trucking</li>
-                            <li><i class="fas fa-check"></i> A step to the left. Lie down. Wait</li>
+                            <li><i class="fas fa-check"></i> For ryegrass, clover, plantain, brassicas, beet, hay and silage</li>
+                            <li><i class="fas fa-check"></i> For weaning, winter crops, spring growth and transport</li>
+                            <li><i class="fas fa-check"></i> Used beside a gradual feeding plan</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Sofa on Sunday Evening</h2>
-                    <p class="vpro-science-desc">Shh, the last yard.</p>
+                    <h2 class="vpro-science-title">Feed Changes That Cause Trouble</h2>
+                    <p class="vpro-science-desc">Prepare stock before opening the gate.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Whistle</h3>
-                                <p>A small, clear step. Nothing else.</p>
+                                <h3>Winter Crops</h3>
+                                <p>Beet can cause acidosis, and brassicas carry risks of their own.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Lie Down</h3>
-                                <p>Pause. The rumen's got to follow.</p>
+                                <h3>Spring Clover</h3>
+                                <p>Fast growth and hungry stock increase the danger of bloat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gate</h3>
-                                <p>The new crop. They'll go in by themselves.</p>
+                                <h3>Weaning</h3>
+                                <p>Lambs lose milk, face more worms and depend on good pasture.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cast,<br>Hold, Pen</h2>
+      <h2>Fill, Limit<br>and Increase</h2>
       <p>
-        Quite softly.
+        Slow steps protect the whole mob.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cast</h3>
+        <h3>Step 1: Fill</h3>
         <p>
-          Look at the mob from a distance first.
+          Give hay or older pasture before the new feed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: Limit</h3>
         <p>
-          Slow them down on full bellies.
+          Allow a short grazing period or a weighed allowance.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pen</h3>
+        <h3>Step 3: Increase</h3>
         <p>
-          Move across a little each day.
+          Raise it in small steps over two to three weeks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is the Dog Lying Down?</h2>
-                <p>Hungry lambs, gate open, a paddock full of kale: that's a dog who's running. A livestock feed supplement manufacturer in Wellington's market whistles: down. Hay or old grass first, then an hour on the crop, tomorrow two, ten to fourteen days, run-off beside it. Fodder beet's stricter still, that goes by weighed kilos. Kale and rape can make lambs anaemic or burn their skin, swedes are risky before calving, so ask an adviser.</p>
-                <p>In spring white clover bubbles: bloat oil in the water or by drench, as the vet's arranged. Twitching, staggering: magnesium, vet.</p>
-                <p>Lambs at weaning: drench by egg count and not by habit, vaccinated against pulpy kidney, best feed first. Before the truck: off green feed for some hours, water, calm.</p>
-                <p>While you're holding them yeast, enzymes or herbs may help, if the border lets them in, by the label. A 100 ml bottle for one mild case of bloat, on advice, not for a mob. One that's gasping needs somebody straight away.</p>
-                <p>Copper kills sheep. Deer, horses, alpacas: no.</p>
-                <p>Shh! On the sofa they're all sitting in a row. Outside on the slope stands the uncle with a whistle, a real one, off a locomotive. TOOOT! The dog, that's the aunt on all fours, sets off like a rocket. The three lambs, that's the nephew three times over, are in three different counties. Eleven tries. The gate to the kale's banging. Give it here, says the grandmother. She purses her lips, you can hardly hear it. The aunt lies down flat. The lambs stop, look, bunch up. A step. Down. The girl's thrown some hay in front of them, they're chewing, they're not in such a hurry any more. One hour in there today. The vet's standing at the gate, looking under each tail. From day three to day twelve a pinch in the hay nuts, she's scratched that on the post. On the last evening the grandmother opens the gate and doesn't whistle at all. They go in. On the sofa somebody claps, quite softly. One old shepherd had gone deaf, and his dog had gone blind. They still went out together every day. People asked how they managed it. He'd lay his hand on the dog's head and feel which way his ears were turning. Then he'd whistle. He couldn't hear if it was right. But one ear always went up.</p>
-                <p>Always: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement goes from day three to twelve. Who's got the whistle?</p>
+                <h2>Protecting the Rumen on New Zealand Farms</h2>
+                <p>Hungry lambs and an open gate to a green crop are a poor combination. A livestock feed supplement manufacturer in Wellington's market should give the feeding schedule before the product name. Stock should go onto a crop with full stomachs, stay for a limited time and return to a run-off with hay or older grass. The time increases day by day while staff watch dung, behaviour and the last animals to leave the break.</p>
+                <p>Each crop has its own hazard. Fodder beet is rich in sugar and must be measured by weight. Kale and rape can cause anaemia or skin damage in some conditions. Swedes have been linked with liver problems in cows during late pregnancy. An adviser or seed company should confirm the grazing plan for the crop, stock class and month.</p>
+                <p>Bloat is most likely on fast-growing clover or lucerne. Prevention for a herd is arranged with a vet, often with an approved bloat product in water or by drench. Our 100 ml bloat product is meant for a mild case in a single animal, on advice. If the left side is tight and breathing is difficult, treat it as an emergency and call the vet.</p>
+                <p>Grass staggers also belongs to spring. The cause is low magnesium, and affected cattle can die within hours. Our rumen products are no protection against it. Magnesium needs its own programme, and a twitching or collapsed animal needs a veterinarian immediately.</p>
+                <p>Weaned lambs grow best on clean, leafy pasture. Drench according to egg counts and advice, check that the drench works and complete the clostridial vaccination programme. Before transport, stand stock off green feed for the period advised, with water available. Stress support may be used for a few days where the label names the species.</p>
+                <p>Copper needs a separate check for sheep. Palm kernel, dairy meal and mineral products can all contain it, and the total counts. Store cattle products away from sheep feed. Other species, including deer and alpacas, should receive a product only where the label names them.</p>
+                <p>Steady minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery support under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cow products under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can support a planned change, while time and fibre do most of the work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, cattle and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Wellington</h2>
-                <p>Which crop, how many days, what's in the run-off? A livestock feed supplement supplier in Wellington lies down in the grass first and watches. Weight, head.</p>
-                <p>Seed merchants sell crops in spring that get eaten in winter. A livestock feed supplement could be noted on the grazing plan then.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same slope:</p>
+                <p>Useful facts are the crop, area, number of animals, average weight and run-off feed. A livestock feed supplement supplier in Wellington can then judge whether a product adds anything to the plan.</p>
+                <p>Seed merchants discuss winter crops many months ahead. A livestock feed supplement can be planned at the same meeting, which leaves time for import review and staff training.</p>
+                <p>Keep powders dry and yeast products within the labelled temperature.</p>
+                <p>Products for mixed farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Stores might pen <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Stores and mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own livestock line</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Wellington</h2>
-                <p>Living organisms are a chapter on their own at that border, yeast too. If you need a livestock feed supplement exporter in Wellington, have the strain cleared before you plan with it.</p>
-                <p>Through the gate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Lie down? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and herbs may each need a separate biosecurity answer. If you need a livestock feed supplement exporter in Wellington, ask the importer to review the strain and source before planning a season around the product.</p>
+                <p>The sequence is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which crop comes next on your farm? <a href="../contact-us.php" title="Contact Us">Share the plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I get lambs on to kale?</span>
+                        <span>How should lambs start on kale?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Full bellies first, an hour on the first day, then longer over ten to fourteen days, with run-off and hay.</p>
+                        <p>With full stomachs and about an hour on the first day. Extend the time over two weeks or more, with hay and a run-off.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is your bloat bottle enough for a herd?</span>
+                        <span>Is the bloat product enough for a herd?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Herds need prevention set up with a vet. The bottle's for a single mild case on advice.</p>
+                        <p>No. Herd prevention is planned with a vet. The 100 ml pack is for one mild case, on advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How often should I drench lambs?</span>
+                        <span>How often should lambs be drenched?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By egg counts and advice. A livestock feed supplement supplier in Wellington isn't a substitute for that plan.</p>
+                        <p>That depends on egg counts and veterinary advice. A livestock feed supplement supplier in Wellington cannot replace a parasite plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs?</span>
+                        <span>Can packs suit smaller farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Wellington.</p>
+                        <p>Pack size can be discussed by dose and number of animals. Contact us as a livestock feed supplement exporter in Wellington.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I get lambs on to kale?",
+      "name": "How should lambs start on kale?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Full bellies first, an hour on the first day, then longer over ten to fourteen days, with run-off and hay."
+        "text": "With full stomachs and about an hour on the first day. Extend the time over two weeks or more, with hay and a run-off."
       }
     },
     {
       "@type": "Question",
-      "name": "Is your bloat bottle enough for a herd?",
+      "name": "Is the bloat product enough for a herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Herds need prevention set up with a vet. The bottle's for a single mild case on advice."
+        "text": "No. Herd prevention is planned with a vet. The 100 ml pack is for one mild case, on advice."
       }
     },
     {
       "@type": "Question",
-      "name": "How often should I drench lambs?",
+      "name": "How often should lambs be drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By egg counts and advice. A livestock feed supplement supplier in Wellington isn't a substitute for that plan."
+        "text": "That depends on egg counts and veterinary advice. A livestock feed supplement supplier in Wellington cannot replace a parasite plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs?",
+      "name": "Can packs suit smaller farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Wellington."
+        "text": "Pack size can be discussed by dose and number of animals. Contact us as a livestock feed supplement exporter in Wellington."
       }
     }
   ]

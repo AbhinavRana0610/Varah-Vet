@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Suva | Varah Healthcare";
-  $description = "Calcium liquid from India for Suva dairies, egg farms, vets, shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower drinks.";
+  $description = "Calcium liquid from India for Suva dairy farms, egg farms, vets and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Suva,Calcium Liquid supplier in Suva,Calcium Liquid exporter in Suva,Third party manufacturing of calcium liquid in Suva,Private label calcium liquid in Suva";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Suva</h1>
-                    <p class="vpro-product-subtitle">The White Beach Is Mostly Made by a Blue Fish That Nibbles at the Coral All Day Long and Lets the Sand Out Again at the Back</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Selected Dairy Cows and Layers in Fiji</p>
 
                     <div class="vpro-product-features">
-                        <p>If you snorkel you can hear it: crunch, crunch. A beak like a parrot's, turquoise, pink lips. It scrapes algae off the rock and grinds up the stone along with it. And then a little white cloud. Up to a couple of hundred kilos a year per fish. For dairies, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Suva, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most modest-yielding cows on pasture calve without needing extra calcium by mouth. Older, high-producing cows and those with earlier milk fever are a different group. For dairies, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Suva, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, both with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Crunch, crunch, all year round</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Snorkel at the Reef</h2>
-                    <p class="vpro-science-desc">Crunch.</p>
+                    <h2 class="vpro-science-title">Before Opening the Bottle</h2>
+                    <p class="vpro-science-desc">Three checks prevent misuse.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Reef</h3>
-                                <p>Bone. A store, built up over years.</p>
+                                <h3>Level of Risk</h3>
+                                <p>Look at age, yield, body condition and earlier cases.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fish</h3>
-                                <p>The hormones that nibble calcium free.</p>
+                                <h3>Ability to Swallow</h3>
+                                <p>Only an alert, standing animal may receive a liquid by mouth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Little Cloud</h3>
-                                <p>What reaches the blood. It has to keep up.</p>
+                                <h3>Veterinary Help</h3>
+                                <p>Farms far from a vet need an emergency plan before calving.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Build,<br>Wake, Bridge</h2>
+      <h2>Select, Give<br>and Observe</h2>
       <p>
-        All day long.
+        Give the liquid only to cows on the list.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Build</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Feed minerals and grit through the year.
+          Let a vet decide which cows belong on the list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wake</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Prepare dry cows, so the fish is hungry.
+          Follow the label slowly and keep the head level.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Bridge</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Dose those at risk on the day itself.
+          Watch appetite, ears, walking and milk for two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is the Fish Awake?</h2>
-                <p>There's enough coral, it's only that nobody's nibbling at it. A calcium liquid manufacturer in Suva's market explains it to people like that: if a dry cow gets plenty of calcium for weeks the body stops fetching it from the bones. On calving day it's suddenly got to, and the fish is asleep. So in the last three weeks no lucerne and no lime lick, moderate grass, magnesium, shade, and a condition you can still feel ribs through.</p>
-                <p>With most cows in the hills, at eight to ten litres, it goes well by itself. The big milkers from the third calf on, and those that were down last year, go on the vet's list. For them there's a dose by mouth at calving, another by the label. She's standing, she swallows by herself.</p>
-                <p>If she's lying there, cold, with her head on her shoulder: vet, vein, slowly.</p>
-                <p>Hens: here you've got lime and shell lying about everywhere. Washed, broken into grains of two to four millimetres, clean and tested for salt, or bought in. Complete feed, evening light. The liquid for some days in the heat, if hens are named on it.</p>
-                <p>Calcium Gold's got 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. Biosecurity asks about plants, so that's the importer's first letter.</p>
-                <p>Crunch. In the paddling pool the uncle's built a reef out of old crockery. He's lying beside it in a deckchair waiting for the beach. Where's the sand? The fish, that's the nephew with a clothes peg on his nose, is lying at the bottom asleep. He's had pudding for three weeks. No wonder, says the vet, and takes the pudding away. From now on just grass. On the third day his tummy's rumbling. Crunch. A saucer. Crunch. It's getting cloudy behind him. Tonight she's calving, says the girl, she's the seventh, she's on the slip, that's a lot of beach all at once. The grandmother looks: he's nibbling as fast as he can, and it's not enough. So she tips in a jug of white sand, by the label, once now, once tomorrow. Then she puts the jug back up on the shelf. The next evening there's a strip of beach there, as wide as a towel, and he lies down on it with great dignity. A little girl had been building a castle for an hour. Her father thought he'd tell her now where the sand came from. She heard him out. She looked at her hands, at the castle, at the sea, where there was a crunching. Then she put a small flag on top. For him, she said.</p>
-                <p>All year: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a jug on the night. Has yours been eating pudding?</p>
+                <h2>Responsible Calcium Use on Island Farms</h2>
+                <p>The need for calcium rises sharply when milk production begins. A calcium liquid manufacturer in Suva's market should explain that this is not a reason to feed large amounts of calcium during the final dry weeks. A cow prepares by drawing on her bones, and a high supply before calving can slow that process. A moderate ration, suitable magnesium, shade and correct condition are more useful at that stage.</p>
+                <p>Many cows in Fiji produce moderate amounts of milk from grass. They may never need a calcium bottle. Risk is higher in older cows, large milkers, very fat cows and animals that have had milk fever before. A short written list keeps the product for those cows and avoids unnecessary spending on the remainder.</p>
+                <p>After calving, watch the cow for cold ears, trembling or an unsteady walk. If she can stand and swallow normally, a vet may recommend an oral dose according to the label. Move calmly and allow her to swallow. Any coughing means the attempt must stop. Ask the vet how much milk to take during the first day.</p>
+                <p>A cow lying flat, dull or unable to swallow must receive nothing by mouth. She needs a veterinarian and possibly calcium given into a vein with careful monitoring. On an outer island, telephone advice, transport and the name of a trained local person should be arranged before the calving date. Shade her and support her in a chest-lying position while help is on the way.</p>
+                <p>Layers need a complete ration with enough calcium every day. Washed shell can be useful if it is crushed to a suitable size and checked for salt, sand and dirt. Fine powder passes through the bird faster than coarse pieces. A liquid may be used for a short time in heat or with weak shells if its label includes hens.</p>
+                <p>Calcium Gold supplies 6000 mg calcium in each 100 ml. Calcium Xtrapower supplies 3000 mg. The formulas also contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. Because the last two are plants, they should be listed clearly in the biosecurity application.</p>
+                <p>Daily feeding is covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while hen products are listed on <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should remain a targeted product for the few animals that need it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Suva</h2>
-                <p>What did the dry cows get in the last three weeks? A calcium liquid supplier in Suva asks about the pudding. The list, litres, for hens shells and age.</p>
-                <p>On outer islands there's no vet within a day. Calcium liquid's still no drip, so agree by radio beforehand what's to be done.</p>
-                <p>In the shade, with the lid on tight.</p>
-                <p>On the same reef:</p>
+                <p>Share cow numbers, milk yield, calving dates and earlier milk fever cases. A calcium liquid supplier in Suva can then estimate a sensible quantity and discuss the two strengths.</p>
+                <p>Liquid cartons are heavy to move between islands. Calcium liquid is best ordered in the smallest suitable pack, so an opened container does not stand for months.</p>
+                <p>Store bottles upright, shaded and away from children.</p>
+                <p>See these related products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops might fill <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle of their own</a>.</p>
+                <p>Veterinary businesses can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Suva</h2>
-                <p>A heavy, wet load over a long sea: first work out how many bottles a year you really need. If you need a calcium liquid exporter in Suva, put it with a pallet of dry goods.</p>
-                <p>Out past the reef: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crunch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Leak protection and heat exposure should be discussed before sea freight is booked. If you need a calcium liquid exporter in Suva, work out yearly use from the risk list and add dry products only where they are also required.</p>
+                <p>Carton and document preparation are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many older cows will calve this year? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can hens have beach shell?</span>
+                        <span>Can hens eat shell collected from a beach?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Washed, broken up and tested for salt and sand, as part of a balanced feed. Fine powder isn't enough.</p>
+                        <p>Only after it is washed, crushed and checked for salt and sand, as part of a complete ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why no lime lick for dry cows?</span>
+                        <span>Why avoid a calcium lick before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Because it puts the body's own release of calcium to sleep, just before she needs it.</p>
+                        <p>Too much calcium in the last dry weeks can make it harder for a cow to use her own reserves at calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a ten-litre cow need the bottle?</span>
+                        <span>Does a cow giving ten litres need the liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely. A calcium liquid supplier in Suva should tell you so.</p>
+                        <p>Usually not, unless a vet sees a risk. A calcium liquid supplier in Suva should say this openly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you have in stock sizes?</span>
+                        <span>Which pack sizes can be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres, made to order. Contact us as a calcium liquid exporter in Suva.</p>
+                        <p>Sizes run from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Suva with the number of selected animals.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can hens have beach shell?",
+      "name": "Can hens eat shell collected from a beach?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Washed, broken up and tested for salt and sand, as part of a balanced feed. Fine powder isn't enough."
+        "text": "Only after it is washed, crushed and checked for salt and sand, as part of a complete ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Why no lime lick for dry cows?",
+      "name": "Why avoid a calcium lick before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because it puts the body's own release of calcium to sleep, just before she needs it."
+        "text": "Too much calcium in the last dry weeks can make it harder for a cow to use her own reserves at calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a ten-litre cow need the bottle?",
+      "name": "Does a cow giving ten litres need the liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely. A calcium liquid supplier in Suva should tell you so."
+        "text": "Usually not, unless a vet sees a risk. A calcium liquid supplier in Suva should say this openly."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you have in stock sizes?",
+      "name": "Which pack sizes can be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres, made to order. Contact us as a calcium liquid exporter in Suva."
+        "text": "Sizes run from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Suva with the number of selected animals."
       }
     }
   ]

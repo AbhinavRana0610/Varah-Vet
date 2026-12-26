@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Skopje | Varah";
-  $description = "Dairy cattle feed supplements from India for Skopje dairies, co-ops, small farms, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements supplier in Skopje: Varah Healthcare, India, offers energy, calcium, udder and breeding items for farms and importers.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Skopje,Dairy Cattle Feed Supplements supplier in Skopje,Dairy Cattle Feed Supplements exporter in Skopje,Third party manufacturing of dairy cattle feed supplements in Skopje,Private label dairy cattle feed supplements in Skopje";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Skopje</h1>
-                    <p class="vpro-product-subtitle">In One Mountain Village Everybody Used to Get Married on the Same Weekend in July, Because That Was When the Men Came Home</p>
+                    <p class="vpro-product-subtitle">Nutrition and Breeding Support for Family Herds and Larger Dairy Units</p>
 
                     <div class="vpro-product-features">
-                        <p>Masons, shepherds, cake makers, away the whole year. Then for a few days in summer they were all there. So: twenty, thirty, forty weddings, one after the other, from house to house, drums, red costumes as heavy as a sheep. A couple does it these days so that it isn't forgotten. The entire mountain comes to watch. Nine months later the midwife knew what was coming. For dairies, co-ops, small farms, vets and importers that need a dairy cattle feed supplements manufacturer in Skopje, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A dairy herd performs well when calving, forage and labour are planned together. Lucerne and maize silage can support good milk, yet feed changes, summer heat and weak fertility still cost many litres. For dairies, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Skopje, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For family herds, dairies and cheese makers</li>
+                            <li><i class="fas fa-check"></i> For family herds, dairy units, cheese makers and vets</li>
                             <li><i class="fas fa-check"></i> For lucerne, meadow hay, maize silage, barley and concentrate</li>
-                            <li><i class="fas fa-check"></i> For breeding, calving seasons, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Work out what's coming in nine months</li>
+                            <li><i class="fas fa-check"></i> For dry cows, calving, early milk and breeding</li>
+                            <li><i class="fas fa-check"></i> Based on calving dates and milk records</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Village Square in July</h2>
-                    <p class="vpro-science-desc">The drums are coming.</p>
+                    <h2 class="vpro-science-title">Records That Explain Low Milk</h2>
+                    <p class="vpro-science-desc">Check these figures before changing products.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wedding</h3>
-                                <p>Breeding. The date's in your hands.</p>
+                                <h3>Days in Milk</h3>
+                                <p>A herd with late conceptions has too many cows at the end of lactation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Nine Months</h3>
-                                <p>Time enough to get everything ready.</p>
+                                <h3>Forage Quality</h3>
+                                <p>Mouldy silage or late-cut hay lowers energy intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Midwife</h3>
-                                <p>You, a vet, clean hands, a light.</p>
+                                <h3>Cell Count</h3>
+                                <p>High results point to udder infection, not to a missing vitamin.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Invite,<br>Count, Prepare</h2>
+      <h2>Date, Ration<br>and Follow-Up</h2>
       <p>
-        From house to house.
+        Work backward from the expected calving.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Invite</h3>
+        <h3>Step 1: Date</h3>
         <p>
-          Choose when cows should calve.
+          Dry off about 60 days before calving, unless a vet advises otherwise.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Ration</h3>
         <p>
-          Reckon forward: dry-off, close-up, birth.
+          Plan a separate feed for the last three weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Prepare</h3>
+        <h3>Step 3: Follow-Up</h3>
         <p>
-          Have feed, pens and people in place.
+          Record appetite, heat, services and illness after calving.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Are You Holding the Weddings?</h2>
-                <p>On small farms the bull decides, or chance. A dairy cattle feed supplements manufacturer in Skopje's market would look at a calendar: when's milk dear, when's there green lucerne, when have you got time? If they calve in February they've got their peak in the good grass. If they calve in July the peak's right in the heat.</p>
-                <p>Then it runs by itself: sixty days before that dry off, three weeks before that close-up feed, a clean pen, someone who gets up in the night. After calving, raise the grain slowly. Look for heat from day forty, twice daily, twenty minutes, with a pencil. If they don't show any there's usually energy lacking, or minerals, or it's sore feet.</p>
-                <p>Lucerne makes milk, though too much on its own makes loose dung. Straw or hay with it.</p>
-                <p>Protected fat for the best, some weeks, if the milk pays for it.</p>
-                <p>Aflatoxin in maize after a hot summer: test.</p>
-                <p>Udder: dry wipe, dip, first milk in a cup. For cheese from raw milk: brucellosis test, or pasteurise.</p>
-                <p>Drum. In the barn there are nine cows, and the uncle's been letting them get married just as it came. In January one calves, on Christmas Eve another, in August three at once, while he's on holiday, the phone rings on the beach. It's twins! The next year the girl hangs up a calendar, as long as the wall, and she's painted a drum on one weekend in May. Now all nine of them, more or less. The nephew's counting on his fingers: June, July... he needs his toes. In December there's a D in it, for dry. In late January there's straw in the good pen, a lamp, rope, soap, the vet's telephone number. The uncle's slept in his clothes. It begins on the ninth. Two, one, none, three. Boom, boom, boom goes the nephew on the bucket for each. For the three best the grandmother's got a small tin by the milking stool, seventy days, a spoon each, then the lid's on. In March they're standing in the green all at once, and the milk's running so that the aunt has to go and borrow cans. A photographer comes to that mountain every summer. In all the pictures there's an old woman standing at the edge in the same costume. He asked which year she'd got married in. That one, she said, and pointed at the square. There were thirty-one of us. I couldn't hear my own drum.</p>
-                <p>All year round: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are in the tin by the stool. What's on your calendar for May?</p>
+                <h2>Linking Feed, Calving and Breeding</h2>
+                <p>A cow served today will reach her milk peak about eleven months later. A dairy cattle feed supplements manufacturer in Skopje's market should therefore ask for calving dates as well as litres. A late winter calving can bring the cow to high production during the best spring forage. A midsummer calving puts the same demand into the hottest weeks and needs more cooling, water and high-quality feed.</p>
+                <p>Lucerne is a strong dairy feed because it offers protein, calcium and fibre. It is less suitable for cows close to calving, since its calcium and potassium can increase the risk of milk fever. Dry cows need their own forage plan. After calving, lucerne can return gradually, balanced with maize silage, hay and concentrate.</p>
+                <p>Energy gaps are common in the first weeks of milk. Good forage must come first, and grain should rise in small steps. Protected fat may be considered for selected high-yielding cows, as long as total fat, fibre and cost have been calculated. It cannot repair spoiled silage or an empty feed table.</p>
+                <p>Fertility depends on energy balance, minerals, foot health and careful heat detection. Watch the herd quietly twice a day and record what is seen. Cows that show no heat, repeat several times or have discharge need an examination. A breeding supplement can support a plan prepared by the vet, but it cannot reveal the cause.</p>
+                <p>Aflatoxin in maize deserves attention after hot, dry summers because part of it can pass into milk. Ask for a test before a large lot is used. A toxin binder is no reason to accept grain above the legal limit. Producers of raw milk cheese should also follow the official brucellosis programme and hygiene rules.</p>
+                <p>Our udder product is a feed supplement, not a mastitis medicine. Swelling, clots or fever require veterinary care and respect for the milk withholding period. Clean bedding, dry teats and maintained milking equipment reduce new infections every day.</p>
+                <p>Plan the daily part with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving cases with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and forage changes with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should answer a point found in the ration or records, then be judged against milk, health and cost.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family herds and dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Skopje</h2>
-                <p>Your calving dates of last year, please. A dairy cattle feed supplements supplier in Skopje lays a calendar on top of them. Litres, fat, fodder.</p>
-                <p>Dairies want even milk through the year, farmers want it when there's grass. Dairy cattle feed supplements don't settle that, but a chat does.</p>
-                <p>In the cool. Away from the stove.</p>
-                <p>At the same wedding:</p>
+                <p>We can work faster when we receive cow numbers, calving dates, litres and main forages. A dairy cattle feed supplements supplier in Skopje should ask for them before quoting several products.</p>
+                <p>Cheese makers depend on steady milk solids and safe milk. Dairy cattle feed supplements can support a balanced ration, while milk price agreements and quality checks remain a matter for farm and dairy.</p>
+                <p>Protect liquid products from freezing in unheated buildings.</p>
+                <p>Pages that support the dairy plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies might invite <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-ops can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy packs with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Skopje</h2>
-                <p>Category, fat source, animal ingredients, label: the importer, at the agency. If you need a dairy cattle feed supplements exporter in Skopje, count backwards from the calvings, nine months is about right.</p>
-                <p>To the next house: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Boom? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Fat origin, additives and animal-derived materials are usually checked for dairy items. If you need a dairy cattle feed supplements exporter in Skopje, let the importer obtain the agency's position before a sample order is prepared.</p>
+                <p>Learn how goods are documented under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>When will most of your cows calve? <a href="../contact-us.php" title="Contact Us">Send the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I spot heat?</span>
+                        <span>How is heat detected in a small herd?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Watch quietly for twenty minutes, morning and evening: mounting, restlessness, clear slime. Write it down.</p>
+                        <p>Watch quietly for about twenty minutes, morning and evening. Note mounting, restlessness and clear mucus.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is seasonal calving good for me?</span>
+                        <span>Is seasonal calving useful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is if grass is your cheapest feed and the dairy accepts it. Do the sum for both.</p>
+                        <p>It can use spring forage well, but it creates uneven milk supply. Compare both systems with your dairy buyer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Cows aren't in heat. Is there a product?</span>
+                        <span>Which product should I give when cows show no heat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>First have energy, minerals and feet looked at. A dairy cattle feed supplements supplier in Skopje should ask for body condition.</p>
+                        <p>First have condition, ration, feet and uterus checked. A dairy cattle feed supplements supplier in Skopje should not guess from this sign alone.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need from us?</span>
+                        <span>What information is needed for an offer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dates, litres, fodder, importer. Contact us as a dairy cattle feed supplements exporter in Skopje.</p>
+                        <p>Herd size, calving months, forages, pack and importer. Contact us as a dairy cattle feed supplements exporter in Skopje with this summary.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I spot heat?",
+      "name": "How is heat detected in a small herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch quietly for twenty minutes, morning and evening: mounting, restlessness, clear slime. Write it down."
+        "text": "Watch quietly for about twenty minutes, morning and evening. Note mounting, restlessness and clear mucus."
       }
     },
     {
       "@type": "Question",
-      "name": "Is seasonal calving good for me?",
+      "name": "Is seasonal calving useful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is if grass is your cheapest feed and the dairy accepts it. Do the sum for both."
+        "text": "It can use spring forage well, but it creates uneven milk supply. Compare both systems with your dairy buyer."
       }
     },
     {
       "@type": "Question",
-      "name": "Cows aren't in heat. Is there a product?",
+      "name": "Which product should I give when cows show no heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First have energy, minerals and feet looked at. A dairy cattle feed supplements supplier in Skopje should ask for body condition."
+        "text": "First have condition, ration, feet and uterus checked. A dairy cattle feed supplements supplier in Skopje should not guess from this sign alone."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need from us?",
+      "name": "What information is needed for an offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dates, litres, fodder, importer. Contact us as a dairy cattle feed supplements exporter in Skopje."
+        "text": "Herd size, calving months, forages, pack and importer. Contact us as a dairy cattle feed supplements exporter in Skopje with this summary."
       }
     }
   ]

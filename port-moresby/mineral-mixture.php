@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Port Moresby | Varah";
-  $description = "Mineral mixture from India for Port Moresby cattle stations, goat keepers, mills, farm stores and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture supplier in Port Moresby: Varah Healthcare, India, offers calcium, phosphorus, zinc and vitamins for cattle, goats and sheep.";
   $keyword = "Mineral Mixture manufacturer in Port Moresby,Mineral Mixture supplier in Port Moresby,Mineral Mixture exporter in Port Moresby,Third party manufacturing of mineral mixture in Port Moresby,Private label mineral mixture in Port Moresby";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Port Moresby</h1>
-                    <p class="vpro-product-subtitle">Up in the Mountains Salt Was Money: Grown as Grass, Burnt, Filtered, Baked in a Bar and Tied Up in Bark</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>The sea's four days off, over passes and enemies. So one people planted a certain cane, burnt it, let water trickle through the ashes, and cooked it in clay moulds for five days and nights. What came out was grey, as hard as stone, as long as a forearm. For it you got feathers, bark, an axe. Children were allowed to lick it at feasts. For cattle stations, goat keepers, mills, stores and importers that need a mineral mixture manufacturer in Port Moresby, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>High rainfall leaches many tropical soils, and mature grass passes that shortage on to grazing animals. Cattle may respond with slow growth, long calving intervals or a habit of chewing bones. For stations, goat keepers, feed mills and importers that need a mineral mixture manufacturer in Port Moresby, VARAH HEALTHCARE supplies a calcium, phosphorus and zinc product with vitamins and lactobacillus, made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For kunai, legumes, copra, palm kernel and roadside grass</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Worth its weight, so weigh it</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Salt Oven</h2>
-                    <p class="vpro-science-desc">Five days, five nights.</p>
+                    <h2 class="vpro-science-title">Signs of a Possible Mineral Shortage</h2>
+                    <p class="vpro-science-desc">A test or adviser should confirm what is missing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bar</h3>
-                                <p>Calcium and phosphorus. Its mass.</p>
+                                <h3>Bone Chewing</h3>
+                                <p>Often linked with low phosphorus and dangerous because of botulism.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grain in It</h3>
-                                <p>Zinc. You cannot see it.</p>
+                                <h3>Poor Fertility</h3>
+                                <p>Long calving intervals can reflect low minerals, energy or protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bark Wrapping</h3>
-                                <p>Dry storage. Without it, soup.</p>
+                                <h3>Rough Coat</h3>
+                                <p>Seen with several shortages and also with parasites.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Filter,<br>Bake, Bind</h2>
+      <h2>Setting Up a<br>Mineral Trough</h2>
       <p>
-        No rain, please.
+        Place, protection and records decide the result.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Filter</h3>
+        <h3>Step 1: Place</h3>
         <p>
-          Find out what the soil lacks.
+          Choose a dry spot that cattle visit, with room for shy animals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bake</h3>
+        <h3>Step 2: Protect</h3>
         <p>
-          Fix one amount, and keep it.
+          Fit a roof and raise the trough above mud and splashing rain.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Bind</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Protect the bag from the wet.
+          Note bags, head count and days to calculate real intake.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Would You Give for a Bar?</h2>
-                <p>If a cow chews a bone she's telling you the price. A mineral mixture manufacturer in Port Moresby's market hears that from stations in the grass valleys: old soils, a lot of rain, regular burning, and what's left has hardly any phosphorus in it. Cows come on heat late, calves stay light, coats are dull. Somebody finds a cow with her jaw stuck on a bone, or paralysed, and that may be botulism: ask the vet about a vaccine.</p>
-                <p>In our mixture there's 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a guide it's 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep.</p>
-                <p>On a station nobody carries fifty grams to each cow. There it's done with a roofed trough, mixed with salt, and you work out from the empty bags how much they've really taken. Those who eat too much get more salt in it, those who eat too little less, with your adviser.</p>
-                <p>Whether the bacteria are allowed in is for the importer to find out.</p>
-                <p>Not for hens, not for pigs. For sheep check the copper.</p>
-                <p>Trade. In the yard there's a line on the ground, on the left are the mountains, on the right the coast, and in the middle on a cloth lies the bar, that's a brick in brown paper, tied up with string. What'll you give me for it? The uncle on the right offers his hat. The girl, on the left, shakes her head. The hat and a torch. She turns the brick over so that the light falls on it. What does it do? he asks. She says: my cow chewed on the fence, on a bone, and on my sleeve. Since then she leaves the fence alone. How long did it take? Eight months. Hm. He wants to break a bit off and try it. No! Weigh it, says the vet, and puts out letter scales: forty-five grams, that's one cow, one day. How many cows? Sixty. How many days? They're counting on their fingers, on the cloth, on the uncle. That's eighty kilos a month. His hat won't do. He goes away, thinks about it, comes back with a goat and a list. Now they're talking. When traders came with sacks of white salt from the sea the bars were worth nothing within a few years. One old man went on baking his. The white one's sharp, he said, it bites. Mine tastes of the fire I sat beside.</p>
-                <p>Grass and roots: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's worth something if it's dry and gets eaten. What's your cow offering?</p>
+                <h2>Mineral Feeding for Grazing Herds</h2>
+                <p>Phosphorus is often the first mineral to consider for cattle on tropical grass. A mineral mixture manufacturer in Port Moresby's market should ask about soil, pasture age, season and breeding results before suggesting an amount. Animals make the best use of extra phosphorus when young grass also gives them energy and protein. On very old pasture, feed quality may have to be improved first.</p>
+                <p>The listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, together with vitamins and lactobacillus. A general guide is 40 to 50 g a day for adult cattle and 20 to 25 g for calves, sheep and goats. The complete diet and the product label decide the final quantity.</p>
+                <p>Nobody can hand-feed every animal on a large station. A covered trough is the practical answer, often with salt used to regulate intake under an adviser's guidance. Work out consumption every week. Sixty cows eating 45 grams daily use about 81 kilograms in thirty days. A result far above or below the plan means that the mix, place or trough space needs review.</p>
+                <p>Cattle that chew bones are at risk of botulism, a poisoning that is usually fatal. Remove carcasses and old bones from the paddock, correct the phosphorus shortage and ask a veterinarian about vaccination. Mineral feeding reduces the craving with time, but it does not give immediate protection.</p>
+                <p>Check copper before any mineral or by-product is offered to sheep. Palm kernel meal may already add copper to their ration, and a surplus builds up in the liver without early signs. Goats need their own calculation. Mineral mixture is made for ruminants and must not be mixed into poultry feed.</p>
+                <p>A mineral rich in calcium is often unsuitable for dairy cows in the last weeks before calving. Discuss that period with a veterinarian and use a separate plan. During lactation the need rises again. Lactobacillus is part of the formula, so the importer should ask whether the culture is acceptable under the permit.</p>
+                <p>For feed changes see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for anaemia after diagnosis <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milking cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture gives value when it stays dry, is eaten in the planned amount and fills a real gap.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For washed-out soils and tropical grass</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Port Moresby</h2>
-                <p>Head, trough or bucket, months of the year: a mineral mixture supplier in Port Moresby works out kilos and pallets from that.</p>
-                <p>Smallholders with three cattle under palms need one-kilo bags with a scoop. Mineral mixture for stations goes in twenties.</p>
-                <p>Build the roof over the trough first.</p>
-                <p>Also on the cloth:</p>
+                <p>A mineral mixture supplier in Port Moresby can estimate a yearly quantity from head numbers, average weight, pasture type and the present use of salt or blocks.</p>
+                <p>Bags of 20 kg suit stations, while goat keepers and stores usually want smaller packs. Mineral mixture should reach both with an intact liner and a readable batch code.</p>
+                <p>Leave space under and behind the stack so that air can pass.</p>
+                <p>Products to compare with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Store groups may wrap <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral in their own bark</a>.</p>
+                <p>Mills and store groups may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Port Moresby</h2>
-                <p>Culture, vitamin source, phosphate source, permit: that goes from the importer to the authority. If you need a mineral mixture exporter in Port Moresby, order before the wet months.</p>
-                <p>Over the pass to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>The hat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The permit review may ask where the phosphorus and vitamins come from. Buyers looking for a mineral mixture exporter in Port Moresby should request the origin statement and specification at an early stage.</p>
+                <p>The remaining steps appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a quantity estimate, <a href="../contact-us.php" title="Contact Us">send your herd figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do my cattle chew bones?</span>
+                        <span>Why do cattle chew bones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often for lack of phosphorus. Remove carcasses, offer minerals and ask a vet about botulism vaccine.</p>
+                        <p>Low phosphorus is a common reason. Remove bones and carcasses, provide a suitable mineral and ask a vet about botulism vaccination.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I control intake in a trough?</span>
+                        <span>How can trough intake be controlled?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Count bags and head, then adjust the salt share. A mineral mixture supplier in Port Moresby can show the sum.</p>
+                        <p>Record the bags used and the number of cattle, then adjust the salt share with an adviser. A mineral mixture supplier in Port Moresby can help with the calculation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can the bag stand in the rain for a night?</span>
+                        <span>Can an open bag stay in the rain overnight?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Wet mix cakes and loses value. Keep it roofed and raised.</p>
+                        <p>No. Wet mineral forms lumps and loses quality. Store it under a roof and above the floor.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for sixty cows a month?</span>
+                        <span>How much do sixty cows need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About eighty kilos at 45 grams a day. Contact us as a mineral mixture exporter in Port Moresby for a year's plan.</p>
+                        <p>About 81 kg at 45 g a day. As a mineral mixture exporter in Port Moresby's market, we can prepare a yearly estimate.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do my cattle chew bones?",
+      "name": "Why do cattle chew bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often for lack of phosphorus. Remove carcasses, offer minerals and ask a vet about botulism vaccine."
+        "text": "Low phosphorus is a common reason. Remove bones and carcasses, provide a suitable mineral and ask a vet about botulism vaccination."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I control intake in a trough?",
+      "name": "How can trough intake be controlled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Count bags and head, then adjust the salt share. A mineral mixture supplier in Port Moresby can show the sum."
+        "text": "Record the bags used and the number of cattle, then adjust the salt share with an adviser. A mineral mixture supplier in Port Moresby can help with the calculation."
       }
     },
     {
       "@type": "Question",
-      "name": "Can the bag stand in the rain for a night?",
+      "name": "Can an open bag stay in the rain overnight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Wet mix cakes and loses value. Keep it roofed and raised."
+        "text": "No. Wet mineral forms lumps and loses quality. Store it under a roof and above the floor."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for sixty cows a month?",
+      "name": "How much do sixty cows need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About eighty kilos at 45 grams a day. Contact us as a mineral mixture exporter in Port Moresby for a year's plan."
+        "text": "About 81 kg at 45 g a day. As a mineral mixture exporter in Port Moresby's market, we can prepare a yearly estimate."
       }
     }
   ]

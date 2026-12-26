@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Port Moresby | Varah";
-  $description = "Animal nutrition supplements supplier in Port Moresby: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and farm stores.";
+  $description = "Animal nutrition supplements supplier in Port Moresby: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and stores.";
   $keyword = "Animal Nutrition Supplements manufacturer in Port Moresby,Animal Nutrition Supplements supplier in Port Moresby,Animal Nutrition Supplements exporter in Port Moresby,Third party manufacturing of animal nutrition supplements in Port Moresby,Private label animal nutrition supplements in Port Moresby";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Port Moresby</h1>
-                    <p class="vpro-product-subtitle">Before the Singing He Holds the Drum to the Fire, Taps It, and Presses On One More Little Ball of Wax</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Recovery After Diagnosis</p>
 
                     <div class="vpro-product-features">
-                        <p>It's as slim as an hourglass, with a lizard's skin on top. In the damp of the night it's gone slack and sounds like cardboard. So he warms it, moves the wax balls about, a bit to the edge, one less, taps, ear to it. Too high. Back. Not till it speaks like a frog across the valley does he get up. For vets, livestock officers, farm stores and importers that need an animal nutrition supplements manufacturer in Port Moresby, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Parasites, long wet periods and difficult transport can weaken livestock in Papua New Guinea. A nutritional product can assist recovery once the cause has been found and treated. For vets, livestock officers, farm stores and importers that need an animal nutrition supplements manufacturer in Port Moresby, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, livestock officers, stations and stores</li>
                             <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After ticks, worms, wet months, transport or calving</li>
-                            <li><i class="fas fa-check"></i> Tap, listen, then a little wax</li>
+                            <li><i class="fas fa-check"></i> After parasites, wet months, transport or calving</li>
+                            <li><i class="fas fa-check"></i> For limited periods with a clear purpose</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Close to the Fire</h2>
-                    <p class="vpro-science-desc">Not too close.</p>
+                    <h2 class="vpro-science-title">Warning Signs That Need Professional Help</h2>
+                    <p class="vpro-science-desc">Contact a vet or livestock officer before choosing a supplement.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Slack Skin</h3>
-                                <p>A tired animal. It sounds dull.</p>
+                                <h3>Pale Eyelids</h3>
+                                <p>Heavy worm or tick burdens can cause dangerous anaemia.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Warmth</h3>
-                                <p>Rest, treatment, feed, dry ground.</p>
+                                <h3>Red or Dark Urine</h3>
+                                <p>Tick fever is one possible cause and needs prompt treatment.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wax Ball</h3>
-                                <p>A tonic. Tiny, and in one place.</p>
+                                <h3>Maggots in Wounds</h3>
+                                <p>Screw-worm fly larvae destroy living tissue and must be treated early.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Warm, Tune</h2>
+      <h2>Diagnosis, Treatment<br>and Recovery</h2>
       <p>
-        Ear to the skin.
+        Follow this order even when help is far away.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: Report</h3>
         <p>
-          Find out where it is dull.
+          Describe the signs, temperature, number affected and recent changes.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Warm</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Put right the damp and hunger.
+          Use only the medicine and dose that the veterinarian advises.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tune</h3>
+        <h3>Step 3: Recover</h3>
         <p>
-          Add a little, listen again.
+          Provide good feed, rest and a labelled supplement for set days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Does She Sound?</h2>
-                <p>If the skin's got a hole in it you can stick on as much wax as you like. An animal nutrition supplements manufacturer in Port Moresby's market asks about the hole first: is there blood in the urine, that's perhaps tick fever. Pale lids, bottle jaw: worms, in goats every wet month. A maggot in a wound? That's to be reported, for some flies nobody wants in the neighbourhood.</p>
-                <p>There aren't many vets here, and distances are long. Then a livestock officer on the phone's worth more than a sack. Describe it, send a photograph, wait for an answer.</p>
-                <p>After treatment a tonic may be useful, for the days and the species on the label: iron, if anaemia's been found, vitamins, energy after a long truck ride, liver support if the vet says so.</p>
-                <p>In hens it's often the feed bag that's been open for eight weeks. A new one's better than drops.</p>
-                <p>And dead birds, several of them, all of a sudden: don't sell, don't eat, call.</p>
-                <p>Tune her. The washing-up bowl's the drum, a wet cloth's stretched across it, and the uncle's allowed to bang. Flopp. Oh dear. That's the goat after three weeks of rain, says the vet. The nephew's got a whole candle in his pocket, he breaks it into pieces and sticks them on, twelve lumps, all over the place. Flopp. Now it sounds like a wet flopp with lumps in it. Take them off! First to the fire, that's the radiator. What's warmth for a goat? A slatted floor, says the girl, off the mud. Someone slides it closer. Medicine by weight: closer still. Leaves, from the hedge, hung up high. Now tap: tupp. Aha! The grandmother shuts her eyes. Tupp, tupp. At the edge it's still dull, there, near the ear. The lids are still pale, the vet confirms it. One single little ball goes there, as big as a lentil, for eleven days. Tapp. Tapp. It's speaking! From outside a frog answers, or it's the neighbour. The uncle wants another one stuck on, to make it even finer. The grandmother takes the bowl out of his hands and hangs it on the wall. There's one kind of drum that's never beaten if somebody in the village is ill. It's not out of superstition, an old man explained: you have to be able to hear whether they're calling.</p>
-                <p>So it doesn't go slack: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are lentil-sized. Tupp or flopp?</p>
+                <h2>Using Recovery Products Responsibly</h2>
+                <p>Veterinary services are thinly spread, and a farm may be many hours from the closest clinic. In this situation an animal nutrition supplements manufacturer in Port Moresby's market has a duty to state clearly what its products cannot do. Iron does not kill worms, a liver tonic does not cure tick fever, and vitamins do not replace a diagnosis.</p>
+                <p>A telephone call with good information is often the first practical step. Photographs of the animal, its eyelids, dung and any wound help the officer to judge urgency. Add body temperature, age, feed and the number of animals that look ill. Note any medicine that has already been given, since a repeated dose may cause harm.</p>
+                <p>Internal parasites thrive on warm, wet pasture. Goats and sheep are especially at risk and may be badly affected before the owner notices. A dung test, a suitable drench by body weight and raised, dry housing deal with the cause. Iron and protein can then support the formation of new blood during recovery.</p>
+                <p>The Old World screw-worm fly is present in Papua New Guinea. Check navels of newborn calves, dehorning wounds and tick bites every day, especially in humid months. Report and treat infested wounds without delay. Good nutrition supports healing, but it is no substitute for cleaning, treatment and fly control.</p>
+                <p>Truck journeys on hot roads reduce water and feed intake. On arrival, animals should have shade, clean water and dry forage before any concentrate. An energy or vitamin product may be useful for a day or two if the label includes that species. An animal that cannot stand or swallow must receive nothing by mouth.</p>
+                <p>Poultry owners often ask for vitamins when the real cause is old feed. Open bags lose vitamins in heat and humidity. Replacing the feed, washing drinkers and correcting overcrowding should come first. When several birds die suddenly, stop all sales and call the livestock authority.</p>
+                <p>Daily shortages are addressed with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, rumen and stress needs with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flock needs with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements belong to a defined recovery period, with a finish date written down on the first day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Port Moresby</h2>
-                <p>What did the officer say? With that sentence an animal nutrition supplements supplier in Port Moresby begins to listen. Species, weight, weeks of rain, worming follow.</p>
-                <p>Goods for the highlands often fly. Animal nutrition supplements in small bottles with tight caps are the best passengers.</p>
-                <p>Everything else sits in the cool, in a dark box.</p>
-                <p>Beside the fire:</p>
+                <p>Clinics and stores that want an animal nutrition supplements supplier in Port Moresby should tell us the species and the recovery need, such as anaemia, transport or weak appetite.</p>
+                <p>Counter staff benefit from a short sheet that separates feed products from medicines. Animal nutrition supplements should not be sold for fever, unexplained deaths or animals that cannot stand.</p>
+                <p>Write the opening date on each bottle and protect it from heat.</p>
+                <p>Products by recovery need:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For early days.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Stores could tune <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small line of their own</a>.</p>
+                <p>Veterinary suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Port Moresby</h2>
-                <p>Feed, medicine or something in between, permit, conditions: importer and authority. If you need an animal nutrition supplements exporter in Port Moresby, start with vitamins, the papers for them are shortest.</p>
-                <p>Across the valley: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Frog? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>An item with a health claim may be handled as a veterinary product instead of a feed. When you contact an animal nutrition supplements exporter in Port Moresby, ask the importer to settle this classification first.</p>
+                <p>Paperwork is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For product composition and label drafts, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>There is no vet near me. What do I do?</span>
+                        <span>What can I do if no vet is nearby?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring the provincial livestock office, describe signs and send photographs. Do not guess with medicines.</p>
+                        <p>Call the provincial livestock office, describe the signs and send photographs. Do not guess with medicines or doses.</p>
                     </div>
                 </div>
 
@@ -278,27 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be tick fever. That needs treatment quickly, not a tonic.</p>
+                        <p>Tick fever is one possible cause, but there are others. The animal needs prompt veterinary attention and not a tonic.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are the drops good for old chick feed?</span>
+                        <span>Will vitamin drops make old chick feed safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Buy fresh feed. An animal nutrition supplements supplier in Port Moresby should tell you the same.</p>
+                        <p>No. Replace stale or mouldy feed. An animal nutrition supplements supplier in Port Moresby should give the same advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can small bottles go by air freight?</span>
+                        <span>Can small bottles travel by air freight?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually, but the airline decides. Contact us as an animal nutrition supplements exporter in Port Moresby for pack data.</p>
+                        <p>The airline and forwarder decide. As an animal nutrition supplements exporter in Port Moresby's market, we can supply pack weights and product data.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "There is no vet near me. What do I do?",
+      "name": "What can I do if no vet is nearby?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring the provincial livestock office, describe signs and send photographs. Do not guess with medicines."
+        "text": "Call the provincial livestock office, describe the signs and send photographs. Do not guess with medicines or doses."
       }
     },
     {
@@ -324,23 +324,23 @@
       "name": "What does red urine in cattle mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be tick fever. That needs treatment quickly, not a tonic."
+        "text": "Tick fever is one possible cause, but there are others. The animal needs prompt veterinary attention and not a tonic."
       }
     },
     {
       "@type": "Question",
-      "name": "Are the drops good for old chick feed?",
+      "name": "Will vitamin drops make old chick feed safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Buy fresh feed. An animal nutrition supplements supplier in Port Moresby should tell you the same."
+        "text": "No. Replace stale or mouldy feed. An animal nutrition supplements supplier in Port Moresby should give the same advice."
       }
     },
     {
       "@type": "Question",
-      "name": "Can small bottles go by air freight?",
+      "name": "Can small bottles travel by air freight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually, but the airline decides. Contact us as an animal nutrition supplements exporter in Port Moresby for pack data."
+        "text": "The airline and forwarder decide. As an animal nutrition supplements exporter in Port Moresby's market, we can supply pack weights and product data."
       }
     }
   ]

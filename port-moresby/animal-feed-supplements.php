@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Port Moresby | Varah";
-  $description = "Animal feed supplements from India for Port Moresby importers, feed mills, cattle, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements supplier in Port Moresby: Varah Healthcare, India, makes cattle, goat, sheep and poultry products for importers and farms.";
   $keyword = "Animal feed supplements manufacturer in Port Moresby,Animal feed supplements supplier in Port Moresby,Animal feed supplements exporter in Port Moresby,Third party manufacturing of animal feed supplements in Port Moresby,Private label animal feed supplements in Port Moresby,Veterinary feed supplements Port Moresby";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Port Moresby</h1>
-                    <p class="vpro-product-subtitle">Eight Hundred Languages Live Here, So They Built One More Out of Leftovers, and in It a Beard Is Grass of the Face</p>
+                    <p class="vpro-product-subtitle">Supplements for Cattle Stations, Layer Farms and Village Broiler Growers</p>
 
                     <div class="vpro-product-features">
-                        <p>In the next valley they've got another word for water, and over the ridge yet another for it. So at the market everyone talks the borrowed one, short, round, with humour. A helicopter's a mixer that belongs to Jesus. Somebody who's worried has a heavy belly. It's got few words, and with them you can say anything, provided that you listen. For importers, feed mills and farms that need an animal feed supplements manufacturer in Port Moresby, VARAH HEALTHCARE makes cattle, goat and poultry products at Saharanpur, India.</p>
+                        <p>Port Moresby is the capital of Papua New Guinea and a large market for eggs and chicken, while most beef cattle graze in valleys far from the city. Feed supplements therefore pass through an importer or a farm store before they reach the animals. For importers, feed mills and farms that need an animal feed supplements manufacturer in Port Moresby, VARAH HEALTHCARE makes cattle, goat, sheep and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, farm stores and stations</li>
                             <li><i class="fas fa-check"></i> For cattle, goats, sheep, layers and village broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, import permits checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Few words, and everybody understands them</li>
+                            <li><i class="fas fa-check"></i> Written directions for each product and species</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Market</h2>
-                    <p class="vpro-science-desc">Say it simply.</p>
+                    <h2 class="vpro-science-title">Three Buyer Groups, Three Different Needs</h2>
+                    <p class="vpro-science-desc">The right product depends on who feeds the animals and how.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Heavy Belly</h3>
-                                <p>A problem, in the farmer's words.</p>
+                                <h3>Cattle Stations</h3>
+                                <p>Phosphorus and other minerals matter most where stock live on mature tropical grass.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shared Word</h3>
-                                <p>Species, weight, days, amount.</p>
+                                <h3>Layer Farms Near the City</h3>
+                                <p>Heat, feed age and shell quality deserve attention before any additive.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Nod</h3>
-                                <p>Both of you mean the same thing.</p>
+                                <h3>Village Broiler Growers</h3>
+                                <p>Small packs with simple directions suit a single box of chicks.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Repeat, Agree</h2>
+      <h2>From Enquiry<br>to Approved Order</h2>
       <p>
-        Slowly.
+        Import conditions come before price.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Let the farmer describe it.
+          Name the species, number of animals, present feed and place of use.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Repeat</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Say it back in plain words.
+          The importer asks the quarantine authority about permit conditions.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Agree</h3>
+        <h3>Step 3: Approve</h3>
         <p>
-          Only then name a product.
+          Composition, sample, label and quotation are agreed in writing.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Do You Call It at Home?</h2>
-                <p>A long word's no better than a short one, only heavier to carry. An animal feed supplements manufacturer in Port Moresby's market has to explain things so that they'll survive a flight into the mountains and three interpreters. For cattle. One scoop. Every day. Not for chickens.</p>
-                <p>Cattle graze on big stations in the dry valleys and in small herds under coconut palms. Families buy fifty chicks in a box, fatten them, sell them live by the road, and that pays the school fees. There are layer farms by the city, goats and sheep up in the highlands. Pigs matter more here than anything else that walks, but none of our labels is meant for them.</p>
-                <p>The importer finds out first: which import permit, which conditions from the quarantine authority, registration, health papers, what applies to cultures, herbs, animal ingredients. The country's strict, because it's free of a lot of things. We send the composition, specification and batch analysis for that.</p>
-                <p>Sudden deaths in poultry or pigs: tell the authority and don't move anything.</p>
-                <p>We don't do medicines, and we say that in short words, too.</p>
-                <p>Interpret. In the garden seven people are standing in a row, each speaks something different, and at the left end the uncle whispers to the first: my cow's got a rough coat, she's chewing on bones, and she's grazing on burnt grass. Pass it on! The aunt turns it into humming. The nephew into gestures, with horns. Then comes one who only uses vegetables. At the right end stands the vet with a pencil, and what she gets is: grandfather's swallowed a comb. Stop! Again, says the girl, and only with words that everyone's got. They look for them. Cow. That works. Hair, no good: he strokes his head and pulls a face. Eats bone: crack. Grass, fire. Five words. They run along the row like a ball. At the end the vet writes: cow, bad hair, eats bone, burnt grass, and she nods. No phosphorus. Send back: white powder, one scoop, every day, no chicken. It goes from right to left, and nobody drops it. The uncle gets it into his ear, beams, and says, in his own language, a word that lasts for about a minute. What does that mean? Thanks, says the aunt. There's said to be a language up there that only nine people speak. If two of them have fallen out, that's a dreadful silence.</p>
-                <p>In five words: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements should fit into the borrowed language. What have you called it so far?</p>
+                <h2>Selecting Feed Supplements for Papua New Guinea</h2>
+                <p>Farm types differ widely within this one country. Cattle are kept on extensive stations in lowland valleys and in small herds under coconut palms. Eggs and broilers come from commercial sheds as well as from families with fifty birds. An animal feed supplements manufacturer in Port Moresby's market has to offer products for each group separately, because a mineral for grazing cattle has no place in a poultry shed.</p>
+                <p>Biosecurity is the first subject to settle. The importer should ask the competent authority whether an import permit is needed, which conditions apply and whether the product has to be registered. Yeasts, lactobacillus, herbs and ingredients of animal origin may each raise separate questions. Varah can supply the composition, specification and batch analysis for that review, but the decision belongs to the authority.</p>
+                <p>Climate affects both the animal and the pack. The capital has a clear dry season, whereas several farming districts receive heavy rain for much of the year. Powders absorb moisture once a bag is open, and vitamins lose strength in a hot store. Choose a pack that will be used within a reasonable period, and ask for a liner and seal suited to humid storage.</p>
+                <p>Local feeds are worth using well. Copra meal and palm kernel meal are produced in the country and can carry useful protein and energy for ruminants. Both spoil when they are stored damp or too long. A mill or station should check smell, mould and age before calculating how much supplement the ration still needs.</p>
+                <p>Many customers live a flight or a long boat journey away from the nearest veterinarian. Directions must therefore be short, exact and easy to translate. State the species, the daily amount, the number of days and the animals that must not receive the product. Include a scoop or marked cup.</p>
+                <p>Supplements are not medicines. Fever, red urine, breathing trouble, nerve signs or several sudden deaths call for a veterinarian or livestock officer. Keep the remaining animals where they are and do not sell or share meat from the sick group. A tonic given at that stage only delays the right decision.</p>
+                <p>Station managers can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, mixed farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and egg or broiler growers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements bring the best return when the basic feed and water are right and one known shortage remains.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Port Moresby</h2>
-                <p>Cow, hair, bone, grass: that's quite enough for an animal feed supplements supplier in Port Moresby. Number, place, importer come after it.</p>
-                <p>Stores up-country get their goods by truck or small plane. Animal feed supplements for them must be light, tight and easy to explain.</p>
-                <p>English on the label, drawings beside it.</p>
-                <p>Words for the market:</p>
+                <p>An animal feed supplements supplier in Port Moresby needs five details to answer well: species, head count, main feed, district and the name of the importer.</p>
+                <p>Farm stores that serve several districts usually sell more small packs than large bags. Animal feed supplements for this trade should have waterproof labels and directions in plain English.</p>
+                <p>Keep stock on pallets, away from walls, rain and rodents.</p>
+                <p>Common choices for farms and stores:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>A name in your own language goes on through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Store groups can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Port Moresby</h2>
-                <p>All of it's made and tested in India. An authorised importer brings it in. If you need an animal feed supplements exporter in Port Moresby, begin with the permit and two items.</p>
-                <p>In plain words: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Heavy belly? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production and batch testing take place in India. A company looking for an animal feed supplements exporter in Port Moresby should obtain the permit conditions first and send them to us with the product list.</p>
+                <p>The working steps are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To receive composition data and a quotation, <a href="../contact-us.php" title="Contact Us">write to Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you produce in Papua New Guinea?</span>
+                        <span>Does Varah manufacture in Papua New Guinea?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and are sent abroad only on an agreed order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have something for village pigs?</span>
+                        <span>Can these products be given to village pigs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, our labels do not cover pigs. An animal feed supplements supplier in Port Moresby should say so straight away.</p>
+                        <p>Only where the label of a product names pigs. An animal feed supplements supplier in Port Moresby should confirm the species before every sale.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why is quarantine so strict?</span>
+                        <span>Why are import conditions so strict?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>To keep out diseases the country does not have. The importer asks for conditions before anything is ordered.</p>
+                        <p>They protect local herds, flocks and crops from diseases and pests that could arrive with goods. The importer should request the conditions before placing an order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should my first message contain?</span>
+                        <span>What should the first enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Animal, number, feed, place and importer. Contact us as an animal feed supplements exporter in Port Moresby with those five.</p>
+                        <p>Give the species, number, feed, place and importer. As an animal feed supplements exporter in Port Moresby's market, we can then suggest suitable items.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you produce in Papua New Guinea?",
+      "name": "Does Varah manufacture in Papua New Guinea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and are sent abroad only on an agreed order."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have something for village pigs?",
+      "name": "Can these products be given to village pigs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, our labels do not cover pigs. An animal feed supplements supplier in Port Moresby should say so straight away."
+        "text": "Only where the label of a product names pigs. An animal feed supplements supplier in Port Moresby should confirm the species before every sale."
       }
     },
     {
       "@type": "Question",
-      "name": "Why is quarantine so strict?",
+      "name": "Why are import conditions so strict?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "To keep out diseases the country does not have. The importer asks for conditions before anything is ordered."
+        "text": "They protect local herds, flocks and crops from diseases and pests that could arrive with goods. The importer should request the conditions before placing an order."
       }
     },
     {
       "@type": "Question",
-      "name": "What should my first message contain?",
+      "name": "What should the first enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Animal, number, feed, place and importer. Contact us as an animal feed supplements exporter in Port Moresby with those five."
+        "text": "Give the species, number, feed, place and importer. As an animal feed supplements exporter in Port Moresby's market, we can then suggest suitable items."
       }
     }
   ]

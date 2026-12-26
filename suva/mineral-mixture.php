@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Suva | Varah Healthcare";
-  $description = "Mineral mixture from India for Suva dairy, beef, sheep and goat farms, co-ops, shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Suva dairies, cattle, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Suva,Mineral Mixture supplier in Suva,Mineral Mixture exporter in Suva,Third party manufacturing of mineral mixture in Suva,Private label mineral mixture in Suva";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Suva</h1>
-                    <p class="vpro-product-subtitle">In One Small Port Boiling Water Bubbles Out of the Ground Next to the Playing Field, and the Neighbours Put Their Pots of Taro in It</p>
+                    <p class="vpro-product-subtitle">Balanced Mineral Support for High-Rainfall Pasture and Local By-Product Feeds</p>
 
                     <div class="vpro-product-features">
-                        <p>It's steaming between the stones, you can smell it from the road. A lady comes with a pot in a sack, puts it down in the hole, lays leaves on top, goes to have a chat. An hour later it's done, no gas, no wood. The water's been a long way down, and it's brought something back up from there. For dairy, beef, sheep and goat farms, co-ops, shops and importers that need a mineral mixture manufacturer in Suva, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Heavy rain can carry minerals out of the soil over many years, and tropical grass may supply too little phosphorus or sodium for productive animals. Cane tops add bulk without closing that gap. For dairies, cattle, goat and sheep farms, shops and importers that need a mineral mixture manufacturer in Suva, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in packs made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For wet pasture, cane tops, copra meal, cassava and roadside grass</li>
+                            <li><i class="fas fa-check"></i> For wet pasture, cane tops, copra meal and roadside grass</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> What the rain's washed away has to come back</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg, chosen for humid storage</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Bubbling Hole</h2>
-                    <p class="vpro-science-desc">Whose is that pot?</p>
+                    <h2 class="vpro-science-title">Reasons to Check Minerals</h2>
+                    <p class="vpro-science-desc">Signs suggest a question, and tests give the answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rain</h3>
-                                <p>It washes salts out of the soil, year by year.</p>
+                                <h3>Poor Coat</h3>
+                                <p>Copper, zinc, parasites or low protein may be involved.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hot Spring</h3>
-                                <p>Depth. What's brought up is brought back.</p>
+                                <h3>Bone Chewing</h3>
+                                <p>Low phosphorus is possible, and old bones carry a botulism risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pot</h3>
-                                <p>The daily portion. Known by its owner.</p>
+                                <h3>Few Calves</h3>
+                                <p>Energy, disease, bulls and minerals should all be reviewed.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lower,<br>Cover, Lift</h2>
+      <h2>Sample, Shelter<br>and Measure</h2>
       <p>
-        An hour's chat.
+        Keep the mineral dry and the dose known.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lower</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Find out what your soil has lost.
+          Test forage and note what each group eats.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cover</h3>
+        <h3>Step 2: Shelter</h3>
         <p>
-          Protect the trough from the rain.
+          Put the trough under a roof with a raised base.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lift</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          Put back the measured share each day.
+          Divide the amount used by the number of animals.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Whose Pot's That?</h2>
-                <p>With three metres of rain on old volcanic soil there isn't a lot left up top. A mineral mixture manufacturer in Suva's market expects little phosphorus in the grass there, little sodium, zinc, copper, in places cobalt and selenium. On the dry side there's a bit more in it, but for that there's hardly any grass in October.</p>
-                <p>The signs: coats like old rope, soft hooves, calving every other year, chewing on bones and tins. A forage test's worth it, even if it's sent away. Then you know which pot to put in.</p>
-                <p>Cane tops: poor in nearly everything. Copra meal: phosphorus. Leucaena: calcium.</p>
-                <p>Ours holds 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. As a general guide adult cattle 40 to 50 grams a day, calves, goats and sheep 20 to 25. With salt or a little bran. A trough with a roof, since one shower will turn it into soup, and soup into stone.</p>
-                <p>Sheep: copper only by a vet's sum. Dry cows just before calving: another mixture. Pigs, horses, hens: no.</p>
-                <p>The lactobacillus is alive, so biosecurity will ask about it. The importer clears that first.</p>
-                <p>It's bubbling. In the garden there's a hole, steam's coming out, that's the kettle the uncle's buried. He's put the pot in, without a lid. It starts to rain. When he looks there's soup in it, up to the brim, and the taro's gone, that's to say it's everywhere. That was twenty kilos of the good stuff in an open trough, says the vet. A roof! The girl fetches two poles and a sheet of tin. She reads out the grass test: no yellow, no white, hardly any blue. The grandmother's got a new pot, a small one, she's painted a cow on the lid. So much, she says, and levels it off with a knife, and that's one day. She lays a leaf on it. And now? Now you have a chat. The nephew's the goat, he's got a little pot of his own, half as big, and for the sheep there's one with a red cross, no copper. After an hour, lids up: warm, dry, all there. A woman there had put in her pot every Friday for fifty years, always in the same hole. Then she moved to her daughter's, over in the city, an electric cooker, three rings. On Fridays the daughter found her in the kitchen, in front of the taro. She'd put a leaf on the lid. It isn't talking, she said.</p>
-                <p>Cane tops: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a small pot a day, with a lid on. Has your trough got a roof?</p>
+                <h2>Mineral Feeding for Wet Pasture and Dry-Season Forage</h2>
+                <p>Green pasture is not proof of a balanced ration. A mineral mixture manufacturer in Suva's market should ask about soil, grass species, rainfall and the state of the animals. High-rainfall districts may have pasture low in phosphorus, sodium or trace elements. On the dry side, mature grass also lacks protein and energy. A mineral cannot replace those two, so the whole ration has to be examined.</p>
+                <p>The standard formula contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, together with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams daily. Calves, goats and sheep receive 20 to 25 grams. Mixing the daily amount with a little bran or concentrate gives better control than an open heap.</p>
+                <p>Local feeds change the balance. Cane tops are poor in most minerals. Rice bran and copra meal contribute phosphorus, whereas leucaena leaves contain more calcium. An animal fed mainly on one of these needs a different calculation from one on mixed pasture. A forage test, even if sent to a distant laboratory, helps to prevent waste.</p>
+                <p>Salt deserves a separate check. Grass often contains little sodium, while animals near the coast may drink slightly salty water. Do not add large amounts without looking at both. Provide clean fresh water next to the feeding area. Sudden greedy intake should be stopped and investigated.</p>
+                <p>Sheep are sensitive to copper, so the batch sheet and every other feed must be reviewed before they receive a mineral. Dry cows close to calving often need a different product with less calcium. The mixture is made for ruminants and should not be fed to poultry, which have their own balanced feeds.</p>
+                <p>Moisture can turn a good powder into hard lumps. A small roof, raised trough and daily portion protect it from sudden rain. Shops should choose pack sizes that customers finish soon after opening. The importer must also ask whether the lactobacillus strain may enter Fiji. A formula without the live culture can be discussed.</p>
+                <p>Forage changes are explained under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, weakness under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture works through regular, measured feeding, supported by enough forage and water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For wet pasture, cane tops and copra diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Suva</h2>
-                <p>Wet side, dry side, which grass, which signs? A mineral mixture supplier in Suva smells the steam with that. Species, head, a roof over the trough.</p>
-                <p>On outer islands a twenty-kilo sack goes hard before it's empty. Mineral mixture in one-kilo bags, tightly sealed, gets eaten up to the end.</p>
-                <p>Up high, shut, dry.</p>
-                <p>In the next holes along:</p>
+                <p>Let us know the district, species, number of animals and share of each feed. A mineral mixture supplier in Suva can compare these with the formula and explain where a custom blend may be useful.</p>
+                <p>Goat owners often need small packs, while dairies use larger ones. Mineral mixture in either size should be opened once, closed well and kept above floor level.</p>
+                <p>Do not scoop with a wet cup.</p>
+                <p>Supporting products for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a lid of their own</a>.</p>
+                <p>Co-ops and mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Suva</h2>
-                <p>Is a live culture allowed in, or should it be a version without one? Ask that before you ask the price. If you need a mineral mixture exporter in Suva, we can quote for both.</p>
-                <p>By the steam: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Whose pot? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The biosecurity file should name the phosphate source, the vitamin carriers and the bacterial strain. If you need a mineral mixture exporter in Suva, have these points answered before you select pack size and freight.</p>
+                <p>The steps from permit to dispatch are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which forage do your animals eat most? <a href="../contact-us.php" title="Contact Us">Send us a note</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I stop the powder caking?</span>
+                        <span>How can caking be avoided?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A roof, small amounts every day, tight bags, and a store that's off the ground.</p>
+                        <p>Use a roofed trough, offer daily portions, close packs tightly and store them off the ground.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why does my soil have so little in it?</span>
+                        <span>Why can green tropical grass be short of minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Heavy rain washes minerals out over the years. Grass can only hold what's there.</p>
+                        <p>Long periods of heavy rain wash minerals from some soils, and grass can take up only what is available.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I get it without the live culture?</span>
+                        <span>Is a version without live bacteria possible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a formula of its own, yes. A mineral mixture supplier in Suva should offer that where permits are hard.</p>
+                        <p>It can be discussed as a custom formula. A mineral mixture supplier in Suva should wait for your importer's answer first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for forty goats a month?</span>
+                        <span>How much would forty goats use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Suva.</p>
+                        <p>About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Suva with their weights and feed.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I stop the powder caking?",
+      "name": "How can caking be avoided?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A roof, small amounts every day, tight bags, and a store that's off the ground."
+        "text": "Use a roofed trough, offer daily portions, close packs tightly and store them off the ground."
       }
     },
     {
       "@type": "Question",
-      "name": "Why does my soil have so little in it?",
+      "name": "Why can green tropical grass be short of minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heavy rain washes minerals out over the years. Grass can only hold what's there."
+        "text": "Long periods of heavy rain wash minerals from some soils, and grass can take up only what is available."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I get it without the live culture?",
+      "name": "Is a version without live bacteria possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a formula of its own, yes. A mineral mixture supplier in Suva should offer that where permits are hard."
+        "text": "It can be discussed as a custom formula. A mineral mixture supplier in Suva should wait for your importer's answer first."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for forty goats a month?",
+      "name": "How much would forty goats use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Suva."
+        "text": "About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Suva with their weights and feed."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Suva | Varah";
-  $description = "Dairy cattle feed supplements from India for Suva dairies, co-ops, small farms, vets and importers from Varah Healthcare: energy, calcium and udder.";
+  $description = "Dairy cattle feed supplements supplier in Suva: Varah Healthcare, India, offers energy, calcium, udder and breeding items for Fiji dairies and importers.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Suva,Dairy Cattle Feed Supplements supplier in Suva,Dairy Cattle Feed Supplements exporter in Suva,Third party manufacturing of dairy cattle feed supplements in Suva,Private label dairy cattle feed supplements in Suva";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Suva</h1>
-                    <p class="vpro-product-subtitle">The Buses Have No Windows, Just a Rolled-Up Tarpaulin, and When It Starts to Rain Thirty People Undo Thirty Knots Without Looking Up</p>
+                    <p class="vpro-product-subtitle">Support for Pasture Cows in High Rainfall, Heat and Muddy Conditions</p>
 
                     <div class="vpro-product-features">
-                        <p>It rains three metres a year here. One moment it's sunny, music's booming, elbows are hanging out. Then the first drop. Rrrrt, down come all the tarpaulins, the lady with the taro in her lap doesn't even stop talking. It's dark, it's warm, it's drumming. Five minutes later: rrrrt, up. If one person's asleep in their seat a whole row gets wet. For dairies, co-ops, small farms, vets and importers that need a dairy cattle feed supplements manufacturer in Suva, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Many of Fiji's dairy farms lie in the wet country behind Suva, where cows can graze all day and still take in too little dry matter. Rain, heat and mud then affect milk, hooves and udder health. For dairies, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Suva, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For dairies, co-ops and small farms in the wet hills</li>
-                            <li><i class="fas fa-check"></i> For pasture, cut grass, cane tops, molasses, copra meal and concentrate</li>
-                            <li><i class="fas fa-check"></i> For rain, heat, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Thirty knots, undone without looking</li>
+                            <li><i class="fas fa-check"></i> For dairies, co-ops, vets and small farms</li>
+                            <li><i class="fas fa-check"></i> For pasture, cut grass, cane tops, copra meal and concentrate</li>
+                            <li><i class="fas fa-check"></i> For calving, milk production, breeding and dry cows</li>
+                            <li><i class="fas fa-check"></i> Used after water, shade and dry matter are checked</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bus, First Drop</h2>
-                    <p class="vpro-science-desc">Rrrrt.</p>
+                    <h2 class="vpro-science-title">Limits on Milk in a Wet Climate</h2>
+                    <p class="vpro-science-desc">Correct these before adding a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tarpaulin</h3>
-                                <p>A roof over trough, bed and milking place.</p>
+                                <h3>Dry Matter</h3>
+                                <p>Very wet, young grass can leave a full cow short of energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knot</h3>
-                                <p>Routine. It must work without thinking.</p>
+                                <h3>Comfort</h3>
+                                <p>Heat and mud reduce grazing, resting and lying time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sleeper</h3>
-                                <p>A gap in the work. Everyone gets wet.</p>
+                                <h3>Udder Hygiene</h3>
+                                <p>Bacteria from wet ground can reach the teats between milkings.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Untie, Roll Up</h2>
+      <h2>Feed, Shelter<br>and Review</h2>
       <p>
-        Before it pours.
+        Milk records show whether the change worked.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Feed</h3>
         <p>
-          Notice the change: rain, heat, calving.
+          Add safe dry forage and balance protein, energy and salt.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Untie</h3>
+        <h3>Step 2: Shelter</h3>
         <p>
-          Have shelter, hay and dip at hand.
+          Provide shade, drained gateways and a dry place to lie.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Roll Up</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Go back to normal, and air it all out.
+          Compare litres, condition and heat dates every month.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Asleep in Your Row?</h2>
-                <p>In three metres of rain grass is a wet sponge: she's chewing all day and still isn't full. A dairy cattle feed supplements manufacturer in Suva's market first asks about dry matter. Graze it younger, wilt the cut grass for half a day under a roof, bring in something dry, cane tops, straw, some copra meal, and salt. Then ask how many litres. If it's nine it's the sponge. No tin will wring it out.</p>
-                <p>Mud: gateways with gravel, a dry place to lie down, hooves every three months. With mud to the belly she's got environmental germs on her teats. Dry cloth, first squirts, dip. Hang it up where the rain can't thin it.</p>
-                <p>Heat and damp: milk at five and at five, shade, water, wind.</p>
-                <p>If a cow gives a good twenty litres and the ration's right protected fat can be worth it for some weeks after calving.</p>
-                <p>Bulls and heifers: brucellosis and TB tests, before you buy.</p>
-                <p>Our udder item's feed. A hard quarter's for the vet.</p>
-                <p>First drop. On the lawn there are two rows of chairs, that's the bus, the uncle's driving, with a lid for a steering wheel. Behind him sit three cows with handbags. Plop. Rrrrt! goes the girl on the left. Rrrrt! the grandmother on the right, without stopping her knitting. In the third row it doesn't go rrrrt. There the uncle's tied the tarpaulin with eleven knots, so that it doesn't flap. Whoosh. The nephew's sitting there with his handbag on his lap, and it's full to the brim. That's the feed trough, says the vet, and this is the bed, and she tips both of them out. One knot, a slip knot, everyone's got to be able to do it in the dark. They practise. Plop: rrrrt. Plop: rrrrt. On the fourth try the nephew's quicker than the rain. Now there's hay that's stayed dry, she's actually crunching. The one on the window seat had a calf on Sunday, for her there's a spoonful out of the tin with it, for nine weeks, and the tin's under the seat, wrapped up in a bag. Up! Sun. A driver on the hill route had been doing it for thirty-four years. On his last trip it poured. All the tarpaulins came down, only the little one by his own window was stuck, as it had been for years. An old lady got up from the back, came forward, holding on to the poles, and held her umbrella in front of it. As far as the terminus.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Cane tops: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are nine weeks for the window seat. What does yours do at the first drop?</p>
+                <h2>Improving Dairy Rations Around Suva and the Central Division</h2>
+                <p>Tall green grass looks like good feed, but its value depends on age and water content. A dairy cattle feed supplements manufacturer in Suva's market should ask how often paddocks are rested and at what height the cows enter. Young leaf contains more protein and energy than old stem. Cut grass can be wilted under cover for some hours, and dry forage can be offered at milking to raise the total intake.</p>
+                <p>By-products can help to fill the gap. Copra meal supplies protein and some fat, molasses gives quick energy, and rice bran brings phosphorus. All need limits and clean storage. Copra meal that smells rancid or shows mould should be refused. Changes should run over two to three weeks, with fibre available, so the rumen can adapt.</p>
+                <p>Heat stress is easy to miss because the temperature stays high for much of the year. Cows that breathe fast, crowd around water or graze only at night need shade, air movement and plenty of clean drinking water. Milking early and late keeps them out of the hottest hours. Protected fat may suit a few high-yielding cows for a limited time after calving.</p>
+                <p>Mud carries costs. Gravel at gateways, drained tracks and regular hoof checks keep cows walking to feed. At milking, teats should be cleaned and fully dried, the first milk checked and a teat dip used afterwards. The udder item in our range is a supplement. It does not treat mastitis, which needs a veterinary diagnosis and suitable medicine.</p>
+                <p>Fertility problems begin with the same basics. A thin cow under heat stress may show weak signs of heat or none. Record calving, heat and service dates, and test bought animals and bulls for brucellosis and tuberculosis under the official programme. Breeding or uterine support belongs after an examination, not in place of one.</p>
+                <p>Small herds do not need every product. One daily mineral, a calcium product for selected cows and a hygiene routine cover the first steps. Further items should answer a problem seen in the records and should be stopped if no improvement is measured.</p>
+                <p>Related pages are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily feeding, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for forage changes. Dairy cattle feed supplements give more value when the cows are first supplied with dry matter, shade and a clean place to rest.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to wet tropical dairy farms</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Suva</h2>
-                <p>Litres, cut height, mud, what's dry in the ration: a dairy cattle feed supplements supplier in Suva looks into row three with those. Then calving dates.</p>
-                <p>Co-ops collect milk in the hills every morning, and could take a sack of straw on the way back. Dairy cattle feed supplements are only a passenger.</p>
-                <p>Off the floor, lid shut.</p>
-                <p>On the same bus:</p>
+                <p>Describe pasture type, rainfall season, litres per cow and calving dates. A dairy cattle feed supplements supplier in Suva can then separate a feeding shortage from a product need.</p>
+                <p>Co-ops that collect milk from many small farms can record quality and hygiene findings together. Dairy cattle feed supplements should be recommended farm by farm, not to the whole route at once.</p>
+                <p>Use closed bins, because humid air enters an open bag quickly.</p>
+                <p>Products often used with dairy feed:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might roll down <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-ops may also discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Suva</h2>
-                <p>Which fat, from what plant, with what certificate: biosecurity wants to know through your importer. If you need a dairy cattle feed supplements exporter in Suva, ask for double liners against the damp.</p>
-                <p>Next stop: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Plop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Biosecurity staff may ask for the source of fat, minerals and herbs in each dairy item. If you need a dairy cattle feed supplements exporter in Suva, request the composition sheet early and agree a liner suited to humid storage.</p>
+                <p>Read about papers and packing under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How much milk do your cows give in the wet months? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My cows graze all day and give little. Why?</span>
+                        <span>Why do cows on plenty of grass give little milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Very wet grass fills them with water. Give something dry with it, and graze it younger.</p>
+                        <p>The grass may be very wet or too old. Offer drier forage, graze it younger and have the ration checked.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I keep teats clean in the mud?</span>
+                        <span>How can teats be kept cleaner in mud?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Gravel at the gates, a dry bed, dry wiping, dip after milking.</p>
+                        <p>Drain gateways, provide dry resting areas, clean and dry teats before milking and dip them afterwards.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is copra meal good for cows?</span>
+                        <span>Is copra meal suitable for dairy cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, fresh and in shares. A dairy cattle feed supplements supplier in Suva should smell it first: rancid means no.</p>
+                        <p>Yes, when fresh and used in a balanced share. A dairy cattle feed supplements supplier in Suva should warn against rancid or mouldy lots.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you pack for damp climates?</span>
+                        <span>Can packs be made for humid storage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With liners and tight seals. Contact us as a dairy cattle feed supplements exporter in Suva.</p>
+                        <p>Liners and sealed sizes can be agreed. Contact us as a dairy cattle feed supplements exporter in Suva with your storage conditions.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My cows graze all day and give little. Why?",
+      "name": "Why do cows on plenty of grass give little milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Very wet grass fills them with water. Give something dry with it, and graze it younger."
+        "text": "The grass may be very wet or too old. Offer drier forage, graze it younger and have the ration checked."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I keep teats clean in the mud?",
+      "name": "How can teats be kept cleaner in mud?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gravel at the gates, a dry bed, dry wiping, dip after milking."
+        "text": "Drain gateways, provide dry resting areas, clean and dry teats before milking and dip them afterwards."
       }
     },
     {
       "@type": "Question",
-      "name": "Is copra meal good for cows?",
+      "name": "Is copra meal suitable for dairy cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, fresh and in shares. A dairy cattle feed supplements supplier in Suva should smell it first: rancid means no."
+        "text": "Yes, when fresh and used in a balanced share. A dairy cattle feed supplements supplier in Suva should warn against rancid or mouldy lots."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you pack for damp climates?",
+      "name": "Can packs be made for humid storage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With liners and tight seals. Contact us as a dairy cattle feed supplements exporter in Suva."
+        "text": "Liners and sealed sizes can be agreed. Contact us as a dairy cattle feed supplements exporter in Suva with your storage conditions."
       }
     }
   ]
