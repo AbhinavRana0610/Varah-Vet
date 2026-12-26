@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Vaduz | Varah";
-  $description = "Animal feed supplements from India for Vaduz importers, feed traders, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Vaduz importers, feed traders and valley or alpine farms with cattle, sheep, goats and poultry, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Vaduz,Animal feed supplements supplier in Vaduz,Animal feed supplements exporter in Vaduz,Third party manufacturing of animal feed supplements in Vaduz,Private label animal feed supplements in Vaduz,Veterinary feed supplements Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">Once a Year the Prince Invites the Entire Country Into His Garden Up at the Castle, Everybody Comes, and There Are Enough Rolls</p>
+                    <p class="vpro-product-subtitle">Supplement Planning for Alpine Dairies, Small Herds and Family Poultry Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>You can do that when there are forty thousand of you. Up through the wood on foot, prams, brass band, an old man in slippers. The gate's open. Somebody from the kitchen's done the sums: so many people, so many rolls, one and a half each. The postman's talking to the head of state about slugs. In the evening it's all been eaten and nothing's left over. For importers, feed traders and farms that need an animal feed supplements manufacturer in Vaduz, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Farming in Liechtenstein combines hay meadows and fields in the Rhine valley with summer grazing on alpine pasture. Herds are modest in size, so feeding can be planned animal by animal. For importers, feed traders and farms that need an animal feed supplements manufacturer in Vaduz, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed traders, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For alpine dairies, sheep, goats, beef and small flocks</li>
                             <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Counted out, not piled up</li>
+                            <li><i class="fas fa-check"></i> Suitable pack sizes discussed for a small market</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Lawn Behind the Castle</h2>
-                    <p class="vpro-science-desc">One and a half each.</p>
+                    <h2 class="vpro-science-title">Feeding Groups on One Small Farm</h2>
+                    <p class="vpro-science-desc">Each group has its own ration and its own needs.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Guest List</h3>
-                                <p>Your animals. By number, age and yield.</p>
+                                <h3>Cows in Milk</h3>
+                                <p>Compare hay quality, concentrate and mineral supply with actual yield.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rolls</h3>
-                                <p>Feed and hay. There must be enough of that.</p>
+                                <h3>Dry Cows and Young Stock</h3>
+                                <p>Avoid feeding them the mineral meant for cows in milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mustard</h3>
-                                <p>A supplement. A dab, for those who need it.</p>
+                                <h3>Sheep, Goats and Hens</h3>
+                                <p>Use separate products, since their tolerance and needs differ.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Invite,<br>Count, Serve</h2>
+      <h2>A Short Farm<br>Check</h2>
       <p>
-        The gate's open.
+        It can be done at the kitchen table.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Invite</h3>
+        <h3>Step 1: Group</h3>
         <p>
-          List every group you've got to feed.
+          Write down how many animals are in each feeding group.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Work out needs against what's in the barn.
+          Use a hay analysis as the starting point for the ration.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Clarify</h3>
         <p>
-          Hand out just the difference, daily.
+          Ask which label scheme or dairy rules apply to the farm.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Counted Your Guests?</h2>
-                <p>In a small country you can know every animal, and that's an advantage. An animal feed supplements manufacturer in Vaduz's market would like to use it. Not a sack for dairy cows, but: fourteen in milk, three of them fresh, five dry, eight young ones on the alp until September. Four lists, four needs.</p>
-                <p>Hay first. A hay test costs little, and the result decides nearly everything. After that concentrate, if you give any, since that's often got minerals in it. What's left over's the dab of mustard: perhaps phosphorus, zinc, selenium, sodium on the alp. Perhaps nothing at all, and then we'd say so.</p>
-                <p>Many farms here work to organic or label rules of their own. Those are stricter than the law, so ask your inspection body before you buy anything from us, we've got no such certificate to show.</p>
-                <p>Which rules apply to imports, whether those of Switzerland, with which there's a customs union, or those of the European Economic Area, or both, the importer asks the authority, in writing and by item.</p>
-                <p>Horses, llamas, pigs, bees, dogs: nothing on our labels.</p>
-                <p>The gate's open! In the garden the uncle's giving a party, he's put out eleven hundred rolls, there's a mountain. Who's coming? asks the grandmother. Everybody! She looks over the fence. There's a cow, that's the nephew in a brown jumper, two sheep, that's the aunt and the neighbour, and a hen. The girl's got a list. She walks round and asks everyone: how old, how much milk, had some hay today? One and a half for you, two for you, for the hen a crumb. That makes six. And the mountain? The baker's got to take it back. Now the mustard, says the vet, she's got a small knife and the hay test: a dab on that one there, she's calved. The others haven't got any. They look at each other. They're full, though. By six the lawn's empty, nothing's lying about. The uncle's sitting on the steps with a tray, there's half a roll on it. That's mine, he says. It's exactly enough. One old lady had been going up there every summer, she'd curtsy and take a roll. Then her legs wouldn't do it any more. In the evening the bell rang. There was a man standing there out of breath, in shirt sleeves, she knew him from the stamps. One was left over, he said. We'd counted, you see.</p>
-                <p>For most guests: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are the mustard. Who's on your list?</p>
+                <h2>Feed Supplements for a Small Alpine Market</h2>
+                <p>A herd of fifteen cows deserves the same careful planning as a herd of three hundred. An animal feed supplements manufacturer in Vaduz's market should work with the real number of milking cows, dry cows and young animals. Some of these may spend the summer on an alp and return in September. The feeding plan then changes at least twice a year.</p>
+                <p>Hay is the centre of many rations here. Its value depends on cutting date, plants, soil and drying. An analysis shows protein, energy and minerals for a modest cost. The next step is to read the label of any concentrate, because it may already contain a mineral and vitamin premix. Only the remaining gap needs to be filled.</p>
+                <p>Many farms in the country follow organic or other label programmes. Such programmes can be stricter than general feed law. Before buying, the farmer should ask the inspection body or programme office whether the exact product is allowed. We have no organic certificate to offer for the standard range and do not suggest that one exists.</p>
+                <p>The legal situation needs attention because Liechtenstein forms a customs union with Switzerland and also belongs to the European Economic Area. The authorised importer has to ask which feed rules apply to the item, how it must be labelled and whether it may be resold in neighbouring countries. The answer should be in writing before an order is placed.</p>
+                <p>A small market can lead to old stock. Traders may therefore plan a limited range and coordinate orders with customers in the wider Rhine region, provided the product is allowed in each place. Packs should match the number of animals, so that they are used well before the date on the label.</p>
+                <p>Supplements do not solve every feeding problem. Poor hay, blocked drinkers, overgrown hooves or a parasite burden must be dealt with directly. If the calculation shows that the ration already covers the need, buying nothing is the right decision. A vet should be called when animals are ill.</p>
+                <p>To continue, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant feeding, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for seasonal changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens and broilers. Animal feed supplements make sense on small farms too, as long as each one has a clear place in the ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Vaduz</h2>
-                <p>Groups, head, hay test, label scheme: an animal feed supplements supplier in Vaduz goes through the list with those. Then importer.</p>
-                <p>For so few farms it's sensible to order along with neighbours across the Rhine. Animal feed supplements in small bags keep fresh that way.</p>
-                <p>Dry, dated, off the ground.</p>
-                <p>On the same lawn:</p>
+                <p>For a useful answer, send the animal groups, hay analysis, concentrate label and the name of any farm programme. An animal feed supplements supplier in Vaduz can then point out where a gap may exist.</p>
+                <p>Neighbouring farms may combine their needs through one trader. Animal feed supplements should still be packed so that every farm receives a sealed and labelled unit.</p>
+                <p>Store them dry, dated and above floor level.</p>
+                <p>Browse by animal and purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own coat of arms: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Traders with a regional name may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Vaduz</h2>
-                <p>Production's in one place in India, with a test for each batch. If you need an animal feed supplements exporter in Vaduz, the first letter goes to the authority and the second one to us.</p>
-                <p>Down through the wood: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>One and a half? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production takes place in India, with a code and test for every batch. If you need an animal feed supplements exporter in Vaduz, ask the authority about the product category first and then send us the reply.</p>
+                <p>Import preparation is explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export information page</a>.</p>
+                <p>How many animals do you feed in each group? <a href="../contact-us.php" title="Contact Us">Send us your list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you produce in Liechtenstein?</span>
+                        <span>Is any product made in Liechtenstein?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production takes place only at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products organic?</span>
+                        <span>Are the products certified organic?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We make no such claim. Ask your inspection body before using anything on an organic or label farm.</p>
+                        <p>We make no such claim. Ask your inspection body before using any item on an organic or label farm.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I've only got fourteen cows. Is it worth it?</span>
+                        <span>Is a supplement useful for only fourteen cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If a test shows a gap, yes. An animal feed supplements supplier in Vaduz should offer small packs for that.</p>
+                        <p>It is if a test shows a gap. An animal feed supplements supplier in Vaduz should offer a pack that suits this number.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quotation?</span>
+                        <span>Which details are needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vaduz with those.</p>
+                        <p>Species, item, quantity, pack and importer. Contact us as an animal feed supplements exporter in Vaduz with this information.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you produce in Liechtenstein?",
+      "name": "Is any product made in Liechtenstein?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production takes place only at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products organic?",
+      "name": "Are the products certified organic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We make no such claim. Ask your inspection body before using anything on an organic or label farm."
+        "text": "We make no such claim. Ask your inspection body before using any item on an organic or label farm."
       }
     },
     {
       "@type": "Question",
-      "name": "I've only got fourteen cows. Is it worth it?",
+      "name": "Is a supplement useful for only fourteen cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If a test shows a gap, yes. An animal feed supplements supplier in Vaduz should offer small packs for that."
+        "text": "It is if a test shows a gap. An animal feed supplements supplier in Vaduz should offer a pack that suits this number."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quotation?",
+      "name": "Which details are needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vaduz with those."
+        "text": "Species, item, quantity, pack and importer. Contact us as an animal feed supplements exporter in Vaduz with this information."
       }
     }
   ]

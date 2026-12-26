@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Panama City | Varah";
-  $description = "Calcium liquid from India for Panama City dairy farms, layer farms, vets, farm stores and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Panama City dairies, layer farms, vets and importers: Calcium Gold and Calcium Xtrapower with vitamin D3 by Varah.";
   $keyword = "Calcium Liquid manufacturer in Panama City,Calcium Liquid supplier in Panama City,Calcium Liquid exporter in Panama City,Third party manufacturing of calcium liquid in Panama City,Private label calcium liquid in Panama City";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Panama City</h1>
-                    <p class="vpro-product-subtitle">At Noon the Boats Are Floating, and at Six They Are Standing on the Mud, Leaning on Each Other</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Selected Dairy Cows and Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>On this side the sea goes up and down by five metres, on the other by hardly a hand's breadth. In front of the fish market there's a harbour, and then there isn't one: mud, herons, an old tyre, hulls propped up with sticks. The fishermen look at a card with columns of figures. If you don't know the time you'll wait six hours. For dairy farms, layer farms, vets, stores and importers that need a calcium liquid manufacturer in Panama City, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium demand rises sharply when a dairy cow begins to give milk, and laying hens need calcium for almost every egg. Good daily feeding meets most of this need. For dairy farms, layer farms, vets, stores and importers that need a calcium liquid manufacturer in Panama City, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Know the hour of low water</li>
+                            <li><i class="fas fa-check"></i> Used by the vet's list or the poultry label</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Leaning Boats</h2>
-                    <p class="vpro-science-desc">Mind the mud.</p>
+                    <h2 class="vpro-science-title">The First Day After Calving</h2>
+                    <p class="vpro-science-desc">Observe the cow at regular intervals.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tide</h3>
-                                <p>Blood calcium. It falls at calving.</p>
+                                <h3>Normal</h3>
+                                <p>She stands, looks after the calf, eats, drinks and passes dung.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sticks</h3>
-                                <p>A dose, to hold her up.</p>
+                                <h3>Warning</h3>
+                                <p>She is unsteady, has cold ears or loses interest in feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Table</h3>
-                                <p>Your records. They foretell it.</p>
+                                <h3>Emergency</h3>
+                                <p>She cannot rise or swallow. Call the vet and give nothing by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Consult,<br>Prop, Refloat</h2>
+      <h2>Use Records<br>to Select Cows</h2>
       <p>
-        What time is it?
+        The calving book is the best starting point.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Consult</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          Read last year's calving notes.
+          Find age, yield and earlier cases of milk fever.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Prop</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Support risk cows on time.
+          Put product, doser and phone number near the calving pen.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Refloat</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Diet brings the water back.
+          Enter cow number, amount, time and response.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Is Low Water?</h2>
-                <p>It's never a surprise. The first twenty-four hours after calving are ebb tide, in every cow. A calcium liquid manufacturer in Panama City's market asks about the table: which of them grounded last year, how many calves have they had, how many litres do they give? The ones up in the cool highlands with thirty litres and more are at risk. The crossbreds down below with a calf at foot nearly never.</p>
-                <p>What makes the ebb shallower happens beforehand. Three weeks before calving not too much potassium, enough magnesium, no unlimited minerals with lots of calcium. Heavily manured grass by the shed isn't the place for dry cows.</p>
-                <p>For those at risk the vet can plan calcium by mouth, standing and swallowing, at the times on the label. If one's lying there with cold ears an infusion from the vet's what she needs, and nothing in her mouth.</p>
-                <p>Layers: in humid heat they pant their shell away, so wind and cool water, coarse lime in the late afternoon, fresh feed. A liquid's a stick for a few days, by the poultry label.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari and Jivanti. The importer gets class and herbs cleared.</p>
-                <p>Go aground. The yard's the harbour, somebody's got a hose, that's the flood, and there are five boats in it, washtubs with a cow painted on each. The water's falling. Tub one settles down gently on its keel. Heifer. Tub two as well. Tub three's an old one, with a deep belly, thirty-four litres, she's starting to lean. Creak. Sticks! calls the nephew, and he runs and props up all five. All five? The heifers look offended, there are poles in their ribs. Have a look at the table first, says the girl, she's got an exercise book: number three, two years ago, aground. Last year, aground. The others never. So two sticks for number three, one right away, one at twelve hours, by the label, and take the others away again. She's standing. Now you wait. You can't do anything about the moon, says the uncle. But you can about the harbour, says the vet, and she's looking at where number three stood for three weeks: in the good grass behind the dung heap, dark green. That's as if you'd dredged a hole there. Next year she'll go up to the thin slope. Glug, glug, the hose, she's lifting. You can pull out the sticks. In the evening couples sit on the sea wall and guess whether it's coming in or going out. There's a tyre you can go by.</p>
-                <p>The harbour's dredged at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a stick for number three. What does it say in the exercise book?</p>
+                <h2>Targeted Calcium Support for Farms in Panama</h2>
+                <p>The first day after calving is the period of greatest risk for milk fever, and records often show which cows are likely to be affected. A calcium liquid manufacturer in Panama City's market should ask for age, milk yield and previous cases. Specialised cows in the cooler highlands deserve closer attention than lowland crossbreds that give a few litres and rear a calf. Routine dosing of every cow is seldom justified.</p>
+                <p>Prevention begins about three weeks earlier. Pasture beside the dairy may receive much manure and become rich in potassium. Dry cows should have a more suitable forage with adequate magnesium and a ration checked by an adviser. A lick rich in calcium is often a poor choice at this stage. Cows should not become too fat, but they must not be starved during the last weeks.</p>
+                <p>A cow chosen by the vet may receive oral calcium if she is on her feet and swallows without difficulty. Pour slowly into the correct part of the mouth and give her time. Do not pull the head high. If coughing starts, stop. The next dose, if any, follows the label or veterinary instruction and should be written beside the cow's number.</p>
+                <p>When a cow is lying down, dull or cold, oral products must stay closed. She needs a veterinarian, who may give calcium into a vein after examination. Until help arrives, support her on her breastbone and protect her from heat or rain. Other illnesses can look similar around calving, including severe infection and injury, so a quick guess can be dangerous.</p>
+                <p>In layers, humid heat reduces appetite and makes birds pant, and both affect shell formation. Improve air movement, cool the drinking water and place coarse limestone in the afternoon feed. Compare shell quality by flock age and house. A liquid may be used in drinking water for the labelled period if layers are named. The feed formula still needs correct calcium, phosphorus and vitamin D3.</p>
+                <p>Choose the strength with care. Per 100 ml, Calcium Gold provides 6000 mg of calcium, twice the 3000 mg in Calcium Xtrapower. Vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti are found in either strength. The importer needs to confirm the class, herbs, target species and Spanish directions. Old measuring cups should be removed when a farm changes from one strength to the other.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the milking herd, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for eggs. Calcium liquid has a useful place where records identify the need and the label gives a clear dose.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Panama City</h2>
-                <p>The exercise book, please: calvings, litres, cases, and where dry cows graze. A calcium liquid supplier in Panama City needs nothing else to begin with. For hens it's age, lime, heat.</p>
-                <p>Dairies in the mountains and egg farms by the city need different packs. Calcium liquid comes from half a litre up to twenty.</p>
-                <p>Keep it shut and shaded, or the ants will be there first.</p>
-                <p>Other boats:</p>
+                <p>Send calvings by month, yield and earlier cases, or bird age and house temperature for layers. A calcium liquid supplier in Panama City can calculate a sensible pack size from those figures.</p>
+                <p>Mountain dairies and egg farms near the capital use different equipment. Calcium liquid in small bottles suits single cows, while larger containers can suit flocks on a labelled water programme.</p>
+                <p>Close containers firmly and store them where the temperature stays moderate.</p>
+                <p>Feeding products to use alongside it:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Distributors may launch <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle under their own flag</a>.</p>
+                <p>Dairy suppliers can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Panama City</h2>
-                <p>Registration, herbs, species, Spanish directions: importer. If you need a calcium liquid exporter in Panama City, ask about one of the two first, that's half the paperwork.</p>
-                <p>With the tide to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>In or out? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids need tested caps, upright cartons and pallets that do not flex. If you need a calcium liquid exporter in Panama City, specify bottle sizes and the number in each carton.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a> for documents and routes.</p>
+                <p>To calculate a quantity, <a href="../contact-us.php" title="Contact Us">send your records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows are at risk?</span>
+                        <span>Which cows are at higher risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Older ones with high yields and those that went down before. Your vet makes the list.</p>
+                        <p>Older cows with high yields and those with earlier milk fever. Your vet should make the final list.</p>
                     </div>
                 </div>
 
@@ -284,17 +284,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>On moderate grass without heavy manure, with magnesium. Not on the lushest field by the shed.</p>
+                        <p>On moderate forage without heavy manure and with enough magnesium. Ask an adviser to check potassium in the grass.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should I dose every cow to be safe?</span>
+                        <span>Should every cow be dosed for safety?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Panama City should ask for your records.</p>
+                        <p>No. A calcium liquid supplier in Panama City should ask for calving records and your vet's advice.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dose times birds times days. Contact us as a calcium liquid exporter in Panama City and we do the sum.</p>
+                        <p>Multiply the labelled dose by birds and days. Contact us as a calcium liquid exporter in Panama City with these figures.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows are at risk?",
+      "name": "Which cows are at higher risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Older ones with high yields and those that went down before. Your vet makes the list."
+        "text": "Older cows with high yields and those with earlier milk fever. Your vet should make the final list."
       }
     },
     {
@@ -330,15 +330,15 @@
       "name": "Where should dry cows graze?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On moderate grass without heavy manure, with magnesium. Not on the lushest field by the shed."
+        "text": "On moderate forage without heavy manure and with enough magnesium. Ask an adviser to check potassium in the grass."
       }
     },
     {
       "@type": "Question",
-      "name": "Should I dose every cow to be safe?",
+      "name": "Should every cow be dosed for safety?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Panama City should ask for your records."
+        "text": "No. A calcium liquid supplier in Panama City should ask for calving records and your vet's advice."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "How much should a layer farm order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dose times birds times days. Contact us as a calcium liquid exporter in Panama City and we do the sum."
+        "text": "Multiply the labelled dose by birds and days. Contact us as a calcium liquid exporter in Panama City with these figures."
       }
     }
   ]

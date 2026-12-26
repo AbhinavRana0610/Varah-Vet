@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Vilnius | Varah Healthcare";
-  $description = "Mineral mixture from India for Vilnius dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Vilnius dairy, beef, sheep and goat farms, mills and importers: calcium, phosphorus, zinc and vitamins by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Vilnius,Mineral Mixture supplier in Vilnius,Mineral Mixture exporter in Vilnius,Third party manufacturing of mineral mixture in Vilnius,Private label mineral mixture in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">The Middle of Europe Lies in a Meadow Just Outside the City, French Geographers Worked It Out, and When Somebody Counted the Islands Differently It Was Suddenly Somewhere Else</p>
+                    <p class="vpro-product-subtitle">Mineral Support for Cattle, Sheep and Goats Fed on Silage, Hay and Home-Grown Grain</p>
 
                     <div class="vpro-product-features">
-                        <p>A white column with stars, flags, a golf course. You stand there and you're in the middle. There's a certificate with a stamp. In another country there's a stone too, and in a third. It depends on whether you count that bit of rock up in the ice. If one thing's added the whole centre of gravity moves. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Vilnius, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A mineral plan made in March may no longer be right in August, when clover, rapeseed cake or a new cut of silage has entered the ration. Each change moves the balance of calcium and phosphorus. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Vilnius, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For grass silage, hay, pasture, grain, beet and rapeseed cake</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> If one thing's added, work it out again</li>
+                            <li><i class="fas fa-check"></i> Quantity calculated together with all other sources</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Meadow by a White Column</h2>
-                    <p class="vpro-science-desc">Is it here?</p>
+                    <h2 class="vpro-science-title">How Each Feed Changes the Balance</h2>
+                    <p class="vpro-science-desc">Recalculate when one of these is added.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Map</h3>
-                                <p>The ration, with everything they really eat.</p>
+                                <h3>Clover</h3>
+                                <p>Brings calcium and may reduce the need for it in the mineral.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rock in the Ice</h3>
-                                <p>The forgotten lick. It shifts everything.</p>
+                                <h3>Grain and Rapeseed</h3>
+                                <p>Bring phosphorus and little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Middle</h3>
-                                <p>Balance. Not too little and not too much.</p>
+                                <h3>Silage From Manured Land</h3>
+                                <p>May bring potassium that hinders magnesium uptake.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Map,<br>Balance, Recount</h2>
+      <h2>Keep the Plan<br>Up to Date</h2>
       <p>
-        A step to the left.
+        Review it at least twice a year.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Map</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          List every feed, lick and water source.
+          Analyse the main forage for major minerals and trace elements.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Balance</h3>
+        <h3>Step 2: Count</h3>
         <p>
-          Find what brings them into the middle.
+          Add premix, licks, salt and compound feed to the sheet.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Recount</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Do it again whenever one thing changes.
+          Change the amount or formula and note the date.
         </p>
       </div>
     </div>
@@ -204,13 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Counted the Islands?</h2>
-                <p>The ration's calculated, nicely, in March. Since June they've been on clover, in August rapeseed cake joined in, and by the fence there's a red bucket. A mineral mixture manufacturer in Vilnius's market says: the middle's moved.</p>
-                <p>Clover brings calcium, grain and rapeseed bring phosphorus, silage from well-manured land potassium, which gets in magnesium's way. Selenium's low nearly everywhere up here, copper and zinc in places, sodium almost always without a salt lick. Test, then count, with all the islands.</p>
-                <p>Ours contains 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, vitamins, lactobacillus. In general that's 40 to 50 grams a day for adult cattle and 20 to 25 for calves, goats and sheep. If there's plenty of phosphorus there already another blend's cheaper and kinder to the lakes. For zinc, copper and selenium there are ceilings for the whole ration.</p>
-                <p>Salt separately. Sheep: check copper beforehand. Dry cows close to calving: a different one. Horses, pigs, hens: no.</p>
-                <p>Is it here? In the meadow behind the house the uncle's looking for the middle of the cow. That's the nephew in a brown jumper, he's lying across a trestle. Left a bit. Right a bit. There, he's balanced! Everybody claps. The uncle paints a cross on his tummy. Then the nephew takes a biscuit out of his pocket. Rums. Work it out again, says the grandmother, helping him up. The girl's got a map: here's the silage, here the hay, here's the rapeseed. And what's that there? A red bucket by the fence, eleven licks a day. That's an island, nobody's written it down. The vet's calculating: so a little less of that, and of the yellow one a spoonful more, that's all, and it stays like this until something changes. He's lying on the trestle. He isn't moving. He doesn't even dare chew. You can chew, she says. In autumn when they come in from the clover she's back with the map. The cross is now by his third button. A surveyor had spent his whole career on that middle, with better and better instruments. By the end it was accurate to a yard. On his last day at work he drove home, his wife was sitting at the kitchen table peeling apples, one grandchild under it, one on her lap, the radio was on. He stood in the doorway in his coat. What are you looking at? she asked. I was off by twenty-six kilometres, he said.</p>
-                <p>First grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Stiff calves: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and a vet. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture keeps to the middle. Where's your red bucket?</p>
+                <h2>Mineral Planning for Lithuanian Forage</h2>
+                <p>Many farms buy the same bag every year although the ration has changed. A mineral mixture manufacturer in Vilnius's market should ask what has been added since the last order. A field of clover, more grain or another protein feed can turn a balanced plan into an uneven one. A new calculation takes little time and may save product as well.</p>
+                <p>Our standard mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, along with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 g daily, while calves, sheep and goats receive 20 to 25 g. A cow given 45 g would take in about 405 mg of zinc from it, which must be added to all other sources.</p>
+                <p>Rations with plenty of rapeseed meal and grain can already contain enough phosphorus. More would raise cost and leave the farm through manure. In that case a formula with less phosphorus may be a better choice. Extensive herds on late hay may have the opposite need. We can discuss custom blends when analysis results are available.</p>
+                <p>Trace elements deserve care. Selenium is often low in forage from this region, yet our standard product does not list it as a main value. Zinc, copper and selenium all have upper limits for the complete ration in the European Union. The importer and nutritionist should calculate totals and check that each compound used is authorised.</p>
+                <p>Sheep tolerate much less copper than cattle. Check the batch content, the compound feed and any bucket or block before use. Cows shortly before calving should have their own mineral, because a calcium-rich product may be unsuitable then. Sodium is planned separately with salt, always with free access to clean water.</p>
+                <p>Mixing minerals into the ration gives better control than free choice. On pasture, use covered feeders and compare the amount used each week with the number of animals. Some will eat too much and others none. Damp or hard mineral should be replaced. Poultry must not receive this ruminant product.</p>
+                <p>For the first weeks on grass, see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Recovery support is under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture serves the herd well when the figures behind it are current.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For silage, hay, clover, grain and rapeseed cake</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -228,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Vilnius</h2>
-                <p>What's been added since the last sum? A mineral mixture supplier in Vilnius looks for the forgotten island. Species, head, tests.</p>
-                <p>Mills could ask about it with every new feed: do we have to recalculate? Mineral mixture gets less that way sometimes, and that's fine.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>In the same meadow:</p>
+                <p>Send the latest forage analysis, animal groups and labels of products already fed. A mineral mixture supplier in Vilnius can then compare the standard formula with a custom one.</p>
+                <p>Farms choose packs between 1 and 20 kg according to herd size. Mineral mixture for a co-op order should carry one batch list, so that every member can trace the bags received.</p>
+                <p>Keep pallets dry and away from outside walls.</p>
+                <p>Combine minerals with:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -240,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might survey <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Co-ops and mills can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -251,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Vilnius</h2>
-                <p>Lactobacillus in a mineral feed counts as an additive and needs an authorisation for the species. If you need a mineral mixture exporter in Vilnius, ask about that first, a version without it can be discussed.</p>
-                <p>With a certificate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Is it here? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>An EU review will look at zinc, vitamins, phosphate source and the lactobacillus strain. Companies that need a mineral mixture exporter in Vilnius can request these data before the sample.</p>
+                <p>Transport and papers are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>What has changed in your ration this year? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When do I recalculate the ration?</span>
+                        <span>How often should the mineral plan be reviewed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With each new cut, a new purchased feed, turnout, housing, and if somebody puts out a lick.</p>
+                        <p>At turnout, at housing and whenever a main feed changes. A new silage cut is also a good reason.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why does selenium matter up here?</span>
+                        <span>Can the same mineral be given to sheep and cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Soils are poor in it. Too little harms calves and muscles, too much is poisonous, so test.</p>
+                        <p>Only after the copper content of the batch and all other feeds has been checked for the sheep.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a phosphorus-free blend possible?</span>
+                        <span>Does the mixture contain selenium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, it can be looked at. A mineral mixture supplier in Vilnius should offer that where the ration's got plenty.</p>
+                        <p>It is not listed as a main value. A mineral mixture supplier in Vilnius can discuss a custom formula within legal limits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for fifty cows a month?</span>
+                        <span>How much do thirty cows need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 60 to 75 kilos by the general guide, less if your sum says so. Contact us as a mineral mixture exporter in Vilnius.</p>
+                        <p>At 45 g a day, about 40 kg. Contact us as a mineral mixture exporter in Vilnius for suitable packs.</p>
                     </div>
                 </div>
             </div>
@@ -318,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When do I recalculate the ration?",
+      "name": "How often should the mineral plan be reviewed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With each new cut, a new purchased feed, turnout, housing, and if somebody puts out a lick."
+        "text": "At turnout, at housing and whenever a main feed changes. A new silage cut is also a good reason."
       }
     },
     {
       "@type": "Question",
-      "name": "Why does selenium matter up here?",
+      "name": "Can the same mineral be given to sheep and cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soils are poor in it. Too little harms calves and muscles, too much is poisonous, so test."
+        "text": "Only after the copper content of the batch and all other feeds has been checked for the sheep."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a phosphorus-free blend possible?",
+      "name": "Does the mixture contain selenium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, it can be looked at. A mineral mixture supplier in Vilnius should offer that where the ration's got plenty."
+        "text": "It is not listed as a main value. A mineral mixture supplier in Vilnius can discuss a custom formula within legal limits."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for fifty cows a month?",
+      "name": "How much do thirty cows need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 60 to 75 kilos by the general guide, less if your sum says so. Contact us as a mineral mixture exporter in Vilnius."
+        "text": "At 45 g a day, about 40 kg. Contact us as a mineral mixture exporter in Vilnius for suitable packs."
       }
     }
   ]

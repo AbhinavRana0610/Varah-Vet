@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Vilnius | Varah";
-  $description = "Animal feed supplements from India for Vilnius importers, feed mills, dairy, beef, sheep and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Vilnius importers, feed mills, co-ops and farm shops, with dairy, beef, sheep and poultry lines by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Vilnius,Animal feed supplements supplier in Vilnius,Animal feed supplements exporter in Vilnius,Third party manufacturing of animal feed supplements in Vilnius,Private label animal feed supplements in Vilnius,Veterinary feed supplements Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">On Summer Evenings Hot-Air Balloons Drift Right Over the Old Town, So Low That You Can Say Good Evening Up to the Basket and Somebody Answers</p>
+                    <p class="vpro-product-subtitle">Feed Supplements for Lithuanian Dairy, Beef, Sheep, Goat and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>In most capitals that's forbidden. Here they come over the red roofs, ten, twelve of them, quite silent, then a hiss. Before take-off everyone gets weighed. No exceptions, not even the mayor. Then the pilot reckons: so much gas, so much sand, that lady over there on the left, please. Whoever cheated about their weight gets seen through straight away. For importers, feed mills and farms that need an animal feed supplements manufacturer in Vilnius, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Lithuanian farms feed mainly grass silage, hay, home-grown grain and rapeseed products, with a grazing season that is over by autumn. Long months indoors make steady mineral and vitamin supply important. For importers, feed mills and farms that need an animal feed supplements manufacturer in Vilnius, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> On the scales before take-off</li>
+                            <li><i class="fas fa-check"></i> Full composition supplied for the EU feed check</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Meadow Before Take-Off</h2>
-                    <p class="vpro-science-desc">Everybody on the scales.</p>
+                    <h2 class="vpro-science-title">What Lithuanian Rations Often Need</h2>
+                    <p class="vpro-science-desc">Tests show which of these points applies to a farm.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Balloon</h3>
-                                <p>Silage, hay, grain. It does the lifting.</p>
+                                <h3>Selenium</h3>
+                                <p>Soils in the Baltic region are often low, and so is the forage grown on them.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scales</h3>
-                                <p>Weigh feed and animals. Guessing's no use.</p>
+                                <h3>Sodium</h3>
+                                <p>Grass and grain contain little, so salt has to be planned.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sandbag</h3>
-                                <p>A supplement. It's there for the balance.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Late-cut hay is poor in it, while rapeseed meal brings more.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weigh,<br>Reckon, Rise</h2>
+      <h2>Work Out<br>the Real Need</h2>
       <p>
-        On the left, please.
+        Accurate quantities come before product names.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Weigh</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Get true figures for feed and bodies.
+          Use a weigh scale or chest tape to estimate body weight.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Reckon</h3>
+        <h3>Step 2: Analyse</h3>
         <p>
-          Compare what's needed with what's there.
+          Test each silage cut, starting with its dry matter.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rise</h3>
+        <h3>Step 3: Add Up</h3>
         <p>
-          Add the small bag that keeps it level.
+          Include licks, premixes and compound feed already in use.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Do Your Cows Really Weigh?</h2>
-                <p>Six hundred kilos, says the farmer. The scales say seven hundred and twenty. A different ration, a different wormer dose. An animal feed supplements manufacturer in Vilnius's market would like to start with a tape measure round the chest. It costs less than a coffee.</p>
-                <p>Then the feed: grass silage, a sample from each cut, dry matter first of all, since after rain a wagonload's half water. Grain of your own, rapeseed cake. After that the vet or adviser sees what's lacking. Up here it's often selenium, now and then copper with cattle, sodium, and phosphorus with old hay.</p>
-                <p>That's a sandbag, a small one. One item for one gap. If there are three bags hanging there already, a lick, a premix and something from the neighbour, take one off.</p>
-                <p>For goods from outside the Union the importer clears up class, permitted additives, limits, establishment, representative and the label with the authority. We've got no approval to wave at you. If an organic farm wants to order, its inspection body has to agree first.</p>
-                <p>Horses, pigs, rabbits, bees: not on our labels.</p>
-                <p>On the scales! In the meadow stands the uncle's balloon, he's sewn it out of eleven duvet covers. All aboard! Three hens, a sack of potatoes, the aunt with a suitcase, and the cow, that's the nephew in a brown jumper. The basket's creaking. How much do you weigh? asks the grandmother. Oh, says the uncle, seventy. She's got the scales with her. Ninety-four. He turns red. Everybody next. The girl's writing it down, potatoes too. The cow's been weighed with a tape, the vet's reading: so she needs a bit more of that, and there's enough of this. On the right it's hanging down. A small bag to the left, no bigger than a fist. Now it's level. Whoosh. They go up, a yard, two, over the hedge, over the henhouse, good evening! The neighbour waves with his pipe. The uncle's been a bit quiet, he's holding on to the suitcase. One pilot always weighed an old widow who flew every year on her wedding day. Every year she'd got lighter. This time she stood on the scales and he looked at the number and at the basket, and shook his head. We won't get the balance right like that, he said. She lowered her eyes. He went to the car and fetched a man's coat, a heavy one. She'd left it behind in the basket years ago. She put it on. Now it's right, he said.</p>
-                <p>For the balance: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are as big as a fist. Who's been cheating on the scales?</p>
+                <h2>Selecting Feed Supplements in Lithuania</h2>
+                <p>Body weight is easily misjudged. A cow believed to weigh 600 kg may weigh 700, and her feed and supplement amounts will then be wrong from the start. An animal feed supplements manufacturer in Vilnius's market should encourage farms to measure before they order. A chest tape made for the breed is accurate enough for rations, although medicine doses have to be set with a veterinarian.</p>
+                <p>Silage quality differs between cuts and even between two sides of a clamp. After rain, a wagon of grass silage contains much more water and fewer nutrients per kilo. Dry matter should therefore be checked often. Protein, energy and minerals can be tested for each cut. Home-grown barley, triticale, peas and rapeseed cake then complete the calculation.</p>
+                <p>Several products may supply the same nutrient. A farm can have a mineral lick in the pasture, a premix in the compound feed and a bucket of vitamins in the barn. List all of them before anything new is bought. This matters especially for selenium, copper and vitamin D, where too much is harmful. Our mineral mixture does not list selenium as a main value.</p>
+                <p>Goods from India enter the European Union as products from a third country. The importer needs to confirm the feed category, authorised additives, establishment requirements, permitted levels and label. The total content of zinc and copper in the complete ration also has to be considered. We provide data for this work, but we hold no Lithuanian approval and claim none.</p>
+                <p>Organic farms should be especially careful. They may use only materials that their rules allow, and their control body has to agree first. We do not offer our standard range as certified organic. A conventional farm that sells to a dairy or meat company with its own feed rules should ask that company as well.</p>
+                <p>Feed mills, co-ops and rural shops serve farms of very different size. A small shop may do better with two or three well-understood items than with a full shelf. Staff should know the species, the daily amount and the signs that need a veterinarian. Good advice at the counter helps to avoid mistakes in use.</p>
+                <p>Daily needs of ruminants are discussed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. For feed changes see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and for hens and broilers <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are worth their price when they close one tested gap and nothing is given twice.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Vilnius</h2>
-                <p>Chest measurements, dry matter, head: an animal feed supplements supplier in Vilnius puts all of it on the scales. Species, importer.</p>
-                <p>Feed mills could give away tape measures with their name on. Animal feed supplements get ordered in the right amount after that.</p>
-                <p>Dry, dated, frost-free if liquid.</p>
-                <p>In the same basket:</p>
+                <p>An animal feed supplements supplier in Vilnius can work faster with body weights, forage results, animal numbers and the name of the importer. Please also mention every mineral or premix now in use.</p>
+                <p>Mills may request larger packs and mixing data. Animal feed supplements sold through shops need a clear Lithuanian label and a simple measuring guide.</p>
+                <p>Rotate stock by date and keep liquids free from frost.</p>
+                <p>Go directly to a product group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your colours on the silk: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A mill or co-op may also develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand for its members</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Vilnius</h2>
-                <p>Every item's made in India, at one place, tested by batch. If you need an animal feed supplements exporter in Vilnius, let your importer put the legal questions on the scales before the price.</p>
-                <p>Over the roofs: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Good evening! <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each product is made at one site in India and tested by batch. If you need an animal feed supplements exporter in Vilnius, let the importer review the legal points before prices are compared.</p>
+                <p>The steps from data sheet to dispatch are shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export page</a>.</p>
+                <p>Do you have forage results to hand? <a href="../contact-us.php" title="Contact Us">Send them with your enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,7 +264,7 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Lithuania?</span>
+                        <span>Does Varah have a plant in Lithuania?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I weigh cows without scales?</span>
+                        <span>How can cows be weighed without a scale?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With a chest tape for their breed. It's near enough for rations, ask a vet for medicine doses.</p>
+                        <p>Use a chest tape made for the breed. It is suitable for ration planning, but ask a vet about medicine doses.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which minerals are often short there?</span>
+                        <span>Which minerals are often short in Lithuania?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Selenium above all, sometimes others. An animal feed supplements supplier in Vilnius should ask for a test.</p>
+                        <p>Selenium is a well-known example. An animal feed supplements supplier in Vilnius should ask for test results before suggesting a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for an offer?</span>
+                        <span>What is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vilnius with those.</p>
+                        <p>Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Vilnius with these details.</p>
                     </div>
                 </div>
             </div>
@@ -313,7 +313,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Lithuania?",
+      "name": "Does Varah have a plant in Lithuania?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "How do I weigh cows without scales?",
+      "name": "How can cows be weighed without a scale?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a chest tape for their breed. It's near enough for rations, ask a vet for medicine doses."
+        "text": "Use a chest tape made for the breed. It is suitable for ration planning, but ask a vet about medicine doses."
       }
     },
     {
       "@type": "Question",
-      "name": "Which minerals are often short there?",
+      "name": "Which minerals are often short in Lithuania?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Selenium above all, sometimes others. An animal feed supplements supplier in Vilnius should ask for a test."
+        "text": "Selenium is a well-known example. An animal feed supplements supplier in Vilnius should ask for test results before suggesting a product."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for an offer?",
+      "name": "What is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vilnius with those."
+        "text": "Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Vilnius with these details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Vilnius | Varah";
-  $description = "Animal nutrition supplements from India for Vilnius vets, clinics, wholesalers and importers from Varah Healthcare: iron, liver, vitamins and energy.";
+  $description = "Animal nutrition supplements from India for Vilnius vets, clinics, wholesalers and importers: iron, liver, vitamin and energy support by Varah Healthcare.";
   $keyword = "Animal Nutrition Supplements manufacturer in Vilnius,Animal Nutrition Supplements supplier in Vilnius,Animal Nutrition Supplements exporter in Vilnius,Third party manufacturing of animal nutrition supplements in Vilnius,Private label animal nutrition supplements in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">The Word for a Close Friend Here Comes From the Bee, You Never Used to Sell a Hive but Only Shared It, and When Someone in the House Died You Went Out and Told Them</p>
+                    <p class="vpro-product-subtitle">Vitamin, Iron, Liver and Energy Products to Support Recovery Under Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>Knock softly on the wood, bend down, say it. They hum differently afterwards, people say. For a dead bee the language uses the same word as for a person, for other animals there's another one. Whoever had a swarm fly over to them was related from then on. A beekeeper never opens a hive just to have a look. For vets, clinics, wholesalers and importers that need an animal nutrition supplements manufacturer in Vilnius, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>After a long winter indoors, thin suckler cows, weak calves and animals with parasites may appear on the same farm. Each case has its own cause and needs its own plan. For vets, clinics, wholesalers and importers that need an animal nutrition supplements manufacturer in Vilnius, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary clinics, wholesalers, co-ops and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After calving, winter, parasites, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Knock softly, then listen</li>
+                            <li><i class="fas fa-check"></i> Short courses with a clear reason for use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Hive With an Ear to the Wood</h2>
-                    <p class="vpro-science-desc">They're humming.</p>
+                    <h2 class="vpro-science-title">Warning Signs in the Baltic Season</h2>
+                    <p class="vpro-science-desc">Call a vet at once in these situations.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Humming</h3>
-                                <p>A barn's sound. You know when it's off.</p>
+                                <h3>Stiff or Weak Calves</h3>
+                                <p>White muscle disease from low selenium is one possible cause.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knock</h3>
-                                <p>An examination. Calm, and with a reason.</p>
+                                <h3>Red Urine in the Grazing Season</h3>
+                                <p>Babesiosis carried by ticks can develop very quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Honey</h3>
-                                <p>Reserves. In spring they're used up.</p>
+                                <h3>Swelling Under the Jaw</h3>
+                                <p>Liver fluke, worms or another illness may be behind it.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Knock, Share</h2>
+      <h2>Care in the<br>Right Order</h2>
       <p>
-        Quite softly.
+        Good notes make every later decision easier.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Notice</h3>
         <p>
-          Notice early when one's not as usual.
+          Record appetite, temperature, dung and behaviour each day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Knock</h3>
+        <h3>Step 2: Clarify</h3>
         <p>
-          Have the vet look and take samples.
+          Let the vet examine the animal and choose the tests.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Share</h3>
+        <h3>Step 3: Follow Up</h3>
         <p>
-          Tell everyone in the barn what's planned.
+          Support feeding and check the result after a set number of days.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Humming as Usual?</h2>
-                <p>You come in, and something's different. Nobody could say what. An animal nutrition supplements manufacturer in Vilnius's market would take that seriously, more seriously than any brochure. One's lying apart. One's not come to the feed. Then a thermometer, and if there's a fever ring the practice.</p>
-                <p>After a long winter the honey's gone: thin suckler cows, little selenium in the hay, calves with stiff legs that can't suck, that's white muscle disease, and it needs a vet and an injection, quickly. Too much selenium's poisonous, so nobody should give it from three tins.</p>
-                <p>Ticks in May: red urine is babesiosis, an emergency. Fluke on wet meadows, a dung test in late autumn.</p>
-                <p>And afterwards, when she's eating again, something may be shared out, on advice and for the days printed on it: energy, iron with proven anaemia, vitamins, liver support.</p>
-                <p>Whether that's a feed or a veterinary medicine the authority decides, and the importer asks.</p>
-                <p>Bees themselves: we've got nothing for those.</p>
-                <p>Shh. The uncle's got his ear against the henhouse. It's humming, he says. That's the fridge, says the aunt. He pulls it open, he's looking in, he shuts it, he opens it, eleven times, by now nobody in there's sitting still. In the barn, that's behind the sofa, the calf's lying, that's the nephew in a brown jumper. He isn't humming. The grandmother knocks, tock, tock, on the wood. She bends down. Well? He's got stiff legs, he can't get up to the milk. Don't pull, she says, and nobody pours anything in. The girl's already on the phone. The vet comes, she kneels, she gives him an injection, she writes down how much, because of the tin on the shelf, that stays shut now. The next day he's standing, a bit like a table. For the mothers, who've been thin since March, there's something in the feed, two weeks, by the label. And in autumn the hay gets tested. In the evening the grandmother goes from one to the other and tells them. Why do you do that? asks the uncle. So that they know, she says. An old beekeeper had died, and the son lived in the city, he had no idea about it, only the keys. He went out to the hives in his good shoes. He felt silly. He knocked. I'm, he said. He didn't get any further. It was humming. After a while one came out, sat down on his sleeve, cleaned her feelers, and stayed until he'd said it.</p>
-                <p>For the humming: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are shared out afterwards. What does your barn sound like?</p>
+                <h2>Nutrition Support After Winter, Parasites and Illness</h2>
+                <p>People who see their animals daily often notice a change before they can name it. One cow stands apart, another arrives late at the feed table. An animal nutrition supplements manufacturer in Vilnius's market should treat such observations seriously. Temperature, appetite and milk are checked first. A bottle opened too early can delay the examination that the animal really needs.</p>
+                <p>Low selenium in local forage can affect newborn calves and lambs. Stiff legs, trembling or trouble with sucking require a vet on the same day. Selenium is needed only in very small amounts and is poisonous in excess. It should never be added from two or three products without calculation. Blood tests before calving help the vet to plan prevention for the herd.</p>
+                <p>Wet meadows favour liver fluke, and pasture used year after year may carry many worms. Dung tests, blood tests and reports from the slaughterhouse guide treatment. Iron or liver support may be useful later in confirmed cases. It cannot kill parasites and does not replace grazing management that keeps young stock off heavily used wet fields.</p>
+                <p>The weeks after calving are another sensitive time. A cow that stops eating may have ketosis, a displaced stomach, an infection or low calcium. Once the vet has treated the cause, an energy product may help her to regain appetite. If she is lying down or cannot swallow properly, nothing should be given by mouth.</p>
+                <p>Good recovery feeding is simple. Offer the best hay or silage, clean water that is not ice-cold and a dry place without competition. Return to the full ration in steps. Vitamins can be added for the number of days on the label if the usual ration does not already supply enough.</p>
+                <p>In the European Union, the border between feed and veterinary medicine depends on composition, presentation and claims. The importer should have each formula and each sentence on the label checked. Products that promise to cure or prevent illness can fall under medicine rules.</p>
+                <p>Regular feeding is better planned with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come in when the diagnosis is known, treatment has begun and the animal needs extra support for a limited time.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Vilnius</h2>
-                <p>What's different, since when, which hay? An animal nutrition supplements supplier in Vilnius listens before the shelf's opened. Species, weight, medicines, selenium from other sources.</p>
-                <p>Clinics often test blood for selenium in spring. Animal nutrition supplements chosen after that hit home more often.</p>
-                <p>Dark, dry, frost-free.</p>
-                <p>In the same garden:</p>
+                <p>Clinics can tell us the species, common diagnoses and preferred pack size. An animal nutrition supplements supplier in Vilnius should answer with full composition, including every added vitamin and trace element.</p>
+                <p>Wholesalers usually look for products with different purposes. Animal nutrition supplements that overlap in content confuse users and raise the risk of double dosing.</p>
+                <p>Keep bottles dark, dry and free from frost.</p>
+                <p>Everyday and recovery products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might swarm with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinic groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">labels under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Vilnius</h2>
-                <p>Selenium has a tight ceiling in complete feed. If you need an animal nutrition supplements exporter in Vilnius, get the importer to compare that value first, before any other.</p>
-                <p>Tock, tock: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Humming? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Selenium, vitamin A and vitamin D levels deserve the first look in an EU review. If you need an animal nutrition supplements exporter in Vilnius, ask us to state the amount per dose as well as per litre.</p>
+                <p>Document preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export steps</a>.</p>
+                <p>Which cases would you like to support? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My calves are stiff and can't suck. What's that?</span>
+                        <span>What does it mean when calves are stiff and cannot suck?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly white muscle disease through a lack of selenium. A vet's got to come today.</p>
+                        <p>Lack of selenium is one possible cause, but there are others. A vet has to examine them the same day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give selenium from two products?</span>
+                        <span>Can selenium be given from two products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without adding up. An overdose is poisonous. Ask your vet.</p>
+                        <p>Not without calculating the total. An overdose is poisonous, so the vet should decide.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does red urine in May mean?</span>
+                        <span>What does red urine during the grazing season mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often babesiosis from ticks. An animal nutrition supplements supplier in Vilnius can't help there, a vet can.</p>
+                        <p>It may be babesiosis, which is an emergency. An animal nutrition supplements supplier in Vilnius cannot help here, so call a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply clinics?</span>
+                        <span>Can veterinary clinics be supplied?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Vilnius.</p>
+                        <p>Yes, through an importer. Contact us as an animal nutrition supplements exporter in Vilnius with your product list.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My calves are stiff and can't suck. What's that?",
+      "name": "What does it mean when calves are stiff and cannot suck?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly white muscle disease through a lack of selenium. A vet's got to come today."
+        "text": "Lack of selenium is one possible cause, but there are others. A vet has to examine them the same day."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give selenium from two products?",
+      "name": "Can selenium be given from two products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without adding up. An overdose is poisonous. Ask your vet."
+        "text": "Not without calculating the total. An overdose is poisonous, so the vet should decide."
       }
     },
     {
       "@type": "Question",
-      "name": "What does red urine in May mean?",
+      "name": "What does red urine during the grazing season mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often babesiosis from ticks. An animal nutrition supplements supplier in Vilnius can't help there, a vet can."
+        "text": "It may be babesiosis, which is an emergency. An animal nutrition supplements supplier in Vilnius cannot help here, so call a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply clinics?",
+      "name": "Can veterinary clinics be supplied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Vilnius."
+        "text": "Yes, through an importer. Contact us as an animal nutrition supplements exporter in Vilnius with your product list."
       }
     }
   ]

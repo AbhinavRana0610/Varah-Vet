@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Roseau | Varah Healthcare";
-  $description = "Calcium liquid from India for Roseau egg farms, cow keepers, vets, shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Roseau egg farms, cow keepers, vets, shops and importers: Calcium Gold and Calcium Xtrapower with vitamin D3 by Varah.";
   $keyword = "Calcium Liquid manufacturer in Roseau,Calcium Liquid supplier in Roseau,Calcium Liquid exporter in Roseau,Third party manufacturing of calcium liquid in Roseau,Private label calcium liquid in Roseau";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Roseau</h1>
-                    <p class="vpro-product-subtitle">Snorkel Out a Little From the Beach and It Is Bubbling Out of the Sea Floor, as if You Were Swimming in Lemonade</p>
+                    <p class="vpro-product-subtitle">Calcium Support for Laying Hens and for Cows Selected by a Vet</p>
 
                     <div class="vpro-product-features">
-                        <p>Warm little pearls, thousands of strings of them, between sponges and yellow coral. They're coming up from the volcano. They tickle your stomach. Trumpet fish are standing on their heads in it. If you hold your palm over one of the holes you've got a silver cushion in your hand, and when you open your fingers it's all gone at once. For egg farms, cow keepers, vets, shops and importers that need a calcium liquid manufacturer in Roseau, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Weak eggshells often begin with an incomplete diet, old feed or heat. Liquid calcium can help for a short time after these points have been checked. For egg farms, cow keepers, vets, shops and importers that need a calcium liquid manufacturer in Roseau, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> It tickles, and then it is gone</li>
+                            <li><i class="fas fa-check"></i> From 500 ml for small users to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Head Under Water</h2>
-                    <p class="vpro-science-desc">Hold your breath.</p>
+                    <h2 class="vpro-science-title">Look Behind a Weak Eggshell</h2>
+                    <p class="vpro-science-desc">The cause may already be in the feed store.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Coral</h3>
-                                <p>Shell and bone. Built very slowly.</p>
+                                <h3>Diet</h3>
+                                <p>Maize, bread and coconut do not supply enough calcium for layers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bubbles</h3>
-                                <p>A liquid. Quick up, quickly gone.</p>
+                                <h3>Feed Age</h3>
+                                <p>Vitamins decline when feed is stored too long in warm, damp air.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hole</h3>
-                                <p>The need. Hold it exactly there.</p>
+                                <h3>Bird and House</h3>
+                                <p>Age, heat, fright and infection can all affect shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dive,<br>Hold, Let Go</h2>
+      <h2>Correct the Diet,<br>Then Add Support</h2>
       <p>
-        One breath.
+        A short course should have a clear purpose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dive</h3>
+        <h3>Step 1: Correct</h3>
         <p>
-          See what the shell is built from.
+          Offer fresh complete layer feed and suitable coarse grit.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: Measure</h3>
         <p>
-          Give a quick help in the right place.
+          Prepare the label dose in the amount of water hens drink.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Let Go</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Do not try to keep it for months.
+          End the course and compare shell faults after two weeks.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Coral or Bubbles?</h2>
-                <p>You can't build a reef out of lemonade. A calcium liquid manufacturer in Roseau's market would like hens to have coral first: complete layer feed that hasn't been in the shed since Easter, coarse grit in the afternoon, vitamin D3, and water. Clean shell or limestone from a known source will do, crushed to two to four millimetres. Not straight off the beach with salt and sand on it.</p>
-                <p>Many keepers give maize, bread, coconut. That's how eggs with skins like balloons happen. A bottle covers it up for a week.</p>
-                <p>The liquid's for that week: after a storm, in the heat, when the feed boat was late. By the label, if hens are on it.</p>
-                <p>Cows: there are few of them, and with eight litres hardly any goes down with milk fever. For an old one or one with a lot of milk the vet decides. By mouth, standing, swallowing. If she's lying there, no drink: ring.</p>
-                <p>With goats that tremble at kidding, too. That's not on this label.</p>
-                <p>Calcium Gold has 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. The importer asks about herbs and permit.</p>
-                <p>Dive. In the bath sits the uncle with his snorkel on, below him the nephew's blowing into a hose. Blubbub. Oh, that's nice! He wants to build a wall out of it, for the hens. He catches bubbles, in a jam jar, puts the lid on, and carries them out into the garden in triumph. Opens it. Plop. Empty. Again! He runs eleven times. The hens are watching. One of them lays an egg just then, it's got no shell on, it wobbles. What have you got in the trough? asks the vet. Coconut and toast. She takes a hammer from her bag, and goes to the pile by the wall, old limestone, washed, bang, bang, through the sieve, as big as lentils. That goes in there, at four. That's coral, it takes a few weeks. And till then? asks the girl. Till then he may blow bubbles, five days, then the hose is pulled out. The uncle's back in the bath. He's thinking. If you hold your hand over it, he says, it tickles. Divers call the place after a wine. The very first people to swim there were fishermen's children, and they called it something else, that has to do with a bath, and an uncle, and beans. The guide won't translate it. He only grins into his mask, so it fogs up.</p>
-                <p>Coral: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For cows: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's five days of tickling. What's in your jam jar?</p>
+                <h2>Calcium for Small Layer Flocks and Dairy Cows</h2>
+                <p>A laying hen needs a reliable supply of calcium in her daily feed. A calcium liquid manufacturer in Roseau's market should therefore ask what is in the feeder before recommending a bottle. Household scraps, maize and coconut may fill the bird, yet they do not replace a layer ration. Fresh complete feed with the correct calcium and phosphorus is the first correction.</p>
+                <p>Coarse limestone or commercially prepared shell grit can be offered in the afternoon. Particles remain in the gizzard and release calcium while the shell is being formed at night. Beach shell needs caution because it may contain salt, sand or pollutants and may have sharp edges. If a safe source cannot be confirmed, prepared grit from a known supplier is the better choice.</p>
+                <p>A liquid product may be useful for a limited period when feed intake falls in heat or after a storm. Laying hens must be named on the label. Mix only the amount needed for the day, stir it and clean the drinker afterwards. Hens must have enough water to drink at all times, especially in hot weather.</p>
+                <p>Persistent soft or shell-less eggs need further checks. Young hens may have a few irregular eggs at the start of lay, and old hens often produce weaker shells. Fright, disease or poor vitamin D3 supply can also be involved. Sudden loss of eggs, breathing noise or deaths should be reported to a veterinarian. More calcium is not a treatment for infection.</p>
+                <p>Cattle numbers are small in Dominica, and a low-yielding family cow rarely needs liquid calcium. An older, high-yielding cow or one with earlier milk fever should have a calving plan made by a vet. Oral product is suitable only if she stands, is alert and swallows normally. A cow that is down needs urgent veterinary help and no drench.</p>
+                <p>The two available liquids differ in strength. Calcium Gold contains 6000 mg calcium in every 100 ml, and Calcium Xtrapower contains 3000 mg. Both labels include vitamin D3, B12, phosphorus, Shatavari and Jivanti among the ingredients. The importer checks the herbs, permitted species and dose. Goats that tremble or collapse around kidding need a vet, not a dose estimated from a cow label.</p>
+                <p>For full flock feeding, see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Cow keepers can compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid should remain a measured, temporary addition when the basic diet has already been corrected.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Roseau</h2>
-                <p>What's in the trough, is there grit, how old's the feed? A calcium liquid supplier in Roseau dives down there first. Then number of hens and their age.</p>
-                <p>A shop needs perhaps two cartons for a season. Calcium liquid in half-litre bottles is right for thirty hens, twenty litres is for an egg farm.</p>
-                <p>Cool and dark, not in the car window.</p>
-                <p>In the same bay:</p>
+                <p>Hen numbers, age, feed date and grit supply answer most initial questions. A calcium liquid supplier in Roseau can then calculate how much product would be used during one labelled course.</p>
+                <p>A 500 ml bottle may suit a small flock, while an egg farm may compare larger containers. Calcium liquid should be opened only when it can be used within the period stated on the pack.</p>
+                <p>Keep bottles in a cool cupboard and never in a parked vehicle.</p>
+                <p>Related feeding pages for hens and cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops might bottle <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Egg businesses may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Roseau</h2>
-                <p>Herbs, species, wording, permit: through the importer. If you need a calcium liquid exporter in Roseau, liquids are heavy, so order few and with other goods.</p>
-                <p>Up for air: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Blub? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles need secure caps and strong cartons because cargo may be moved several times. If you need a calcium liquid exporter in Roseau, order from calculated use and expiry date.</p>
+                <p>Carton marks and freight are explained in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>To calculate one course, <a href="../contact-us.php" title="Contact Us">send your flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I use shells from the beach as grit?</span>
+                        <span>Can beach shells be used as grit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only washed, dried, crushed and in the right size. Bought grit is more reliable.</p>
+                        <p>Prepared poultry grit is more reliable. Beach shell may contain salt, sand, pollutants or sharp pieces.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why are there eggs without shells?</span>
+                        <span>Why do hens lay eggs without shells?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Young hens, heat, fright, old feed or too little calcium. Look at the feed first.</p>
+                        <p>Young age, heat, fright, old feed, low calcium or disease may be involved. Check feed first and ask a vet if it continues.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a family cow need it at calving?</span>
+                        <span>Does a family cow need liquid calcium at calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly not at a low yield. A calcium liquid supplier in Roseau should leave that to a vet.</p>
+                        <p>Usually not at a low yield. A calcium liquid supplier in Roseau should leave the decision to a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does a half litre last thirty hens?</span>
+                        <span>How long does 500 ml last for thirty hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Work it out from the label dose and days. Contact us as a calcium liquid exporter in Roseau and we'll do it with you.</p>
+                        <p>Divide 500 ml by the total daily label dose for the flock. Contact us as a calcium liquid exporter in Roseau if you need help with the calculation.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I use shells from the beach as grit?",
+      "name": "Can beach shells be used as grit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only washed, dried, crushed and in the right size. Bought grit is more reliable."
+        "text": "Prepared poultry grit is more reliable. Beach shell may contain salt, sand, pollutants or sharp pieces."
       }
     },
     {
       "@type": "Question",
-      "name": "Why are there eggs without shells?",
+      "name": "Why do hens lay eggs without shells?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Young hens, heat, fright, old feed or too little calcium. Look at the feed first."
+        "text": "Young age, heat, fright, old feed, low calcium or disease may be involved. Check feed first and ask a vet if it continues."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a family cow need it at calving?",
+      "name": "Does a family cow need liquid calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly not at a low yield. A calcium liquid supplier in Roseau should leave that to a vet."
+        "text": "Usually not at a low yield. A calcium liquid supplier in Roseau should leave the decision to a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does a half litre last thirty hens?",
+      "name": "How long does 500 ml last for thirty hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Work it out from the label dose and days. Contact us as a calcium liquid exporter in Roseau and we'll do it with you."
+        "text": "Divide 500 ml by the total daily label dose for the flock. Contact us as a calcium liquid exporter in Roseau if you need help with the calculation."
       }
     }
   ]

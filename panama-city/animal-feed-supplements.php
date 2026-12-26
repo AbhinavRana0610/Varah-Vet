@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Panama City | Varah";
-  $description = "Animal feed supplements from India for Panama City importers, feed mills, cattle, dairy, sheep, goat and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Panama City importers, feed mills, farm stores and cattle and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Panama City,Animal feed supplements supplier in Panama City,Animal feed supplements exporter in Panama City,Third party manufacturing of animal feed supplements in Panama City,Private label animal feed supplements in Panama City,Veterinary feed supplements Panama City";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Panama City</h1>
-                    <p class="vpro-product-subtitle">Here the Sun Comes Up Out of the Pacific, and Nobody Believes It Until They Have Looked at a Map</p>
+                    <p class="vpro-product-subtitle">Feed Supplements for Panama's Beef, Dairy, Small Ruminant and Poultry Sectors</p>
 
                     <div class="vpro-product-features">
-                        <p>The country's lying on its side like a letter S that's fallen over. So the ship going from the Atlantic to the Pacific sails south-east, and in the morning the light comes up out of the wrong ocean. Tourists turn their maps round. The fishermen at the market shrug: that's where it's always been. For importers, feed mills and farms that need an animal feed supplements manufacturer in Panama City, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Panama raises beef cattle in its central and western provinces, milk in the lowlands and Chiriquí highlands, and much of its poultry within reach of the capital. For importers, feed mills and farms that need an animal feed supplements manufacturer in Panama City, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, farm stores and co-ops</li>
                             <li><i class="fas fa-check"></i> For beef, dairy, calves, sheep, goats, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, registration and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Look at the map before you trust your gut</li>
+                            <li><i class="fas fa-check"></i> Suggestions based on season, species and feed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Early on the Sea Wall</h2>
-                    <p class="vpro-science-desc">East is over there.</p>
+                    <h2 class="vpro-science-title">What Changes During the Year</h2>
+                    <p class="vpro-science-desc">The same farm needs a different plan in each season.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Gut Feeling</h3>
-                                <p>She is thin, so give a tonic.</p>
+                                <h3>Dry Season</h3>
+                                <p>From about January to April, mature grass is low in protein and phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Map</h3>
-                                <p>Feed test, dung test, dates.</p>
+                                <h3>First Rains</h3>
+                                <p>Rapid regrowth can cause loose dung and brings worms and ticks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sunrise</h3>
-                                <p>Where the cause truly lies.</p>
+                                <h3>Late Rains</h3>
+                                <p>Mud, humid stores and tall, watery grass reduce feed quality.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Turn,<br>Find North, Go</h2>
+      <h2>Collect Facts<br>Before You Buy</h2>
       <p>
-        The other way up.
+        Simple measurements prevent the wrong purchase.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Turn</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Doubt the first explanation.
+          Use a scale or tape on several animals.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Find North</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Use one solid measurement.
+          Check dung, feed or forage according to the problem.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Then a short, straight way.
+          Choose feed, treatment or supplement from the result.
         </p>
       </div>
     </div>
@@ -198,13 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are You Sure That Is West?</h2>
-                <p>The most expensive mistakes are the ones where everybody was certain. An animal feed supplements manufacturer in Panama City's market likes to hold the map the right way up first. The cows are thin in the rainy season, though the grass is up to their bellies? It's worms, mud, ticks, and grass that's nine-tenths water. A bag of vitamins would be sailing in the wrong direction.</p>
-                <p>The country raises beef on the hills and savannahs in the west and centre, there's milk from cooler heights, big poultry farms not far from the city, and a few sheep and goats. In the dry months from January to April the grass turns to straw, then things look quite different.</p>
-                <p>The importer has each item registered or classed with the authority, sees to import permits, health papers, Spanish label, and asks beforehand what holds for live cultures, plant extracts and ingredients of animal origin. We give composition, specification, analysis. Whoever wants to sell on into other countries needs approval there as well.</p>
-                <p>Illness is for a vet, with a diagnosis.</p>
-                <p>Turn the map. It's lying on the kitchen table, that's a tea towel with your farm on it, drawn by the girl, and everybody's supposed to point to where the trouble is. There! says the uncle, and he taps on the feed store, without looking. The nephew taps on the feed store too, since the uncle did. The grandmother takes the towel by two corners and turns it a quarter of the way round. Now the store's lying by the river. And there by the window, where the store was, is the lower paddock. What's going on there? Er. That's where they stand up to their fetlocks in it, from June on. Who's been down there lately? Nobody, says the uncle, it's muddy. The vet's got a jar with her: eggs, lots, and a tick for company. So there's your east. Up with them on to the dry slope, treat by weight, a gravel path to the trough. The store can have a sack, too, says the girl generously, and draws one in. A small one, minerals, as the grass test says. When a captain passed through here for the first time, they say, he had the compass repaired on the other side. The watchmaker charged him for it, though he'd found nothing wrong. He explained the thing with the S to him for free.</p>
-                <p>When the map's the right way up: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are the small sack. Where's your sun coming up?</p>
+                <h2>Buying Feed Supplements on Evidence</h2>
+                <p>Tall green pasture can be misleading. Cattle may lose condition in October although grass reaches their bellies, because the forage is wet and old and parasites are active. An animal feed supplements manufacturer in Panama City's market should ask for body weight, dung results and grass age before suggesting a product. If worms are the cause, a vitamin will not solve the problem. If grass is too old, earlier grazing is the first correction.</p>
+                <p>The dry season raises different questions. In the drier parts of Azuero, Coclé and neighbouring areas, pasture turns brown and its protein falls. Cattle then need stored forage or a protein source to keep the rumen active. Minerals remain important, but they cannot supply missing feed. Farms that plan silage or hay in the rains have more choices in February and March.</p>
+                <p>Poultry companies and egg farms rely mostly on imported maize and soya. Their main concerns are storage humidity, toxins, heat and shell quality. These farms need products with a stated inclusion rate and reliable mixing. A farm store near the city may also sell small packs to people with a few hens. Both groups require separate directions, even if they buy from one importer.</p>
+                <p>A mixed range should show clearly which species each product serves. The mineral mixture is meant for ruminants, and poultry must not receive it. Sheep products need a copper check. The liquid called growth promoter is for poultry only, whereas Calf Expert is for calves. Staff can prevent many mistakes by asking two questions at the counter: which animal is it for, and what does it eat now?</p>
+                <p>Fever, wounds with larvae, pale gums, blisters or unusual behaviour are not feeding questions. Panama has had renewed screwworm cases, and farms should inspect wounds and navels daily and report suspicions. A veterinarian can also distinguish tick fever, worms and poisoning. Feed support may follow when treatment has started and the animal is able to eat normally.</p>
+                <p>Each product must be reviewed by the importer for registration, permits, health papers and the Spanish label. Live cultures, plant extracts and animal ingredients deserve special attention. We supply the formula information, specification and batch analysis agreed for the order. Goods sold onward to another country need a new review there, since acceptance in Panama does not extend across the border.</p>
+                <p>Cattle owners can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and poultry farms with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Well-chosen animal feed supplements correct a known shortage and can be stopped or changed when new facts are available.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -222,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Panama City</h2>
-                <p>One solid measurement, whatever it is, and an animal feed supplements supplier in Panama City can find its bearings. Then species, number, season, importer.</p>
-                <p>Stores have ninety per cent humidity in October. Animal feed supplements need film that shuts tight and a pallet that isn't touching the wall.</p>
-                <p>The label's in Spanish, corrected by the importer.</p>
-                <p>Marked on the map:</p>
+                <p>Species, month, province, feed and one recent weight or test result are a good start. An animal feed supplements supplier in Panama City can then exclude products that do not fit.</p>
+                <p>Humidity in farm stores is often very high from May to November. Animal feed supplements should be kept in closed inner bags on pallets that do not touch the wall.</p>
+                <p>The importer should approve every line of the Spanish label.</p>
+                <p>Find the range that matches your animals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -234,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>A brand of your own's down there on the left, at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Store groups can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label range</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Panama City</h2>
-                <p>Goods are made and tested in India, and an authorised importer brings them in. If you need an animal feed supplements exporter in Panama City, begin with an item and a species.</p>
-                <p>South-east, that is, to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which way's up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our products are manufactured in India and enter Panama through the buyer's authorised importer. If you need an animal feed supplements exporter in Panama City, state whether the goods will remain in the country or be sold elsewhere.</p>
+                <p>Both routes are discussed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To check a product idea, <a href="../contact-us.php" title="Contact Us">send us your farm details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -267,27 +268,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India, and shipped to order.</p>
+                        <p>No. Our goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and shipped against an order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cattle are thin in tall grass. Why?</span>
+                        <span>Why are cattle thin although the grass is tall?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Wet grass fills but feeds little, and worms and ticks take their share. Test before you buy.</p>
+                        <p>The grass may be old and watery, or worms and ticks may be present. Test before buying a supplement.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do products need registering?</span>
+                        <span>Do products need registration in Panama?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer asks for each. An animal feed supplements supplier in Panama City should wait for that answer.</p>
+                        <p>The importer must ask for each item. An animal feed supplements supplier in Panama City should wait for that answer.</p>
                     </div>
                 </div>
 
@@ -297,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with separate approval in each. Contact us as an animal feed supplements exporter in Panama City with the list.</p>
+                        <p>Yes, after separate approval in each one. Contact us as an animal feed supplements exporter in Panama City with your country list.</p>
                     </div>
                 </div>
             </div>
@@ -315,23 +316,23 @@
       "name": "Do you have a plant or store in Panama?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India, and shipped to order."
+        "text": "No. Our goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and shipped against an order."
       }
     },
     {
       "@type": "Question",
-      "name": "My cattle are thin in tall grass. Why?",
+      "name": "Why are cattle thin although the grass is tall?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wet grass fills but feeds little, and worms and ticks take their share. Test before you buy."
+        "text": "The grass may be old and watery, or worms and ticks may be present. Test before buying a supplement."
       }
     },
     {
       "@type": "Question",
-      "name": "Do products need registering?",
+      "name": "Do products need registration in Panama?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer asks for each. An animal feed supplements supplier in Panama City should wait for that answer."
+        "text": "The importer must ask for each item. An animal feed supplements supplier in Panama City should wait for that answer."
       }
     },
     {
@@ -339,7 +340,7 @@
       "name": "Can you supply neighbouring countries too?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with separate approval in each. Contact us as an animal feed supplements exporter in Panama City with the list."
+        "text": "Yes, after separate approval in each one. Contact us as an animal feed supplements exporter in Panama City with your country list."
       }
     }
   ]

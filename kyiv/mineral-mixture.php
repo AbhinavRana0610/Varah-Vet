@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Kyiv | Varah Healthcare";
-  $description = "Mineral mixture from India for Kyiv feed shops, dairy, beef, sheep and goat farms, household keepers and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Kyiv dairy, beef, sheep and goat farms, shops and importers: calcium, phosphorus, zinc and vitamins by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Kyiv,Mineral Mixture supplier in Kyiv,Mineral Mixture exporter in Kyiv,Third party manufacturing of mineral mixture in Kyiv,Private label mineral mixture in Kyiv";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Kyiv</h1>
-                    <p class="vpro-product-subtitle">A Spoonful of Honey Is the Whole Life's Work of Twelve Bees</p>
+                    <p class="vpro-product-subtitle">Daily Minerals for Ruminants on Maize Silage, Hay, Straw, Roots and Oilseed Meal</p>
 
                     <div class="vpro-product-features">
-                        <p>The beekeeper lifts a frame out of the painted hive and holds it to the sun. Cell beside cell, each filled to the brim and sealed with wax. Not one is overflowing, hardly any is empty. That's how you build something big out of milligrams. For feed shops, dairy, beef, sheep and goat farms, household keepers and importers that need a mineral mixture manufacturer in Kyiv, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Fertile soil does not mean that every forage contains enough minerals. Maize silage is low in calcium, and trace elements can vary from field to field. For feed shops, dairy, beef, sheep and goat farms, household keepers and importers that need a mineral mixture manufacturer in Kyiv, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For hay, maize silage, straw, roots and sunflower meal</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Cell by cell, day by day</li>
+                            <li><i class="fas fa-check"></i> General guide in grams, with packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Frame</h2>
-                    <p class="vpro-science-desc">Move slowly.</p>
+                    <h2 class="vpro-science-title">Mineral Questions by Region and Feed</h2>
+                    <p class="vpro-science-desc">Forage tests are more reliable than assumptions.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Full Cells</h3>
-                                <p>What the ration already gives.</p>
+                                <h3>Northern Sandy and Peaty Soils</h3>
+                                <p>Iodine and other trace elements may be low and deserve a check.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Empty Cells</h3>
-                                <p>What you have to fill.</p>
+                                <h3>Black Soil Districts</h3>
+                                <p>Good yields can still produce silage with little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Overflow</h3>
-                                <p>Too much. Sticky, and bad.</p>
+                                <h3>Beet Pulp and Meals</h3>
+                                <p>Pulp is rich in calcium, while oilseed meals bring phosphorus.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lift,<br>Look, Fill</h2>
+      <h2>Introduce the<br>Mineral Correctly</h2>
       <p>
-        A little smoke.
+        A steady amount works better than occasional extras.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lift</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Take out the whole ration.
+          Check how many grams your spoon or scoop contains.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Count full and empty.
+          Blend it with a small amount of moist feed, then the full portion.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Follow</h3>
         <p>
-          Level, not heaped.
+          Check appetite and use, and review when the ration changes.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Cells Are Empty?</h2>
-                <p>Even black soil doesn't fill every cell. Hay from one field may be short of copper, selenium or zinc, and maize silage is short of calcium everywhere. A mineral mixture manufacturer in Kyiv's market asks to see the frame first: forage analysis, meal, premix, lick. What's full already doesn't get a second helping.</p>
-                <p>Sunflower meal and bran bring phosphorus. Alfalfa brings calcium. In a big herd with a good premix our mixture may be superfluous, and at a household cow with hay, beet and bread it may well be what's missing.</p>
-                <p>The figures: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. As a general guide 40 to 50 grams a day for adult cattle, and 20 to 25 for calves, sheep and goats. The label counts, as do local limits for zinc in the total ration.</p>
-                <p>Cows close to calving often get a special mineral with little calcium, and not this one. Ask your nutritionist.</p>
-                <p>With sheep all copper's added up. Selenium isn't something to experiment with, a vet's needed for that.</p>
-                <p>Look at the honeycomb. On a big sheet of paper you draw sixty hexagons, as neatly as you can, and give each a name, calcium five times, phosphorus three times, zinc, copper, selenium, salt, vitamins A, D, E and so on. Now everybody plays bee. Each feed's a bee, flies in humming, and brings in what it's got according to the analysis, with a yellow pencil. Hay flies three times and fills this and that. Beet flies in, hums very loudly, and brings hardly anything, it's got sugar and water. Bread's fallen asleep. Bran brings phosphorus, and brings it again, and it's running over the edge on to the table! That's too much of it, and for phosphorus to be any use, it needs calcium next to it, and there are four empty cells there. Look at them for a moment. That's the cow, in winter, before Easter. Now comes the mixture, a small bee, forty-five grams, no hum at all. She flies from gap to gap. Calcium, calcium, zinc, zinc. When she's finished two are still empty, and it's cold selenium that makes everyone want to grab a pencil. Stop. For that you ring the vet. Hang the sheet up above the feed bin. In May, once she's out on grass, you draw a new one, as then different bees fly. The beekeeper says he's never yet seen a hive where somebody filled up all the cells in one day. And that you'd better take the bread away from the drones.</p>
-                <p>In milk she'll look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, before calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is the quiet bee. How many cells are still empty?</p>
+                <h2>Mineral Supply for Farms and Household Animals</h2>
+                <p>A complete premix and a household mineral serve different purposes. A mineral mixture manufacturer in Kyiv's market should first ask whether the animals already receive compound feed. A large dairy with a calculated premix may not need our mixture. A family cow on hay, beet and straw is more likely to have a gap in calcium, zinc or vitamins.</p>
+                <p>The product contains 25.5% calcium and 12.75% phosphorus. It also provides 9000 mg zinc per kg, vitamins and lactobacillus. Adult cattle generally receive 40 to 50 g per day, while the guide for calves, sheep and goats is 20 to 25 g. The product label, body weight and complete ration should be checked before feeding begins.</p>
+                <p>The calcium to phosphorus ratio in the mixture is two to one. The complete ration can still have another balance. Large amounts of bran and oilseed meal raise phosphorus, whereas lucerne and beet pulp raise calcium. This matters for male sheep and goats in particular, because an unsuitable ration can contribute to urinary stones.</p>
+                <p>Northern districts of the country include sandy and peaty land where iodine supply has long been a concern. Other trace elements may also be low. Our standard main values do not name iodine, selenium or cobalt. A vet should decide on tests and correction, since extra trace elements given by guesswork can poison animals.</p>
+                <p>Sheep need a copper calculation that includes feed, licks and pasture. Cows in the last three weeks before calving often need a low-calcium or special transition mineral, not this one. The product is for ruminants and must not be placed in poultry feed. Store it away from other species.</p>
+                <p>Give the measured portion each day in feed that the animal finishes. If a mineral box is used, keep it dry and make sure lower-ranking animals can reach it. Watch for unusual thirst or digestive upset and review all salt sources. Clean, unfrozen water must be available throughout the winter.</p>
+                <p>Further help is given for milk under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for feed changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture gives value when the grams fed and the grams needed have both been checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hay, silage, straw and root rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Kyiv</h2>
-                <p>Send a mineral mixture supplier in Kyiv your honeycomb: forage, meal, premix, lick, species and numbers. A household keeper just writes what's in the bucket.</p>
-                <p>Village shops need one-kilo bags before Christmas. Mineral mixture's hardly asked for in June.</p>
-                <p>Stock up for a few weeks' delay.</p>
-                <p>From the same hive:</p>
+                <p>Farms can send forage analysis, premix label and animal numbers. For a mineral mixture supplier in Kyiv, a household keeper may simply list each feed and its daily amount.</p>
+                <p>Shops usually sell more minerals during the housing season. Mineral mixture in one-kilo packs suits owners of a cow or a few goats, while larger farms may choose 20 kg.</p>
+                <p>Plan reserve stock without exceeding the remaining shelf life.</p>
+                <p>Other ruminant feeding topics:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Feed shops can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag of their own</a>.</p>
+                <p>Mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral formula for their region</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Kyiv</h2>
-                <p>The importer checks levels, culture, species, registration, label and safe delivery. If you need a mineral mixture exporter in Kyiv, state pack, volume and season.</p>
-                <p>The bees fly on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who fell asleep? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Levels of zinc, vitamins and lactobacillus are part of the importer's product review. If you need a mineral mixture exporter in Kyiv, state pack, volume, species and the month in which you plan to sell.</p>
+                <p>Files and transport are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">import planning</a>.</p>
+                <p>Would you like us to compare a premix label? <a href="../contact-us.php" title="Contact Us">Send a clear photograph</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does good black soil mean enough minerals?</span>
+                        <span>Does fertile soil mean enough minerals in feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not for every element. Only an analysis of the forage shows it, and maize silage is always low in calcium.</p>
+                        <p>Not for every element. Forage analysis shows the actual supply, and maize silage is low in calcium.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow gets beet, bread and hay. What is missing?</span>
+                        <span>What may be missing from hay, beet and bread?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often calcium, zinc and vitamins. A mineral mixture supplier in Kyiv would ask for the amounts first.</p>
+                        <p>Calcium, zinc and vitamins are possible gaps. A mineral mixture supplier in Kyiv should ask for daily amounts first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I add selenium myself?</span>
+                        <span>Can a keeper add selenium separately?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not. The margin between enough and too much is small, so ask a vet.</p>
+                        <p>Not without advice. The difference between enough and too much is small, so ask a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do dairies with a premix need it?</span>
+                        <span>Does a dairy with a premix need this product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly not. Contact us as a mineral mixture exporter in Kyiv with the premix label if you are unsure.</p>
+                        <p>Often it does not. Contact us as a mineral mixture exporter in Kyiv with the premix label if you are unsure.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does good black soil mean enough minerals?",
+      "name": "Does fertile soil mean enough minerals in feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not for every element. Only an analysis of the forage shows it, and maize silage is always low in calcium."
+        "text": "Not for every element. Forage analysis shows the actual supply, and maize silage is low in calcium."
       }
     },
     {
       "@type": "Question",
-      "name": "My cow gets beet, bread and hay. What is missing?",
+      "name": "What may be missing from hay, beet and bread?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often calcium, zinc and vitamins. A mineral mixture supplier in Kyiv would ask for the amounts first."
+        "text": "Calcium, zinc and vitamins are possible gaps. A mineral mixture supplier in Kyiv should ask for daily amounts first."
       }
     },
     {
       "@type": "Question",
-      "name": "May I add selenium myself?",
+      "name": "Can a keeper add selenium separately?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not. The margin between enough and too much is small, so ask a vet."
+        "text": "Not without advice. The difference between enough and too much is small, so ask a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do dairies with a premix need it?",
+      "name": "Does a dairy with a premix need this product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly not. Contact us as a mineral mixture exporter in Kyiv with the premix label if you are unsure."
+        "text": "Often it does not. Contact us as a mineral mixture exporter in Kyiv with the premix label if you are unsure."
       }
     }
   ]

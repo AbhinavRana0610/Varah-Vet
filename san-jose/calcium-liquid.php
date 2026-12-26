@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in San José | Varah Healthcare";
-  $description = "Calcium liquid from India for San José dairies, egg farms, vets, co-ops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for San José dairies, layer farms, vets and importers: Calcium Gold and Calcium Xtrapower with vitamin D3 by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in San José,Calcium Liquid supplier in San José,Calcium Liquid exporter in San José,Third party manufacturing of calcium liquid in San José,Private label calcium liquid in San José";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in San José</h1>
-                    <p class="vpro-product-subtitle">In the Jungle They Found Stone Balls, as Tall as a Man and Almost Perfectly Round, and Nobody Left a Note Saying Why</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Cows at Risk After Calving and for Layers Named on the Label</p>
 
                     <div class="vpro-product-features">
-                        <p>Three hundred of them. Some as small as an orange, some weigh sixteen tonnes. No metal, no wheel. Somebody sat there with a harder stone and pecked, for months, always a little bit off, walked round it, laid his cheek against it, pecked. Later people stood them in front of banks, and in front gardens. A few got blown up because gold was meant to be in them. For dairies, egg farms, vets, co-ops and importers that need a calcium liquid manufacturer in San José, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Jersey and Holstein cows on fertilised highland pasture can be at higher risk of milk fever if the last weeks before calving are not planned. For dairies, layer farms, vets, farm shops and importers that need a calcium liquid manufacturer in San José, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Round takes months, a dent takes a minute</li>
+                            <li><i class="fas fa-check"></i> Vitamin D3, B12, phosphorus and herbs in both</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Cheek Against the Stone</h2>
-                    <p class="vpro-science-desc">A little more there.</p>
+                    <h2 class="vpro-science-title">Factors That Raise the Risk</h2>
+                    <p class="vpro-science-desc">Several may be present in the same cow.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pecking</h3>
-                                <p>Dry-cow care. Small steps for weeks.</p>
+                                <h3>Breed and Age</h3>
+                                <p>Jerseys and cows from the third calving onward.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dent</h3>
-                                <p>The day of calving. It takes a chip.</p>
+                                <h3>Late Pregnancy Feed</h3>
+                                <p>Grass rich in potassium, or a calcium-rich mineral too close to calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Filler</h3>
-                                <p>A dose. It evens out one spot.</p>
+                                <h3>History</h3>
+                                <p>High yield, excess condition or milk fever in an earlier year.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Peck,<br>Walk Round, Smooth</h2>
+      <h2>Plan the Weeks<br>Around Calving</h2>
       <p>
-        From every side.
+        Write the plan before the cow leaves the milking group.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Peck</h3>
+        <h3>Step 1: Three Weeks Before</h3>
         <p>
-          Get the dry period right, bit by bit.
+          Move her to dry ground and a suitable close-up ration.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Walk Round</h3>
+        <h3>Step 2: Calving Day</h3>
         <p>
-          Look at cow, feed, slope, weather.
+          Watch standing, swallowing, appetite and temperature.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Smooth</h3>
+        <h3>Step 3: After Calving</h3>
         <p>
-          Give help on the day to those on the list.
+          Use oral calcium only where the vet's list includes her.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Round From Behind, Too?</h2>
-                <p>From the front it nearly always looks good: milk's right, cow's fat. A calcium liquid manufacturer in San José's market walks round to the back, that's where the dry cows are standing. In the highlands on kikuyu that's been heavily fertilised, full of potassium. That's the most frequent reason why Jerseys, of all breeds, lie down after calving.</p>
-                <p>So peck: three to four weeks before that take them off that grass. Hay, maize silage, little potassium, magnesium, acidic salts by the adviser's plan, urine pH to check. Not too fat. A flat, dry place where they can get up.</p>
-                <p>For the dent there's the bottle. Vet's list: from the third calving, Jerseys, high yield, those that were down. By mouth, standing, swallowing, at calving and later as the label says. Down, cold, neck bent: vein, vet.</p>
-                <p>In the plain with zebus it's rare.</p>
-                <p>Hens: coarse limestone at four, D3, air, cool water. The liquid for some days in heat or after a scare, if they're on the label.</p>
-                <p>Calcium Gold's got 6000 mg of calcium per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. The importer asks how the plants are classed.</p>
-                <p>Make one round. In the garden there's a lump of clay as big as a pumpkin, and the uncle's to make a ball of it by Saturday. He slaps it twice, finished. It's lovely! From where he's standing. The girl gives it a shove with her foot. It rolls: bump, bump, and stops, on its flat side. That's the back, that's where the dry cows were, says the vet. Again. A little bit off here. Round it. A bit there. The nephew's allowed to hold his cheek against it with eyes shut, and says: there. That's lucerne, off with it. There: that's a slope, she can't get up on that. On Friday it's going right down the path to the gate, without a sound. On Saturday somebody drops it. There's a dent in it, as big as a thumb, that's calving, it happens with every one. The grandmother dips her finger into a little pot, once across, smooth, and in the evening once more. The uncle would like to put on the whole pot. Then it's got a bump, she says. Archaeologists have measured them with lasers. Hardly a finger's breadth of difference over two metres. One of them put his cheek against it, too, when no one was looking, he said. It was warm from the sun on one side. He'd known at once where he'd have gone on.</p>
-                <p>Pecking's done at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a finger from the little pot. Does it roll?</p>
+                <h2>Reducing Calcium Problems in Dairy Herds and Layer Houses</h2>
+                <p>Milk fever begins with the change from late pregnancy to milk production. A calcium liquid manufacturer in San José's market should therefore ask what dry cows eat, not only how many bottles are needed. Highland kikuyu that receives much fertiliser or slurry may contain a high level of potassium. This can make it harder for a cow to draw on her own calcium when milk starts.</p>
+                <p>About three weeks before calving, move her away from that pasture. Hay or maize silage with moderate potassium, enough magnesium and a balanced close-up feed are common foundations. Acidifying salts may be included only when an adviser calculates the diet and checks urine pH. The cow should be neither thin nor fat, and she needs a dry, level place where she can stand up easily.</p>
+                <p>Oral calcium can support selected cows after calving. The veterinarian may choose older Jerseys, high producers and animals with a previous case. Only a cow that stands, looks alert and swallows normally may be dosed by mouth. Use the correct dosing equipment, keep her head in a natural position and pour slowly. The label and the vet determine the amount and whether a further dose is suitable.</p>
+                <p>Cold ears, muscle tremor, a swaying walk or a bent neck show that the condition is advancing. Call the vet at once. If the cow is down, do not drench her. Support her upright on her breastbone, keep her out of rain and sun and stay nearby. Calcium given into a vein requires medical judgement, because speed and dose can affect the heart.</p>
+                <p>Layer hens need another plan. Coarse calcium in the afternoon, sufficient vitamin D3, correct phosphorus and stable feed intake support strong shells. Thin shells in one house may come from age, heat, illness or a feed error. A liquid can be added to clean drinking water for the labelled number of days if laying hens are named. It should not replace a feed analysis.</p>
+                <p>Calcium Gold supplies 6000 mg calcium per 100 ml. Calcium Xtrapower supplies 3000 mg, so the volume and directions differ. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are listed for the two liquids. The importer checks the plant ingredients, product class and claims. Keep each measuring cup with its own container to avoid a mistake between strengths.</p>
+                <p>Dry-cow and daily feeding are covered in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg farms can read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is best kept for animals that match a clear risk list.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in San José</h2>
-                <p>What do your dry cows graze, how old are they, which breed? A calcium liquid supplier in San José walks round to the back. For hens weeks, grit, temperature.</p>
-                <p>Co-op vets would rather have single bottles in the jeep. Calcium liquid for egg farms comes in canisters.</p>
-                <p>Dry, dark, upright.</p>
-                <p>More pecking stones:</p>
+                <p>Calvings per month, breed and previous milk fever cases are the key figures for cows. A calcium liquid supplier in San José needs flock age and water system instead if the enquiry concerns hens.</p>
+                <p>Vets and co-op technicians can fix the risk list on the calving-shed wall. Calcium liquid should stand beside it with the correct doser and the emergency number.</p>
+                <p>Check caps and cartons for leaks when each delivery arrives.</p>
+                <p>More support for calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Co-ops can roll out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Practices may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in San José</h2>
-                <p>Shatavari, Jivanti, class, registration, Spanish directions: through the importer. If you need a calcium liquid exporter in San José, send the plant names off first.</p>
-                <p>It rolls on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Bump? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottle size, species and wording are settled before production. If you need a calcium liquid exporter in San José, estimate use from the number of cows at risk and not from the total herd.</p>
+                <p>Packing of liquids is part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export process</a>.</p>
+                <p>For the two composition sheets, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do Jerseys go down more often?</span>
+                        <span>Why do Jerseys have milk fever more often?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They give a lot of calcium in the milk for their size, and seem to answer more slowly. Plan the dry period closely.</p>
+                        <p>They produce much calcium in milk for their body size and appear to adjust more slowly. Close dry-cow planning is important.</p>
                     </div>
                 </div>
 
@@ -285,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the last weeks better not. It's high in potassium. Ask your adviser.</p>
+                        <p>Avoid it in the last weeks where potassium is high. Ask an adviser to test the forage and plan another feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a dose for each cow sensible?</span>
+                        <span>Should every cow receive a dose?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in San José should ask for the vet's list.</p>
+                        <p>No. A calcium liquid supplier in San José should ask which cows your vet has listed as being at risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I get it in half litres?</span>
+                        <span>Is a 500 ml pack available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, from 500 ml. Contact us as a calcium liquid exporter in San José with calvings per year.</p>
+                        <p>Yes, sizes start at 500 ml. Contact us as a calcium liquid exporter in San José with the number of calvings a year.</p>
                     </div>
                 </div>
             </div>
@@ -320,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do Jerseys go down more often?",
+      "name": "Why do Jerseys have milk fever more often?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They give a lot of calcium in the milk for their size, and seem to answer more slowly. Plan the dry period closely."
+        "text": "They produce much calcium in milk for their body size and appear to adjust more slowly. Close dry-cow planning is important."
       }
     },
     {
@@ -331,23 +330,23 @@
       "name": "May dry cows graze fertilised kikuyu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the last weeks better not. It's high in potassium. Ask your adviser."
+        "text": "Avoid it in the last weeks where potassium is high. Ask an adviser to test the forage and plan another feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a dose for each cow sensible?",
+      "name": "Should every cow receive a dose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in San José should ask for the vet's list."
+        "text": "No. A calcium liquid supplier in San José should ask which cows your vet has listed as being at risk."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I get it in half litres?",
+      "name": "Is a 500 ml pack available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, from 500 ml. Contact us as a calcium liquid exporter in San José with calvings per year."
+        "text": "Yes, sizes start at 500 ml. Contact us as a calcium liquid exporter in San José with the number of calvings a year."
       }
     }
   ]

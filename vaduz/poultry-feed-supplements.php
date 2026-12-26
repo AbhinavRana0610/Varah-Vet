@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Vaduz | Varah";
-  $description = "Poultry feed supplements from India for Vaduz egg farms, feed traders, yards, vets and importers from Varah Healthcare: toxin, gut, liver and shell.";
+  $description = "Poultry feed supplements from India for Vaduz egg farms, mobile houses, traders and importers: toxin, gut, liver and shell support by Varah Healthcare.";
   $keyword = "Poultry Feed Supplements manufacturer in Vaduz,Poultry Feed Supplements supplier in Vaduz,Poultry Feed Supplements exporter in Vaduz,Third party manufacturing of poultry feed supplements in Vaduz,Private label poultry feed supplements in Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">In the Rhine Valley There's a Pale Old Maize That They Grind Coarsely and Stir in a Pan Until It Falls Into Crumbs, and Grandfather Ate It Every Morning With Coffee Poured Over It</p>
+                    <p class="vpro-product-subtitle">Grain Quality, Gut Health and Shell Support for Mobile Houses and Small Egg Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>It isn't yellow, it's almost white, the cobs hung under the roof because of the wind. For a while hardly anyone wanted it, it was poor people's food. Then somebody went from farm to farm and asked in the attics. In a tobacco tin there was a handful left. Now it's in fields again. In the pan it smells of toast, and it's got to be dry, or it'll be glue. For egg farms, feed traders, yards, vets and importers that need a poultry feed supplements manufacturer in Vaduz, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Small egg farms and mobile hen houses depend on healthy birds, clean ranges and feed that stays fresh. Warm autumn days and damp mornings can make maize storage difficult. For feed traders, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Vaduz, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For small egg farms, mobile houses, broiler growers and yards</li>
                             <li><i class="fas fa-check"></i> For maize, wheat, soya, sunflower meal and bran</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, mites, litter and water</li>
-                            <li><i class="fas fa-check"></i> Dry, or it'll be glue</li>
+                            <li><i class="fas fa-check"></i> Suitable for discussion with your feed adviser</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Stove With a Wooden Spoon</h2>
-                    <p class="vpro-science-desc">It's crumbling.</p>
+                    <h2 class="vpro-science-title">Reading a Maize Sample</h2>
+                    <p class="vpro-science-desc">Appearance helps, but it cannot replace a test.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Attic</h3>
-                                <p>Drying. The wind does it, if you let it.</p>
+                                <h3>Pink or Reddish Tips</h3>
+                                <p>Fusarium may be present, so test for toxins such as DON and zearalenone.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tobacco Tin</h3>
-                                <p>A kept sample. It'll save an argument.</p>
+                                <h3>Musty Smell</h3>
+                                <p>Moisture or poor drying may have allowed mould to grow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crumb</h3>
-                                <p>Structure. Hens want bits, not dust.</p>
+                                <h3>Broken and Dusty Grain</h3>
+                                <p>It spoils faster and lets hens pick out larger pieces.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dry,<br>Grind, Stir</h2>
+      <h2>Protect Feed<br>on the Farm</h2>
       <p>
-        Coffee over it.
+        Short storage is easier to control.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dry</h3>
+        <h3>Step 1: Receive</h3>
         <p>
-          Get maize below fourteen per cent.
+          Look at, smell and sample each delivery.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Grind</h3>
+        <h3>Step 2: Store</h3>
         <p>
-          Mill it fresh and coarse, not to powder.
+          Keep it cool, dry and closed against birds and rodents.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stir</h3>
+        <h3>Step 3: Use</h3>
         <p>
-          Mix additions evenly, in small lots.
+          Finish the oldest feed first and empty the bin completely.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Crumbs, or Glue?</h2>
-                <p>In October the valley's in fog, and maize doesn't get dry by itself any more. A poultry feed supplements manufacturer in Vaduz's market holds a cob to the light. Pink tip? That's fusarium, with DON and zearalenone, hens lay less, pigs get worse. Test it, don't sniff at it. Below fourteen per cent, and then into store with some air.</p>
-                <p>Grind coarsely, every week. Fine dust's left in the trough, and there the vitamins are sitting. Mixed feed: date, within three months.</p>
-                <p>Then the house. Red mites in the cracks at night, a white cloth. In a mobile house: move it before the ground's bare, worms by dung test. Water that doesn't freeze. Light fourteen to sixteen hours. Coarse shell in the afternoon.</p>
-                <p>If a test shows something at a low level a binder can take up part of certain toxins. For liver, gut, shells, vitamins there's something each, by the label, for days, after a finding, and if your scheme permits it. Drugs from the vet, with waiting times, for the eggs too.</p>
-                <p>Salmonella tests, housing orders for bird flu: by the rules there.</p>
-                <p>It smells of toast! At the stove stands the uncle, he's stirring porridge for eleven hens. He brought the maize in this morning, out of the fog, it's dripping. Stir, stir. It's getting thick. The spoon's standing up. The spoon's not coming out again. The hens are looking at it: glue. One's stuck to it by her beak. Off the stove, says the grandmother. She climbs up into the attic with the wet cobs, on a string, the window open. Three weeks, that's when the wind comes. The girl holds one to the light: there, pink. She puts it in a bag, the vet takes it to be tested. That one basket not to the hens. For those who've had some of it a spoonful for ten days, for the liver, that's what it says here. Now it's rattling. Grind, not so fine! Into the pan. The uncle's holding his breath. It falls apart. Crumbs! They're pecking, tack, tack, tack. The man with the tobacco tin had been ninety when they found him. He'd carried those grains through two moves, a flood, a marriage. What were you keeping them for? they asked. He was embarrassed. I'd always wanted to make it for my wife once, the way my mother did, he said. It never came out right. He held out the tin. Perhaps it wasn't the maize.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days, by the label. What's in your tobacco tin?</p>
+                <h2>Feeding Small Flocks With Consistent Quality</h2>
+                <p>A flock of two hundred hens can react quickly to one poor delivery of feed. A poultry feed supplements manufacturer in Vaduz's market should ask when the grain was harvested, how it was dried and how long it has been stored. These answers help to decide whether a binder, a different feed or a laboratory test is the next step.</p>
+                <p>Pink maize is a warning sign, though clean-looking grain can also contain toxins. Send a mixed sample to a laboratory and keep the lot aside until the result is known. A binder may be used only for the toxin and species for which it is authorised. It cannot turn a rejected lot into good feed.</p>
+                <p>Feed structure matters to hens. Very fine meal is dusty and eaten slowly, while coarse feed invites them to select favourite pieces. A regular, medium-coarse structure is a common goal. Whole grain scattered in litter keeps birds active, but too much of it dilutes protein, vitamins and minerals from the complete feed.</p>
+                <p>Mobile houses need planned moves before the ground becomes bare and muddy. Clean the area near the popholes and drain puddles, since hens may drink from them. Worm eggs can survive on the range for a long time. Dung tests show when treatment is needed. A vet should prescribe it and explain the waiting time for eggs.</p>
+                <p>Thin shells may be connected with hen age, heat, low feed intake, disease or missing coarse calcium. Offer grit and coarse calcium as advised for the feed. Lighting should be steady through winter. Do not use cattle minerals for hens. If egg numbers fall suddenly, contact a vet and follow reporting rules for bird diseases.</p>
+                <p>Farms in label programmes should have every additive approved by the programme before use. This also applies to products mixed into drinking water. Introduce only one change at a time and note the date. Otherwise it is impossible to say whether better eggs came from the product, the weather or a new feed.</p>
+                <p>Chicks are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell support for named species under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements belong in a small flock only when a specific need has been found.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Vaduz</h2>
-                <p>When was it harvested, how damp, any pink tips? A poultry feed supplements supplier in Vaduz holds the cob up to the light. Age, number, scheme.</p>
-                <p>Feed traders keep a sample from each delivery. Poultry feed supplements can then be chosen by a result and not by a suspicion.</p>
-                <p>Dry, airy, off the floor.</p>
-                <p>In the same pan:</p>
+                <p>Give us flock size, age, housing, feed structure and any laboratory result. A poultry feed supplements supplier in Vaduz can then narrow the choice without adding unnecessary products.</p>
+                <p>Feed traders may keep a sample of each delivery until it has been used. Poultry feed supplements can be selected with greater confidence when that sample is still available.</p>
+                <p>Do not leave opened packs inside the hen house.</p>
+                <p>Other support for your flock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Traders might stir <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Egg marketers can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a feed product with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Vaduz</h2>
-                <p>Which toxin may a binder be named against? Only the one it's authorised for, and there are few of those. If you need a poultry feed supplements exporter in Vaduz, let the importer look at that sentence first.</p>
-                <p>Coffee over it: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crumbs? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The wording for toxin binders is especially sensitive. If you need a poultry feed supplements exporter in Vaduz, let the importer compare the active material and target species with the current authorisation.</p>
+                <p>Paperwork is outlined on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for export orders</a>.</p>
+                <p>Do you have a question about grain or shells? <a href="../contact-us.php" title="Contact Us">Send us your results</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does pink on a cob mean?</span>
+                        <span>What can pink maize mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often fusarium. Have it tested for DON and zearalenone, and keep it back until you know.</p>
+                        <p>It often points to Fusarium. Have it tested for DON and zearalenone, and do not feed it until the result is known.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How coarse should feed be for layers?</span>
+                        <span>How coarse should layer feed be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Even, medium-coarse, with little dust, so they don't pick it over. Ask your feed adviser.</p>
+                        <p>An even, medium-coarse structure with little dust is a common goal. Your feed adviser can check it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use your items on an organic farm?</span>
+                        <span>Can these items be used on an organic farm?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without your scheme's consent. A poultry feed supplements supplier in Vaduz should say so first.</p>
+                        <p>Not without permission from the inspection body. A poultry feed supplements supplier in Vaduz should point this out first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs?</span>
+                        <span>Are small packs possible for a mobile hen house?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned for small flocks. Contact us as a poultry feed supplements exporter in Vaduz.</p>
+                        <p>They can be planned for suitable products. Contact us as a poultry feed supplements exporter in Vaduz with bird numbers.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does pink on a cob mean?",
+      "name": "What can pink maize mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often fusarium. Have it tested for DON and zearalenone, and keep it back until you know."
+        "text": "It often points to Fusarium. Have it tested for DON and zearalenone, and do not feed it until the result is known."
       }
     },
     {
       "@type": "Question",
-      "name": "How coarse should feed be for layers?",
+      "name": "How coarse should layer feed be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Even, medium-coarse, with little dust, so they don't pick it over. Ask your feed adviser."
+        "text": "An even, medium-coarse structure with little dust is a common goal. Your feed adviser can check it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use your items on an organic farm?",
+      "name": "Can these items be used on an organic farm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without your scheme's consent. A poultry feed supplements supplier in Vaduz should say so first."
+        "text": "Not without permission from the inspection body. A poultry feed supplements supplier in Vaduz should point this out first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs?",
+      "name": "Are small packs possible for a mobile hen house?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned for small flocks. Contact us as a poultry feed supplements exporter in Vaduz."
+        "text": "They can be planned for suitable products. Contact us as a poultry feed supplements exporter in Vaduz with bird numbers."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Vilnius | Varah Healthcare";
-  $description = "Calcium liquid from India for Vilnius dairy farms, egg farms, vets, clinics and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Vilnius dairy farms, egg farms, vets and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare, 500 ml to 20 L.";
   $keyword = "Calcium Liquid manufacturer in Vilnius,Calcium Liquid supplier in Vilnius,Calcium Liquid exporter in Vilnius,Third party manufacturing of calcium liquid in Vilnius,Private label calcium liquid in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">In the Big Square There's One Single Paving Stone Among Thousands, Whoever Finds It Turns Round on It Three Times and Has a Wish, and Nobody'll Tell You Where It Is</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Fresh Cows and for Layers Named on the Label</p>
 
                     <div class="vpro-product-features">
-                        <p>Tourists are walking about with their heads down. A child's found it, she's spinning, arms out, eyes shut. On the stone next to it nothing happens. A yard to the left, nothing. The people who live here smile and keep quiet, or they say: you'll notice. Three times, no more. The fourth only makes you dizzy. For dairy farms, egg farms, vets, clinics and importers that need a calcium liquid manufacturer in Vilnius, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Only part of a dairy herd is likely to need extra calcium at calving. Records from last year help the farm to find these cows in advance. For dairy farms, egg farms, vets, clinics and importers that need a calcium liquid manufacturer in Vilnius, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> On this one stone, not on the next</li>
+                            <li><i class="fas fa-check"></i> For chosen cows and not for the whole barn</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Square With Your Head Down</h2>
-                    <p class="vpro-science-desc">A yard to the left?</p>
+                    <h2 class="vpro-science-title">Building the Calving List</h2>
+                    <p class="vpro-science-desc">Herd software already holds most of the answers.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Square</h3>
-                                <p>The herd. Most cows need none of it.</p>
+                                <h3>Lactation Number</h3>
+                                <p>Cows entering a third or later lactation deserve attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stone</h3>
-                                <p>One cow, one night. That's where it counts.</p>
+                                <h3>Health History</h3>
+                                <p>Past milk fever or a difficult start increases concern.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fourth Turn</h3>
-                                <p>Too much. It only makes her sick.</p>
+                                <h3>Body Condition</h3>
+                                <p>Very fat cows often eat less around calving.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Search,<br>Stand, Turn</h2>
+      <h2>Safe Oral<br>Use</h2>
       <p>
-        Eyes shut.
+        Check the cow before opening the bottle.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Search</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Pick out cows at risk from your records.
+          She must be standing, alert and swallowing normally.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stand</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Be there on the night she calves.
+          Pour slowly and keep her head level.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Repeat</h3>
         <p>
-          Dose by the label, and not once more.
+          Offer a second dose only as the label and the vet advise.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are You Standing on the Right Stone?</h2>
-                <p>Forty cows, forty bottles: that's paving the square. A calcium liquid manufacturer in Vilnius's market would like you to look for the one stone. The barn computer knows it: fourth calf, eleven thousand litres, too fat, went down last year. There are perhaps six of those in forty.</p>
-                <p>And the right night. After calving, when she's standing and swallowing. A dose. The second as it says on the label. That's all the turning there is, more brings nothing except an upset stomach.</p>
-                <p>If she's lying there, cold, with an S in her neck, you're on the wrong stone with a bottle. Ring, a drip, slowly, from the vet. Never by mouth.</p>
-                <p>The three weeks before decide on how many stones there are: low-potassium grass or straw, magnesium, close-up minerals, perhaps acid salts with urine checks by the vet. Silage from slurried leys is often full of potassium.</p>
-                <p>Hens want coarse shell or lime every evening, and light in winter. The liquid on the days named on the label.</p>
-                <p>In 100 ml Calcium Gold there are 6000 mg calcium, in Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. The two herbs have to be cleared for feed before anything travels.</p>
-                <p>A yard to the left! In the yard the uncle's laid slabs, eleven rows of them. Under one, he says, lies luck, he's forgotten which. He's spinning on all of them, one after another. The cow, that's the aunt in a brown jumper, is going to calve tonight, she's got a bad feeling, last year she lay there. The uncle's coming with a bottle for everyone. Stop, says the grandmother. The girl's got the book: this one here. One. The rest are asleep. Everybody waits. At half past two there's a calf. Now, says the vet, she's standing, she's swallowing, up to here. That was once. At breakfast twice. And three times? asks the uncle. Doesn't say so, says the vet, and puts the cork in. The aunt's standing there with all four feet on one stone, she's looking round, she's not lying down. The uncle scratches a small cross on it. A sweeper had swept the square for thirty years, each morning at five. Of course he knew which one it was. He'd never told anybody and never turned on it. Then his wife was in hospital. At five he put down his broom. He looked round. He turned, an old man in an orange waistcoat, three times. When he opened his eyes a street-lamp fitter was standing there, a night nurse, and a taxi driver. They were all looking at the sky.</p>
-                <p>So that there are fewer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs on one stone. Which is it with yours?</p>
+                <h2>Calving Calcium and Eggshell Support</h2>
+                <p>Giving a bottle to all forty cows costs money and may still miss the real problem. A calcium liquid manufacturer in Vilnius's market should recommend a list drawn up with the vet. Age, yield, condition and earlier milk fever help to choose the animals. In many herds this is a small group, and the staff can then observe each of them properly.</p>
+                <p>Prevention begins about three weeks before calving. Silage from fields that receive a lot of slurry may contain high potassium, which makes it harder for a cow to regulate calcium. Lower-potassium hay or straw, sufficient magnesium and a suitable close-up mineral are common measures. Diets with acidifying salts must be planned by a specialist and followed with urine tests.</p>
+                <p>A larger dose is not a safer dose. Too much oral calcium can irritate the digestive tract and put the cow off her feed. Follow the label, write down the time and watch whether she eats, drinks and passes dung. If she becomes weak in spite of the first dose, do not simply continue. She needs a vet.</p>
+                <p>Cold ears, a swaying walk, a bent neck or lying down with a dull look can point to advanced milk fever. Such a cow must not receive liquid by mouth, since it can enter her lungs. Call the vet at once, keep her lying on her chest and cover her in cold weather. The vet will decide on an infusion.</p>
+                <p>For layers, the main calcium source is the feed. Coarse shell or limestone offered in the afternoon helps during the night. Also check vitamin D, phosphorus, hen age, lighting and feed intake. The liquid may be considered only when laying hens are named on the label, and for the period given there.</p>
+                <p>One hundred millilitres of Calcium Gold provide 6000 mg calcium. The same volume of Calcium Xtrapower provides 3000 mg. The formulas also include vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti. The importer must confirm that both herbs and any statement about milk fever are acceptable under EU feed rules.</p>
+                <p>Farms can reduce the number of risk cows with the advice on <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Layer farms will find more under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid then stays what it should be, a measured aid for a few animals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Vilnius</h2>
-                <p>Calvings, lactation, yield, who's been down before: a calcium liquid supplier in Vilnius goes across the square with that list. For hens age, cracks.</p>
-                <p>Clinics could print it out for each farm every month. Calcium liquid's then ordered by the head and not by the pallet.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>In the same square:</p>
+                <p>A calcium liquid supplier in Vilnius can estimate demand from calvings per month, lactation numbers and past cases. For hens, send age, breed, laying rate and the share of cracked eggs.</p>
+                <p>Clinics may prepare a monthly risk list for client farms. Calcium liquid can then be ordered by the number of cows and not by guesswork.</p>
+                <p>Store it upright, dark and protected from frost.</p>
+                <p>Useful together with a calving plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might mark <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary wholesalers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Vilnius</h2>
-                <p>Winter's the snag: frost splits bottles and spoils the mix. If you need a calcium liquid exporter in Vilnius, let the freight run between April and October, or heated.</p>
-                <p>Three times round: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Found it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Winter freight can expose bottles to hard frost for days. If you need a calcium liquid exporter in Vilnius, plan shipment for the milder months or ask the forwarder for heated transport.</p>
+                <p>Closures, cartons and papers are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many calvings do you expect this season? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That varies, often a small part. Your vet finds them by age, yield, condition and history.</p>
+                        <p>It varies between herds and is often a small group. Your vet can identify them by age, yield, condition and history.</p>
                     </div>
                 </div>
 
@@ -285,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Too much upsets her stomach and brings nothing. Keep to the label.</p>
+                        <p>No. Too much can upset digestion and appetite, so keep to the label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if she's already lying down?</span>
+                        <span>What should be done if the cow is already lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet. A calcium liquid supplier in Vilnius has to say no to the bottle there.</p>
+                        <p>Give nothing by mouth and call a vet. A calcium liquid supplier in Vilnius should always say this first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which packs are there?</span>
+                        <span>Which packs are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Vilnius.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vilnius with your monthly calvings.</p>
                     </div>
                 </div>
             </div>
@@ -323,7 +322,7 @@
       "name": "How many cows in a herd are at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That varies, often a small part. Your vet finds them by age, yield, condition and history."
+        "text": "It varies between herds and is often a small group. Your vet can identify them by age, yield, condition and history."
       }
     },
     {
@@ -331,23 +330,23 @@
       "name": "Is more calcium safer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Too much upsets her stomach and brings nothing. Keep to the label."
+        "text": "No. Too much can upset digestion and appetite, so keep to the label."
       }
     },
     {
       "@type": "Question",
-      "name": "What if she's already lying down?",
+      "name": "What should be done if the cow is already lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet. A calcium liquid supplier in Vilnius has to say no to the bottle there."
+        "text": "Give nothing by mouth and call a vet. A calcium liquid supplier in Vilnius should always say this first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which packs are there?",
+      "name": "Which packs are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Vilnius."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vilnius with your monthly calvings."
       }
     }
   ]

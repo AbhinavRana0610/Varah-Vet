@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Roseau | Varah Healthcare";
-  $description = "Mineral mixture from India for Roseau goat, sheep and cattle keepers, co-ops, farm shops and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Roseau goat, sheep and cattle keepers, co-ops, shops and importers: calcium, phosphorus, zinc and vitamins by Varah.";
   $keyword = "Mineral Mixture manufacturer in Roseau,Mineral Mixture supplier in Roseau,Mineral Mixture exporter in Roseau,Third party manufacturing of mineral mixture in Roseau,Private label mineral mixture in Roseau";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Roseau</h1>
-                    <p class="vpro-product-subtitle">Cocoa Comes in a Hard Brown Stick Here, With the Spices Already in It, and Every Morning You Grate a Little Into the Pot</p>
+                    <p class="vpro-product-subtitle">Measured Daily Minerals for Goats, Sheep and Cattle on Island Forage</p>
 
                     <div class="vpro-product-features">
-                        <p>Beans from behind the house, roasted, pounded, with cinnamon, nutmeg, bay leaf, rolled by hand while it's still warm. When it's cold you could knock a nail in with it. In the morning the grater's put over the pot: krrt, krrt, four strokes, five. The whole kitchen's awake. Nobody would think of throwing in the stick. For goat, sheep and cattle keepers, co-ops, farm shops and importers that need a mineral mixture manufacturer in Roseau, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Heavy rain washes nutrients from steep soils, and green browse may contain less phosphorus, sodium or zinc than animals need. A small measured amount each day can fill part of that gap. For goat, sheep and cattle keepers, co-ops, farm shops and importers that need a mineral mixture manufacturer in Roseau, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For goats, cattle, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For wet grass, bush, banana, breadfruit and legumes</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Five strokes each morning, never the whole stick</li>
+                            <li><i class="fas fa-check"></i> A weighed amount for each animal</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Grater, at Six</h2>
-                    <p class="vpro-science-desc">Krrt, krrt.</p>
+                    <h2 class="vpro-science-title">Mineral Needs on Wet Forage</h2>
+                    <p class="vpro-science-desc">Green leaves do not contain every nutrient in balance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stick</h3>
-                                <p>The bag. Strong, and lasts for weeks.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Supports appetite, bone, growth and reproduction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grater</h3>
-                                <p>A scoop. So it is always the same.</p>
+                                <h3>Zinc</h3>
+                                <p>Contributes to healthy skin, hooves and young stock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pot</h3>
-                                <p>The daily bucket with feed in it.</p>
+                                <h3>Sodium</h3>
+                                <p>Usually comes from clean salt, so check it separately.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Grate,<br>Stir, Drink</h2>
+      <h2>Feed Minerals<br>Without Waste</h2>
       <p>
-        Every morning.
+        A bowl works better than an open box in the rain.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Grate</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Measure one day's share by scoop.
+          Learn how many grams your scoop holds when level.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Mix it into something they like.
+          Combine the dose with a little bran or another suitable feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drink</h3>
+        <h3>Step 3: Separate</h3>
         <p>
-          See that each one gets her part.
+          Give each animal its own bowl and watch until it is empty.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Five Strokes, or the Whole Stick?</h2>
-                <p>Or none, because it rained and you forgot. A mineral mixture manufacturer in Roseau's market sees tubs that were opened in January, and in March there's a brown stone in them. Rain has washed the slopes for thousands of years. The bush is green and full of water, but thin on phosphorus, sodium, zinc, copper. Goats that lick at walls or chew bones are telling you.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide: 20 to 25 grams daily for goats, sheep and calves, 40 to 50 for adult cattle. For a small island goat of twenty-five kilos rather less, ask. Salt's not the same thing: look in the specification, and give clean salt as well if it's lacking.</p>
-                <p>How to: a handful of bran, chopped banana stem, or coconut meal, the scoop into it, one bowl each, before they go out on their ropes. No open box in the rain.</p>
-                <p>Sheep: copper, look at the figure. Hens, pigs: no.</p>
-                <p>The importer asks about permits and cultures.</p>
-                <p>Grate some. At six it's still dark, and in the kitchen stands the uncle in his nightshirt with the stick, and he's in a hurry. Splash, all of it into the pot. He stirs. It's lying at the bottom like a brick. The first cup's hot water. The last one, that the nephew gets, you can stand a spoon up in. He can't sleep for two days. That's the open box in the yard, says the vet, first come first served, the boss goat's got the lot, and the little one's had hot water. Fish it out. Dry it. Krrt, says the grandmother, five strokes, that's twenty grams. A pinch of salt. Banana stem in it, stir, a bowl for each. The girl's putting them down at arm's length from one another, and she stays there until they're empty, that takes four minutes. The next morning krrt. The next, it's pouring, thunder, he'd much rather stay in bed. He's lying there listening. From next door you can hear a krrt. From across the way, as well. He sighs and gets up. Children who study abroad get a stick sent to them, wrapped in brown paper. The customs dog sits down in front of it every time and won't move. One girl in a cold city says she's never made any tea with hers. It's on the radiator. It works like that, too.</p>
-                <p>Wet bush: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's five strokes, even in the rain. Can you hear the neighbour's?</p>
+                <h2>Daily Minerals for Tethered Goats and Small Herds</h2>
+                <p>Goats that lick walls, chew bones or grow poorly may be short of minerals, although worms and low energy can cause similar signs. A mineral mixture manufacturer in Roseau's market should ask about forage, concentrate and deworming before selling a pack. Check eyelids and body condition at the same time. If an animal is weak or pale, a mineral alone will not deal with the main problem.</p>
+                <p>Each kilogram of our mixture carries 9000 mg zinc, with 25.5% calcium, 12.75% phosphorus, vitamins and lactobacillus. General daily guidance is 20 to 25 grams for goats, sheep and calves and 40 to 50 grams for adult cattle. Very small or young animals may need less. Ask an adviser to calculate the amount from body weight and other feeds.</p>
+                <p>Individual feeding is practical when a family owns only a few animals. Mix the dose with a little bran, chopped feed or concentrate and offer it in a dry bowl. Tie animals far enough apart so that one does not eat the share of two. A box left in the open may fill with rain, and dominant goats can take too much while others receive none.</p>
+                <p>Mineral mixture and common salt are different products. Read the analysis to see whether sodium is included and at what level. Clean salt may be offered separately under advice, with fresh water always available. Do not combine several mineral packs by guesswork. A kitchen scale can show how many grams a level scoop holds, and the measure should then stay in the container.</p>
+                <p>Sheep are sensitive to copper. Compare the batch composition with concentrate, licks and forage before using the mixture for them. Never assume that a goat mineral is safe for sheep. Dairy cows also need a separate plan shortly before calving, because the mixture is rich in calcium. Poultry must not receive this ruminant product, even in a small quantity.</p>
+                <p>Island humidity can harden an open pack. Close the liner and lid after every use, keep the container above floor level and use a dry scoop. If the powder is mouldy, wet or smells unusual, do not feed it. Co-ops that repack goods must follow local rules and pass on the full label, batch code and expiry date.</p>
+                <p>Digestive care is covered in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, pale or weak animals in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk cows in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture gives steady support when every animal receives a weighed daily share.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For wet grass, bush and banana diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Roseau</h2>
-                <p>How many goats, how heavy, what grows there? A mineral mixture supplier in Roseau can already say how many weeks a tub will last. Sheep as well? Then copper.</p>
-                <p>One-kilo tubs with lids are right for a yard. Mineral mixture in twenties suits a co-op that weighs it out dry, on the same day.</p>
-                <p>Shut the lid. No, properly.</p>
-                <p>In the same kitchen:</p>
+                <p>Number, approximate weight, forage and other feeds are the main facts for goats or sheep. A mineral mixture supplier in Roseau can use them to estimate how long a pack will last.</p>
+                <p>A 1 kg pack may suit a household, while a co-op can compare 5 kg or larger sizes. Mineral mixture should be finished within a sensible period after the seal is broken.</p>
+                <p>Write the opening date on the lid with a waterproof pen.</p>
+                <p>Products to consider for other needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might roll <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stick of their own</a>.</p>
+                <p>Farm shops can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat mineral under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Roseau</h2>
-                <p>Permit, culture, copper, label: the importer. If you need a mineral mixture exporter in Roseau, that's the item to begin with, it keeps, and everyone can use it.</p>
-                <p>Another cup: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Krrt? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Permits, vitamins, lactobacillus and mineral sources are reviewed through the importer. If you need a mineral mixture exporter in Roseau, choose packs with liners that suit repeated opening.</p>
+                <p>Moisture protection during freight is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate your need, <a href="../contact-us.php" title="Contact Us">send animal numbers and weights</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long does a kilo last three goats?</span>
+                        <span>How long does 1 kg last for three goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 20 grams each about sixteen days. Small goats need less, so perhaps three weeks.</p>
+                        <p>At 20 grams each a day, about sixteen days. Smaller goats may need less, so ask an adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I leave it out in a box?</span>
+                        <span>Can the mixture be left in an open box?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not in this rain, and the strong ones take it all. Give each a bowl.</p>
+                        <p>Rain spoils it, and strong animals may eat too much. Individual dry bowls are safer for a small group.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it a salt lick?</span>
+                        <span>Is mineral mixture the same as a salt lick?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A mineral mixture supplier in Roseau should explain the difference, and that clean salt may be needed too.</p>
+                        <p>No. A mineral mixture supplier in Roseau should explain the analysis and whether clean salt is also needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if it has gone lumpy?</span>
+                        <span>Can lumpy powder still be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If only damp and still in date ask us, if mouldy throw it out. Contact us as a mineral mixture exporter in Roseau for tubs that close.</p>
+                        <p>Do not use it if it is wet, mouldy or past its date. Contact us as a mineral mixture exporter in Roseau with the batch code and a photograph.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long does a kilo last three goats?",
+      "name": "How long does 1 kg last for three goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 20 grams each about sixteen days. Small goats need less, so perhaps three weeks."
+        "text": "At 20 grams each a day, about sixteen days. Smaller goats may need less, so ask an adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I leave it out in a box?",
+      "name": "Can the mixture be left in an open box?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not in this rain, and the strong ones take it all. Give each a bowl."
+        "text": "Rain spoils it, and strong animals may eat too much. Individual dry bowls are safer for a small group."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it a salt lick?",
+      "name": "Is mineral mixture the same as a salt lick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A mineral mixture supplier in Roseau should explain the difference, and that clean salt may be needed too."
+        "text": "No. A mineral mixture supplier in Roseau should explain the analysis and whether clean salt is also needed."
       }
     },
     {
       "@type": "Question",
-      "name": "What if it has gone lumpy?",
+      "name": "Can lumpy powder still be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If only damp and still in date ask us, if mouldy throw it out. Contact us as a mineral mixture exporter in Roseau for tubs that close."
+        "text": "Do not use it if it is wet, mouldy or past its date. Contact us as a mineral mixture exporter in Roseau with the batch code and a photograph."
       }
     }
   ]

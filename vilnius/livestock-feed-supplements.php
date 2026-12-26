@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Vilnius | Varah";
-  $description = "Livestock feed supplement range from India for Vilnius beef, dairy, sheep and goat farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Vilnius beef, dairy, sheep and goat farms: rumen, bloat, iron and stress support by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Vilnius,Livestock Feed Supplements supplier in Vilnius,Livestock Feed Supplements exporter in Vilnius,Third party manufacturing of livestock feed supplements in Vilnius,Private label livestock feed supplements in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">For Weddings They Bake a Cake as Tall as a Child Over an Open Fire, on a Turning Spit, One Ladle of Batter After Another, Until Branches Grow Out of It Like on a Fir Tree</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Turnout, Housing and Fattening</p>
 
                     <div class="vpro-product-features">
-                        <p>Forty eggs, sixty, at one baker's three hundred. The spit turns, somebody ladles, it drips, it browns, next ladle. The spikes come by themselves, from the dripping. If you pour everything on at once it's lying in the fire. It takes five hours. Your face is glowing, your back's cold. For beef, dairy, sheep and goat farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Vilnius, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Two large feed changes shape the livestock year in Lithuania. Animals go out to young grass in spring and return to silage, hay and grain in autumn. For beef, dairy, sheep and goat farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Vilnius, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For beef, dairies, sheep, goats, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For pasture, grass silage, hay, grain, rapeseed cake and beet</li>
                             <li><i class="fas fa-check"></i> For turnout, housing, fattening, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> A ladle, then turn</li>
+                            <li><i class="fas fa-check"></i> Planned for a defined feed change</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Fire With a Glowing Face</h2>
-                    <p class="vpro-science-desc">Next ladle.</p>
+                    <h2 class="vpro-science-title">Key Dates in the Barn Calendar</h2>
+                    <p class="vpro-science-desc">Write them down and prepare in advance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Spit</h3>
-                                <p>The day. It turns evenly, always the same.</p>
+                                <h3>Before Turnout</h3>
+                                <p>Check magnesium supply, hooves and the worm control plan.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ladle</h3>
-                                <p>A little new feed. Let it set first.</p>
+                                <h3>Before Housing</h3>
+                                <p>Clean the barn, check ventilation and vaccinate as the vet advises.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Branches</h3>
-                                <p>Rumen lining. It grows if you give it time.</p>
+                                <h3>Start of Fattening</h3>
+                                <p>Separate animals by size and bring in grain slowly.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Turn,<br>Ladle, Brown</h2>
+      <h2>Raising Grain<br>for Beef Cattle</h2>
       <p>
-        Not everything at once.
+        Small steps protect the rumen wall.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Turn</h3>
+        <h3>Step 1: First Days</h3>
         <p>
-          Keep feeding times and base ration steady.
+          Offer about one kilo with long straw or hay always available.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ladle</h3>
+        <h3>Step 2: Next Steps</h3>
         <p>
-          Add a small share of the new feed.
+          Add around half a kilo every three to four days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Brown</h3>
+        <h3>Step 3: If Dung Turns Loose</h3>
         <p>
-          Wait till it's taken, then add the next.
+          Stop the increase and return to the last safe amount.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Has the Last Layer Set?</h2>
-                <p>The rumen's got little branches inside, and with grain they grow, but only in three weeks. A livestock feed supplement manufacturer in Vilnius's market thinks of the cake: layer, wait, layer. Bulls going on to grain: a kilo, every third or fourth day half a kilo more, straw in reach. Whoever tips in six on the first evening will be scraping the batter out of the fire.</p>
-                <p>In May out on young grass, in October back in: both take two weeks. Before turnout magnesium for suckler cows in milk, against staggers. Fluke and worms by dung test. Before housing clip backs, lots of air, vaccine against flu on advice.</p>
-                <p>Sugar beet, potatoes: chopped, or she'll choke on one, and little at first.</p>
-                <p>Between two layers yeast, enzymes or herbs may help, if authorised for that species, by the label. The 100 ml bloat bottle's for mild cases on advice. If it's gasping: vet.</p>
-                <p>Sheep: copper. Horses: no.</p>
-                <p>Next ladle! In the garden the fire's burning, the uncle's got a bucket of batter with eleven dozen eggs. He's in a hurry, the bride's coming at five. Whoosh, all of it. It's hissing. It smells of burnt pancake, there's nothing on the spit. The bull, that's the nephew in a brown jumper, has just come off the pasture, he's standing in front of a mountain of barley. He's opening his mouth. Turn, says the grandmother, she's meaning both. One ladle. It drips. Wait till it's brown. The girl pushes the barley away, except for a kilo, and straw in front of it. On the fourth day a bit more. The vet's looking: chewing, dung, fine, next one, and from the second layer to the fifth a pinch from the tin, by the label. At noon you can see the first little spikes. The uncle's turning. He's quite red in the face, he's not saying anything, he's turning. At five the thing's as tall as the flower girl. In the bull there's one too, only you can't see it. One baker had made such cakes for the whole district, for weddings and christenings. For herself she'd never had one, there'd been a war on at the time and only one egg. When she'd been married fifty years her apprentices took the spit away from her and sat her in a chair. They ladled for seven hours. She said just once, a bit slower. In the evening it was crooked, and it had one branch much too long. She broke that one off. That was the egg, she said to her husband.</p>
-                <p>With every layer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement goes from layer two to five. Is it brown yet?</p>
+                <h2>Feed Changes for Cattle, Sheep and Goats</h2>
+                <p>The rumen lining needs weeks to adapt to grain. A livestock feed supplement manufacturer in Vilnius's market must respect this biological limit. Yeast, enzymes or herbs may support the change if they are authorised for the species. They do not allow a farm to pour out several kilos on the first evening. Straw or hay within reach remains the most reliable safeguard.</p>
+                <p>Spring pasture tempts farmers to turn stock out quickly. Begin with short grazing after a meal of hay and extend the time over about two weeks. Suckler cows with young calves are at special risk of grass staggers, because fresh grass can be low in available magnesium. A cow that trembles, falls or has cramps needs emergency treatment.</p>
+                <p>Magnesium should be offered from two to three weeks before turnout and continued during the first weeks outside. It does not taste good, so mix it with something the cows like and watch that every cow eats her share. Salt matters as well. Our standard mineral does not name magnesium as a main value, so ask for a suitable formula.</p>
+                <p>Potatoes and sugar beet are useful feeds when available. Whole roots can block the gullet, so chop them, remove soil and start with little. Never feed frozen, green or rotten potatoes. Clover-rich pasture carries a bloat risk. A 100 ml bloat product may be used in mild cases on veterinary advice, whereas severe swelling with laboured breathing requires a vet at once.</p>
+                <p>Autumn housing brings animals together in warm, damp air. Clip long, dirty backs if the vet or adviser recommends it, keep air moving above the animals and provide dry bedding. Dung tests show whether fluke and worms must be treated. Coughing or fever is a medical matter, not a sign that more vitamins are required.</p>
+                <p>Sheep need separate attention because copper from cattle feed can harm them. Read every label, including mineral buckets. Lambs and kids need smaller amounts than adult stock. Use each product only for the species and age stated on its pack, and store cattle and sheep products apart.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily supply, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking herds. A livestock feed supplement fits best between two well-planned rations, with fixed start and end dates.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Vilnius</h2>
-                <p>What do they eat today and what should they eat in three weeks? A livestock feed supplement supplier in Vilnius turns the spit from one to the other. Weight, head.</p>
-                <p>Mills could deliver fattening grain with a plan of layers. A livestock feed supplement stands on it for ten days, no longer.</p>
-                <p>Dry, yeast cool, not frozen.</p>
-                <p>Over the same fire:</p>
+                <p>What do the animals eat now, and what should they eat in three weeks? A livestock feed supplement supplier in Vilnius can plan around these two rations together with weight and head count.</p>
+                <p>Mills could add a step-by-step feeding table to their fattening feed. A livestock feed supplement listed in that table is more likely to be used at the right time.</p>
+                <p>Keep live yeast cool and dry, but do not freeze it.</p>
+                <p>Further products for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might bake <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a rumen product with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Vilnius</h2>
-                <p>Yeast has a strain number and an authorisation number, and those two don't always belong together. If you need a livestock feed supplement exporter in Vilnius, we'll send ours, your importer looks.</p>
-                <p>Without a branch broken: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Next ladle? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>For yeast and enzymes, the exact strain or activity has to match an EU authorisation. If you need a livestock feed supplement exporter in Vilnius, ask us for these identifiers and let the importer compare them.</p>
+                <p>The order procedure appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>When will your animals change feed? <a href="../contact-us.php" title="Contact Us">Send us the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How fast may I raise grain for bulls?</span>
+                        <span>How quickly can grain be raised for beef bulls?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About half a kilo every three to four days, with straw. Slow down if dung gets loose or grey.</p>
+                        <p>About half a kilo every three to four days, with straw available. Slow down if dung becomes loose or grey.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I give magnesium?</span>
+                        <span>When should magnesium be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Two to three weeks ahead of turnout and in the first weeks out, especially cows in milk.</p>
+                        <p>From two to three weeks before turnout and through the first weeks on pasture, above all to cows with calves.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can yeast replace the three weeks?</span>
+                        <span>Can yeast replace slow adaptation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Vilnius should never say it does.</p>
+                        <p>No. A livestock feed supplement supplier in Vilnius should never claim that it can.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there small packs?</span>
+                        <span>Can small packs be supplied?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Vilnius.</p>
+                        <p>They can be planned for suitable products. Contact us as a livestock feed supplement exporter in Vilnius with pack size and quantity.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How fast may I raise grain for bulls?",
+      "name": "How quickly can grain be raised for beef bulls?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About half a kilo every three to four days, with straw. Slow down if dung gets loose or grey."
+        "text": "About half a kilo every three to four days, with straw available. Slow down if dung becomes loose or grey."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I give magnesium?",
+      "name": "When should magnesium be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two to three weeks ahead of turnout and in the first weeks out, especially cows in milk."
+        "text": "From two to three weeks before turnout and through the first weeks on pasture, above all to cows with calves."
       }
     },
     {
       "@type": "Question",
-      "name": "Can yeast replace the three weeks?",
+      "name": "Can yeast replace slow adaptation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Vilnius should never say it does."
+        "text": "No. A livestock feed supplement supplier in Vilnius should never claim that it can."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there small packs?",
+      "name": "Can small packs be supplied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Vilnius."
+        "text": "They can be planned for suitable products. Contact us as a livestock feed supplement exporter in Vilnius with pack size and quantity."
       }
     }
   ]

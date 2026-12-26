@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Kyiv | Varah";
-  $description = "Growth promoter supplements from India for Kyiv calf rearers, broiler farms, vets, shops and importers from Varah Healthcare: Calf Expert, poultry liquid.";
+  $description = "Growth promoter supplements from India for Kyiv calf rearers, broiler farms, vets and importers: Calf Expert and a poultry liquid by Varah Healthcare.";
   $keyword = "Growth Promoter Supplements manufacturer in Kyiv,Growth Promoter Supplements supplier in Kyiv,Growth Promoter Supplements exporter in Kyiv,Third party manufacturing of growth promoter supplements in Kyiv,Private label growth promoter supplements in Kyiv";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Kyiv</h1>
-                    <p class="vpro-product-subtitle">Young Sunflowers Follow the Sun, and Nobody Has to Turn Them</p>
+                    <p class="vpro-product-subtitle">Separate Nutritional Products for Calves and Poultry, With No Listed Hormones or Antibiotics</p>
 
                     <div class="vpro-product-features">
-                        <p>In June the whole field looks east in the morning and west in the evening. At night they swing back. When they're grown they stop and stand still, heavy, facing the sunrise. No farmer goes through the rows and turns heads. For calf rearers, broiler farms, vets, shops and importers that need a growth promoter supplements manufacturer in Kyiv, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Growth promoter is a category name on our website and should not be read as a promise. Calves and birds grow through suitable feed, good health and a clean environment. For calf rearers, broiler farms, vets, shops and importers that need a growth promoter supplements manufacturer in Kyiv, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Give them sun, then let them</li>
+                            <li><i class="fas fa-check"></i> Used beside complete feed and good daily care</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Field</h2>
-                    <p class="vpro-science-desc">Hat on.</p>
+                    <h2 class="vpro-science-title">Answer These Points First</h2>
+                    <p class="vpro-science-desc">They show which product, if any, is suitable.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sun</h3>
-                                <p>Milk, plenty, and on time.</p>
+                                <h3>Species</h3>
+                                <p>Calf Expert is for calves, and the nutrient liquid is for poultry.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Soil</h3>
-                                <p>A dry bed, clean water.</p>
+                                <h3>Present Diet</h3>
+                                <p>Milk powder, starter or complete feed may already contain added vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bee</h3>
-                                <p>A supplement. Pays a visit.</p>
+                                <h3>Reason for Slow Growth</h3>
+                                <p>Illness, cold, crowding and poor feed must be ruled out.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sow,<br>Thin, Watch</h2>
+      <h2>A Weekly<br>Growth Check</h2>
       <p>
-        Do not turn heads.
+        Use the same scale or tape each time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sow</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Begin well in the first hours.
+          Record a fixed group of calves or a random sample of birds.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Thin</h3>
+        <h3>Step 2: Explain</h3>
         <p>
-          Give each one space.
+          Compare feed, water, illness and house conditions.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Measure, compare, correct.
+          Correct one cause and measure again after a set time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Nobody Turns the Heads</h2>
-                <p>Growing's something that calves do by themselves if you let them. A growth promoter supplements manufacturer in Kyiv's market finds that a little inconvenient to say, because its category is called that. But it's a heading on our website and no active substance. In neither formula is an antibiotic or a hormone listed, and the importer clears up whether the term may be used.</p>
-                <p>Calf Expert is herbal, with vitamins and minerals, for calves, in 500 ml and 1 litre. It can fly by like a bee where there are blossoms already: four litres of tested colostrum early on, six to eight litres of milk a day, starter, water from day two or three, straw up to the hocks.</p>
-                <p>The poultry liquid contains soya protein hydrolysate, amino acids and vitamins and belongs to birds only. A complete feed has usually covered that already.</p>
-                <p>In winter calves burn up milk to keep warm. More milk, a jacket, a hutch facing south, no draught. If power's off, warm the milk on gas, and keep to the hours as far as possible.</p>
-                <p>Piglets, lambs and kids aren't on the labels. Coughs, scours and swollen navels go to the vet on the same day.</p>
-                <p>Play sunflowers. All of you stand in the yard in rows, arms by your sides, and one's the sun and walks slowly round in a big arc with a bucket of milk. The flowers may only turn their heads towards it. Morning: everybody's looking east, there's milk, good. Noon: the sun's sitting down for lunch. The heads droop. Evening: there it comes again, two hours late, and in the back row one's looking the wrong way, for he's given up. That's the calf that you had to bottle-feed yesterday. Now somebody comes from the side with a small bottle and tries to turn his head towards the light by hand. It works, as long as he's holding it! He lets go, and it falls back. Everybody's got to laugh, the one being turned most of all. Next round, and this time the sun comes at six, at one and at seven, on the dot, with a lamp on it for the winter. After a few laps all the heads turn as if on a string, even the one in the back row. Now the bee may come, on the vet's advice, land on one of them, stay for the days on the label, and buzz off. Nobody's turned by it, but it's done some good. Stand still at the end, facing east. That's how grown ones stand. The sun's got an ache in his arm from the bucket, and wants to know who's doing it tomorrow. Silence in the field.</p>
-                <p>After weaning the way leads to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for birds to <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements are the bee. Is the sun on time where you are?</p>
+                <h2>Supporting Healthy Growth on Dairy and Broiler Farms</h2>
+                <p>A shop customer may ask for one bottle that makes every young animal grow. A growth promoter supplements manufacturer in Kyiv's market has to correct that idea. Calves and poultry digest feed differently and need different products. Neither of our formulas lists an antibiotic or hormone. Full composition should be available to the vet and importer before use.</p>
+                <p>Calf Expert contains herbs, vitamins and minerals and is supplied in 500 ml and 1 litre packs. It is intended for calves under the directions on its label. Early colostrum, adequate milk, starter and fresh water carry the main responsibility for growth. Vitamin content in milk replacer should be included when total intake is calculated.</p>
+                <p>During winter, calves use part of their feed to maintain body temperature. Offer more milk energy as advised, preferably over two or three meals. Provide dry straw and shelter without a draught. If electricity fails, use a safe method to warm milk and keep feeding times as regular as possible. Cold milk in a hurried meal can add stress.</p>
+                <p>Navel swelling, scours, coughing and sunken eyes need action on the same day. Fluids are urgent for a calf with diarrhoea, and a vet should see any calf that cannot suck or stand. Do not hide the problem by adding a general tonic. Clean feeding equipment helps to protect the remaining calves.</p>
+                <p>The poultry liquid contains soya protein hydrolysate, amino acids and vitamins. A complete broiler or layer feed may already meet these needs. The liquid can be discussed for a short period if analysis or flock conditions give a reason. Measure water use, dose accurately and flush the line when the period ends.</p>
+                <p>Good comparisons start with similar groups. Use the same age, feed and housing, then compare weight, feed used, losses and total cost. A single heavy calf or bird proves nothing. The importer must also approve product names and growth claims, because everyday sales language may be unsuitable for a label.</p>
+                <p>For birds, see <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves are covered by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements can be one small part of rearing, provided that species, dose and purpose are clear.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Kyiv</h2>
-                <p>In your first line to a growth promoter supplements supplier in Kyiv please write calves or poultry. In your second write milk per day, or the feed label.</p>
-                <p>Shops hang a sign on the shelf: not for piglets. Growth promoter supplements get asked for in that way every week.</p>
-                <p>Liquids travel before the frost.</p>
-                <p>In the same field:</p>
+                <p>Write calves or poultry in the first line of your enquiry. A growth promoter supplements supplier in Kyiv then needs age, weight, present feed, number of animals and the reason for the request.</p>
+                <p>Place both products apart on the shelf and show the species in large letters. Growth promoter supplements should never be handed to a customer who has not named the animal.</p>
+                <p>Arrange transport for liquids before the frost season.</p>
+                <p>Choose according to age and species:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>There's room for a truer name at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A neutral product name can be created with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">your own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Kyiv</h2>
-                <p>Term, category, herbs, claims and safe delivery are the importer's to clear. If you need a growth promoter supplements exporter in Kyiv, tell us which one of the two you mean.</p>
-                <p>Follow the sun to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who's carrying the bucket tomorrow? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Tell us which of the two products you mean, because the files are different. If you need a growth promoter supplements exporter in Kyiv, let the importer clear category, herbs, amino acid sources and product name.</p>
+                <p>The order of checks is found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">import planning</a>.</p>
+                <p>Do you have weight records to share? <a href="../contact-us.php" title="Contact Us">Write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much milk should a calf get in winter?</span>
+                        <span>How much milk should a calf receive in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often more than in summer, spread over two or three meals. Your vet or adviser sets the amount.</p>
+                        <p>It often needs more energy than in summer, divided into two or three meals. Your vet or adviser should set the amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to piglets?</span>
+                        <span>Is either product labelled for piglets?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, neither product is labelled for pigs.</p>
+                        <p>No. Calf Expert is for calves, and the nutrient liquid is for poultry.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No hormone is listed. A growth promoter supplements supplier in Kyiv should send you the full composition.</p>
+                        <p>No hormone is listed. A growth promoter supplements supplier in Kyiv should send the full composition for checking.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is the poultry liquid useful beside sunflower-based feed?</span>
+                        <span>Can the poultry liquid be used with sunflower-based feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps, if amino acids are short. Contact us as a growth promoter supplements exporter in Kyiv with the feed analysis.</p>
+                        <p>Only if there is a need after the feed has been calculated. Send us the analysis as a growth promoter supplements exporter in Kyiv.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much milk should a calf get in winter?",
+      "name": "How much milk should a calf receive in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often more than in summer, spread over two or three meals. Your vet or adviser sets the amount."
+        "text": "It often needs more energy than in summer, divided into two or three meals. Your vet or adviser should set the amount."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to piglets?",
+      "name": "Is either product labelled for piglets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, neither product is labelled for pigs."
+        "text": "No. Calf Expert is for calves, and the nutrient liquid is for poultry."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Does Calf Expert contain hormones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No hormone is listed. A growth promoter supplements supplier in Kyiv should send you the full composition."
+        "text": "No hormone is listed. A growth promoter supplements supplier in Kyiv should send the full composition for checking."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the poultry liquid useful beside sunflower-based feed?",
+      "name": "Can the poultry liquid be used with sunflower-based feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps, if amino acids are short. Contact us as a growth promoter supplements exporter in Kyiv with the feed analysis."
+        "text": "Only if there is a need after the feed has been calculated. Send us the analysis as a growth promoter supplements exporter in Kyiv."
       }
     }
   ]

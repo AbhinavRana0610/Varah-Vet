@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Vaduz | Varah";
-  $description = "Livestock feed supplement range from India for Vaduz cattle, sheep, goat and dairy farms, feed traders, vets and importers from Varah Healthcare.";
+  $description = "Livestock feed supplement range from India for Vaduz cattle, sheep and goat farms: rumen, bloat, iron, bone and stress support by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Vaduz,Livestock Feed Supplements supplier in Vaduz,Livestock Feed Supplements exporter in Vaduz,Third party manufacturing of livestock feed supplements in Vaduz,Private label livestock feed supplements in Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">High Above the Valley a Path's Been Cut Into the Rock Face, as Wide as a Tea Tray, With a Rope to Hold On To, and You Do It Step by Step or Not at All</p>
+                    <p class="vpro-product-subtitle">Rumen and Stress Support for Spring Grazing, Alpine Pasture and the Autumn Return</p>
 
                     <div class="vpro-product-features">
-                        <p>On the left stone, on the right nothing, and far down below a tractor the size of a ladybird. You mustn't have eaten too much. One hand on the rope, one foot, look, the other foot. If you meet somebody one of you breathes in. A boy wants to run. His father's holding him by the rucksack and doesn't say a word. After an hour there's a meadow with gentians. For cattle, sheep, goat and dairy farms, feed traders, vets and importers that need a livestock feed supplement manufacturer in Vaduz, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Valley grass can be lush in May while higher pastures are still under snow. Cattle, sheep and goats pass through several feeding stages before they are back in the barn. For farms, feed traders, vets and importers that need a livestock feed supplement manufacturer in Vaduz, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For alpine cattle, sheep, goats, beef, dairies, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For mountain hay, spring grass, alp pasture, aftermath and concentrate</li>
                             <li><i class="fas fa-check"></i> For turnout, going up, coming down, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> One hand on the rope</li>
+                            <li><i class="fas fa-check"></i> Matched to dates of turnout, ascent and return</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Rock Face, Breathing In</h2>
-                    <p class="vpro-science-desc">Don't run.</p>
+                    <h2 class="vpro-science-title">Feeding Stages by Altitude</h2>
+                    <p class="vpro-science-desc">The same animal meets three different diets.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rope</h3>
-                                <p>Hay. Never let go of it on the way.</p>
+                                <h3>Valley in Spring</h3>
+                                <p>Fast-growing grass, much potassium, little fibre and a risk of staggers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Next Step</h3>
-                                <p>A little more of the new. Then look.</p>
+                                <h3>Alp in Summer</h3>
+                                <p>Varied pasture, long walks, changing weather and little concentrate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Meadow</h3>
-                                <p>New feed, fully settled. Now eat.</p>
+                                <h3>Valley in Autumn</h3>
+                                <p>Young aftermath with clover, cold nights and a possible bloat risk.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hold,<br>Step, Look</h2>
+      <h2>Prepare for<br>the Move</h2>
       <p>
-        Other foot.
+        Start planning a month ahead.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hold</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          Keep good hay in front of them always.
+          Check hooves, parasites, vaccination and required health tests.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step</h3>
+        <h3>Step 2: Accustom</h3>
         <p>
-          Add new feed in small daily shares.
+          Increase grazing time day by day while hay is still fed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Accompany</h3>
         <p>
-          Check dung and chewing before the next.
+          Let animals walk calmly, rest and drink on the way.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is One Hand on the Rope?</h2>
-                <p>In May the valley's lush and up there there's still snow, so they're standing in it up to their bellies. A livestock feed supplement manufacturer in Vaduz's market has the rope in its hand: hay in the morning, two hours outside, three, for two weeks. Young grass has little magnesium and a lot of potassium, that's when cows collapse with staggers, so magnesium feed beforehand, on the vet's advice. Clover, wet, with hoar frost: bloat.</p>
-                <p>Before going up: hooves, worms and fluke by dung test, vaccine against blackleg if your alp's known for it, tests the authority requires. Walk the first day, don't drive them.</p>
-                <p>In September back down on to aftermath, and again it's step by step. Lambs and beef cattle into fattening: concentrate over three weeks.</p>
-                <p>On these paths yeast, enzymes, herbs may be a handhold, if they're authorised, by the label. A 100 ml bottle for mild bloat, on advice. If one's gasping the practice, at once.</p>
-                <p>Copper with sheep, look at it each time. Horses, alpacas: no.</p>
-                <p>Don't run! The uncle's hung a rope along the shed wall, under it runs a plank, as wide as a tray, a whole hand above the ground. On the other side there's clover. He's off! Three strides. He's lying in the nettles. The bull, that's the nephew in a brown jumper, had wanted to run after him. Breathe in, says the grandmother, she's got him by the jumper. First the hay, there's a bundle at the start, eat. One hand on the rope. One foot. One mouthful of clover. The girl's looking behind him, at the dung: firm. The other foot. That's Tuesday. By the drainpipe there's a tin hanging on a nail, from there to the window he gets a pinch each day, the vet's drawn it on the wall, ten days. On Friday it's softer. Stop. Stand still, two days, more hay. On again. After two weeks he's across. It's green, there are gentians, that's what the aunt's embroidered on the cushion. A mountain guide was afraid of heights in his old age, all of a sudden, in the middle of the path. He stood there with his face to the wall. Behind him was a girl of eight from the city, her first time. She waited. One hand on the rope, she said, because he'd told her that down below, other foot. She said it the whole way.</p>
-                <p>On the rope: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement goes from the drainpipe to the window. Which foot's next?</p>
+                <h2>Healthy Feed Changes From Barn to Alp and Back</h2>
+                <p>The rumen follows the calendar more slowly than the weather does. A livestock feed supplement manufacturer in Vaduz's market should build its advice around the grazing dates of the farm. Start with one or two hours on pasture after hay has been fed, then extend the time over two weeks. Yeast or enzyme products may accompany the change where they are authorised.</p>
+                <p>Grass staggers is a serious risk for cows with calves on young spring grass. The animal may twitch, walk unsteadily or collapse. This is an emergency for the vet. Prevention combines hay, lower potassium fertilising, salt and a suitable magnesium feed from two to three weeks before turnout. Do not rely on a general mineral without checking its magnesium value.</p>
+                <p>Before the ascent, dung tests help to decide on parasite control. In areas with blackleg, the vet can advise vaccination in good time. Animals with sore feet, cough or poor condition should not be sent up. They will find it harder to compete for grass and are difficult to treat far from the farm.</p>
+                <p>Pasture quality on the alp falls as summer goes on. Growing cattle may need a review of condition in August. Salt and minerals should be placed under cover, away from wet ground. Water points need regular checks. Agree on who looks after them if animals from several farms share the pasture.</p>
+                <p>Clover-rich aftermath can cause bloat, especially when hungry animals graze it early in the day. Feed hay first and observe them. The 100 ml bloat product is only for mild cases on veterinary advice. A tight left flank with gasping or falling is life-threatening and needs a vet straight away.</p>
+                <p>Sheep and goats must not simply receive the cattle product. Copper that suits cattle can poison sheep over time. Read species and dose on every pack, including licks. Lambs starting concentrate feeding need small steps, enough trough space, hay and protection against clostridial disease as advised by the vet.</p>
+                <p>Further help is given on <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, on <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and on <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk. A livestock feed supplement can accompany a change of altitude or feed, but time and good hay remain the main tools.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Vaduz</h2>
-                <p>What height, what date, what's in their bellies? A livestock feed supplement supplier in Vaduz holds on to that. Weight, head, hay test.</p>
-                <p>Alps are often grazed jointly, so one calendar for everybody helps. A livestock feed supplement's decided by the owner, not on the way up.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same path:</p>
+                <p>Please give the dates of turnout, ascent and return, with species, weights and hay quality. A livestock feed supplement supplier in Vaduz can see from these dates when support might be useful.</p>
+                <p>Traders can prepare orders before the busy spring weeks. A livestock feed supplement for a small farm should come in a pack that lasts for the planned period only.</p>
+                <p>Store yeast products cool, dry and separate from medicines.</p>
+                <p>For other feeding stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Traders might rope in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Regional traders can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an own-brand grazing product</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Vaduz</h2>
-                <p>Every yeast strain and each enzyme needs an authorisation for the species in question. Without it the item stays in India. If you need a livestock feed supplement exporter in Vaduz, we send strain numbers first.</p>
-                <p>To the gentians: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Other foot? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains and enzymes have to be authorised for the intended species. If you need a livestock feed supplement exporter in Vaduz, request the strain or activity data and pass it to your importer first.</p>
+                <p>The import file is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>When do your animals go up this year? <a href="../contact-us.php" title="Contact Us">Share your grazing plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What is grass staggers?</span>
+                        <span>What are the signs of grass staggers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A lack of magnesium in spring on young grass: twitching, staggering, collapse. It's an emergency for the vet.</p>
+                        <p>Twitching, unsteady walking and sudden collapse on young grass. It is an emergency, so call a vet at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I prevent it?</span>
+                        <span>How can the risk be reduced?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay before grazing, magnesium in the feed ahead of turnout, slow change, less potassium on the meadow.</p>
+                        <p>Feed hay before grazing, change slowly and provide a suitable magnesium feed before and after turnout.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does your bloat bottle work in an emergency?</span>
+                        <span>Is the bloat product suitable for an emergency?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It's for mild cases on advice. A livestock feed supplement supplier in Vaduz has to send gasping animals to a vet.</p>
+                        <p>No. A livestock feed supplement supplier in Vaduz should send an animal with breathing trouble to a vet immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs?</span>
+                        <span>Can packs be made for small farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Vaduz.</p>
+                        <p>This can be discussed for suitable items. Contact us as a livestock feed supplement exporter in Vaduz with your quantity.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is grass staggers?",
+      "name": "What are the signs of grass staggers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A lack of magnesium in spring on young grass: twitching, staggering, collapse. It's an emergency for the vet."
+        "text": "Twitching, unsteady walking and sudden collapse on young grass. It is an emergency, so call a vet at once."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I prevent it?",
+      "name": "How can the risk be reduced?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay before grazing, magnesium in the feed ahead of turnout, slow change, less potassium on the meadow."
+        "text": "Feed hay before grazing, change slowly and provide a suitable magnesium feed before and after turnout."
       }
     },
     {
       "@type": "Question",
-      "name": "Does your bloat bottle work in an emergency?",
+      "name": "Is the bloat product suitable for an emergency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's for mild cases on advice. A livestock feed supplement supplier in Vaduz has to send gasping animals to a vet."
+        "text": "No. A livestock feed supplement supplier in Vaduz should send an animal with breathing trouble to a vet immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs?",
+      "name": "Can packs be made for small farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Vaduz."
+        "text": "This can be discussed for suitable items. Contact us as a livestock feed supplement exporter in Vaduz with your quantity."
       }
     }
   ]

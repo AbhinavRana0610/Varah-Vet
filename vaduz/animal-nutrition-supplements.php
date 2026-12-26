@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Vaduz | Varah";
-  $description = "Animal nutrition supplements from India for Vaduz vets, practices, traders and importers from Varah Healthcare: iron, liver, vitamin and energy items.";
+  $description = "Animal nutrition supplements from India for Vaduz vets, traders and importers: iron, liver, vitamin, energy and immunity support by Varah Healthcare.";
   $keyword = "Animal Nutrition Supplements manufacturer in Vaduz,Animal Nutrition Supplements supplier in Vaduz,Animal Nutrition Supplements exporter in Vaduz,Third party manufacturing of animal nutrition supplements in Vaduz,Private label animal nutrition supplements in Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">One Rainy Night a Company of Soldiers From Next Door Got Lost in the Woods and Marched Two Kilometres Into the Country by Mistake, and Nobody Here Had Noticed Until They Rang to Say Sorry</p>
+                    <p class="vpro-product-subtitle">Recovery Support for Cattle, Sheep, Goats and Poultry After Veterinary Diagnosis</p>
 
                     <div class="vpro-product-features">
-                        <p>Fog, no light, a map gone soft with rain. A hundred and seventy men with rucksacks, and one says: wasn't that stream meant to be on the left? They look at the signpost. Oh. About turn, quietly. In the morning somebody rang up, very embarrassed. No harm done, they said here, next time come for a coffee. It happens if you go on just because you've been going. For vets, practices, traders and importers that need an animal nutrition supplements manufacturer in Vaduz, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A tired animal in autumn may have worms, liver fluke, an injury from the alp or simply too little energy. Good support starts with knowing which it is. For vets, practices, traders and importers that need an animal nutrition supplements manufacturer in Vaduz, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary practices, traders, co-ops and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After calving, parasites, alp summer, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Stop and look at the signpost</li>
+                            <li><i class="fas fa-check"></i> Review after two or three days, not at the empty bottle</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Fog With a Soggy Map</h2>
-                    <p class="vpro-science-desc">Wasn't that on the left?</p>
+                    <h2 class="vpro-science-title">Alpine Risks Behind Poor Condition</h2>
+                    <p class="vpro-science-desc">A supplement is not the answer to these causes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fog</h3>
-                                <p>Just off colour. That could be anything.</p>
+                                <h3>Poisonous Plants</h3>
+                                <p>White hellebore and ragwort can harm animals, on sparse pasture as well as in hay.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Signpost</h3>
-                                <p>A finding: temperature, blood, dung.</p>
+                                <h3>Parasites</h3>
+                                <p>Lungworm, stomach worms and fluke may appear during or after the grazing season.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>About Turn</h3>
-                                <p>If day three brings nothing, go back.</p>
+                                <h3>Injuries</h3>
+                                <p>Steep, stony ground can cause lameness that quickly lowers feed intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Halt,<br>Check, Turn</h2>
+      <h2>Stop, Check<br>and Decide</h2>
       <p>
-        Quietly.
+        Use this rule for every weak animal.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Halt</h3>
+        <h3>Step 1: Stop</h3>
         <p>
-          Don't carry on treating out of habit.
+          Do not start another product while the cause is unclear.
         </p>
       </div>
 
@@ -169,7 +169,7 @@
         </div>
         <h3>Step 2: Check</h3>
         <p>
-          Compare what you see with what you assumed.
+          Measure temperature and look at appetite, breathing, dung and movement.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Change course early, and say so openly.
+          Call the practice, treat as advised and plan the feeding support.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are You Still in the Right Country?</h2>
-                <p>The bottle's half empty and she's no better, so let's finish it. That's how you march across a border. An animal nutrition supplements manufacturer in Vaduz's market would like you to stop on day three and read the signpost. Has she got a temperature? Is she eating? What does the blood say? Was it really a lack of something, or is it the stomach that's shifted, a wire, a lung, fluke from the wet corner?</p>
-                <p>A practice is ten minutes away here. That's nearer than any parcel from us.</p>
-                <p>Often the map was right at one time: last year it was selenium, so selenium again. This year's hay is a different one. Test again before you dose again, particularly with selenium, as too much is poisonous.</p>
-                <p>When the way's clear there may be support at the end of it: iron with proven anaemia, vitamins, energy after calving, something for the liver. A first day, a last day.</p>
-                <p>Whether a preparation's a feed or a medicine, and by whose rules, Swiss or European, the importer gets confirmed beforehand. Medicines we don't supply.</p>
-                <p>Forward march! In the garden it's foggy, that's the uncle's kettle again. He's at the front with a map, that's a tea towel. Behind him the sheep, that's the nephew in a woolly hat, he's got a bottle hung round his neck, tonic, for his tiredness. Left, right. One spoon. They've been marching since Sunday. They're through the hedge. They're in the neighbours' living room. Good evening, say the neighbours. Uncle, says the girl, where are we? He looks at the tea towel. Straight on! He's still tired, whispers the nephew. HALT, says the grandmother. Quiet. The vet's got a torch, she's shining it at the sheep: teeth, lids, tummy. That's not tiredness, there's a stone in his hoof, since Sunday. Everybody turns round. She takes it out. They go back through the hedge, on tiptoe. The bottle? It goes back too, he never needed it. At the next bend there's a real signpost, blood test, it says so there, and only for the one it's pointing at a spoonful, ten days, the last one's got a ring round it. The neighbours are waving. One of the soldiers had been the last man in the row back then, he was nineteen. Twenty years later he came along the same path by day with his daughter. There was a small bench by the stream. On it sat an old man, who moved up. You're late, he said. The coffee's nearly cold.</p>
-                <p>So you seldom need a map: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements have a last day. Which country are you in?</p>
+                <h2>Choosing Support That Fits the Diagnosis</h2>
+                <p>Finishing a bottle simply because it is open is not a treatment plan. An animal nutrition supplements manufacturer in Vaduz's market should advise a review after two or three days. If the animal is worse, has fever or still refuses feed, the vet must see it. Earlier contact is needed for severe pain, breathing trouble, bloat or an animal that cannot stand.</p>
+                <p>Results from last year may not be valid this year. A new meadow, a dry summer or different concentrate can change the supply of selenium and other trace elements. Selenium has a narrow safety margin, so test first and count every source. This includes feed, buckets, boluses and injections given by the vet.</p>
+                <p>Sheep and goats with pale eyelids or swelling under the jaw should be examined for parasites. Resistance to worm medicines occurs in the Alpine region, and a second dung test after treatment shows whether the medicine worked. Iron may support recovery when anaemia is confirmed and the label names the species. It has no effect on the worms.</p>
+                <p>A cow that eats little after calving also needs a clear diagnosis. Ketosis, a displaced stomach, a foreign body or infection may look similar at first. Energy and liver support can be discussed after the examination. Give nothing by mouth to an animal that is lying flat or has trouble swallowing.</p>
+                <p>Animals coming down from the alp need rest, good hay and water before large amounts of concentrate. Separate thin ones, so that they can eat without pressure. A vitamin course can be reasonable for a short time if the basic ration does not cover the need. Record the first and last day on the pack.</p>
+                <p>Whether a preparation is feed or a veterinary medicine depends on its ingredients and claims. The importer has to establish this for the market in which it will be sold. We offer nutritional products and make no promise of a cure.</p>
+                <p>Permanent needs belong under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are for the days after treatment, with one person responsible for checking the result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Vaduz</h2>
-                <p>What was found, when, and has anything changed since? An animal nutrition supplements supplier in Vaduz stops at that signpost. Species, weight, medicines.</p>
-                <p>Practices could write day three on the pack in red. Animal nutrition supplements that aren't helping shouldn't be finished out of politeness.</p>
-                <p>Dark, cool, dry.</p>
-                <p>Along the same path:</p>
+                <p>A finding from the vet, species, body weight and present medicines are helpful. With this information, an animal nutrition supplements supplier in Vaduz can avoid suggesting products that overlap.</p>
+                <p>Practices serving a small region may prefer a few items with a long remaining shelf life. Animal nutrition supplements should be reordered by real use and not by a fixed calendar.</p>
+                <p>Protect liquids from light, frost and summer heat in vehicles.</p>
+                <p>Products for daily needs and special stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Traders might signpost <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Practices can also ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small branded selection</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Vaduz</h2>
-                <p>Two sets of rules may be relevant, so say to which market you're going to sell. If you need an animal nutrition supplements exporter in Vaduz, we'll set out the composition so that both can be checked.</p>
-                <p>Across the stream: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Coffee? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Say whether the goods will be sold only in Liechtenstein or also across the border. If you need an animal nutrition supplements exporter in Vaduz, this decides which rules the importer has to compare with the composition.</p>
+                <p>Required papers are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export information</a>.</p>
+                <p>Has a diagnosis already been made? <a href="../contact-us.php" title="Contact Us">Tell us what support you need</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long do I wait before changing course?</span>
+                        <span>When should a support plan be changed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually no more than two to three days. If she's worse, feverish or not eating, ring the practice at once.</p>
+                        <p>Review it after two to three days. If the animal is worse, feverish or not eating, call the practice at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Last year it was selenium. Again now?</span>
+                        <span>Can last year's selenium dose be repeated?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after a new test. Too much selenium's poisonous, and hay changes from year to year.</p>
+                        <p>Only after a new test and calculation. Too much selenium is poisonous, and forage changes from year to year.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products medicines?</span>
+                        <span>Are these products veterinary medicines?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, feeds. An animal nutrition supplements supplier in Vaduz mustn't promise a cure.</p>
+                        <p>They are offered as nutritional items. An animal nutrition supplements supplier in Vaduz must not promise a cure.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply practices?</span>
+                        <span>Can a veterinary practice order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Vaduz.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Vaduz with the items required.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long do I wait before changing course?",
+      "name": "When should a support plan be changed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually no more than two to three days. If she's worse, feverish or not eating, ring the practice at once."
+        "text": "Review it after two to three days. If the animal is worse, feverish or not eating, call the practice at once."
       }
     },
     {
       "@type": "Question",
-      "name": "Last year it was selenium. Again now?",
+      "name": "Can last year's selenium dose be repeated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after a new test. Too much selenium's poisonous, and hay changes from year to year."
+        "text": "Only after a new test and calculation. Too much selenium is poisonous, and forage changes from year to year."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products medicines?",
+      "name": "Are these products veterinary medicines?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, feeds. An animal nutrition supplements supplier in Vaduz mustn't promise a cure."
+        "text": "They are offered as nutritional items. An animal nutrition supplements supplier in Vaduz must not promise a cure."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply practices?",
+      "name": "Can a veterinary practice order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Vaduz."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Vaduz with the items required."
       }
     }
   ]

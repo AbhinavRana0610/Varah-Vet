@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Vaduz | Varah";
-  $description = "Dairy cattle feed supplements from India for Vaduz dairy farms, alpine co-ops, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Vaduz dairy farms, alpine co-ops, vets and importers: energy, calcium and udder items by Varah Healthcare.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Vaduz,Dairy Cattle Feed Supplements supplier in Vaduz,Dairy Cattle Feed Supplements exporter in Vaduz,Third party manufacturing of dairy cattle feed supplements in Vaduz,Private label dairy cattle feed supplements in Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">When the Cows Come Down From the Alp in September They Wear a Wooden Heart on Their Foreheads With the Date on It, and Afterwards It Hangs Over the Barn Door for Ever</p>
+                    <p class="vpro-product-subtitle">Nutrition for Dairy Cows Before, During and After the Alpine Summer</p>
 
                     <div class="vpro-product-features">
-                        <p>Paper roses, painted hearts, the best milker walks in front, and she knows it. Below in the village they're standing at the side of the road. Children count. Nobody's fallen, so there are flowers. If one's had an accident up there they come down without, and everyone's quiet. Over some doors there are forty hearts. For dairy farms, alpine co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Vaduz, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Many dairy cows in the Alps move from valley hay to mountain grass and back within a few months. The herbs and grasses are valuable, but walking, weather and lower energy intake affect milk and condition. For dairy farms, alpine co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Vaduz, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For alpine dairies, valley farms, co-ops and cheese makers</li>
                             <li><i class="fas fa-check"></i> For mountain hay, grass, silage where allowed, maize and concentrate</li>
                             <li><i class="fas fa-check"></i> For the move down, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Another heart over the door</li>
+                            <li><i class="fas fa-check"></i> Checked against dairy and label rules before use</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Road in September</h2>
-                    <p class="vpro-science-desc">She's in front!</p>
+                    <h2 class="vpro-science-title">Stages of the Alpine Dairy Year</h2>
+                    <p class="vpro-science-desc">Plan feed and care before each move.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Heart</h3>
-                                <p>A whole summer without an accident.</p>
+                                <h3>Before the Climb</h3>
+                                <p>Trim hooves early and accustom cows gradually to grazing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Best Milker</h3>
-                                <p>High yield. She needs more looking after.</p>
+                                <h3>On the Alp</h3>
+                                <p>Provide clean water and salt in a dry, easily reached place.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Barn Door</h3>
-                                <p>Years. Count hearts, not record days.</p>
+                                <h3>After the Return</h3>
+                                <p>Change to barn feed over ten to fourteen days.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Graze, Come Home</h2>
+      <h2>Three Questions<br>for Every Cow</h2>
       <p>
-        All of them there?
+        The answers differ even in a herd of ten.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Condition</h3>
         <p>
-          Send up fit cows with sound feet.
+          Is she thin, suitable or too fat for her stage?
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Graze</h3>
+        <h3>Step 2: Yield</h3>
         <p>
-          Match milk to what the alp can give.
+          Does her milk match the hay and concentrate she receives?
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Come Home</h3>
+        <h3>Step 3: Next Calving</h3>
         <p>
-          Bring them on to barn feed slowly.
+          When must drying off and close-up feeding begin?
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Hearts Are Hanging There?</h2>
-                <p>A cow that lives to be ten has five, six hearts. That's worth more than one lactation with ten thousand litres and then the lorry. A dairy cattle feed supplements manufacturer in Vaduz's market therefore asks about age before yield.</p>
-                <p>On the alp: salt with minerals by the hut, water, hooves trimmed two weeks before going up, not on the day itself. In September they come from short herbs into a barn with hay and concentrate, so ten to fourteen days for the changeover, or fat and chewing go. Late-lactation cows that got fat up there are at risk of ketosis the next time.</p>
-                <p>Hay from the second cut often feeds better than people think. A test, then the concentrate, then what's lacking.</p>
-                <p>Protected fat's for few here. If cheese milk's delivered without silage ask your cheese maker and your label what's allowed before anything goes in the trough, additives too.</p>
-                <p>Udder: dip, order, culture. Our udder item's a feed and heals nothing.</p>
-                <p>All there? The uncle's standing at the garden gate with eleven hearts, freshly painted. He's going to hang all of them on one cow, on the best! She gave such a lot! The cow, that's the nephew in a brown jumper, is coming down the slope, she's limping, she's as thin as a rake, she nearly falls over the roses. The grandmother takes the hearts off her. One per summer, she says. Sit down. Look at that hoof. The girl's carrying hay, the good stuff, she's mixing: today the short grass from up there, a handful of this, tomorrow two. The vet's looking into her eyes and at the milk slip: she's spent more than she's had. For this one, and for her neighbour, a ladle from the tin with her feed, eight weeks, and the farmer asks the cheese maker first. The rest have got hay. Next year she goes up again. She comes down in the middle, nothing special. All four feet. One heart. It goes up over the door, next to the other one. It'll be a long row, says the aunt. A farmer had given up, the barn was sold, a studio was going in there. The young woman wanted to paint the door. She was standing on the ladder with the brush. Shall I take them off? she called. He was sitting on the bench, he was silent. The first one's crooked, he said at last. That was my wife's hammering. She climbed down, and painted round them.</p>
-                <p>At the hut daily: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Up and down: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are eight weeks, for two of them. How old's your oldest?</p>
+                <h2>Feeding for Long-Lived Cows and Good Milk</h2>
+                <p>A cow that stays healthy for many lactations is worth more to a small farm than one record year. A dairy cattle feed supplements manufacturer in Vaduz's market should ask about age, hooves, fertility and lying comfort as well as litres. These points often explain more than another additive. Moderate yields from good forage can be a sound economic goal in this landscape.</p>
+                <p>Hay-based rations depend on leaf quality. The second or third cut may contain more protein and energy than the first, although weather during drying makes a difference. Test the main lots separately and feed the best hay to fresh cows. Concentrate should be divided into several small meals. Large amounts at once can disturb the rumen even in a healthy cow.</p>
+                <p>Cows that return from the alp late in lactation may have gained too much fat. This raises the risk of ketosis after the next calving. Assess them in autumn, when the ration can still be adjusted. Strong weight loss in the dry period is not safe, so corrections have to be made while the cow is still milking.</p>
+                <p>Farms that deliver milk for cheese may have special rules on silage, fats and additives. Ask the cheese maker or dairy before a new product enters the feed passage. This also applies to protected fat, which only a few high-yielding cows are likely to need. The importer must check the source and processing of the fat.</p>
+                <p>Mastitis prevention rests on clean bedding, calm milking, teat care and tests of affected quarters. Our udder product is feed and cannot treat an infection. If a cow has discharge, fever or does not come into heat, a veterinary examination should take place before breeding or uterine support is chosen.</p>
+                <p>Several owners may send cows to the same alp. They should agree in advance who provides salt and minerals, who records treatments and whom to call in an emergency. Individual supplements are easier to manage at home, where the owner can see that the right cow receives the right amount.</p>
+                <p>For daily minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for grazing changes <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are most useful for selected cows during a limited stage, with the milk buyer's rules respected.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to alpine and valley dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Vaduz</h2>
-                <p>Age of the herd, hay test, day of the move down: a dairy cattle feed supplements supplier in Vaduz counts hearts first. Litres, breed, cheese or drinking milk.</p>
-                <p>Alpine co-ops look after cows from many barns. Dairy cattle feed supplements are a matter for each owner, down in the valley, by agreement.</p>
-                <p>Cool, dry, shut.</p>
-                <p>Over the same door:</p>
+                <p>Tell us herd size, breed, milk use, hay results and dates of the alpine season. A dairy cattle feed supplements supplier in Vaduz can use this calendar to discuss suitable products.</p>
+                <p>Farmers often know every cow by name, which makes individual feeding practical. Dairy cattle feed supplements can then be given by hand in weighed portions.</p>
+                <p>Keep feed tins and bottles closed, cool and dry.</p>
+                <p>Support for other parts of the dairy year:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a heart of their own</a>.</p>
+                <p>Dairies and farmer groups may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Vaduz</h2>
-                <p>Many dairies have lists of permitted fats. Send us the list, and we'll say if ours is on it. If you need a dairy cattle feed supplements exporter in Vaduz, do that before the price.</p>
-                <p>With roses: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>All there? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>If a dairy keeps a list of permitted feeds, attach it to the enquiry. Anyone who needs a dairy cattle feed supplements exporter in Vaduz should have this list compared with our composition before discussing quantity.</p>
+                <p>The next steps are found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do your cows spend the summer on an alp? <a href="../contact-us.php" title="Contact Us">Tell us the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I bring them back on to barn feed?</span>
+                        <span>How should cows return to barn feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Over ten to fourteen days: grass and hay first, then a little more concentrate every few days.</p>
+                        <p>Allow ten to fourteen days. Begin with grass and hay, then add concentrate in small steps.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I use it if I supply cheese milk?</span>
+                        <span>May a farm use these items if it supplies cheese milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask your cheese maker and label scheme first. Some additives and feeds aren't allowed there.</p>
+                        <p>Ask the cheese maker and label programme first, because some feeds and additives may be excluded.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What helps cows live longer?</span>
+                        <span>What helps cows to stay productive for longer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hooves, lying comfort, moderate yield, calm calving. A dairy cattle feed supplements supplier in Vaduz comes after that.</p>
+                        <p>Good hooves, comfortable lying areas and calm calving. A dairy cattle feed supplements supplier in Vaduz can only add to these basics.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply small quantities?</span>
+                        <span>Can a small dairy place an order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes, best ordered with others. Contact us as a dairy cattle feed supplements exporter in Vaduz.</p>
+                        <p>It is best to order through an importer together with other farms. Contact us as a dairy cattle feed supplements exporter in Vaduz.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I bring them back on to barn feed?",
+      "name": "How should cows return to barn feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Over ten to fourteen days: grass and hay first, then a little more concentrate every few days."
+        "text": "Allow ten to fourteen days. Begin with grass and hay, then add concentrate in small steps."
       }
     },
     {
       "@type": "Question",
-      "name": "May I use it if I supply cheese milk?",
+      "name": "May a farm use these items if it supplies cheese milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask your cheese maker and label scheme first. Some additives and feeds aren't allowed there."
+        "text": "Ask the cheese maker and label programme first, because some feeds and additives may be excluded."
       }
     },
     {
       "@type": "Question",
-      "name": "What helps cows live longer?",
+      "name": "What helps cows to stay productive for longer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hooves, lying comfort, moderate yield, calm calving. A dairy cattle feed supplements supplier in Vaduz comes after that."
+        "text": "Good hooves, comfortable lying areas and calm calving. A dairy cattle feed supplements supplier in Vaduz can only add to these basics."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply small quantities?",
+      "name": "Can a small dairy place an order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes, best ordered with others. Contact us as a dairy cattle feed supplements exporter in Vaduz."
+        "text": "It is best to order through an importer together with other farms. Contact us as a dairy cattle feed supplements exporter in Vaduz."
       }
     }
   ]

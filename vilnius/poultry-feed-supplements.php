@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Vilnius | Varah";
-  $description = "Poultry feed supplements from India for Vilnius feed mills, egg farms, broiler growers, vets and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements from India for Vilnius feed mills, egg farms and broiler growers: toxin, gut, liver and shell items by Varah Healthcare.";
   $keyword = "Poultry Feed Supplements manufacturer in Vilnius,Poultry Feed Supplements supplier in Vilnius,Poultry Feed Supplements exporter in Vilnius,Third party manufacturing of poultry feed supplements in Vilnius,Private label poultry feed supplements in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">At the End of Winter a Fat Man and a Thin Man Fight It Out in the Street, Everyone Eats a Dozen Pancakes That Day, and It's Always the Thin One Who Wins</p>
+                    <p class="vpro-product-subtitle">Feed and Water Supplements for Laying Hens and Broilers on Baltic Grain Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Masks with crooked noses, a devil, a goat, sleighs, noise with saucepan lids. The fat one's got a cushion under his coat and a string of sausages. The thin one's got a rope for a belt and a herring. They wrestle, they roll about, the children shriek. Then the big straw woman's burnt, and after that it's spring, whether it likes it or not. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Vilnius, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Wheat, barley, triticale, peas and rapeseed meal are common in northern poultry feed. Each brings nutrients, and each has limits that the formula must respect. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Vilnius, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
                             <li><i class="fas fa-check"></i> For wheat, barley, triticale, peas, rapeseed and maize</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, mites, litter and water</li>
-                            <li><i class="fas fa-check"></i> Too fat and too thin, both lay badly</li>
+                            <li><i class="fas fa-check"></i> Chosen after weighing, testing and diagnosis</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Street With a Saucepan Lid</h2>
-                    <p class="vpro-science-desc">Get him!</p>
+                    <h2 class="vpro-science-title">What Regular Weighing Shows</h2>
+                    <p class="vpro-science-desc">About thirty birds each month give a useful picture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fat One</h3>
-                                <p>Too much energy. Liver fat, sudden death.</p>
+                                <h3>Heavy Hens</h3>
+                                <p>Too much energy may lead to fatty liver and sudden deaths.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Thin One</h3>
-                                <p>Too little of something. Pale, light eggs.</p>
+                                <h3>Light Hens</h3>
+                                <p>Look for worms, bullying, poor feed access or low nutrient density.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scales</h3>
-                                <p>Weigh birds. That's how you judge a fight.</p>
+                                <h3>Uneven Flock</h3>
+                                <p>Check feeder space, water flow and health in every section.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weigh,<br>Judge, Balance</h2>
+      <h2>A Monthly<br>Flock Review</h2>
       <p>
-        A herring, please.
+        Use the same day and time for every check.
       </p>
     </div>
 
@@ -154,7 +154,7 @@
         </div>
         <h3>Step 1: Weigh</h3>
         <p>
-          Put thirty hens on the scales each month.
+          Compare average weight and evenness with the breed curve.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Judge</h3>
+        <h3>Step 2: Inspect</h3>
         <p>
-          See who's too heavy or too light, and why.
+          Look at litter, shells, feathers and signs of red mite.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Balance</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Change feed first, then add what's short.
+          Correct feed or housing before a supplement is added.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Winning in Your Henhouse?</h2>
-                <p>The flock looks fine, only now and then a fat one's lying dead under the perch, with a yellow liver that tears. A poultry feed supplements manufacturer in Vilnius's market reaches for the scales there. Fatty livers come from too much energy, too little movement, now and then from toxins. Then less grain, more fibre, choline and methionine by the nutritionist's sum.</p>
-                <p>The thin ones: worms, bullying, too few places at the trough, peas badly balanced. And rye and barley make things sticky without the right enzyme.</p>
-                <p>In wet harvests wheat and triticale carry DON, and rye carries ergot. Test, clean, don't feed bad lots. For a low level a binder that's authorised against that toxin may take up part of it.</p>
-                <p>With a finding: something for liver, gut, shells or vitamins, for the days on the label. Drugs from the vet, with waiting times.</p>
-                <p>Winter: light fourteen to sixteen hours, no draught but air, water that isn't frozen. Red mites, a white cloth. Lime in the evening. Salmonella plan, housing orders.</p>
-                <p>Get him! In the yard it's the big fight. The uncle's got two cushions under his jumper and eleven pancakes in his pockets, he's the fat one. The nephew's the thin one, in a feather hat, with a herring. They're rolling about in the straw, the hens are sitting on the fence and placing bets. Stop, says the grandmother, first the scales. She's got a hook with a cloth. Every third hen gets hung up in it, briefly. The girl's writing. Look, says the vet: this row's too heavy, that's the wheat, somebody keeps tipping some in on top. The uncle's pulling in his cushions. And those five are too light. She looks: worms. So half the wheat, chopped straw for scratching, medicine for those five there, and for the heavy ones something for the liver, ten days, as it's written on it. After six weeks they're all the same on the hook. One man had played the thin one for thirty years, his best friend the fat one. They'd known each fall by heart. When the friend was ill and had really grown thin himself he sat at the window. They came down his street all the same, with lids and torches. The thin one was fighting a coat with a pillow in it. He was losing. He was thrown on his back, by a pillow, in the snow, three times. Up at the window somebody was laughing so hard that he had to hold on to the curtain.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days after weighing. What do yours weigh?</p>
+                <h2>Poultry Nutrition With Northern Cereals</h2>
+                <p>Hens that look healthy from the door may still be too heavy. A poultry feed supplements manufacturer in Vilnius's market should ask for weights before it offers a liver product. Fatty liver is often linked with excess energy and little movement, and a vet can confirm it by post-mortem. The nutritionist then reviews energy, amino acids and choline in the feed.</p>
+                <p>Barley, rye and triticale contain fibres that can make droppings sticky and litter wet. Suitable enzymes may help, but authorisation depends on the exact enzyme and on the type of bird. Peas are a useful protein source that is short of methionine. Rapeseed meal has inclusion limits. The mill should calculate all of this in the complete feed.</p>
+                <p>Cool, wet weather before harvest encourages Fusarium toxins such as DON in wheat and triticale. Rye may carry ergot. Clean and test the grain, and keep unsafe lots out of feed. A binder authorised for a certain toxin can support control of small amounts. It gives no permission to use grain above legal limits.</p>
+                <p>Winter houses need light, air and warmth in balance. Layers usually receive a steady lighting programme that follows the breed guide. Ventilation removes moisture and ammonia even on frosty days. Check that water lines do not freeze and that birds in the coldest corner drink normally. Wet litter should be replaced before foot problems appear.</p>
+                <p>Shell quality depends on calcium source, vitamin D, phosphorus, age and health. Offer part of the calcium in coarse form and make it available later in the day. If shells suddenly become thin or pale, call a vet, because infectious diseases can be responsible. The ruminant mineral mixture must not be fed to poultry.</p>
+                <p>Red mites weaken hens at night and hide in cracks during the day. Inspect perches after dark and treat the house with permitted methods. Salmonella control, rules on keeping birds indoors and medicine withdrawal periods follow official and veterinary instructions. A supplement cannot replace any of these measures.</p>
+                <p>For the starter phase, read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids for broilers are covered under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and labelled shell support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements give a clear answer when one factor is changed at a time and flock weights are recorded.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Vilnius</h2>
-                <p>Thirty weights, age, breed: a poultry feed supplements supplier in Vilnius referees the fight with those. Then ration, grain test, eggs per day.</p>
-                <p>Mills could lend out a hanging scale. Poultry feed supplements for the liver would only go where there's fat on it.</p>
-                <p>Dry, shut, frost-free if liquid.</p>
-                <p>In the same street:</p>
+                <p>A poultry feed supplements supplier in Vilnius would like to see bird weights, age, breed, feed formula and laying rate. Grain test results are needed for any question about toxins.</p>
+                <p>Mills often serve both large houses and small yards. Poultry feed supplements for the two groups need separate packs, inclusion rates and directions.</p>
+                <p>Store powders dry and keep liquid products from freezing.</p>
+                <p>More for layers and broilers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might put a mask on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own poultry brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Vilnius</h2>
-                <p>Enzymes for barley and rye are authorised one by one, for laying hens often separately from broilers. If you need a poultry feed supplements exporter in Vilnius, ask us for the exact name before you plan with one.</p>
-                <p>With a herring: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who's winning? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enzymes and binders are reviewed one by one, with the target species in mind. If you need a poultry feed supplements exporter in Vilnius, ask us for the exact name, activity and source of each active ingredient.</p>
+                <p>Export documents are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">this export page</a>.</p>
+                <p>What does your latest flock weighing show? <a href="../contact-us.php" title="Contact Us">Share the figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I spot fatty liver in hens?</span>
+                        <span>What are signs of fatty liver in hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Heavy birds that die suddenly, pale combs, a yellow brittle liver when opened. A vet confirms it.</p>
+                        <p>Heavy birds may die suddenly, sometimes with pale combs. A vet confirms the condition by post-mortem.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How often do I weigh them?</span>
+                        <span>How often should hens be weighed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About thirty birds once a month, always at the same time of day, against the breed's curve.</p>
+                        <p>Weigh about thirty birds once a month at the same time of day and compare them with the breed curve.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a liver product solve it?</span>
+                        <span>Does a liver product solve the problem alone?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only along with less energy. A poultry feed supplements supplier in Vilnius starts with the ration.</p>
+                        <p>No. A poultry feed supplements supplier in Vilnius should first ask for the ration and its energy level.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply small mills?</span>
+                        <span>Can small feed mills order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as a poultry feed supplements exporter in Vilnius.</p>
+                        <p>Yes, through an importer. Contact us as a poultry feed supplements exporter in Vilnius with monthly feed tonnage.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I spot fatty liver in hens?",
+      "name": "What are signs of fatty liver in hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heavy birds that die suddenly, pale combs, a yellow brittle liver when opened. A vet confirms it."
+        "text": "Heavy birds may die suddenly, sometimes with pale combs. A vet confirms the condition by post-mortem."
       }
     },
     {
       "@type": "Question",
-      "name": "How often do I weigh them?",
+      "name": "How often should hens be weighed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About thirty birds once a month, always at the same time of day, against the breed's curve."
+        "text": "Weigh about thirty birds once a month at the same time of day and compare them with the breed curve."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a liver product solve it?",
+      "name": "Does a liver product solve the problem alone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only along with less energy. A poultry feed supplements supplier in Vilnius starts with the ration."
+        "text": "No. A poultry feed supplements supplier in Vilnius should first ask for the ration and its energy level."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply small mills?",
+      "name": "Can small feed mills order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as a poultry feed supplements exporter in Vilnius."
+        "text": "Yes, through an importer. Contact us as a poultry feed supplements exporter in Vilnius with monthly feed tonnage."
       }
     }
   ]

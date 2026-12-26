@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Vaduz | Varah Healthcare";
-  $description = "Calcium liquid from India for Vaduz dairy farms, egg farms, vets, traders and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Vaduz dairy farms, egg farms, vets and importers: Calcium Gold and Calcium Xtrapower with vitamin D3 by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Vaduz,Calcium Liquid supplier in Vaduz,Calcium Liquid exporter in Vaduz,Third party manufacturing of calcium liquid in Vaduz,Private label calcium liquid in Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">When the Warm Wind Comes Over the Alps the Fire Brigade Used to Send Two Men Through the Village at Night, and Nobody Was Allowed to Smoke or Light the Stove</p>
+                    <p class="vpro-product-subtitle">Two Oral Calcium Strengths for Risk Cows at Calving and Laying Hens by Label</p>
 
                     <div class="vpro-product-features">
-                        <p>It roars down the valley, twenty degrees in January, the snow's gone by morning. People have headaches, the cows are restless. Everything's as dry as straw. One spark, and it's half the street. So two men with a lantern, door by door: fire out? They didn't walk every night. Only when it was blowing. For dairy farms, egg farms, vets, traders and importers that need a calcium liquid manufacturer in Vaduz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Cows that return from the alp in heavy condition and calve in autumn or winter need careful preparation. Hay choice, mineral feeding and observation matter more than the bottle. For dairy farms, egg farms, vets, traders and importers that need a calcium liquid manufacturer in Vaduz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Only when it's blowing</li>
+                            <li><i class="fas fa-check"></i> Used at calving after a check by the vet</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Lantern Through the Village</h2>
-                    <p class="vpro-science-desc">Fire out?</p>
+                    <h2 class="vpro-science-title">Signals Before and After Calving</h2>
+                    <p class="vpro-science-desc">Know them before the first cow is due.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Warm Wind</h3>
-                                <p>The days round calving. You can see them coming.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Older cow, high yield, excess fat or milk fever at an earlier calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dry Roof</h3>
-                                <p>The cow at risk. Old, milky, once down.</p>
+                                <h3>Early Signs</h3>
+                                <p>Restlessness, unsteady steps, cool ears and less interest in feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Watch</h3>
-                                <p>Two rounds. A dose, and one more by label.</p>
+                                <h3>Emergency</h3>
+                                <p>Lying down, turning the neck to the side or not responding normally.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Smell,<br>Watch, Stand Down</h2>
+      <h2>Who Does What<br>at Calving</h2>
       <p>
-        Door by door.
+        Put the phone number of the practice on the door.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Smell</h3>
+        <h3>Step 1: Farmer</h3>
         <p>
-          Know the date and the cows in danger.
+          Prepare a clean pen and check the cow several times.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Vet</h3>
         <p>
-          Go round at night, and look at each.
+          Set the plan for risk cows and treat any cow that goes down.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stand Down</h3>
+        <h3>Step 3: Whole Team</h3>
         <p>
-          When the wind drops, stop dosing.
+          Write down every dose, time and observation.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Blowing Yet?</h2>
-                <p>If you send the watch out three hundred and sixty-five nights they'll be asleep when it matters. A calcium liquid manufacturer in Vaduz's market would like only two nights. Which? When a cow calves that's got a dry roof: from the fourth lactation, a good yield, fat from the alp, or with milk fever last time. Your vet's got it in the computer.</p>
-                <p>For her: a dose by mouth after calving, as she's standing, sucking, swallowing. Another according to the label. Then watch stands down.</p>
-                <p>If it's burning already, that's to say if she's lying there cold, neck bent, no more buckets. The practice, a drip, slowly.</p>
-                <p>You prevent it three weeks beforehand: hay that's low in potassium, and with slurried meadows it often isn't, so test that. Enough magnesium. No milkers' minerals, no salt bucket ad lib. Perhaps acid salts, with urine pH, through the vet.</p>
-                <p>Hens: coarse shell or lime in the afternoon, light, D3. The liquid for the days on the label, if it's got hens on it.</p>
-                <p>In 100 ml Calcium Gold there are 6000 mg, in Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. Whether these two plants are allowed in feed the importer asks first of all.</p>
-                <p>Fire out? It's a still, starry night, not a leaf's moving. The uncle's going round with a lantern and a bucket, he's rung at eleven doors. The aunt's looking out of the window with curlers in. There's no wind, she says. You never know! He pours a bucket over the cold stove. Go to bed, says the grandmother. She hangs a ribbon on the plum tree. When that flies. He sleeps in his boots. A week, two. Then, on Thursday at three, the ribbon's standing out straight. The girl's shaking him: it's blowing, and number five, she's got the oldest roof, she's just calved. Out! He's running. She's standing there, that's the aunt in a brown jumper, her ears are cool. One round, says the vet, as it says here. And at breakfast one more. The other ten? They've got tiles, let them sleep. In the evening the ribbon's hanging down. Lantern out. He's still got his boots on, he's asleep on the bench. There was a night watchman who'd kept on walking although they'd had sirens for years by then. Only when the wind blew, and only one round. Nobody'd told him to. An old woman at the end of the village used to put her light out when he came by, and then on again at once. He'd lift his lantern. It wasn't about fire.</p>
-                <p>The tiles: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's two rounds in one night. Where's your ribbon hanging?</p>
+                <h2>Lowering Milk Fever Risk on Hay-Based Farms</h2>
+                <p>Not every calving needs a calcium product. A calcium liquid manufacturer in Vaduz's market should ask which cows really carry a higher risk. On a farm with few calvings, the vet and owner can go through the list together. Age, milk yield, condition after summer grazing and previous illness give a clear order of priority.</p>
+                <p>Hay for the last three weeks before calving should be selected in advance. Meadows that receive much slurry often produce forage rich in potassium, which can disturb calcium regulation. Late-cut hay from less fertilised land may be more suitable. Enough magnesium is essential. A mineral made for milking cows usually has too much calcium for this group.</p>
+                <p>Some mountain meadows contain golden oat grass. In larger amounts this plant can lead to calcium deposits in tissues because it has a vitamin D-like effect. Farms with much of it in their hay should speak to a vet before using products with extra vitamin D3. This example shows why the forage has to be known first.</p>
+                <p>If oral support is part of the plan, the cow must be standing, attentive and able to swallow. Give the labelled amount slowly, without lifting the head high. Observe her for the following hours. A second portion depends on label and veterinary advice. More liquid will not make a sick cow recover faster.</p>
+                <p>When a cow is down, oral dosing is dangerous. Call the practice immediately, keep her in an upright chest position and protect her from cold. Intravenous calcium has to be given slowly by a trained person. Another illness may also be present, so treatment without an examination can miss the cause.</p>
+                <p>The two products differ in strength. Calcium Gold has 6000 mg of calcium in 100 ml, and Calcium Xtrapower has 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of both. The importer must have the herbs and wording checked. Laying hens may receive a product only when the label includes them.</p>
+                <p>Dry cow feeding connects this page with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while shell quality is discussed under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. With good preparation, calcium liquid remains a reserve for a small number of cows.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Vaduz</h2>
-                <p>Lactation, last calving, condition after the alp, potassium in the hay? A calcium liquid supplier in Vaduz smells the wind with that. For hens cracks, age, lime.</p>
-                <p>Practices know their cows here by name. Calcium liquid can stand there for five of them, and doesn't need to be in every barn.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>On the same round:</p>
+                <p>Share expected calving dates, lactation numbers, body condition and a potassium value for the hay. A calcium liquid supplier in Vaduz can then talk about strength and a realistic number of bottles.</p>
+                <p>A practice may keep stock for several farms nearby. Calcium liquid is then available when needed and is less likely to expire unused in each barn.</p>
+                <p>Protect bottles from frost, light and strong heat.</p>
+                <p>Prevention and daily feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Traders might light <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Practices and traders can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Vaduz</h2>
-                <p>If the plants can't be used we could propose a version without them, with a new sample. If you need a calcium liquid exporter in Vaduz, that's the first question for the authority.</p>
-                <p>With a lantern: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Blowing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>If a herb is not permitted, a different formula can be examined and sampled. Buyers looking for a calcium liquid exporter in Vaduz should put this question to the authority before they choose the pack.</p>
+                <p>Freight and temperature protection are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>How many cows calve after the alpine season? <a href="../contact-us.php" title="Contact Us">Contact us with the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I know which cows are at risk?</span>
+                        <span>Which cows are at higher risk of milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From lactation, yield, condition and earlier milk fever. Your vet can print you the list.</p>
+                        <p>Older, high-yielding or overweight cows and those with earlier cases. Your vet can review the list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why test hay for potassium?</span>
+                        <span>Why should hay be tested for potassium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Slurried meadows often have a lot. That makes it harder for a cow to draw on her own calcium.</p>
+                        <p>High potassium makes it harder for a cow to regulate calcium at calving. Heavily manured meadows are often affected.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's lying down. Can I pour it in?</span>
+                        <span>Can calcium be given to a cow that is lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Vaduz has to say: ring the practice, nothing by mouth.</p>
+                        <p>Not by mouth. A calcium liquid supplier in Vaduz must tell you to call the veterinary practice immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which bottle sizes are offered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Vaduz.</p>
+                        <p>Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vaduz with the number of risk cows.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I know which cows are at risk?",
+      "name": "Which cows are at higher risk of milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From lactation, yield, condition and earlier milk fever. Your vet can print you the list."
+        "text": "Older, high-yielding or overweight cows and those with earlier cases. Your vet can review the list."
       }
     },
     {
       "@type": "Question",
-      "name": "Why test hay for potassium?",
+      "name": "Why should hay be tested for potassium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Slurried meadows often have a lot. That makes it harder for a cow to draw on her own calcium."
+        "text": "High potassium makes it harder for a cow to regulate calcium at calving. Heavily manured meadows are often affected."
       }
     },
     {
       "@type": "Question",
-      "name": "She's lying down. Can I pour it in?",
+      "name": "Can calcium be given to a cow that is lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Vaduz has to say: ring the practice, nothing by mouth."
+        "text": "Not by mouth. A calcium liquid supplier in Vaduz must tell you to call the veterinary practice immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which bottle sizes are offered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Vaduz."
+        "text": "Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vaduz with the number of risk cows."
       }
     }
   ]

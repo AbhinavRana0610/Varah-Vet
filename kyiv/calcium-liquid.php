@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Kyiv | Varah Healthcare";
-  $description = "Calcium liquid from India for Kyiv dairies, household cow keepers, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Kyiv dairies, household keepers, vets and importers: Calcium Gold and Calcium Xtrapower with vitamin D3 by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Kyiv,Calcium Liquid supplier in Kyiv,Calcium Liquid exporter in Kyiv,Third party manufacturing of calcium liquid in Kyiv,Private label calcium liquid in Kyiv";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Kyiv</h1>
-                    <p class="vpro-product-subtitle">The Chestnuts Light Their Candles in May, and in June It Is Over</p>
+                    <p class="vpro-product-subtitle">Calcium Support Around Calving for Large Dairies and Keepers of a Single Cow</p>
 
                     <div class="vpro-product-features">
-                        <p>For two weeks white and pink candles stand in the big trees along the boulevards. Schoolchildren have exams, couples have photographs taken. Then the wind sweeps up the petals, and the tree gets on with its real work: leaves, shade, fruit. For dairies, household keepers, vets, layer farms and importers that need a calcium liquid manufacturer in Kyiv, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>The time around calving is short, and mistakes made in those hours can affect the whole lactation. A plan prepared in advance tells staff which cow needs attention and which must wait for the vet. For dairies, household keepers, vets, layer farms and importers that need a calcium liquid manufacturer in Kyiv, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Two weeks of candles, a year of leaves</li>
+                            <li><i class="fas fa-check"></i> For a limited period and not as a daily tonic</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Chestnut</h2>
-                    <p class="vpro-science-desc">Look up.</p>
+                    <h2 class="vpro-science-title">Different Farms, Different Checks</h2>
+                    <p class="vpro-science-desc">The safety rules are the same for both.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bud</h3>
-                                <p>The last three weeks before.</p>
+                                <h3>Large Dairy</h3>
+                                <p>Use calving lists, urine tests and records from the close-up group.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Candle</h3>
-                                <p>Calving. Short and bright.</p>
+                                <h3>Family Cow</h3>
+                                <p>Know her age, last calving and normal behaviour.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Leaves</h3>
-                                <p>Ration for the other months.</p>
+                                <h3>Every Cow</h3>
+                                <p>No oral liquid if she is down, dull or unable to swallow.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bud,<br>Bloom, Fall</h2>
+      <h2>The Critical<br>Hours</h2>
       <p>
-        In its season.
+        Check her often, even during the night.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bud</h3>
+        <h3>Step 1: Shortly Before</h3>
         <p>
-          Adjust the dry ration.
+          Prepare light, clean straw, water and the vet's number.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bloom</h3>
+        <h3>Step 2: After Birth</h3>
         <p>
-          Support by label, if needed.
+          See whether she stands, drinks, eats and cleans the calf.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fall</h3>
+        <h3>Step 3: Next Day</h3>
         <p>
-          Stop, and feed as normal.
+          Look again at appetite, ears, movement and the afterbirth.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Blooms Briefly</h2>
-                <p>The time in which a cow can use a calcium liquid is short, like the candles in May. A calcium liquid manufacturer in Kyiv's market counts it in hours: shortly before to a day or so after calving, for cows from the third lactation on with plenty of milk, or for those that went down before. Those with their first calf stay in the shade.</p>
-                <p>In big herds the bud decides. Three weeks with a special ration, urine pH measured, enough room at the trough, no lush beet tops. Cases go down more by that than by any bottle.</p>
-                <p>The household cow behind the house has no urine test, but she has a keeper who knows her. If she staggers, doesn't eat and has cold ears after calving, that's the moment for the vet.</p>
-                <p>Give it only to a cow that's standing and swallowing, at the cheek pouch, in sips, as the label says. If she's lying there dazed: vet, breastbone, straw, blanket, and nothing by mouth.</p>
-                <p>Hens: shells depend on age, hours of light, disease and coarse lime. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Decorate a branch. In February you cut one from a chestnut tree and put it in a vase in the milking parlour, and by each bud you hang a tag with a cow's name and her due date. In the warmth it wakes up. Those buds are all sticky and closed, and that's the time to do something: is she on the dry cow ration, how fat is she, has the vet put a mark against her? As soon as one's calved, somebody puts a paper candle on her bud. White means, no help needed, it's the most frequent colour. Pink means, she was given the liquid, with the times written on the back. The rule's that a candle comes off after three days, whatever the colour, and the bud gets a green paper leaf. That's what people are bad at. On day five there's a pink one still hanging there, and if you ask, somebody says that she liked it so much. She'd like cake too! Take it off, put a leaf on. By April the branch is nearly all green, with two or three candles at the tip, and you can read from the backs how many were pink, and out of which weeks. Were nearly all of them from the first half of March? What was in the feed then? There, beet pulp with molasses had been changed over. So the branch has taught you something. Put it out in the yard. It won't grow any more, but the sparrows like to sit on it. In the real avenue the candles are just coming out. The exams start on Monday.</p>
-                <p>Leaves come from <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, shells from <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a candle for three days. Is there a pink one still hanging?</p>
+                <h2>Preparing for Calving and Low Blood Calcium</h2>
+                <p>Blood calcium falls in many cows when milk production begins, but not all of them become ill. A calcium liquid manufacturer in Kyiv's market should ask for age, yield and earlier cases. First-calf heifers have a low risk. Attention goes to cows in the third or later lactation and to those that have already suffered milk fever.</p>
+                <p>Large herds can lower the number of cases through the close-up ration. Forage with moderate potassium, sufficient magnesium and controlled mineral supply form the base. Some farms add anionic salts under professional guidance and measure urine pH. Fresh beet tops may upset the mineral balance and are not a good choice in large amounts at this time.</p>
+                <p>The keeper of one cow may not have laboratory results, yet daily contact is a great advantage. The cow may walk stiffly, stop eating, have cold ears or shift her weight. If you see any of these signs after calving, telephone the vet immediately. Waiting to see whether she lies down can lose valuable time.</p>
+                <p>A suitable cow can receive the liquid while standing with a normal swallowing reflex. Place it at the side of the mouth in small portions and pause between swallows. Follow the stated dose and interval. The critical period is brief, so continued use without a new reason should be avoided.</p>
+                <p>A cow lying on her side is at risk of bloat and breathing trouble. While the vet is on the way, prop her onto her chest with straw bales, keep her warm and move sharp objects away. Oral liquid can choke her. Only a trained person should give calcium into a vein.</p>
+                <p>Per 100 ml, Calcium Gold supplies 6000 mg and Calcium Xtrapower 3000 mg of calcium. Vitamin D3, B12, phosphorus, Shatavari and Jivanti complete both formulas. For laying hens, first correct coarse limestone, feed intake, lighting and health. Use a liquid only if the label names hens and states a dose for them.</p>
+                <p>The long-term plan is found under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, with shell topics under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has its place in a few critical hours, supported by weeks of correct feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Kyiv</h2>
-                <p>Calvings per month, the share of older cows and the season of delivery: a calcium liquid supplier in Kyiv can do something with that.</p>
-                <p>Shops for household keepers take half litres, big farms take cans. Calcium liquid mustn't freeze on the way, so order before the frost.</p>
-                <p>Write the date of opening on the bottle.</p>
-                <p>In the same avenue:</p>
+                <p>For a herd, send monthly calvings, the share of older cows and past cases. A calcium liquid supplier in Kyiv can then help to estimate bottles or larger containers.</p>
+                <p>Shops serving households should offer the smallest suitable pack. Calcium liquid should be sold together with the warning that a cow lying down needs a vet and no drench.</p>
+                <p>Write the opening date on the bottle and keep it from freezing.</p>
+                <p>Products for calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Shops can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own sign</a>.</p>
+                <p>Farm suppliers may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium packs under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Kyiv</h2>
-                <p>The importer looks after registration, herbs, vitamins, claims and safe delivery. If you need a calcium liquid exporter in Kyiv, state strength, size and month.</p>
-                <p>The avenue leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many were white? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks herbs, vitamin D3, product category and claims. If you need a calcium liquid exporter in Kyiv for winter calvings, start the review in summer, so that bottles can travel before severe frost.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the import page</a> for delivery checks and documents.</p>
+                <p>Would you like to discuss strength and pack size? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why should I stop after a few days?</span>
+                        <span>Why should use end after a short period?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Because the critical time is over, and the normal ration covers the need. Longer use has no reason.</p>
+                        <p>The highest risk is around calving. Afterwards the ration should cover the need, unless the vet advises something else.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are beet tops bad before calving?</span>
+                        <span>Are fresh beet tops suitable before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Large amounts can upset the mineral balance. Ask your nutritionist or vet.</p>
+                        <p>Large amounts can disturb the mineral balance. Ask your nutritionist or vet about other forage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a household cow need a bottle in reserve?</span>
+                        <span>Should every household keep a bottle in reserve?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if she is at risk. A calcium liquid supplier in Kyiv should first ask about age and milk.</p>
+                        <p>Not necessarily. A calcium liquid supplier in Kyiv should first ask about the cow's age, milk and earlier calvings.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it be shipped in January?</span>
+                        <span>Can liquids be sent in January?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with frost protection. Contact us as a calcium liquid exporter in Kyiv early, better in late summer.</p>
+                        <p>Only with reliable frost protection. It is better to contact us as a calcium liquid exporter in Kyiv in late summer.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why should I stop after a few days?",
+      "name": "Why should use end after a short period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because the critical time is over, and the normal ration covers the need. Longer use has no reason."
+        "text": "The highest risk is around calving. Afterwards the ration should cover the need, unless the vet advises something else."
       }
     },
     {
       "@type": "Question",
-      "name": "Are beet tops bad before calving?",
+      "name": "Are fresh beet tops suitable before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Large amounts can upset the mineral balance. Ask your nutritionist or vet."
+        "text": "Large amounts can disturb the mineral balance. Ask your nutritionist or vet about other forage."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a household cow need a bottle in reserve?",
+      "name": "Should every household keep a bottle in reserve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if she is at risk. A calcium liquid supplier in Kyiv should first ask about age and milk."
+        "text": "Not necessarily. A calcium liquid supplier in Kyiv should first ask about the cow's age, milk and earlier calvings."
       }
     },
     {
       "@type": "Question",
-      "name": "Can it be shipped in January?",
+      "name": "Can liquids be sent in January?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with frost protection. Contact us as a calcium liquid exporter in Kyiv early, better in late summer."
+        "text": "Only with reliable frost protection. It is better to contact us as a calcium liquid exporter in Kyiv in late summer."
       }
     }
   ]

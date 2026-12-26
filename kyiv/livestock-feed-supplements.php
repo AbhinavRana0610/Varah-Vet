@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Kyiv | Varah";
-  $description = "Livestock feed supplement range from India for Kyiv sheep, goat and beef farms, household keepers, vets and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range from India for Kyiv cattle, sheep and goat farms and importers: rumen, bloat, iron and stress items by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Kyiv,Livestock Feed Supplements supplier in Kyiv,Livestock Feed Supplements exporter in Kyiv,Third party manufacturing of livestock feed supplements in Kyiv,Private label livestock feed supplements in Kyiv";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Kyiv</h1>
-                    <p class="vpro-product-subtitle">A Haystack Is Built Round a Pole, and the Top Must Shed the Rain</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Flocks, Beef Herds and Household Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>One throws up, one treads round and round, one stands at the bottom and says: a bit more on the left. The stack grows, leans, straightens up. In the end it gets a cap, combed downwards. In February you cut into it, and it smells of June. For sheep, goat and beef farms, household keepers, vets and importers that need a livestock feed supplement manufacturer in Kyiv, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Good hay gives cattle, sheep and goats a stable base through the long winter. Problems tend to start when wet clover, spilled maize or kitchen leftovers enter the diet too quickly. For sheep, goat and beef farms, household keepers, vets and importers that need a livestock feed supplement manufacturer in Kyiv, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and calves</li>
                             <li><i class="fas fa-check"></i> For hay, straw, silage, roots and stubble</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Pole</h2>
-                    <p class="vpro-science-desc">A bit more on the left.</p>
+                    <h2 class="vpro-science-title">Feeds That Need Limits</h2>
+                    <p class="vpro-science-desc">Small amounts may be useful, large ones dangerous.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pole</h3>
-                                <p>A steady daily routine.</p>
+                                <h3>Maize Cobs</h3>
+                                <p>Loose cobs on harvested fields can cause acidosis or block the gullet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hay</h3>
-                                <p>Fibre. By far the largest part.</p>
+                                <h3>Bread and Bran</h3>
+                                <p>Starch and phosphorus add up, so they cannot replace hay.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cap</h3>
-                                <p>Protection at weak moments.</p>
+                                <h3>Potatoes and Roots</h3>
+                                <p>They must be clean, sound and cut, with no green or mouldy parts.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Throw,<br>Tread, Comb</h2>
+      <h2>Prepare the<br>Winter Ration</h2>
       <p>
-        Before the storm.
+        Begin while forage can still be bought.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Throw</h3>
+        <h3>Step 1: Estimate</h3>
         <p>
-          Collect enough for winter.
+          Calculate hay and silage for all animals until spring.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tread</h3>
+        <h3>Step 2: Inspect</h3>
         <p>
-          Build up feed evenly.
+          Open several bales and look for mould, dust and foreign objects.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Comb</h3>
+        <h3>Step 3: Assign</h3>
         <p>
-          Finish with fine support.
+          Keep the best forage for pregnant and milking animals.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Straight Up the Pole</h2>
-                <p>A stack that's built crookedly tips over in the November wind, no matter how good the hay was. Rumens are like that. A livestock feed supplement manufacturer in Kyiv's market has yeast, enzymes and herbs for the time in which feed changes. They're the cap. The pole's the routine: same hours, same mix, new things over two weeks.</p>
-                <p>In spring the flock goes from hay to wet clover, in autumn on to maize stubble, where cobs are lying about. Half a cob for each sheep's fine, thirty of them are acidosis. Walk the field first, and let them on for an hour.</p>
-                <p>Household goats get kitchen scraps. Bread, potatoes, apples: small amounts, no mould, no green potatoes.</p>
-                <p>Ewes carrying twins need more in the last six weeks. Feel their backs. Too thin and too fat both lead to trouble.</p>
-                <p>Tight flank and gasping: vet, without delay. The 100 ml bottle's for mild bloat by its label. With sheep copper gets checked in everything. Report foot-and-mouth and sheep pox suspicion.</p>
-                <p>Build a stack, a small one, up to your hip. Drive a broomstick into the lawn. Everybody has an armful of hay, and on slips in it are the weeks of the autumn. Week one, says the first, still on pasture, plus a handful of hay. He throws, someone treads. Week two: half and half. Good, it's standing straight. Then the one with week three comes along, and he's got a silo that was opened on a Friday and had to be used up. So everything from hay to silage in a single day! He throws the whole lot on the left. The stack leans. The one at the bottom calls out: more on the right, quick, but on the right there's nothing left, for the hay had been sold. It tips, slowly, with a rustle, and buries the dog. Laughter. The dog's fine. But everyone's seen it: it didn't fall over because of bad silage, but because of one Friday. Build it up again, with ten slips for the silage this time, a small one each day. Round and round. It stands. Now comes the cap, and here somebody may comb in what's in the bottle, for the rumen, for those ten days, from the top downwards, so the rain runs off. On a stack that's already leaning a cap's no use. Leave it standing all winter as a reminder, and in February pull a handful out of the middle and smell it. June. The dog keeps a respectful distance. He only sleeps in stacks that he's checked himself.</p>
-                <p>Minerals come from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, new strength from <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk from <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is the cap and not the pole. Is yours leaning?</p>
+                <h2>Safe Feeding From Winter Housing to Harvested Fields</h2>
+                <p>The dates of turnout, housing, lambing and weaning should be known before products are ordered. A livestock feed supplement manufacturer in Kyiv's market can then see where support may be useful. Yeast, enzyme or herbal items are normally planned around a feed change. They work beside a constant feeding routine and do not correct mouldy hay or irregular meals.</p>
+                <p>Maize stubble attracts sheep because of the cobs left behind. Walk through the field and estimate how many there are. If there are too many, collect them or keep the flock away. Fill the animals with hay first and allow about an hour at the beginning. Dullness, a swollen belly or watery dung after grazing needs a vet.</p>
+                <p>Household goats often receive leftovers from the kitchen. Bread, apples and potatoes should be only small extras, never the main meal. Mouldy, salted or spoiled food is unsafe. Offer hay before treats and introduce anything new over several days. Goats also need clean water, regular hoof trimming and a parasite plan.</p>
+                <p>Ewes carrying two or more lambs need more energy and protein in the last six weeks of pregnancy. Feel the back and ribs, because wool hides loss of condition. Both thin and very fat ewes can develop pregnancy toxaemia. A ewe that stands apart, does not eat or appears blind must see a vet quickly.</p>
+                <p>Wet clover and lucerne can cause bloat, especially when animals enter hungry. A mild case may be treated with the 100 ml product if a vet advises it. When the left flank is stretched and the animal struggles for air, this is an emergency. Do not spend time trying several bottles.</p>
+                <p>Add copper from every feed before giving a new product to sheep. Store cattle minerals where a flock cannot reach them. Blisters on the mouth or feet, sudden lameness in many animals or skin lesions like pox must be reported to the veterinary service. Movement of animals and equipment should stop until advice is received.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily supply, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement is a temporary support around a feeding change and should have an agreed last day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Kyiv</h2>
-                <p>Say to a livestock feed supplement supplier in Kyiv when your animals go out, come in, lamb and change feed. Those four dates are the calendar for the order.</p>
-                <p>Household shops choose packs for three to ten animals. A livestock feed supplement for five hundred ewes is a different order.</p>
-                <p>Dry goods can be ordered in winter too.</p>
-                <p>More for the stack:</p>
+                <p>Four dates help us most, namely turnout, housing, birth season and the main feed change. A livestock feed supplement supplier in Kyiv can combine them with species, numbers and weights.</p>
+                <p>Shops need packs for a few animals, while farms may use larger units. Each livestock feed supplement should have a dose in grams or millilitres for the stated body weight.</p>
+                <p>Keep dry goods sealed and away from fuel, chemicals and rodents.</p>
+                <p>Products for the farm calendar:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Sheep associations might think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a lambing pack of their own</a>.</p>
+                <p>Rural suppliers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat and sheep range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Kyiv</h2>
-                <p>The importer clears strains, herbs, species, registration, label and safe delivery. If you need a livestock feed supplement exporter in Kyiv, send your four dates.</p>
-                <p>Next to the stack is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Is the dog all right? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs the species, yeast strain, enzyme activity and herbal sources. If you need a livestock feed supplement exporter in Kyiv, ask for this list in the first message together with the planned season.</p>
+                <p>Product and delivery reviews are shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">import planning</a>.</p>
+                <p>Which feed change comes next on your farm? <a href="../contact-us.php" title="Contact Us">Send us the date</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I let sheep on to maize stubble?</span>
+                        <span>How can sheep use maize stubble safely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at how many cobs are lying there, fill them with hay first, and start with an hour a day.</p>
+                        <p>Check the number of loose cobs, feed hay first and start with about an hour a day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can goats have potatoes?</span>
+                        <span>Can goats eat potatoes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In small amounts, clean and not green or sprouted. Never as the main feed.</p>
+                        <p>Only small amounts that are clean, cut and free from green parts or sprouts. They must never be the main feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a rumen product useful at each change?</span>
+                        <span>Is a rumen product needed at every feed change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not at each. A livestock feed supplement supplier in Kyiv should ask how you make the change first.</p>
+                        <p>No. A livestock feed supplement supplier in Kyiv should first ask how gradually the change will be made.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much more do ewes with twins need?</span>
+                        <span>How much more feed do ewes with twins need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on weight and hay. Contact us as a livestock feed supplement exporter in Kyiv for products, and ask your adviser for the ration.</p>
+                        <p>It depends on weight and hay quality, so ask a nutritionist. As a livestock feed supplement exporter in Kyiv we can supply product data.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I let sheep on to maize stubble?",
+      "name": "How can sheep use maize stubble safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at how many cobs are lying there, fill them with hay first, and start with an hour a day."
+        "text": "Check the number of loose cobs, feed hay first and start with about an hour a day."
       }
     },
     {
       "@type": "Question",
-      "name": "Can goats have potatoes?",
+      "name": "Can goats eat potatoes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In small amounts, clean and not green or sprouted. Never as the main feed."
+        "text": "Only small amounts that are clean, cut and free from green parts or sprouts. They must never be the main feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a rumen product useful at each change?",
+      "name": "Is a rumen product needed at every feed change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not at each. A livestock feed supplement supplier in Kyiv should ask how you make the change first."
+        "text": "No. A livestock feed supplement supplier in Kyiv should first ask how gradually the change will be made."
       }
     },
     {
       "@type": "Question",
-      "name": "How much more do ewes with twins need?",
+      "name": "How much more feed do ewes with twins need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on weight and hay. Contact us as a livestock feed supplement exporter in Kyiv for products, and ask your adviser for the ration."
+        "text": "It depends on weight and hay quality, so ask a nutritionist. As a livestock feed supplement exporter in Kyiv we can supply product data."
       }
     }
   ]

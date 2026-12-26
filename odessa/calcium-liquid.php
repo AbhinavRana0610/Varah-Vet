@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Odessa | Varah Healthcare";
-  $description = "Calcium liquid from India for Odessa dairy farms, vets, layer farms, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Odessa dairy farms, vets, layer farms, shops and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Odessa,Calcium Liquid supplier in Odessa,Calcium Liquid exporter in Odessa,Third party manufacturing of calcium liquid in Odessa,Private label calcium liquid in Odessa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Odessa</h1>
-                    <p class="vpro-product-subtitle">The Opera House Was Sinking on One Side, So They Pumped Liquid Glass Into the Ground Beneath It</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Cows at Risk Around Calving and for Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Gold leaf, red velvet, a chandelier like a frozen fountain, and in the wall a crack you could put your hand in. The city's built on soft limestone and clay, and the theatre was going down by millimetres each year. So they drilled holes, thousands of them, and poured in something that goes hard. Meanwhile somebody was singing upstairs. For dairy farms, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Odessa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever and thin eggshells both involve calcium, but they call for different plans. In cows the dry period ration decides much of the outcome, while hens need calcium in their feed every day. For dairy farms, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Odessa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Look at the ground, not the crack</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Red Velvet</h2>
-                    <p class="vpro-science-desc">Quiet, she is singing.</p>
+                    <h2 class="vpro-science-title">Who May Need Calcium Support</h2>
+                    <p class="vpro-science-desc">Selection comes before dosing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ground</h3>
-                                <p>The dry ration. It bears the house.</p>
+                                <h3>Older Cows</h3>
+                                <p>The risk rises from about the third calving onwards.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crack</h3>
-                                <p>Weak legs, thin shells. A sign.</p>
+                                <h3>Earlier Cases</h3>
+                                <p>A cow that had milk fever last year deserves a plan for this year.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Liquid</h3>
-                                <p>It stiffens the ground for a time.</p>
+                                <h3>Ageing Layers</h3>
+                                <p>Shell quality often falls as the laying period gets longer.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Gauge,<br>Drill, Fill</h2>
+      <h2>Around Calving<br>Day by Day</h2>
       <p>
-        Millimetre by millimetre.
+        Agree on this plan with your vet.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Gauge</h3>
+        <h3>Step 1: Three Weeks Before</h3>
         <p>
-          Record cases, month by month.
+          Move dry cows to a suitable ration and check magnesium.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drill</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Find which layer is soft.
+          See that the cow stands, swallows, drinks and eats.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: The Next Two Days</h3>
         <p>
-          Support there, by the label.
+          Watch for cold ears, weak legs and falling appetite.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Side Is Sinking?</h2>
-                <p>You can plaster over the crack every summer, and every winter it'll be back. A calcium liquid manufacturer in Odessa's market asks for the plaster marks: how many cows went down this year, how many last year, which ones, and what were they eating three weeks before? Around here it's often lucerne, wonderful hay, full of calcium and potassium, and just wrong for the weeks before calving.</p>
-                <p>Then you change the ground: other hay for dry cows, magnesium, perhaps anionic salts with a vet checking urine.</p>
-                <p>For the older ones who stay at risk the vet may plan a liquid, by mouth, standing, swallowing, by the label. A cow lying there with cold ears needs a vet and an infusion.</p>
-                <p>Layers: coarse lime in the afternoon, the age of the flock, summer heat, vitamin D in feed that's been stored a long time. A liquid can prop things up for a few days.</p>
-                <p>Calcium Gold: 6000 mg per 100 ml. Calcium Xtrapower: 3000 mg. Both have D3, B12, phosphorus, Shatavari and Jivanti. The importer clears plants, class and text. Don't let it freeze in transit.</p>
-                <p>Save the theatre. It's standing on the sofa, made of shoeboxes with gold foil, and inside the aunt's singing, really loudly. And it's tilting! The sofa's giving way on the left. The nephew's got a tube of glue and he's gluing up the crack. Finished. Creak. He glues again. The aunt's singing at an angle by now. Stop, says the uncle, who was in construction, not up there, down here. He lifts the cushion on the left. What's under it? Lucerne. A great thick layer of it, soft, green. Whose is that? That's the dry cows' hay, says the girl, it's the best, so we gave it to them. Best for those in milk! says the vet. Out with it, straw and grass hay underneath. The house comes up by a hand's breadth, and the aunt's high note's straight again. It's still wobbling at the back, on the right, that's old Zirka, sixth calf, two years running she's been down. There they drill a hole, a very small one, and in go two portions round the birth, at the times on the label. That's holding. The glue can go back in the drawer. In summer, before there was air conditioning, they used to cool the real house with ice and straw. It was piled up in the cellars, and cold air came up through grilles under the seats. Ladies in the stalls had goose pimples in August. They didn't want to miss it for anything.</p>
-                <p>The ground's laid at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, that for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the drill hole at the back on the right. What's under your cushion?</p>
+                <h2>Calcium Planning for Cows and Laying Hens</h2>
+                <p>Lucerne grows well in the southern steppe and is valued as dairy hay. For cows close to calving it is often a poor choice, because it contains a lot of calcium and potassium. A calcium liquid manufacturer in Odessa's market should ask about this hay before it discusses bottles. If the cause sits in the dry cow ration, liquid given after calving can only do part of the work.</p>
+                <p>The usual first steps are hay with less potassium, enough magnesium and controlled calcium during the last three weeks. Some herds use anionic salts. That method requires a calculated ration and regular urine tests, and it should not be tried without advice. Clean water, space at the feeding table and correct body condition are equally important.</p>
+                <p>Oral calcium is considered for selected cows that are standing, alert and able to swallow. Your vet decides which cows belong to the risk group and how often the labelled dose is repeated. Give it slowly with the head in a natural position. Liquid poured quickly into a raised mouth can enter the lungs.</p>
+                <p>A cow that lies down after calving, has cold ears or holds her neck in a bend is an emergency. Give nothing by mouth. Prop her upright on her chest, protect her from cold or sun and call a vet immediately. Treatment into the vein has to be carried out by a trained person, because the heart can be affected.</p>
+                <p>Laying hens need coarse limestone or shell pieces in a balanced feed, with vitamin D and the right phosphorus level. During a hot July they eat less, so calcium intake falls as well. Check feed intake, hen age and storage time of the premix before adding a liquid. Use it for hens only where the label names them, and for a limited period.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml, while Calcium Xtrapower contains 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are listed in both. The importer has to review these herbal ingredients, the product class and the claims before the product is offered for sale.</p>
+                <p>The dry cow ration is covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and shell quality under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Within such a plan, calcium liquid is a tool for chosen animals at a chosen time.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Odessa</h2>
-                <p>What do the dry cows get, and who's been down before? Two sentences are enough for a calcium liquid supplier in Odessa to begin. With hens it's age, lime, feed date.</p>
-                <p>Village shops sell by the half litre. Calcium liquid with a cow on the label isn't for goats unless it says so.</p>
-                <p>In winter it needs heated transport, or it'll have to wait for spring.</p>
-                <p>Other foundations:</p>
+                <p>Tell us how many cows calve each month, what dry cows eat and how many cases occurred last season. A calcium liquid supplier in Odessa can then discuss strength, pack size and quantity.</p>
+                <p>Farm shops usually sell the smaller bottles. Calcium liquid labelled for cows should not be handed over for goats or other animals that the label does not mention.</p>
+                <p>Store it closed, upright and within the stated temperature range.</p>
+                <p>Products for the same feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Dealers may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own curtain</a>.</p>
+                <p>Dealers can also order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Odessa</h2>
-                <p>Plants, class, text through the importer. Route, cover, frost through the forwarder. If you need a calcium liquid exporter in Odessa, plan for a month between March and October.</p>
-                <p>Second act: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is it tilting? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Frost can damage liquids in transit, so winter transport needs a temperature-controlled solution or a different date. If you need a calcium liquid exporter in Odessa, ask the forwarder about this before the order is fixed.</p>
+                <p>Packing and papers are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>When is your main calving period? <a href="../contact-us.php" title="Contact Us">Share your dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is lucerne wrong for close-up cows?</span>
+                        <span>Why is lucerne a problem for cows close to calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is high in potassium and calcium, which can make milk fever more likely. Your vet can suggest other hay.</p>
+                        <p>It is high in potassium and calcium, which can raise the risk of milk fever. Your vet can suggest other forage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is every cow given calcium at calving?</span>
+                        <span>Should every cow receive calcium at calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, only those your vet picks out.</p>
+                        <p>No. The vet selects cows according to age, history and condition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if the bottle has been frozen?</span>
+                        <span>Can a frozen bottle still be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Do not use it unasked. A calcium liquid supplier in Odessa should tell you what the storage line says.</p>
+                        <p>Set it aside and ask first. A calcium liquid supplier in Odessa should check the storage statement and batch with you.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which size for a herd of fifty?</span>
+                        <span>How do we choose the pack size for fifty cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It follows from risk cows and label dose. Write to us as a calcium liquid exporter in Odessa with both.</p>
+                        <p>Count the cows at risk and multiply by the label dose. Then contact us as a calcium liquid exporter in Odessa.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is lucerne wrong for close-up cows?",
+      "name": "Why is lucerne a problem for cows close to calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is high in potassium and calcium, which can make milk fever more likely. Your vet can suggest other hay."
+        "text": "It is high in potassium and calcium, which can raise the risk of milk fever. Your vet can suggest other forage."
       }
     },
     {
       "@type": "Question",
-      "name": "Is every cow given calcium at calving?",
+      "name": "Should every cow receive calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, only those your vet picks out."
+        "text": "No. The vet selects cows according to age, history and condition."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the bottle has been frozen?",
+      "name": "Can a frozen bottle still be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not use it unasked. A calcium liquid supplier in Odessa should tell you what the storage line says."
+        "text": "Set it aside and ask first. A calcium liquid supplier in Odessa should check the storage statement and batch with you."
       }
     },
     {
       "@type": "Question",
-      "name": "Which size for a herd of fifty?",
+      "name": "How do we choose the pack size for fifty cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It follows from risk cows and label dose. Write to us as a calcium liquid exporter in Odessa with both."
+        "text": "Count the cows at risk and multiply by the label dose. Then contact us as a calcium liquid exporter in Odessa."
       }
     }
   ]

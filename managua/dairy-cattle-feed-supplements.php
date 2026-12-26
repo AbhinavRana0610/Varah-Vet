@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Managua | Varah";
-  $description = "Dairy cattle feed supplements from India for Managua dual-purpose herds, dairies, cheese makers, vets and importers from Varah Healthcare: energy, udder.";
+  $description = "Dairy cattle feed supplements from India for Managua dairies, dual-purpose herds, cheese makers and importers: energy, calcium and udder items by Varah.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Managua,Dairy Cattle Feed Supplements supplier in Managua,Dairy Cattle Feed Supplements exporter in Managua,Third party manufacturing of dairy cattle feed supplements in Managua,Private label dairy cattle feed supplements in Managua";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Managua</h1>
-                    <p class="vpro-product-subtitle">Soft Cheese in a Hot Tortilla, With Cream, in a Plastic Bag With the Corner Bitten Off</p>
+                    <p class="vpro-product-subtitle">Energy, Mineral, Udder and Breeding Support for Dual-Purpose and Specialised Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>At the roadside a woman lays a plaited white cheese on a tortilla, onions in vinegar on top, a ladle of cream. She rolls it up and drops it in a little bag with a knot. You bite off one corner and suck. Anyone who opens the bag has it all over his shirt. For dual-purpose herds, dairies, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Managua, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Much of Nicaragua's milk comes from crossbred cows on pasture and is turned into cheese, while specialised dairies in the cooler hills work with higher yields. For dual-purpose herds, dairies, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Managua, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For crossbred cows with the calf at foot, and small dairies</li>
                             <li><i class="fas fa-check"></i> For pasture, sugar cane, sorghum silage and molasses</li>
                             <li><i class="fas fa-check"></i> For the dry half of the year, calving, breeding and clean milk</li>
-                            <li><i class="fas fa-check"></i> Hold it so that nothing runs out</li>
+                            <li><i class="fas fa-check"></i> Product choice based on yield, stage and condition</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Roadside</h2>
-                    <p class="vpro-science-desc">Bite off the corner.</p>
+                    <h2 class="vpro-science-title">What Limits Milk in Each Season</h2>
+                    <p class="vpro-science-desc">Look at these points before the ration is changed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tortilla</h3>
-                                <p>Grass and forage. It holds all.</p>
+                                <h3>Dry Months</h3>
+                                <p>Pasture is short of protein and energy, so stored forage decides the yield.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cheese</h3>
-                                <p>Milk solids. That is paid for.</p>
+                                <h3>First Rains</h3>
+                                <p>Young grass is wet and low in fibre, and dung may become loose.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bag</h3>
-                                <p>Hygiene and records. No leaks.</p>
+                                <h3>Late Rains</h3>
+                                <p>Cows can regain condition now if minerals and grazing are sufficient.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Roll, Knot</h2>
+      <h2>Plan Milk<br>Before Summer</h2>
       <p>
-        Two napkins.
+        The dry season is prepared while it is still raining.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Store</h3>
         <p>
-          Secure forage for summer.
+          Make sorghum or maize silage and hay from surplus grass.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Roll</h3>
+        <h3>Step 2: Group</h3>
         <p>
-          Milk calmly and cleanly.
+          Separate fresh, thin and high-yielding cows from the rest.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Knot</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Close the gap that leaks.
+          Add a product for one group and compare its records.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is It Running Out?</h2>
-                <p>Cheese makers don't pay for water. For them fat and protein count, and cleanliness. A dairy cattle feed supplements manufacturer in Managua's market will ask then not how many litres, but how much cheese comes from a hundred, and in which months it gets less.</p>
-                <p>Between January and May the pasture's hay on the stalk. Cane chopped with a bit of urea needs know-how, for urea poisons if it's mixed wrongly. Sorghum silage, leucaena or gliricidia from the hedge, and molasses are easier for many. A dairy without forage for summer has no gap for a supplement, but an abyss.</p>
-                <p>A crossbred cow with her calf at foot that gives six litres needs minerals and water before she needs energy fat. In specialised dairies up in the cool hills with twenty litres it's a different calculation, and there a fresh cow may need more.</p>
-                <p>Milking once a day, with the calf to start her off: wash hands, wash teats, dry them, strip first. Cool milk or deliver it within two hours. Clots mean the vet. Our udder product's no antibiotic.</p>
-                <p>Cows come back in heat late if they've calved thin. That's settled in the rains before.</p>
-                <p>Eat with no spots. Everyone gets a tortilla, cheese, cream, and a bag, and wears a white shirt. The one who's still clean at the end has won, and on the way there you talk about milk. First bite. The uncle's opened the bag at the top. Cream up to his elbow! That's the milk that's left standing in the sun until the lorry comes, eleven o'clock, sour, back it goes. Second bite: someone's folded the tortilla too thin, it tears underneath. That's April. What did they eat in April? Leaves. So sorghum's sown on a strip this very year, for a tortilla that holds. The girl's biting so carefully that it takes ages, and at the last moment it's dripping out at the knot. Who tied it? The cousin. That's milking with unwashed hands, and it always comes out right at the end, at the cheese maker's, when the test's done. Now they're sitting there, and there's one clean shirt left, the grandmother's. How? She bit off a tiny corner and held it upright, the whole time. She doesn't do anything special, she says, she just doesn't let go. On the wall you write three holes: sun, April, knot. If a supplement's to be tried, it comes underneath as number four, with cow, start and end. The real ones by the roadside are eaten by lorry drivers at the wheel. They've got no spots. It's a mystery.</p>
-                <p>More about the birth's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, about grams at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, about summer and rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are number four on the wall. How's your shirt?</p>
+                <h2>Feeding Cows for Milk and Cheese</h2>
+                <p>Cheese makers earn from the fat and protein in milk, not from its water. A dairy cattle feed supplements manufacturer in Managua's market should therefore ask how many kilos of cheese come from a hundred litres and how that figure changes through the year. A lower return in April often points to poor feed.</p>
+                <p>Between January and May the main question is quantity. A cow with an empty trough cannot be helped by a mineral or a vitamin. Sorghum silage, chopped cane, hay and the leaves of gliricidia or leucaena are common ways to fill the gap. Cane is low in protein. Adding urea to it calls for exact weighing, thorough mixing and slow introduction, since a mistake can kill cattle within hours.</p>
+                <p>The type of cow decides the product. A crossbred cow that gives six litres and rears a calf needs forage, clean water and a daily mineral mixture. Protected fat is seldom good value for her. A cow in a hill dairy that gives twenty litres or more may lose weight quickly after calving, and extra energy can be considered for her once the basic ration has been calculated.</p>
+                <p>Good milk also depends on the milking routine. Clean hands, washed and dried teats, a check of the first streams and rapid cooling protect its value. Clots, a hard quarter or a cow with fever call for a veterinarian. The udder product in our range is a feed supplement that supports nutrition. It does not treat mastitis and cannot replace a prescribed medicine.</p>
+                <p>Fertility reflects the feeding of earlier months. Cows that calve in thin condition usually return to heat late, and the calf at foot delays them further. Body condition should be scored before the rains end, while there is still grass to improve it. Uterine and breeding supplements have a limited role after that. Discharge, fever or repeated failure to conceive needs an examination first.</p>
+                <p>Collection centres and cooperatives can improve results for many small suppliers at once. A leaflet on forage, minerals and udder hygiene can go with each pack. Members should be told the daily amount, the class of cow it suits and the point at which use should end.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily minerals, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen products. Dairy cattle feed supplements pay best where stored forage, water and hygiene are already in order.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to dual-purpose herds and specialised dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Managua</h2>
-                <p>Kilos of cheese from a hundred litres, month by month: hardly anyone tells a dairy cattle feed supplements supplier in Managua that, and it'd be the most useful thing.</p>
-                <p>Milk collection points can store for all their members. Dairy cattle feed supplements are given out there together with washed cans.</p>
-                <p>Dairies in the hills enclose their ration.</p>
-                <p>More in the bag:</p>
+                <p>Litres per cow, calving dates and dry-season forage are the most helpful figures. With them, a dairy cattle feed supplements supplier in Managua can separate products for fresh cows from those for the whole herd.</p>
+                <p>Milk collection points may hold stock for their members. Dairy cattle feed supplements should be stored there away from milk, cleaning chemicals and damp floors.</p>
+                <p>Specialised dairies are asked to send the full ration with quantities.</p>
+                <p>Other items for milk producers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies and unions may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
+                <p>Dairy companies and unions can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Managua</h2>
-                <p>Registration, class and Spanish text are the importer's part. If you need a dairy cattle feed supplements exporter in Managua, say whether it's for hill dairies or for herds with calves at foot.</p>
-                <p>There's another stall at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who won? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Registration, product class and Spanish wording are handled by the importer. If you need a dairy cattle feed supplements exporter in Managua, tell us whether the goods are for hill dairies or for dual-purpose herds.</p>
+                <p>Shipping papers and packing are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For product details, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How can I get more cheese out of the milk?</span>
+                        <span>How can I get more cheese from the same milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With better forage, minerals, healthy udders and quick cooling. Fat and protein follow the feed.</p>
+                        <p>Improve forage, minerals, udder health and cooling. Fat and protein in milk depend largely on the breed, the feed and the stage of lactation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is cane with urea safe?</span>
+                        <span>Is sugar cane with urea safe for cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only in the right mix, introduced slowly, and never for hungry animals. Have a technician show you.</p>
+                        <p>Only in the correct ratio, evenly mixed and introduced slowly. Never offer it to hungry animals, and ask a technician to supervise the start.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do cows with calves at foot need bypass fat?</span>
+                        <span>Do cows with a calf at foot need bypass fat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely. A dairy cattle feed supplements supplier in Managua should ask about yield and condition first.</p>
+                        <p>Rarely. A dairy cattle feed supplements supplier in Managua should ask about yield and body condition first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I prepare for the dry season?</span>
+                        <span>When should dry-season products be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the rains, from June. Contact us as a dairy cattle feed supplements exporter in Managua by then for goods to arrive in time.</p>
+                        <p>Plan during the rains, since import steps take time. Contact us as a dairy cattle feed supplements exporter in Managua with your importer's schedule.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How can I get more cheese out of the milk?",
+      "name": "How can I get more cheese from the same milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With better forage, minerals, healthy udders and quick cooling. Fat and protein follow the feed."
+        "text": "Improve forage, minerals, udder health and cooling. Fat and protein in milk depend largely on the breed, the feed and the stage of lactation."
       }
     },
     {
       "@type": "Question",
-      "name": "Is cane with urea safe?",
+      "name": "Is sugar cane with urea safe for cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only in the right mix, introduced slowly, and never for hungry animals. Have a technician show you."
+        "text": "Only in the correct ratio, evenly mixed and introduced slowly. Never offer it to hungry animals, and ask a technician to supervise the start."
       }
     },
     {
       "@type": "Question",
-      "name": "Do cows with calves at foot need bypass fat?",
+      "name": "Do cows with a calf at foot need bypass fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely. A dairy cattle feed supplements supplier in Managua should ask about yield and condition first."
+        "text": "Rarely. A dairy cattle feed supplements supplier in Managua should ask about yield and body condition first."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I prepare for the dry season?",
+      "name": "When should dry-season products be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the rains, from June. Contact us as a dairy cattle feed supplements exporter in Managua by then for goods to arrive in time."
+        "text": "Plan during the rains, since import steps take time. Contact us as a dairy cattle feed supplements exporter in Managua with your importer's schedule."
       }
     }
   ]

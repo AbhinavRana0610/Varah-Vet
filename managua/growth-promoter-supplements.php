@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Managua | Varah";
-  $description = "Growth promoter supplements from India for Managua broiler farms, calf keepers, shops, vets and importers from Varah Healthcare: poultry liquid.";
+  $description = "Growth promoter supplements from India for Managua broiler farms, calf rearers, vets and importers: a poultry liquid and Calf Expert by Varah Healthcare.";
   $keyword = "Growth Promoter Supplements manufacturer in Managua,Growth Promoter Supplements supplier in Managua,Growth Promoter Supplements exporter in Managua,Third party manufacturing of growth promoter supplements in Managua,Private label growth promoter supplements in Managua";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Managua</h1>
-                    <p class="vpro-product-subtitle">The Scorecard Has Nine Innings, and the Old Man Fills In Every Box With a Pencil</p>
+                    <p class="vpro-product-subtitle">A Nutrient Liquid for Poultry and Calf Expert for Calves, Explained Separately</p>
 
                     <div class="vpro-product-features">
-                        <p>Here nobody plays football first, they play baseball. In the stand sits a grandfather with a radio at his ear, and draws little signs in little squares: hit, walk, error, out. After the match he can tell you why it was lost. It was the third inning. For broiler farms, calf keepers, shops, vets and importers that need a growth promoter supplements manufacturer in Managua, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Growth is usually lost through small daily faults, such as an empty drinker, late milk or a cold night, and only later noticed on the scale. For broiler farms, calf keepers, shops, vets and importers that need a growth promoter supplements manufacturer in Managua, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Games are lost in the third inning</li>
+                            <li><i class="fas fa-check"></i> Used beside good feed, water and housing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Stand</h2>
-                    <p class="vpro-science-desc">Pencil behind your ear.</p>
+                    <h2 class="vpro-science-title">Two Products for Two Species</h2>
+                    <p class="vpro-science-desc">Do not exchange them or guess a dose.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>A Hit</h3>
-                                <p>A day when everything was right.</p>
+                                <h3>Poultry Liquid</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins, for birds only.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>An Error</h3>
-                                <p>Water off, milk late, lamp out.</p>
+                                <h3>Calf Expert</h3>
+                                <p>A herbal product with vitamins and minerals, for calves only.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Total</h3>
-                                <p>Weight at the end. It adds up.</p>
+                                <h3>Other Animals</h3>
+                                <p>Lambs, kids, pigs and fattening bulls need products labelled for them.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pitch,<br>Write, Add</h2>
+      <h2>Weigh, Record<br>and Correct</h2>
       <p>
-        Peanuts?
+        Find the lost days before you buy a product.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pitch</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Begin with sound youngsters.
+          Take a sample of birds weekly and calves at fixed ages.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Write</h3>
+        <h3>Step 2: Record</h3>
         <p>
-          One sign for each day.
+          Write down water failures, illness, feed changes and weather.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Add</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Find the lost inning.
+          Remove the most frequent fault and weigh again.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Happened in the Third Inning?</h2>
-                <p>The home run in the ninth's what everyone remembers. A growth promoter supplements manufacturer in Managua's market lives on people hoping for that home run. But if you've got a scorecard, you'll see that a flock or a calf mostly loses its weight in the third inning, through small errors that nobody noted down.</p>
-                <p>On our website the heading's been growth promoter for years. Under it are a poultry liquid with soya protein hydrolysate, amino acids and vitamins, and Calf Expert, a herbal supplement with vitamins and minerals for calves, in 500 ml and 1 litre bottles. There's neither an antibiotic nor a hormone on the lists. The importer decides on name and class.</p>
-                <p>In good compound feed the liquid seldom finds a gap. In a home mix with little soya it's soya that's missing.</p>
-                <p>Calves on ranches with one milking a day lose innings when the cow's milked dry, when navels aren't treated and flies lay eggs in them, when ticks and lungworm come in the rains.</p>
-                <p>Fattening bulls, lambs, kids and pigs aren't in the line-up. The labels don't name them.</p>
-                <p>Keep score. A sheet from the maths book, nine columns, that's nine weeks for the calves or nine times five days for the birds. In the evening the family sits down on the steps, the radio's on, and the grandfather with the pencil asks: what was today? Water always there, a small stroke. Milk half at the udder, half in the bucket, stroke. Lamp went out at two. Who noticed? The dog. That's an E, for error, with a circle round it. The boy doesn't want that in there. It's staying! says grandfather, if you rub out errors you'll be looking for the reason in the wrong place afterwards. After nine columns there's the weigh-in, and it's a bit disappointing. Now everyone wants the home run: there's a bottle, my brother-in-law says. Wait, says the pencil, and wanders to the left. Here, third inning, three circles in four days, with that wind from the north. That's where the game went. In the next nine you play the same line-up with one change: the lamp gets a second bulb. And if you're curious, for one half of the birds a dot goes in each box when they've had the liquid, by label, until the last day given. Then you'll see if the dots win. Once a man from here pitched a perfect game in the big league, twenty-seven up and twenty-seven down. In the stand somebody was writing down each of them with a pencil. He's still got the sheet.</p>
-                <p>Before the first inning come <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, afterwards <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for weaned calves <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are dots in boxes. Who holds your pencil?</p>
+                <h2>Better Growth Through Records and Nutrition</h2>
+                <p>Weight at sale is the sum of many ordinary days. A growth promoter supplements manufacturer in Managua's market should ask for weekly weights before offering a bottle. When a curve is compared with notes on water, heat, feed and illness, the lost days usually become visible. A supplement may support birds or calves after such a setback, but the fault itself has to be removed first.</p>
+                <p>The name of this product group needs explanation. The liquid for poultry lists soya protein hydrolysate, amino acids and vitamins. Calf Expert is a separate herbal supplement with vitamins and minerals, sold in 500 ml and 1 litre bottles. No antibiotic or hormone is listed in either product. The importer decides, with the competent authority, whether the words growth promoter may appear on the Nicaraguan label.</p>
+                <p>Broilers show the effect of the first week until the day they are sold. Even warmth, full crops and dry litter come before additives. If the feed is complete, extra amino acids may bring little. A farm that mixes its own feed and saves on soya meal should correct the recipe first. The liquid is given through clean drinking water for the labelled period only.</p>
+                <p>Many calves in Nicaragua share milk with the household or the cheese maker. A calf that receives too little will not grow well, whatever is added. Leave enough milk, especially in the first two months, and provide clean water and good forage or starter early. Colostrum within the first hours and a disinfected navel protect the calf in the period when it is most at risk.</p>
+                <p>Newborn navels also need daily inspection because screwworm flies lay eggs in fresh wounds. In the rainy season, ticks, lungworm and gut worms can slow growth and cause coughing or weakness. A veterinarian should confirm the cause and select the medicine. Calf Expert may be discussed for the recovery period. It does not act against parasites, pneumonia or diarrhoea.</p>
+                <p>Any new product should be judged fairly. Form two similar groups, keep feed and housing the same and give the supplement to one of them as directed. Weigh both at the beginning and at the end. Include deaths, feed used and product cost in the comparison. We make no promise about weight gain, because breed, disease and management differ greatly between farms.</p>
+                <p>New chicks are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and older birds under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For calves after weaning, compare <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements deserve a place only when records show a need and the label names the animal.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Managua</h2>
-                <p>Send the sheet, circles and all, to a growth promoter supplements supplier in Managua. And say straight away if birds or calves are playing.</p>
-                <p>In shops there'll be questions about pigs and bulls. Growth promoter supplements from us aren't meant for either, and please don't guess doses.</p>
-                <p>Each of the two bottles needs its own leaflet.</p>
-                <p>On the bench:</p>
+                <p>Say in the first line whether you rear birds or calves. A growth promoter supplements supplier in Managua has to prepare a different composition sheet for each.</p>
+                <p>Shop staff may be asked about pigs or bulls. Growth promoter supplements from this page should not be sold for them, and staff should refer such questions to a vet.</p>
+                <p>Place the two bottles on separate shelves with the species clearly marked.</p>
+                <p>Products for the ages before and after:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>If the team's to have another name, there's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A different product name can be arranged through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Managua</h2>
-                <p>Name, class, composition, claims: that's four bases for the importer to run round. If you need a growth promoter supplements exporter in Managua, one product at a time gets home sooner.</p>
-                <p>The next game's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Where are your circles? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Name, class, composition and claims are checked for each product. If you need a growth promoter supplements exporter in Managua, starting with one of the two makes the importer's review simpler.</p>
+                <p>The procedure is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To compare both compositions, <a href="../contact-us.php" title="Contact Us">ask for the data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I find out when growth was lost?</span>
+                        <span>How can I find out when growth was lost?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weigh weekly and note each disturbance. The dip and its cause then stand side by side.</p>
+                        <p>Weigh every week and note each problem on the same sheet. The fall in weight can then be linked to its cause.</p>
                     </div>
                 </div>
 
@@ -284,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can bulls for fattening have Calf Expert?</span>
+                        <span>Can fattening bulls receive Calf Expert?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, the label is for calves. A growth promoter supplements supplier in Managua should say so plainly.</p>
+                        <p>No, it is meant for calves. A growth promoter supplements supplier in Managua should state this clearly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you guarantee better weights?</span>
+                        <span>Do you guarantee higher weights?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Contact us as a growth promoter supplements exporter in Managua and test it on half a group, with a pencil.</p>
+                        <p>No. Contact us as a growth promoter supplements exporter in Managua for composition data and compare results on part of your flock or group.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I find out when growth was lost?",
+      "name": "How can I find out when growth was lost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weigh weekly and note each disturbance. The dip and its cause then stand side by side."
+        "text": "Weigh every week and note each problem on the same sheet. The fall in weight can then be linked to its cause."
       }
     },
     {
@@ -329,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can bulls for fattening have Calf Expert?",
+      "name": "Can fattening bulls receive Calf Expert?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, the label is for calves. A growth promoter supplements supplier in Managua should say so plainly."
+        "text": "No, it is meant for calves. A growth promoter supplements supplier in Managua should state this clearly."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you guarantee better weights?",
+      "name": "Do you guarantee higher weights?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Contact us as a growth promoter supplements exporter in Managua and test it on half a group, with a pencil."
+        "text": "No. Contact us as a growth promoter supplements exporter in Managua for composition data and compare results on part of your flock or group."
       }
     }
   ]

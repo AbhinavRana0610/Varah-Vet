@@ -1,5 +1,5 @@
 <?php $page_title = "Export Animal Feed Supplier in Vilnius | Varah Healthcare";
-  $description = "Export animal feed supplements from India for Vilnius importers. Varah Healthcare provides formula data, label drafts, sealed packs and batch records.";
+  $description = "Export animal feed supplements from India for Vilnius importers. Varah Healthcare supplies composition data, label drafts, batch analysis and sealed packs.";
   $keyword = "Export Animal Feed Supplements manufacturer in Vilnius,Export Animal Feed Supplements supplier in Vilnius,Export Animal Feed Supplements exporter in Vilnius,Third party manufacturing of export animal feed supplements in Vilnius,Private label export animal feed supplements in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">Every Fishing Village on the Lagoon Was Ordered to Fly Its Own Flag From the Mast, Black and White, Red and White, So the Inspector Could See Who Was Fishing Where</p>
+                    <p class="vpro-product-subtitle">Feed Classification, Labelling and Shipping for EU Importers in Lithuania</p>
 
                     <div class="vpro-product-features">
-                        <p>Just two colours, a rectangle, a stripe, tin or cloth. Then the winters came, long ones, and the men began to carve round it: a little house, a tree, a wife, a horse, a boat with a boat on it. It was still in accordance with the regulations. The inspector saw what he had to see. And from the shore they all knew who was coming home. For companies that need an export animal feed manufacturer in Vilnius, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Feed from outside the European Union has to meet EU rules before it can be sold in Lithuania. Clear data and a correct label save time at the border. For companies that need an export animal feed manufacturer in Vilnius, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and distributors</li>
-                            <li><i class="fas fa-check"></i> By sea to the Baltic coast, often with a change on the way</li>
-                            <li><i class="fas fa-check"></i> First what the inspector must see, then the carving</li>
-                            <li><i class="fas fa-check"></i> Recognisable from the shore</li>
+                            <li><i class="fas fa-check"></i> Sea freight to a Baltic or North Sea port, then road</li>
+                            <li><i class="fas fa-check"></i> EU feed rules checked before the order is confirmed</li>
+                            <li><i class="fas fa-check"></i> Label text agreed before printing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Shore With a Hand Over Your Eyes</h2>
-                    <p class="vpro-science-desc">Black and white. That's us.</p>
+                    <h2 class="vpro-science-title">Three Files to Prepare</h2>
+                    <p class="vpro-science-desc">The importer can review them side by side.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Two Colours</h3>
-                                <p>Compulsory: class, additives, name, batch.</p>
+                                <h3>Product File</h3>
+                                <p>Composition, additives with exact names, analysis and directions for use.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Carving</h3>
-                                <p>Your picture, your style. Round the edge.</p>
+                                <h3>Company File</h3>
+                                <p>Producer details, ISO and GMP certificates and the EU contact named by the importer.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Inspector</h3>
-                                <p>Border post and authority. They read quickly.</p>
+                                <h3>Shipment File</h3>
+                                <p>Invoice, packing list, batch analysis, origin statement and transport papers.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Paint,<br>Hoist, Sail</h2>
+      <h2>From Data Sheet<br>to Loaded Pallet</h2>
       <p>
-        In accordance with.
+        No stage should be skipped to save days.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Paint</h3>
+        <h3>Step 1: Classify</h3>
         <p>
-          Fix the compulsory details beyond doubt.
+          The importer decides on the feed type and target species.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hoist</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Show them to the authority beforehand.
+          Formula, claims and label are changed where needed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sail</h3>
+        <h3>Step 3: Ship</h3>
         <p>
-          Send goods once the flag's been recognised.
+          Approved goods are packed, coded and handed to the forwarder.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does the Inspector See First?</h2>
-                <p>A lovely horse and somewhere in small letters what's in it: the wrong way round. An export animal feed manufacturer in Vilnius's trade network paints the rectangle first. Type of feed, species, additives with name and number and amount, analytical constituents, directions for use, net weight, batch, best before, responsible business with an address in the Union, in Lithuanian.</p>
-                <p>Behind it stand questions the importer clears up: is each additive authorised for that species? Does our works have to be listed for this kind of feed? Who's the representative? Is there anything in it from animals, and what goes with that? Limits for lead, cadmium, arsenic, dioxins? Which border control post, how's it announced?</p>
-                <p>From us come composition, specification, batch analysis, statement of origin, drafts. Certificates for ISO and GMP too, they're for you, they aren't a flag.</p>
-                <p>Then the way: ship to a big North Sea port, a feeder to Klaipeda, lorry. In winter liquid goods in heated containers or not at all.</p>
-                <p>If the answer's no, for one item, then we don't hoist it.</p>
-                <p>Who's coming there? On the pond's shore stands the inspector, that's the aunt, with her hand over her eyes. A boat, that's the nephew in a washing-up bowl. On the mast flutters the uncle's flag, he's painted it all winter: a horse, a palace, a mermaid, eleven stars, himself. What's in the boat? calls the aunt. The nephew looks up. It doesn't say. Back, says the aunt. The grandmother takes it down. A rectangle, she says, half black, half white. In it the girl writes: for cattle. So much of this, of that. Made on. Belongs to. The vet's going over the numbers with her finger, there's one here that isn't allowed for sheep, so it says not for sheep, large. The uncle's looking sad. Round the edge there's room, says the grandmother. He's got a fretsaw. Now it flutters. Black and white! calls the aunt, cattle, number four, through. And then she looks a bit longer. Is that you there, by the chimney? One woman went down to the shore every evening and looked for the flag. One autumn it didn't come. In spring another boat came round the point, a young man at the tiller, from the next village, he'd found it, drifting. He could've flown his own. He'd hoisted that one underneath his, so she'd see it from far away.</p>
-                <p>With a clean rectangle: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. What does one see first on your export animal feed?</p>
+                <h2>Bringing Feed Supplements From India Into Lithuania</h2>
+                <p>The first question is what the product is under EU law. It may be a complementary feed, a premixture, a feed additive or something that is not feed at all. An export animal feed manufacturer in Vilnius's trade network cannot decide this for the buyer. It can provide the exact recipe, so that the importer and the competent authority reach a clear answer.</p>
+                <p>Every additive has to be authorised for its use and species. This includes vitamins, trace elements, enzymes, yeasts, flavourings and binders. A strain or enzyme accepted for broilers may not be accepted for layers. Total zinc and copper are checked too. If one ingredient is not permitted, the formula must be adapted or the item left out.</p>
+                <p>Further points are establishment requirements, a representative in the Union, undesirable substances and any material of animal origin. Our ISO and GMP certificates describe how production is managed. They are not an EU approval, and no buyer should present them as one. We answer technical questions in writing for the importer's file.</p>
+                <p>Labels for sale in Lithuania normally have to be in Lithuanian. They show the type of feed, species, additives, analytical constituents, directions, net weight, batch, durability and the responsible business. The importer confirms the final list. If the same pack will also be sold in Latvia or Poland, plan enough space for each language.</p>
+                <p>Goods usually travel by sea with a change of ship on the way to Klaipeda or another port, followed by road transport to Vilnius. The forwarder chooses the route and informs the importer about border checks. Liquids need protection from frost between late autumn and early spring. Powders need dry containers and sound pallets.</p>
+                <p>Compare the total cost and not only the price per kilo. Freight, tests, translation, duty, storage and the possible return of goods all count. A shared calendar with dates for label approval, production and booking keeps the project under control. Leave a margin between the planned arrival and the first promised sale, because questions about papers can take time to answer.</p>
+                <p>Good candidates for a first review are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. When the data for one item are complete, the next export animal feed review becomes easier for everyone involved.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Vilnius</h2>
-                <p>An export animal feed supplier in Vilnius's trade network asks for the two colours: which class, for which species? Importer, volume, pack.</p>
-                <p>If you sell into Latvia and Poland too, that's three languages. Export animal feed with a multilingual label needs space, so a bigger pack.</p>
-                <p>Fretwork last.</p>
-                <p>From the same shore:</p>
+                <p>Name the feed type you expect, the target species, volume, pack and importer. An export animal feed supplier in Vilnius's trade network can then prepare a data set for that exact product.</p>
+                <p>Mixed orders are possible when the papers for every item are ready. Export animal feed for several countries needs a separate label check for each one.</p>
+                <p>Keep the approved label version with the contract.</p>
+                <p>Items that importers can review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and wholesalers.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms and co-ops.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With a little house on it: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Label projects can be combined with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">your own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Vilnius</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Vilnius's trade network, we answer for goods and papers as far as dispatch. Representation, border post, duty, storage and sale are the importer's.</p>
-                <p>We'll carve if there's room.</p>
-                <p>Black and white? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enquiries come to us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Vilnius's trade network, we prepare agreed goods and papers up to dispatch. The importer is responsible for representation, border control, duty and sale.</p>
+                <p>We report progress after production, testing and packing.</p>
+                <p>Which product should be reviewed first? <a href="../contact-us.php" title="Contact Us">Tell us your choice</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What has to be on the label?</span>
+                        <span>What has to appear on the label?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Among other things class, species, additives, directions, batch, date, weight, responsible business. The importer confirms the list.</p>
+                        <p>Among other points, feed type, species, additives, directions, batch, date and weight. The importer confirms the full list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Must it be in Lithuanian?</span>
+                        <span>Does the label have to be in Lithuanian?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For sale there, as a rule yes. You supply a checked text, we set it.</p>
+                        <p>For sale in Lithuania this is normally required. You supply the checked text and we place it on the pack.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do your certificates count as approval?</span>
+                        <span>Do ISO and GMP certificates count as EU approval?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An export animal feed supplier in Vilnius's trade network has to make that clear.</p>
+                        <p>No. An export animal feed supplier in Vilnius's trade network must make this clear to every buyer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you do part loads?</span>
+                        <span>Can several products share one shipment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, combined if possible. Contact us as an export animal feed exporter in Vilnius's trade network.</p>
+                        <p>Yes, when the papers for each item are complete. Contact us as an export animal feed exporter in Vilnius's trade network.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What has to be on the label?",
+      "name": "What has to appear on the label?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Among other things class, species, additives, directions, batch, date, weight, responsible business. The importer confirms the list."
+        "text": "Among other points, feed type, species, additives, directions, batch, date and weight. The importer confirms the full list."
       }
     },
     {
       "@type": "Question",
-      "name": "Must it be in Lithuanian?",
+      "name": "Does the label have to be in Lithuanian?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For sale there, as a rule yes. You supply a checked text, we set it."
+        "text": "For sale in Lithuania this is normally required. You supply the checked text and we place it on the pack."
       }
     },
     {
       "@type": "Question",
-      "name": "Do your certificates count as approval?",
+      "name": "Do ISO and GMP certificates count as EU approval?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An export animal feed supplier in Vilnius's trade network has to make that clear."
+        "text": "No. An export animal feed supplier in Vilnius's trade network must make this clear to every buyer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you do part loads?",
+      "name": "Can several products share one shipment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, combined if possible. Contact us as an export animal feed exporter in Vilnius's trade network."
+        "text": "Yes, when the papers for each item are complete. Contact us as an export animal feed exporter in Vilnius's trade network."
       }
     }
   ]

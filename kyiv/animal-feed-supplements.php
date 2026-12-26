@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Kyiv | Varah";
-  $description = "Animal feed supplements from India for Kyiv importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to an agreed order.";
+  $description = "Animal feed supplements from India for Kyiv importers, feed mills and farm suppliers, with cattle, sheep, goat and poultry lines by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Kyiv,Animal feed supplements supplier in Kyiv,Animal feed supplements exporter in Kyiv,Third party manufacturing of animal feed supplements in Kyiv,Private label animal feed supplements in Kyiv,Veterinary feed supplements Kyiv";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Kyiv</h1>
-                    <p class="vpro-product-subtitle">Take a Handful of Black Earth, Squeeze It, and Open Your Fingers</p>
+                    <p class="vpro-product-subtitle">Product Selection for Commercial Farms and Household Keepers in Central Ukraine</p>
 
                     <div class="vpro-product-features">
-                        <p>It is dark as chocolate and a metre deep. If it falls apart in crumbs it is ready for the plough. If it stays a lump, wait. Every farmer's child here learns that before arithmetic, and it saves a lot of diesel. For importers, feed mills and farms that need an animal feed supplements manufacturer in Kyiv, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Companies in Kyiv often serve two kinds of customer. Large dairies and poultry farms work with nutritionists and premixes, while village households need simple packs for a few animals. For importers, feed mills and farms that need an animal feed supplements manufacturer in Kyiv, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills and farm suppliers</li>
                             <li><i class="fas fa-check"></i> For dairy and beef cattle, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Crumb or lump, that is the first question</li>
+                            <li><i class="fas fa-check"></i> Data for mills and simple directions for households</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Open Hand</h2>
-                    <p class="vpro-science-desc">Dirt under your nails.</p>
+                    <h2 class="vpro-science-title">Matching Products to Customers</h2>
+                    <p class="vpro-science-desc">The buyer's market decides format and content.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>It Crumbles</h3>
-                                <p>Basics right. You may add.</p>
+                                <h3>Large Dairies</h3>
+                                <p>Ask for nutrient data, mixing advice and a clear place in the premix plan.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Sticks</h3>
-                                <p>Something is wet. Wait.</p>
+                                <h3>Poultry Companies</h3>
+                                <p>Look at inclusion rate, stability, solubility and cost per tonne of feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Is Dust</h3>
-                                <p>Something is missing. Look.</p>
+                                <h3>Household Keepers</h3>
+                                <p>Need a small pack, a measuring spoon and directions in Ukrainian.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Grab,<br>Squeeze, Open</h2>
+      <h2>Plan the Range<br>Before Buying</h2>
       <p>
-        Out on the field.
+        Fewer items with clear roles are easier to sell.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Grab</h3>
+        <h3>Step 1: Segment</h3>
         <p>
-          Take a sample of the facts.
+          Separate farm customers from shop customers.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Squeeze</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Test them under pressure.
+          Choose one product for each confirmed feeding need.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Open</h3>
+        <h3>Step 3: Schedule</h3>
         <p>
-          Decide by what you see.
+          Order according to season, shelf life and approval time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Ready, or Not Yet?</h2>
-                <p>The country grows more grain and sunflower than it can eat, and its farmers understand feed. An animal feed supplements manufacturer in Kyiv's market isn't bringing them the main thing, it's bringing a small addition. Whether it fits can be judged with one squeeze: are forage, water, housing and health in order? If not, the soil's too wet for sowing.</p>
-                <p>Large dairies and layer companies work with nutritionists and premixes. Households with a cow, goats and thirty hens need a pack that's empty before it goes off. We ask which of the two you serve.</p>
-                <p>The importer confirms category, registration, veterinary papers and the Ukrainian label. For now the buyer should also check with carrier, insurer and bank whether safe, lawful delivery is possible, and to which place. We give no legal advice on that and set no date.</p>
-                <p>Winter means frost in the lorry and in the shed. Liquids need heated transport or another season.</p>
-                <p>African swine fever, bird flu, abortions: report and call the vet. No supplement treats a disease.</p>
-                <p>Do the hand test on your plans. Bring a bucket of earth into the office, and for each idea somebody takes out a handful. Idea one: vitamins for the calves. Squeeze it, open your hand. What are they drinking, how much, how clean's the bucket? The person who had the idea says: I think it's all right. Think? The lump stays a lump. Back in the bucket with it, find out first. Idea two: a mineral for the ewes before mating. Hay analysis is there, rams are due in October, copper's been checked. It crumbles nicely. On the pile for sowing. Idea three: something for the hens, they're so quiet. Squeeze. Dust's trickling out between the fingers. There's nothing there at all, no numbers, no age, no one's written down any eggs. That isn't a case for a product, but for a pencil. After half an hour you've got three small heaps on the newspaper: sow, wait, find out. Usually the first one's the smallest, and that's as it should be. Only for that one do you ask for a quotation. The heap in the middle is squeezed again in two weeks. And if somebody comes in and wants to know why the office smells of a ploughed field, let him put his hand in the bucket too. Afterwards he'll have black fingers and one idea fewer, or a better one.</p>
-                <p>Milk people go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flock keepers to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, egg people to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Sow animal feed supplements when the handful crumbles. What does yours do?</p>
+                <h2>Building a Useful Supplement Range for Kyiv Buyers</h2>
+                <p>Central Ukraine grows maize, wheat, soya, sunflower, rapeseed and sugar beet, so basic feed is widely available. An animal feed supplements manufacturer in Kyiv's market therefore supplies only a small part of the ration. The value of that part depends on forage, water, housing and health. If one of these is poor, it should be improved before money is spent on additives.</p>
+                <p>Commercial farms usually know what their premix contains. They need to see whether a new product adds something or merely repeats it. We can send composition and analysis for comparison. A nutritionist should then calculate the total supply per animal. If the present feed already meets the target, we would not advise a second source of the same nutrients.</p>
+                <p>Household customers have other questions. How much is one spoon, how long does a pack last, and can the goat have it as well? The answers must be on the label or leaflet. Packs should be small enough to be used before they lose quality. Shop staff also need a short list of signs that call for a veterinarian.</p>
+                <p>The authorised importer confirms the product category, registration, veterinary documents and Ukrainian label. Delivery conditions require a separate check with the carrier, insurer and bank for each order. We cannot promise a date or assess a route. The buyer's own advisers answer legal questions about the transaction.</p>
+                <p>Frost has to be included in the calendar. Dry powders tolerate winter transport better than liquids, although they still need protection from moisture. Bottles may require heated transport or an order date in the milder months. Allow a safety margin in stock, but keep enough remaining shelf life for shops and farms.</p>
+                <p>Some signs must never be answered with a supplement. These include abortions, sudden deaths, severe breathing problems, nerve signs and a rapid drop in eggs. The owner should isolate the animals and contact a vet, since certain diseases must be reported. Nutritional support can be considered later, when treatment and official measures allow it.</p>
+                <p>Dairy buyers can go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, owners of cattle, sheep and goats to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flock managers to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are easier to choose when each customer group has its own short list.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Kyiv</h2>
-                <p>An animal feed supplements supplier in Kyiv is best told at once about importer, customers, species, pack, place of delivery and month.</p>
-                <p>Feed mills add their premix data. Animal feed supplements that repeat a premix cost money twice.</p>
-                <p>Let someone who feeds animals each day read the Ukrainian text.</p>
-                <p>Further handfuls:</p>
+                <p>Please describe your customers, species, preferred packs, importer and planned month of delivery. An animal feed supplements supplier in Kyiv needs these facts more than a long list of product names.</p>
+                <p>Feed mills should add the declaration of their present premix. Animal feed supplements that repeat its vitamins or trace elements can be excluded from the start.</p>
+                <p>Ask an animal keeper to read the draft directions before they are printed.</p>
+                <p>Main groups in the range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Traders with their own mark can read <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Shop chains and mills may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own branded line</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Kyiv</h2>
-                <p>We produce, test and code in India. An authorised Ukrainian importer takes care of entry and sale. If you need an animal feed supplements exporter in Kyiv, tell us place, product and season.</p>
-                <p>All the furrows are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crumb, lump or dust? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>Production, testing and coding take place in India. If you need an animal feed supplements exporter in Kyiv, state the product, place of delivery and season, and tell us who will act as importer.</p>
+                <p>Checks and documents are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for importers</a>.</p>
+                <p>Which customer group do you serve? <a href="../contact-us.php" title="Contact Us">Tell us about your market</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can you deliver to Kyiv at present?</span>
+                        <span>Can goods be delivered to Kyiv at present?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That has to be checked for each order by importer, carrier, insurer and bank. We do not promise it.</p>
+                        <p>This must be checked for every order by the importer, carrier, insurer and bank. We cannot promise delivery.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you produce in Ukraine?</span>
+                        <span>Where are the products made?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Our goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>All goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India. There is no production site in Ukraine.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do small farms get small packs?</span>
+                        <span>Are small packs available for household keepers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For many items, yes. An animal feed supplements supplier in Kyiv should ask how quickly a pack is used up.</p>
+                        <p>For many items, yes. An animal feed supplements supplier in Kyiv should ask how quickly each pack will be used.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a first answer?</span>
+                        <span>Which facts should come first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, purpose, pack, quantity and importer. Contact us as an animal feed supplements exporter in Kyiv with those facts.</p>
+                        <p>Species, purpose, pack, quantity and importer. Contact us as an animal feed supplements exporter in Kyiv with these five points.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can you deliver to Kyiv at present?",
+      "name": "Can goods be delivered to Kyiv at present?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That has to be checked for each order by importer, carrier, insurer and bank. We do not promise it."
+        "text": "This must be checked for every order by the importer, carrier, insurer and bank. We cannot promise delivery."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you produce in Ukraine?",
+      "name": "Where are the products made?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Our goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "All goods are made at Pilkhani, Saharanpur, Uttar Pradesh, India. There is no production site in Ukraine."
       }
     },
     {
       "@type": "Question",
-      "name": "Do small farms get small packs?",
+      "name": "Are small packs available for household keepers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For many items, yes. An animal feed supplements supplier in Kyiv should ask how quickly a pack is used up."
+        "text": "For many items, yes. An animal feed supplements supplier in Kyiv should ask how quickly each pack will be used."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a first answer?",
+      "name": "Which facts should come first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, purpose, pack, quantity and importer. Contact us as an animal feed supplements exporter in Kyiv with those facts."
+        "text": "Species, purpose, pack, quantity and importer. Contact us as an animal feed supplements exporter in Kyiv with these five points."
       }
     }
   ]

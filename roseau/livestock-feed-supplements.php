@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Roseau | Varah";
-  $description = "Livestock feed supplement range from India for Roseau goat, sheep and cattle keepers, shops, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Roseau goat, sheep and cattle keepers, shops, vets and importers: rumen, bloat and iron support by Varah.";
   $keyword = "Livestock Feed Supplements manufacturer in Roseau,Livestock Feed Supplements supplier in Roseau,Livestock Feed Supplements exporter in Roseau,Third party manufacturing of livestock feed supplements in Roseau,Private label livestock feed supplements in Roseau";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Roseau</h1>
-                    <p class="vpro-product-subtitle">The Breadfruit Goes Into the Fire Whole, You Turn It Until It Is as Black as Coal, and Inside It Is Like Warm Cake</p>
+                    <p class="vpro-product-subtitle">Safe Feeding of Goats, Sheep and Cattle on Browse, Fruit and Wet Forage</p>
 
                     <div class="vpro-product-features">
-                        <p>As big as a head, green, knobbly. In the yard there's a wood fire, not too high. It lies there and steams from its stalk. Someone turns it with a stick, a quarter of an hour, another quarter. If you're in a hurry you make a big flame, and then it's charcoal on the outside and glue inside. When it's right it sounds hollow. Then off with the crust, butter. For goat, sheep and cattle keepers, shops, vets and importers that need a livestock feed supplement manufacturer in Roseau, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Fallen breadfruit, ripe bananas and kitchen peel can be useful feeds in small amounts, but a hungry goat can become seriously ill after eating a large heap. For goat, sheep and cattle keepers, shops, vets and importers that need a livestock feed supplement manufacturer in Roseau, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For tethered goats, small flocks, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For wet grass, banana, breadfruit, legumes, peel and bought feed</li>
                             <li><i class="fas fa-check"></i> For rainy weeks, fallen fruit, kidding and storms</li>
-                            <li><i class="fas fa-check"></i> A quarter turn, then wait</li>
+                            <li><i class="fas fa-check"></i> Used with leaves, grass and gradual changes</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Yard Fire</h2>
-                    <p class="vpro-science-desc">Turn it a bit.</p>
+                    <h2 class="vpro-science-title">Feeds That Need Care</h2>
+                    <p class="vpro-science-desc">Safe amounts depend on the animal and the whole diet.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Small Fire</h3>
-                                <p>Fibre. It keeps the rumen warm.</p>
+                                <h3>Breadfruit and Banana</h3>
+                                <p>They contain starch or sugar, so introduce small pieces slowly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Big Flame</h3>
-                                <p>A heap of fruit, all in one go.</p>
+                                <h3>Cassava</h3>
+                                <p>Bitter types can release cyanide and need correct processing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hollow Sound</h3>
-                                <p>A calm belly. You can hear it.</p>
+                                <h3>Wet Legumes</h3>
+                                <p>Large amounts may cause frothy bloat, especially in hungry animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Turn, Tap</h2>
+      <h2>Check Tethered Animals<br>Every Day</h2>
       <p>
-        With a stick.
+        A few minutes can prevent an emergency.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Move</h3>
         <p>
-          Put leaves and grass down first.
+          Choose rested ground without cliffs, roads or tangling branches.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Provide</h3>
         <p>
-          Give starchy things bit by bit.
+          Give clean water, shade and shelter within reach.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tap</h3>
+        <h3>Step 3: Inspect</h3>
         <p>
-          Listen to the left side of the belly.
+          Look at breathing, belly, eyelids, dung and feet.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Does It Sound Hollow or Tight?</h2>
-                <p>On an island where food falls out of the trees goats don't starve, they burst. A livestock feed supplement manufacturer in Roseau's market hears the same story in season: the rope was a metre too long, she got to the breadfruit, or the ripe bananas, or the bucket with the chicken feed. In the morning she's lying there, tight as a drum, or limp with watery dung.</p>
-                <p>Starch and sugar make acid in the rumen. So leaves and grass first. Then breadfruit, banana, cassava, peel in small pieces, a handful, over a week a bit more, never a bucket. Bitter cassava must be prepared, raw it's poison. Mango stones can get stuck.</p>
-                <p>Wet legumes and young grass after rain: froth. Let them wilt.</p>
-                <p>Yeast or herbs can help with such a change for the days on the label. The 100 ml bottle's for mild bloat, on advice. If she's gasping, somebody's got to come, now.</p>
-                <p>Move the rope every day, check it for snags, water within reach, a roof. In the storm season know beforehand where you'll take them.</p>
-                <p>Copper: nothing for sheep that isn't made for sheep.</p>
-                <p>Roast it. On the grill lies the green football, and the uncle's in charge. In five minutes I want to eat! He puts on wood, more wood, cardboard, the old chair. WHOOSH. Black! Done! He cuts it open. Inside it's white glue, and his knife's stuck in it. That's the goat, says the vet, on the night with the bucket. New football. Small fire. Turn, says the grandmother, and hands him the stick, a quarter. Now what? Now nothing. He looks at his watch. A quarter. The nephew's laying leaves underneath so there's something else in there as well. A quarter. The girl's got a small packet, for the rumen, one pinch for each of the days in which it's getting more, six of them. A quarter. It smells of bread. Tap it, says the vet. Tock. Tight? Hollow, like a door. The crust comes off in one piece, and the steam goes up to the first star. Butter. No one says a thing. A captain once brought the seedlings from the other side of the world, for the sake of cheap food. His crew threw him out of his own ship because of it, as the plants got more water than the men did. He came back with another ship. At first nobody wanted to eat it. They gave it to the pigs, and watched how fond they were of it.</p>
-                <p>For every rope: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's six pinches while you turn. Tock?</p>
+                <h2>Preventing Digestive Trouble in Small Herds and Flocks</h2>
+                <p>Digestive problems often begin when an animal reaches feed that was not meant for it. A livestock feed supplement manufacturer in Roseau's market should first advise keepers to secure poultry feed, fruit and peel. If a goat has eaten a large quantity of starch or sugar, call for advice before serious signs appear. Do not wait for bloating, because rumen acidosis can develop over several hours.</p>
+                <p>Leaves, browse and grass should form the main part of a goat's diet. Breadfruit, banana and suitable root crops can be added in small amounts over two to three weeks. Cut pieces to a safe size and remove large stones from fruit. Bitter cassava must be processed correctly. If the variety or preparation is uncertain, leave it out and use another feed.</p>
+                <p>Wet legumes can produce stable froth in the rumen. Let cut material wilt, provide dry forage first and limit the amount. The 100 ml bloat product may be considered for a mild case according to the label and professional advice. A tight left side, distress or difficult breathing means that help is needed at once. No supplement should delay that call.</p>
+                <p>A yeast, enzyme or herbal rumen product may support animals during a change of diet. The pack must name the species and give a daily amount. Use it only for the stated period and keep forage available. If dung remains watery, contains blood or is accompanied by weakness, arrange a dung test and examination. The answer may be worms, coccidia or infection.</p>
+                <p>Tethering needs constant care. Animals can become tangled, fall on steep land or remain in strong sun and rain. Move them before the ground is bare, check water twice a day and use a safe collar and swivel. Before a storm, choose a shelter and practise the route. Never leave an animal tied in an area that may flood.</p>
+                <p>Kidding, transport and storm shelter can reduce appetite. Offer familiar leaves, clean water and rest, and separate weak animals from stronger ones. A stress or iron product needs a specific reason and correct species. Sheep should not receive a cattle or goat item until copper has been checked. Keep each supplement in its labelled container, even if only one spoonful is used.</p>
+                <p>Daily minerals are described in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and family cows in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is a small part of care, after safe forage, water, shelter and gradual feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for goats, sheep and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Roseau</h2>
-                <p>What fell from the tree, how much did she get? A livestock feed supplement supplier in Roseau asks that before weight, number, rope.</p>
-                <p>Village shops need the little bottle ready before the fruit season. A livestock feed supplement in a big tub would only go lumpy there.</p>
-                <p>Live yeast needs a fridge, or leave it out.</p>
-                <p>By the same fire:</p>
+                <p>Say which feed was introduced, how much was eaten and how the animal is now. A livestock feed supplement supplier in Roseau should direct any urgent case to a vet or livestock officer.</p>
+                <p>Village shops can prepare for the main fruit season with a printed list of risky feeds. Livestock feed supplement packs should carry directions for one goat, one sheep or one cow where these species are permitted.</p>
+                <p>Check storage limits carefully for products with live yeast.</p>
+                <p>More products for small farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily goat, sheep and cattle minerals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Shops might roast <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-ops can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small-ruminant product of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Roseau</h2>
-                <p>Herbs, yeast, permit, wording: the importer asks. If you need a livestock feed supplement exporter in Roseau, start with the 100 ml bottle and a mineral.</p>
-                <p>While it cools: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, enzymes, yeast and target species are checked before import. If you need a livestock feed supplement exporter in Roseau, calculate the order from animal numbers and the days of use on the label.</p>
+                <p>Steps for permits and freight are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss normal feeding, <a href="../contact-us.php" title="Contact Us">send your feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much breadfruit can a goat have?</span>
+                        <span>How much breadfruit can a goat eat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A handful or two in pieces, slowly raised, with plenty of leaves and grass. Never a heap.</p>
+                        <p>Begin with a small handful in pieces, add it slowly and keep leaves and grass as the main feed. Never offer a heap.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is cassava safe?</span>
+                        <span>Is cassava safe for goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Bitter kinds are poisonous raw. Peel, chip and dry or cook them, and ask your livestock officer.</p>
+                        <p>Bitter cassava is dangerous unless correctly processed. Ask a livestock officer before using leaves, peel or roots.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She is swollen on the left. What now?</span>
+                        <span>What should I do if the left side is swollen?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Take the feed away, keep her standing, call for help. A livestock feed supplement supplier in Roseau cannot treat her by letter.</p>
+                        <p>Remove feed, keep the animal standing if possible and call for help at once. A livestock feed supplement supplier in Roseau cannot assess an emergency by message.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a bottle for one goat?</span>
+                        <span>Is there a pack for one goat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, 100 ml. Contact us as a livestock feed supplement exporter in Roseau through your shop.</p>
+                        <p>The bloat item comes in 100 ml, and the label must be checked for species and dose. Contact us as a livestock feed supplement exporter in Roseau through your importer.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much breadfruit can a goat have?",
+      "name": "How much breadfruit can a goat eat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A handful or two in pieces, slowly raised, with plenty of leaves and grass. Never a heap."
+        "text": "Begin with a small handful in pieces, add it slowly and keep leaves and grass as the main feed. Never offer a heap."
       }
     },
     {
       "@type": "Question",
-      "name": "Is cassava safe?",
+      "name": "Is cassava safe for goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bitter kinds are poisonous raw. Peel, chip and dry or cook them, and ask your livestock officer."
+        "text": "Bitter cassava is dangerous unless correctly processed. Ask a livestock officer before using leaves, peel or roots."
       }
     },
     {
       "@type": "Question",
-      "name": "She is swollen on the left. What now?",
+      "name": "What should I do if the left side is swollen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Take the feed away, keep her standing, call for help. A livestock feed supplement supplier in Roseau cannot treat her by letter."
+        "text": "Remove feed, keep the animal standing if possible and call for help at once. A livestock feed supplement supplier in Roseau cannot assess an emergency by message."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a bottle for one goat?",
+      "name": "Is there a pack for one goat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, 100 ml. Contact us as a livestock feed supplement exporter in Roseau through your shop."
+        "text": "The bloat item comes in 100 ml, and the label must be checked for species and dose. Contact us as a livestock feed supplement exporter in Roseau through your importer."
       }
     }
   ]

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in San José</h1>
-                    <p class="vpro-product-subtitle">They Post Butterflies Here, Asleep in Their Cases, Packed in Cotton Wool, and They Have Eight Days Before They Hatch</p>
+                    <p class="vpro-product-subtitle">Shelf Life, Documents and Freight Planned Together for Costa Rican Importers</p>
 
                     <div class="vpro-product-features">
-                        <p>Green, gold, like little earrings, one beside another on foam. Each has got a number. The woman in the white coat looks at the wings through the skin: that one's from yesterday, it can go to Europe. That one's too dark, that one will open over the Atlantic. Lid on, form, van. In a glasshouse in the snow someone pins them on a line, and the day after that it's flying. For companies that need an export animal feed manufacturer in San José, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>A feed product has a limited shelf life, and part of it is used during storage, sea transport and inspection. Good planning protects the time that remains for sale. For companies that need an export animal feed manufacturer in San José, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, co-ops, feed mills and distributors</li>
-                            <li><i class="fas fa-check"></i> By sea to the Pacific or Caribbean coast, then up by road</li>
-                            <li><i class="fas fa-check"></i> Registration and certificates before loading</li>
-                            <li><i class="fas fa-check"></i> Count back from the day it hatches</li>
+                            <li><i class="fas fa-check"></i> By sea to the Pacific or Caribbean coast, then by road</li>
+                            <li><i class="fas fa-check"></i> Registration questions answered before loading</li>
+                            <li><i class="fas fa-check"></i> Expiry dates agreed for the planned sales period</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Foam Tray</h2>
-                    <p class="vpro-science-desc">That one can go.</p>
+                    <h2 class="vpro-science-title">Work Backwards From the Sales Date</h2>
+                    <p class="vpro-science-desc">Shelf life starts at production.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Case</h3>
-                                <p>Packing. It has to breathe or seal.</p>
+                                <h3>On the Farm</h3>
+                                <p>Allow enough months for a customer to finish the pack.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Number</h3>
-                                <p>Batch. One number, one paper trail.</p>
+                                <h3>In the Store</h3>
+                                <p>Add the usual time in the importer's and shop's stock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Eight Days</h3>
-                                <p>Shelf life. The clock is running.</p>
+                                <h3>On the Way</h3>
+                                <p>Include dispatch, sailing, port handling and inspection.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count Back,<br>Pack, Post</h2>
+      <h2>Prepare, Produce<br>and Ship</h2>
       <p>
-        Not too dark.
+        Production is timed after the paperwork.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Count Back</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Start from when it must be sold.
+          Complete product review, label approval and contract.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pack</h3>
+        <h3>Step 2: Produce</h3>
         <p>
-          Choose cover for the whole journey.
+          Make and test the batch close to the agreed dispatch window.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Post</h3>
+        <h3>Step 3: Ship</h3>
         <p>
-          Send only what will arrive asleep.
+          Load dry, sealed goods with matching papers and codes.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Does It Hatch?</h2>
-                <p>Shelf life starts on the day of production, not on the day of arrival. An export animal feed manufacturer in San José's trade network counts backwards with the importer: when's it to be used up at the farm? How long's it in the co-op's store? Inspection? Sea, including the change of ship? Then there's the date on which we may produce, not sooner.</p>
-                <p>Before that come the things that have no date: registration with the animal health service for the product and perhaps the maker, a free sale or manufacturing certificate, health papers, analyses, Spanish label, rules about animal ingredients, plants, cultures. The importer gets the list, we fill in our half.</p>
-                <p>Live yeast, lactobacillus, vitamins: these are the ones that hatch early. Powder minerals sleep long. So put the sleepy ones on the first ship and ask for stability data for the others.</p>
-                <p>Packing: liners against the damp, pallets under film, no direct sun. The forwarder picks the coast.</p>
-                <p>We'll tell you each stage as far as dispatch, no arrival date.</p>
-                <p>Post one. The uncle's got a shoebox, some string, and in it there's a caterpillar, the nephew in a green sleeping bag. Off to the aunt, at the other end of the street! When? Oh, some time. It's Friday. The box is standing in the hall. On Sunday something's moving. On Monday he's hatched, in the hall, he's hungry, he's got one sock on, and he's flown into the lamp. Too late, says the vet. Get the calendar out. When does she need him? Saturday, there's a party. Back from that: a day for the aunt to unpack. A day at the garden gate, there somebody checks if he's got papers. Three on the road, since the uncle's walking. So he's got to be asleep on Monday, and it's got to be a fresh one. The girl looks through the sleeping bag with a torch: that one's pale, good. Number 9 on the box, 9 on the slip, 9 on his foot. Cotton wool. Not too tight, says the grandmother, he's still got to breathe. Off. On Saturday at three the aunt hangs him on the washing line, everybody's got cake, all are looking up. A crack. A hand. It was once a farm for cattle, there. The children were to go to school, the milk price was bad. Someone had read about it. The father shook his head at first. Now in the evenings he sits by the net and can tell from a shadow whose they are, his or the wild ones, who've come to have a look.</p>
-                <p>Good sleepers: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. What day have you ringed for your export animal feed order?</p>
+                <h2>An Import Plan That Protects Shelf Life</h2>
+                <p>Importers often ask first how soon goods can leave the factory. An export animal feed manufacturer in San José's trade network should ask in return when the farmer will use the last bag. From that date, subtract shop storage, distribution, clearance, sailing and preparation. The result shows whether the remaining shelf life is reasonable and which production month makes sense.</p>
+                <p>Review work has no fixed end date, so it belongs before production. The Costa Rican importer checks registration of the item and, if required, of the manufacturer. The authority may ask for certificates, analyses, a process description or information on animal ingredients, plants and cultures. We prepare the documents that are available for the agreed product and state clearly what cannot be supplied.</p>
+                <p>Products do not all age in the same way. Dry minerals usually keep better than live yeast, lactobacillus and some vitamins. A mixed order should therefore use the expiry date of its most sensitive item for planning. Ask for stability information and storage limits before choosing quantities. A lower price for a larger lot has no value if half of it reaches its date in the store.</p>
+                <p>Containers can enter through the Caribbean ports near Limón or through Caldera on the Pacific coast. The forwarder compares routes from India, transhipment, handling and road transport to the Central Valley. Heat inside a container can be considerable during waiting periods. Pallets should be dry and wrapped, liners intact and liquid cartons marked for upright handling.</p>
+                <p>Labels deserve early attention. A Spanish draft should show the name, class, composition, species, directions, warnings, batch code, dates and importer as required locally. The importer approves the final wording. Changing one line after printing may cost more than the original design work. Keep the approved file with a version number and use the same version for every pack size.</p>
+                <p>On arrival, check seals, moisture, damaged packs and batch codes before stock enters distribution. Keep the inspection sheet together with the analysis and invoice. Sell the earliest expiry date first and record which customer receives each batch. If a problem is reported, these records show quickly whether other packs might be affected.</p>
+                <p>A first review may cover <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Clear dates, complete papers and realistic volumes make every later export animal feed order easier to manage.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in San José</h2>
-                <p>An export animal feed supplier in San José's trade network begins at the back: day of use. Then storage, importer, registration, item, species, volume.</p>
-                <p>Distributors for all of Central America need labels and registrations country by country. Export animal feed's planned by the slowest of them.</p>
-                <p>Pale ones first, please.</p>
-                <p>On the foam:</p>
+                <p>An export animal feed supplier in San José's trade network needs the importer, product, species, pack, volume and required remaining shelf life. Send the list of requested certificates with the first enquiry if you have it.</p>
+                <p>Companies that distribute across Central America should list each country. Export animal feed registered in one place cannot be assumed to be accepted in another.</p>
+                <p>Agree in writing who may approve changes to labels and quantities.</p>
+                <p>Items to compare for import:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For wholesalers and vets.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your own wing pattern: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>To sell under your own trademark, read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in San José</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in San José's trade network, we answer for goods and papers as far as dispatch. Registration, entry, taxes, haulage and sale are the importer's.</p>
-                <p>Number, slip, foot: you'll get all three before that.</p>
-                <p>Is it moving? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our enquiries come from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in San José's trade network, we are responsible for agreed goods and papers up to dispatch. Registration, entry, taxes, local transport and sale remain with the importer.</p>
+                <p>The batch code appears on the pack and in the test record.</p>
+                <p>To plan production dates, <a href="../contact-us.php" title="Contact Us">share your sales schedule</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much shelf life will be left on arrival?</span>
+                        <span>How much shelf life remains on arrival?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on the item and the journey. We plan production late, and give you the date on the pack in writing.</p>
+                        <p>It depends on the item, route and clearance. Agree on the minimum remaining period before production.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which items keep longest?</span>
+                        <span>Which products usually keep longest?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly dry minerals. Cultures and some vitamins are shorter.</p>
+                        <p>Dry minerals generally keep longer than live cultures and some vitamins. The date on the pack always applies.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Don't assume it. An export animal feed supplier in San José's trade network leaves that to the importer in each country.</p>
+                        <p>Do not assume so. An export animal feed supplier in San José's trade network leaves this check to the importer in each country.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you know the Spanish label rules?</span>
+                        <span>Can you help with the Spanish label?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We draft, your importer approves. Contact us as an export animal feed exporter in San José's trade network for a first text.</p>
+                        <p>We can supply a draft for your importer to correct and approve. Contact us as an export animal feed exporter in San José's trade network with the item.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much shelf life will be left on arrival?",
+      "name": "How much shelf life remains on arrival?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on the item and the journey. We plan production late, and give you the date on the pack in writing."
+        "text": "It depends on the item, route and clearance. Agree on the minimum remaining period before production."
       }
     },
     {
       "@type": "Question",
-      "name": "Which items keep longest?",
+      "name": "Which products usually keep longest?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly dry minerals. Cultures and some vitamins are shorter."
+        "text": "Dry minerals generally keep longer than live cultures and some vitamins. The date on the pack always applies."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Can one registration cover several countries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Don't assume it. An export animal feed supplier in San José's trade network leaves that to the importer in each country."
+        "text": "Do not assume so. An export animal feed supplier in San José's trade network leaves this check to the importer in each country."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you know the Spanish label rules?",
+      "name": "Can you help with the Spanish label?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We draft, your importer approves. Contact us as an export animal feed exporter in San José's trade network for a first text."
+        "text": "We can supply a draft for your importer to correct and approve. Contact us as an export animal feed exporter in San José's trade network with the item."
       }
     }
   ]

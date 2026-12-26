@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Odessa | Varah Healthcare";
-  $description = "Mineral mixture from India for Odessa dairy, beef, sheep and goat farms, village cows, mills and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Odessa dairy, beef, sheep and goat farms, mills and importers: calcium, phosphorus, zinc and vitamins by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Odessa,Mineral Mixture supplier in Odessa,Mineral Mixture exporter in Odessa,Third party manufacturing of mineral mixture in Odessa,Private label mineral mixture in Odessa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Odessa</h1>
-                    <p class="vpro-product-subtitle">The Ox-Cart Drivers Fetched Salt From the Sea, and Found the Way Home by the Stars They Had Spilt</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Sheep and Goats on Local Forage</p>
 
                     <div class="vpro-product-features">
-                        <p>Forty carts one behind another, grey oxen, wheels greased with tar. Weeks across the steppe to the white estuaries, and back again, loaded to the brim. A cockerel rode along in front, as the clock. At night they lay under the wagons and looked up. The bright band up there, they said, that's salt that fell off ours. For dairy, beef, sheep and goat farms, village cows, mills and importers that need a mineral mixture manufacturer in Odessa, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Straw, dry steppe grass and stubble keep animals fed but rarely cover their mineral needs. Cows on complete compound feed may already receive enough. For dairy, beef, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Odessa, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For straw, steppe grass, silage, stubble and sunflower meal</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A pinch a day, all the way home</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for farms and shops</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Wagon at Night</h2>
-                    <p class="vpro-science-desc">Can you see it?</p>
+                    <h2 class="vpro-science-title">Forage and Mineral Supply</h2>
+                    <p class="vpro-science-desc">The forage decides what has to be added.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Salt</h3>
-                                <p>Sodium. Offer it on its own.</p>
+                                <h3>Lucerne Hay</h3>
+                                <p>Rich in calcium, so phosphorus and zinc may matter more.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Load</h3>
-                                <p>Calcium and phosphorus, by the sack.</p>
+                                <h3>Cereal Straw</h3>
+                                <p>Low in most minerals and in protein as well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stars</h3>
-                                <p>Zinc and vitamins. Tiny, and guiding.</p>
+                                <h3>Grain and Meal</h3>
+                                <p>Contain more phosphorus than calcium, which shifts the balance.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Load,<br>Drive, Spill Not</h2>
+      <h2>Set the Daily<br>Mineral Amount</h2>
       <p>
-        Wake the cockerel.
+        Weigh once and use the same measure every day.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Load</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          Reckon the season's need.
+          Check the mineral content of compound feed and licks.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drive</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Give it at a steady pace.
+          Find out how many grams the household scoop really holds.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Spill Not</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          Dry box, right scoop, no waste.
+          Match the weekly use with the number of animals.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Falling Off Your Cart?</h2>
-                <p>Half of it in the wind, some in the mud, and the boss cow gets the rest. A mineral mixture manufacturer in Odessa's market would like the load to arrive, so: under a roof, in a box, or in the feed, so many grams per head, every day.</p>
-                <p>What's needed depends on the way. On lucerne there's calcium in plenty, on straw and stubble there's hardly any phosphorus, zinc or vitamin A. Sunflower meal brings phosphorus. Steppe grass is good in May and hay on the stalk in August. Compound feed from a mill mostly contains minerals already, then don't add any.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, along with vitamins and lactobacillus. General guide: 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. Salt's extra.</p>
-                <p>Rams and wethers on grain: calcium up, phosphorus not. Sheep: copper to be checked. Hens and pigs: no.</p>
-                <p>The importer clears class, culture and label. The forwarder says when there's a way.</p>
-                <p>Set off. The cart's a wheelbarrow with a sack on it, the ox is the uncle, and the cockerel's sitting in front on the rim, that's the smallest one, with a red glove on his head. Cock-a-doodle-doo! That means a scoop. A lap of the house is a week. After the first there's a white line in the grass behind them. The nephew's in raptures: the Milky Way! The aunt isn't. That's our phosphorus, she says. She looks: a hole in the corner of the sack, mice. Patch. Second lap: he takes the bend by the trough too fast and tips half of it in the puddle. Slower. Third: one of the cows, that's the big cousin, has planted herself in front of the barrow and is licking, and she won't let the thin one get near. So two boxes, one on the left, one on the right. Cock-a-doodle-doo, a level scoop, not a mountain. By the tenth lap there's nothing lying behind them any more, and the sack's empty just when the vet had said, at the end of February. That's never happened before! In front of the door they all lie down on their backs under the wheelbarrow, squeezed in, it's got dark. There it is. Someone must've had an even bigger hole, says the cockerel. The real drivers had to be bachelors or patient husbands. When they came home the village ran out as far as the last windmill, and first of all everybody licked the wheel.</p>
-                <p>Straw and stubble: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's a scoop at cockcrow. Is there a line in the grass behind you?</p>
+                <h2>Mineral Feeding on Steppe Pasture and Mixed Rations</h2>
+                <p>Two cows in neighbouring yards may need different mineral feeding. One grazes dry pasture and gets some straw, while the other receives compound feed twice a day. A mineral mixture manufacturer in Odessa's market should ask about this first. The first cow probably lacks several minerals. The second may already have enough, and a further product would only add cost and possible excess.</p>
+                <p>Our mixture contains 25.5% calcium and 12.75% phosphorus, with 9000 mg zinc per kg, vitamins and lactobacillus. The general guide is 40 to 50 g a day for adult cattle and 20 to 25 g for calves, sheep and goats. At 50 g, a cow receives about 12.8 g of calcium and 6.4 g of phosphorus. These figures belong in the ration calculation.</p>
+                <p>Rations based on lucerne already contain plenty of calcium. If analysis shows that phosphorus is the real gap, the standard mixture may not be the best answer, and a custom formula can be discussed. Rations with much grain and little legume hay tend to need more calcium. This is why a forage test is worth its small cost.</p>
+                <p>Salt is a separate question. Grazing animals need sodium, but water from shallow wells near the coast and estuaries may already taste salty. Have the water checked before offering more. Fresh water must always be available where minerals or salt are fed, and more so on hot days when animals drink a great deal.</p>
+                <p>Copper is the main danger for sheep. Ask for the copper content of the batch and add it to what comes from feed, blocks and pasture. Do not give sheep a cattle product on a guess. Cows in the last weeks before calving are another special case, since a calcium-rich mineral is often unsuitable for them. A vet can advise on both groups.</p>
+                <p>Even intake is easier when the mixture is stirred into feed. If it is offered in boxes, provide several under a roof and place them apart, because dominant animals guard a single box. Wet, hard or dirty mineral should be removed. Never give this product to hens, whose needs are quite different.</p>
+                <p>Milking cows are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, feed changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture is a daily item, so a correct small amount matters more than an occasional large one.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, steppe grass, silage and stubble diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Odessa</h2>
-                <p>Head, feed, months till spring: a mineral mixture supplier in Odessa multiplies that. Does the compound feed contain minerals? Send a photo of the label.</p>
-                <p>In villages kilo bags are enough for a cow and two goats. Mineral mixture for farms comes in twenties.</p>
-                <p>Buy for the whole winter if you've got a dry corner.</p>
-                <p>Also on the cart:</p>
+                <p>Give us animal numbers, main forage, compound feed and any test results. A mineral mixture supplier in Odessa can work out how much is needed for a season.</p>
+                <p>Village shops mostly sell packs of a few kilos, while larger farms prefer 20 kg. Mineral mixture in either size should be kept dry and used by the printed date.</p>
+                <p>Close the inner bag after each use.</p>
+                <p>Products that complement minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Dealers could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own stars</a>.</p>
+                <p>Mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own formula and name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Odessa</h2>
-                <p>Culture, vitamins, copper, registration: importer. Way, cover, date: forwarder. If you need a mineral mixture exporter in Odessa, plan for a whole season and one month more.</p>
-                <p>The next wagon rolls to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Cock-a-doodle-doo? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Zinc level, vitamins, bacterial strain and phosphate source are points for the importer's review. If you need a mineral mixture exporter in Odessa, ask for these data together with the sample.</p>
+                <p>The order process is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you know what your forage contains? <a href="../contact-us.php" title="Contact Us">Send us the analysis</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do cows on compound feed need this?</span>
+                        <span>Do cows on compound feed need extra minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not. Read the label and add up. Double minerals waste money and may do harm.</p>
+                        <p>Often they do not. Read the declaration and add up the daily supply before buying.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I stop one cow from eating it all?</span>
+                        <span>How can one cow be stopped from eating it all?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Several boxes, far apart, or mix it into the feed.</p>
+                        <p>Mix the product into feed, or place several boxes well apart from each other.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it enough for goats on stubble?</span>
+                        <span>Is it suitable for goats grazing stubble?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often, at 20 to 25 grams, with salt and water. A mineral mixture supplier in Odessa should ask about grain.</p>
+                        <p>It can be, at 20 to 25 g a day with fresh water. A mineral mixture supplier in Odessa should also ask about grain on the field.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for twenty cows until spring?</span>
+                        <span>How much do twenty cows need for the winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 45 grams for 150 days about 135 kilos. Write to us as a mineral mixture exporter in Odessa for packs.</p>
+                        <p>At 45 g a day for 150 days, about 135 kg. Ask us as a mineral mixture exporter in Odessa about pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do cows on compound feed need this?",
+      "name": "Do cows on compound feed need extra minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not. Read the label and add up. Double minerals waste money and may do harm."
+        "text": "Often they do not. Read the declaration and add up the daily supply before buying."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I stop one cow from eating it all?",
+      "name": "How can one cow be stopped from eating it all?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Several boxes, far apart, or mix it into the feed."
+        "text": "Mix the product into feed, or place several boxes well apart from each other."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it enough for goats on stubble?",
+      "name": "Is it suitable for goats grazing stubble?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, at 20 to 25 grams, with salt and water. A mineral mixture supplier in Odessa should ask about grain."
+        "text": "It can be, at 20 to 25 g a day with fresh water. A mineral mixture supplier in Odessa should also ask about grain on the field."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for twenty cows until spring?",
+      "name": "How much do twenty cows need for the winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 45 grams for 150 days about 135 kilos. Write to us as a mineral mixture exporter in Odessa for packs."
+        "text": "At 45 g a day for 150 days, about 135 kg. Ask us as a mineral mixture exporter in Odessa about pack sizes."
       }
     }
   ]

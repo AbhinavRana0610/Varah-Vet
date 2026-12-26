@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Kyiv | Varah";
-  $description = "Dairy cattle feed supplements from India for Kyiv dairy farms, household cow keepers, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Kyiv dairy farms, household keepers, vets and importers: energy, calcium and udder items by Varah Healthcare.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Kyiv,Dairy Cattle Feed Supplements supplier in Kyiv,Dairy Cattle Feed Supplements exporter in Kyiv,Third party manufacturing of dairy cattle feed supplements in Kyiv,Private label dairy cattle feed supplements in Kyiv";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Kyiv</h1>
-                    <p class="vpro-product-subtitle">Every Grandmother's Beetroot Soup Is the Only Correct One</p>
+                    <p class="vpro-product-subtitle">Ration-Based Support for Large Dairy Herds and Family Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Beetroot first, or cabbage first? Beans, yes or no? One family adds a prune and speaks to nobody who doesn't. But in every kitchen there's an order, and the pot stands for hours. Whoever throws it all in together gets pink water. For dairy farms, household keepers, vets and importers that need a dairy cattle feed supplements manufacturer in Kyiv, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A mixed ration of maize silage, haylage, oilseed meal and beet pulp can feed a productive herd very well. It works only when every load is mixed in the right order and matches the calculation. For dairy farms, household keepers, vets and importers that need a dairy cattle feed supplements manufacturer in Kyiv, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For large Holstein herds and single family cows</li>
                             <li><i class="fas fa-check"></i> For maize silage, haylage, sunflower meal and beet pulp</li>
                             <li><i class="fas fa-check"></i> For calving, peak milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> The order matters</li>
+                            <li><i class="fas fa-check"></i> Added only after the base ration is checked</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Big Pot</h2>
-                    <p class="vpro-science-desc">Spoon at the ready.</p>
+                    <h2 class="vpro-science-title">Local Feeds in the Dairy Ration</h2>
+                    <p class="vpro-science-desc">Know their strengths before adding anything.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Broth</h3>
-                                <p>Silage and hay. Takes longest.</p>
+                                <h3>Beet Pulp</h3>
+                                <p>Digestible fibre and energy, with more calcium than phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Beetroot</h3>
-                                <p>Energy and protein, in balance.</p>
+                                <h3>Oilseed Meals</h3>
+                                <p>Protein and phosphorus, with different amino acids and fibre levels.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sour Cream</h3>
-                                <p>A supplement, a spoonful.</p>
+                                <h3>Haylage and Straw</h3>
+                                <p>Structure for chewing, provided the particle length is suitable.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Simmer,<br>Add, Taste</h2>
+      <h2>Check What Cows<br>Really Eat</h2>
       <p>
-        Lid slightly open.
+        The paper ration is only the beginning.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Simmer</h3>
+        <h3>Step 1: Load</h3>
         <p>
-          Make a good base.
+          Weigh each ingredient and correct for dry matter.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Add</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          One thing after another.
+          Follow the same loading order and avoid mixing too long.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Taste</h3>
+        <h3>Step 3: Compare</h3>
         <p>
-          Read milk, dung, cud.
+          Look at the feed left in the trough and the dung each day.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One After Another</h2>
-                <p>In the ration as in the soup, whoever puts everything in at once doesn't know in the end what it tastes of. A dairy cattle feed supplements manufacturer in Kyiv's market asks what's already in the pot. Maize silage as the broth, haylage and straw for something to bite on, sunflower meal and soya for protein, beet pulp for easy energy. Only then comes the spoonful of sour cream.</p>
-                <p>Sunflower meal's good and cheap here, high in fibre and phosphorus. That changes what you have to add in minerals. Take the meal's analysis along to your nutritionist.</p>
-                <p>A family cow with one keeper gets a different pot: good hay, roots, a bucket of bran mash, and clean water that isn't ice-cold. She rarely needs energy products. In the big shed they may support certain fresh cows, by calculation.</p>
-                <p>Transition is where most money's lost. Room at the bunk, even condition, no moving in the last days, and a ketone test on the fifth day or so.</p>
-                <p>Power cuts affect milking, cooling and water. A plan for generator, order of milking and hand-stripping belongs on the wall. Clots and fever go to the vet, for our udder product's no antibiotic.</p>
-                <p>Cook a ration. On the stove there's a real pot, and everybody's brought one ingredient, along with a slip saying what that is for the cow. Water: water, who'd have thought it. Stock bones: maize silage. Beetroot: beet pulp, naturally. Beans: sunflower meal. Cabbage: haylage. Somebody's holding a small jar behind his back. Now you cook, and only one thing goes in every ten minutes, and in between everyone tastes it and has to say what's still missing. After the water nobody says anything. After the stock: better, but tired. After the beans, thick. Too thick, says grandmother, there's no cabbage in it yet, where's the bite? So that comes earlier next time. Slip: straw length. After forty minutes it's a soup that you'd offer to a guest. And now the jar comes out: sour cream, with garlic. A spoonful, in the middle. Aah. Then the test: a second bowl with nothing but hot water in it, and the same spoonful on top. Everybody has to try it. Faces. It isn't the cream's fault! It's just that there's nothing under it. Write down the order, hang it in the feed kitchen, and put the thing in the tin right at the bottom, with a date from and a date to. On the way out one of them says very quietly that at home they put in a prune. Grandmother has heard it. She says nothing, but she takes his bowl away.</p>
-                <p>The first hours after calving are at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, rumen care at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the sour cream. What's in your pot already?</p>
+                <h2>Dairy Nutrition From the Mixer Wagon to the Household Cow</h2>
+                <p>Two farms can use the same recipe and have different results. A dairy cattle feed supplements manufacturer in Kyiv's market should ask how the ration is loaded, mixed and delivered. Long stalks are easily pushed aside, while overmixed feed loses its structure. The cows then eat something different from the calculation. Correcting this may improve intake without any new product.</p>
+                <p>Protein sources are not equal. Sunflower meal has much fibre and little lysine, soya meal contains more lysine, and rapeseed meal lies between them in several respects. All bring phosphorus. Beet pulp adds fermentable fibre and calcium. The nutritionist should recalculate minerals and amino acids whenever the share of these feeds changes.</p>
+                <p>Fresh cows need special attention during the first three weeks. Provide enough trough space, avoid moving them between groups shortly before calving and watch appetite closely. A ketone test in the first ten days or so can find cows with hidden ketosis. Energy products may help selected animals, after a vet has excluded other causes of poor intake.</p>
+                <p>Interruptions in power supply affect milking, cooling and water at the same time. A written plan should name the generator, fuel, order of milking and an emergency water source. Test the system under load. Milk must be cooled quickly or handled according to food rules. No feed supplement can offset missed milkings or thirst.</p>
+                <p>Household cows live differently. One cow may eat meadow hay, roots, bran and kitchen leftovers. She needs good hay, clean water that is not icy, salt and a measured mineral if the diet lacks one. Changes should be slow and bread limited, because too much starch can cause rumen acidosis. High-energy products are rarely needed.</p>
+                <p>Clots in milk, a hot udder or fever need a vet and, where possible, a milk culture before treatment. The udder product we supply is a feed supplement, not an antibiotic. The same boundary applies to uterine and breeding items, which do not replace an examination of cows that fail to conceive.</p>
+                <p>Calving is discussed under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and rumen health under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be the last addition to a ration that is already well mixed and well eaten.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to large herds and family cows</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Kyiv</h2>
-                <p>Farms send a dairy cattle feed supplements supplier in Kyiv the ration with analyses, fresh cow figures and the premix label. Households say what's in the bucket.</p>
-                <p>Shops for household cows need small packs with drawings. Dairy cattle feed supplements in twenty-kilo sacks grow old there.</p>
-                <p>Name the season because of frost.</p>
-                <p>More from the kitchen:</p>
+                <p>Large farms can send the ration sheet, premix label, forage analysis and figures for fresh cows. A dairy cattle feed supplements supplier in Kyiv needs only a simple list of daily feeds from a household keeper.</p>
+                <p>Shops should avoid large sacks for customers with one cow. Dairy cattle feed supplements in small resealable packs remain fresh and are easier to measure.</p>
+                <p>State the season of delivery, as some liquids must not freeze.</p>
+                <p>Products for the same herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the full range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their name</a>.</p>
+                <p>Dairy groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Kyiv</h2>
-                <p>The importer clears category, claims, label and safe delivery. If you need a dairy cattle feed supplements exporter in Kyiv, attach the ration.</p>
-                <p>The next course is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Prune, yes or no? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer reviews category, fats, herbal content, claims and label. If you need a dairy cattle feed supplements exporter in Kyiv, attach the present ration, so that unsuitable items can be ruled out early.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the import checklist</a> for the following steps.</p>
+                <p>Would you like a product compared with your ration? <a href="../contact-us.php" title="Contact Us">Send us the feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does sunflower meal change the mineral need?</span>
+                        <span>Does sunflower meal change mineral needs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, it brings phosphorus and fibre. Have your nutritionist recalculate with its analysis.</p>
+                        <p>Yes, it adds phosphorus and fibre. Ask your nutritionist to recalculate with the analysis of the meal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a single family cow need in winter?</span>
+                        <span>What does one family cow need in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Good hay, roots, lukewarm water, salt and perhaps a mineral. Energy products are seldom needed.</p>
+                        <p>Good hay, clean water that is not icy, salt and perhaps a measured mineral. Energy products are seldom necessary.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should we prepare for power cuts?</span>
+                        <span>How should a dairy prepare for power interruptions?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A generator plan, order of milking and water reserve. A dairy cattle feed supplements supplier in Kyiv cannot replace that.</p>
+                        <p>Prepare a generator, water reserve and milking order. A dairy cattle feed supplements supplier in Kyiv cannot replace this plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you give dosing advice for a herd?</span>
+                        <span>Can you help with dosing for a herd?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We explain the label, your nutritionist fits it in. Contact us as a dairy cattle feed supplements exporter in Kyiv for data.</p>
+                        <p>We explain the label, and your nutritionist fits it into the ration. Contact us as a dairy cattle feed supplements exporter in Kyiv for data.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does sunflower meal change the mineral need?",
+      "name": "Does sunflower meal change mineral needs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, it brings phosphorus and fibre. Have your nutritionist recalculate with its analysis."
+        "text": "Yes, it adds phosphorus and fibre. Ask your nutritionist to recalculate with the analysis of the meal."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a single family cow need in winter?",
+      "name": "What does one family cow need in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Good hay, roots, lukewarm water, salt and perhaps a mineral. Energy products are seldom needed."
+        "text": "Good hay, clean water that is not icy, salt and perhaps a measured mineral. Energy products are seldom necessary."
       }
     },
     {
       "@type": "Question",
-      "name": "What should we prepare for power cuts?",
+      "name": "How should a dairy prepare for power interruptions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A generator plan, order of milking and water reserve. A dairy cattle feed supplements supplier in Kyiv cannot replace that."
+        "text": "Prepare a generator, water reserve and milking order. A dairy cattle feed supplements supplier in Kyiv cannot replace this plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you give dosing advice for a herd?",
+      "name": "Can you help with dosing for a herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We explain the label, your nutritionist fits it in. Contact us as a dairy cattle feed supplements exporter in Kyiv for data."
+        "text": "We explain the label, and your nutritionist fits it into the ration. Contact us as a dairy cattle feed supplements exporter in Kyiv for data."
       }
     }
   ]

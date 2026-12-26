@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Vaduz | Varah Healthcare";
-  $description = "Mineral mixture from India for Vaduz dairy, beef, sheep and goat farms, alpine co-ops, feed traders and importers from Varah Healthcare: phosphorus.";
+  $description = "Mineral mixture from India for Vaduz dairy, beef, sheep and goat farms, traders and importers: calcium, phosphorus, zinc and vitamins by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Vaduz,Mineral Mixture supplier in Vaduz,Mineral Mixture exporter in Vaduz,Third party manufacturing of mineral mixture in Vaduz,Private label mineral mixture in Vaduz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Vaduz</h1>
-                    <p class="vpro-product-subtitle">The Finest Calculating Machine Ever Built Was Made Here, It Looked Like a Pepper Mill, Fitted in One Hand, and Rally Drivers Turned It With Their Thumbs</p>
+                    <p class="vpro-product-subtitle">Balanced Mineral Supply for Mountain Hay, Valley Forage and Summer on the Alp</p>
 
                     <div class="vpro-product-features">
-                        <p>Six hundred tiny parts, black, a crank on the top. You push the sliders to the number, a turn, rrrt, that's added up. Another, another. Lift the crank, and it subtracts. An engineer had thought it out in the darkest years, in his head. No battery, no light, it just purrs. In a drawer in the valley there's bound to be one lying about, and it still gets it right. For dairy, beef, sheep and goat farms, alpine co-ops, feed traders and importers that need a mineral mixture manufacturer in Vaduz, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Hay, concentrate and a lick bucket may each supply minerals without anyone knowing the total. Adding them up is the first task on every farm. For dairy, beef, sheep and goat farms, alpine co-ops, feed traders and importers that need a mineral mixture manufacturer in Vaduz, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For mountain hay, grass, alp pasture, maize and concentrate</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Rrrt. It adds up</li>
+                            <li><i class="fas fa-check"></i> Total supply calculated before the first bag is opened</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Pepper Mill in Your Hand</h2>
-                    <p class="vpro-science-desc">Rrrt.</p>
+                    <h2 class="vpro-science-title">Where Minerals Already Come From</h2>
+                    <p class="vpro-science-desc">Look at every source, including the small ones.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sliders</h3>
-                                <p>What hay, concentrate and lick bring in.</p>
+                                <h3>Hay and Grass</h3>
+                                <p>Content varies with plants, soil, fertiliser and cutting date.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Turn</h3>
-                                <p>Add it all up. Every source, every time.</p>
+                                <h3>Concentrate</h3>
+                                <p>A premix may already provide zinc, copper, selenium and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lifted Crank</h3>
-                                <p>Take away. Often there's too much of one.</p>
+                                <h3>Buckets and Licks</h3>
+                                <p>Intake differs widely between animals and should be weighed over a week.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Set,<br>Turn, Read</h2>
+      <h2>The Mineral<br>Calculation</h2>
       <p>
-        It purrs.
+        Use grams per animal and day throughout.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Set</h3>
+        <h3>Step 1: Supply</h3>
         <p>
-          Enter each feed with weight and analysis.
+          Multiply each feed amount by its mineral content.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Need</h3>
         <p>
-          Add up minerals per head and per day.
+          Compare it with weight, milk yield and stage of pregnancy.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Read</h3>
+        <h3>Step 3: Difference</h3>
         <p>
-          Fill only the gap that's showing.
+          Choose a product and dose for the remaining gap only.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Come To?</h2>
-                <p>Three sources, and nobody's added them up: a bit of mineral in the concentrate, a lick bucket in the yard, a mixture on the hay. A mineral mixture manufacturer in Vaduz's market would like to hand you the pepper mill. Hay, test. Rrrt. Concentrate, label. Rrrt. Bucket, weigh how fast it goes. Rrrt. Then you see: calcium enough, zinc over the top, selenium just about, sodium missing. It'd be silly to give all of them once again.</p>
-                <p>Upper limits for zinc, copper, selenium apply to the total. Whatever's too much ends up via the slurry on the meadow, and from there in the lake.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, vitamins, lactobacillus. The general guide says 40 to 50 grams for adult cattle, 20 to 25 for calves, goats and sheep. With your figures it can work out as less. If it comes to nought we'll say nought.</p>
-                <p>On the alp without concentrate the sum's different again: there salt with minerals by the hut is worth it.</p>
-                <p>Sheep: copper. Close-up cows: another one. Horses, alpacas, hens: no.</p>
-                <p>Culture, phosphate, zinc form: the importer checks each against the list, and organic farms ask their inspection body.</p>
-                <p>Rrrt! The uncle's got the pepper mill, he's grinding over the hay, black flakes are falling. That's pepper, says the aunt. The cow, that's the nephew in a brown jumper, sneezes. The other one! says the grandmother, and takes one out of the drawer. Sit down. The girl reads out: hay, eleven kilos. The nephew pushes a slider. Rrrt. Two of the pellets. Rrrt. The blue bucket, he'd licked at that, admit it. Rrrt. The uncle: and three scoops from me! When? Every time I go past. Rrrt, rrrt, rrrt. The vet looks at the little window. Oh dear. She lifts the crank. Bucket away: rrrt. Uncle away: rrrt, rrrt, rrrt. Now there's a small gap left, she's holding thumb and forefinger apart: that yellow one, so much, and salt. In the evening, in one scoop, by one person, the girl. The uncle's allowed to turn the crank. He's happy, he's adding up the plums on the tree. A retired bookkeeper couldn't remember names any more. His daughter put the little machine in his hand. His thumb found the slider. He turned, he looked, he turned. What are you working out, Papa? she asked. He showed her. It was a date. He lifted the crank and took away today's. That's how long you've been coming, he said.</p>
-                <p>First grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture fills what's in the little window. Have you counted the uncle in?</p>
+                <h2>Accurate Mineral Feeding for Small Herds</h2>
+                <p>It is easy to feed minerals twice when they come in different packs. A mineral mixture manufacturer in Vaduz's market should ask for all labels before recommending an amount. The result may show enough calcium, too much zinc and a lack of sodium. In that case another complete mineral would be the wrong choice, and plain salt might be all that is needed.</p>
+                <p>Per kilogram, our mixture provides 9000 mg zinc in addition to 25.5% calcium and 12.75% phosphorus. Vitamins and lactobacillus are included. The usual guide of 40 to 50 g for adult cattle and 20 to 25 g for calves, sheep and goats is a starting figure. If other feeds supply the same nutrients, the suitable amount can be lower.</p>
+                <p>Legal maximum levels for zinc, copper and selenium refer to the complete ration. Surplus trace elements also reach meadows through manure. A careful calculation is therefore good for animals, soil and budget. The importer has to check the mineral compounds, phosphate source and lactobacillus against the rules for the intended market.</p>
+                <p>Cows on the alp often receive little or no concentrate. Salt with suitable minerals may then be useful, but it must be protected from rain. Place it where animals pass regularly and not beside a stream. Check how much is taken each week. Ask the vet about selenium, because supply differs from one area to another.</p>
+                <p>Sheep should not receive the product until its copper content has been compared with all other sources. Close-up cows are a separate group too, since high calcium before calving is often unsuitable. Keep poultry away from this ruminant mineral. Label the bins clearly, especially where different people help with feeding.</p>
+                <p>In the barn, portions can be weighed into small cups and spread over moist feed or concentrate. Dry hay alone does not hold powder well. Give the amount every day and avoid making up for missed days with a large portion. Close the pack after use and keep it in a dry room.</p>
+                <p>Spring grass is discussed under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture is well chosen when the total supply is known and nothing is fed twice.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For mountain hay, pasture and mixed rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Vaduz</h2>
-                <p>Hay, concentrate, bucket, and who else is giving them something? A mineral mixture supplier in Vaduz puts all of that in. Species, head, alp.</p>
-                <p>Feed traders could offer a free sum with each hay test. Mineral mixture gets bought with a figure then, and not by feel.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>In the same drawer:</p>
+                <p>Send hay values, concentrate labels, lick use and the number of animals on the alp. A mineral mixture supplier in Vaduz can then help to compare supply and need.</p>
+                <p>Feed traders could offer a calculation together with hay testing. Mineral mixture is then sold for a known gap and in a pack that the farm can finish in time.</p>
+                <p>Mark the opening date on the inner bag.</p>
+                <p>Continue with these feeding topics:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might work out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Co-ops can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a formula based on regional hay</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Vaduz</h2>
-                <p>9000 mg zinc per kilogram: how much is that in the full ration? The importer has to be able to show it. If you need a mineral mixture exporter in Vaduz, we enclose a worked example.</p>
-                <p>With a crank: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Rrrt? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A sample calculation for zinc in the full ration helps the importer with the legal review. If you need a mineral mixture exporter in Vaduz, ask us for the values required to prepare it.</p>
+                <p>The document list is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Have you added up all mineral sources? <a href="../contact-us.php" title="Contact Us">Send us the labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>I've got a lick bucket and a mixture. Is that too much?</span>
+                        <span>Can a lick bucket and a mixture be used together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly. Add up all sources first, zinc, copper and selenium in particular.</p>
+                        <p>Only after both have been included in the calculation. Pay special attention to zinc, copper and selenium.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do cows on the alp need?</span>
+                        <span>What do cows need on the alp?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually salt with minerals, in a dry spot by the hut. Ask your vet about selenium in your area.</p>
+                        <p>Clean water and salt, often with suitable minerals in a dry place. Ask your vet about selenium in the area.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if the sum shows no gap?</span>
+                        <span>What if the calculation shows no gap?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then buy nothing. A mineral mixture supplier in Vaduz should be able to say that.</p>
+                        <p>Then no extra mineral is needed. A mineral mixture supplier in Vaduz should be ready to say so.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for fourteen cows a month?</span>
+                        <span>How much do fourteen cows use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 17 to 21 kilos by the general guide, less if your sum says so. Contact us as a mineral mixture exporter in Vaduz.</p>
+                        <p>About 17 to 21 kg by the general guide, or less if other feeds supply minerals. Contact us as a mineral mixture exporter in Vaduz.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "I've got a lick bucket and a mixture. Is that too much?",
+      "name": "Can a lick bucket and a mixture be used together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly. Add up all sources first, zinc, copper and selenium in particular."
+        "text": "Only after both have been included in the calculation. Pay special attention to zinc, copper and selenium."
       }
     },
     {
       "@type": "Question",
-      "name": "What do cows on the alp need?",
+      "name": "What do cows need on the alp?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually salt with minerals, in a dry spot by the hut. Ask your vet about selenium in your area."
+        "text": "Clean water and salt, often with suitable minerals in a dry place. Ask your vet about selenium in the area."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the sum shows no gap?",
+      "name": "What if the calculation shows no gap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then buy nothing. A mineral mixture supplier in Vaduz should be able to say that."
+        "text": "Then no extra mineral is needed. A mineral mixture supplier in Vaduz should be ready to say so."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for fourteen cows a month?",
+      "name": "How much do fourteen cows use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 17 to 21 kilos by the general guide, less if your sum says so. Contact us as a mineral mixture exporter in Vaduz."
+        "text": "About 17 to 21 kg by the general guide, or less if other feeds supply minerals. Contact us as a mineral mixture exporter in Vaduz."
       }
     }
   ]

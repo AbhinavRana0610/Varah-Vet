@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Vilnius | Varah";
-  $description = "Dairy cattle feed supplements from India for Vilnius dairy farms, co-ops, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements from India for Vilnius dairies, co-ops, vets and importers: energy, calcium, udder and breeding support by Varah Healthcare.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Vilnius,Dairy Cattle Feed Supplements supplier in Vilnius,Dairy Cattle Feed Supplements exporter in Vilnius,Third party manufacturing of dairy cattle feed supplements in Vilnius,Private label dairy cattle feed supplements in Vilnius";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Vilnius</h1>
-                    <p class="vpro-product-subtitle">From the First Warm Day On They Eat a Soup Here That's Shockingly Pink and Ice Cold, With Hot Potatoes on a Separate Plate, and You Mustn't Ever Tip Them In</p>
+                    <p class="vpro-product-subtitle">Stage-Based Support for Dry Cows, Fresh Cows and High-Yielding Groups</p>
 
                     <div class="vpro-product-features">
-                        <p>Beetroot, kefir, cucumber, dill, half an egg. Foreigners think it's a pudding. One spoon cold, one bite hot, that's the whole trick. If you throw the potatoes in it goes lukewarm, and grandmother puts her spoon down. In winter nobody makes it. In summer nobody makes anything else. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Vilnius, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A dry cow and a cow giving 40 litres should not eat from the same ration. Separate feeding by stage helps to avoid overweight dry cows and hungry fresh cows. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Vilnius, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For family dairies, large barns, co-ops and cheese makers</li>
                             <li><i class="fas fa-check"></i> For grass silage, maize, pasture, grain and rapeseed cake</li>
                             <li><i class="fas fa-check"></i> For transition, breeding, solids, heat days and dry cows</li>
-                            <li><i class="fas fa-check"></i> Two plates. Don't tip them together</li>
+                            <li><i class="fas fa-check"></i> A clear stage of lactation for each product</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Table in Front of Something Pink</h2>
-                    <p class="vpro-science-desc">Is that a pudding?</p>
+                    <h2 class="vpro-science-title">Feeding Groups in a Dairy Barn</h2>
+                    <p class="vpro-science-desc">Even a small herd can work with these three.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Cold Bowl</h3>
-                                <p>Dry cows. A plain, bulky, modest diet.</p>
+                                <h3>Far-Off Dry Cows</h3>
+                                <p>Need fibre, moderate energy and suitable minerals to hold body condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hot Potato</h3>
-                                <p>Fresh cows. Rich, and there's never enough.</p>
+                                <h3>Close-Up Cows</h3>
+                                <p>Need a steady change of ration and enough space for about three weeks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lukewarm Mush</h3>
-                                <p>One ration for all. Right for no one.</p>
+                                <h3>Fresh Cows</h3>
+                                <p>Need the best silage, free access to feed and close observation.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Separate,<br>Serve, Swap</h2>
+      <h2>Two Rations With<br>One Feed Wagon</h2>
       <p>
-        One spoon, one bite.
+        A practical routine for family dairies.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Separate</h3>
+        <h3>Step 1: Mix a Base</h3>
         <p>
-          Keep dry, close-up and fresh cows apart.
+          Prepare silage and part of the concentrate for all groups.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Serve</h3>
+        <h3>Step 2: Unload for Dry Cows</h3>
         <p>
-          Give each group its own plate.
+          Add chopped straw so that energy stays moderate.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Swap</h3>
+        <h3>Step 3: Complete the Mix</h3>
         <p>
-          Change over in steps around calving.
+          Add the remaining feed for cows in milk.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Tipped Them Together?</h2>
-                <p>One heap of feed for everybody, because there's only one wagon. The dry ones get fat on it, and the fresh ones don't get full. A dairy cattle feed supplements manufacturer in Vilnius's market would like to see at least two plates. For dry cows lots of straw in it, for three weeks before calving a small group with half the milking ration, for fresh ones the best silage and lots of room.</p>
-                <p>In winter: frozen edges off the clamp, unfrozen water. In July, when it's thirty degrees outside and the barn was built for frost: open the curtains, fans, feed at night.</p>
-                <p>Leaving grass in spring and going out: two weeks of both. The first pasture's low in fibre and fat drops.</p>
-                <p>If a fresh cow at forty litres still loses more than half a score, protected fat may go on her plate alone, for a few weeks, worked out. Never on the dry cows'.</p>
-                <p>Udder: dry-off with a plan, by culture and cell count. Our udder item's a feed. It heals nothing.</p>
-                <p>Is that a pudding? On the table there's a tub, pink, the uncle's cooked, for the whole barn. He's got a sack of hot potatoes over his shoulder. Plop, plop, plop, all in, eleven kilos. He stirs. It's lukewarm. It's a colour that hasn't got a name. The first cow, that's the aunt in a brown jumper, she's dry, she'd only like something light. The second, that's the nephew in a spotted one, calved on Tuesday, he's got a hole in his tummy. Both look into the tub. The grandmother puts her spoon down. Start again. The girl fetches two plates. On this one straw, cut short, with a little silage. On that one the good stuff from the first cut, hot potatoes so to speak, as much as he can manage. The vet puts a ladle of something beside it, on the right plate only, for eight weeks. The aunt's chewing contentedly. In three weeks she'll get a taste from the other, so it isn't a shock. The uncle's still got the tub. The hens don't want it either. One man had grown up abroad, his mother cooked that soup for him every summer, and he'd always thought that it was pink because she'd coloured it for him, as a treat. When he was forty he came here for the first time. In a canteen, at the next table, there was a bus driver sitting in front of a bowl of it, and beside him another, and another. He couldn't eat for a while. Too cold? asked the bus driver.</p>
-                <p>On each plate: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Changeover: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements lie on one of them, for eight weeks. How many plates have you got?</p>
+                <h2>Feeding Dairy Cows Through the Lithuanian Year</h2>
+                <p>Many barns give one mixture to every cow because it saves time. The cost appears later as fat dry cows, ketosis and difficult calvings. A dairy cattle feed supplements manufacturer in Vilnius's market should therefore ask how the herd is grouped. If separate pens are not possible, extra straw for dry cows and individual concentrate for fresh cows already improve the situation.</p>
+                <p>Grass silage is the base on most farms, sometimes together with maize. Early cuts bring energy and protein, while late cuts bring more fibre and lower digestibility. Rapeseed meal is a common protein source. Once these feeds have been analysed, a nutritionist can see whether energy, protein or minerals limit milk. Only then is it sensible to choose an additive or supplement.</p>
+                <p>Winter brings frozen silage edges, icy drinkers and damp bedding. Feed only silage that has thawed and is free of mould, and check every water bowl in the morning. On warm July days a barn built for cold weather can overheat. Open side walls, fans and feed offered in the evening help cows to keep eating.</p>
+                <p>Turnout in spring should take about two weeks. Young grass is rich in sugar and potassium, low in structural fibre and may lower milk fat. Keep feeding hay or silage before cows go out. The return to the barn in autumn needs the same patience. Sudden changes upset the rumen, and no product can fully make up for them.</p>
+                <p>Protected fat is an option for fresh cows that lose too much condition although their ration is already well balanced. It is not needed by dry cows. The source and processing of the fat must be known, because the importer has to match it with feed rules in the European Union.</p>
+                <p>Decide on dry-off treatment and udder care with a vet, using cell counts and milk cultures. The udder item in our range supports feeding and has no effect as a mastitis medicine. Uterine and breeding products are likewise considered only after an examination of cows with discharge or poor fertility.</p>
+                <p>Mineral supply is covered on the page for <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving on <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and ration changes on <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. When groups are fed correctly, dairy cattle feed supplements are needed by fewer cows and for shorter periods.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family dairies and large barns</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Vilnius</h2>
-                <p>Groups, silage figures, condition at calving: a dairy cattle feed supplements supplier in Vilnius looks at the plates first. Then litres and cell count.</p>
-                <p>Co-ops could show how to run two rations with one wagon. Dairy cattle feed supplements get cheaper by half that way, for only half need them.</p>
-                <p>Dry, shut, frost-free if liquid.</p>
-                <p>At the same table:</p>
+                <p>To begin, send group sizes, silage results, milk yield and body condition at calving. A dairy cattle feed supplements supplier in Vilnius can then say which group, if any, needs a product.</p>
+                <p>Co-ops can collect the needs of several members in one enquiry. Dairy cattle feed supplements should still be selected for each herd and not for the average of all farms.</p>
+                <p>Protect liquid products from frost in the milk room or store.</p>
+                <p>Also relevant for dairy herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might ladle out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dairies and co-ops may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under a member brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Vilnius</h2>
-                <p>Which fat, from what, processed how: that decides whether it's got a line in the feed catalogue. If you need a dairy cattle feed supplements exporter in Vilnius, we'll answer it in one sentence.</p>
-                <p>With dill: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Pink? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>For fats and herbal ingredients, the importer will ask about origin, processing and legal category. If you need a dairy cattle feed supplements exporter in Vilnius, request this information before samples are sent.</p>
+                <p>Order handling is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How is your herd grouped today? <a href="../contact-us.php" title="Contact Us">Describe it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>I've only got one feed wagon. Can I still run two rations?</span>
+                        <span>Can one feed wagon prepare two rations?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Mix a base, unload for dry cows with added straw, then add the rest for the milkers.</p>
+                        <p>Yes. Mix a base, unload the dry cow share with added straw, then complete the mixture for cows in milk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long's the close-up group?</span>
+                        <span>How long should cows stay in the close-up group?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About three weeks before calving, with a bit of the milking ration, calm and with room.</p>
+                        <p>About three weeks before calving is usual. They need space, calm and a gradual change of ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do dry cows need fat?</span>
+                        <span>Do dry cows need protected fat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Vilnius should say that without being asked.</p>
+                        <p>No, as a rule they do not. A dairy cattle feed supplements supplier in Vilnius should say so clearly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply co-ops?</span>
+                        <span>Are orders from co-ops possible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Vilnius.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Vilnius with the expected volume.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "I've only got one feed wagon. Can I still run two rations?",
+      "name": "Can one feed wagon prepare two rations?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Mix a base, unload for dry cows with added straw, then add the rest for the milkers."
+        "text": "Yes. Mix a base, unload the dry cow share with added straw, then complete the mixture for cows in milk."
       }
     },
     {
       "@type": "Question",
-      "name": "How long's the close-up group?",
+      "name": "How long should cows stay in the close-up group?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About three weeks before calving, with a bit of the milking ration, calm and with room."
+        "text": "About three weeks before calving is usual. They need space, calm and a gradual change of ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Do dry cows need fat?",
+      "name": "Do dry cows need protected fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Vilnius should say that without being asked."
+        "text": "No, as a rule they do not. A dairy cattle feed supplements supplier in Vilnius should say so clearly."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply co-ops?",
+      "name": "Are orders from co-ops possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Vilnius."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Vilnius with the expected volume."
       }
     }
   ]
