@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Kigali | Varah";
-  $description = "Poultry feed supplements from India for Kigali feed mills, layer and broiler farms, groups, vets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Kigali feed mills, layer and broiler farms and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Kigali,Poultry Feed Supplements supplier in Kigali,Poultry Feed Supplements exporter in Kigali,Third party manufacturing of poultry feed supplements in Kigali,Private label poultry feed supplements in Kigali";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Kigali</h1>
-                    <p class="vpro-product-subtitle">Bad Coffee Cherries Float, So They Are All Tipped Into Water</p>
+                    <p class="vpro-product-subtitle">Feed and Water Products for Toxin, Gut, Liver, Shell and Vitamin Support</p>
 
                     <div class="vpro-product-features">
-                        <p>At the washing station on the hillside pickers tip red cherries into a basin. The heavy ones sink, the hollow ones swim on top and are skimmed off. Then come channels, drying tables and forty women sorting by eye. Only what gets through all of it is loaded into sacks. For layer and broiler farms, feed mills, groups, vets and importers that need a poultry feed supplements manufacturer in Kigali, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Falling egg numbers, wet litter or uneven growth can have several causes. Daily records and a check of feed, water and housing help a farm to find the right one. For layer and broiler farms, feed mills, groups, vets and importers that need a poultry feed supplements manufacturer in Kigali, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For layers, broilers and improved local birds</li>
                             <li><i class="fas fa-check"></i> For maize, soya, bran, small fish and sunflower cake</li>
-                            <li><i class="fas fa-check"></i> For damp storage, wet litter, coughs and thin shells</li>
-                            <li><i class="fas fa-check"></i> What floats comes off</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, gut health, liver and shell support</li>
+                            <li><i class="fas fa-check"></i> Products chosen from farm records</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Basin</h2>
-                    <p class="vpro-science-desc">Sleeves up.</p>
+                    <h2 class="vpro-science-title">Records That Explain a Problem</h2>
+                    <p class="vpro-science-desc">Write them down at the same time every day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>What Sinks</h3>
-                                <p>Causes with weight.</p>
+                                <h3>Production</h3>
+                                <p>Eggs, cracked eggs, weight and deaths.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What Floats</h3>
-                                <p>Guesses, fashions, rumours.</p>
+                                <h3>Consumption</h3>
+                                <p>Feed and water used by the whole flock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>On the Table</h3>
-                                <p>One product, looked at closely.</p>
+                                <h3>Environment</h3>
+                                <p>Temperature, ammonia smell, litter and hours of light.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tip,<br>Skim, Sort</h2>
+      <h2>Finding the Cause<br>Before Buying</h2>
       <p>
-        With both eyes.
+        Use figures instead of assumptions.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tip</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          Collect all the problems.
+          Look at records from before and after the change.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Skim</h3>
+        <h3>Step 2: Investigate</h3>
         <p>
-          Throw out empty ones.
+          Check feed batch, drinkers, housing, age and disease signs.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sort</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Keep what can be proved.
+          Correct the cause and use one suitable product if it is needed.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Skim Before You Buy</h2>
-                <p>On a farm with laying hens many explanations are going round. The feed's bad. The neighbour has cast a spell. The hens are bored. Something with vitamins is missing. A poultry feed supplements manufacturer in Kigali's market would tip all that into the basin and see what has weight. Eggs counted daily, feed weighed, deaths written down: that sinks. The rest floats.</p>
-                <p>Maize that wasn't dry when it was put into store goes mouldy quickly in the rainy season. A moisture meter for the whole co-operative's a good purchase. A toxin binder can lower the risk to some extent, and a bad lot's still sent back.</p>
-                <p>Small dried fish contain a lot of protein and sometimes a lot of sand. Soya has to be properly toasted. If you mix yourself, use a nutritionist's formula and a fresh premix.</p>
-                <p>Thin shells: age, heat, sickness, light, coarse lime. Cough: ammonia or an infection, and a vet can tell which.</p>
-                <p>Antibiotics only on prescription, with withdrawal times, for the eggs end up in the milk bars and school kitchens. Report many deaths at once.</p>
-                <p>Wash your problems. Stand a tub of water in the yard and hand out corks and stones. On each, everybody writes an explanation for why there are fewer eggs. The rule: whoever has a number for it may take a stone, whoever has only heard about it takes a cork. The house is too cold at night. Have you measured it? No. Cork. The feed's changed. Since when? Since the third, there's the delivery note, and it dropped from the fifth. Stone! The moon. Cork, a very big one. Old hens. Date of hatch? Er, last year some time. Cork, for the moment. Now tip everything in. Splash. What a sight, a whole surface full of bobbing corks, and at the bottom three stones. Skim off the corks with a sieve, but don't throw them away: whoever wants to can find out a number by next week and swap theirs for a stone. The three at the bottom you fish out, dry them, and lay them on a table in the sun. Feed change. Two drinkers blocked, measured with a bucket. Nine per cent cracked eggs, counted. These you turn over in your fingers, for a long time, as the women at the drying table do. And if for one of them a product comes into question, then for that one, and with a number that has to look different in four weeks' time. The next week the moon's floating in the tub again. The same person wrote it. He's now brought along a calendar, with crosses on it, and they do in fact fit a bit. So let him have a pebble, a very small one.</p>
-                <p>The young are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are for what's sunk. Stone or cork?</p>
+                <h2>Practical Flock Nutrition for Rwandan Farms</h2>
+                <p>A drop in eggs may follow a new feed batch, blocked drinkers, shorter light, disease or the age of the flock. A poultry feed supplements manufacturer in Kigali's market should ask for the date and figures before recommending a product. If water use fell on the same day as egg numbers, inspect the drinking system first. This check costs little and may solve the problem. If several changes happened together, correct them one at a time and keep recording the results.</p>
+                <p>Maize stored during the wet season needs close control. Grain at about 13% moisture or less keeps better than damp grain, provided that the store is dry and insects are controlled. Co-operatives can share a moisture meter. A toxin binder may reduce some risk in sound feed, but visibly mouldy maize should be rejected.</p>
+                <p>Small dried fish can supply protein, yet some lots contain much sand or salt. Soya also needs correct heat treatment, because raw beans reduce digestion in poultry. Home mixers should use a formula from a nutritionist and check every ingredient. Replacing maize with bran by volume can leave birds short of energy. Keep the written recipe beside the scale so that every worker follows it.</p>
+                <p>Damp litter releases ammonia and may increase foot and breathing problems. Repair leaking drinkers, stir dry material into wet areas and improve airflow without creating a cold draught on young birds. A gut product cannot dry the floor or stop a leak. Persistent diarrhoea requires a veterinary diagnosis.</p>
+                <p>Shell quality depends on age, health, light and nutrition. Coarse calcium in the afternoon can help layers during shell formation at night. Liver and vitamin products should be used for a defined need and period. Never add several water products together without checking the labels and the flow of the drinkers.</p>
+                <p>Disease prevention includes clean footwear, limited visitors and a vaccination plan. Antibiotics must be prescribed by a veterinarian, and eggs or meat must not be sold during the withdrawal period. Sudden heavy losses should be reported immediately. Keep sick or dead birds away from markets and household kitchens.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for young birds, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acid support and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for labelled use in layers. The value of poultry feed supplements can be judged only when a record shows the situation before and after use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Kigali</h2>
-                <p>Send your three stones to a poultry feed supplements supplier in Kigali, together with bird type, age, number, feed and storage.</p>
-                <p>Mills ask for rate per tonne, stability and batch data. Poultry feed supplements for groups with a hundred hens need a spoon that fits one bag of feed.</p>
-                <p>Think about permitted packing material.</p>
-                <p>More cherries:</p>
+                <p>Please provide bird type, age, number, feed source, water system and the figures that changed. A poultry feed supplements supplier in Kigali can then narrow the options.</p>
+                <p>Mills need inclusion rates, stability data and batch papers. Poultry feed supplements for smaller groups should also include a measure that fits one normal bag of feed.</p>
+                <p>Confirm accepted packaging with the importer before choosing a format.</p>
+                <p>Options for young birds and layers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry product with their own name</a>.</p>
+                <p>Feed mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry product with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Kigali</h2>
-                <p>Additives, species, claims and packing are cleared by the importer. If you need a poultry feed supplements exporter in Kigali, send stones, please, and no corks.</p>
-                <p>From the drying table it goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What was at the bottom? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Additives, species, claims and packaging are reviewed in Rwanda by the importer. A company that needs a poultry feed supplements exporter in Kigali should attach its technical questions to the enquiry.</p>
+                <p>Read more on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> about batch papers and transport.</p>
+                <p>Send your flock figures through <a href="../contact-us.php" title="Contact Us">the contact page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

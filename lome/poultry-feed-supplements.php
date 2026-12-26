@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Lomé | Varah";
-  $description = "Poultry feed supplements from India for Lomé layer and broiler farms, feed mills, shops, vets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements for Lomé layer and broiler farms, feed mills, shops and vets from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Lomé,Poultry Feed Supplements supplier in Lomé,Poultry Feed Supplements exporter in Lomé,Third party manufacturing of poultry feed supplements in Lomé,Private label poultry feed supplements in Lomé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">Stir the Maize Paste in One Direction, or You Get Lumps</p>
+                    <p class="vpro-product-subtitle">Accurate Mixing and Targeted Support for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>The water's boiling, the flour goes in, and now there's no letting go. The cook holds the pot down with one foot, both hands on the wooden paddle, round and round, always the same way. If someone calls her to the phone, there are lumps, and no one gets them out again. For layer and broiler farms, feed mills, shops, vets and importers that need a poultry feed supplements manufacturer in Lomé, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Togolese poultry farms use local maize and soya together with fishmeal, bran and bought concentrates. Good ingredients still give poor results when a small supplement is mixed unevenly. For layer and broiler farms, feed mills, shops, vets and importers that need a poultry feed supplements manufacturer in Lomé, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For layers, broilers, guinea fowl keepers and mills</li>
-                            <li><i class="fas fa-check"></i> For local maize, soya, fish meal and bran</li>
-                            <li><i class="fas fa-check"></i> For toxins, heat, damp litter and thin shells</li>
-                            <li><i class="fas fa-check"></i> Steady, and always the same way round</li>
+                            <li><i class="fas fa-check"></i> For layer farms, broiler farms, feed mills and shops</li>
+                            <li><i class="fas fa-check"></i> For local maize, soya, fishmeal and bran</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, heat, damp litter and weak shells</li>
+                            <li><i class="fas fa-check"></i> Guinea fowl only where the label names them</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Paddle</h2>
-                    <p class="vpro-science-desc">Foot on the pot.</p>
+                    <h2 class="vpro-science-title">Why Uneven Mixing Causes Problems</h2>
+                    <p class="vpro-science-desc">The average rate can be correct while individual birds receive the wrong dose.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Flour</h3>
-                                <p>Dry, sound, sieved maize.</p>
+                                <h3>Too Little</h3>
+                                <p>Some birds eat feed without the planned supplement.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Clean, cool, never empty.</p>
+                                <h3>Too Much</h3>
+                                <p>A concentrated pocket can exceed the safe amount.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stirring</h3>
-                                <p>The same routine each day.</p>
+                                <h3>Different Results</h3>
+                                <p>The flock becomes uneven and records are hard to interpret.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Boil,<br>Sift, Stir</h2>
+      <h2>Prepare a<br>Simple Premix</h2>
       <p>
-        Do not answer the phone.
+        Use clean, dry equipment and a scale.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Boil</h3>
+        <h3>Step 1: Pre-Blend</h3>
         <p>
-          Get the basics hot first.
+          Mix the measured product with a small amount of ground maize.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sift</h3>
+        <h3>Step 2: Expand</h3>
         <p>
-          Sort out bad grain.
+          Add larger portions of feed while continuing to mix.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stir</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Mix small things evenly.
+          Blend the full batch and take samples from several places.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Do the Lumps Come From?</h2>
-                <p>A supplement of two kilos in a tonne of feed is a pinch of salt in a big pot. If it isn't stirred in properly, one hen gets it all and a hundred get none. A poultry feed supplements manufacturer in Lomé's market sees many farms mixing with a shovel on a concrete floor. That can work, with a premix step: two kilos into twenty, twenty into two hundred, and then the rest.</p>
-                <p>The flour matters more than the salt, though. Maize that was harvested in the rain and dried by the roadside can hold aflatoxin. You can't taste it. Dry it to a safe moisture, sort out the dark cobs, store it off the ground, and test big lots. A binder lowers a part of the risk only.</p>
-                <p>In the hot months hens eat less and drink more. Feed early and late, whitewash the roof, fetch cool water at noon.</p>
-                <p>Imported frozen chicken's cheap here, so local farms sell freshness and eggs. That means no residues either: antibiotics only from a vet, and keep the waiting time before selling eggs.</p>
-                <p>Guinea fowl: only what names them on the label. Newcastle and bird flu suspicion: report.</p>
-                <p>Stir. A big pot, a paddle, and a kilo of flour, half of it white and a small handful dyed with red palm oil, that's the supplement. The first cook tips the red in at one spot and stirs three times, because the phone's ringing. Now everybody gets a ladleful on their plate. Mine's white, says one. Mine too. The grandfather's is as red as a sunset, he's got the whole tin on his plate, and he's looking at it suspiciously. That was your last batch of feed, more or less. The hen at the end of the trough was the grandfather. Second pot: the red goes into one cup of flour first and is rubbed in with the fingers till it's pink all through. The cup's put into a bowl. The bowl into the pot. Then stir, the same way round, a hundred times, somebody's counting, and whoever's phone rings has to do the washing up. Ladles out! Pale pink, pink, pink, pink. Even the smallest one's got her share. Take the red flour out to the floor where you mix, and do the same there: one bucket, one barrow, one heap, turn it over three times. Then take a handful from five places and compare. When you're done, there's okra sauce. The cook never lets anyone else at the paddle, by the way. She says they all stir well enough, only they stop to talk, and she can hear it in the paste.</p>
-                <p>Small stomachs are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, bottles for shells at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are the red flour. How pink was your plate?</p>
+                <h2>Better Feed Mixing and Flock Management</h2>
+                <p>A few kilos of supplement spread through a tonne of feed must be measured precisely. A poultry feed supplements manufacturer in Lomé's market should ask whether the farm uses a machine, a drum or a shovel. Manual mixing can be improved with a staged premix, but the result will be less uniform than a suitable mixer. Never estimate the product by colour alone.</p>
+                <p>Ingredient quality comes before mixing. Maize harvested wet or dried on the ground may contain aflatoxin without visible mould. Use a moisture meter, store grain off the floor and test suspicious lots. A binder can reduce the effect of certain toxins within its stated limits. Seriously contaminated grain should not enter poultry feed.</p>
+                <p>Soya can be a strong protein source when it is properly processed. Raw soya contains substances that interfere with digestion, so whole beans should not simply be ground into a broiler ration. Fishmeal needs a salt and protein check, and bran needs careful storage. A nutritionist can use these values to calculate a reliable formula.</p>
+                <p>Heat lowers feed intake and increases water use. Offer feed in cooler hours, protect tanks from sun and improve air movement above the birds. Water products should be tested for solubility and used only at the labelled rate. Do not combine several products in one tank without checking compatibility with the manufacturer or vet.</p>
+                <p>Local farms often compete on freshness and trust. Eggs or meat with medicine residues can damage that trust and may be unsafe. Antibiotics should be prescribed by a vet, with withdrawal periods recorded. A gut or liver supplement does not replace treatment and should not be described as a preventive medicine.</p>
+                <p>Guinea fowl are popular in northern Togo, but they are not simply small chickens. Use a product for them only when its label includes the species. Newcastle disease and suspected avian influenza need rapid reporting. Separate new birds, clean equipment and avoid moving sick or unexplained dead birds to another village.</p>
+                <p>Keep a small sealed sample from every batch, marked with the date and recipe. It allows a laboratory to check the feed if production falls later.</p>
+                <p>Young flocks are covered by <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids by <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and labelled calcium support by <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best in a measured ration that is mixed evenly and stored dry.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Lomé</h2>
-                <p>Tell a poultry feed supplements supplier in Lomé how you mix: shovel, drum or machine, and how much at a time. The pack size follows from that.</p>
-                <p>One pack for one batch prevents half-used bags. Poultry feed supplements in this damp air don't like being opened twice.</p>
-                <p>Shops should hang the three mixing steps on the wall.</p>
-                <p>More for the pot:</p>
+                <p>Describe mixing equipment, batch weight, bird age and monthly feed use. A poultry feed supplements supplier in Lomé can then consider a pack that matches one complete batch.</p>
+                <p>Partly used sacks lead to measuring errors and moisture damage. Poultry feed supplements in single-batch units can make work easier, provided the mill always prepares the same feed weight.</p>
+                <p>Display the mixing order beside the scale.</p>
+                <p>Choose support by poultry stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills are welcome to ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Mills can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Lomé</h2>
-                <p>Permit, class, claims and species are settled by the importer. If you need a poultry feed supplements exporter in Lomé, state batch size and tonnes per month.</p>
-                <p>The next pot's on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Whose phone rang? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Permission, additives, species and claims must be reviewed locally. If you need a poultry feed supplements exporter in Lomé, include batch weight, monthly tonnage and the method used to mix feed.</p>
+                <p>Shipment details are given on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss a mixing plan, <a href="../contact-us.php" title="Contact Us">send your batch details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Khartoum | Varah";
-  $description = "Animal nutrition supplements from India for Khartoum vets, field teams, traders, farms and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Khartoum vets, field teams, traders and importers. Varah Healthcare offers iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Khartoum,Animal Nutrition Supplements supplier in Khartoum,Animal Nutrition Supplements exporter in Khartoum,Third party manufacturing of animal nutrition supplements in Khartoum,Private label animal nutrition supplements in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">The Clay Jar at the Gate Belongs to Whoever Is Thirsty</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Diagnosis and First Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>In front of many houses two big jars of unglazed clay stand in an iron frame, with a wooden lid and a tin cup. The water sweats through the wall, evaporates and stays cool. Nobody asks who you are. But someone fills them up again each evening. For vets, field teams, traders, farms and importers that need an animal nutrition supplements manufacturer in Khartoum, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Long walks, parasites, disease and poor grazing can leave animals exhausted and dehydrated. They need water, shade, careful feeding and an examination before recovery products are chosen. For vets, field teams, traders, farms and importers that need an animal nutrition supplements manufacturer in Khartoum, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary field teams, clinics and traders</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After parasites, illness, long walks or drought</li>
-                            <li><i class="fas fa-check"></i> Water first, always</li>
+                            <li><i class="fas fa-check"></i> Used after water, diagnosis and treatment</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Clay Jar</h2>
-                    <p class="vpro-science-desc">Lid back on, please.</p>
+                    <h2 class="vpro-science-title">Situations That Need Different Action</h2>
+                    <p class="vpro-science-desc">Do not use one product for all of them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>The first remedy of all.</p>
+                                <h3>Dehydration</h3>
+                                <p>Offer water carefully and ask a vet about electrolytes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cup</h3>
-                                <p>A measured dose.</p>
+                                <h3>Anaemia</h3>
+                                <p>Look for worms, ticks and blood parasites before choosing iron.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Refill</h3>
-                                <p>Fodder. Every evening.</p>
+                                <h3>Starvation</h3>
+                                <p>Return to feed slowly, using roughage in small portions.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Drink,<br>Rest, Look</h2>
+      <h2>Field Recovery<br>Plan</h2>
       <p>
-        In the shade.
+        Keep it short enough to use every day.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Drink</h3>
+        <h3>Step 1: Protect</h3>
         <p>
-          Water before any bottle.
+          Move the animal to shade and away from the rest of the group.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest</h3>
+        <h3>Step 2: Diagnose</h3>
         <p>
-          Shade, quiet, little steps.
+          Check temperature, eyes, breathing, dung, wounds and parasites.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Vet, test, treatment.
+          Give the advised feed, medicine and supplement for a set time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>First Drink, Then Talk</h2>
-                <p>Animals that have walked for days and stand there with sunken eyes don't need a tonic to begin with, they need water, in small portions, with breaks, and then shade and some hay. An animal nutrition supplements manufacturer in Khartoum's market would be a poor adviser if it said anything else. Electrolytes as directed by a vet may help. Only then does the question come up whether something is lacking.</p>
-                <p>Blood parasites, ticks, tsetse in the south, worms, flukes near the canals: there are many reasons why an animal is pale and thin. A vet or trained animal health worker decides on treatment. After that iron may be useful, or liver support, or vitamins, by species and label, for the days stated.</p>
-                <p>Animals that have starved mustn't suddenly get lots of grain. A little, often, and mostly roughage. Too much at once kills.</p>
-                <p>Rift Valley fever, brucellosis and anthrax affect people. Many abortions after rain, bleeding, sudden deaths: keep away, don't slaughter, don't touch without gloves, and report it.</p>
-                <p>Medicines without a label or with a changed date aren't bargains.</p>
-                <p>Fill the jar. Stand a clay jar by the entrance to the clinic or yard, or a bucket with a wet cloth round it, and hang a cup on it. The rule for one week is that nobody may say the name of a product before the animal has drunk, and the person as well. A man brings in a goat on a rope. She can't stand properly any more, he says, I need the red bottle. First the cup. He drinks, he hadn't noticed how thirsty he was. The goat drinks, five gulps, pause, five gulps. While she's drinking somebody has the time to look: eyelid white, coat dull, ticks behind the ear, and dung on her tail. And since the man's now sitting in the shade, he tells you that there are thirty more like that, and that the well dried up two weeks ago. Two weeks! So it's not about one bottle but about thirty goats and a well. The health worker writes down a plan in three lines: water from where, treatment for whom, what hay costs. The red bottle's on it as well, right at the bottom, for four pale ones, for ten days, after they've been treated. In the evening someone has to refill the jar, and that's the job nobody sees. Hang a list next to it. After a week count how many of those who came in asking for a bottle left with something else. Then have a drink yourself. The water tastes a bit of earth, and it's colder than anything out of a refrigerator.</p>
-                <p>Whoever's back on their legs gets <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements come after the cup. Who's filling the jar tonight?</p>
+                <h2>Helping Livestock Recover Safely</h2>
+                <p>An exhausted animal does not need a mixture of several tonics. An animal nutrition supplements manufacturer in Khartoum's market should first refer the owner to water, shade, suitable roughage and veterinary help. The supplement is a later decision. It should answer a known need, name the species on its label and have a clear daily dose and finish date.</p>
+                <p>Severely thirsty animals should receive water in controlled amounts with short breaks. A veterinarian may advise an electrolyte solution, especially after diarrhoea or transport. An unconscious or lying animal that cannot swallow must receive nothing by mouth. Forcing liquid can cause choking or lung damage and may make the condition worse. While waiting for help, keep the animal in the shade and note when it last ate and drank.</p>
+                <p>After a period of starvation, the rumen cannot handle a large grain meal. Begin with small amounts of good hay or other safe roughage and increase the quantity over days. Grain should be added only slowly and under advice. Group animals by strength so that weak ones can eat without competition. Check dung and appetite daily before the amount is increased again.</p>
+                <p>Pale membranes may follow worms, ticks or blood parasites. Irrigated land and wet grazing areas can also carry flukes. An examination and laboratory test help the vet to choose the right medicine. Iron may support confirmed anaemia after the cause has been treated, while liver and vitamin products have other uses.</p>
+                <p>Rift Valley fever, brucellosis and anthrax can infect people as well as livestock. Many abortions, bleeding or sudden deaths are warning signs. Do not open carcasses, slaughter sick animals or touch birth material without protection. Keep people away and inform the competent veterinary service as soon as possible.</p>
+                <p>Field teams should check medicines and supplements for seals, dates and storage damage. Items without a readable label should not be used. Write the animal identity, diagnosis, treatment and withdrawal period in a book. A clear record helps the next worker to continue care without giving the same product twice. It also shows which causes of weakness return each season.</p>
+                <p>When the animal has recovered, normal feeding can be planned through <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements belong to a limited period of support and should stop when their purpose has been met.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Khartoum</h2>
-                <p>Field teams should tell an animal nutrition supplements supplier in Khartoum about species, regions, frequent findings, heat in transport and language of the leaflet.</p>
-                <p>Only order what can be stored properly. Animal nutrition supplements spoil more quickly in a hot vehicle than in a clay house.</p>
-                <p>Keep one list with batch, date and place of issue.</p>
-                <p>Next to the jar:</p>
+                <p>Clinics and field teams can send common cases, species, travel conditions and preferred pack sizes. An animal nutrition supplements supplier in Khartoum can then prepare a list with composition and directions.</p>
+                <p>Purchasers should separate oral feed products from veterinary medicines in their records. Animal nutrition supplements need their own batch numbers, expiry dates and instructions.</p>
+                <p>Protect every bottle from direct sun during field work.</p>
+                <p>Products after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Veterinary organisations can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in their own name</a>.</p>
+                <p>Veterinary organisations can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-label packs</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Khartoum</h2>
-                <p>The importer clears whether an item's feed or medicine, and the buyer's advisers whether it may be supplied at all. If you need an animal nutrition supplements exporter in Khartoum, have both ready.</p>
-                <p>It goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who drank first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some formulas may need a different import classification because of their ingredients or claims. For enquiries to an animal nutrition supplements exporter in Khartoum, please list each required product separately.</p>
+                <p>The preparation of papers is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export information</a>.</p>
+                <p>Vets may <a href="../contact-us.php" title="Contact Us">ask for composition data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do I do with animals that are dried out?</span>
+                        <span>What should I do with a dehydrated animal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Offer water in small portions with breaks, give shade, and call a vet or health worker, who can advise on electrolytes.</p>
+                        <p>If it is alert and can swallow, offer water in controlled amounts and provide shade. Call a vet or animal health worker, who can advise on electrolytes.</p>
                     </div>
                 </div>
 
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do I do with animals that are dried out?",
+      "name": "What should I do with a dehydrated animal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Offer water in small portions with breaks, give shade, and call a vet or health worker, who can advise on electrolytes."
+        "text": "If it is alert and can swallow, offer water in controlled amounts and provide shade. Call a vet or animal health worker, who can advise on electrolytes."
       }
     },
     {

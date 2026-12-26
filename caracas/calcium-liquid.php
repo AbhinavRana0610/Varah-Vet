@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Caracas | Varah Healthcare";
-  $description = "Calcium liquid from India for Caracas layer farms, milk producers, vets, agro shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Caracas dairies, egg farms, vets and importers. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Caracas,Calcium Liquid supplier in Caracas,Calcium Liquid exporter in Caracas,Third party manufacturing of calcium liquid in Caracas,Private label calcium liquid in Caracas";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Caracas</h1>
-                    <p class="vpro-product-subtitle">Songs for Milking, Sung Quietly So Only She Can Hear</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>On the plains people sing to the cows before dawn. Long, soft notes, half a name, half a lullaby. The cow comes up out of the dark, puts her head where it belongs and lets down her milk. No one has yet managed that with a siren. For milk producers, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Caracas, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is mainly a disease of older, higher-yielding cows, so it is seen more often in specialised dairies than in dual-purpose herds. Oral calcium should be planned for the animals that need it. For dairy farms, egg farms, vets and importers that need a calcium liquid manufacturer in Caracas, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3 and B12.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the few high-yielding cows a vet names</li>
-                            <li><i class="fas fa-check"></i> For layers, by label, if feed and shade are right</li>
+                            <li><i class="fas fa-check"></i> For cows selected by a veterinarian</li>
+                            <li><i class="fas fa-check"></i> For layers where the label allows it</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> From 500 ml upwards, no fridge required</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Milking Song</h2>
-                    <p class="vpro-science-desc">Verse by verse.</p>
+                    <h2 class="vpro-science-title">Who May Need Oral Calcium</h2>
+                    <p class="vpro-science-desc">Age, yield and behaviour guide the decision.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Call</h3>
-                                <p>She hears it and gets up.</p>
+                                <h3>Upland Dairy Cows</h3>
+                                <p>Older Holstein and Jersey types with good yields carry a higher risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Answer</h3>
-                                <p>She lets her milk down.</p>
+                                <h3>Dual-Purpose Cows</h3>
+                                <p>Low yields place less strain on blood calcium, so look for other causes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Silence</h3>
-                                <p>She does not come. Go and look.</p>
+                                <h3>Laying Hens</h3>
+                                <p>Heat reduces intake and may lead to thinner shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Call,<br>Listen, Look</h2>
+      <h2>Safe Use<br>Around Calving</h2>
       <p>
-        In the dark, with a torch.
+        Check the cow before opening the bottle.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Call</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Every cow by her name.
+          She must be standing, alert and able to swallow.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Who is not answering?
+          Pour slowly with her head level, following the label amount.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Before you open anything.
+          Call a vet if she becomes weak, cold or unsteady.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Does Not Answer?</h2>
-                <p>Most cows here give a few litres and feed a calf. Milk fever's rare among them. A calcium liquid manufacturer in Caracas's market says so openly, because otherwise bottles will be sold for cows which are short of something else: grass, blood, rest. In upland dairies with Holsteins or good crosses it's another matter. There a vet can name the ones for which an oral product around calving is sensible.</p>
-                <p>It's only for a cow that's standing, awake and swallowing. Those lying down who don't respond to their name get a vet, a shady spot, support on the breastbone, and nothing poured into their mouths. On the plains it could also be botulism, a snake, a tick disease or a hard calving.</p>
-                <p>With layers thin shells are usually a question of heat and feed. Grit made of limestone or clean shells in the evening, cool water, a denser ration, and look for illness. The liquid can help over a few days if the label allows it.</p>
-                <p>For the record: Calcium Gold 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. With D3, B12, phosphorus, Shatavari, Jivanti. Keep it closed, in the dark, cool as far as that's possible without electricity: on the floor of the inner room, on a board.</p>
-                <p>Nothing for lame horses, nothing for goats by guesswork, nothing for the grandmother's knees.</p>
-                <p>Sing the register. At four, before anything clatters, someone stands by the gate and sings all of them by name, slowly, with a pause after each. Mariposa. Hooves, a snort. Here. Lucero. Here. Nube Negra. She's always late, but she comes, one hears her complaining. Flor de Mayo. Pause. Flor de Maaayo. Frogs. The person singing doesn't go on to the next. That's the whole trick: until she answers there's no further song. Torch, along the fence, past the mango. She's lying there, head up, looks round, there's a calf beside her, still wet. So that's why. She's allowed to be absent. They sit down beside her a moment. Is she getting up? She gets up. Ears warm, she licks the calf, and drinks a bucketful. Back to the gate. Palomita. Here. In the evening it's written in the notebook: Flor de Mayo, heifer calf, all well, nothing given. Nothing given is underlined, for that's an entry, too. The vet, who looks at the book on Saturdays, only has one name marked in red, Reina, at the front in the small herd with sixteen litres. For her there's a bottle in the inner room. When she stops answering one day you won't need to look for the plan. But she always answers. She's got the deepest voice of all, and she's always slightly flat.</p>
-                <p>Then <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> follow, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid stays on its board for Reina. Do you know the second verse?</p>
+                <h2>Oral Calcium in a Planned Calving Programme</h2>
+                <p>A weak cow is not always short of calcium. A calcium liquid manufacturer in Caracas's market should explain this before recommending a bottle. In grazing herds, weakness after calving may come from anaemia, hunger, a difficult birth, tick-borne disease or botulism. A veterinarian needs to examine the cow and decide whether calcium has any part in the treatment.</p>
+                <p>In highland dairies with better-yielding cows, a list of at-risk animals is helpful. Include cows from the third lactation onward, those with earlier milk fever and those that are too fat. Plan the feed for the last three weeks before calving. A calcium-rich mineral is often unsuitable during that period, because it can slow the cow's own calcium release.</p>
+                <p>Any oral liquid has to be given with care. Hold the head level, pour into the side of the mouth and allow time to swallow. Stop if the cow coughs. Forcing the head upward or pouring fast can send fluid into the lungs and cause severe pneumonia. Use the amount and interval printed on the label.</p>
+                <p>A cow that is lying down and cannot rise is an emergency. She must not be given anything by mouth. Keep her resting on her breastbone, provide shade and call the veterinarian immediately. Injected calcium can affect the heart, so it should be used only by a qualified person who can monitor the animal.</p>
+                <p>Layer farms in Aragua, Carabobo and other warm areas may see thin shells during hot weeks. Check feed intake, particle size of limestone, water temperature, flock age and disease. Coarse calcium late in the day supports shell formation overnight. A liquid may be added for a limited period if poultry are named in the directions.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml, and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. Keep containers closed, shaded and within the label temperature. The importer has to confirm how the herbal ingredients and claims are treated locally.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the milking herd, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for regular minerals and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers. Calcium liquid should be kept for chosen animals and used beside sound transition feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Caracas</h2>
-                <p>Let a calcium liquid supplier in Caracas know litres per cow, number of Reinas, and what the vet's planned. With six litres on average we'd probably talk about grass.</p>
-                <p>Shops should have half-litre bottles, and a question ready: is she standing? Calcium liquid for a cow lying down is a false hope.</p>
-                <p>Permits, law and payment are to be settled by the importer first of all.</p>
-                <p>The next verses:</p>
+                <p>We can suggest a strength and pack when we know the number of cows due, their yield and past milk fever cases. A calcium liquid supplier in Caracas should also ask who will supervise its use.</p>
+                <p>Shops serving mostly low-yielding herds need only a modest stock. Calcium liquid moves faster in upland dairy districts and near egg farms than on the open plains.</p>
+                <p>Never leave bottles in a closed vehicle during the day.</p>
+                <p>Products for calving and shell quality:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Distributors may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Caracas</h2>
-                <p>Species, herbs, strength, registration and lawful route first, then the pallet. If you need a calcium liquid exporter in Caracas, attach the importer's answers.</p>
-                <p>The rest of the song's on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who didn't answer? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy and sensitive to rough handling, so cartons and caps need testing. Agree on pack size, pallet height and temperature limits with a calcium liquid exporter in Caracas before production.</p>
+                <p>Packing details appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Send us your calving numbers or flock size. <a href="../contact-us.php" title="Contact Us">Contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,31 +280,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I keep it without electricity?</span>
+                        <span>How should it be stored without air conditioning?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Closed, shaded, off the floor in the coolest room, within the temperature on the label. Do not leave it in a vehicle.</p>
+                        <p>Closed, shaded and off the floor in the coolest room, within the label temperature. Do not leave it in a vehicle.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What are causes of thin shells in hot areas?</span>
+                        <span>What causes thin shells in hot areas?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Low intake from heat, too little coarse calcium, age or disease. A calcium liquid supplier in Caracas can help after these are checked.</p>
+                        <p>Low feed intake, too little coarse calcium, age or disease. A calcium liquid supplier in Caracas should ask about these first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can people drink it?</span>
+                        <span>Can people drink the product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is made for animals only. Contact us as a calcium liquid exporter in Caracas for label species and doses.</p>
+                        <p>No, it is made for animals only. For species and amounts, ask a calcium liquid exporter in Caracas for the label.</p>
                     </div>
                 </div>
             </div>
@@ -327,26 +327,26 @@
     },
     {
       "@type": "Question",
-      "name": "How do I keep it without electricity?",
+      "name": "How should it be stored without air conditioning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Closed, shaded, off the floor in the coolest room, within the temperature on the label. Do not leave it in a vehicle."
+        "text": "Closed, shaded and off the floor in the coolest room, within the label temperature. Do not leave it in a vehicle."
       }
     },
     {
       "@type": "Question",
-      "name": "What are causes of thin shells in hot areas?",
+      "name": "What causes thin shells in hot areas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Low intake from heat, too little coarse calcium, age or disease. A calcium liquid supplier in Caracas can help after these are checked."
+        "text": "Low feed intake, too little coarse calcium, age or disease. A calcium liquid supplier in Caracas should ask about these first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can people drink it?",
+      "name": "Can people drink the product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is made for animals only. Contact us as a calcium liquid exporter in Caracas for label species and doses."
+        "text": "No, it is made for animals only. For species and amounts, ask a calcium liquid exporter in Caracas for the label."
       }
     }
   ]

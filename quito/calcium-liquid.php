@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Quito | Varah Healthcare";
-  $description = "Calcium liquid from India for Quito dairies, co-ops, vets, egg farms, wholesalers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Quito dairy farms, egg producers, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Quito,Calcium Liquid supplier in Quito,Calcium Liquid exporter in Quito,Third party manufacturing of calcium liquid in Quito,Private label calcium liquid in Quito";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Quito</h1>
-                    <p class="vpro-product-subtitle">The Church Forecourt Was Finished Overnight, Except for One Stone, and That One Missing Stone Saved a Man's Soul</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Highland Dairy Cows and Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>He'd promised it by dawn, and hadn't even begun. So somebody turned up with sulphur on his breath and offered to help. Little red fellows hauled stone all through the night. Just before the bell rang, the man looked along the wall, and pointed: there. One's missing. The contract was void. People still look for the gap. For dairies, co-ops, vets, egg farms, wholesalers and importers that need a calcium liquid manufacturer in Quito, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Older Holsteins with high milk yields can have difficulty maintaining blood calcium just after calving. Rich ryegrass and clover during the dry period may increase that risk. For dairy farms, egg producers, vets, cooperatives and importers that need a calcium liquid manufacturer in Quito, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3 and phosphorus.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows identified by a vet</li>
+                            <li><i class="fas fa-check"></i> For layers when their use is stated on the label</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Find the gap before the bell rings</li>
+                            <li><i class="fas fa-check"></i> With vitamin B12, Shatavari and Jivanti</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Forecourt at Night</h2>
-                    <p class="vpro-science-desc">It is nearly dawn.</p>
+                    <h2 class="vpro-science-title">Reduce Risk Before Calving</h2>
+                    <p class="vpro-science-desc">The last three weeks prepare the cow for milk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Paving</h3>
-                                <p>Months of good feeding.</p>
+                                <h3>Forage</h3>
+                                <p>Limit lush grass and clover that contain much potassium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gap</h3>
-                                <p>The day when demand leaps up.</p>
+                                <h3>Body Condition</h3>
+                                <p>Avoid cows becoming too fat during the dry period.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The One Stone</h3>
-                                <p>A dose, cut to fit it.</p>
+                                <h3>Magnesium</h3>
+                                <p>Ask a nutritionist to check that intake is sufficient.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pace,<br>Point, Place</h2>
+      <h2>Support the<br>Right Cow</h2>
       <p>
-        Before the bell.
+        Keep the plan visible in the calving area.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pace</h3>
+        <h3>Step 1: Name</h3>
         <p>
-          Go along the dry-cow plan.
+          List older, high-yielding and previously affected cows.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Point</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Name the cows most at risk.
+          Make sure the cow stands, responds and swallows after calving.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Place</h3>
+        <h3>Step 3: Dose</h3>
         <p>
-          Give the dose at its hour.
+          Give the labelled amount and write down the time.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Has Counted the Stones?</h2>
-                <p>If ten thousand are missing one's no help. A calcium liquid manufacturer in Quito's market looks along the wall: dry cows on ryegrass and clover with a lot of potassium, no magnesium, too fat, and three weeks before calving they're moved to the best meadow of all. It isn't a gap, that's a building site. That belongs in your vet's hands.</p>
-                <p>If the wall's standing then there are a few cows with one stone missing: older, high-yielding, the ones who went down last time. They can have a dose by mouth at calving and one later, by the label, as long as they're standing and swallowing. One that's lying cold needs the vet and a vein.</p>
-                <p>Hens build at night, too. By the last light they need coarse limestone in their crops. Layers on the coast are hot, those up here are cold, both can have thin shells for different reasons. The liquid's for a few days, if the label says hens.</p>
-                <p>Beef cattle: hardly ever.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. In both there's D3, B12, phosphorus, Shatavari, Jivanti. The importer clears registration, species and herbs.</p>
-                <p>Lay stones. On the patio, in the light of a lantern, the whole family's hauling cork tiles, at top speed, the nephew's wearing two carrots on his forehead and a red dressing gown. By dawn, he hisses, or the cow's mine! They're laying, row by row: hay without much potassium. Magnesium. Not too fat. Straw. Space. It's five to six, the uncle's counting on his knees. Nine hundred and ninety-eight, nine hundred and ninety-nine... There's one missing, he says, there, at number 14, she's in her fifth calving. The nephew's rubbing his hands. The girl takes two stones out of her pocket, small, exact, with a number on. One now, she says, one tonight. Clack. It fits. BONG, that's the alarm clock. The nephew vanishes in a puff of flour, coughing. And the other cows? asks the aunt. For them it's all full, says the vet, there's nowhere for a stone to go, you'd only trip on it. In the real story he's called Cantuña, and he's said to have hidden the last one himself, under his coat. The guides show visitors three different places. A mason who was relaying part of it a few years ago found a gap in a fourth one. He looked at it for a while. Then he left it.</p>
-                <p>The paving's done with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the one stone. Which number's missing one?</p>
+                <h2>Preventing Calcium Problems in Andean Herds</h2>
+                <p>Good pasture is not always good feed for a dry cow. A calcium liquid manufacturer in Quito's market should first ask what she eats during the three weeks before calving. Ryegrass, clover and heavily manured fields may contain a lot of potassium. That can interfere with the cow's ability to release calcium when milk production begins.</p>
+                <p>Work with a veterinarian or nutritionist on a separate dry-cow ration. Suitable hay, adequate magnesium, correct body condition and a clean calving area form the basis. Products rich in calcium are often unsuitable before calving. If anionic salts are used, urine checks are needed to see whether the ration is working safely. Move cows into the calving group early enough for them to adjust to the new feed and surroundings.</p>
+                <p>Older cows, high producers and those with a previous case need the closest attention. Beef cows and heifers are much less likely to need an oral calcium product. A veterinarian can approve the list in advance. Staff are then less likely to give a dose to every cow simply because a bottle is available. Review the list every month, because new calving dates and health events change the risk.</p>
+                <p>When a selected cow has calved, check that she is standing, alert and swallowing normally. Give the liquid slowly at the side of the mouth. Another dose should be given only when the label and herd plan call for it. Coughing during drenching is a warning to stop immediately.</p>
+                <p>Cold ears, weakness, an unsteady walk or a cow that cannot rise require urgent veterinary help. Nothing should be given by mouth to a cow lying flat or unable to swallow. Support her on her breastbone, protect her from cold rain and remove other animals. Intravenous calcium needs trained hands because of its effect on the heart.</p>
+                <p>Laying hens need calcium mainly during shell formation at night. Coarse limestone in the afternoon, sufficient feed and correct light are the first checks. A product may support layers for a short time when poultry are on its label. Calcium Gold contains 6000 mg per 100 ml, and Calcium Xtrapower 3000 mg. The importer checks both formulas and their herbal ingredients before sale.</p>
+                <p>For the wider plan, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should support a small, identified group and never hide a dry-cow ration that needs correction.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Quito</h2>
-                <p>Dry-cow feed, calving number, cases last year: a calcium liquid supplier in Quito paces it out. For hens age, altitude, grit.</p>
-                <p>Co-ops could keep a few bottles at the milk centre for cows on the vet's list. Calcium liquid is quickly to hand there, on a Sunday as well.</p>
-                <p>Keep from frost and from the coast's noon sun.</p>
-                <p>More stones:</p>
+                <p>A calving list with yield, age and past cases is the best starting point. A calcium liquid supplier in Quito can use it to discuss strength, pack size and seasonal quantity.</p>
+                <p>Cooperatives should not divide liquid into unlabelled bottles. Calcium liquid has to remain in its original pack so that the batch, directions and warnings stay with the product.</p>
+                <p>Protect bottles from freezing nights and direct mountain sun.</p>
+                <p>Compare dairy and layer products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers might set <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stone with their own name</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label pack</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Quito</h2>
-                <p>The herbs with their botanical names, species, class, Spanish text: the importer asks about these. If you need a calcium liquid exporter in Quito, register the strength you'll sell most of.</p>
-                <p>Beyond the forecourt: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Bong? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Air pressure, temperature and rough roads should be considered when a liquid is packed. Discuss headspace, caps and carton tests with a calcium liquid exporter in Quito before approving a large container.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for the route and papers.</p>
+                <p>How many cows are due this season? <a href="../contact-us.php" title="Contact Us">Tell our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why shouldn't dry cows go on the best pasture?</span>
+                        <span>Why should dry cows stay off lush clover and ryegrass?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is rich in potassium and energy. That favours milk fever and fat cows.</p>
+                        <p>These forages may supply too much potassium and energy. Ask a nutritionist for a suitable ration before calving.</p>
                     </div>
                 </div>
 
@@ -284,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not directly, but hens eat differently and dark hours are long. Check light, grit and feed.</p>
+                        <p>Not directly, but feed and water intake can change. Check lighting, coarse limestone, hen age and the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many bottles for a small co-op?</span>
+                        <span>How much should a small cooperative order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Two doses for each cow on the list. A calcium liquid supplier in Quito should work from that list.</p>
+                        <p>Base the quantity on approved at-risk cows and the label dose. A calcium liquid supplier in Quito should work from the calving list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do the drops help beef cows?</span>
+                        <span>Do beef cows usually need oral calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever. Contact us as a calcium liquid exporter in Quito for dairy cows and hens.</p>
+                        <p>Seldom, because their milk yield is lower. Ask your vet first and contact a calcium liquid exporter in Quito for label information.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why shouldn't dry cows go on the best pasture?",
+      "name": "Why should dry cows stay off lush clover and ryegrass?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is rich in potassium and energy. That favours milk fever and fat cows."
+        "text": "These forages may supply too much potassium and energy. Ask a nutritionist for a suitable ration before calving."
       }
     },
     {
@@ -330,23 +330,23 @@
       "name": "Do cold nights cause thin shells?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not directly, but hens eat differently and dark hours are long. Check light, grit and feed."
+        "text": "Not directly, but feed and water intake can change. Check lighting, coarse limestone, hen age and the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "How many bottles for a small co-op?",
+      "name": "How much should a small cooperative order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two doses for each cow on the list. A calcium liquid supplier in Quito should work from that list."
+        "text": "Base the quantity on approved at-risk cows and the label dose. A calcium liquid supplier in Quito should work from the calving list."
       }
     },
     {
       "@type": "Question",
-      "name": "Do the drops help beef cows?",
+      "name": "Do beef cows usually need oral calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever. Contact us as a calcium liquid exporter in Quito for dairy cows and hens."
+        "text": "Seldom, because their milk yield is lower. Ask your vet first and contact a calcium liquid exporter in Quito for label information."
       }
     }
   ]

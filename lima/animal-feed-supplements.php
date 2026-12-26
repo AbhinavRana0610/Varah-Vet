@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Lima | Varah";
-  $description = "Animal feed supplements from India for Lima importers, feed mills, dairy, sheep, goat, cattle and poultry farms, made by Varah Healthcare to an order.";
+  $description = "Animal feed supplements from India for Lima importers, feed mills, farm suppliers, dairies, sheep, goat and poultry farms, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Lima,Animal feed supplements supplier in Lima,Animal feed supplements exporter in Lima,Third party manufacturing of animal feed supplements in Lima,Private label animal feed supplements in Lima,Veterinary feed supplements Lima";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Lima</h1>
-                    <p class="vpro-product-subtitle">It Never Rains Here, So They Hang Up Nets and Catch the Fog</p>
+                    <p class="vpro-product-subtitle">Supplements for Coastal Dairies, Highland Flocks and Peruvian Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>For months a grey lid lies over the city, damp, cool, without a single drop falling. On the bare hills at the edge people have stretched big plastic nets between poles. The fog drifts through, beads cling to the mesh, run down, drip into a gutter. By morning the barrel is full. For importers, feed mills and farms that need an animal feed supplements manufacturer in Lima, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Lima is surrounded by desert, yet the region supports large poultry companies and dairies that buy most of their feed. Traders in the capital also supply Andean farms with sheep and cattle. For importers, mills, farm suppliers and livestock companies that need an animal feed supplements manufacturer in Lima, VARAH HEALTHCARE makes poultry, cattle, sheep and goat products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills and farm suppliers</li>
-                            <li><i class="fas fa-check"></i> For coastal dairies, highland flocks and poultry companies</li>
-                            <li><i class="fas fa-check"></i> Made in India, sanitary registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Catch what is already in the air</li>
+                            <li><i class="fas fa-check"></i> For coastal dairies, Andean flocks and poultry farms</li>
+                            <li><i class="fas fa-check"></i> Made in India, with importer checks before entry</li>
+                            <li><i class="fas fa-check"></i> Product choice based on records and feed analysis</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bare Hill</h2>
-                    <p class="vpro-science-desc">Pull your collar up.</p>
+                    <h2 class="vpro-science-title">Markets Reached From Lima</h2>
+                    <p class="vpro-science-desc">The capital serves very different livestock systems.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Net</h3>
-                                <p>Records. Nothing sticks without them.</p>
+                                <h3>Desert Coast</h3>
+                                <p>Dry-lot dairies and poultry farms rely on purchased or irrigated feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drop</h3>
-                                <p>Small gains, day by day.</p>
+                                <h3>Andean Highlands</h3>
+                                <p>Sheep and cattle depend on seasonal grass, crop residues and stored fodder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Barrel</h3>
-                                <p>The result. Look in it often.</p>
+                                <h3>Eastern Lowlands</h3>
+                                <p>Heat, rain and acid soils create other mineral and storage needs.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stretch,<br>Collect, Use</h2>
+      <h2>Find Savings<br>Before Spending</h2>
       <p>
-        Before the sun.
+        Feed and water losses are often easy to measure.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stretch</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Note feed, water, losses.
+          Look for spilled feed, leaks, missed heats and poor storage.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Collect</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Save what is dripping away.
+          Put a monthly cost beside every loss that can be corrected.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Use</h3>
+        <h3>Step 3: Select</h3>
         <p>
-          Add a product on purpose.
+          Buy a supplement for the nutritional gap that still remains.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Drifting Past?</h2>
-                <p>On most farms there's a good deal hanging in the air that nobody catches: feed that the wind blows off the bunk, water dripping beside the drinker, heats that no one's seen. An animal feed supplements manufacturer in Lima's market likes to begin with the net. What the net brings in is usually worth more than what comes out of a tin, and it pays for the tin.</p>
-                <p>Three countries lie side by side here: a desert coast with big poultry companies and dairies on irrigated land, the highlands with sheep, cattle and small farms, and the rainforest behind. An answer for the one's wrong for the others, so please tell us where the animals are.</p>
-                <p>The importer clarifies sanitary registration, classification and Spanish label. We bring composition, specification and batch data. We don't pretend that an approval exists.</p>
-                <p>Guinea pigs and alpacas belong to this country as chickens do to others. Our labels don't name them, though, so there's no recommendation from us for them.</p>
-                <p>Fever, abortions, mass deaths: the vet and the authority are in charge.</p>
-                <p>Hang up a net. Take an old football net, stretch it between two posts by the shed door, and everybody who goes in or out during the week pins something to it that they've seen drifting past. A handful of maize from under the feeder, in a little bag. A photograph of a dripping tap, with a cup underneath and the time it took to fill: four minutes. A slip that says, red cow restless, Tuesday, five in the morning, and nobody was told. By Friday the net's hanging right down. Take it off together and weigh it. The maize makes three sacks a month, somebody works it out twice since he can't believe it. The tap's a swimming pool a year. The red cow has cost twenty-one days. All of that was in the air, all of it was grey, and nobody'd have called it a problem. Mend the tap, put a lip on the feeder, hang a pencil next to the cow. Now have a look in the barrel. With what's been saved you could try a supplement for a season, for the thing that really is missing afterwards. Write it on a slip and pin it to the net too, with a date on it when you'll see if something's dripping. The women up on the hill, with the real nets, are watering tomatoes. The city down below says that nothing can grow there. It can't see the hill, because of the fog.</p>
-                <p>Milk goes to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, highland flocks to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, poultry to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Pin animal feed supplements to the net last of all. What's hanging on yours?</p>
+                <h2>Making Supplements Pay in Different Farming Systems</h2>
+                <p>Feed costs decide whether many Peruvian livestock businesses make a profit. An animal feed supplements manufacturer in Lima's market should therefore begin with losses that can be stopped. Wind may blow feed from an open trough, a leaking pipe can waste scarce water and missed heats delay the next calving. Correcting these points can release money for a product that serves a real nutritional purpose. Repeat the check every quarter, since new losses appear as equipment ages.</p>
+                <p>Coastal dairies often feed cows in pens instead of on pasture. Maize silage, alfalfa and crop residues have to be balanced with concentrate and minerals. A supplement should be entered into the ration calculation by weight and nutrient value. Adding it by hand on top of an unknown mixture makes the result difficult to judge.</p>
+                <p>Highland farms work with smaller amounts of cash and changing natural grass. From about May to October, pasture is dry and low in protein in many areas. Hay, oats, alfalfa and suitable by-products may be more urgent than a tonic. Minerals can support the plan when animals also have enough energy and protein.</p>
+                <p>Poultry companies need consistent analysis, fast technical answers and products that mix evenly. A few cents per tonne matter at high volume, but the cheapest additive may cost more if its active content varies. Smaller flocks need clear household measures and packs that will be finished before the expiry date. Both customer groups should receive the same batch information.</p>
+                <p>The coastal air can be damp even though rain is rare. Fog and cool walls may harden powders and weaken cartons. Use pallets, sealed liners and good ventilation, and keep opened packs away from washing areas. Goods for the highlands should also be checked for swelling after they gain altitude.</p>
+                <p>The importer confirms sanitary registration, classification, ingredients, Spanish label and entry documents. Varah provides formula data and batch analysis from India and has no local approval or office to offer. Fever, abortions, blisters or many deaths require a veterinarian and, where necessary, a report to the authority.</p>
+                <p>Look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for pen-fed cows, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for grazing animals and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal feed supplements give the clearest return when the farm knows its feed cost, daily intake and nutritional shortage.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Lima</h2>
-                <p>Coast, highlands or forest? With that word, the species, pack and importer, an animal feed supplements supplier in Lima can sort out the first questions.</p>
-                <p>Dealers with shops in the provinces need sealed small packs. Animal feed supplements that travel for two days by bus have to put up with a lot.</p>
-                <p>Put a Spanish drawing of the dose on it.</p>
-                <p>More drops:</p>
+                <p>State whether you sell to coastal companies, highland farms or both. An animal feed supplements supplier in Lima can then separate bulk products from small packs and suggest a practical first range.</p>
+                <p>Farm suppliers should keep recent feed analyses from regular customers. Animal feed supplements can be recommended with more care when staff know what the animals already receive.</p>
+                <p>Check stock for damp cartons during the foggy months.</p>
+                <p>Compare supplements by purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Those who trade under their own name find <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Suppliers with their own customer base can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Lima</h2>
-                <p>We manufacture, test and code in India, and an authorised Peruvian company does the importing. If you need an animal feed supplements exporter in Lima, name region and species.</p>
-                <p>How it goes on is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How full's the barrel? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>Send the product list, importer details and required documents in one message. An animal feed supplements exporter in Lima can answer faster when each item also shows the planned pack and annual quantity.</p>
+                <p>Shipment planning is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Want to review a range for your customers? <a href="../contact-us.php" title="Contact Us">Contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you supply products for guinea pigs?</span>
+                        <span>Which customers can be supplied from Lima?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our labels do not name them, so we give no recommendation. Ask a vet who knows them.</p>
+                        <p>Importers may serve coastal farms, mills and highland dealers. Product, pack and transport should be planned separately for each group.</p>
                     </div>
                 </div>
 
@@ -284,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should a farm do before buying?</span>
+                        <span>What should a farm check before buying a supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Find the losses first. An animal feed supplements supplier in Lima who asks about them is worth listening to.</p>
+                        <p>Feed losses, water, health and the current ration. An animal feed supplements supplier in Lima should ask for these details first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who registers the product?</span>
+                        <span>Who is responsible for product registration?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer with the Peruvian authority. Contact us as an animal feed supplements exporter in Lima for the technical data.</p>
+                        <p>The importer clarifies it with the Peruvian authority. An animal feed supplements exporter in Lima can receive the list of technical data required.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you supply products for guinea pigs?",
+      "name": "Which customers can be supplied from Lima?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our labels do not name them, so we give no recommendation. Ask a vet who knows them."
+        "text": "Importers may serve coastal farms, mills and highland dealers. Product, pack and transport should be planned separately for each group."
       }
     },
     {
@@ -329,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "What should a farm do before buying?",
+      "name": "What should a farm check before buying a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Find the losses first. An animal feed supplements supplier in Lima who asks about them is worth listening to."
+        "text": "Feed losses, water, health and the current ration. An animal feed supplements supplier in Lima should ask for these details first."
       }
     },
     {
       "@type": "Question",
-      "name": "Who registers the product?",
+      "name": "Who is responsible for product registration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer with the Peruvian authority. Contact us as an animal feed supplements exporter in Lima for the technical data."
+        "text": "The importer clarifies it with the Peruvian authority. An animal feed supplements exporter in Lima can receive the list of technical data required."
       }
     }
   ]

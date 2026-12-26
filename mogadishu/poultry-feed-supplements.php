@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Mogadishu | Varah";
-  $description = "Poultry feed supplements from India for Mogadishu layer and broiler farms, mixers, vets, shops and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Mogadishu layer and broiler farms, mixers, shops and importers. Varah Healthcare offers toxin and gut support.";
   $keyword = "Poultry Feed Supplements manufacturer in Mogadishu,Poultry Feed Supplements supplier in Mogadishu,Poultry Feed Supplements exporter in Mogadishu,Third party manufacturing of poultry feed supplements in Mogadishu,Private label poultry feed supplements in Mogadishu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Mogadishu</h1>
-                    <p class="vpro-product-subtitle">At Dawn They Carry a Swordfish Through the Street on Their Shoulders</p>
+                    <p class="vpro-product-subtitle">Support for Layers and Broilers Facing Heat, Old Feed, Toxins and Salty Water</p>
 
                     <div class="vpro-product-features">
-                        <p>The boats come in through the surf at first light. Then men run up the beach, tuna under their arms, a shark over the shoulder, a sailfish on a wheelbarrow with its sword sticking out at the front. Everybody's in a hurry, because at nine the sun's there, and from then on it's a race. For layer and broiler farms, mixers, vets, shops and importers that need a poultry feed supplements manufacturer in Mogadishu, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms around Mogadishu often work with imported feed, high temperatures and water from different sources. Each of these factors should be checked when growth or egg production falls. For layer and broiler farms, mixers, vets, shops and importers that need a poultry feed supplements manufacturer in Mogadishu, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For layer sheds, broiler houses and feed mixers</li>
                             <li><i class="fas fa-check"></i> For imported feed, maize, sorghum, sesame cake and fish meal</li>
                             <li><i class="fas fa-check"></i> For toxins, heat, salty water, gut and shells</li>
-                            <li><i class="fas fa-check"></i> Before nine, or it is too late</li>
+                            <li><i class="fas fa-check"></i> Feed and water options for different farms</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Beach at Six</h2>
-                    <p class="vpro-science-desc">Out of the way!</p>
+                    <h2 class="vpro-science-title">What to Check When Results Fall</h2>
+                    <p class="vpro-science-desc">Begin with the simplest measurements.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Catch</h3>
-                                <p>Feed. Fresh, it is worth most.</p>
+                                <h3>Feed Date</h3>
+                                <p>Long storage in heat reduces vitamins and allows fat to become rancid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Run</h3>
-                                <p>Storage and heat. The race.</p>
+                                <h3>Drinking Water</h3>
+                                <p>Salt, dirt, heat and low pressure can all reduce performance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ice</h3>
-                                <p>A supplement. It buys time.</p>
+                                <h3>House Climate</h3>
+                                <p>Heat, humidity and too many birds make breathing and cooling harder.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Land,<br>Run, Chill</h2>
+      <h2>Protect Feed<br>From Port to Trough</h2>
       <p>
-        Mind the sword.
+        Quality depends on every handover.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Land</h3>
+        <h3>Step 1: Receive</h3>
         <p>
-          Check date and smell on arrival.
+          Read dates, inspect bags and reject damaged or damp lots.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Run</h3>
+        <h3>Step 2: Store</h3>
         <p>
-          Use the oldest sack first.
+          Use pallets, shade, airflow and pest control.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Chill</h3>
+        <h3>Step 3: Use</h3>
         <p>
-          Shade and air, then the rest.
+          Open the oldest suitable batch first and keep feeders clean.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Race Against Nine O'Clock</h2>
-                <p>Feed ages like fish, only it doesn't smell so soon. A poultry feed supplements manufacturer in Mogadishu's market looks at the date first: how many weeks at sea, how many in port, how many behind the shop under tin? Vitamins fade, fat goes rancid, and in the damp corner mould grows.</p>
-                <p>Fish meal from the coast is good protein if it's been dried cleanly and quickly. If not it brings salmonella and too much salt. Together with salty wells you've soon got wet droppings that no powder will dry up.</p>
-                <p>Maize and sorghum: aflatoxin's a real danger here. Test it, sort it, don't pass mouldy stuff on to other animals or people. A binder reduces some toxins in part.</p>
-                <p>The house: open to the sea wind, high roof, whitewashed, fewer birds per metre, feed at five and at dusk, cool water at noon. That's worth more than three products.</p>
-                <p>Medicines through a vet, with a waiting time for eggs and meat. Newcastle: vaccinate. Sudden deaths: report.</p>
-                <p>Run with the sack. At six it's lying on the beach, that's the harbour, and in the shed there are hungry hens. Between the two stand the family, as obstacles. First comes Customs, the aunt, with folded arms: papers? If you've got them you can get past, and if you haven't you stand in the sun and count to a hundred. Then the merchant, with a shed made of tin. Leave it here for a bit, he says in a friendly way, there's still some old stuff. Which would you like, the one from March or this one? The boy looks at the label. This one! And the one from March? Shall the neighbour get it? Everybody goes quiet. No, nobody gets it, that's going to be thrown away. Third obstacle, a pool, that's the damp corner. Round it, on to two boards! By nine he's at the hen house, sweating, and opens the bag. He smells it. Good. Now the grandfather comes up with a tin and says, there's something else to go in here, against toxins and for the vitamins that jumped overboard on the way. How much? Two grams to a kilo, it's on it, and with a spoon that belongs to it. That's the ice, he says. If the fish was bad already you'd only have cold bad fish. The men on the beach don't look round while they're running. A swordfish hasn't got any brakes at the front. If someone shouts behind you, you step aside first and ask questions afterwards.</p>
-                <p>The small ones run at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, shells at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are the ice on it. What date's on your sack?</p>
+                <h2>Feeding Poultry Successfully in Heat and Humidity</h2>
+                <p>Imported feed may pass through a factory, ship, port, truck and shop before it reaches the birds. A poultry feed supplements manufacturer in Mogadishu's market should ask how old it is and where it has been stored. A vitamin product may support a limited need, but it cannot restore feed that has become mouldy, rancid or infested. Such feed should be rejected. Buying smaller quantities more often can keep the feed fresher, provided that supply is regular.</p>
+                <p>Heat management has a direct effect on eggs and growth. A high, reflective roof, shade, open sides and correct bird density help moving air remove heat. Feed early in the morning and in the evening. Cool water should be available throughout the day, with tanks and pipes protected from the sun. Do not disturb or catch birds during the hottest hours unless it is necessary.</p>
+                <p>Salty well water can lead to wet droppings and poor performance. Test it before changing the ration or adding electrolytes, because the birds may already receive too much sodium. Reducing salt in the feed must be calculated by a nutritionist. A gut product cannot remove dissolved salt from the water.</p>
+                <p>Fish meal can be a good protein source when it is clean, properly dried and tested. Poor material may contain sand, too much salt or harmful bacteria. Large amounts can also give eggs a fishy taste. Ask for protein and salt results, and calculate the complete ration with maize, sorghum, soya or sesame cake.</p>
+                <p>Mould can grow quickly in humid stores, and maize or groundnut products may contain aflatoxin. Sampling and testing are safer than judging by appearance alone, since some contaminated lots look normal. A binder reduces certain toxins only in part and must be used at the stated rate. Do not pass rejected feed to other animals.</p>
+                <p>Vaccination, clean footwear and limited visitors reduce the spread of disease. A vet should identify coughing, diarrhoea or sudden losses. Medicines need correct prescription, dose and withdrawal time for eggs and meat. Liver, vitamin or gut supplements may support recovery, but they do not replace treatment.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for early care, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for shell support and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids. Poultry feed supplements should be selected after feed, water and heat have been measured and corrected as far as possible.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Mogadishu</h2>
-                <p>First the date on the feed sack, a poultry feed supplements supplier in Mogadishu would say. Then bird, age, water test, and what's wrong.</p>
-                <p>Mixers state rate and tonnes per week. Poultry feed supplements for sheds with two hundred hens come best in bags for a week.</p>
-                <p>Evidence on animal ingredients is asked for one item at a time.</p>
-                <p>Also fresh today:</p>
+                <p>Send the bird type, age, feed date, water result and recent production figures. A poultry feed supplements supplier in Mogadishu can use them to discuss a product for feed or water.</p>
+                <p>Mixers should request batch data and an exact inclusion rate. Poultry feed supplements for shops need packs that stay sealed and dry until the customer opens them.</p>
+                <p>Never transfer powder into an unmarked container.</p>
+                <p>Compare the poultry range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mixers and shops could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an additive with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Mogadishu</h2>
-                <p>Class, evidence, species, languages and a lawful carrier are up to the importer. If you need a poultry feed supplements exporter in Mogadishu, tell us purpose and feed per month.</p>
-                <p>The beach road goes to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Are you past the pool yet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Your importer reviews class, ingredients, evidence, species and claims. If you need a poultry feed supplements exporter in Mogadishu, attach the technical requirements and expected storage temperature.</p>
+                <p>Order checks are shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For help choosing an item, <a href="../contact-us.php" title="Contact Us">send flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

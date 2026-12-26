@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Georgetown | Varah Healthcare";
-  $description = "Calcium liquid from India for Georgetown dairy farms, vets, layer farms, farm stores and importers from Varah Healthcare: Calcium Gold, Xtrapower, D3.";
+  $description = "Calcium liquid from India for Georgetown dairies, layer farms, vets and stores. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Georgetown,Calcium Liquid supplier in Georgetown,Calcium Liquid exporter in Georgetown,Third party manufacturing of calcium liquid in Georgetown,Private label calcium liquid in Georgetown";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Georgetown</h1>
-                    <p class="vpro-product-subtitle">Kaieteur Falls in One Piece, 226 Metres, Without Stopping</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for At-Risk Dairy Cows and Suitable Layer Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>A broad, tea-brown river comes to an edge and is suddenly in the air. No steps, no cascades. Small swifts live behind the water. That is how calcium falls in some cows on the day of calving: straight down. For dairies, vets, layer farms, farm stores and importers that need a calcium liquid manufacturer in Georgetown, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most Guyanese cows give moderate amounts of milk and do not need routine calcium drenching. Higher-yielding Holstein and Jersey crosses may carry more risk, especially after several calvings. For dairy farms, layer units, vets, stores and importers that need a calcium liquid manufacturer in Georgetown, VARAH HEALTHCARE supplies Calcium Gold and Calcium Xtrapower from India in several pack sizes.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For good milkers a vet has singled out</li>
-                            <li><i class="fas fa-check"></i> For layers by label, after lime and light</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A ledge to stand on, not a new river</li>
+                            <li><i class="fas fa-check"></i> For cows chosen before calving with a vet</li>
+                            <li><i class="fas fa-check"></i> For layers when poultry use is on the label</li>
+                            <li><i class="fas fa-check"></i> Calcium Gold 6000 mg or Xtrapower 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Both contain vitamin D3, B12 and phosphorus</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Edge</h2>
-                    <p class="vpro-science-desc">Keep back from the rim.</p>
+                    <h2 class="vpro-science-title">Signs That Change the Response</h2>
+                    <p class="vpro-science-desc">Observe the cow from a safe distance first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Above</h3>
-                                <p>Weeks of quiet water.</p>
+                                <h3>Standing and Eating</h3>
+                                <p>A planned oral dose may be suitable for a cow at risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drop</h3>
-                                <p>A few hours round calving.</p>
+                                <h3>Weak or Unsteady</h3>
+                                <p>Ask a veterinarian before giving anything.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pool</h3>
-                                <p>Two days on, calm again.</p>
+                                <h3>Lying and Unable to Rise</h3>
+                                <p>Treat it as an emergency and give nothing by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Approach,<br>Hold On, Climb</h2>
+      <h2>Plan for the<br>Calving Period</h2>
       <p>
-        It is slippery.
+        Prepare names and telephone numbers in advance.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Approach</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Prepare the dry cow well.
+          Note calving dates, lactation number, yield and past illness.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold On</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Dose the marked cow by label.
+          Keep a dry pen, clean water and suitable feed close to the house.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Back to feed and water.
+          Check fresh cows often and act early when behaviour changes.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One Steep Day</h2>
-                <p>Most cows between Berbice and Essequibo give six to twelve litres and don't notice much of an edge. A calcium liquid manufacturer in Georgetown's market therefore has a small but real group in mind: cows with a lot of Holstein or Jersey blood, over twenty litres, from the third calf on, or with a case last year. Jerseys are especially prone. The vet singles these out, and only for them does a bottle stand ready.</p>
-                <p>It's to be given to a cow who's on her feet, awake and swallowing, slowly, with her head level. A cow lying in the mud with an S-shaped neck and cold ears needs a vet. Meanwhile bring her on to dry ground, if it can be done without dragging her by the neck, prop her on her breastbone, cover her against the rain. Nothing in the mouth.</p>
-                <p>Before that come three weeks of peace: grass and a bit of bran, little molasses, no calcium on top, minerals by advice, a dry pasture close to the house.</p>
-                <p>If hens lay thin shells, shade, coolness, light hours and age come first, then ground shell or limestone in coarse grains in the evening. After this perhaps the liquid, if hens are on the label. Calcium Gold provides 6000 mg per 100 ml, Calcium Xtrapower 3000 mg.</p>
-                <p>D3, B12, phosphorus, Shatavari and Jivanti are in both. Two calcium products at a time aren't twice as good.</p>
-                <p>Stand at the edge. Lay a rope across the yard, that's the rim, and in front of it, on the safe side, walk your cows, who are played by whoever's there, each with a sign: litres, number of calves, last year yes or no. Beyond the rope is the day of calving. On a drum someone beats the weeks. Three, two, one. Now they all step across, one after another, and jump down, from a low bench, that'll do. Most of them land and carry on walking, what was that? The one with twenty-four litres and the fifth calf lands and sways. She really is supposed to sway, with feeling. For her there's a chair, exactly beside the bench, and it's already there because it was on the list: she holds on to it for a moment, twice, and then she's fine. Next round, without a chair. She sways, sits down, and now nobody may touch her but the vet. How long till they get here? Look at the road, look at the ferry times. You see, that's why you put out a chair beforehand and don't go to fetch it. Nobody needs chairs for all of them. When you've done, take in the rope.</p>
-                <p>In the pool wait <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. One chair of calcium liquid per name on the list. Mind the edge.</p>
+                <h2>Selecting Cows and Hens for Calcium Support</h2>
+                <p>Jersey crosses, older cows and animals with a previous case deserve a place on the watch list. A calcium liquid manufacturer in Georgetown's market should recommend such a list before discussing drums or cartons. Many local cows with a small daily yield will never need the product. A weak low-yielding cow may instead be suffering from worms, hunger, infection or injury.</p>
+                <p>Preparation begins about three weeks before calving. Provide steady dry matter, clean water and firm ground, and avoid sudden additions of molasses or bran. Extra calcium during this period can be unhelpful, because the cow must learn to release calcium from her own reserves. A veterinarian should review any mineral mix used for dry cows.</p>
+                <p>After calving, an alert cow that stands and swallows normally may receive an oral calcium product if it forms part of her plan. Give it slowly with the head level. Follow the label for the amount and possible repeat. Two calcium products should not be combined, since a higher dose is not automatically safer or more effective.</p>
+                <p>A cow lying in mud with cold ears or a bent neck needs professional help without delay. Keep her chest upright, shield her from rain and provide firm bedding. Do not drag her by the neck or legs. Ask the veterinarian how to move her safely, and never pour liquid into her mouth while waiting.</p>
+                <p>Thin eggshells have several causes. Hens may be old, sick, too warm or eating too little. Check feed intake, lighting, water and the supply of coarse limestone. Washed, heated and suitably crushed shell can also provide slow calcium. Consider the liquid for a short period only when the label includes layers.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml. Calcium Xtrapower contains 3000 mg. Shatavari and Jivanti are present in both, together with vitamin D3, B12 and phosphorus. Packs run from 500 ml to 20 litres. Importers should have the herbs and label claims checked before ordering.</p>
+                <p>Dairy owners can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg producers will find related items under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is most useful when the animal, timing and reason have been agreed in advance.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Georgetown</h2>
-                <p>What a calcium liquid supplier in Georgetown wants to know: how many cows with over twenty litres, which breed, how many cases last year, how far away's the vet?</p>
-                <p>Stores explain standing and lying before they sell. Calcium liquid is the wrong answer to a cow that can't get up.</p>
-                <p>Dark, cool, closed, and off the floor because of the water.</p>
-                <p>Above and below the falls:</p>
+                <p>Let us know the breed crosses, number of older cows and calving period. A calcium liquid supplier in Georgetown can then recommend a pack that will not remain open for longer than necessary.</p>
+                <p>Remote dairies should also plan how to reach a veterinarian. Calcium liquid may be kept nearby for approved cases, but the emergency number and transport plan have to come first.</p>
+                <p>Store containers upright, away from sun and floodwater.</p>
+                <p>Products for related needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Stores can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with a label of their own</a>.</p>
+                <p>Vets and stores can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-label bottles</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Georgetown</h2>
-                <p>Herbs, vitamins, species and permit are examined by the importer. If you need a calcium liquid exporter in Georgetown, tell us how many chairs.</p>
-                <p>Follow the river to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who swayed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Leak-resistant caps and sturdy cartons matter on a route with several handling points. Discuss carton weight, liquid volume and stacking with a calcium liquid exporter in Georgetown before approving the pack.</p>
+                <p>Further planning advice is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing</a>.</p>
+                <p>Preparing for calving? <a href="../contact-us.php" title="Contact Us">Send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Are Jersey cows at higher risk of milk fever?</span>
+                        <span>Do Jersey cows have a higher risk of milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, they are known for it, above all from the third calf on. Let your vet mark them before calving.</p>
+                        <p>Yes, the breed is known for it, particularly from the third calving onward. Ask your vet to identify at-risk cows in advance.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I move a cow that is down in mud?</span>
+                        <span>How should a cow that is down in mud be moved?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Never by neck or legs. Use a board or sling with helpers and follow the vet's advice by phone.</p>
+                        <p>Never drag her by the neck or legs. Use a board or sling with enough helpers and follow the vet's advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Would daily calcium for all cows be safer?</span>
+                        <span>Should every cow receive calcium each day before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It can even harm before calving. A calcium liquid supplier in Georgetown should sell by list, not by herd.</p>
+                        <p>No, it can be harmful at that stage. A calcium liquid supplier in Georgetown should recommend selected use after calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can crushed shells from the beach be used for hens?</span>
+                        <span>May crushed seashells be given to hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Washed, heated and coarsely crushed, often yes. Contact us as a calcium liquid exporter in Georgetown if shells stay thin.</p>
+                        <p>Often yes, if they are washed, heated and coarsely crushed. Ask a calcium liquid exporter in Georgetown about the liquid only when shells stay thin.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Are Jersey cows at higher risk of milk fever?",
+      "name": "Do Jersey cows have a higher risk of milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, they are known for it, above all from the third calf on. Let your vet mark them before calving."
+        "text": "Yes, the breed is known for it, particularly from the third calving onward. Ask your vet to identify at-risk cows in advance."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I move a cow that is down in mud?",
+      "name": "How should a cow that is down in mud be moved?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Never by neck or legs. Use a board or sling with helpers and follow the vet's advice by phone."
+        "text": "Never drag her by the neck or legs. Use a board or sling with enough helpers and follow the vet's advice."
       }
     },
     {
       "@type": "Question",
-      "name": "Would daily calcium for all cows be safer?",
+      "name": "Should every cow receive calcium each day before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It can even harm before calving. A calcium liquid supplier in Georgetown should sell by list, not by herd."
+        "text": "No, it can be harmful at that stage. A calcium liquid supplier in Georgetown should recommend selected use after calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Can crushed shells from the beach be used for hens?",
+      "name": "May crushed seashells be given to hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Washed, heated and coarsely crushed, often yes. Contact us as a calcium liquid exporter in Georgetown if shells stay thin."
+        "text": "Often yes, if they are washed, heated and coarsely crushed. Ask a calcium liquid exporter in Georgetown about the liquid only when shells stay thin."
       }
     }
   ]

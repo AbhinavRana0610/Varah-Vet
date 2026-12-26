@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Yamoussoukro | Varah";
-  $description = "Calcium liquid from India for Yamoussoukro dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Yamoussoukro dairy farms, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Yamoussoukro,Calcium Liquid supplier in Yamoussoukro,Calcium Liquid exporter in Yamoussoukro,Third party manufacturing of calcium liquid in Yamoussoukro,Private label calcium liquid in Yamoussoukro";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Yamoussoukro</h1>
-                    <p class="vpro-product-subtitle">The Woman With the Big Pan at the Roadside Squeezes a Plantain With Her Thumb, Shakes Her Head, Puts It Back, and Says: Tomorrow</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Labelled Use in Layers and Selected Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Green, it's a potato. Yellow, not bad. Yellow with black spots, soft, but not squashy, that's the day. Then into the hot oil, pssshh, brown at the edges, sweet inside. Chilli with it, a bit of fish. The day after it's mush. People are standing round with coins in their hands, but she won't be pushed. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Yamoussoukro, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg producers and crossbred dairy herds are the main users of supplementary calcium in this region. Local low-yielding cows rarely need it at calving, so correct selection matters more than routine use. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Yamoussoukro, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Black spots. Today</li>
+                            <li><i class="fas fa-check"></i> 500 ml packs for cows and larger sizes for flocks</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Roadside in Front of the Pan</h2>
-                    <p class="vpro-science-desc">Tomorrow.</p>
+                    <h2 class="vpro-science-title">Timing of Calcium Support</h2>
+                    <p class="vpro-science-desc">The correct moment differs between cows and hens.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Green</h3>
-                                <p>The dry weeks. Leave the bottle shut.</p>
+                                <h3>Before Calving</h3>
+                                <p>Plan the dry-cow ration and avoid unnecessary calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Black Spots</h3>
-                                <p>Calved, standing, swallowing. That's now.</p>
+                                <h3>After Calving</h3>
+                                <p>Consider a labelled dose for a standing cow at known risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Mush</h3>
-                                <p>She's down. Too late for a drink.</p>
+                                <h3>During Lay</h3>
+                                <p>Supply calcium every day through feed and coarse grit.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Wait, Fry</h2>
+      <h2>Safe Use<br>for a Fresh Cow</h2>
       <p>
-        With your thumb.
+        Stop if any answer is unclear.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Look at udder, date and risk every day.
+          She should stand steadily and respond to people.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Test Swallowing</h3>
         <p>
-          Hold back until she's really calved.
+          Offer water and watch her drink normally.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fry</h3>
+        <h3>Step 3: Follow the Label</h3>
         <p>
-          Give the dose, one more by the label.
+          Measure the dose, give it slowly and note when it was given.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Today?</h2>
-                <p>Most cows round here are never ripe for it. An N'Dama or a zebu with a few litres for her calf hardly ever gets milk fever. A calcium liquid manufacturer in Yamoussoukro's market says that to the dealer as well, so that the shelf isn't full of something nobody needs.</p>
-                <p>With crosses and black and white ones in the young dairies, from fifteen litres and the third calf, it's worth pressing with your thumb. If your vet says she's at risk she gets a dose after calving, standing, swallowing, slowly. The next one as the label says. That's it.</p>
-                <p>The day after, when she's lying there with cold ears, nothing should go in her mouth. A vet, a drip, shade, prop her up on her chest.</p>
-                <p>In the green weeks: grass and straw, minerals with little calcium, magnesium. Leave legume hay for the ones in milk.</p>
-                <p>It's hens that need calcium most there. But as grit: crushed shells, limestone, coarse, from four in the afternoon. The liquid when it's hot and eggs are cracking, for days, if it's got hens on the label.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Tomorrow, says the grandmother. She's sitting in front of the pan, the uncle's hopping from one foot to the other, he's got eleven coins. Today! She squeezes. Green. He goes away, he comes back with a bottle. The cow, that's the aunt in a black and white sheet, has got ten days to go, he wants to pour it in her, better safe than sorry! Green, says the grandmother, without looking up. She's got to learn to fetch it herself. The girl's pressing every morning: udder tighter, tail loose. On Thursday there are black spots on the plantain, and at the back in the shed there's a calf. The vet's there, the aunt's standing, she's swallowing, one bottle, up to the line, in the evening another. Pssshh, goes the pan. The uncle's got his mouth full. And her over there, the small brown one? She calved on Sunday, says the girl, she's already up on the hill. One woman had been frying at the same crossroads for thirty years. A lorry driver had stopped every Tuesday, and she'd always put the best one aside for him. One Tuesday he didn't come. She kept it till Wednesday, till Friday, it was quite black. On Saturday someone brought word he was in hospital with his leg. She mashed it with flour and fried little cakes from it. They're for days that are over, she said. They're sweeter.</p>
-                <p>In the green weeks: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has its day. Have you pressed?</p>
+                <h2>Choosing When Liquid Calcium Makes Sense</h2>
+                <p>Dealers should avoid recommending calcium for every cow that gives birth. A calcium liquid manufacturer in Yamoussoukro's market has to explain that N'Dama and other low-yielding cows seldom develop milk fever. Older dairy crossbreds, high producers and cows with a previous case are more likely to be at risk. The veterinarian can identify these animals before their calving date.</p>
+                <p>The dry-cow ration has a strong influence. Legume hay and calcium-rich minerals may be unsuitable during the last weeks before calving. Grass-based forage, sufficient magnesium and a controlled mineral plan are often easier to manage. The exact balance depends on feed analysis. A bottle given after calving cannot fully correct a poor ration from the previous weeks.</p>
+                <p>If the cow is standing, alert and swallowing, oral calcium may be used according to the label and veterinary advice. Give it slowly with her head in a natural position. A cow that is weak, cold, lying down or unable to swallow must not be drenched. Keep her supported on her chest and call a vet immediately.</p>
+                <p>Laying hens have a different need, because every egg requires calcium for its shell. Feed should contain an adequate level throughout lay, including coarse limestone or clean shell grit. Many farms offer part of it later in the day. Hot houses, low feed intake, old hens and infectious bronchitis can still lead to weak shells.</p>
+                <p>Use a liquid course for hens only if they are named on the label. Calculate from the actual amount of water consumed, not from the number of drinkers. Remove old solution, clean the line and keep plain water available as directed. Compare cracked eggs before, during and after the course to see whether it was useful.</p>
+                <p>The two products have different strengths. Calcium Gold has 6000 mg calcium per 100 ml, while Calcium Xtrapower has 3000 mg. The other listed ingredients include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer checks their acceptance and the final French directions. Do not replace one strength with the other by using the same volume.</p>
+                <p>Cattle keepers should also read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while egg farms can compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs in a defined plan with the correct species, date, dose and follow-up.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Yamoussoukro</h2>
-                <p>Breed, litres, which calf: a calcium liquid supplier in Yamoussoukro presses with a thumb there. For hens age, cracks, what lime.</p>
-                <p>Egg farms round the city will buy it sooner than cattle keepers. Calcium liquid should stand with the poultry items there.</p>
-                <p>Shaded, shut, upright.</p>
-                <p>In the same pan:</p>
+                <p>For cows, send breed, yield, calving number and earlier problems. For hens, a calcium liquid supplier in Yamoussoukro needs flock age, water intake, limestone type and the rate of cracked eggs.</p>
+                <p>Dealers should group products by species. Calcium liquid for flocks and calcium for cows may be the same type of product, but the directions must never be mixed up.</p>
+                <p>Protect bottles from direct sunlight during market display.</p>
+                <p>Beside calcium, these farms often compare:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Dealers might fry up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dealers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Yamoussoukro</h2>
-                <p>Five-litre cans are cheaper to ship for egg farms, half litres better for single cows. If you need a calcium liquid exporter in Yamoussoukro, give us both numbers.</p>
-                <p>With chilli: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Tomorrow? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A mixed order may contain small bottles for cows and larger containers for flocks. If you need a calcium liquid exporter in Yamoussoukro, state the quantity of each size and ask the importer to check both labels.</p>
+                <p>Transport precautions are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To select a strength and pack, <a href="../contact-us.php" title="Contact Us">share your livestock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -281,31 +280,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do hens need against thin shells?</span>
+                        <span>What do hens need for stronger shells?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Coarse shell or limestone in the afternoon, cool water, good feed. Then perhaps the liquid for some days.</p>
+                        <p>Coarse shell grit or limestone in the afternoon, cool water and balanced feed. A labelled liquid can then be considered for a few days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down. Can I still pour it in?</span>
+                        <span>Can a cow that is lying down be given calcium by mouth?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, she could choke. A calcium liquid supplier in Yamoussoukro has to send you to a vet.</p>
+                        <p>No, the liquid may enter her lungs. A calcium liquid supplier in Yamoussoukro must refer this emergency to a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Yamoussoukro.</p>
+                        <p>The range runs from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Yamoussoukro with the sizes you need.</p>
                     </div>
                 </div>
             </div>
@@ -328,26 +327,26 @@
     },
     {
       "@type": "Question",
-      "name": "What do hens need against thin shells?",
+      "name": "What do hens need for stronger shells?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coarse shell or limestone in the afternoon, cool water, good feed. Then perhaps the liquid for some days."
+        "text": "Coarse shell grit or limestone in the afternoon, cool water and balanced feed. A labelled liquid can then be considered for a few days."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down. Can I still pour it in?",
+      "name": "Can a cow that is lying down be given calcium by mouth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, she could choke. A calcium liquid supplier in Yamoussoukro has to send you to a vet."
+        "text": "No, the liquid may enter her lungs. A calcium liquid supplier in Yamoussoukro must refer this emergency to a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Yamoussoukro."
+        "text": "The range runs from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Yamoussoukro with the sizes you need."
       }
     }
   ]

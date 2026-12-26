@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Yamoussoukro | Varah";
-  $description = "Mineral mixture from India for Yamoussoukro cattle, sheep, goat and dairy farms, co-ops, dealers and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Yamoussoukro cattle, sheep, goat and dairy farms. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Yamoussoukro,Mineral Mixture supplier in Yamoussoukro,Mineral Mixture exporter in Yamoussoukro,Third party manufacturing of mineral mixture in Yamoussoukro,Private label mineral mixture in Yamoussoukro";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Yamoussoukro</h1>
-                    <p class="vpro-product-subtitle">To Weigh Gold Dust People Used Little Brass Figures as Big as a Thumbnail, a Bird Looking Backwards, a Crocodile, a Drum, and Every One Had Its Weight and Its Proverb</p>
+                    <p class="vpro-product-subtitle">Balanced Mineral Support for Savanna Grazing, Straw and By-Product Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Dust in one pan, the bird in the other. Everyone had his own weights in a cloth, buyer and seller each put theirs down, and then they talked. The two crocodiles with one belly mean: why fight, it all goes to the same place. So while haggling you got some good advice for nothing. For cattle, sheep, goat and dairy farms, co-ops, dealers and importers that need a mineral mixture manufacturer in Yamoussoukro, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Savanna grass changes from leafy feed in the rains to dry, fibrous material later in the year. Its mineral supply changes too, while cakes and bran add their own calcium and phosphorus levels. For cattle, sheep, goat and dairy farms, co-ops, dealers and importers that need a mineral mixture manufacturer in Yamoussoukro, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For natural pasture, straw, cassava peel, cake and bran</li>
+                            <li><i class="fas fa-check"></i> For natural pasture, straw, peel, cake and bran</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A weight, and good advice with it</li>
+                            <li><i class="fas fa-check"></i> A measured powder in 1 to 20 kg packs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Pans With a Brass Bird</h2>
-                    <p class="vpro-science-desc">It's looking back.</p>
+                    <h2 class="vpro-science-title">Mineral Balance by Feed</h2>
+                    <p class="vpro-science-desc">Look at the complete ration before setting the amount.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Dust</h3>
-                                <p>Minerals. A few grams are worth a lot.</p>
+                                <h3>Dry Savanna Grass</h3>
+                                <p>Often low in phosphorus, sodium and zinc.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bird</h3>
-                                <p>Look back: last season, last calves.</p>
+                                <h3>Groundnut Hay</h3>
+                                <p>Provides more calcium than cereal straw.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crocodiles</h3>
-                                <p>One belly. Everything that's fed adds up.</p>
+                                <h3>Bran and Oilcake</h3>
+                                <p>Supply phosphorus and change the calcium balance.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Unwrap,<br>Weigh, Agree</h2>
+      <h2>Calculate a<br>Suitable Amount</h2>
       <p>
-        Each with their own.
+        Repeat the calculation when feed changes.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Unwrap</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          Lay out all the feeds and what's in them.
+          List minerals from feed, licks and other supplements.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Set the Dose</h3>
         <p>
-          Balance what's needed against that.
+          Use body weight, production and expert advice.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Agree</h3>
+        <h3>Step 3: Check Use</h3>
         <p>
-          Fix a daily amount everybody sticks to.
+          Compare the amount left with the number of animals fed.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's in the Other Pan?</h2>
-                <p>In one there's a cow. In the other there's savanna grass, in the rains quite good, in February like paper. A mineral mixture manufacturer in Yamoussoukro's market puts both down and looks at which way it's leaning. On those old soils phosphorus is usually short, sodium almost everywhere, zinc and copper in places. With groundnut hay there's calcium, with bran and cotton cake there's phosphorus, so then a bit less is missing.</p>
-                <p>Look back, says the bird: how many calved last year, how many aborted, who was chewing bones? Abortions belong with a vet, that can be brucellosis.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, with vitamins and lactobacillus. In general adult cattle get 40 to 50 grams daily, calves, goats and sheep 20 to 25. For small N'Dama rather the lower figure. Salt separately.</p>
-                <p>On trek with a herd? Then in a small trough in the evening, by the camp, dry.</p>
-                <p>One belly: if there's a lick block there already count it in. Sheep: watch copper.</p>
-                <p>Close-up dairy cows: another one. Hens, pigs, horses: no.</p>
-                <p>It's looking back. On the table stands a pair of scales, there's a cloth, and in it brass creatures. The uncle's put the sack in one pan, all of it, and in the other he's put himself. Clonk. He's sitting on the floor, the sack's on the ceiling. Eleven kilos for one cow, he's calculated. The cow, that's the nephew in a brown jumper, would sooner go. The grandmother unwraps the bird. That big, she says. That's one day. The girl puts dust in the other pan, till it's level. The vet looks at the feed: bran, so take a bit off. She swaps the bird for a smaller creature, that's a fish. Now it's right. It's got a proverb, too, says the grandmother: the fish doesn't know who's crying in the water. What does it mean? asks the uncle. That you should look closely, she says, and she points at the goat in the corner. She's thin, she hasn't said a thing. The fish fits her as well. A trader had inherited his father's weights, one was missing, there was an empty dent in the velvet. He hunted for it for years at every market. In the end an old customer brought it to him. Your father gave me that one, he said, when I couldn't pay. It was the bird. And did you pay later? asked the son. The man smiled. He always said I should just look back now and then.</p>
-                <p>First rain: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's as big as a brass bird. Who isn't saying a thing at yours?</p>
+                <h2>Minerals for Grazing and Confined Animals</h2>
+                <p>Cattle on mature savanna grass may lack phosphorus even though they still have forage in front of them. A mineral mixture manufacturer in Yamoussoukro's market should compare the season, soil history and other feeds. Slow growth, poor fertility and bone chewing are possible signs, but they are not proof. A vet can check for disease and recommend suitable feed or blood tests.</p>
+                <p>Records from the previous year are useful. Count births, abortions, losses and weak calves, then compare them with feeding periods. Repeated abortions need a veterinary investigation because infection may be present and can affect people. Minerals should not be used to delay that examination or to explain every breeding problem.</p>
+                <p>The formula lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General use is 40 to 50 grams per day for adult cattle and 20 to 25 grams for calves, goats and sheep. A light N'Dama cow or small goat may need an adjusted amount based on body weight.</p>
+                <p>By-products must be included in the calculation. Bran and oilcake add phosphorus, and groundnut hay supplies calcium. A salt lick may already contain trace elements. If all these are used with another mineral, some nutrients can become excessive. Keep one ration sheet and ask an adviser to review it when an ingredient or supplier changes.</p>
+                <p>Herders may find a block easier to carry, while a powder can be measured more precisely in a trough. Our product is a powder. During grazing, offer it at a dry resting place where each animal can reach its portion. In confined groups, mix it thoroughly with a small quantity of feed.</p>
+                <p>Copper must be checked across the whole diet before sheep receive the product. It is made for ruminants, so poultry need a different premix. Dairy cows in the last weeks before calving also need a separate mineral plan. Store packs away from fertiliser and pesticides, and keep a measuring scoop inside a clean container.</p>
+                <p>Dust during the dry months and damp air during the rains both affect an open sack. Fold the liner down after every use and place a lid over the trough when animals have finished.</p>
+                <p>Related feeding topics are covered in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture gives consistent support when the dose, salt, water and total ration are reviewed together.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For pasture, straw, peel, cake and bran</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Yamoussoukro</h2>
-                <p>Feeds, season, breed, last year's calves: a mineral mixture supplier in Yamoussoukro unwraps the cloth for those. Species, head.</p>
-                <p>Co-ops could buy one bag and weigh it out with a common measure. Mineral mixture then goes further, and nobody argues.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>In the same cloth:</p>
+                <p>Prepare a list of feeds, breeds, weights and mineral products already used. A mineral mixture supplier in Yamoussoukro can then estimate monthly needs without counting the same nutrient twice.</p>
+                <p>Cooperatives can arrange a joint order and supply every member with sealed packs. Mineral mixture should not be redistributed in plain bags without a label and batch code.</p>
+                <p>Keep a level measuring spoon beside the feed store.</p>
+                <p>Further products for herds and flocks:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might cast <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Cooperatives can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Yamoussoukro</h2>
-                <p>Blocks are easier for herders, powder's more exact for people with a trough. If you need a mineral mixture exporter in Yamoussoukro, tell us who's buying, ours is a powder.</p>
-                <p>In velvet: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Level? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks mineral sources, culture, vitamins, species and French directions. If you need a mineral mixture exporter in Yamoussoukro, mention whether customers use troughs, household feed or mobile grazing systems.</p>
+                <p>Packing and transport are included under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a quantity estimate, <a href="../contact-us.php" title="Contact Us">send your feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much for a small N'Dama cow?</span>
+                        <span>How much does a small N'Dama cow need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rather towards 40 grams a day by the general guide, or as your vet advises. Salt as well.</p>
+                        <p>The general guide starts at 40 grams a day for adult cattle, and a vet can adjust it to her weight. Salt is given as well.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a herder on the move use it?</span>
+                        <span>Can a herder on the move use the powder?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In a small dry trough in the evening, yes. A block may be handier, so compare.</p>
+                        <p>Yes, in a small dry trough at the evening resting place. A mineral block may be easier to carry, so compare both.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>There's a lick already. Do I need more?</span>
+                        <span>My animals already have a lick. Do they need more minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Add it up first. A mineral mixture supplier in Yamoussoukro should count everything into one belly.</p>
+                        <p>Check the lick's composition first. A mineral mixture supplier in Yamoussoukro should count nutrients from the lick, feed and supplement together.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for twenty cows a month?</span>
+                        <span>How much is needed for twenty cows in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Yamoussoukro.</p>
+                        <p>About 24 to 30 kilos by the general guide of 40 to 50 grams a day. Contact us as a mineral mixture exporter in Yamoussoukro for pack options.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much for a small N'Dama cow?",
+      "name": "How much does a small N'Dama cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rather towards 40 grams a day by the general guide, or as your vet advises. Salt as well."
+        "text": "The general guide starts at 40 grams a day for adult cattle, and a vet can adjust it to her weight. Salt is given as well."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a herder on the move use it?",
+      "name": "Can a herder on the move use the powder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a small dry trough in the evening, yes. A block may be handier, so compare."
+        "text": "Yes, in a small dry trough at the evening resting place. A mineral block may be easier to carry, so compare both."
       }
     },
     {
       "@type": "Question",
-      "name": "There's a lick already. Do I need more?",
+      "name": "My animals already have a lick. Do they need more minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add it up first. A mineral mixture supplier in Yamoussoukro should count everything into one belly."
+        "text": "Check the lick's composition first. A mineral mixture supplier in Yamoussoukro should count nutrients from the lick, feed and supplement together."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for twenty cows a month?",
+      "name": "How much is needed for twenty cows in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Yamoussoukro."
+        "text": "About 24 to 30 kilos by the general guide of 40 to 50 grams a day. Contact us as a mineral mixture exporter in Yamoussoukro for pack options."
       }
     }
   ]

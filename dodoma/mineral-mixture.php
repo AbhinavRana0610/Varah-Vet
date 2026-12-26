@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Dodoma | Varah Healthcare";
-  $description = "Mineral mixture from India for Dodoma cattle, goat and sheep keepers, dairies, agrovet shops and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Dodoma cattle, goat and sheep keepers, dairies and importers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Dodoma,Mineral Mixture supplier in Dodoma,Mineral Mixture exporter in Dodoma,Third party manufacturing of mineral mixture in Dodoma,Private label mineral mixture in Dodoma";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Dodoma</h1>
-                    <p class="vpro-product-subtitle">Red Handprints on a Rock, Older Than Anyone Can Say</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Sheep on Dry Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>North of here, at Kondoa, people painted antelopes and dancers on the cliffs, in ochre: ground stone, fat and patience. A pinch of mineral, rubbed in well, has lasted for thousands of years. For cattle, goat and sheep keepers, dairies, shops and importers that need a mineral mixture manufacturer in Dodoma, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Dry grass and cereal stover can fill an animal without supplying enough phosphorus, zinc or vitamins. A measured mineral product may close part of this gap when basic feed and water are available. For cattle, goat and sheep keepers, dairies, shops and importers that need a mineral mixture manufacturer in Dodoma, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For dry grass, stover, bran, cake and browse</li>
+                            <li><i class="fas fa-check"></i> For dry grass, stover, bran, oilseed cake and browse</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> In 1 to 20 kg packs, for a yard or a boma</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for small farms and herds</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Mixing Ochre</h2>
-                    <p class="vpro-science-desc">Thumb and stone.</p>
+                    <h2 class="vpro-science-title">Common Mineral Gaps on Dry Range</h2>
+                    <p class="vpro-science-desc">Confirm them with a vet or feed test.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stone</h3>
-                                <p>Minerals, finely ground.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Low intake can reduce appetite, growth, milk and fertility.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fat</h3>
-                                <p>Moist feed. It holds the powder.</p>
+                                <h3>Zinc</h3>
+                                <p>Shortage may affect skin, hooves and healing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hand</h3>
-                                <p>Yours. Once a day.</p>
+                                <h3>Sodium</h3>
+                                <p>Salt is a separate need and can be offered beside the mixture.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Grind,<br>Blend, Press</h2>
+      <h2>Daily Mineral<br>Feeding</h2>
       <p>
-        Leave a print.
+        Give a measured amount to each group.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Grind</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          We have done that.
+          Group pregnant, milking, growing and dry animals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Blend</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Into bran or moist cake.
+          Blend the correct weight into bran, cake or moist feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Press</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          The day's mark on the wall.
+          Check that weaker animals also reach the trough.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Cattle Chew Bones</h2>
-                <p>If you see cows picking up old bones and chewing them, that's a message. Often phosphorus is lacking, as in much of the dry grassland of Africa. It's a dangerous habit too, for bones can carry botulism. A mineral mixture manufacturer in Dodoma's market can offer phosphorus, along with calcium and zinc. Have a vet look first, vaccinate if advised, and collect the bones.</p>
-                <p>The mixture holds 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in a kilo, plus vitamins and lactobacillus. General amounts are 40 to 50 grams a day for an adult cow and 20 to 25 for a calf, goat or sheep. Small goats get less, by weight.</p>
-                <p>Salt isn't the same. Herders bring cattle to natural licks and salty soils, and that's good for sodium, though it supplies little phosphorus. Offer both, separately.</p>
-                <p>With two hundred zebu, daily feeding by hand is hard work. Start with the cows in calf, those in milk and the young stock. A covered trough at the watering place helps, if someone sees to it that the strong ones don't take everything.</p>
-                <p>Sheep only after the copper's been calculated. And hens need their own minerals.</p>
-                <p>Paint the wall. Mix red earth with a little water in a bowl, and choose a smooth wall by the kraal. From today everyone who gives the minerals presses a hand on it, one per day, in a row. That's it, that's the whole system. After a week there are seven hands. Or five, and then there's a gap in the row that anybody can see from the path, and no excuse is as red as that. Next, dip a finger in and draw the cows above it, the way they look now: ribs showing, coat rough, one with a bone in her mouth. Draw honestly, it needn't be pretty, the people at Kondoa couldn't do hooves either. After thirty hands draw them again beside it. Has anything changed? Perhaps the bone's gone. It may be that nothing has, and in that case you go to the vet with your wall in your head and say: thirty days, no gaps, no difference. That's worth more than any I think so. After ninety hands the row reaches the gate, small hands and big ones, one with a finger missing, one very high up from someone who was sitting on somebody's shoulders. The rains will wash it off some day. Or not. You never know, with ochre.</p>
-                <p>For cows in milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Give mineral mixture and press your hand on the wall. Wash it? Later.</p>
+                <h2>Supplying Minerals to Range Cattle and Household Herds</h2>
+                <p>Cattle that chew bones may be short of phosphorus. The habit is dangerous, because old bones and carcasses can contain the toxin that causes botulism. A mineral mixture manufacturer in Dodoma's market should advise owners to remove bones, ask a vet about vaccination and check the ration. Phosphorus can then be supplied in a measured form.</p>
+                <p>Our product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day. Calves, sheep and goats receive 20 to 25 grams. The label, body size and minerals already present in other feed should guide the final amount.</p>
+                <p>Natural salt licks and salty soils mainly supply sodium. They seldom provide enough phosphorus or zinc for growth and milk production, especially when animals eat mainly old grass and stover. Common salt has the same limitation. It can be offered separately with plenty of clean water, but it should not be counted as a complete mineral product.</p>
+                <p>Hand feeding a large zebu herd every day may not be practical. Begin with pregnant cows, milking cows and growing animals, which usually have the highest need. A covered trough at a regular resting or watering place can help. Provide enough space so that dominant animals do not take most of the mineral. Weigh what is used each week and divide it by the number of animals to check the real intake.</p>
+                <p>Dairy cows need a separate plan before calving. A mineral rich in calcium is often unsuitable in the last weeks of pregnancy, so ask a veterinarian or nutritionist about the dry-cow ration. After calving, compare the mixture with dairy meal, limestone and any calcium liquid already in use.</p>
+                <p>Sheep should receive the product only after total copper intake has been checked. Poultry need their own minerals and must not be given this mixture. If an animal gains access to a full bag, remove it, provide water and roughage and contact a veterinarian, even when it still appears normal.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. Daily mineral mixture is most useful when animals have enough roughage, protein and water to benefit from it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For dry grass, stover and browse</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Dodoma</h2>
-                <p>To a mineral mixture supplier in Dodoma say how many cows in calf, in milk and growing, what they graze, and whether they chew bones.</p>
-                <p>Shops could sell a measure marked at 50 grams along with it. Mineral mixture by the handful varies as much as hands do.</p>
-                <p>Order before the dry season, and store it dry and closed.</p>
-                <p>Further along the cliff:</p>
+                <p>Tell us how many pregnant, milking and growing animals you have, what they graze and which feeds you buy. A mineral mixture supplier in Dodoma can calculate the monthly quantity from these numbers.</p>
+                <p>Provide a measuring scoop that has been checked with a scale. Mineral mixture given by hand can vary widely from one person to another.</p>
+                <p>Store the closed bag on a pallet in a dry, shaded place.</p>
+                <p>Products to use with a mineral plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives can put <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own handprint on the pack</a>.</p>
+                <p>Cooperatives can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Dodoma</h2>
-                <p>Bacteria, minerals, species and label are checked by the importer. If you need a mineral mixture exporter in Dodoma, tell us herd groups and months.</p>
-                <p>The route's described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many hands so far? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Minerals, vitamins, bacterial culture, species and label are checked by the importer. If you need a mineral mixture exporter in Dodoma, send the pack size and the quantity required before each season.</p>
+                <p>Transport arrangements are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a monthly calculation, <a href="../contact-us.php" title="Contact Us">send your herd numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Give it daily for at least a month or two and keep a record. Contact us as a mineral mixture exporter in Dodoma, and see a vet if nothing changes.</p>
+                        <p>Allow at least one to two months of regular feeding and keep records. Contact us as a mineral mixture exporter in Dodoma for product data, and see a vet if nothing changes.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "How long before I see a difference?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Give it daily for at least a month or two and keep a record. Contact us as a mineral mixture exporter in Dodoma, and see a vet if nothing changes."
+        "text": "Allow at least one to two months of regular feeding and keep records. Contact us as a mineral mixture exporter in Dodoma for product data, and see a vet if nothing changes."
       }
     }
   ]

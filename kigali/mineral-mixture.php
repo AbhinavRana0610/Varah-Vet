@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Kigali | Varah Healthcare";
-  $description = "Mineral mixture from India for Kigali agrovet shops, dairy, cattle, goat and sheep keepers and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Kigali agrovet shops, dairy, goat and sheep keepers and importers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Kigali,Mineral Mixture supplier in Kigali,Mineral Mixture exporter in Kigali,Third party manufacturing of mineral mixture in Kigali,Private label mineral mixture in Kigali";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Kigali</h1>
-                    <p class="vpro-product-subtitle">Black, White, Red Zigzags, and the Paint Holds Because of Ash</p>
+                    <p class="vpro-product-subtitle">Daily Calcium, Phosphorus, Zinc and Vitamins for Stall-Fed Cows, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>On wooden boards women shape fine ridges with their fingers, from cow dung and ash, straight as rulers. When it has dried they're painted with earth colours: white from kaolin, red from clay, black from burnt aloe. A cow helped to make every picture. For agrovet shops, dairy, cattle, goat and sheep keepers and importers that need a mineral mixture manufacturer in Kigali, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Acid, intensively farmed soils on many Rwandan hills can produce forage with limited mineral content. Stall-fed animals also have little choice in what they eat, so the ration should be checked for gaps. For agrovet shops, dairy, cattle, goat and sheep keepers and importers that need a mineral mixture manufacturer in Kigali, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and sheep by label</li>
                             <li><i class="fas fa-check"></i> For napier, tree leaves, bean haulms and bran</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Fine lines, exactly drawn</li>
+                            <li><i class="fas fa-check"></i> Small daily amounts measured with a scoop or scale</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Board</h2>
-                    <p class="vpro-science-desc">Do not touch, wet.</p>
+                    <h2 class="vpro-science-title">What the Main Nutrients Do</h2>
+                    <p class="vpro-science-desc">Balance matters more than one high figure.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>White</h3>
-                                <p>Calcium, for bone and milk.</p>
+                                <h3>Calcium</h3>
+                                <p>Supports bones and milk production.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Red</h3>
-                                <p>Phosphorus, for growth and heat.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Supports bones, appetite, energy use and fertility.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Black</h3>
-                                <p>Zinc and others, in thin lines.</p>
+                                <h3>Zinc</h3>
+                                <p>Supports skin, hooves, healing and normal growth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sketch,<br>Shape, Paint</h2>
+      <h2>Work Out the<br>Daily Amount</h2>
       <p>
-        With a steady finger.
+        Include every mineral source in the ration.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sketch</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          What does the fodder give?
+          Check the labels of dairy meal, salt and other supplements.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shape</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Weigh the amount exactly.
+          Measure the mixture for the species and size of animal.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Paint</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          A thin line, every day.
+          Blend it into a small portion of bran or moist fodder.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Thin Lines Make the Picture</h2>
-                <p>The soils on many hills are acid and tired, and what's missing in the soil is missing in the napier as well. A mineral mixture manufacturer in Kigali's market can't lime your field. It can help the cow get in grams what the kilos don't contain.</p>
-                <p>White on its own isn't a picture. Anyone who gives just lime has calcium but no phosphorus, and she still won't come in heat. Anyone who gives just salt has sodium. It's the mixture and the proportions that count.</p>
-                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. Adult cattle usually get 40 to 50 grams a day, calves, goats and sheep 20 to 25. What the label says is what goes, and dairy meal with added minerals has to be subtracted.</p>
-                <p>On acid soils your manure's worth its weight in gold. Spread it, along with lime on the advice of the extension officer. Then after some years the grass brings more with it.</p>
-                <p>With sheep, check copper. Hens and pigs need different mixtures.</p>
-                <p>Paint the cow's board. Take a wooden board or thick cardboard and draw the outline of your cow on it. Then mix three colours, if you like with clay, ash and lime. White goes wherever there's calcium: bones, teeth, and a broad stream out of the udder. Red for phosphorus, on the bones too, and round the womb. Black for zinc, thin, on the hooves, on the skin, along the teats. Now the artist's told: you've only got as much of each colour as there was in yesterday's trough. So work it out. Napier, forty kilos, that's a fair bit of white. Red? One blob. It's enough for two legs. The womb stays pale. Black? A line on one hoof. The cow's standing there half painted, and everyone finds that uncomfortable, as if somebody had stopped in the middle. What would finish the picture? Bran would bring a bit more red. The mixture brings all three, in thin lines, fifty grams, weighed out. Dip your finger in and paint the rest, slowly, zigzag if you want. Then hang the board above the trough and write the spoon measure under it. If somebody forgets a day they've got to scratch off a line with their fingernail. By the end of the month you can see how honest you were. The women who make the real pictures say that it's not about the big surfaces. Anyone can do those. A crooked ridge you can see from the road.</p>
-                <p>For the milk picture there's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for goats <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is the thin line. Which spot is still pale?</p>
+                <h2>Mineral Balance on Farms With Limited Land</h2>
+                <p>Repeated cutting removes nutrients from fodder plots. When manure is not returned to the same land, grass may gradually supply less phosphorus and other minerals. A mineral mixture manufacturer in Kigali's market can offer a product for the animal's ration, while soil tests, manure and correctly applied lime improve the field. Both parts deserve attention. Extension officers can advise on soil sampling and on the correct amount of lime for the plot.</p>
+                <p>Our mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram. Vitamins and lactobacillus are included. The general guide is 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats. The label and the complete ration decide the final amount.</p>
+                <p>Limestone supplies calcium but no useful amount of phosphorus. Table salt supplies sodium and chloride. Neither can do the work of a balanced mineral product. On the other hand, farms that already feed a fortified dairy meal may need less than the general amount. Compare the figures per day before adding another source.</p>
+                <p>The powder is easy to lose when it is scattered over a full trough of long grass. Mix it into a small quantity of bran or damp chopped fodder and offer that portion first. Each animal should have enough space to eat. A calibrated scoop is more reliable than a handful and helps different family members give the same dose.</p>
+                <p>One kilogram can last an adult cow for about three weeks at the usual guide amount. This simple calculation helps a shop recommend the correct size and tells the farmer when to return. If the pack finishes much earlier, check the scoop. If it lasts for months, the animal is probably receiving too little. Writing the opening date on the pack makes this easy to check.</p>
+                <p>Dry cows close to calving need individual advice, because a product with a high calcium content is often unsuitable at that stage. Sheep need a copper check before use. Poultry must receive minerals designed for birds. Animals with bone pain, repeated infertility or poor growth should be examined by a vet.</p>
+                <p>Milking cows are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, rumen care under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture works best in small, regular amounts as part of a ration with enough fodder and clean water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For napier, tree leaves and by-product rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Kigali</h2>
-                <p>Tell a mineral mixture supplier in Kigali your fodder, your dairy meal label, how many cows, goats and sheep there are, and the usual pack in your shop.</p>
-                <p>One kilo lasts one cow about three weeks. Mineral mixture in this size sells best on the day the milk money's paid.</p>
-                <p>Clear up packing material before you order.</p>
-                <p>More colours:</p>
+                <p>Send the number of cows, goats and sheep, the main fodder and the label of any dairy meal. A mineral mixture supplier in Kigali can then calculate the likely monthly use.</p>
+                <p>One-kilo packs are convenient for many households, while co-operatives may choose larger units. Mineral mixture should stay in its original labelled pack until it is used.</p>
+                <p>Ask about permitted packaging before the final size is selected.</p>
+                <p>Plan these products together:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives can put <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own zigzag on the bag</a>.</p>
+                <p>Co-operatives can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Kigali</h2>
-                <p>Levels, culture, species, label and packing are the importer's to check. If you need a mineral mixture exporter in Kigali, send size, volume and season.</p>
-                <p>The picture gets a frame at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many lines were scratched off? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Nutrient levels, bacterial culture, species, label and pack material are checked by the importer. Companies that need a mineral mixture exporter in Kigali should provide the pack size, yearly volume and main season of demand.</p>
+                <p>Order documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help with quantities, <a href="../contact-us.php" title="Contact Us">send your calculation</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I just give lime?</span>
+                        <span>Can feed limestone replace a mineral mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Lime brings calcium but no phosphorus and hardly any zinc. A mineral mixture supplier in Kigali should show you the difference.</p>
+                        <p>No. It supplies calcium but almost no phosphorus or zinc. A mineral mixture supplier in Kigali should show the difference on both labels. Builder's lime must never be fed.</p>
                     </div>
                 </div>
 
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I need it if I feed dairy meal?</span>
+                        <span>Is a mineral needed beside dairy meal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps less of it or none. Compare both labels first.</p>
+                        <p>It may be needed in a smaller amount or not at all. Compare the daily nutrients supplied by both products first.</p>
                     </div>
                 </div>
 
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I just give lime?",
+      "name": "Can feed limestone replace a mineral mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lime brings calcium but no phosphorus and hardly any zinc. A mineral mixture supplier in Kigali should show you the difference."
+        "text": "No. It supplies calcium but almost no phosphorus or zinc. A mineral mixture supplier in Kigali should show the difference on both labels. Builder's lime must never be fed."
       }
     },
     {
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "Do I need it if I feed dairy meal?",
+      "name": "Is a mineral needed beside dairy meal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps less of it or none. Compare both labels first."
+        "text": "It may be needed in a smaller amount or not at all. Compare the daily nutrients supplied by both products first."
       }
     },
     {

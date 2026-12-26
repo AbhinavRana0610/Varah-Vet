@@ -1,4 +1,4 @@
-<?php $page_title = "Animal Feed Supplements Yamoussoukro | Varah";
+<?php $page_title = "Animal Feed Supplements in Yamoussoukro | Varah";
   $description = "Animal feed supplements supplier in Yamoussoukro: Varah Healthcare, India, makes cattle, sheep, goat and poultry items for importers, mills and farms.";
   $keyword = "Animal feed supplements manufacturer in Yamoussoukro,Animal feed supplements supplier in Yamoussoukro,Animal feed supplements exporter in Yamoussoukro,Third party manufacturing of animal feed supplements in Yamoussoukro,Private label animal feed supplements in Yamoussoukro,Veterinary feed supplements Yamoussoukro";
   include('header.php'); ?>
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Yamoussoukro</h1>
-                    <p class="vpro-product-subtitle">The Avenues Have Eight Lanes and Ten Thousand Street Lamps, They Were Built for a City That Was Still to Come, and in the Evening a Boy Rides Down the Middle on His Bicycle</p>
+                    <p class="vpro-product-subtitle">Cattle, Sheep, Goat and Poultry Supplements for Central Côte d'Ivoire</p>
 
                     <div class="vpro-product-features">
-                        <p>No hands. It's bright as day, not a car anywhere. Behind the last lamp there's grass, and goats, and it smells of rain. The president who came from this village had it all drawn up big, so nobody'd have to dig it up again. The electricity bill comes every month, though, for each of the lamps. For importers, feed mills and farms that need an animal feed supplements manufacturer in Yamoussoukro, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Yamoussoukro lies in the centre of Côte d'Ivoire, between the port of Abidjan and the livestock and cotton areas further north. Dealers in the city can serve poultry farms, village flocks and cattle owners from one location. For importers, feed mills and farms that need an animal feed supplements manufacturer in Yamoussoukro, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and market dealers</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairy starts and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Light where somebody's riding</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairy cows and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with local rules checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Pack sizes matched to herd and flock size</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Lamps With No Hands</h2>
-                    <p class="vpro-science-desc">Where's everybody?</p>
+                    <h2 class="vpro-science-title">Feeds Available in the Region</h2>
+                    <p class="vpro-science-desc">Each ingredient has a benefit and a limit.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Eight Lanes</h3>
-                                <p>A plan bigger than the herd. It costs.</p>
+                                <h3>Cottonseed Cake</h3>
+                                <p>A protein source for adult ruminants, used in controlled amounts.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bicycle</h3>
-                                <p>What you've really got: animals, feed, money.</p>
+                                <h3>Cassava and Yam Peel</h3>
+                                <p>Energy feeds that need careful drying and a protein partner.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The One Lamp</h3>
-                                <p>A supplement, just where you're riding.</p>
+                                <h3>Rice and Maize Bran</h3>
+                                <p>Useful when fresh, but quick to spoil in warm stores.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count,<br>Light, Widen</h2>
+      <h2>Decide What the<br>Farm Really Needs</h2>
       <p>
-        One lane first.
+        Base the order on today's animals and not on future plans.
       </p>
     </div>
 
@@ -154,7 +154,7 @@
         </div>
         <h3>Step 1: Count</h3>
         <p>
-          Start from the animals you have today.
+          Write down species, ages and numbers.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Light</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Fix the darkest spot in their feeding.
+          List the feeds and the nutrients they already provide.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Widen</h3>
+        <h3>Step 3: Buy</h3>
         <p>
-          Buy more only when the herd's grown.
+          Choose the smallest suitable range and review its use.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Lanes Do You Need?</h2>
-                <p>Twelve sheep, and somebody's selling the owner nine products in twenty-kilo buckets. An animal feed supplements manufacturer in Yamoussoukro's market would rather put up one lamp in the right place. Where's it darkest? For sheep fattened for the feast it's mostly the change of feed and worms. For cattle from the north the dry season, thin straw, no phosphorus. For layers heat and maize that's gone musty.</p>
-                <p>What's there already? Cottonseed cake, groundnut hay, cassava peel, cocoa pod husks in small amounts, rice bran, brewers grains. That feeds. A supplement only lights up what's lacking in it.</p>
-                <p>A small bag's dearer per kilo, but there's nothing left over that goes hard by August. If several of you order it's cheaper for all.</p>
-                <p>Vaccines come before that: Newcastle, plague of small ruminants, pasteurellosis, by the veterinary service's plan.</p>
-                <p>What needs a permit there the importer asks at the ministry. We hold none and don't say we do.</p>
-                <p>Pigs, rabbits, horses, fish: not on our labels.</p>
-                <p>No hands! The uncle's built an avenue across the yard, eight lanes, with eleven lamps, all of them on, the meter's humming like a bee. There's one sheep standing on it, that's the nephew with a wool hat, he's blinking. He'd like to know where the food is. There'll be hundreds of you one day! says the uncle. The grandmother pulls out ten plugs. Dark. Then she carries the one that's left to where the nephew's been stumbling every evening, by the trough. Now one can see: there's peel in it, straw, and nothing else. The girl counts sheep. One. The vet looks at his eyelids and what he's left behind him, writes something on her hand: worm medicine, a handful of cake, and one spoon a day from this bag, the small one. Next year there are four. They move the lamp a bit. The uncle rides round it with no hands. When the students were cramming for their exams and had no light at home they used to sit on the kerb on that avenue, one under each lamp, with books on their knees, as far as you could see. An engineer from the electricity company was supposed to work out which of them could be switched off. He drove along at night with his list. At the end he handed it in. There wasn't a cross on it. All in use, he'd written.</p>
-                <p>One lamp: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements belong where you're riding. Where's it dark at yours?</p>
+                <h2>Matching Supplements to Farms in the Centre of the Country</h2>
+                <p>A keeper with twelve sheep does not need nine different buckets. An animal feed supplements manufacturer in Yamoussoukro's market should help dealers match the offer to the size of the farm. Sheep prepared for a feast may need worm control and a careful feed change. Layers often need better limestone or cooler water, while grazing cattle may be short of phosphorus in the dry season.</p>
+                <p>Farmers can choose from cottonseed cake, groundnut hay, cassava peel, brewers' grains, rice bran and maize. These feeds supply most of the energy and protein. Supplements fill smaller gaps in minerals, vitamins or gut support. It is worth writing the full ration on paper before buying, because two products may contain the same nutrient under different names.</p>
+                <p>The central region usually has two rainy periods, with a drier spell between them and a longer dry season around the turn of the year. Feed stores must cope with both humidity and dusty wind. Keep powders sealed, raise sacks above the floor and leave room for air to move. Sell older batches first.</p>
+                <p>Prevention has to be organised with the veterinary service. Newcastle disease, PPR and pasteurellosis cannot be controlled with vitamins, and vaccination dates differ by species and area. Dealers can support good practice by reminding customers about these visits. Any unusual number of deaths should be reported before animals or feed leave the farm.</p>
+                <p>Import approval is a matter for the authorised company in Côte d'Ivoire. It checks registration, ingredients, documents and French label text with the responsible ministry. Varah provides technical information for that work. We do not claim an Ivorian registration, and buyers should ask the importer for proof before they advertise a product as authorised.</p>
+                <p>Pack choice affects both price and waste. A large bucket may cost less per kilo, but it can absorb moisture when only a few animals are fed. Small sealed packs suit household flocks. Cooperatives can combine their orders and still distribute individual packs with complete directions, which is safer than filling unlabelled bags from an open sack.</p>
+                <p>For a closer comparison, open <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements deserve a place on the shelf when staff can name the animal, the reason, the daily amount and the date for checking the result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Yamoussoukro</h2>
-                <p>Species, head, feed on hand, purse: an animal feed supplements supplier in Yamoussoukro looks for the darkest place with those. Then the importer.</p>
-                <p>Dealers from Bouaké and Abidjan pass through here. Animal feed supplements could be shared out at that crossroads, in small packs.</p>
-                <p>Off the floor, dry, shut in the rains.</p>
-                <p>Along the same avenue:</p>
+                <p>Send species, head count, feeds on hand and expected budget. An animal feed supplements supplier in Yamoussoukro can use them to suggest a compact selection for your importer to review.</p>
+                <p>The city is well placed for dealers who travel towards Bouaké, Daloa or Abidjan. Animal feed supplements for these routes should be packed in cartons that can be divided without opening the inner packs.</p>
+                <p>Request French directions that also show the measure in a drawing.</p>
+                <p>Sections to read next:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your name on the lamp post: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Dealers can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">supplements under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Yamoussoukro</h2>
-                <p>All goods are made at one site in India and tested by batch. If you need an animal feed supplements exporter in Yamoussoukro, start small, with one item, so the importer only has one file to open.</p>
-                <p>Down the middle: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>No hands? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production takes place at our site in India, and each batch is tested. If you need an animal feed supplements exporter in Yamoussoukro, begin with a short list so that the importer can prepare complete files.</p>
+                <p>The document sequence is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To describe your customers and quantities, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I've got twelve sheep. What makes sense?</span>
+                        <span>What does a flock of twelve sheep need first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Good feed, water, vaccines, worm control and one small mineral. Hardly more.</p>
+                        <p>Good roughage, clean water, vaccination, worm control by advice and a suitable mineral. Other products should have a specific reason.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you sell large buckets only?</span>
+                        <span>Are only large buckets available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, small packs too. An animal feed supplements supplier in Yamoussoukro should suit the pack to the flock.</p>
+                        <p>No, smaller packs can be planned as well. An animal feed supplements supplier in Yamoussoukro should match the pack to the size of the flock.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a price?</span>
+                        <span>What information is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Yamoussoukro with those.</p>
+                        <p>Species, product, volume, pack and importer. Contact us as an animal feed supplements exporter in Yamoussoukro with these details.</p>
                     </div>
                 </div>
             </div>
@@ -322,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "I've got twelve sheep. What makes sense?",
+      "name": "What does a flock of twelve sheep need first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Good feed, water, vaccines, worm control and one small mineral. Hardly more."
+        "text": "Good roughage, clean water, vaccination, worm control by advice and a suitable mineral. Other products should have a specific reason."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you sell large buckets only?",
+      "name": "Are only large buckets available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, small packs too. An animal feed supplements supplier in Yamoussoukro should suit the pack to the flock."
+        "text": "No, smaller packs can be planned as well. An animal feed supplements supplier in Yamoussoukro should match the pack to the size of the flock."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a price?",
+      "name": "What information is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Yamoussoukro with those."
+        "text": "Species, product, volume, pack and importer. Contact us as an animal feed supplements exporter in Yamoussoukro with these details."
       }
     }
   ]

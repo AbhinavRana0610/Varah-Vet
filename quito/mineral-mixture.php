@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Quito | Varah Healthcare";
-  $description = "Mineral mixture from India for Quito dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus, calcium, zinc.";
+  $description = "Mineral mixture for Quito dairies, cooperatives, mills and livestock farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Quito,Mineral Mixture supplier in Quito,Mineral Mixture exporter in Quito,Third party manufacturing of mineral mixture in Quito,Private label mineral mixture in Quito";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Quito</h1>
-                    <p class="vpro-product-subtitle">Once a Year There Is a Soup With Twelve Grains in It, and Each One Has to Be Soaked, Peeled and Cooked by Itself</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus and Zinc for Andean Pasture and Mixed Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Broad beans, maize, lupins, lentils, peas, chickpeas, and so on till you've got twelve. The lupins have to lie in running water for five days, or they're bitter and poisonous. The beans get slipped out of their skins, one at a time, the whole family's sitting round the table. Only at the very end do they all meet in one pot. If one's missing the grandmother tastes it. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Quito, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Volcanic soils around Quito may contain phosphorus that plants can absorb only in small amounts. Kikuyu, ryegrass, clover and by-products then create different mineral balances on each farm. For dairies, livestock farms, cooperatives, mills and importers that need a mineral mixture manufacturer in Quito, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a mixture made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For kikuyu, ryegrass, clover, silage, bran and banana</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Twelve in the pot, each in its measure</li>
+                            <li><i class="fas fa-check"></i> For kikuyu, ryegrass, clover, silage and banana diets</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg</li>
+                            <li><i class="fas fa-check"></i> For milking parlours and covered pasture troughs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Kitchen Table</h2>
-                    <p class="vpro-science-desc">Peel, please.</p>
+                    <h2 class="vpro-science-title">Major and Trace Minerals</h2>
+                    <p class="vpro-science-desc">Both shortage and excess can affect health.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Beans</h3>
-                                <p>Calcium, phosphorus. By the handful.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Needed for energy use, bone and fertility, but often tied up in volcanic soil.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small Grains</h3>
-                                <p>Zinc, copper, iodine. By the pinch.</p>
+                                <h3>Zinc</h3>
+                                <p>Supports skin, hooves and normal immune function.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lupin</h3>
-                                <p>Too much is bitter. Treat with care.</p>
+                                <h3>Iodine and Copper</h3>
+                                <p>Check actual levels before deciding on any addition.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sort,<br>Measure, Join</h2>
+      <h2>Calculate the<br>Daily Amount</h2>
       <p>
-        Only at the end.
+        Count all sources once, not twice.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sort</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          See which grains the feed has.
+          Review forage, soil or blood results with an adviser.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Weigh what is still lacking.
+          Include minerals already supplied by concentrate and salt.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Join</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Mix evenly, serve every day.
+          Give the remaining need evenly and monitor intake.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which of the Twelve Is Missing?</h2>
-                <p>In the soil here one's nearly always missing, though it's in there. A mineral mixture manufacturer in Quito's market explains that: young volcanic soils have phosphorus, but they grip it so tightly that the grass gets hardly any. And iodine's been washed out of the mountains for ever, people used to have goitres, and calves were born with them.</p>
-                <p>You notice it by cows that take five months to come back on heat, by licking, by dull coats, by stiff legs. Then samples: grass, soil, blood, by way of your vet.</p>
-                <p>Ours has got 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a general guide 40 to 50 grams a day go to adult cattle, 20 to 25 to calves, goats, sheep. If you're after iodine or selenium look at the specification for what's in it, and don't assume.</p>
-                <p>Mix it in the concentrate or a bit of damp bran at milking. In the lowlands, a roofed trough, for it rains nearly every day.</p>
-                <p>Concentrates often have some of it in already. Add up. For sheep, copper.</p>
-                <p>Not for guinea pigs, poultry, pigs.</p>
-                <p>Peel. Round the table sit eight people, and in front of them stand twelve bowls. The uncle's responsible for lupins, and has decided that five days in the stream is exaggerated. One evening's enough. He pops one in his mouth. His whole face shuts. That's copper, says the vet, for a sheep, and pushes a glass of water across to him. Calcium's easy, broad beans, the clover's brought plenty. Phosphorus: the bowl's got a lid on, screwed down tight, that's the volcano. The nephew's pulling, the girl's pulling, no chance. So another one's got to be brought from outside. Zinc: seven tiny peas, one rolls under the cupboard, and the entire family lie on the floor. Iodine: empty. Who should have thought of that? Everybody looks at the ceiling. It gets written on the list, for the vet, with a question mark. Then into the pot, one after another, stir from the bottom, so that every plate gets every grain. The grandmother tastes it. She doesn't say anything. She looks at the bowl that's got the question mark. Then she nods, since it's an honest soup. They say the twelve stand for the apostles, or for the months, according to who you're asking. You cook a big pot, and carry it over to the neighbours, and they carry theirs to you, and all through the street people are walking with hot pots, past each other, and in every one it tastes a little different.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Bananas: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture isn't complete because it says so. Which bowl's got a question mark at your place?</p>
+                <h2>Minerals for Volcanic Soils and Highland Herds</h2>
+                <p>Phosphorus can be present in the soil and still be scarce in the grass. A mineral mixture manufacturer in Quito's market should explain this difference to farmers on volcanic land. The soil binds part of the nutrient, so a total soil value may not show what cattle receive. Forage analysis gives a better picture of the diet.</p>
+                <p>Slow return to heat, stiff movement or a dull coat can have several explanations. Low energy, disease, copper problems and poor heat detection must be considered beside phosphorus. A veterinarian can choose blood or other tests. Correcting one mineral without checking the full ration may leave the main cause unchanged. Good records of calving, heat and service dates make the investigation much easier.</p>
+                <p>The mixture supplied by Varah contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. General use is 40 to 50 grams a day for adult cattle, with 20 to 25 grams for calves, sheep and goats. The final amount should fit the feed analysis and product label.</p>
+                <p>Iodine shortage has long been known in mountain regions, but it should not be assumed on every farm. Check the declared composition when iodine, selenium, cobalt or copper is a particular concern. A custom formula can be discussed when test results support it. Sheep always require a full copper calculation before use.</p>
+                <p>In milking parlours, the daily portion can be mixed into concentrate or slightly damp bran. Beef cattle in rainy lowlands need a roofed trough and a salt ratio set by an adviser. Weigh leftovers and divide use by the number of animals. This shows whether the group is eating too little or too much. Clean old, hardened residue from the trough before each refill.</p>
+                <p>Dry cows close to calving need their own ration, because extra calcium at that time can be unhelpful. Poultry use a different mineral feed, and this ruminant mixture must not be mixed into it. Store opened bags in a closed drum, especially where fog and rain keep the shed damp.</p>
+                <p>Continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk production, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for changing rations and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. A mineral mixture should correct a measured shortage and remain easy to feed at every milking or trough visit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For volcanic soils and highland grass</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Quito</h2>
-                <p>Send a grass analysis, or say honestly that there isn't one. A mineral mixture supplier in Quito asks for the concentrate's label, altitude, species, head.</p>
-                <p>Co-ops hand it out with the milk money. Mineral mixture in one-kilo bags lasts a cow three weeks, that's easy to remember.</p>
-                <p>Dry, off the ground, shut.</p>
-                <p>More bowls:</p>
+                <p>Forage results, concentrate labels and herd size allow a useful recommendation. A mineral mixture supplier in Quito can compare those values and calculate the monthly requirement.</p>
+                <p>A cooperative with two hundred cows at 45 grams each would use about 270 kilograms in thirty days. Mineral mixture orders can be planned from that figure and adjusted for the actual ration.</p>
+                <p>Keep one clean scoop with each open container.</p>
+                <p>Related products for the ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops could cook <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a soup of their own</a>.</p>
+                <p>Feed mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom highland mineral</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Quito</h2>
-                <p>Composition, culture, vitamins, copper, registration: the importer shows it to the agency. If you need a mineral mixture exporter in Quito, tell us what your soil's locking up.</p>
-                <p>Carry a pot over to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Bitter? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Tell the mineral mixture exporter in Quito whether trace elements beyond the standard list are required. Any change to the formula must be tested and reviewed by the importer before labels are prepared.</p>
+                <p>Details of transport are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Have a forage analysis from your farm? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there iodine in the mixture?</span>
+                        <span>Does the mixture contain iodine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at the specification for the ordered batch. If you need a certain amount say so beforehand.</p>
+                        <p>Check the specification for the batch you plan to order. Tell us in advance if your adviser requires a declared iodine level.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do cows here come on heat so late?</span>
+                        <span>Why do some cows come into heat late?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often energy and phosphorus are short, sometimes the uterus is ill. Your vet can tell.</p>
+                        <p>Low energy, low phosphorus, uterine disease and missed heats are possible reasons. Ask a vet to examine the cow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I mix it in with salt?</span>
+                        <span>Can the product be mixed with salt?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with an adviser's amounts. A mineral mixture supplier in Quito should give you a table.</p>
+                        <p>Yes, in a ratio set by an adviser. A mineral mixture supplier in Quito should provide the nutrient values needed for that calculation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a co-op with two hundred cows?</span>
+                        <span>Is it suitable for poultry feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 270 kilos a month at 45 grams each. Contact us as a mineral mixture exporter in Quito for packs.</p>
+                        <p>No, it is made for ruminants. Ask a mineral mixture exporter in Quito for the species directions on the label.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there iodine in the mixture?",
+      "name": "Does the mixture contain iodine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at the specification for the ordered batch. If you need a certain amount say so beforehand."
+        "text": "Check the specification for the batch you plan to order. Tell us in advance if your adviser requires a declared iodine level."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do cows here come on heat so late?",
+      "name": "Why do some cows come into heat late?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often energy and phosphorus are short, sometimes the uterus is ill. Your vet can tell."
+        "text": "Low energy, low phosphorus, uterine disease and missed heats are possible reasons. Ask a vet to examine the cow."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I mix it in with salt?",
+      "name": "Can the product be mixed with salt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with an adviser's amounts. A mineral mixture supplier in Quito should give you a table."
+        "text": "Yes, in a ratio set by an adviser. A mineral mixture supplier in Quito should provide the nutrient values needed for that calculation."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a co-op with two hundred cows?",
+      "name": "Is it suitable for poultry feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 270 kilos a month at 45 grams each. Contact us as a mineral mixture exporter in Quito for packs."
+        "text": "No, it is made for ruminants. Ask a mineral mixture exporter in Quito for the species directions on the label."
       }
     }
   ]

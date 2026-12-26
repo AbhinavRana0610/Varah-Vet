@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Khartoum | Varah";
-  $description = "Dairy cattle feed supplements from India for Khartoum dairies, small milk keepers, vets and importers from Varah Healthcare: energy, calcium, udder care.";
+  $description = "Dairy cattle feed supplements from India for Khartoum dairies, small milk keepers, vets and importers. Varah Healthcare offers energy and calcium items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Khartoum,Dairy Cattle Feed Supplements supplier in Khartoum,Dairy Cattle Feed Supplements exporter in Khartoum,Third party manufacturing of dairy cattle feed supplements in Khartoum,Private label dairy cattle feed supplements in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">The Tea Lady Has Six Glasses, One Stove and a Memory for Everybody</p>
+                    <p class="vpro-product-subtitle">Nutrition for Fresh, Mid-Lactation and Dry Cows in Extreme Heat</p>
 
                     <div class="vpro-product-features">
-                        <p>She sits on a low stool in the shade of a neem tree, with charcoal, ginger, mint and cardamom in old jam jars. She knows who takes three sugars and who mustn't have any. No one gets the wrong glass. For dairies, small milk keepers, vets and importers that need a dairy cattle feed supplements manufacturer in Khartoum, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy cows near Khartoum may depend on irrigated fodder, sorghum, groundnut hay and oilseed cakes. Heat reduces appetite at the same time as milk production increases the need for nutrients. For dairies, small milk keepers, vets and importers that need a dairy cattle feed supplements manufacturer in Khartoum, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For crossbred and local dairy cows</li>
                             <li><i class="fas fa-check"></i> For sorghum, groundnut hay, cakes and irrigated fodder</li>
                             <li><i class="fas fa-check"></i> For heat, calving, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> To each cow her own glass</li>
+                            <li><i class="fas fa-check"></i> Different plans for fresh, milking and dry cows</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Neem Tree</h2>
-                    <p class="vpro-science-desc">Take a stool.</p>
+                    <h2 class="vpro-science-title">Three Groups in the Dairy Herd</h2>
+                    <p class="vpro-science-desc">They should not receive identical rations.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Hot day: a hundred litres.</p>
+                                <h3>Fresh Cows</h3>
+                                <p>Watch appetite, udder health, uterine recovery and body condition closely.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tea</h3>
-                                <p>Fodder, the strong part.</p>
+                                <h3>Mid-Lactation Cows</h3>
+                                <p>Match concentrate to milk yield and keep enough fibre in the diet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spice</h3>
-                                <p>A supplement, a pinch.</p>
+                                <h3>Dry Cows</h3>
+                                <p>Avoid excess energy and calcium, and prepare the ration with an adviser.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Remember,<br>Pour, Serve</h2>
+      <h2>Reduce the Effect<br>of Heat on Milk</h2>
       <p>
-        Mind the coals.
+        Start before the hottest months.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Remember</h3>
+        <h3>Step 1: Cool</h3>
         <p>
-          Yield, stage, history.
+          Provide high shade, moving air and safe wetting where water allows.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pour</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Feed by group or cow.
+          Offer most fodder before sunrise and after sunset.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Extras only by name.
+          Check intake, breathing, milk and body condition each week.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Know How Each One Takes It</h2>
-                <p>In a herd of twenty there are at least four different orders. The fresh cow, the one in mid-lactation, the dry one and the heifer don't take the same. A dairy cattle feed supplements manufacturer in Khartoum's market should ask about these four before it talks about products.</p>
-                <p>Heat decides more than anything here. A cow in milk drinks a hundred litres and more on a hot day. Water has to be in the shade and always within reach. Feed before sunrise and after sunset, pour water over her where there's a breeze, and raise the roof of the shelter.</p>
-                <p>Groundnut cake, cotton seed cake and sorghum are good local feeds. Damp groundnut cake can carry aflatoxin, which passes into milk. Buy it fresh, keep it dry, and turn down whatever's mouldy.</p>
-                <p>Sorghum that's young, wilted or regrowing after drought can contain prussic acid and kill within minutes. Don't let hungry cows on to it, and ask an adviser.</p>
-                <p>Energy products and bypass fat may support some fresh cows in the heat, when a vet or nutritionist sees a reason. For the udder it's clean hands, a cloth per cow, a dip after milking, and the vet if there are clots. Our product isn't an antibiotic. Boil milk before drinking.</p>
-                <p>Serve the tea. Someone sits down on a low stool in front of the shed with six glasses, and in each is what one cow has had since yesterday, in small: a little fodder, a little cake, a splash of water. The others come up as customers and speak for their cow. I'm the black one, I calved nine days ago. What do I get? The one on the stool has to know it without looking it up. More of the good fodder, slowly rising, and water, water. Right, here you are. I'm the old red one, dry, six weeks to go. No cake for you, madam, or you'll be lying down when you calve. She goes away insulted, but it's right. Then comes one, and the one on the stool hesitates. Who are you? I'm number nine. Er. Nobody knows when she calved, nobody knows whether she's been served. There's a glass standing there, and it's empty. That's the most important customer of the day! All of them get up and go to look at her. She's in calf, by the looks of it five months gone, and has been getting what the black one gets. After that everyone sits down again. On each glass there's now a name in chalk, a date and a drop of colour: green for fresh, white for dry. If one is to have a pinch of something extra, it goes into that glass and no other, until the date on the glass.</p>
-                <p>The day of calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, the rumen's at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the ginger. How does number nine take it?</p>
+                <h2>Dairy Feeding Along the Nile and Around the Capital</h2>
+                <p>A herd average can hide the needs of individual cows. A dairy cattle feed supplements manufacturer in Khartoum's market should ask how many animals are fresh, in mid-lactation, late in lactation or dry. The same tub given to every cow may waste money on some and fail to help others. A simple list with calving dates and daily milk gives a better starting point.</p>
+                <p>Water is the first nutrient to check. A milking cow may drink 100 litres or more on a very hot day, so troughs need enough length, flow and shade. Long queues prevent weaker cows from drinking properly. Clean the trough regularly and offer fresh feed in the evening, when appetite usually improves.</p>
+                <p>Sorghum fodder can be valuable, but young, drought-stressed or regrowing plants may contain dangerous levels of prussic acid. Animals can die quickly after eating them. Ask an agricultural adviser when the crop is safe to cut or graze. Never turn hungry cattle into a doubtful field. No supplement can make unsafe sorghum suitable.</p>
+                <p>Groundnut and cottonseed cakes add protein to the ration. They must be dry, fresh and correctly stored, because mould may produce aflatoxin that passes into milk. Cottonseed also needs limits set by a nutritionist. Reject suspicious lots and do not dilute them with better feed in the hope of making them safe.</p>
+                <p>Energy support can be useful for selected fresh cows when heat reduces intake. Bypass fat should be included in the full ration calculation and introduced slowly. First check for mastitis, lameness, uterine infection and lack of fodder. A veterinarian or nutritionist can decide whether extra energy is suitable and how long it should be used.</p>
+                <p>Good hygiene supports both cow and consumer. Milk clean, dry udders, examine the first milk and use teat dip after milking. Clots or a painful quarter need veterinary treatment. The udder item in our range is nutritional and contains no treatment for mastitis. Household milk should be boiled before use.</p>
+                <p>Around calving, read <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Daily balance is discussed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and digestive support under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be assigned to a cow group, with a clear reason and a finish date.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small and larger milking herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Khartoum</h2>
-                <p>Write to a dairy cattle feed supplements supplier in Khartoum about herd size, stages, fodder, water, shade and storage, and what you'd like to improve.</p>
-                <p>Small keepers do better with small sealed packs. Dairy cattle feed supplements that stand open in the heat lose their value.</p>
-                <p>Mention that the buyer's legal and bank checks are complete.</p>
-                <p>On the tray:</p>
+                <p>Send milk yield, herd groups, fodder, cakes, water supply and cooling arrangements. A dairy cattle feed supplements supplier in Khartoum can use this information to separate useful items from unnecessary ones.</p>
+                <p>Small milk keepers may need one product for one cow, not a complete programme. Dairy cattle feed supplements should be packed so that the correct dose can be measured easily.</p>
+                <p>Plan storage before buying liquids for the hot season.</p>
+                <p>Products for each stage of milk production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the whole range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies might ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own name</a>.</p>
+                <p>Dairy businesses can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Khartoum</h2>
-                <p>The buyer's advisers check law, sanctions, bank, freight and safety, and the importer checks class and label. If you need a dairy cattle feed supplements exporter in Khartoum, begin there.</p>
-                <p>More steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Whose glass was empty? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer reviews every ingredient, claim and Arabic direction. Companies looking for a dairy cattle feed supplements exporter in Khartoum should finish the legal and transport checks before asking for production.</p>
+                <p>More information appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For current product data, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,11 +278,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why is young sorghum dangerous?</span>
+                        <span>Why can young sorghum be dangerous?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may contain prussic acid. A dairy cattle feed supplements supplier in Khartoum has no remedy for that, so ask an adviser before grazing.</p>
+                        <p>It may contain prussic acid, which can kill quickly. A dairy cattle feed supplements supplier in Khartoum cannot correct this risk. Ask an adviser before feeding it.</p>
                     </div>
                 </div>
 
@@ -323,10 +323,10 @@
     },
     {
       "@type": "Question",
-      "name": "Why is young sorghum dangerous?",
+      "name": "Why can young sorghum be dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may contain prussic acid. A dairy cattle feed supplements supplier in Khartoum has no remedy for that, so ask an adviser before grazing."
+        "text": "It may contain prussic acid, which can kill quickly. A dairy cattle feed supplements supplier in Khartoum cannot correct this risk. Ask an adviser before feeding it."
       }
     },
     {

@@ -1,4 +1,4 @@
-<?php $page_title = "Animal Nutrition Supplements Yamoussoukro | Varah";
+<?php $page_title = "Animal Nutrition Supplements in Yamoussoukro | Varah";
   $description = "Animal nutrition supplements supplier in Yamoussoukro: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and importers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Yamoussoukro,Animal Nutrition Supplements supplier in Yamoussoukro,Animal Nutrition Supplements exporter in Yamoussoukro,Third party manufacturing of animal nutrition supplements in Yamoussoukro,Private label animal nutrition supplements in Yamoussoukro";
   include('header.php'); ?>
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Yamoussoukro</h1>
-                    <p class="vpro-product-subtitle">In Old Times When Somebody Had a Difficult Question They Put Little Sticks in a Pot, Let Two Mice Run Over Them for a While, and Then Read What They Had Moved</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Defined Recovery Periods</p>
 
                     <div class="vpro-product-features">
-                        <p>The pot's carved, it's got an upper floor and a lower floor. The mice live below. Lid on, wait. They scurry, one stick's lying crosswise now. The old man looks at it for a long time. But he also asks: since when, how are you sleeping, what does your wife say? Perhaps he'd known it before he lifted the lid. For vets, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Yamoussoukro, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Weight loss, pale mucous membranes and low appetite can result from worms, ticks, tsetse-borne disease or simple lack of feed. A supplement is useful only after these possibilities have been separated. For vets, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Yamoussoukro, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For clinics, animal health workers, dealers and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After parasites, tick and fly diseases, trucking, birth or the dry season</li>
-                            <li><i class="fas fa-check"></i> Ask as well. Don't just lift the lid</li>
+                            <li><i class="fas fa-check"></i> For recovery after parasites, transport or birth</li>
+                            <li><i class="fas fa-check"></i> Product selection based on history and tests</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of a Pot With the Lid On</h2>
-                    <p class="vpro-science-desc">Something's scurrying.</p>
+                    <h2 class="vpro-science-title">Questions That Lead to a Diagnosis</h2>
+                    <p class="vpro-science-desc">Answers are often more useful than another bottle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sticks</h3>
-                                <p>Signs: lids, coat, dung, breath, gait.</p>
+                                <h3>Time</h3>
+                                <p>When did it begin, and did it come suddenly or slowly?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Questions</h3>
-                                <p>Since when? Where from? Who else?</p>
+                                <h3>Place</h3>
+                                <p>Where did the animals graze, and were new ones introduced?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lid</h3>
-                                <p>A laboratory. It shows what's under there.</p>
+                                <h3>Group</h3>
+                                <p>Are other animals ill, and do they share feed or water?</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Lift, Read</h2>
+      <h2>From Examination<br>to Nutrition Plan</h2>
       <p>
-        Wait a little.
+        Do not reverse the order.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: History</h3>
         <p>
-          Take the history before touching a bottle.
+          Collect dates, feeds, movements and medicines.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lift</h3>
+        <h3>Step 2: Testing</h3>
         <p>
-          Use tests to see what's really there.
+          Use dung, blood or post-mortem tests as the vet advises.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Read</h3>
+        <h3>Step 3: Nutrition</h3>
         <p>
-          Act on it, with the vet, by the label.
+          Restore feed intake and add a product if it has a role.
         </p>
       </div>
     </div>
@@ -198,13 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Are the Sticks Saying?</h2>
-                <p>A cow's thin, pale, feverish on and off, with swollen glands. An animal nutrition supplements manufacturer in Yamoussoukro's market can read three stories from that: worms, ticks, tsetse flies. You need a drop of blood under a microscope for it, and not a guess. The three have three different treatments, all from a vet, and with the wrong one you lose a fortnight.</p>
-                <p>Sheep with a runny nose, sores in the mouth, diarrhoea, several at once: plague of small ruminants, report it. Swollen legs in newborn kids: navel.</p>
-                <p>When it's been read and treated then someone can ask what the body's lacking. A blood parasite leaves anaemia behind, there iron may be wrong or right, depending, so ask. Liver after fluke. Energy after a hard birth. Vitamins after months of dry grass. By the label, some days, with good feed.</p>
-                <p>Our items treat no disease. Whether they count as feed or medicine the importer clears up beforehand.</p>
-                <p>Something's scurrying! On the table stands the uncle's pot, there are two mice in it, that's to say the nephew's two little cousins in grey hats. Eleven spoons are lying on top. The ewe, that's the nephew with a wool hat, is ill. What does it say? The uncle lifts the lid. One spoon's in the jam. Aha! Iron! he says. Lid on again, says the grandmother. She sits down next to the ewe. Since when? Since Friday. Where were you grazing? Down by the river. Who else has got it? The goat, says the nephew faintly. The girl's writing. The vet pricks his ear, one drop on glass, she's looking down her tube for a long time, everybody's quiet, even the mice. There they are, she says, and she draws a little squiggle. For squiggles there's medicine, she's got it in her bag. And on Thursday, when it's working, one of these spoons, from this bottle, eight days. The mice get the jam. One of those old men had been famous, people came from far away. When he was sick himself his grandson, a doctor, drove him to hospital, blood, pictures, the lot. The young man was holding the results. Well, what do your sticks say? asked the grandfather. The young one looked at the paper, then at him. How are you sleeping? he asked. The old man smiled and shut his eyes. Good, he said. Now you've got it.</p>
-                <p>Fewer questions with: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come once it's been read. Since when?</p>
+                <h2>Using Recovery Products After the Cause Is Known</h2>
+                <p>Pale, thin cattle can be suffering from worms, tick-borne infection or trypanosomosis. An animal nutrition supplements manufacturer in Yamoussoukro's market should support testing before a purchase. Dung examination and a blood smear can prevent days of unsuitable treatment. The vet then chooses the medicine and dose, while the owner improves shade, forage and water for the recovering animal.</p>
+                <p>Sheep and goats with fever, eye and nose discharge, mouth sores or diarrhoea may have PPR, especially when several fall ill together. Stop movement and notify the veterinary service. Swollen joints in newborn kids require a different investigation, because navel infection may be involved. A general tonic cannot distinguish between these conditions.</p>
+                <p>Iron has a role in confirmed shortages or after certain types of blood loss. It should not be given to every pale animal. Some infections destroy red blood cells without removing iron from the body, and an overdose is dangerous. Ask the vet to state whether iron is needed, how much to give and when to stop.</p>
+                <p>Liver support may be considered during recovery from fluke or another diagnosed problem. Energy products can assist after a difficult birth when the animal is standing and eating. Vitamin A may become low after a long period without green feed. Each situation needs a separate reason, dose and duration, and the whole diet must be taken into account.</p>
+                <p>Weak animals must be handled safely. Give liquids by mouth only to patients that are alert and swallow without difficulty. Animals that are lying flat, convulsing or unable to hold up their heads need emergency care. Keep needles, medicines and concentrated supplements out of reach of children, and dispose of packs correctly.</p>
+                <p>The wording on a label can influence how a product is regulated. Claims about treating anaemia, liver disease or infection may be unsuitable for a feed supplement. The importer should present ingredients and draft French text to the competent authority before printing. This also protects clinics from selling an item under the wrong category.</p>
+                <p>Review the animal after one week and again at the end of the course. Appetite, dung, eyelid colour and body weight give a fair picture of progress. If there is no improvement, return to the diagnosis instead of extending the product. Clinics can enter these results on the same card as the treatment.</p>
+                <p>Regular nutrition is described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements have a narrower role and should finish when the agreed recovery period ends or when the vet changes the plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -222,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Yamoussoukro</h2>
-                <p>The history, the drop of blood, the treatment: an animal nutrition supplements supplier in Yamoussoukro needs those before the sticks. Species, weight.</p>
-                <p>Village health workers ask well and often have no microscope. Animal nutrition supplements should wait until the slide's been looked at.</p>
-                <p>Dark, cool, dry.</p>
-                <p>Out of the same pot:</p>
+                <p>Provide the species, weight, diagnosis and current treatment. An animal nutrition supplements supplier in Yamoussoukro can compare suitable compositions and point out duplicate vitamins or minerals.</p>
+                <p>Village animal health workers may not have a microscope. Animal nutrition supplements should then wait until samples have reached a laboratory or a veterinarian has examined the animal.</p>
+                <p>Keep products in their original containers with the leaflet attached.</p>
+                <p>Items for daily feeding and production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -234,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinics can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small professional range</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Yamoussoukro</h2>
-                <p>The importer should show the ministry the French draft label before printing, since a verb decides what class it lands in. If you need an animal nutrition supplements exporter in Yamoussoukro, we'll send the draft early.</p>
-                <p>Lid on: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Since when? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Send us the draft label early, since a single therapeutic claim may change the import process. If you need an animal nutrition supplements exporter in Yamoussoukro, ask for composition data in a form your importer can submit.</p>
+                <p>Further steps can be found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For product sheets by species, <a href="../contact-us.php" title="Contact Us">send your request</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -263,11 +265,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I tell worms from tick or fly diseases?</span>
+                        <span>How can worms be told apart from tick or fly diseases?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not by eye. A dung test and a drop of blood under a microscope sort them out.</p>
+                        <p>Not by eye alone. A dung test and a blood sample under the microscope help the vet to separate them.</p>
                     </div>
                 </div>
 
@@ -283,11 +285,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can your products go with a treatment?</span>
+                        <span>Can your products be used with a treatment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often, if the vet agrees. An animal nutrition supplements supplier in Yamoussoukro shouldn't decide that for them.</p>
+                        <p>Often, if the vet has checked both labels. An animal nutrition supplements supplier in Yamoussoukro should not make that decision in place of the vet.</p>
                     </div>
                 </div>
 
@@ -297,7 +299,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Yamoussoukro.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Yamoussoukro with species and quantities.</p>
                     </div>
                 </div>
             </div>
@@ -312,10 +314,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I tell worms from tick or fly diseases?",
+      "name": "How can worms be told apart from tick or fly diseases?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not by eye. A dung test and a drop of blood under a microscope sort them out."
+        "text": "Not by eye alone. A dung test and a blood sample under the microscope help the vet to separate them."
       }
     },
     {
@@ -328,10 +330,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can your products go with a treatment?",
+      "name": "Can your products be used with a treatment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often, if the vet agrees. An animal nutrition supplements supplier in Yamoussoukro shouldn't decide that for them."
+        "text": "Often, if the vet has checked both labels. An animal nutrition supplements supplier in Yamoussoukro should not make that decision in place of the vet."
       }
     },
     {
@@ -339,7 +341,7 @@
       "name": "Do you supply clinics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Yamoussoukro."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Yamoussoukro with species and quantities."
       }
     }
   ]

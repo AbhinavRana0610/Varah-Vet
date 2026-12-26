@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Lomé | Varah";
-  $description = "Animal nutrition supplements from India for Lomé vets, farm shops, livestock owners and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements supplier in Lomé: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets, shops and importers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Lomé,Animal Nutrition Supplements supplier in Lomé,Animal Nutrition Supplements exporter in Lomé,Third party manufacturing of animal nutrition supplements in Lomé,Private label animal nutrition supplements in Lomé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">A House Like a Little Castle, With the Animals on the Ground Floor</p>
+                    <p class="vpro-product-subtitle">Support for Animals Recovering From Parasites, Illness or Poor Feeding</p>
 
                     <div class="vpro-product-features">
-                        <p>In the north families build towers of clay, by hand, with no drawing. Below, in the dark, stand the cattle and goats. Above them people cook and sleep on the terrace. If a cow coughs in the night, everybody upstairs is awake. For vets, farm shops, livestock owners and importers that need an animal nutrition supplements manufacturer in Lomé, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>An animal that stops chewing the cud, stays apart from the group or shows pale eyelids needs a prompt examination. The same sign can come from several diseases, and each requires its own treatment. For vets, farm shops, livestock owners and importers that need an animal nutrition supplements manufacturer in Lomé, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, livestock assistants and farm shops</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, horses and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After tsetse disease, ticks, worms or a hard season</li>
-                            <li><i class="fas fa-check"></i> First go downstairs with a lamp</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> For recovery after disease, parasites or a hard season</li>
+                            <li><i class="fas fa-check"></i> Sealed packs with batch code and expiry date</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Clay Stairs</h2>
-                    <p class="vpro-science-desc">Bend down low.</p>
+                    <h2 class="vpro-science-title">Early Signs Worth Checking</h2>
+                    <p class="vpro-science-desc">Daily observation gives treatment a better chance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Upstairs</h3>
-                                <p>You heard something. Good.</p>
+                                <h3>Rumination</h3>
+                                <p>A quiet animal that no longer chews may be ill or in pain.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stairs</h3>
-                                <p>Go and look. Now, not tomorrow.</p>
+                                <h3>Eyelid Colour</h3>
+                                <p>Pale membranes suggest anaemia but do not show its cause.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Downstairs</h3>
-                                <p>The cause. A vet will name it.</p>
+                                <h3>Breathing</h3>
+                                <p>Fast or noisy breathing at rest calls for urgent advice.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wake,<br>Climb Down, Look</h2>
+      <h2>Respond to an<br>Early Warning</h2>
       <p>
-        Bring the lamp.
+        Act on the day the change is noticed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wake</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          Notice the change early.
+          Move the animal gently to shade with water and clean bedding.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Climb Down</h3>
+        <h3>Step 2: Report</h3>
         <p>
-          Check eyes, dung, breath.
+          Give the vet signs, temperature, feed and treatment history.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Recover</h3>
         <p>
-          Call for help, then support.
+          Follow treatment and add suitable nutrition when advised.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Was That Noise?</h2>
-                <p>Anyone living above their animals doesn't need an app. An animal nutrition supplements manufacturer in Lomé's market would like all owners to have such ears, for almost every illness makes a small noise first. Later on it's loud, and expensive.</p>
-                <p>Pale eyelids in a cow that's losing flesh and has swollen glands may mean trypanosomiasis, brought by tsetse flies. It needs a test and a drug from the vet. Iron given instead of it is money in the river.</p>
-                <p>Pale eyelids in a goat in the rains mostly mean worms. Ticks bring other fevers, sometimes with red urine. Three causes, one symptom, and three different treatments.</p>
-                <p>After that supplements get their turn: iron, vitamins, liver and energy support, for the species on the label and the days on the label. Along with shade, water, good leaves.</p>
-                <p>Drugs sold loose on a market table are a risk of their own. Nobody knows how old they are or what's in them. That goes for vitamins too.</p>
-                <p>Spend a night upstairs. If you haven't got a clay castle the flat roof will do, or a mat in front of the pen. All the lamps are out, and each of you has a job for the ears. One listens to chewing. One to breathing. One to coughing, one to feet. For half an hour it's only frogs. Then somebody puts up a hand, in the dark, which nobody sees, so he whispers: number four has stopped chewing. Since when? Since the frogs got louder. The one for breathing says there's something quick on the left. Down you go, with one lamp, not five. The brown goat's standing in the corner with her head low. Pull down the eyelid: like paper. And everybody would've gone past her in the morning, because in the morning they all scream for food, and she screams too. Tie a strip of cloth to her, so the livestock assistant finds her at seven. He counts eggs under his microscope, or sends the sample away, and gives her what's needed. It's five days later when the bottle with iron and vitamins gets carried down the stairs, and for how long is chalked on the wall. The builders of those towers put a small hole in the floor, right above the animals. For grain that falls through, they say. And for listening, of course.</p>
-                <p>Those who chewed all night long need only <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are carried down last. What did your ears hear?</p>
+                <h2>Good Diagnosis Makes Nutrition More Effective</h2>
+                <p>Owners who see their animals every evening often notice illness first. An animal nutrition supplements manufacturer in Lomé's market should encourage them to report small changes in chewing, movement, dung and breathing. A clear description helps a livestock assistant arrive with the right equipment. The choice of a nutritional product can wait until the likely cause is understood.</p>
+                <p>Cattle that lose weight and show enlarged lymph nodes may have trypanosomosis, although other diseases can look alike. Tick-borne fever may cause weakness or red urine. Goats that become pale in the rains frequently have worms. Blood and dung tests separate these cases. Iron cannot kill blood parasites, ticks or worms.</p>
+                <p>After treatment, the animal needs feed it will eat willingly, clean water, shade and time. Vitamins, iron, energy or liver support may help when one of these areas has been identified as a need. Use only the species and dose on the label. A finish date prevents a short recovery aid from becoming an unplanned daily habit.</p>
+                <p>Medicine and vitamin products sold loose carry a serious risk. The buyer cannot confirm the composition, storage, dose or expiry date. Choose sealed packs from a shop that can show the importer and batch. Take the original label to the vet if another person has already treated the animal, even if the name seems unclear.</p>
+                <p>Sick animals should not be drenched by force. Liquid may enter the lungs when an animal is lying down, exhausted or unable to swallow. Seek help quickly in these cases. Goats with fever, mouth sores and diarrhoea should be separated, and several cases in one area must be reported because PPR may be involved.</p>
+                <p>Farm shops can improve service with a simple question sheet. Ask for species, age, weight, signs, time of onset and earlier medicine. The answers show whether the customer needs a vet before a product. Staff should not promise a cure or replace the withdrawal advice for milk and meat with their own estimate.</p>
+                <p>Seasonal planning is useful for shops and clinics. Worm cases often rise in the wet months, while poor feeding becomes more visible late in the dry season. Review last year's cases before ordering, and avoid large stocks of products with a short remaining life.</p>
+                <p>For animals in normal health, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements should be reserved for a clear recovery purpose and used for the period agreed with a professional.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Lomé</h2>
-                <p>Which diseases does the vet see most, and in which months? An animal nutrition supplements supplier in Lomé can suggest a short shelf from that.</p>
-                <p>Sealed, dated, with an importer's name on it: animal nutrition supplements in a shop should differ visibly from the market table.</p>
-                <p>Ask for a French leaflet with drawings.</p>
-                <p>Also under the roof:</p>
+                <p>Tell us which species and recovery situations you meet most often. An animal nutrition supplements supplier in Lomé can suggest data sheets for a small, well-organised shelf.</p>
+                <p>A shop display should separate feed products from medicines. Animal nutrition supplements also need visible seals, legible expiry dates and French directions approved by the importer.</p>
+                <p>A simple leaflet with drawings can support customers who read little.</p>
+                <p>Useful products after recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range under their name</a>.</p>
+                <p>Clinics may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range with their practice name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Lomé</h2>
-                <p>Whether an iron or vitamin item is feed or a veterinary product here is for the importer to ask. If you need an animal nutrition supplements exporter in Lomé, we'll send the composition for that question.</p>
-                <p>The stairs go on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who stopped chewing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the importer whether vitamins or iron are treated as feed or veterinary products. If you need an animal nutrition supplements exporter in Lomé, we can provide the composition needed for that enquiry.</p>
+                <p>The later stages are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For technical data, <a href="../contact-us.php" title="Contact Us">send your product question</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,31 +265,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I tell worms from tsetse disease?</span>
+                        <span>How can worms be told apart from tsetse-borne disease?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not by eye. A dung test and a blood test show it, so call a vet or livestock assistant.</p>
+                        <p>A dung test and a blood test are needed, because both can cause weakness and pale eyelids. Call a vet or livestock assistant.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I buy loose vitamins at the market?</span>
+                        <span>Are loose vitamins from the market safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not. Buy sealed packs with batch, date and importer.</p>
+                        <p>Their content and age are unknown, so avoid them. Buy sealed packs that show the batch, expiry date and importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long do I give iron?</span>
+                        <span>How long should an iron supplement be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As long as the label and vet say. An animal nutrition supplements supplier in Lomé should never say for ever.</p>
+                        <p>Follow the label and the vet's plan, then examine the animal again. An animal nutrition supplements supplier in Lomé should state the maximum period clearly.</p>
                     </div>
                 </div>
 
@@ -313,26 +314,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I tell worms from tsetse disease?",
+      "name": "How can worms be told apart from tsetse-borne disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not by eye. A dung test and a blood test show it, so call a vet or livestock assistant."
+        "text": "A dung test and a blood test are needed, because both can cause weakness and pale eyelids. Call a vet or livestock assistant."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I buy loose vitamins at the market?",
+      "name": "Are loose vitamins from the market safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not. Buy sealed packs with batch, date and importer."
+        "text": "Their content and age are unknown, so avoid them. Buy sealed packs that show the batch, expiry date and importer."
       }
     },
     {
       "@type": "Question",
-      "name": "How long do I give iron?",
+      "name": "How long should an iron supplement be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As long as the label and vet say. An animal nutrition supplements supplier in Lomé should never say for ever."
+        "text": "Follow the label and the vet's plan, then examine the animal again. An animal nutrition supplements supplier in Lomé should state the maximum period clearly."
       }
     },
     {

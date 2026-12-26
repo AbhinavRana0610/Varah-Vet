@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Caracas | Varah Healthcare";
-  $description = "Mineral mixture from India for Caracas agro shops, cattle, goat and sheep farms, dairies and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Caracas importers, ranches, dairies and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Caracas,Mineral Mixture supplier in Caracas,Mineral Mixture exporter in Caracas,Third party manufacturing of mineral mixture in Caracas,Private label mineral mixture in Caracas";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Caracas</h1>
-                    <p class="vpro-product-subtitle">A Waterfall So High That the Water Forgets to Arrive</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Savanna, Cane and Scrub Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>From the table mountain it drops almost a kilometre, and on dry days it has turned to mist before it reaches the ground. The rock up there is two billion years old and has been washed clean. Beautiful to look at. There is not much for a cow in it. For cattle, goat and sheep farms, dairies, shops and importers that need a mineral mixture manufacturer in Caracas, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many savanna soils in Venezuela are acid and low in phosphorus, so pasture may not supply enough minerals for growth and regular calving. Intake at the trough is as important as the formula. For ranches, goat farms, dairies, mills and importers that need a mineral mixture manufacturer in Caracas, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For savanna, sown grass, cane, stubble and scrub</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> 1 kg packs for the shed, 20 kg for the herd</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg</li>
+                            <li><i class="fas fa-check"></i> Includes vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">From Top to Bottom</h2>
-                    <p class="vpro-science-desc">Bring a raincoat.</p>
+                    <h2 class="vpro-science-title">Mineral Needs by Farming Area</h2>
+                    <p class="vpro-science-desc">Soil, forage and water should guide the choice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>At the Top</h3>
-                                <p>The bag. It is all still there.</p>
+                                <h3>Savanna Ranches</h3>
+                                <p>Low phosphorus can reduce growth, milk and fertility.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>On the Way</h3>
-                                <p>Wind, rain, bosses at the trough.</p>
+                                <h3>Milk Farms</h3>
+                                <p>Cane, by-products and grass supply minerals in uneven proportions.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>At the Bottom</h3>
-                                <p>What reaches the smallest one.</p>
+                                <h3>Dry West</h3>
+                                <p>Goats on scrub need measured minerals together with reliable water.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Shelter, Count</h2>
+      <h2>Get Minerals<br>to Every Animal</h2>
       <p>
-        So that it does not turn to mist.
+        Calculate intake from real use.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Place</h3>
         <p>
-          Small amounts, often.
+          Put a covered trough near the path to water, clear of mud.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shelter</h3>
+        <h3>Step 2: Measure</h3>
         <p>
-          A roof over the trough.
+          Weigh what is offered and what remains each week.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Count</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Who really comes?
+          Change the salt ratio or trough space with an adviser.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>It Has to Arrive</h2>
-                <p>Acid, washed-out savanna soils are known for lacking phosphorus. Cows calve every second year, chew bones, and walk stiffly. A mineral mixture manufacturer in Caracas's market can offer something against it, but only if it arrives in the mouth. Between bag and cow there are rain, a trough without a roof, two strong bulls, and four kilometres of path. This needs planning just as the content does.</p>
-                <p>Per kilogram there's 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, and in addition vitamins and lactobacillus. As a general guide, 40 to 50 grams a day for a cow and 20 to 25 for a calf, goat or sheep. In a bucket at milking it's easy. On the range it has to be mixed with salt so that they take it, and how much of each an agronomist will calculate from the intake.</p>
-                <p>A herd of a hundred would thus need four to five kilos a day. That's money. Short of money? Begin with cows in calf.</p>
-                <p>Bones lying on the pasture can carry botulism. Collect and bury them, have the herd vaccinated on the vet's advice.</p>
-                <p>Goats in the west by body weight. Sheep after a copper check. Horses and poultry not at all. Store it dry: whatever's got wet and hard has to be asked about first.</p>
-                <p>Play waterfall. Somebody climbs a ladder with a cup of water, that's the mineral, a full cup, two hundred millilitres. At the bottom sits the smallest child with an empty cup, that's the heifer at the very back. In between stand the others. One's the rain and fans with a hat. Two are bulls and may hold out their hands. One's the distance, who carries a sieve. Pour! It splashes, the bulls get wet, the hat blows, and at the bottom something arrives. How much? Three drops. Everybody goes quiet, for that was the whole cup. A roof! Someone holds an umbrella over it, and the hat gives up. A second cup for the bulls, over there, a few metres away, so that they're busy. The distance moves closer, they put the trough beside the path to the water. Pour once more, in three small goes this time instead of one big one. Down at the bottom it gurgles. The child holds up her cup: half full. A hundred millilitres! The sum on the barn wall later on is simple. The same bag, three drops or half a cup. And nobody's had to buy a better one. Only a roof and a second trough.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for goats and herds <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for thin ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Pour out mineral mixture under a roof, for the smallest one as well. How much has arrived?</p>
+                <h2>From the Bag to the Animal</h2>
+                <p>Good analysis on the label is only half of the work. A mineral mixture manufacturer in Caracas's market should also ask how the herd will receive it. Rain can wash an open trough, dominant bulls may keep heifers away and distant groups may visit only occasionally. A roof, enough space and regular checks help more animals eat the intended amount.</p>
+                <p>Cattle with a phosphorus shortage may chew bones, grow slowly or take longer to breed again. These signs are not proof, because hunger, parasites and disease can look similar. Forage or blood tests give a better basis for a decision. Phosphorus also has more effect when animals receive enough protein and energy.</p>
+                <p>The product provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. A general guide is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. Subtract minerals already supplied by concentrate, blocks or other mixes.</p>
+                <p>One hundred adult cattle at this level would use about four to five kilograms a day. That simple calculation helps a ranch plan its budget and storage. When money is limited, pregnant cows, first-calf heifers and milking animals usually come first. A small daily amount for the right group is better than an irregular offer to everyone.</p>
+                <p>Salt is often used to control intake on range, but the proportion should be set from actual consumption. Too much salt can be harmful where drinking water is scarce. Bones and carcasses should be removed safely, because animals that chew them may develop botulism. A veterinarian can advise on vaccination in risk areas.</p>
+                <p>Sheep need a copper check that covers concentrate, pasture and every other supplement. The mixture is made for ruminants and must not be added to poultry feed. Dairy cows close to calving also need a separate plan, since a calcium-rich mineral is often unsuitable in the final weeks.</p>
+                <p>See <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for grazing herds and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery after diagnosis. A mineral mixture gives value when a real shortage is known and every animal can reach its share.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For acid soils and long dry seasons</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Caracas</h2>
-                <p>Number of animals, number of troughs, with or without roof, distance to the water: this is what a mineral mixture supplier in Caracas would like to know before the kilos.</p>
-                <p>Shops can sell a plan for a trough roof along with it, or draw one on the bag. Mineral mixture on dry ground is half the order next time, and twice the effect.</p>
-                <p>Importers clarify registration, live bacteria, and beforehand all matters of law and payment.</p>
-                <p>Lower down the falls:</p>
+                <p>Send the state, species, number of animals, main forage and any test results. A mineral mixture supplier in Caracas can then estimate how many days each pack will last.</p>
+                <p>Dairies can feed measured amounts at milking, while ranches depend on covered troughs. Mineral mixture directions should describe both methods where a shop serves both types of farm.</p>
+                <p>Do not feed mixture that has become wet, hard or bad-smelling.</p>
+                <p>Other items for the same herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Ranchers' groups could ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mix in their own bag</a>.</p>
+                <p>Mills may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Caracas</h2>
-                <p>Only when the route's lawful, insured and permitted do we talk about pallets. If you need a mineral mixture exporter in Caracas, enclose the importer's confirmation and the number of heads.</p>
-                <p>The way there's described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How much reached the smallest? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>For bulk orders, agree on analysis, bag liners, pallet covers and shelf life. A mineral mixture exporter in Caracas should also receive any limits on ingredients that the importer has obtained from the authority.</p>
+                <p>Documents and dispatch are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export page</a>.</p>
+                <p>Do you have forage or soil results? <a href="../contact-us.php" title="Contact Us">Share them with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is a roof over the trough so important?</span>
+                        <span>Why should the trough have a roof?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rain washes minerals out and turns the rest to stone. A simple roof often saves more than a cheaper bag.</p>
+                        <p>Rain washes out salts and hardens the remaining mixture. A simple cover protects both the product and the intake of the herd.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which cows come first if money is short?</span>
+                        <span>Which cows should receive minerals first on a tight budget?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Pregnant ones, first-calvers and those in milk. A mineral mixture supplier in Caracas can calculate days per bag.</p>
+                        <p>Pregnant cows, first-calvers and milking cows. A mineral mixture supplier in Caracas can calculate the days per bag.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it suitable for horses?</span>
+                        <span>Can sheep receive the same amount as goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not by default, as the label covers named ruminants. Contact us as a mineral mixture exporter in Caracas for the species list.</p>
+                        <p>The general guide is 20 to 25 grams, but sheep need a copper check first. Ask a mineral mixture exporter in Caracas for the full analysis.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is a roof over the trough so important?",
+      "name": "Why should the trough have a roof?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rain washes minerals out and turns the rest to stone. A simple roof often saves more than a cheaper bag."
+        "text": "Rain washes out salts and hardens the remaining mixture. A simple cover protects both the product and the intake of the herd."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Which cows come first if money is short?",
+      "name": "Which cows should receive minerals first on a tight budget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pregnant ones, first-calvers and those in milk. A mineral mixture supplier in Caracas can calculate days per bag."
+        "text": "Pregnant cows, first-calvers and milking cows. A mineral mixture supplier in Caracas can calculate the days per bag."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it suitable for horses?",
+      "name": "Can sheep receive the same amount as goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not by default, as the label covers named ruminants. Contact us as a mineral mixture exporter in Caracas for the species list."
+        "text": "The general guide is 20 to 25 grams, but sheep need a copper check first. Ask a mineral mixture exporter in Caracas for the full analysis."
       }
     }
   ]

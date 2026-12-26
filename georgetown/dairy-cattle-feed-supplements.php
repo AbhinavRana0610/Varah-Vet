@@ -1,5 +1,5 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Supplier, Georgetown | Varah";
-  $description = "Need a dairy cattle feed supplements manufacturer in Georgetown's market? Varah Healthcare in India offers energy, calcium, udder and breeding support.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Georgetown | Varah";
+  $description = "Dairy cattle feed supplements supplier in Georgetown: Varah Healthcare, India, offers energy, calcium and udder support for coastal dairy farms.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Georgetown,Dairy Cattle Feed Supplements supplier in Georgetown,Dairy Cattle Feed Supplements exporter in Georgetown,Third party manufacturing of dairy cattle feed supplements in Georgetown,Private label dairy cattle feed supplements in Georgetown";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Georgetown</h1>
-                    <p class="vpro-product-subtitle">Sugar the Colour of Evening, Named After a River</p>
+                    <p class="vpro-product-subtitle">Support for Crossbred Dairy Cows on Wet Coastal Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>Demerara: large golden crystals that crunch and still taste of cane. The whole world puts it in its coffee and hardly anyone knows that it is a river, brown and wide, with cows on its banks. For dairy farms, vets, cooperatives and importers that need a dairy cattle feed supplements manufacturer in Georgetown, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk production on Guyana's coast depends on grass that grows quickly but often contains a great deal of water. Mud, heat and poor drainage add to the challenge. For dairy farms, stores, extension staff, vets and importers that need a dairy cattle feed supplements manufacturer in Georgetown, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For crossbred Holstein, Jersey and Zebu cows</li>
-                            <li><i class="fas fa-check"></i> For antelope grass, para grass, rice straw, bran and molasses</li>
-                            <li><i class="fas fa-check"></i> For wet pastures, heat and calving time</li>
-                            <li><i class="fas fa-check"></i> Sweet things in moderation, for cows too</li>
+                            <li><i class="fas fa-check"></i> For Holstein, Jersey and Zebu crossbred cows</li>
+                            <li><i class="fas fa-check"></i> For wet pasture, rice straw, bran and molasses</li>
+                            <li><i class="fas fa-check"></i> For heat, calving and early lactation</li>
+                            <li><i class="fas fa-check"></i> Short courses based on the condition of each cow</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Boiling Cane</h2>
-                    <p class="vpro-science-desc">Skim the foam.</p>
+                    <h2 class="vpro-science-title">Dry Matter Comes First</h2>
+                    <p class="vpro-science-desc">A full belly does not always mean enough nutrients.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Juice</h3>
-                                <p>Grass, a lot of it, and young.</p>
+                                <h3>Young Wet Grass</h3>
+                                <p>High in water, so cows may take in too little dry feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fire</h3>
-                                <p>Digestion. Keep it steady.</p>
+                                <h3>Rice Straw</h3>
+                                <p>Adds fibre but provides very little protein or energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crystal</h3>
-                                <p>The last few grams.</p>
+                                <h3>Rice Bran</h3>
+                                <p>Supplies energy and phosphorus, but turns rancid in warm storage.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Boil, Dry</h2>
+      <h2>A Better Ration<br>for the Coast</h2>
       <p>
-        Mind your fingers.
+        Correct the largest gap before the smallest.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Drain</h3>
         <p>
-          Get more from your pasture.
+          Give cows firm ground, dry bedding and clear access to grass.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Boil</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Steady ration, no jumps.
+          Combine forage with suitable energy and protein feeds.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dry</h3>
+        <h3>Step 3: Target</h3>
         <p>
-          Dry feet, dry bed, dry teats.
+          Use a supplement for cows with a known need and record the result.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Milk from Wet Land</h2>
-                <p>Coastal pastures are clay, flat, and under water in June. Cows stand up to their hocks in it, the grass grows quickly, turns coarse and is more water than feed. A dairy cattle feed supplements manufacturer in Georgetown's market begins there and not with a tub: a high, dry place to lie on, grass cut young, rotation in small paddocks, drains that run. That gives more litres than any powder does.</p>
-                <p>Rice bran and wheat middlings provide energy and phosphorus, molasses makes it tasty, but there's little protein in either of them. Leaves of gliricidia and leucaena, soya or copra meal can fill that up. Rice bran turns rancid in two weeks in this climate, so buy it fresh.</p>
-                <p>Cows with Zebu blood stand the heat better, those with a lot of Holstein give more milk and suffer more. Shade trees, night grazing, water at every spot.</p>
-                <p>When this foundation's in place, dairy cattle feed supplements can support particular cows on the vet's advice, energy after calving, calcium for the ones at risk.</p>
-                <p>Wet udders and mud mean mastitis. Clean, dry hands, a cup for the first squirts. Vampire bats inland carry rabies, and a cow that's drooling and staggering isn't to be touched.</p>
-                <p>Boil sugar. In front of you there's a big pot, empty, and beside it lies a stack of blue and yellow paper. The blue ones are water, the yellow ones feed. Now somebody reads out what a cow's eaten today, and for each kilo of wet June grass four blue slips go into the pot and one yellow. Forty kilos: my word, that's a lot of blue. For a kilo of bran it's nine yellow and one blue. When everything's in it, you boil it down, that is, take out all the blue ones and throw them over your shoulder. What's left at the bottom of the pot? A small yellow heap. That's all she's really had today, though her belly was full to bursting. Does it make twelve litres of milk? Count: she'd need about fourteen of the yellow ones, and there are ten. Where can you find four? Younger grass brings one more, cut drains and dry ground another, as she's walking less. A kilo and a half of bran with some leucaena, and there you are. Only when the heap's big enough may someone sprinkle a pinch of real demerara on top, that's the supplement, for a cow the vet's named. Crunch. Sweep up the blue slips from behind you, please. There are about a hundred and sixty of them, and by now you'll understand why she's got to pee so often.</p>
-                <p>Minerals are under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the rumen under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the crystals on top. How big's your yellow heap?</p>
+                <h2>Raising Milk Output on Wet Pastures</h2>
+                <p>Cows may eat forty kilograms of fresh grass and still receive only about eight kilograms of dry matter when the forage is very wet. A dairy cattle feed supplements manufacturer in Georgetown's market should begin with this calculation. Cutting grass at the right age, improving drainage and offering some suitable dry feed can do more for milk output than a costly powder added to an empty ration.</p>
+                <p>Drainage affects health as well as grazing. Cows that stand in mud for long periods develop soft hooves and spend energy keeping themselves clean and upright. A raised, shaded resting place is valuable in both rainy seasons. Small paddocks with rest periods also protect the grass and reduce the amount trampled into wet clay.</p>
+                <p>Bran and molasses are useful, although neither provides enough protein for a productive cow. Gliricidia or leucaena leaves, soya meal and fresh copra meal can help to balance them. Introduce each feed gradually over two to three weeks. Too much molasses may loosen dung, while large amounts of rice bran can depress fibre digestion.</p>
+                <p>Heat reduces appetite, especially in cows with a high share of Holstein blood. Shade, night grazing and cool water close to the herd should be available before the hottest months. Protected fat or another energy product may then suit a fresh cow that is thin, provided an adviser has checked the full diet.</p>
+                <p>Wet udders and dirty hands make mastitis more likely. Clean and dry each teat, inspect the first milk and seek a veterinarian when it is watery, bloody or clotted. The udder item in our range is a nutritional supplement and cannot treat an infection. Milk from treated cows must be kept out of sale for the prescribed period.</p>
+                <p>A drooling, staggering or unusually aggressive cow may have rabies, which vampire bats can transmit. Do not examine her mouth. Keep people and other animals away and inform a veterinarian or the animal health authority. A weak cow that cannot swallow must not be drenched, whatever the suspected cause.</p>
+                <p>More detail is given under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be added to a ration that already provides enough dry matter, protein, fibre and clean water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family cows and dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Georgetown</h2>
-                <p>Send a dairy cattle feed supplements supplier in Georgetown what's in the pot: grass, its age, bran, molasses, litres, breed, and how many weeks the land's under water.</p>
-                <p>The vet adds which cows have a reason. Dairy cattle feed supplements for a cow standing in mud are wasted.</p>
-                <p>Take packs that close well.</p>
-                <p>From the same boiling house:</p>
+                <p>Tell us how many cows are milking, their average yield and what they receive besides pasture. A dairy cattle feed supplements supplier in Georgetown can use this to suggest products for fresh, thin or higher-yielding cows.</p>
+                <p>Extension staff may want printed directions for small farms. Dairy cattle feed supplements are easier to use correctly when the daily amount is shown with a familiar measure and an exact weight.</p>
+                <p>Raise all bags above floor level before the rainy season.</p>
+                <p>Products for the milking herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For good milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Cooperatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their name on them</a>.</p>
+                <p>Dairy groups can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Georgetown</h2>
-                <p>The importer gets class, permit and label sorted out. If you need a dairy cattle feed supplements exporter in Georgetown, tell us breed, grass and high-water weeks.</p>
-                <p>Downstream is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many blue ones? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Request composition, storage limits and draft directions together. A dairy cattle feed supplements exporter in Georgetown should know whether the packs will stay on the coast or travel further inland.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export steps</a> before planning a shipment.</p>
+                <p>Send your herd size and ration. <a href="../contact-us.php" title="Contact Us">Contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do my cows milk badly on lush wet grass?</span>
+                        <span>Why is milk low when grass is plentiful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is mostly water, so they take in too little dry matter. Offer younger grass, some bran and a dry place to rest.</p>
+                        <p>Very wet grass contains little dry matter. Use younger forage, a suitable dry feed and a clean resting area, then review the ration.</p>
                     </div>
                 </div>
 
@@ -278,21 +278,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which cows benefit from an energy product?</span>
+                        <span>Which cows may benefit from an energy product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Thin ones after calving, on a vet's advice. A dairy cattle feed supplements supplier in Georgetown should ask about grass first.</p>
+                        <p>Thin cows after calving, on veterinary advice. A dairy cattle feed supplements supplier in Georgetown should ask about forage first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should I do about a staggering, drooling cow?</span>
+                        <span>What should be done with a drooling, staggering cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Do not touch her mouth, keep people away and call the vet, as rabies is possible. Contact us as a dairy cattle feed supplements exporter in Georgetown for nutrition only.</p>
+                        <p>Keep away from her mouth and call a vet, because rabies is possible. A dairy cattle feed supplements exporter in Georgetown can help with nutrition only.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do my cows milk badly on lush wet grass?",
+      "name": "Why is milk low when grass is plentiful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is mostly water, so they take in too little dry matter. Offer younger grass, some bran and a dry place to rest."
+        "text": "Very wet grass contains little dry matter. Use younger forage, a suitable dry feed and a clean resting area, then review the ration."
       }
     },
     {
@@ -323,18 +323,18 @@
     },
     {
       "@type": "Question",
-      "name": "Which cows benefit from an energy product?",
+      "name": "Which cows may benefit from an energy product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Thin ones after calving, on a vet's advice. A dairy cattle feed supplements supplier in Georgetown should ask about grass first."
+        "text": "Thin cows after calving, on veterinary advice. A dairy cattle feed supplements supplier in Georgetown should ask about forage first."
       }
     },
     {
       "@type": "Question",
-      "name": "What should I do about a staggering, drooling cow?",
+      "name": "What should be done with a drooling, staggering cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not touch her mouth, keep people away and call the vet, as rabies is possible. Contact us as a dairy cattle feed supplements exporter in Georgetown for nutrition only."
+        "text": "Keep away from her mouth and call a vet, because rabies is possible. A dairy cattle feed supplements exporter in Georgetown can help with nutrition only."
       }
     }
   ]

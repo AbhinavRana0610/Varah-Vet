@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Mogadishu | Varah Healthcare";
-  $description = "Calcium liquid from India for Mogadishu layer farms, cow keepers, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Mogadishu layer farms, cow keepers, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Mogadishu,Calcium Liquid supplier in Mogadishu,Calcium Liquid exporter in Mogadishu,Third party manufacturing of calcium liquid in Mogadishu,Private label calcium liquid in Mogadishu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Mogadishu</h1>
-                    <p class="vpro-product-subtitle">The Coral Stone Houses Are White, and the Sea Gives Back the Lime They Were Built With</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layers and Selected Cows Around Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>In the oldest quarter by the harbour the walls are built of coral, sawn in blocks, plastered with burnt lime, so white that you have to screw up your eyes. Carved doors, narrow alleys, salt on your lips. What once grew in the reef is now holding up a roof. For layer farms, cow keepers, vets, farm shops and importers that need a calcium liquid manufacturer in Mogadishu, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Laying hens in hot houses may eat too little to maintain good shells, even when their feed contains calcium. A smaller number of dairy cows may need oral support around calving. For layer farms, cow keepers, vets, farm shops and importers that need a calcium liquid manufacturer in Mogadishu, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Not for camels without a vet</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the White Wall</h2>
-                    <p class="vpro-science-desc">Do not lean on it.</p>
+                    <h2 class="vpro-science-title">Look for the Cause of Weak Shells</h2>
+                    <p class="vpro-science-desc">Calcium is only one possible factor.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Coral</h3>
-                                <p>Feed lime. It carries daily.</p>
+                                <h3>Heat</h3>
+                                <p>Birds pant, eat less and may produce thinner shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Plaster</h3>
-                                <p>A liquid. Thin, for a few days.</p>
+                                <h3>Feed Age</h3>
+                                <p>Vitamins can lose strength during long, hot storage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mason</h3>
-                                <p>The vet. Decides on cracks.</p>
+                                <h3>Bird Health</h3>
+                                <p>Disease and advancing age can also reduce shell quality.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Mix, Plaster</h2>
+      <h2>Choose the<br>Correct Use</h2>
       <p>
-        Before the sun is high.
+        Hens and cows need separate decisions.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: For Layers</h3>
         <p>
-          Find out where it is hollow.
+          Check feed, water, heat and coarse calcium before adding a liquid.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mix</h3>
+        <h3>Step 2: For Cows</h3>
         <p>
-          Measure from the right label.
+          Ask a vet to select animals at risk around calving.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Plaster</h3>
+        <h3>Step 3: For Every User</h3>
         <p>
-          A thin coat, then stop.
+          Follow the species, dose and duration on the exact label.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is the Wall Hollow or Only Dirty?</h2>
-                <p>You can plaster over anything, for a year. A calcium liquid manufacturer in Mogadishu's market would rather have somebody tap first. If there's a hollow sound behind it, in other words if the feed's got no lime in it, then a bottle's a coat of paint.</p>
-                <p>Layers first, since there are more and more of them round the town. Imported feed that's been at sea for a long time and in a hot shed may have lost its vitamin D. Heat above thirty-two makes them eat less and pant, and shells become thin. So: fresh feed, shade, cool water at noon, coarse shell grit in the evening. Washed, crushed shells from the beach do very well.</p>
-                <p>If it isn't enough, the liquid can bridge some days, as it says on the poultry label.</p>
-                <p>Cows: those that give a few litres hardly ever go down. For a crossbred with a lot of milk and several calves the vet decides on a dose around calving, by mouth, standing, swallowing. If she's lying there cold: vet, nothing down her throat.</p>
-                <p>Calcium Gold, 6000 mg per 100 ml. Calcium Xtrapower, 3000 mg. Both have D3, B12, phosphorus, Shatavari and Jivanti. The importer asks about class, plants, and evidence for the ingredients.</p>
-                <p>Tap on the wall. Everyone gets a pebble and goes along the house, tock, tock, tock, with an ear against it. Every stretch of wall's a week in the hen house. Tock: solid, that was in June. Tock: solid. Puk. Puk? Again. Puk! It's hollow here. Which week's that? The one when the ship was late, and we stretched the feed with sorghum. The aunt scratches the plaster off with her nail, and behind it there's sand. Sorghum hasn't got any lime. So somebody goes down to the beach with a sack. Rinse three times in fresh water, let it dry, pound it, coarse, like peppercorns, into a tin at five in the evening. That's a new block. The nephew's had the bucket with the plaster in his hand all this time and wants to slap it on. Not yet! Let the stone go in first. Now it may, a thin coat, five days or whatever's printed, so that it holds in the meantime, and with your finger you write the date in it, while it's wet. In ten days you go along again with the pebble. Tock. The old masons, it's said, burnt coral in pits with mangrove wood, slaked it, and left it lying for months before they touched it. A wall that's older than anybody can remember still stands by the water. Children play football against it. Tock, tock, tock.</p>
-                <p>The stones are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's the thin coat. Tock or puk?</p>
+                <h2>Calcium Support for Eggshells and Calving</h2>
+                <p>Egg farms often notice cracked shells before they notice reduced feed intake. A calcium liquid manufacturer in Mogadishu's market should ask how many grams each hen eats, how old the feed is and how hot the shed becomes. These details show whether the first step should be cooling, fresher feed, a health check or a change in the ration.</p>
+                <p>Coarse limestone or clean crushed oyster shell can release calcium slowly and support shell formation overnight. Beach shells need thorough washing in fresh water to remove salt and sand. They must then be dried and broken into a safe size. Never use quicklime, cement or building plaster, because these materials can injure the digestive tract.</p>
+                <p>Water systems should be tested for flow and cleanliness before a liquid is added. Prepare only the amount stated on the poultry label and check that it reaches the last drinker. Flush the lines when the course ends. Continuous extra calcium can disturb mineral balance and may affect the kidneys.</p>
+                <p>Local cows with modest milk yields rarely develop milk fever. Higher-yielding crossbreds have more risk, especially after several calvings or an earlier case. A vet can review the dry-cow ration and decide whether oral calcium is suitable. Mineral products rich in calcium should not be given without advice in the last weeks before calving.</p>
+                <p>A cow must be standing, alert and able to swallow before any oral dose is given. Pour slowly into the cheek and keep the head close to normal height. If she is lying down, cold, dull or unable to swallow, give nothing by mouth and call a veterinarian immediately.</p>
+                <p>Calcium Gold supplies 6000 mg calcium per 100 ml, and Calcium Xtrapower supplies 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of both products. The importer checks the ingredients, claims, species and any evidence requested by buyers. High temperatures during storage should be avoided.</p>
+                <p>For a wider plan, read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. The best time to use calcium liquid is when a label, a clear need and suitable basic feed all point to the same decision.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Mogadishu</h2>
-                <p>Date on the feed bag, age of the hens, what kind of lime: that's what a calcium liquid supplier in Mogadishu wants to hear first. For cows calving date and litres.</p>
-                <p>Egg farms order canisters, families a small bottle. Calcium liquid doesn't belong in the sun by the shop door.</p>
-                <p>One shelf for birds, one for cows.</p>
-                <p>Other blocks:</p>
+                <p>For hens, send bird age, flock size, feed intake and the number of cracked eggs. For cows, a calcium liquid supplier in Mogadishu needs calving dates, milk yield and veterinary advice.</p>
+                <p>Farm shops should store cow and poultry directions beside the product. Calcium liquid must not be sold with a dose copied from another item.</p>
+                <p>Keep containers closed and away from direct sun.</p>
+                <p>Read these pages with calcium:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Egg traders could ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle of their own</a>.</p>
+                <p>Dealers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Mogadishu</h2>
-                <p>Approval, species, plants and texts are clarified by the importer, who also picks a lawful carrier. If you need a calcium liquid exporter in Mogadishu, say how many litres for hens and how many for cows.</p>
-                <p>The alley leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where did it go puk? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Heat during transport and storage is important for liquid products. Buyers who need a calcium liquid exporter in Mogadishu should state expected temperatures, container size and annual quantity.</p>
+                <p>Packing and legal checks are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For current directions, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,31 +280,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is burnt lime a feed?</span>
+                        <span>Can building lime be used as a calcium source?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No! Quicklime and builder's plaster burn mouth and gut. Never feed them.</p>
+                        <p>No. Quicklime and building plaster can burn the mouth and gut. Use only clean materials intended for animal feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long is layer feed good in this heat?</span>
+                        <span>How should layer feed be checked in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often not much over a few weeks. Look at the date and keep it shaded. A calcium liquid supplier in Mogadishu should ask about it.</p>
+                        <p>Read the production date and look for lumps, insects, mould or a rancid smell. A calcium liquid supplier in Mogadishu should ask about feed quality first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to a camel after birth?</span>
+                        <span>Can a camel receive calcium liquid after birth?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without a vet, since there is no camel dose. Contact us as a calcium liquid exporter in Mogadishu for the label text.</p>
+                        <p>Only where the exact label names camels and a vet agrees. Contact us as a calcium liquid exporter in Mogadishu for the current label text.</p>
                     </div>
                 </div>
             </div>
@@ -327,26 +327,26 @@
     },
     {
       "@type": "Question",
-      "name": "Is burnt lime a feed?",
+      "name": "Can building lime be used as a calcium source?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No! Quicklime and builder's plaster burn mouth and gut. Never feed them."
+        "text": "No. Quicklime and building plaster can burn the mouth and gut. Use only clean materials intended for animal feed."
       }
     },
     {
       "@type": "Question",
-      "name": "How long is layer feed good in this heat?",
+      "name": "How should layer feed be checked in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often not much over a few weeks. Look at the date and keep it shaded. A calcium liquid supplier in Mogadishu should ask about it."
+        "text": "Read the production date and look for lumps, insects, mould or a rancid smell. A calcium liquid supplier in Mogadishu should ask about feed quality first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to a camel after birth?",
+      "name": "Can a camel receive calcium liquid after birth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without a vet, since there is no camel dose. Contact us as a calcium liquid exporter in Mogadishu for the label text."
+        "text": "Only where the exact label names camels and a vet agrees. Contact us as a calcium liquid exporter in Mogadishu for the current label text."
       }
     }
   ]

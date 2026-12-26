@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Lomé | Varah Healthcare";
-  $description = "Mineral mixture from India for Lomé farm shops, cattle, sheep and goat keepers, small dairies and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Lomé farm shops, cattle, sheep and goat keepers and dairies. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Lomé,Mineral Mixture supplier in Lomé,Mineral Mixture exporter in Lomé,Third party manufacturing of mineral mixture in Lomé,Private label mineral mixture in Lomé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">It Takes a Whole Basket of Nuts for One Calabash of Shea Butter</p>
+                    <p class="vpro-product-subtitle">Feed-Grade Minerals and Vitamins for Cattle, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>The women gather the fallen fruit at sunrise, boil, dry, crack, roast, pound and grind. Then they kneel round a basin and beat the brown paste with their arms, up to the elbow, until something white rises to the top. It isn't much. It lasts a family for months. For farm shops, cattle, sheep and goat keepers, small dairies and importers that need a mineral mixture manufacturer in Lomé, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Togo is known for phosphate mining, yet savanna forage can still contain too little available phosphorus for growing and breeding animals. Raw rock is not a safe replacement for a feed-grade mineral. For farm shops, cattle, sheep and goat keepers, small dairies and importers that need a mineral mixture manufacturer in Lomé, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For savannah grass, straw, peel and tree leaves</li>
+                            <li><i class="fas fa-check"></i> For savanna grass, straw, peel and tree leaves</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A little, but it is what counts</li>
+                            <li><i class="fas fa-check"></i> Feed-grade minerals with batch testing</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Basin</h2>
-                    <p class="vpro-science-desc">Sleeves up.</p>
+                    <h2 class="vpro-science-title">Why Feed Grade Matters</h2>
+                    <p class="vpro-science-desc">The source and purity are as important as the percentage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Basket</h3>
-                                <p>Kilos of grass each day.</p>
+                                <h3>Raw Rock Phosphate</h3>
+                                <p>May contain harmful levels of fluorine or heavy metals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Paste</h3>
-                                <p>The rumen beats and beats.</p>
+                                <h3>Fertiliser</h3>
+                                <p>Made for soil, with impurities unsuitable for animals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The White</h3>
-                                <p>Grams that matter most.</p>
+                                <h3>Feed Mineral</h3>
+                                <p>Selected, tested and labelled for a named animal group.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Gather,<br>Beat, Skim</h2>
+      <h2>Give Minerals<br>Every Day</h2>
       <p>
-        Sing while you do it.
+        A fixed routine prevents missed or double portions.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Gather</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Enough forage, first of all.
+          Use a scoop checked on a scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Beat</h3>
+        <h3>Step 2: Share</h3>
         <p>
-          Leave the rumen time.
+          Prevent stronger animals from taking the full amount.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Skim</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Give the small share daily.
+          Compare the pack used with the planned monthly need.
         </p>
       </div>
     </div>
@@ -204,14 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Small White Part</h2>
-                <p>A cow eats six, seven kilos of dry grass, and what she's really short of in it would fit in your hand. A mineral mixture manufacturer in Lomé's market deals with this handful. Without the basket there's no butter, though: minerals for a hungry animal are a spoon with no soup.</p>
-                <p>Under the country lies phosphate, one of its best-known exports. All the same, grass on the savannah's poor in phosphorus, and cows that chew old bones are showing you that. Bones can bring botulism, so clear them away. And raw rock phosphate or fertiliser isn't feed: fluorine and heavy metals may be in it.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, with vitamins and lactobacillus. As a rule 40 to 50 grams a day for adult cattle, 20 to 25 for calves, sheep and goats, by the label.</p>
-                <p>Salt's extra, and sheep need a check on copper. Red salt stones from the desert trade are welcome, but they don't bring everything.</p>
-                <p>Hens and guinea fowl need other minerals. Pigs aren't on the label.</p>
-                <p>Beat it till it's white. Round a big basin kneel four people, with their sleeves rolled up, and in it is, for once, only soapy water, so nobody ruins the good paste. The task: beat until the foam stands up. And while you beat, each in turn says what goes into the cow in a day. A back-load of grass. Peel from the cassava, a bowlful. Leaves that the goat didn't want. Water, two buckets. Arms are getting tired, the foam's rising. And the white? asks the oldest, who's making sure no one cheats. What white? Salt, says one. When did she get some? At the feast. Which feast? They all stop beating. The foam sinks. See, she says, it's just the same with the butter: whoever stops in the middle has brown water. So a tin with a lid's put next to the trough, and a small calabash with a mark scratched in it, that's fifty grams for the big one, and half of that for each of the goats. Whoever fetches the grass gives it, no excuses, each evening, and at the end of the month you see how much has gone. The foam stands like a mountain now, by the way, and the youngest has got a beard made of it. The real butter goes on skin, in hair, in the sauce, on the baby and on door hinges. Ask the oldest what it's good for, and she'll tell you what it isn't good for. That's quicker.</p>
-                <p>Milk cows continue at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, herds at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, the tired at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture's the white part. Who gives it tonight?</p>
+                <h2>Daily Mineral Feeding for Togolese Livestock</h2>
+                <p>Cattle that eat enough dry grass may still receive too little phosphorus, sodium or zinc. A mineral mixture manufacturer in Lomé's market should explain that minerals work only alongside sufficient feed and water. A hungry animal first needs forage and protein. Once the ration is secure, a small measured mineral portion can support bones, growth, milk and fertility.</p>
+                <p>Bone chewing may indicate phosphorus deficiency, but it also creates a serious health danger. Old bones and carcasses can expose animals to botulism, so remove them safely from grazing land. Ask a vet about testing and vaccination. Never collect bones, crush rock phosphate or offer fertiliser as a home-made mineral source.</p>
+                <p>Our product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, together with vitamins and lactobacillus. The usual guide is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. Local body size, milk yield and other feeds may require adjustment.</p>
+                <p>Common salt remains a separate part of the plan. Natural salt stones can be attractive to livestock, although their composition varies and they do not provide a complete mineral balance. Offer salt with free access to clean water. Include any existing lick when calculating the total supply, especially for sheep and small goats.</p>
+                <p>Sheep can accumulate harmful copper, so check the batch, other minerals and concentrate before use. This mixture is intended for ruminants. Hens and guinea fowl need a premix formulated for poultry. Dairy cows close to calving need individual advice because extra calcium at the wrong time can make adaptation more difficult.</p>
+                <p>Humid coastal storage can turn an open powder into hard lumps. Keep the pack closed, store it on a raised surface and use a dry scoop. In the north, protect it from dust and sun. A roofed trough reduces loss during rain and allows the keeper to see whether every animal has eaten.</p>
+                <p>Review the amount at the start of the rains, after harvest and late in the dry season, because the feed on offer differs at each of these times.</p>
+                <p>Milk herds can compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing animals <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after examination. Mineral mixture should become a steady part of feeding, with its amount reviewed when pasture or concentrate changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For savannah grass, straw and household feeds</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Lomé</h2>
-                <p>Count heads, not hopes: a mineral mixture supplier in Lomé works out your need from the number of cattle, calves, sheep and goats and the days.</p>
-                <p>One-kilo packs for people with goats, twenty for herds. Mineral mixture has to stay closed, or it cakes in the sea air.</p>
-                <p>Have a measuring calabash drawn on the bag.</p>
-                <p>Also in the basin:</p>
+                <p>Count adult cattle, calves, sheep and goats separately. A mineral mixture supplier in Lomé can then estimate how much is needed for one month and which pack will stay fresh.</p>
+                <p>One kilo may suit a household with a few goats, while larger units serve herds. Mineral mixture for both should carry the same complete directions and a readable expiry date.</p>
+                <p>Avoid measuring by hand, since portions differ from person to person.</p>
+                <p>Other nutrition for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +242,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Herders' unions may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag in their name</a>.</p>
+                <p>Herders' unions can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Lomé</h2>
-                <p>Permit, species, culture and French label are looked after by the importer. If you need a mineral mixture exporter in Lomé, say if it's for here or for transit northwards.</p>
-                <p>Further on there's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Whose foam stood up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral sources, lactobacillus, species and French text are assessed by the importer. If you need a mineral mixture exporter in Lomé, say whether the goods will stay in Togo or continue to another country.</p>
+                <p>Transit and packing are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate a monthly quantity, <a href="../contact-us.php" title="Contact Us">send the animal count</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,21 +271,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>There is phosphate in our soil. Why buy any?</span>
+                        <span>Can local rock phosphate replace a feed mineral?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Raw rock is not feed. It may hold fluorine and heavy metals. Feed-grade phosphorus is purified and tested.</p>
+                        <p>No. Raw rock may contain too much fluorine and heavy metals. Feed-grade phosphorus is purified and tested for animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow chews bones. What does it mean?</span>
+                        <span>What does it mean when a cow chews bones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often a lack of phosphorus. Remove the bones because of botulism and ask a vet.</p>
+                        <p>It often points to a lack of phosphorus. Remove the bones because of the botulism risk and ask a vet for advice.</p>
                     </div>
                 </div>
 
@@ -319,18 +320,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "There is phosphate in our soil. Why buy any?",
+      "name": "Can local rock phosphate replace a feed mineral?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Raw rock is not feed. It may hold fluorine and heavy metals. Feed-grade phosphorus is purified and tested."
+        "text": "No. Raw rock may contain too much fluorine and heavy metals. Feed-grade phosphorus is purified and tested for animals."
       }
     },
     {
       "@type": "Question",
-      "name": "My cow chews bones. What does it mean?",
+      "name": "What does it mean when a cow chews bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often a lack of phosphorus. Remove the bones because of botulism and ask a vet."
+        "text": "It often points to a lack of phosphorus. Remove the bones because of the botulism risk and ask a vet for advice."
       }
     },
     {

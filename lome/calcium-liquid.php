@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Lomé | Varah Healthcare";
-  $description = "Calcium liquid from India for Lomé layer farms, small dairies, vets, shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Lomé layer farms, small dairies, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Lomé,Calcium Liquid supplier in Lomé,Calcium Liquid exporter in Lomé,Third party manufacturing of calcium liquid in Lomé,Private label calcium liquid in Lomé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">She Folds the Wax Leaf So Tightly That No Steam Gets Out</p>
+                    <p class="vpro-product-subtitle">Short-Term Calcium Support for Heat-Stressed Layers and At-Risk Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Fermented maize dough, a pinch of salt, two broad leaves. The woman presses, turns, tucks the end in, and the parcel goes into the pot with a hundred others. One that's badly wrapped falls apart in the water, and you've got soup. For layer farms, small dairies, vets, shops and importers that need a calcium liquid manufacturer in Lomé, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Laying hens near Lomé face warm nights and hot months that reduce feed intake and shell strength. Better limestone, ventilation and egg collection usually bring the first improvement, with liquid calcium as an additional option. For layer farms, small dairies, vets, shops and importers that need a calcium liquid manufacturer in Lomé, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Look at the wrapping, and at what is inside</li>
+                            <li><i class="fas fa-check"></i> Pack size matched to daily use</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Big Pot</h2>
-                    <p class="vpro-science-desc">Mind the steam.</p>
+                    <h2 class="vpro-science-title">Where Eggs Become Cracked</h2>
+                    <p class="vpro-science-desc">Record the place before looking for a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Leaf</h3>
-                                <p>The shell. Thin, or whole?</p>
+                                <h3>In the Hen</h3>
+                                <p>Heat, age, disease or poor calcium intake weakens the shell.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dough</h3>
-                                <p>Lime, D3, phosphorus in feed.</p>
+                                <h3>In the Nest</h3>
+                                <p>Too little litter and too many eggs cause impact damage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fire</h3>
-                                <p>Heat makes every shell thinner.</p>
+                                <h3>During Handling</h3>
+                                <p>Rough trays, fast movement and late collection add losses.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Check,<br>Fill, Fold</h2>
+      <h2>Reduce Egg Loss<br>Methodically</h2>
       <p>
-        A hundred by noon.
+        Count every group separately.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Check</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          Count the cracked ones daily.
+          Note cracks by house, time and hen age.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Improve</h3>
         <p>
-          Put right the feed first.
+          Adjust nests, collection, heat control and coarse calcium.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fold</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Support for a few days.
+          Use a labelled liquid only if shell formation needs help.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Do the Parcels Burst?</h2>
-                <p>Most people who ask about calcium here keep hens. A calcium liquid manufacturer in Lomé's market therefore begins with eggs. Cracked ones cost money every single day, and there are half a dozen reasons for them. The heat between January and April's right at the top: a panting hen breathes out what she'd need for the shell.</p>
-                <p>After that come old hens, rough nests, too few collections a day, infectious bronchitis, fine lime with no coarse grit, salty well water. A liquid product can bridge a few days, as the label says. It can't make a two-year-old hen young.</p>
-                <p>Crushed oyster shell from the coast is a good, cheap source, washed free of salt and broken to the size of a lentil. Give it in the late afternoon.</p>
-                <p>Local cows hardly ever get milk fever. A crossbred in a town dairy might, and the vet should know her beforehand. If she's standing and swallowing, a dose by label may be all right. Lying down with a bent neck: vet, and nothing in the mouth.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml and Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. They're two strengths, so don't guess the dose, read it.</p>
-                <p>Wrap a hundred. Well, twenty will do for a start, with leaves and dough, and each member of the family's responsible for four, with a knot of coloured thread on them. Into the pot, lid on, wait. What comes out is laid on a tray. The mother's are smooth as pebbles. One of the uncle's has burst, he was talking. The little one's have all four turned into soup, but she's delighted. Why did they burst? You go through it: torn leaf, dough too wet, fire too high, folded in a hurry. For each reason there's a different remedy, and more leaf only helps with one of them. Now the egg tray. Thirty eggs, five cracked. Knot a thread on those too, in your mind. Which nest? The one by the door, that's three. There's no straw left in it, just wood. That's folded in a hurry. The fourth's from the oldest hen, that's the leaf. The fifth was laid at two in the afternoon, when the roof was burning hot, that's the fire. So: straw, a wet sack on the roof, and grandma hen goes into the soup, a different one. And if after all that there are still thin ones on the tray, then a bottle for some days, as printed. Then count again. Unwrap one of the good parcels, by the way, with pepper sauce and fried fish. The mother folds the empty leaf together without thinking. She even does it with receipts.</p>
-                <p>Hens go on with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cows with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid's for the few days in between. How many burst this morning?</p>
+                <h2>Shell Quality and Calcium Use in a Warm Coastal Climate</h2>
+                <p>Cracked eggs do not always point to a shortage of calcium. A calcium liquid manufacturer in Lomé's market should first ask when and where the damage occurs. If shells are strong when laid, the nest, tray or collection routine may be responsible. If they are thin or rough at laying, look at hen age, feed, heat, water and disease.</p>
+                <p>Hot hens pant and lose carbon dioxide, which makes shell formation more difficult. They also eat less. Offer feed during cooler hours, increase air movement and keep drinking water cool. Collecting eggs three or four times a day reduces crowding in the nest and lowers the number broken after laying.</p>
+                <p>Coarse limestone or clean oyster shell can release calcium during the night. Beach shells must be washed free of salt and sand, dried and crushed to a suitable particle size. The total ration still needs the correct calcium, phosphorus and vitamin D level. Random extra lime can reduce feed intake and unbalance the diet.</p>
+                <p>A liquid course can be considered for a few days when poultry are included on the label. Follow the rate for the actual volume of water used, prepare it fresh and stop on schedule. Old flocks may respond only slightly. Salty well water, infectious bronchitis or kidney disease needs its own investigation.</p>
+                <p>Low-yielding local cows rarely develop milk fever. Crossbreds with high production may be at greater risk after calving, and their vet should decide on a prevention plan. An oral product is suitable only for a standing cow that swallows normally. If she is down or has a twisted neck, call the vet and give nothing by mouth.</p>
+                <p>The range offers two concentrations. A 100 ml measure of Calcium Gold supplies 6000 mg calcium, while the same volume of Calcium Xtrapower supplies 3000 mg. Both list vitamin D3, B12, phosphorus, Shatavari and Jivanti. Your importer checks these ingredients and the target species. Always compare the dose on the individual label before opening the bottle.</p>
+                <p>More flock support is described under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Cattle owners can compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid should support a corrected ration and should not become a permanent answer to heat or poor egg handling.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Lomé</h2>
-                <p>Hens, age, cracked eggs out of a hundred, lime source: that's what a calcium liquid supplier in Lomé needs for a sensible answer.</p>
-                <p>Layer farms often take five litres, household keepers half a litre. Calcium liquid in the wrong size stands open too long in this heat.</p>
-                <p>Water with a lot of salt in it should be tested first.</p>
-                <p>In the same pot:</p>
+                <p>For each hundred eggs, note how many are cracked, thin or misshapen. A calcium liquid supplier in Lomé also needs hen age, limestone type, water source and house temperature.</p>
+                <p>Layer farms may use five litres efficiently, while a household keeper needs a smaller bottle. Calcium liquid that stays open for too long in warm conditions can lose quality.</p>
+                <p>Have salty or doubtful well water tested before mixing any product.</p>
+                <p>Related choices for layers and cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Shops can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own leaf</a>.</p>
+                <p>Shops may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Lomé</h2>
-                <p>Species on the label, herbs, vitamins and permit are checked by the importer. If you need a calcium liquid exporter in Lomé, say how much goes to hens and how much to cows.</p>
-                <p>The next batch is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who talked while folding? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Approval, herbs, vitamins and permitted species are reviewed by the importer. If you need a calcium liquid exporter in Lomé, divide the expected quantity between poultry farms and dairies.</p>
+                <p>Leak protection and labels are included on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss egg or calving records, <a href="../contact-us.php" title="Contact Us">contact us here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which of the two strengths do hens get?</span>
+                        <span>Which calcium strength is used for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The one whose label names poultry, at the rate printed. A calcium liquid supplier in Lomé should show you the line.</p>
+                        <p>Use only the product and rate whose label includes poultry. A calcium liquid supplier in Lomé should show you the species and dose before you buy.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it any use for old hens?</span>
+                        <span>Does liquid calcium help old hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A little for a short time at best. Contact us as a calcium liquid exporter in Lomé and tell us the flock's age.</p>
+                        <p>It may help a little for a short time, but age still limits shell quality. Contact us as a calcium liquid exporter in Lomé with the age of the flock.</p>
                     </div>
                 </div>
             </div>
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Which of the two strengths do hens get?",
+      "name": "Which calcium strength is used for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The one whose label names poultry, at the rate printed. A calcium liquid supplier in Lomé should show you the line."
+        "text": "Use only the product and rate whose label includes poultry. A calcium liquid supplier in Lomé should show you the species and dose before you buy."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it any use for old hens?",
+      "name": "Does liquid calcium help old hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A little for a short time at best. Contact us as a calcium liquid exporter in Lomé and tell us the flock's age."
+        "text": "It may help a little for a short time, but age still limits shell quality. Contact us as a calcium liquid exporter in Lomé with the age of the flock."
       }
     }
   ]

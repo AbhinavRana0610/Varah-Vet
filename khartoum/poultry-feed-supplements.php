@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Khartoum | Varah";
-  $description = "Poultry feed supplements from India for Khartoum feed makers, layer and broiler farms, vets and importers from Varah Healthcare: toxin, gut, liver, shell.";
+  $description = "Poultry feed supplements from India for Khartoum layer and broiler farms, feed makers and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Khartoum,Poultry Feed Supplements supplier in Khartoum,Poultry Feed Supplements exporter in Khartoum,Third party manufacturing of poultry feed supplements in Khartoum,Private label poultry feed supplements in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">Hibiscus Is Drunk Cold in Summer and Hot in Winter, Same Flower</p>
+                    <p class="vpro-product-subtitle">Seasonal Support for Layers and Broilers Fed on Sorghum and Oilseed Cakes</p>
 
                     <div class="vpro-product-features">
-                        <p>Dark red, sour, with a lot of sugar. In the heat it stands in a jug with ice, in January it steams in a glass. The seller has one sack and two methods, and everybody finds that normal. For layer and broiler farms, feed makers, vets, traders and importers that need a poultry feed supplements manufacturer in Khartoum, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry feeding in Khartoum has to change between the hot season and cool winter nights. Feed intake, water temperature, ventilation and ingredient quality should be reviewed for each period. For layer and broiler farms, feed makers, vets, traders and importers that need a poultry feed supplements manufacturer in Khartoum, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For layers, broilers and local hens</li>
                             <li><i class="fas fa-check"></i> For sorghum, groundnut cake, sesame cake and bran</li>
                             <li><i class="fas fa-check"></i> For heat, dust, toxins, wet litter and thin shells</li>
-                            <li><i class="fas fa-check"></i> One farm, two seasons, two ways</li>
+                            <li><i class="fas fa-check"></i> Different feeding plans for summer and winter</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Jug</h2>
-                    <p class="vpro-science-desc">Stir well.</p>
+                    <h2 class="vpro-science-title">Main Ingredients to Review</h2>
+                    <p class="vpro-science-desc">Quality changes from lot to lot.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Summer</h3>
-                                <p>Feed early, water cool, air.</p>
+                                <h3>Sorghum</h3>
+                                <p>Check tannin level, moisture and energy value.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Winter</h3>
-                                <p>Close at night, open by day.</p>
+                                <h3>Groundnut Cake</h3>
+                                <p>Test for aflatoxin and reject mouldy material.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Always</h3>
-                                <p>Dry feed, clean drinkers.</p>
+                                <h3>Sesame Cake</h3>
+                                <p>Balance its amino acids and minerals in the full formula.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Steep,<br>Strain, Pour</h2>
+      <h2>Seasonal Flock<br>Management</h2>
       <p>
-        Sugar to taste.
+        Review the plan before each season.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Steep</h3>
+        <h3>Step 1: Hot Months</h3>
         <p>
-          Take in the season.
+          Feed early and late, cool the water and reduce crowding.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Strain</h3>
+        <h3>Step 2: Cool Nights</h3>
         <p>
-          Remove what does not fit.
+          Control draughts while keeping enough fresh air in the house.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: All Year</h3>
         <p>
-          One product, right time.
+          Record feed, water, eggs, weight, litter and deaths.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Same Flower, Served Differently</h2>
-                <p>A plan for poultry that's meant to last for the whole year is right for perhaps half of it. A poultry feed supplements manufacturer in Khartoum's market should ask in which month you're reading this. In May hens eat little and drink a lot. They need their nutrients in a smaller amount of feed, given at four in the morning, and water that isn't as hot as tea. Tanks on the roof must have shade.</p>
-                <p>In January it's the nights that count. Then sheds are closed, dust and ammonia build up, and coughing starts.</p>
-                <p>Sorghum is the usual base. Some kinds contain tannins, which hold back digestion, so ask your nutritionist. Groundnut cake is rich in protein and prone to aflatoxin. Buy it dry, test it if you're able to, use it up fast. A toxin binder can reduce certain risks but doesn't save a mouldy lot.</p>
-                <p>Thin shells in the heat: hens pant out what the shell's built from. Cooling comes before calcium. Coarse limestone in the evening helps.</p>
-                <p>Newcastle is a constant threat, vaccinate by the vet's plan. Antibiotics on prescription only, and mind the waiting times. Report mass deaths, and burn or bury the birds as you're told to.</p>
-                <p>Pour both. Make a jug of hibiscus cold and a pot of it hot, and set two tables in front of the shed: May and January. On each lies a set of cards, always the same ones: feeding time, water, air, litter, light, lime, vitamins, binder. The first group sits down at May, in the sun, on purpose. They have to lay the cards in order of importance. Water goes right to the top, that's undisputed, nobody can think of anything else there. Then air. Then feeding time. Vitamins? Later, somewhere down there. The second group's at January with a blanket round their shoulders. With them air's at the top too, but for a different reason, and water comes only fourth. Now each group walks over to the other table and reads. How can lime be second with you and sixth with us? Then there's a debate, loud, with glasses in hand. In the end the two lists hang side by side on the shed door, and in between an arrow which somebody moves by hand, in April and in November. If you buy a product, write next to it which list it belongs to. One that's on both, right at the top, probably doesn't exist. The cold jug's empty first, naturally. Someone has poured the hot one over ice, and says that's January in May. The hens are lying in the shade with their wings out, and they'd vote for the table with the water.</p>
-                <p>Chicks are looked after at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Which list do your poultry feed supplements belong to? Where's the arrow?</p>
+                <h2>Better Poultry Performance in a Dry, Hot Climate</h2>
+                <p>Hens eat less in severe heat, so each kilogram of feed must provide balanced nutrients. A poultry feed supplements manufacturer in Khartoum's market should ask for daily feed intake before recommending extra vitamins or calcium. Feeding before sunrise and in the evening can help. Water tanks and pipes should be shaded, because birds may avoid hot water. Flushing the line around midday brings cooler water to the drinkers.</p>
+                <p>Shed design often gives a greater return than an additive. Raise or insulate the roof, protect side openings from direct sun and avoid too many birds in one house. Air must move at bird level. During a heat emergency, keep the flock calm and check drinkers repeatedly. Planting shade trees or adding roof insulation can prepare the farm for the following summer.</p>
+                <p>Winter nights bring different problems. Farmers may close the house to save warmth, which allows ammonia and dust to build up. Coughing then has to be separated from infectious disease. Keep litter dry, maintain controlled ventilation and open the house for longer once the morning becomes warm. A vet should examine birds with breathing trouble, swollen heads or sudden losses.</p>
+                <p>Sorghum can form a large part of poultry feed when variety and quality are suitable. High-tannin types may reduce growth and digestion. The complete formula also needs enough lysine, methionine, minerals and vitamins. A nutritionist can compare local ingredient tests with the needs of layers or broilers.</p>
+                <p>Groundnut products can carry high levels of aflatoxin after poor drying or storage. Test representative samples and discard unsafe lots. A binder may support the control of certain toxins at low levels, according to its label. It cannot make clearly contaminated feed fit for birds or remove every toxin.</p>
+                <p>Thin shells may result from heat, age, disease or low calcium intake. Provide coarse limestone in the evening and check the full ration. Gut and liver products should be used only for a named purpose. Antibiotics require veterinary prescription, correct dosing and a waiting period before eggs or meat are sold.</p>
+                <p>Young birds are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Read <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for shell support. Poultry feed supplements should fit the season, the ingredient test and the records of the individual flock.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Khartoum</h2>
-                <p>Write the month at the top when you contact a poultry feed supplements supplier in Khartoum, then bird type, number, feed, water temperature and problem.</p>
-                <p>Feed makers give their usual mix, with the share of groundnut cake. Poultry feed supplements have to suit the hot and the cool list alike or be ordered separately.</p>
-                <p>State that the buyer's checks have been carried out.</p>
-                <p>More to pour:</p>
+                <p>Send the formula, season, house temperature, water supply, bird type and age. A poultry feed supplements supplier in Khartoum can use these details to discuss a feed or water product.</p>
+                <p>Feed makers need stable goods, exact inclusion rates and batch data. Poultry feed supplements for small farms also need a simple measure and a pack that keeps dust out.</p>
+                <p>Mark each delivery date and use older sound stock first.</p>
+                <p>Products for birds of different ages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Feed makers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Feed makers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry product under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Khartoum</h2>
-                <p>First the buyer's checks on law, sanctions, bank, transport and safety, then the importer's on additives, halal needs and label. If you need a poultry feed supplements exporter in Khartoum, that's how we begin.</p>
-                <p>The rest is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>May or January? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredients, species, label and required evidence are checked by the importer. For buyers who need a poultry feed supplements exporter in Khartoum, we ask for storage and delivery conditions at the first stage.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for the checks before production.</p>
+                <p>To review a flock problem, <a href="../contact-us.php" title="Contact Us">send your records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which product for the hot season?</span>
+                        <span>Which product is suitable for the hot season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Tell us the feed and the problem first. Contact us as a poultry feed supplements exporter in Khartoum after your checks.</p>
+                        <p>It depends on feed intake, water, age and the problem observed. Contact us as a poultry feed supplements exporter in Khartoum with these details.</p>
                     </div>
                 </div>
             </div>
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Which product for the hot season?",
+      "name": "Which product is suitable for the hot season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tell us the feed and the problem first. Contact us as a poultry feed supplements exporter in Khartoum after your checks."
+        "text": "It depends on feed intake, water, age and the problem observed. Contact us as a poultry feed supplements exporter in Khartoum with these details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Conakry | Varah Healthcare";
-  $description = "Calcium liquid from India for Conakry layer farms, small dairies, vets and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower with D3.";
+  $description = "Calcium liquid from India for Conakry layer farms, small dairies, vets and importers. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Conakry,Calcium Liquid supplier in Conakry,Calcium Liquid exporter in Conakry,Third party manufacturing of calcium liquid in Conakry,Private label calcium liquid in Conakry";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Conakry</h1>
-                    <p class="vpro-product-subtitle">Four Metres of Rain a Year, and Eggs as Thin as Paper</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layers and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>In August the water runs down the walls, off the roofs and through the shoes. In the layer house the lime has gone lumpy, the feed smells odd, and in the tray lie eggs that you hardly dare to pick up. For layer farms, small dairies, vets and importers that need a calcium liquid manufacturer in Conakry, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg farms near Conakry often report more thin and broken shells during the rainy months, when lime and feed become damp and hens eat less. Liquid calcium can assist for a short time, but the ration comes first. For layer farms, small dairies, vets and importers that need a calcium liquid manufacturer in Conakry, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For layer farms, where the label allows it</li>
-                            <li><i class="fas fa-check"></i> For single high-yielding cows on a vet's word</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> Bottles that are empty before they are old</li>
+                            <li><i class="fas fa-check"></i> For layers where the label includes them</li>
+                            <li><i class="fas fa-check"></i> For high-yielding cows chosen by a vet</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Why So Thin?</h2>
-                    <p class="vpro-science-desc">Look at the tray.</p>
+                    <h2 class="vpro-science-title">Common Reasons for Weak Eggshells</h2>
+                    <p class="vpro-science-desc">More than one cause can be present in the same house.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Lime</h3>
-                                <p>Lumpy, dusty or forgotten.</p>
+                                <h3>Calcium Source</h3>
+                                <p>Fine, lumpy or missing limestone leaves little for shell formation at night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Appetite</h3>
-                                <p>Damp feed, less eaten.</p>
+                                <h3>Low Intake</h3>
+                                <p>Damp feed, heat and crowding stop hens from eating enough.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Hens</h3>
-                                <p>Old, ill or frightened.</p>
+                                <h3>Flock Condition</h3>
+                                <p>Old age, disease and disturbance also reduce shell strength.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Ask, Decide</h2>
+      <h2>Check Shells<br>in Three Steps</h2>
       <p>
-        Gently. With two fingers.
+        Use the same method each week.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Twenty eggs, same tray.
+          Record cracked and soft eggs from every row or pen.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Trace</h3>
         <p>
-          Since when, since what?
+          Compare lime, feed, water and roof leaks between rows.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Feed first, bottle second.
+          Repair the cause, then consider a short liquid course.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Shells in the Rainy Season</h2>
-                <p>Around the capital there are thousands of layers, and eggs are the cheapest meat in town. If in the rainy season one in ten breaks, the farm's profit's gone. A calcium liquid manufacturer in Conakry's market would like to be asked, but not first. First, the lime: coarse, dry, on offer in the evening. Oyster shell from the coast is excellent, if it's washed, heated, crushed coarsely, and kept dry. Next, the feed: damp mash isn't eaten, and mouldy mash harms the liver, and through it the shells.</p>
-                <p>If all that's right the liquid can support the flock for some days, if hens are on the label. Mix fresh every day, in clean drinkers, in the stated amount. After it's finished, press twenty eggs again and compare.</p>
-                <p>With cattle the need's small. An N'Dama with two litres hardly ever gets milk fever. If she's lying down after calving, look for other reasons with the vet. Only crossbred cows with a high yield might come on to a list. The cow has to be standing and swallowing. One that's lying down gets nothing in her mouth.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. Both contain phosphorus, D3, B12, Shatavari and Jivanti. Close the lid at once: in this humidity everything gets in.</p>
-                <p>Never give it to people, or to goats without the label's say-so.</p>
-                <p>Listen to the eggs. After dark three people sit round a table, in the middle there's a tray with thirty eggs from today and a candle. Each takes one, holds it in front of the flame, taps it lightly against a second. Tick. That's a good one. Tick. Tick. Tock! That's cracked, you hear it before you can see it. They make three piles: tick, tock and those with sandpaper spots. After ten minutes it's 21, 5, 4. But the interesting bit's on the underside, for each egg has a pencil mark for the row it came from. The tocks are nearly all from row three. What's different in row three? Somebody gets up, takes a torch and goes over in the rain. He's back in five minutes, soaked: above row three it's dripping through the roof, right into the lime trough. It's a kind of plaster by now. There isn't a hen on earth who'd be able to eat that. A sheet of tin, a new trough, fresh shell grit for the evening. Ten days later they sit there again, candle, tray. Tick, tick, tick. Twenty-eight. For the remaining two rows with old hens the vet's put down a course from the bottle, seven days. But row three needed a roofer. Outside it's pouring. From the inside it sounds like applause.</p>
-                <p>For the flock's health there's <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Screw calcium liquid tight and stand it in the dry. Tick. That's a good one.</p>
+                <h2>Calcium Support in a Very Wet Climate</h2>
+                <p>A few broken eggs on every tray soon remove the margin of a small farm. A calcium liquid manufacturer in Conakry's market should still ask about limestone before offering a bottle. Laying hens need coarse particles that dissolve slowly overnight. Oyster shell from the coast can serve this purpose when it is washed, heat treated, crushed to a suitable size and kept dry.</p>
+                <p>Feed deserves the next check. Hens leave mash that has become damp, and mouldy grain can harm the liver and general health. Empty the troughs regularly, store sacks above the floor and keep rain away from the feeding line. If only one row has weak shells, look for a leaking roof, a blocked drinker or a feeder that stays empty.</p>
+                <p>A liquid product may support the flock for a limited number of days when laying hens are named on its label. Measure the daily water use, prepare the stated amount fresh and clean the drinkers first. Count cracked eggs before and after the course. If nothing changes, continuing the product is not a solution and the flock should be examined.</p>
+                <p>The need in cattle is much smaller. N'Dama cows with a low milk yield seldom suffer from milk fever, so weakness after calving usually calls for a search for another cause. Crossbred cows with higher production and older cows with previous cases may be considered at risk. Let a veterinarian decide which animals to include.</p>
+                <p>A cow must be standing, alert and able to swallow before anything is given by mouth. An animal that is down, cold or unsteady needs urgent veterinary care, because liquid can enter the lungs. Large amounts of calcium during the weeks before calving can also be unhelpful. Dry-cow feeding should therefore be planned as a separate step.</p>
+                <p>The stronger product, Calcium Gold, contains 6000 mg calcium in 100 ml, and Calcium Xtrapower contains 3000 mg. Both include phosphorus, vitamin D3, vitamin B12, Shatavari and Jivanti. The importer should check the herbs, species and claims under Guinean rules. Close the container after every use, since humid air and dirty measuring cups shorten its useful life.</p>
+                <p>Continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flock support or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. Regular ruminant minerals are covered under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid fits best as a short, recorded measure beside good limestone, dry feed and healthy birds.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Conakry</h2>
-                <p>Number of hens, age, lime, water per day and three piles of eggs: from this a calcium liquid supplier in Conakry can calculate a course, or advise against it.</p>
-                <p>Vet shops may put the question about the roof on a sign. Calcium liquid's bought most in the month in which it leaks the most.</p>
-                <p>For cows a vet names the animal and the strength.</p>
-                <p>In other rows:</p>
+                <p>Send the number and age of the hens, type of lime, daily water use and share of cracked eggs. A calcium liquid supplier in Conakry can then estimate a course or point to a feeding fault.</p>
+                <p>Vet shops should keep the cow and layer directions apart. Calcium liquid must be given by the instructions for that species and product.</p>
+                <p>Store full containers upright in a cool, shaded room.</p>
+                <p>Products that work beside calcium:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For gut, liver and shells.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks, without extra calcium.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Shops can sell <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle carrying their own mark</a>.</p>
+                <p>Shops can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Conakry</h2>
-                <p>Species, herbs, strength and French directions go to the importer. If you need a calcium liquid exporter in Conakry, tell us litres of drinking water per day.</p>
-                <p>More is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Tick or tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Strength, species, herbs and French directions go to the importer for review. If you need a calcium liquid exporter in Conakry, include the preferred bottle size and the number of layers or cows to be served.</p>
+                <p>Leak checks and cartons are part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing</a>.</p>
+                <p>For help with quantities, <a href="../contact-us.php" title="Contact Us">share your flock or herd data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I hear a cracked egg?</span>
+                        <span>How can cracked eggs be found?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Tap two eggs together lightly; a dull sound means a crack. A calcium liquid supplier in Conakry will ask how many you found.</p>
+                        <p>Hold the egg in front of a bright lamp in a dark room, where fine cracks become visible. A calcium liquid supplier in Conakry will ask what share of eggs is affected.</p>
                     </div>
                 </div>
 
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "How do I hear a cracked egg?",
+      "name": "How can cracked eggs be found?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap two eggs together lightly; a dull sound means a crack. A calcium liquid supplier in Conakry will ask how many you found."
+        "text": "Hold the egg in front of a bright lamp in a dark room, where fine cracks become visible. A calcium liquid supplier in Conakry will ask what share of eggs is affected."
       }
     },
     {

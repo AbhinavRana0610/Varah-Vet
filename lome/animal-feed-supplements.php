@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Lomé | Varah";
-  $description = "Animal feed supplements from India for Lomé importers, feed mills, poultry, cattle, sheep and goat farms, made by Varah Healthcare to an agreed order.";
+  $description = "Animal feed supplements from India for Lomé importers, feed mills and farm suppliers. Varah Healthcare makes poultry, cattle, sheep and goat products.";
   $keyword = "Animal feed supplements manufacturer in Lomé,Animal feed supplements supplier in Lomé,Animal feed supplements exporter in Lomé,Third party manufacturing of animal feed supplements in Lomé,Private label animal feed supplements in Lomé,Veterinary feed supplements Lomé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">Forty People Pull One Rope, and the Net Comes Up the Beach Singing</p>
+                    <p class="vpro-product-subtitle">A Feed Supplement Range for Coastal Poultry and Northern Livestock in Togo</p>
 
                     <div class="vpro-product-features">
-                        <p>At dawn a boat has laid the net far out in a wide curve. Now there are two ropes on the sand, twenty people on each, heels dug in, and somebody sings the line that sets the pull. If one side goes faster, the fish swim out at the other. For importers, feed mills and farms that need an animal feed supplements manufacturer in Lomé, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Togo is a long, narrow country with humid poultry areas near the coast and drier grazing land in the north. Lomé connects both through its port, traders and main road. For importers, feed mills and farms that need an animal feed supplements manufacturer in Lomé, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills and farm suppliers</li>
-                            <li><i class="fas fa-check"></i> For poultry near the coast, herds in the north</li>
-                            <li><i class="fas fa-check"></i> Made in India, approval checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Both ropes at the same speed</li>
+                            <li><i class="fas fa-check"></i> For coastal poultry and northern cattle, sheep and goats</li>
+                            <li><i class="fas fa-check"></i> Made in India, with approval checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Sealed packs for city shops and market towns</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Sand</h2>
-                    <p class="vpro-science-desc">Dig your heels in.</p>
+                    <h2 class="vpro-science-title">Different Needs From South to North</h2>
+                    <p class="vpro-science-desc">Region and species should both appear in an enquiry.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Left Rope</h3>
-                                <p>Feed and water, every day.</p>
+                                <h3>Coastal Zone</h3>
+                                <p>Layers, broilers and household sheep in a warm, humid climate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Right Rope</h3>
-                                <p>Health, vaccines, records.</p>
+                                <h3>Central Area</h3>
+                                <p>Mixed farms with maize, soya, yam and cassava residues.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Song</h3>
-                                <p>Someone sets the pace. You.</p>
+                                <h3>Northern Savanna</h3>
+                                <p>Cattle, small ruminants and guinea fowl facing one long dry season.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cast,<br>Pull, Share</h2>
+      <h2>Three Checks<br>for Every Order</h2>
       <p>
-        All together, now.
+        They keep the product list short and useful.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cast</h3>
+        <h3>Step 1: Need</h3>
         <p>
-          Decide what you want to catch.
+          Name the feeding gap and the evidence for it.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pull</h3>
+        <h3>Step 2: Label</h3>
         <p>
-          Work both sides evenly.
+          Confirm the species, dose, language and shelf life.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Share</h3>
+        <h3>Step 3: Result</h3>
         <p>
-          Count, and divide fairly.
+          Agree on a date to review intake, health or production.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>If One Side Runs Ahead</h2>
-                <p>A farm that spends a lot on feed and nothing on vaccines is pulling on one rope. The other way round it's no better. An animal feed supplements manufacturer in Lomé's market isn't a third rope. A supplement's one more pair of hands, on whichever side is falling behind, and first you've got to see which side that is.</p>
-                <p>The country is long and narrow. Down here there are layer farms, broilers for the holidays, sheep tied up behind the house. Six hundred kilometres further north cattle walk over dry savannah. One product list for both would be a net with a hole in it.</p>
-                <p>Before goods arrive, the importer asks the livestock authority how each item's classed, what has to be registered, and what the French label must say. We give composition, specification and batch data for it.</p>
-                <p>Newcastle disease, sheep plague and foot-and-mouth disease aren't caught with vitamins. They're caught with vaccines, on time, by a vet or trained vaccinator.</p>
-                <p>Ours is a feed product. It heals nothing, and we don't say that it does.</p>
-                <p>Pull a rope, all of you. Take the long one from the well, tie a loaded handcart to the middle of it, and stand half the household on the left, half on the right. Left is called feed. Right is called care. The auntie sings, because she's the loudest. On the first try feed pulls like mad, three strong boys, and the cart turns round on the spot and tips the pumpkins on the ground. Look, says auntie, that was us in August: the best maize in the street, and forty hens dead since no one had fetched the vaccine. Change over. Now care has the strong ones, everything's swept, vaccinated and written down, and the trough's empty at noon. The cart spins the other way. Third try, evenly spread, and auntie slows the song right down. Heeeave. It comes, straight, and not one pumpkin falls off. Where was it heavy? On the left, in the last few metres. So there's a gap in the feed in the last weeks before the harvest, when maize is dear. That's the place where another pair of hands would help, and you can ask what sort. Down on the beach, by the way, everybody who's touched the rope gets fish, even the tourist who only held on for the photo. He got the smallest one.</p>
-                <p>Hands for each side: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the feed rope, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the herds. Animal feed supplements pull along, they don't sing. Which side was lagging?</p>
+                <h2>Selecting Products for Togo's Coast and Savanna</h2>
+                <p>A single product list cannot serve every Togolese farm equally well. An animal feed supplements manufacturer in Lomé's market should ask whether the goods will be sold on the coast or sent to Kara, Dapaong or another northern town. Poultry farms near the capital follow daily feed and water records. Cattle in the savanna depend more on grazing distance, crop residues and the length of the dry season.</p>
+                <p>Balanced spending is important. Money used for good feed may be wasted if birds are not vaccinated, and vaccines cannot replace missing protein. Farmers should review feed, water, housing and health together. A supplement may then correct a smaller, known gap. This approach also gives dealers a clear reason for recommending one product and leaving another on the shelf.</p>
+                <p>Newcastle disease, PPR and foot-and-mouth disease require prevention and advice from the veterinary service. They cannot be avoided with vitamins or minerals. Unusual losses should be reported before live animals are taken to market. Dealers who share this message help to protect neighbouring farms as well as their own customers.</p>
+                <p>The importer contacts the responsible authority about product category, registration, documents and French label details. Varah can answer questions on composition, specification and batch testing. We do not state that our products are approved in Togo. An approval in another West African country should not be used in place of local confirmation.</p>
+                <p>Warm sea air affects storage in Lomé, although the coast receives less rain than many inland areas. Keep sacks sealed, use pallets and avoid stores with standing water or direct afternoon sun. Goods travelling north need strong cartons because they may be loaded and unloaded several times. A visible batch code should remain on every retail pack.</p>
+                <p>Small packs are practical for families with a few sheep, goats or hens. They must be filled and labelled by the manufacturer. Powder scooped from an open sack loses its directions and can become damp or contaminated. Where buyers read little French, a clear drawing and a marked measure help, but the seller must still explain the dose.</p>
+                <p>Flock owners may continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, ruminant keepers with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and livestock traders with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements are most useful when the buyer can say what is missing from the present ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Lomé</h2>
-                <p>Say coast or north, name the species and the gap you've found: an animal feed supplements supplier in Lomé needs no more for a first reply.</p>
-                <p>Traders who serve the market towns want packs that can be sold on in small amounts, still sealed. Animal feed supplements scooped out of an open sack lose their label and soon their value.</p>
-                <p>Pictures of the dose help where few people read French.</p>
-                <p>In the net:</p>
+                <p>Mention coast or north, species, usual feeds and preferred pack size. An animal feed supplements supplier in Lomé can use this short description to select data sheets for your importer.</p>
+                <p>Traders serving weekly markets need goods that remain sealed until the final sale. Animal feed supplements in clean retail packs are easier to trace than loose powder.</p>
+                <p>Tell us if drawings are required beside the French directions.</p>
+                <p>Find products by livestock group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>Traders with a name of their own go to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Traders with a registered brand can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Lomé</h2>
-                <p>We make, test and code the goods in India, and an authorised company here brings them in. If you need an animal feed supplements exporter in Lomé, tell us who that will be.</p>
-                <p>What happens in between is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who's singing at your place? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>The goods are manufactured, tested and coded in India. An authorised company in Togo imports and sells them. If you need an animal feed supplements exporter in Lomé, include its name and responsibilities in your enquiry.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for shipment planning.</p>
+                <p>To discuss your sales area, <a href="../contact-us.php" title="Contact Us">send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which should I buy first, vaccine or supplement?</span>
+                        <span>Which comes first, a vaccine or a supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Vaccine. An animal feed supplements supplier in Lomé who tells you otherwise is pulling on the wrong rope.</p>
+                        <p>Disease prevention comes first. An animal feed supplements supplier in Lomé should advise you to follow the veterinary vaccination plan before buying nutritional extras.</p>
                     </div>
                 </div>
 
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "Which should I buy first, vaccine or supplement?",
+      "name": "Which comes first, a vaccine or a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Vaccine. An animal feed supplements supplier in Lomé who tells you otherwise is pulling on the wrong rope."
+        "text": "Disease prevention comes first. An animal feed supplements supplier in Lomé should advise you to follow the veterinary vaccination plan before buying nutritional extras."
       }
     },
     {

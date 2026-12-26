@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Dodoma | Varah Healthcare";
-  $description = "Calcium liquid from India for Dodoma dairy farms, vets, layer farms, agrovet shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, D3.";
+  $description = "Calcium liquid from India for Dodoma dairy farms, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Dodoma,Calcium Liquid supplier in Dodoma,Calcium Liquid exporter in Dodoma,Third party manufacturing of calcium liquid in Dodoma,Private label calcium liquid in Dodoma";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Dodoma</h1>
-                    <p class="vpro-product-subtitle">The Baobab Keeps Its Water Inside and Says Nothing</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy Cows at Calving and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>It looks as if it had been planted upside down, bare for most of the year. But its trunk is a tank, filled in the few wet weeks and drawn on slowly afterwards. A cow stores calcium in her bones in much the same way, and at calving the tap can jam. For dairies, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Dodoma, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A small number of cows need extra calcium around calving, mainly older crossbreds with high milk production. Laying hens also need a steady calcium supply for their eggshells. For dairies, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Dodoma, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For crossbred cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> For layers, by label, once feed and shade are right</li>
+                            <li><i class="fas fa-check"></i> For cows that a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> From a 500 ml bottle to a 20 litre can</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Inside the Trunk</h2>
-                    <p class="vpro-science-desc">Knock. Hollow or full?</p>
+                    <h2 class="vpro-science-title">Which Animals May Need Support</h2>
+                    <p class="vpro-science-desc">Age, milk yield and history guide the decision.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tank</h3>
-                                <p>Bones. Plenty is stored there.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Older crossbred cows with high yields or earlier cases of milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tap</h3>
-                                <p>Slow to open at calving.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers and zebu cows with a modest milk yield.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cup</h3>
-                                <p>A liquid, for that short gap.</p>
+                                <h3>Emergency</h3>
+                                <p>A cow that is down, cold or dull needs a vet and nothing by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Knock,<br>Open, Close</h2>
+      <h2>Safe Use<br>Around Calving</h2>
       <p>
-        No axe needed.
+        Prepare before the cow is due.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Knock</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Is this cow at risk at all?
+          Ask a vet which cows belong on the risk list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Open</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Standing, swallowing, by label.
+          Use the labelled dose only when she stands and swallows normally.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Close</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Done. Note the date.
+          Write down the time, amount and her condition afterwards.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Short Gap, Not a Long Habit</h2>
-                <p>A healthy cow has enough calcium in her skeleton for years. The trouble at calving is speed: the udder wants it at once, and the bones take a day or two to let go. A calcium liquid manufacturer in Dodoma's market sells something for that day or two, to a cow of whom it's expected. That's mainly the older crossbred with plenty of milk. A zebu with a calf and two litres looks after herself.</p>
-                <p>Have a vet decide which cows go on the list. The product's given by mouth when she's on her feet, alert and swallowing. A cow that's lying down, cold and dull, needs the vet and an injection. Meanwhile, sit her up on her breastbone, give shade, and pour nothing in.</p>
-                <p>Weeks before, the dry cow's ration sets the course: grass hay and stover, no surplus of legume leaves, minerals as advised, clean water, neither thin nor fat.</p>
-                <p>With layers, soft shells in October are generally heat, too little feed eaten, or fine lime instead of grit. Put up shade, offer coarse limestone in the late afternoon and cool water. If a gap's still there, look at the label for hens and the number of days. Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg.</p>
-                <p>Both have D3, B12, phosphorus, Shatavari and Jivanti. More isn't better, so don't combine calcium products without asking.</p>
-                <p>Play baobab. Fill a big bucket with water, stand it on a crate and call it the bones. Below there's a cup, that's the udder, and in between a hose with a peg on it. The peg's the tap. Now somebody calls out: calving! From this moment the cup has to be kept full, although a child keeps emptying it with a spoon, that's the calf. Whoever's on the peg isn't allowed to hurry. They open it as slowly as they can count to sixty. Look at the cup: at twenty it's nearly dry, with the bucket above it full to the brim. That's milk fever, explained without a single long word. In the second round a helper's standing beside it with a small jug, and at twenty they pour a little in, carefully, twice. At sixty the hose takes over. The jug's put down. Does anybody want to keep pouring? Try it, it runs over the edge, and your feet are wet. Then one last round with a cow that gives two litres: the calf gets a very small spoon. The cup doesn't even go down by a finger. No jug required, and no shopping either. Water the nearest tree with what's left. It'll keep it for you.</p>
-                <p>After that it's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put the calcium liquid jug down at sixty. Fifty-eight, fifty-nine.</p>
+                <h2>Calcium Use for Cows and Hens in a Hot, Dry Region</h2>
+                <p>Milk production begins suddenly, and the cow must release calcium from her bones and absorb more from feed. Some cows adjust too slowly. A calcium liquid manufacturer in Dodoma's market should explain that the product serves this short period and is not a daily tonic. A zebu cow that feeds one calf rarely has the same demand as a high-yielding crossbred.</p>
+                <p>Preparation starts in the dry period. Grass hay or stover, clean water and suitable magnesium form a better base than large amounts of legume leaves, which can be rich in calcium. A calcium-rich mineral is often unsuitable in the last weeks before calving. Ask a veterinarian or nutritionist to set the ration for this stage.</p>
+                <p>The liquid is given slowly to an alert cow that is standing and able to swallow. Keep her head close to its natural level, because lifting it too high increases the risk of liquid entering the lungs. Follow the label for the dose and any repeat. Do not add another calcium product without advice.</p>
+                <p>A cow that cannot rise may have milk fever, an injury, an infection or another serious condition. Call a veterinarian immediately. Support her on her breastbone, give shade and protect her from hard ground. Pour nothing into her mouth. Calcium injections should be given only by a trained person under veterinary direction.</p>
+                <p>Layer farms often see weaker shells in the hottest months. Hens eat less when they are hot, so they may take in too little calcium even from a good feed. Improve shade and airflow, keep water cool and offer coarse limestone in the late afternoon. Bird age and disease should also be checked.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml, and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The vet can compare the two labels and choose a strength for the animal. The importer checks the herbal ingredients, species, claims and registration.</p>
+                <p>Related feeding advice is available under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. When a cow or flock has a clear need, calcium liquid can support the plan for a short time beside proper feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Dodoma</h2>
-                <p>Tell a calcium liquid supplier in Dodoma how many cows calve in which months, their litres, and how many the vet has marked. That gives a figure for bottles.</p>
-                <p>Shops can hang a card beside it with two pictures, cow standing and cow lying. Calcium liquid belongs to the first one only.</p>
-                <p>Store it below the hottest shelf, tightly closed.</p>
-                <p>Round the trunk:</p>
+                <p>Tell us how many cows are due, their usual milk yield and earlier milk fever cases. A calcium liquid supplier in Dodoma can then estimate the number of bottles and discuss pack size.</p>
+                <p>Agrovet shops should show clearly that a cow lying down must not be drenched. Calcium liquid belongs on a shaded shelf beside the vet's telephone number.</p>
+                <p>Keep bottles closed, upright and within the storage range on the label.</p>
+                <p>Products for cows and layers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Wholesalers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Wholesalers may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Dodoma</h2>
-                <p>Herbs, species, strength and registration are checked by the importer first. If you need a calcium liquid exporter in Dodoma, give us cows or hens and the number.</p>
-                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for the next steps.</p>
-                <p>Are your feet wet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Tell us whether the product is for cows or hens, because directions and label review differ. For buyers who need a calcium liquid exporter in Dodoma, we quote by strength, pack size and quantity.</p>
+                <p>Packing and papers are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For label details, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Seldom. She gives little milk and usually copes. If she is weak, let a vet look for the cause.</p>
+                        <p>Seldom, because her milk yield is usually modest. If she is weak after calving, ask a vet to look for the cause.</p>
                     </div>
                 </div>
 
@@ -322,7 +322,7 @@
       "name": "Does a zebu cow need calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seldom. She gives little milk and usually copes. If she is weak, let a vet look for the cause."
+        "text": "Seldom, because her milk yield is usually modest. If she is weak after calving, ask a vet to look for the cause."
       }
     },
     {

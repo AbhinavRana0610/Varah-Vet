@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Mogadishu | Varah Healthcare";
-  $description = "Mineral mixture from India for Mogadishu livestock shops, cattle, goat and sheep keepers, dairies and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Mogadishu livestock shops, cattle, goat and sheep keepers and importers from Varah Healthcare: calcium, phosphorus, zinc.";
   $keyword = "Mineral Mixture manufacturer in Mogadishu,Mineral Mixture supplier in Mogadishu,Mineral Mixture exporter in Mogadishu,Third party manufacturing of mineral mixture in Mogadishu,Private label mineral mixture in Mogadishu";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Mogadishu</h1>
-                    <p class="vpro-product-subtitle">From a Cut in the Bark a Drop Runs Out, Hardens in the Sun, and Smells of a Whole House</p>
+                    <p class="vpro-product-subtitle">Measured Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>The tree stands on bare rock, with no soil, as if it had been glued on. The gatherer makes a small cut, no deeper than a fingernail, and goes on. After two weeks pale tears are hanging there. She scrapes them into a basket. In the evening one lies on a glowing coal, and the whole hut's full of it. For livestock shops, cattle, goat and sheep keepers, dairies and importers that need a mineral mixture manufacturer in Mogadishu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Livestock on dry grass, browse and stover may receive enough salt from wells while still lacking phosphorus or zinc. A mineral product should fill the actual gap and be measured for each species. For livestock shops, cattle, goat and sheep keepers, dairies and importers that need a mineral mixture manufacturer in Mogadishu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For browse, dry grass, stover and bought hay</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One small piece fills the room</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for shops and herds</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Glowing Coal</h2>
-                    <p class="vpro-science-desc">Not too much.</p>
+                    <h2 class="vpro-science-title">Sources of Minerals in the Diet</h2>
+                    <p class="vpro-science-desc">No single source supplies everything.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rock</h3>
-                                <p>Poor ground. Browse grows anyway.</p>
+                                <h3>Browse and Trees</h3>
+                                <p>Leaves may provide more minerals than old, dry grass.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tear</h3>
-                                <p>Minerals. Small, collected slowly.</p>
+                                <h3>Salty Wells and Soil</h3>
+                                <p>These mainly provide sodium and can be too salty for some animals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coal</h3>
-                                <p>Rumen. Without it, no scent.</p>
+                                <h3>Oilseed Cake and Bran</h3>
+                                <p>These feeds add phosphorus but should be included in the ration calculation.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Wait, Gather</h2>
+      <h2>Giving the<br>Right Amount</h2>
       <p>
-        Two weeks later.
+        Work with grams and animal numbers.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Look into it, not too deep.
+          Check the measuring scoop with a scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Divide</h3>
         <p>
-          Feed it daily and be patient.
+          Feed cattle, goats, sheep and young stock in separate groups.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Gather</h3>
+        <h3>Step 3: Monitor</h3>
         <p>
-          Count kids, coats and hooves.
+          Compare the quantity used with the planned amount each week.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One Tear Is Enough</h2>
-                <p>Nobody burns a basketful at once. You'd be coughing. A mineral mixture manufacturer in Mogadishu's market has a product where it's just the same: grams, every day, and it's to be noticed in the whole herd after some months. A handful at once is wasted, or it does harm.</p>
-                <p>Goats and camels find a lot in thorn bushes and deep-rooted trees. Cattle and sheep on dry grass find less, phosphorus most of all. Herders have always known it, and walk their animals to salty wells and salt earth. Keep that up. It's sodium above all that's found there.</p>
-                <p>What's missing after that can be given with this: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. As a general guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep.</p>
-                <p>For sheep have the copper content confirmed. For camels there's no quantity on it: vet. And hens need something else.</p>
-                <p>The importer asks about culture, vitamins and evidence for ingredients.</p>
-                <p>Put one on the coal. The brazier's in the middle, everybody shuts their eyes, and the aunt's laying something on it, and you've got to say what it is, and how much. First, one tear. Aaah. After a minute it's in the curtains. Second go: nothing! says the nephew. Right, there wasn't anything on it, that's your cows since the dry season, says the aunt. Third, she tips on half a bag. Somebody shouts, everybody runs out, eyes streaming. That's what you did in April, when it suddenly occurred to you, half a sack in the trough in one day, and the greedy white one ate it all and had the runs. Air the room. Now with a system. Thirty days are thirty tears in a little box, each as big as a chickpea, and every evening one's put on the coal when the animals come home. At the same time somebody goes round with the scoop, forty grams per cow, and for goats the half scoop, mixed with a bit of bran, so the white one can't take from others. The smell reminds you. If one evening it doesn't smell of anything, the grandmother calls from the back: who's forgotten the cows? After three months you count. Kids, calves, broken hooves, bones that have been chewed. Fewer, more? In the north whole hillsides belong to families, and each knows its trees by name. If you cut too often, the tree dries up. So every couple of years they leave it in peace.</p>
-                <p>Browse and the journey are at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, milk's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, weak ones are at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture's one tear each evening. What does it smell of at your place?</p>
+                <h2>Mineral Feeding for Herds, Shops and Dairies</h2>
+                <p>Cattle and sheep that eat mainly dry grass may lack phosphorus. Goats often choose leaves and pods, so their diet can be different even in the same area. A mineral mixture manufacturer in Mogadishu's market should ask what each species really eats. Poor appetite, slow growth or bone chewing should also be discussed with a vet, because several causes are possible. Old bones must be removed, as they can carry the toxin that causes botulism.</p>
+                <p>Each kilogram of our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, together with vitamins and lactobacillus. Adult cattle generally receive 40 to 50 grams a day. The usual guide for calves, goats and sheep is 20 to 25 grams. Smaller animals may need less, as directed by the label or adviser.</p>
+                <p>Quantity is easy to calculate. Forty goats at 20 grams a day need about 24 kilograms in 30 days. A shop can use the same method for any herd by multiplying daily grams, animal numbers and days. The result helps the buyer avoid a shortage and also shows when use is too high.</p>
+                <p>Animals visiting salty wells may already take in plenty of sodium. Extra salt can then reduce feed intake or cause illness, especially when good drinking water is scarce. Test the water where possible. The mineral mixture should not be added to a well or common drinking trough, because intake cannot be controlled.</p>
+                <p>A little moist bran or chopped feed helps the powder stay in place. Provide enough trough space and protect the mineral from rain. If one animal eats a large amount, remove access, offer water and hay and call a vet for advice. Do not wait for severe signs before asking.</p>
+                <p>Check copper before giving the product to sheep. Do not use this ruminant mixture for poultry. Dairy cows in the last weeks before calving also need separate advice, since a calcium-rich product may be unsuitable then. The importer should review vitamins, culture, species and ingredient evidence.</p>
+                <p>See <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for changes in feed, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. A mineral mixture gives the most value when it is supplied in the correct daily amount beside water and adequate feed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For browse, dry grass, stover and hay diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Mogadishu</h2>
-                <p>Cattle, goats, sheep, how many of each, and which wells: a mineral mixture supplier in Mogadishu works out the month from that.</p>
-                <p>Shops do best with one and five kilos. Mineral mixture for herders on the move has to fit into a shoulder bag and stay dry in a sudden rain.</p>
-                <p>Have the camel question answered in the leaflet too.</p>
-                <p>In the basket:</p>
+                <p>Livestock shops can send the number of cattle, goats and sheep served and the usual feed in each area. A mineral mixture supplier in Mogadishu can turn these figures into a monthly quantity.</p>
+                <p>Coastal shops need moisture-proof storage. Mineral mixture should stay in closed bags on pallets, away from outside walls, wet floors and direct sun.</p>
+                <p>Mark the opening date on every bag used in the shop or farm.</p>
+                <p>Products for complete herd feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Livestock shops can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own picture</a>.</p>
+                <p>Livestock businesses can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">mineral packs with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Mogadishu</h2>
-                <p>Class, culture, copper, evidence and languages are the importer's business. If you need a mineral mixture exporter in Mogadishu, give head and months, and how it's to be carried on from the port.</p>
-                <p>The scent drifts over to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who forgot the cows? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A complete ingredient and label review is needed before entry. If you need a mineral mixture exporter in Mogadishu, provide pack size, quantity, species and the importer's list of required papers.</p>
+                <p>Read the order steps under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a quantity estimate, <a href="../contact-us.php" title="Contact Us">send animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if one cow eats the whole trough?</span>
+                        <span>What if one cow eats a large amount of mineral?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Remove it, give water and hay, and ring a vet if she scours or staggers. Mix with bran and feed separately.</p>
+                        <p>Remove the trough, offer water and hay and call a vet promptly. Tell the vet how much is missing and when it happened.</p>
                     </div>
                 </div>
 
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "What if one cow eats the whole trough?",
+      "name": "What if one cow eats a large amount of mineral?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Remove it, give water and hay, and ring a vet if she scours or staggers. Mix with bran and feed separately."
+        "text": "Remove the trough, offer water and hay and call a vet promptly. Tell the vet how much is missing and when it happened."
       }
     },
     {

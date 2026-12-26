@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Khartoum | Varah";
-  $description = "Growth promoter supplements from India for Khartoum calf keepers, broiler farms, vets and importers from Varah Healthcare: herbal Calf Expert, bird liquid.";
+  $description = "Growth promoter supplements from India for Khartoum calf keepers, broiler farms, vets and importers: Varah Healthcare Calf Expert and a poultry liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Khartoum,Growth Promoter Supplements supplier in Khartoum,Growth Promoter Supplements exporter in Khartoum,Third party manufacturing of growth promoter supplements in Khartoum,Private label growth promoter supplements in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">Up in the Date Palm Sits a Man With a Rope, and He Counts in Years</p>
+                    <p class="vpro-product-subtitle">Herbal Calf Expert and a Separate Nutrient Liquid for Broilers and Other Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>He climbs barefoot, a rope round his waist, a curved knife between his teeth. Below him the children spread out a mat. His grandfather planted this palm, and it bore nothing for the first five years. Nobody scolded it. For calf keepers, broiler farms, vets, traders and importers that need a growth promoter supplements manufacturer in Khartoum, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Calves and broilers can lose growth quickly when heat, disease or poor feeding reduces intake. The cause should be corrected before a nutritional product is added. For calf keepers, broiler farms, vets, traders and importers that need a growth promoter supplements manufacturer in Khartoum, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Feet in water, head in the sun</li>
+                            <li><i class="fas fa-check"></i> Use based on age, feeding and health records</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Palm</h2>
-                    <p class="vpro-science-desc">Hats on.</p>
+                    <h2 class="vpro-science-title">Product Information at a Glance</h2>
+                    <p class="vpro-science-desc">Read the label for the exact species.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Offshoot</h3>
-                                <p>A calf. Protect it.</p>
+                                <h3>Calf Expert</h3>
+                                <p>Herbs, vitamins and minerals for calves in 500 ml and 1 litre bottles.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Channel</h3>
-                                <p>Milk and water, regularly.</p>
+                                <h3>Poultry Nutrient Liquid</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins for birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bunch</h3>
-                                <p>A cow, in some years.</p>
+                                <h3>Not a Drug</h3>
+                                <p>No antibiotic or hormone is listed in either formula.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Plant,<br>Water, Climb</h2>
+      <h2>Investigate Slow<br>Growth</h2>
       <p>
-        Not before its time.
+        Check management before changing products.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Plant</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          A good start in two hours.
+          Use weight, age, breed guide and earlier records.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: Examine</h3>
         <p>
-          Milk, twice daily, enough.
+          Review heat, feed, water, parasites and signs of illness.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Harvest when it is grown.
+          Fix the main cause, then decide whether support is useful.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Nobody Scolds a Young Palm</h2>
-                <p>Between a calf and the household there's one cow, and both are thirsty. A growth promoter supplements manufacturer in Khartoum's market can't settle this argument with a bottle. It can help to do the sums: what does a litre bring today, and what does a heifer bring who calves half a year sooner?</p>
-                <p>The word growth promoter is just a section name on our website. The formulas behind it list no hormones and no antibiotics. The importer checks whether a label may say that at all.</p>
-                <p>Calf Expert is a herbal supplement with vitamins and minerals for calves, in 500 ml and 1 litre bottles. It goes alongside milk, clean water, tender hay and what the vet has planned against ticks and worms.</p>
-                <p>The liquid for poultry with soya protein hydrolysate, amino acids and vitamins is only for birds. In a hot shed, by the way, cool water makes for more growth than any additive.</p>
-                <p>Lambs for fattening, kids and camels are on neither label, even if somebody at the market says otherwise.</p>
-                <p>Calves in the heat need shade with a draught, water from the first days on, and milk in the cool hours. When there's scours it's fluids at once, a lot of them and often, and get the vet or health worker.</p>
-                <p>Plant a date stone. Each child and each grown-up presses one into a tin with sand, and on the tin they write the name of a calf in the yard. The tins stand in a row, by the wall, where there's shade at midday. Now the watering begins, morning and evening, and here's the rule: whoever waters the tin has seen the calf beforehand. Seen, that means belly, tail, eyes, and whether the bucket was empty. Then a cup of water on the sand. For the first weeks nothing whatever happens. Sand. The little ones dig in it to look, and get told off. That's the hard part, and it's the same with calves: from one day to the next you see nothing. On the wall behind them there's a line of chalk for each one, with the chest measurement every two weeks. There it does move! Not in the tin, but on the wall. After two months a green spike comes out of the third tin, as sharp as a needle, and everybody's called. The calf of that name has got eleven centimetres rounder. Coincidence, says grandfather, and smiles. If the vet adds a herbal product for one, tie a thread round its tin and take it off again on the last day. What will become of the spikes? In five years perhaps a palm that doesn't yet bear. By then the calf's had a calf herself, twice. She was quicker. The man up there with the knife calls down that you should step aside, here comes a bunch.</p>
-                <p>After weaning you'll find <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements are the thread round the tin. Who watered today?</p>
+                <h2>Rearing Calves and Broilers in High Temperatures</h2>
+                <p>Families sometimes sell most of the milk and hope that a tonic will make up the difference for the calf. A growth promoter supplements manufacturer in Khartoum's market should say clearly that it cannot. A calf needs colostrum within the first hours and enough milk every day. In the early weeks, a tenth of body weight is a common minimum guide, adjusted by a vet or adviser.</p>
+                <p>Heat also affects milk intake. Feed calves in the cooler hours, use clean containers and provide drinking water from the first days. The pen should have shade, moving air and dry bedding. Do not close calves in a metal shelter during the afternoon, because temperatures inside can become dangerous. Simple shade made from mats or straw can be cooler when air passes freely below it.</p>
+                <p>Calf Expert may be used for calves as directed beside milk, water and suitable starter feed. It does not treat diarrhoea, pneumonia, worms or tick disease. A scouring calf needs early fluid replacement and veterinary advice. If it is too weak to swallow, nothing should be given by mouth.</p>
+                <p>The poultry liquid is a different formula. It can add amino acids and vitamins for a limited period when the label and flock conditions are suitable. Check that birds already receive a balanced feed, enough energy and cool water. Extra nutrients cannot help birds that have stopped eating because of extreme heat.</p>
+                <p>Weigh broilers from several areas of the house and calculate the average. For calves, use a scale or measure chest girth at the same point every week. Write down feed changes, treatments and very hot days beside each result. These notes show whether a product was followed by better growth or whether another change had more influence.</p>
+                <p>Although the website uses the category growth promoter, the importer must review the term before sale. Some markets give it a special legal meaning. Species, ingredients, claims and Arabic wording also need approval. We do not promise a fixed weight gain or recommend a poultry product for lambs or calves.</p>
+                <p>Weaned cattle can be planned with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and birds with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements should follow a known need, a correct species and a measured result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Khartoum</h2>
-                <p>Make it clear to a growth promoter supplements supplier in Khartoum whether you mean calves or poultry, and add milk, housing, heat and storage.</p>
-                <p>Traders must turn away customers who want it for fattening lambs. Growth promoter supplements without the right species on the label aren't sold.</p>
-                <p>A chalk line on the wall is all the technology you need.</p>
-                <p>In the same garden:</p>
+                <p>Tell us whether you have calves or poultry, their age, number, feed and recent growth figures. A growth promoter supplements supplier in Khartoum can then supply information for the correct formula.</p>
+                <p>Stores should keep the calf and poultry bottles in separate places. Growth promoter supplements need clear Arabic species names and directions approved by the importer.</p>
+                <p>Avoid heat during delivery and check the seal before sale.</p>
+                <p>More pages for growing animals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A different name for it can be found with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A clearer trade name may be considered under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Khartoum</h2>
-                <p>The buyer clears law, sanctions, bank, carrier and safety. The importer clears the heading, herbs and claims. If you need a growth promoter supplements exporter in Khartoum, wait for both.</p>
-                <p>Climb on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Has anything come up yet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Composition sheets for the two items are supplied separately for importer review. If you need a growth promoter supplements exporter in Khartoum, confirm the legal and delivery checks with your technical enquiry.</p>
+                <p>Those checks are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For the correct formula, <a href="../contact-us.php" title="Contact Us">name the species</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is it for fattening lambs before the festival?</span>
+                        <span>Can either product be used to fatten lambs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Neither product names lambs. Good hay, water and a slow change to grain are the way.</p>
+                        <p>Neither is offered here for lambs. Use good hay, clean water and a slow change to grain, and ask a vet about products labelled for sheep.</p>
                     </div>
                 </div>
 
@@ -285,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you guarantee a certain weight?</span>
+                        <span>Do you guarantee a certain weight gain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A growth promoter supplements supplier in Khartoum who does so should make you suspicious.</p>
+                        <p>No. Growth depends on feed, water, health, breed and heat. A growth promoter supplements supplier in Khartoum should not promise a fixed result.</p>
                     </div>
                 </div>
 
@@ -314,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is it for fattening lambs before the festival?",
+      "name": "Can either product be used to fatten lambs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Neither product names lambs. Good hay, water and a slow change to grain are the way."
+        "text": "Neither is offered here for lambs. Use good hay, clean water and a slow change to grain, and ask a vet about products labelled for sheep."
       }
     },
     {
@@ -330,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "Do you guarantee a certain weight?",
+      "name": "Do you guarantee a certain weight gain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A growth promoter supplements supplier in Khartoum who does so should make you suspicious."
+        "text": "No. Growth depends on feed, water, health, breed and heat. A growth promoter supplements supplier in Khartoum should not promise a fixed result."
       }
     },
     {

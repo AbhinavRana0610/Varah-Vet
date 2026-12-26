@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">The Border Runs Along the Edge of Town, and People Cross It to Buy Bread</p>
+                    <p class="vpro-product-subtitle">Local Import or Regional Transit Through the Deep-Water Port of Lomé</p>
 
                     <div class="vpro-product-features">
-                        <p>Where the seaside road ends there's a barrier, and behind it another country. Schoolchildren, hairdressers and women with bowls of tomatoes walk through every morning. A stranger with a suitcase stands there for an hour because one stamp's missing. For companies that need an export animal feed manufacturer in Lomé, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Lomé has a deep-water port that serves Togo and landlocked countries further north. Before a feed supplement shipment is prepared, everyone must know in which country it will be sold. For companies that need an export animal feed manufacturer in Lomé, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers and regional distributors</li>
-                            <li><i class="fas fa-check"></i> By sea to a deep-water port</li>
-                            <li><i class="fas fa-check"></i> Local sale or transit, decided beforehand</li>
-                            <li><i class="fas fa-check"></i> Everyone has their stamp ready</li>
+                            <li><i class="fas fa-check"></i> Destination country confirmed before production</li>
+                            <li><i class="fas fa-check"></i> Separate labels for local sale and other markets</li>
+                            <li><i class="fas fa-check"></i> Batch records and packing data for every shipment</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Barrier</h2>
-                    <p class="vpro-science-desc">Papers in your hand.</p>
+                    <h2 class="vpro-science-title">Two Possible Routes</h2>
+                    <p class="vpro-science-desc">The papers must match the chosen route.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Stays Here</h3>
-                                <p>Approval and label for Togo.</p>
+                                <h3>Sale in Togo</h3>
+                                <p>Local import approval, French label and customs clearance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Goes On</h3>
-                                <p>Transit rules, and the next country's.</p>
+                                <h3>Transit</h3>
+                                <p>Customs transit procedure and approval in the final country.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Turns Back</h3>
-                                <p>Something was missing. Avoid it.</p>
+                                <h3>Samples</h3>
+                                <p>A separate entry in the documents and clear sample marking.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Decide,<br>Stamp, Cross</h2>
+      <h2>Destination, Papers,<br>Dispatch</h2>
       <p>
-        One queue each.
+        The first decision controls the other two.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Decide</h3>
+        <h3>Step 1: Destination</h3>
         <p>
-          Name the country of sale.
+          State the country and importer in writing.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stamp</h3>
+        <h3>Step 2: Papers</h3>
         <p>
-          Collect approvals for it.
+          Collect product, health and transport requirements for that market.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cross</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Send goods with matching papers.
+          Load only after goods, labels and documents have been matched.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is It Going, Please?</h2>
-                <p>That's the first thing they ask at the barrier, and we ask it as well. A lot of what's unloaded in this port isn't meant for this country. An export animal feed manufacturer in Lomé's trade network has to know if the sacks are to be opened here, or three borders further on, because then it's that country's approval, that country's label and that country's importer which count.</p>
-                <p>For sale here the importer clarifies with the livestock service how the product's classed, what's to be registered, and which certificates have to be there before loading. The label's in French.</p>
-                <p>For transit your forwarder arranges the customs procedure, seals and guarantees. Goods in transit mustn't be sold on the way, not even one carton, not even as a favour.</p>
-                <p>Our bundle: composition, specification, analysis for each batch, packing list, label draft, all with the same names and weights.</p>
-                <p>The sea air here is warm and salty. Tight inner liners, pallets, and a store with a roof that's been looked at in the rain. We give updates up to dispatch and no arrival day.</p>
-                <p>Play border. Put a broomstick across two chairs in the corridor, and behind it sits the strictest child with a potato stamp. Everybody else has a bag and wants to get through. The first one's got bread. Where are you going? To grandma's. Stamp. The second's carrying a carton marked mineral, and says airily that he's going north. Which north? Well, up there. The child puts down the stamp. There are three countries up there! He goes to the back of the queue and thinks about it. The third has a slip for every question: product, goods for sale in this country, importer's name, approval number, forty cartons. The child counts, and there are forty-one. Uproar. One was a sample and wasn't on any list. A small friendly sample, and it's holding up the whole corridor, including grandma's bread, since the first one's forgotten his hat and wants to come back through. So samples get a line of their own, in pencil: one, sample, not for sale. Stamp, stamp, stamp, now the child's enjoying it. When you've finished, look at the slips of those who got through at once. All that's on them is where, what, who, how many. The hairdressers at the real barrier don't have any slips. They've been coming for twenty years, and the officer's been wearing the same haircut for just as long.</p>
-                <p>What people often carry: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. So, where's your export animal feed product going, please?</p>
+                <h2>Preparing Goods for Togo and the Regional Trade Corridor</h2>
+                <p>Many goods unloaded in Lomé continue to another country. An export animal feed manufacturer in Lomé's trade network should therefore ask for the final market before discussing a label. If the products will be sold in Togo, the local importer checks category, registration and permits. For sale elsewhere, the rules and authorised importer of that destination are decisive.</p>
+                <p>Transit cargo follows a special customs process. The forwarder arranges declarations, seals and any required guarantee. Goods entered for transit must not be opened or sold along the way unless customs formally approves a new procedure. Tell your partners this before the shipment leaves India, because informal changes can delay the whole container.</p>
+                <p>One set of product data should be used everywhere. The name, composition, species, net weight and batch must agree on the label, analysis and packing list. Label language can differ by market. Do not combine cartons with different labels unless the packing list identifies each version and quantity clearly.</p>
+                <p>Samples also belong in the documents. Mark them as samples, state their quantity and purpose, and ask the importer which rules apply. Adding an unlisted carton as a favour can create an avoidable customs question. The same principle applies to brochures, scoops and other promotional items inside the container.</p>
+                <p>Warm, salty air and long inland journeys call for sound packing. Powders need tight inner liners and dry pallets. Liquid bottles require secure caps, dividers and upright loading. Ask the forwarder to use a clean container without strong odours. On arrival, compare the seal number, carton count and batch codes before accepting the goods.</p>
+                <p>Payment, risk and cost should be divided in a written offer. State the delivery term, currency, insurance and the party responsible for storage or demurrage. We can report production and dispatch progress. Port congestion, inspections and road conditions are outside our control, so customers should receive a planned period instead of a promised day.</p>
+                <p>Before loading, hold a short document review with the importer and forwarder. Check destination, consignee, product names, quantities, batch codes, certificates and seal arrangements. Record who approved each item and on which date. If one detail changes afterwards, send a new version to everybody and withdraw the old one, so that two different sets are never used for the same container.</p>
+                <p>Common enquiries concern <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. An export animal feed plan is easier to complete when each product has one confirmed destination and one approved label.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Lomé</h2>
-                <p>Country of sale at the top, in capital letters. An export animal feed supplier in Lomé's trade network reads on from there: importer, product, species, volume, label language.</p>
-                <p>Distributors serving several countries need one label version for each. Export animal feed with a mixed label won't get past any of the barriers.</p>
-                <p>List samples separately and say what they're for.</p>
-                <p>In the bags:</p>
+                <p>Put the country of sale at the top of the enquiry. An export animal feed supplier in Lomé's trade network then needs the importer, item, species, volume, pack and label language.</p>
+                <p>Regional distributors may require a separate version for each country. Export animal feed with an unsuitable label cannot be corrected safely with a loose paper sheet.</p>
+                <p>Send the transit forwarder's packing requirements with the first draft.</p>
+                <p>Product groups for regional buyers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                 </div>
-                <p>Your own stamp on the carton comes through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Distributors with their own trademark can review <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Lomé</h2>
-                <p>Enquiries come from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Lomé's trade network, we look after goods, tests and matching data. Approvals, duties and transit are with the importer and forwarder.</p>
-                <p>Nothing's loaded until the country of sale has been settled in writing.</p>
-                <p>Forty or forty-one? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Companies contact us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Lomé's trade network, we handle agreed goods, tests and technical records. Import approvals, duties, transit and sale are managed by the importer and forwarder.</p>
+                <p>Loading begins after the destination has been confirmed in writing.</p>
+                <p>To check a proposed route, <a href="../contact-us.php" title="Contact Us">send the order details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

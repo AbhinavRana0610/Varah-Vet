@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Georgetown | Varah";
-  $description = "Livestock feed supplement range from India for Georgetown farm stores, cattle, sheep and goat farms, ranches and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Georgetown buyers from Varah Healthcare, India: rumen, bloat, iron, bone and stress support for ruminants.";
   $keyword = "Livestock Feed Supplements manufacturer in Georgetown,Livestock Feed Supplements supplier in Georgetown,Livestock Feed Supplements exporter in Georgetown,Third party manufacturing of livestock feed supplements in Georgetown,Private label livestock feed supplements in Georgetown";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Georgetown</h1>
-                    <p class="vpro-product-subtitle">In the Rupununi the Cowboys Ride Barefoot</p>
+                    <p class="vpro-product-subtitle">Support for Savannah Cattle, Coastal Herds, Hair Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>A savannah as big as a small country, termite mounds, anteaters, and at Easter a rodeo to which people travel two days by lorry. The boys hold the stirrup with their big toe. There is no fence as far as you can see. For cattle, sheep and goat farms, ranches, stores and importers that need a livestock feed supplement manufacturer in Georgetown, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Livestock owners in Guyana work with two contrasting systems: large areas of nutrient-poor savannah and small, wet pastures near the coast. A useful feeding plan has to recognise that difference. For ranches, mixed farms, stores, vets and importers that need a livestock feed supplement manufacturer in Georgetown, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For savannah cattle, coastal herds, hair sheep and goats</li>
+                            <li><i class="fas fa-check"></i> For beef cattle, dairy stock, hair sheep and goats</li>
                             <li><i class="fas fa-check"></i> For native grass, rice straw, bran, molasses and leaves</li>
-                            <li><i class="fas fa-check"></i> For floods, dry months, round-ups and transport</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For ration changes, dry months, floods and transport</li>
+                            <li><i class="fas fa-check"></i> Copper check required before use in sheep</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Horseback</h2>
-                    <p class="vpro-science-desc">Toes in.</p>
+                    <h2 class="vpro-science-title">Feeding Limits by Region</h2>
+                    <p class="vpro-science-desc">The cheapest solution is often different in each area.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Savannah</h3>
-                                <p>Lots of land, little in the grass.</p>
+                                <h3>Interior Savannahs</h3>
+                                <p>Protein, phosphorus and salt can limit cattle in the dry months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coast</h3>
-                                <p>Little land, lots of water.</p>
+                                <h3>Coastal Clay</h3>
+                                <p>Poor drainage, worms and wet feet reduce performance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rider</h3>
-                                <p>Sees both. Asks first.</p>
+                                <h3>Finishing Pens</h3>
+                                <p>Too much bran or molasses can upset the rumen.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Round Up,<br>Look, Let Go</h2>
+      <h2>Solve the Main<br>Problem First</h2>
       <p>
-        Dust in your teeth.
+        A few facts lead to a better purchase.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Round Up</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Twice a year at least.
+          How many animals are affected, and in which group or field?
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Age, weight, ticks, belly.
+          Look at feed, water, dung, feet and body condition.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Let Go</h3>
+        <h3>Step 3: Choose</h3>
         <p>
-          With water and salt nearby.
+          Use a product only when it matches the confirmed problem.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Two Countries, One Counter</h2>
-                <p>Savannah soils are old, acid and washed out. The grass is tall and thin on feed value, and a steer takes four years to get heavy. On the coast grass grows as you watch, but it's standing in water. A livestock feed supplement manufacturer in Georgetown's market can't treat both the same. Out there it's phosphorus, salt, protein in the dry months and burning less. By the sea it's drainage, hoof care, worms, fibre.</p>
-                <p>Rumen products with yeast, enzymes and herbs may accompany a change of ration by label, say when steers come from the savannah and get rice bran and molasses for finishing. Two weeks, in steps, with plenty of straw or grass. All at once makes them sour.</p>
-                <p>Hair sheep such as Barbados Blackbelly lamb all year and lose nearly everything to worms and dogs. A slatted pen, eyelid checks, separate the ones about to lamb.</p>
-                <p>Round-ups and lorries: fasting them for days beforehand isn't clever, water and rest are. A stress product may help if the label fits.</p>
-                <p>For slight bloat there's a 100 ml bottle by label. If one's tight, staggering or falling, get a vet. In sheep copper only after a calculation.</p>
-                <p>Hold a rodeo for problems. Everybody gets a broomstick horse and a name for their number: Worms, Wet Feet, Thin in March, Sour From Bran. The arena's a circle of chairs. One rider's allowed in at a time and has to stay on for eight seconds, and in those eight seconds the audience calls out questions. Thin in March! How many? Since when? What have they got to eat? Have you had the teeth looked at? Anybody who can't answer falls off, with a lot of dust and moaning, and has to go and find out. Worms stays on for four seconds, because he's never had a dung test done. Wet Feet gets through the full time, for she's counted: eleven out of thirty, only in the lower field, since the culvert got blocked. The audience is on its feet. That's a rider! For her the solution's practically lying there in the sand, a spade and a new culvert, and nobody has to buy her anything. The ones who've fallen off may have another go next week. After the third week there's usually one left whose question really does have to do with the rumen, and then you get the product list out of the saddlebag. Hand out prizes, a hat, a bag of salt. And the barefoot one with his toe in the stirrup? He's been sitting on the fence all the time. He'd fixed his culvert by Easter.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak ones at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement stays in the saddlebag for eight seconds. Ready? Gate!</p>
+                <h2>Different Priorities for Savannah and Coast</h2>
+                <p>Rupununi cattle cover long distances on mature native grass, while a coastal farmer may cut green forage a short walk from the pen. A livestock feed supplement manufacturer in Georgetown's market should not offer both the same package. On the savannah, dry-season protein, phosphorus, salt and water come first. Near the coast, drainage, worm control and extra fibre may deserve more attention.</p>
+                <p>Bringing cattle from range to a finishing pen needs a gradual plan. Rice bran and molasses should be introduced in small amounts, with plenty of straw or grass available. Raise the ration over two to three weeks. Yeast or enzymes may accompany this change if the label fits, but they cannot protect animals from a sudden overload of starch.</p>
+                <p>Hair sheep such as the Barbados Blackbelly suit the climate, yet they are not immune to worms. Slatted pens, dry grazing hours and regular eyelid checks reduce losses. Ewes close to lambing need extra feed and should be kept apart from stronger animals. Check total copper intake before any mineral or mixed supplement is used.</p>
+                <p>Foot problems often begin with a blocked drain or a muddy gateway. Clear the water, provide a dry standing area and have lame animals examined and trimmed. Bone or stress products do not treat foot rot. If only one field is affected, changing the ground conditions may solve more than any purchase.</p>
+                <p>During round-ups, keep the pace calm and provide water, shade and rest. Long periods without feed or water before transport weaken cattle. A short stress-support course may be suitable where directions allow it. Animals with fever, blisters, breathing difficulty or nervous signs should not travel, and the authority or veterinarian must be informed.</p>
+                <p>Mild bloat may be managed with a 100 ml product according to its label and veterinary guidance. Severe swelling, staggering or difficult breathing is an emergency. Do not delay by trying several home remedies. Afterwards, look at what the animal ate and change the feeding method for the rest of the group.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for regular mineral intake, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement should answer the main limit on that particular farm.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Georgetown</h2>
-                <p>Savannah or coast is what a livestock feed supplement supplier in Georgetown needs to hear first, then species, head, feed, worst month and how the goods travel.</p>
-                <p>Stores can keep two short lists on the wall. A livestock feed supplement for one side of the country is often superfluous on the other.</p>
-                <p>Check the storage temperature for live yeast.</p>
-                <p>In the saddlebag:</p>
+                <p>Describe the farm's location, stock numbers, feed and recent problem. A livestock feed supplement supplier in Georgetown can then separate a feeding question from one that needs a veterinarian.</p>
+                <p>Ranches may place one seasonal order, but small farms often buy month by month. Each livestock feed supplement should have enough shelf life for the way it will actually be sold.</p>
+                <p>Use sealed drums where rats and moisture are a problem.</p>
+                <p>Support items for ruminants:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Ranchers' groups might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a tub with their own brand burned in</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded ruminant range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Georgetown</h2>
-                <p>The importer has live organisms, herbs, species and label checked. If you need a livestock feed supplement exporter in Georgetown, tell us lorry, boat or plane for the last stretch.</p>
-                <p>Ride on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Eight seconds? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Provide the importer with details of live yeast, enzymes and herbs before setting quantities. A livestock feed supplement exporter in Georgetown can supply composition, storage limits and directions for each one.</p>
+                <p>The order process appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export information</a>.</p>
+                <p>Tell us whether you farm on the coast or inland. <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I finish steers on rice bran?</span>
+                        <span>How should cattle be introduced to rice bran?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Raise it over two weeks with plenty of roughage and water. A rumen product may accompany the change by label.</p>
+                        <p>Increase it over two to three weeks with plenty of roughage and water. A rumen product may accompany the change if its label permits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can I keep hair sheep alive on wet land?</span>
+                        <span>How can hair sheep be kept healthy on wet land?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Slatted pens, eyelid checks and dry grazing hours. A livestock feed supplement supplier in Georgetown can add support, not replace those.</p>
+                        <p>Use dry pens, eyelid checks and careful worm control. A livestock feed supplement supplier in Georgetown can add feeding support, not replace these steps.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a product for foot rot?</span>
+                        <span>Is there a supplement that treats foot rot?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Clean, dry and trim the feet and ask a vet. Contact us as a livestock feed supplement exporter in Georgetown about feeding.</p>
+                        <p>No. Dry ground, trimming and veterinary treatment are needed. A livestock feed supplement exporter in Georgetown can advise on feeding products only.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "How do I finish steers on rice bran?",
+      "name": "How should cattle be introduced to rice bran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Raise it over two weeks with plenty of roughage and water. A rumen product may accompany the change by label."
+        "text": "Increase it over two to three weeks with plenty of roughage and water. A rumen product may accompany the change if its label permits."
       }
     },
     {
       "@type": "Question",
-      "name": "How can I keep hair sheep alive on wet land?",
+      "name": "How can hair sheep be kept healthy on wet land?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Slatted pens, eyelid checks and dry grazing hours. A livestock feed supplement supplier in Georgetown can add support, not replace those."
+        "text": "Use dry pens, eyelid checks and careful worm control. A livestock feed supplement supplier in Georgetown can add feeding support, not replace these steps."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a product for foot rot?",
+      "name": "Is there a supplement that treats foot rot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Clean, dry and trim the feet and ask a vet. Contact us as a livestock feed supplement exporter in Georgetown about feeding."
+        "text": "No. Dry ground, trimming and veterinary treatment are needed. A livestock feed supplement exporter in Georgetown can advise on feeding products only."
       }
     }
   ]

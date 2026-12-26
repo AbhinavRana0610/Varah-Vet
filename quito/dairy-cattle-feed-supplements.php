@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Quito | Varah";
-  $description = "Dairy cattle feed supplements from India for Quito dairies, co-ops, vets, feed mills and importers from Varah Healthcare: energy, calcium and udder.";
+  $description = "Dairy cattle feed supplements supplier in Quito: Varah Healthcare, India, offers energy, calcium, udder and breeding support for highland dairies.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Quito,Dairy Cattle Feed Supplements supplier in Quito,Dairy Cattle Feed Supplements exporter in Quito,Third party manufacturing of dairy cattle feed supplements in Quito,Private label dairy cattle feed supplements in Quito";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Quito</h1>
-                    <p class="vpro-product-subtitle">Up Where No Tree Grows the Ground Is a Sponge, It Drinks the Fog, and the City Drinks From It</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Highland Holsteins, Family Dairies and Cheese Makers</p>
 
                     <div class="vpro-product-features">
-                        <p>Four thousand metres. Cushions of moss, grass like brushes, soil as black as chocolate cake. It hardly ever rains properly, it just drips. If you step on it, it gives, glug, and slowly comes back. It holds water for months and gives it out bit by bit, down to the pastures, down to the taps. If you plough it, it's over. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Quito, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Cool Andean valleys give Ecuador good conditions for dairy cows, but kikuyu and ryegrass do not provide a balanced ration throughout the year. Fresh cows need particular care. For dairy farms, milk centres, vets, shops and importers that need a dairy cattle feed supplements manufacturer in Quito, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For highland herds, family dairies and cheese makers</li>
-                            <li><i class="fas fa-check"></i> For kikuyu, ryegrass, clover, maize silage and bran</li>
-                            <li><i class="fas fa-check"></i> For cold nights, transition, breeding and milk solids</li>
-                            <li><i class="fas fa-check"></i> Let it soak in, let it drip out</li>
+                            <li><i class="fas fa-check"></i> For highland herds, family farms and cheese dairies</li>
+                            <li><i class="fas fa-check"></i> For kikuyu, ryegrass, clover, silage and bran</li>
+                            <li><i class="fas fa-check"></i> For transition, early lactation and breeding</li>
+                            <li><i class="fas fa-check"></i> To be included in the full ration calculation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Wet Cushion</h2>
-                    <p class="vpro-science-desc">Glug.</p>
+                    <h2 class="vpro-science-title">Feeding Points in the Andes</h2>
+                    <p class="vpro-science-desc">Small daily changes often have a large effect.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fog</h3>
-                                <p>Small amounts, all day long.</p>
+                                <h3>Concentrate Meals</h3>
+                                <p>Large portions raise the risk of low rumen pH and wasted feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sponge</h3>
-                                <p>The cow. Rumen, bone, reserves.</p>
+                                <h3>Mature Kikuyu</h3>
+                                <p>Old growth is fibrous and limits both intake and milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tap</h3>
-                                <p>Milk. It runs as she was filled.</p>
+                                <h3>Cold, Wet Nights</h3>
+                                <p>A dry resting place reduces energy loss and dirty udders.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Drip,<br>Soak, Flow</h2>
+      <h2>Follow the Cow<br>After Calving</h2>
       <p>
-        No hurry.
+        The first weeks deserve a separate plan.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Drip</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Feed little and often.
+          Check appetite, temperature, dung and body condition each day.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Soak</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          Give the rumen its hours.
+          Raise concentrate slowly and keep enough long fibre available.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Flow</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Then milk comes evenly.
+          Use energy or another product for the period an adviser recommends.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is Your Sponge Full?</h2>
-                <p>If you tip a bucket over it most of it runs off at the side. A dairy cattle feed supplements manufacturer in Quito's market sees that with four kilos of concentrate twice a day in the milking parlour: half of it drips out at the back. Two kilos four times a day would be a sponge.</p>
-                <p>Kikuyu's tough and gets old quickly, and in the cool season it hardly grows. Ryegrass with clover's better, but wet and rich in potassium. For that you need fibre alongside, some hay, maize silage, bran. Volcanic soil locks up phosphorus, so minerals belong in there each day.</p>
-                <p>Bypass fat's got its hour in the first weeks with cows that give a lot and are losing flesh. For a family cow with twelve litres it isn't worth it.</p>
-                <p>Heifers from the lowlands need weeks up here, and brisket disease is possible with some: vet.</p>
-                <p>Coming back on heat depends on condition, phosphorus and an eye at six in the morning.</p>
-                <p>Udder: dry hands, dip, test, vet. Ours in this field is a feed, no cure. Cool the milk, it's going to the cheese maker.</p>
-                <p>Soak it. In the washing-up bowl there's a big yellow sponge, it's the aunt, or at least she's lent it her name. The uncle's in a hurry, he's got a bucket. Whoosh! The kitchen's swimming, his socks as well, and the sponge is damp on top. He presses on it: a drop. Useless thing! Now the nephew, with the plant sprayer. Pff, pff. That's grass, at six. Pff, hay. Pff, a kilo. Pff, water, and she's allowed to lie down. It takes till the evening. She's got fatter without anybody noticing. The girl presses, gently, with one finger: a trickle, warm, and it doesn't stop. Twenty litres, says the vet, and puts a jug under it. In the first three weeks it runs faster out than in, see, she's getting flat at the sides. Then there's something out of the thicker bottle in the sprayer, energy, pff, for so and so many days. Then it's put away. The uncle's wringing his socks out over the bowl. That doesn't count, says the girl. Up there they've got keepers now, families that are paid so they don't plough. The city pays, on the water bill, a few cents each. An old man says he used to have potatoes there. Now he's growing water. It's the same work, he says, only you don't have to dig it up.</p>
-                <p>The day of calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the daily pff's at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, stomachs are at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are for the weeks when she's flat at the sides. Bucket or spray?</p>
+                <h2>Balanced Diets for Andean Milk Production</h2>
+                <p>Four kilograms of concentrate in one milking is too much for many cows. A dairy cattle feed supplements manufacturer in Quito's market should ask how the daily amount is divided. Meals of about two kilograms are generally easier on the rumen, although the limit depends on the feed and the cow. Forage before milking and steady routines help to prevent sharp changes in digestion.</p>
+                <p>Kikuyu can support milk when it is grazed young, but it quickly becomes stemmy. Ryegrass and clover improve quality, yet lush growth may contain too little fibre and plenty of potassium. Hay, silage or another suitable roughage helps to balance it. Test forage at different times of year, because rainfall and regrowth change its value.</p>
+                <p>Fresh cows often lose condition when milk rises faster than intake. First check comfort, lameness, water and the quality of feed at the trough. Protected fat may help healthy, high-yielding cows for several weeks when included in the ration. A family cow producing twelve litres will usually gain more from younger pasture and a correct mineral.</p>
+                <p>Late heat after calving can be linked to energy shortage, low phosphorus, uterine disease or poor observation. Look for signs early in the morning and evening and keep breeding records. A uterine or breeding supplement should be considered after a veterinary examination. Cows with fever or foul discharge need treatment, not another feed additive.</p>
+                <p>Milk quality depends on calm milking, dry teats, clean equipment and rapid cooling. Clots or a swollen quarter call for a test and veterinary care. Varah's udder product supports nutrition and does not treat mastitis. Cheese makers should also reject milk that contains medicine residues, even when the cow already looks better.</p>
+                <p>Replacement heifers brought from low altitude need time to adjust. Provide good forage, water and quiet handling, and watch for laboured breathing or swelling of the brisket. These signs may indicate a serious altitude-related heart problem. A veterinarian should examine the animal before any oral product is considered.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for regular minerals, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk around calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for ration changes. Dairy cattle feed supplements are most effective when used for a selected group within a balanced Andean feeding plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to highland and family dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Quito</h2>
-                <p>How often do you feed, how high up, how many litres? A dairy cattle feed supplements supplier in Quito presses the sponge with one finger. Fat, protein, calving dates too.</p>
-                <p>Milk centres in the villages reach a lot of small farms. Dairy cattle feed supplements would be handed out there best, a month's worth at a time.</p>
-                <p>Bags off the wet concrete.</p>
-                <p>More drops:</p>
+                <p>Milk centres can share average yields, herd sizes and the concentrate used by members. A dairy cattle feed supplements supplier in Quito can then discuss products that fit those rations.</p>
+                <p>Family dairies need simple measures and a clear cost per cow per day. Dairy cattle feed supplements should show both, since a low pack price may still mean an expensive daily amount.</p>
+                <p>Store liquids away from frost, strong sun and animal traffic.</p>
+                <p>Options for highland herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops can collect <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line in their own name</a>.</p>
+                <p>Milk cooperatives may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own identity</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Quito</h2>
-                <p>Registration, fat source, health papers, Spanish label: these run through the importer. If you need a dairy cattle feed supplements exporter in Quito, begin with a mineral and one energy item.</p>
-                <p>Downhill to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Glug? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Send the intended species, dose and claims to the importer together with the composition. A dairy cattle feed supplements exporter in Quito can then prepare documents that match the reviewed label.</p>
+                <p>The shipping sequence is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Share your herd's ration and milk yield. <a href="../contact-us.php" title="Contact Us">Contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much concentrate at one time?</span>
+                        <span>How much concentrate should a cow receive at one time?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No more than about two to two and a half kilos. Spread the rest over the day.</p>
+                        <p>About two kilograms is a common guide, depending on the ration. Spread larger daily amounts over several feeds.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is kikuyu enough for twenty litres?</span>
+                        <span>Is kikuyu alone enough for twenty litres of milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly. It needs to be young, and to have ryegrass, clover or silage with it.</p>
+                        <p>Usually not. The cow also needs suitable energy, fibre and minerals, even when the kikuyu is grazed young.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can milk centres sell your products?</span>
+                        <span>Can a milk centre buy for its members?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through a registered importer. A dairy cattle feed supplements supplier in Quito should train them, too.</p>
+                        <p>Yes, through an authorised importer. A dairy cattle feed supplements supplier in Quito should also provide directions for member farms.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do cows need more in the cold?</span>
+                        <span>Do cows need more feed on cold nights?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At night a bit more fibre and energy, and a dry place. Contact us as a dairy cattle feed supplements exporter in Quito with your figures.</p>
+                        <p>They may need more energy, along with fibre and a dry bed. A dairy cattle feed supplements exporter in Quito will need your ration figures.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much concentrate at one time?",
+      "name": "How much concentrate should a cow receive at one time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No more than about two to two and a half kilos. Spread the rest over the day."
+        "text": "About two kilograms is a common guide, depending on the ration. Spread larger daily amounts over several feeds."
       }
     },
     {
       "@type": "Question",
-      "name": "Is kikuyu enough for twenty litres?",
+      "name": "Is kikuyu alone enough for twenty litres of milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly. It needs to be young, and to have ryegrass, clover or silage with it."
+        "text": "Usually not. The cow also needs suitable energy, fibre and minerals, even when the kikuyu is grazed young."
       }
     },
     {
       "@type": "Question",
-      "name": "Can milk centres sell your products?",
+      "name": "Can a milk centre buy for its members?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through a registered importer. A dairy cattle feed supplements supplier in Quito should train them, too."
+        "text": "Yes, through an authorised importer. A dairy cattle feed supplements supplier in Quito should also provide directions for member farms."
       }
     },
     {
       "@type": "Question",
-      "name": "Do cows need more in the cold?",
+      "name": "Do cows need more feed on cold nights?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At night a bit more fibre and energy, and a dry place. Contact us as a dairy cattle feed supplements exporter in Quito with your figures."
+        "text": "They may need more energy, along with fibre and a dry bed. A dairy cattle feed supplements exporter in Quito will need your ration figures."
       }
     }
   ]

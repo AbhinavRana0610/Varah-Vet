@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Lima | Varah Healthcare";
-  $description = "Mineral mixture from India for Lima farm shops, dairy, cattle, sheep and goat keepers, highland farms and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture for Lima dairies, sheep and goat farms, mills and importers from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Lima,Mineral Mixture supplier in Lima,Mineral Mixture exporter in Lima,Third party manufacturing of mineral mixture in Lima,Private label mineral mixture in Lima";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Lima</h1>
-                    <p class="vpro-product-subtitle">Islands White With Bird Droppings Once Made a Whole Country Rich</p>
+                    <p class="vpro-product-subtitle">Minerals for Alfalfa Rations, Maize Stover and Highland Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>Off the coast lie rocks on which millions of seabirds sit. What they leave behind was once scraped off, bagged and shipped halfway round the world, for fields everywhere were hungry. Men with shovels are still up there, every few years, and wait for the birds to finish. For farm shops, dairy, cattle, sheep and goat keepers, highland farms and importers that need a mineral mixture manufacturer in Lima, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Alfalfa on Peru's coast supplies plenty of calcium, whereas dry highland grass may be low in phosphorus and protein. Mineral feeding should respond to that difference. For dairies, sheep and goat farms, livestock owners, mills and importers that need a mineral mixture manufacturer in Lima, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For highland grass, straw, alfalfa and maize stover</li>
+                            <li><i class="fas fa-check"></i> For dry pasture, straw, alfalfa and maize stover</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Fish, bird, field, grass, cow</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bird Island</h2>
-                    <p class="vpro-science-desc">Hold your nose.</p>
+                    <h2 class="vpro-science-title">Check the Forage First</h2>
+                    <p class="vpro-science-desc">Its mineral content decides what should be added.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Field</h3>
-                                <p>Does the grass get enough?</p>
+                                <h3>Coastal Alfalfa</h3>
+                                <p>High calcium means the balance with phosphorus needs attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grass</h3>
-                                <p>Does she find enough in it?</p>
+                                <h3>Maize Stover</h3>
+                                <p>Provides fibre but may supply little phosphorus and zinc.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tin</h3>
-                                <p>The last link in the chain.</p>
+                                <h3>Dry Highland Grass</h3>
+                                <p>Often needs protein as well as minerals.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Follow,<br>Find, Mend</h2>
+      <h2>Set a Safe<br>Mineral Ration</h2>
       <p>
-        Link by link.
+        Use the full diet as the starting point.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Follow</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          From soil to milk.
+          Weigh forage and concentrate and collect available analyses.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Find</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Where does the chain break?
+          Calculate calcium, phosphorus, zinc and copper together.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          There, and in grams.
+          Check leftovers and herd condition over several weeks.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Does the Chain Break?</h2>
-                <p>Phosphorus travels: out of the sea into the fish, out of the fish into the bird, on to the field, into the grass, into the cow, into the milk. A mineral mixture manufacturer in Lima's market stands right at the end of this chain, with a tin in its hand. It's worth looking first at whether it's torn further forward. A field that never gets anything back grows grass that has nothing to give.</p>
-                <p>Dung belongs on the field and not in the river. With that a good part's mended, only slowly. Meanwhile the cow needs hers today.</p>
-                <p>In the highlands' dry season grass is short of phosphorus and protein. On the coast with a lot of alfalfa there's calcium in abundance, and phosphorus and zinc have to be looked at.</p>
-                <p>Our mixture: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. Normally 40 to 50 grams for adult cattle, 20 to 25 for calves, sheep and goats, per day, by label. Subtract what's in concentrates.</p>
-                <p>Never feed guano or fertiliser. There can be germs and harmful amounts of nitrogen in them. Fertiliser phosphate can also contain fluorine and heavy metals.</p>
-                <p>Sheep: count the copper. Poultry has a different mineral. Camelids aren't on the label.</p>
-                <p>Play chain. Seven people stand in a row and hold hands: sea, fish, bird, field, grass, cow, milk. The sea's got a basket with seven oranges, that's the phosphorus, and passes them on, one after another. Fish to bird, that works, bird to field, plop, that works very well indeed, everybody laughs. Now field to grass. Field holds on to the oranges. I'm acid, he says, I'm not letting them go. Ah. Grass gets two. Cow gets two, and really needs five, for milk's holding out both hands and calling. What does cow do? She takes some out of her own pocket, that's her bones, for a while. Then her pockets are empty. Look at her face. Where would you like to step in? One says at field, with lime and dung, that's right, but field thinks it over for three years. So somebody stands next to cow with a small tin and puts three mandarins into her hand, today, and tomorrow, and the day after. She passes them on, everyone breathes a sigh of relief. But field's not to be let off! He's got to promise something. In the end each person says what he'll pass on this year, and to whom. Bird says nothing, bird's already supplied. Then eat the oranges, and peel and all goes on the compost, that is, back to field. The birds out there have been doing it for thousands of years, with nobody ever holding a meeting about it.</p>
-                <p>Milk's further along at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's the last link. Who isn't letting go?</p>
+                <h2>Choosing Minerals for Coastal and Andean Diets</h2>
+                <p>A cow eating large amounts of alfalfa may already receive more calcium than she needs. A mineral mixture manufacturer in Lima's market should check this before recommending a standard daily amount. Phosphorus, zinc and other nutrients may still be short. The adviser has to consider the whole balance, including concentrate, crop residues and water.</p>
+                <p>In the highland dry season, low phosphorus often appears together with low protein and energy. A mineral cannot be used well if the rumen receives only a small amount of poor grass. Provide suitable forage or meal first, then calculate the mineral. Pregnant and growing animals usually deserve priority when supplies are limited. Thin animals may need a separate group so that they can eat without competition.</p>
+                <p>Each batch is made to declared values of 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep and goats receive 20 to 25 grams. Forty ewes at that rate would use about one kilogram a day.</p>
+                <p>Before giving it to sheep, calculate the total copper they already receive from all feeds and supplements. A veterinarian may need to test animals from high-risk pasture. Goats and calves should receive amounts based on weight and the label. Poultry need a different mineral feed, so farms with several species must store and mark their bags separately. Rams and male kids on concentrate need special attention to the calcium and phosphorus balance, as urinary stones can develop.</p>
+                <p>Never use agricultural fertiliser or guano as a mineral feed. It may contain harmful substances or germs and is not prepared for this purpose. Good manure management can improve soil over time, but the needs of today's herd still have to be met with safe, feed-grade ingredients.</p>
+                <p>Dairy cows close to calving should not automatically continue on a calcium-rich mix. Ask a nutritionist to set the dry-cow plan, particularly on alfalfa farms. In open yards or pasture, a covered trough limits moisture and waste. Keep the powder in a closed bag because coastal fog can cause caking.</p>
+                <p>For milk production, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Grazing groups are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> explains selected use after calving. A mineral mixture should correct the ration as a whole and not only add nutrients that are already plentiful.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For highland grass, straw and irrigated fodder</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Lima</h2>
-                <p>Draw the chain for a mineral mixture supplier in Lima: soil, manure, grass, concentrate, animals, milk. And write next to it where it hurts.</p>
-                <p>Shops up in the mountains sell one and five kilos. Mineral mixture for coastal dairies goes out by the pallet.</p>
-                <p>Keep it dry in the foggy season.</p>
-                <p>More links:</p>
+                <p>Send forage type, daily weight fed, concentrate label and head count. A mineral mixture supplier in Lima can use these details to compare the standard formula with the herd's likely needs.</p>
+                <p>Highland cooperatives may divide supply among many small flocks. Mineral mixture should remain in its original pack or receive a full label copy, so that dose and warnings are not lost.</p>
+                <p>Allow air to circulate behind stacked pallets.</p>
+                <p>Items for mineral and ration planning:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Dealers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag of their own</a>.</p>
+                <p>Mills may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral pack</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Lima</h2>
-                <p>Levels, culture, species, registration and label are checked by the importer. If you need a mineral mixture exporter in Lima, name region, pack and yearly volume.</p>
-                <p>The chain continues with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who ate the last orange? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>If alfalfa is the main forage, mention this in your request. A mineral mixture exporter in Lima can discuss whether a custom calcium and phosphorus balance should be prepared for importer review.</p>
+                <p>Order preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which forage makes up most of the ration? <a href="../contact-us.php" title="Contact Us">Send us the analysis</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I feed fertiliser phosphate?</span>
+                        <span>Can phosphate fertiliser be fed to cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It may contain fluorine and heavy metals. Use only feed-grade products.</p>
+                        <p>No. It may contain harmful impurities. Use only ingredients that are produced for animal feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I need calcium with a lot of alfalfa?</span>
+                        <span>Do alfalfa-fed cows need more calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often less of it, while phosphorus and zinc become more important. A mineral mixture supplier in Lima should check the balance.</p>
+                        <p>Often they need less added calcium. A mineral mixture supplier in Lima should check phosphorus, zinc and the full balance.</p>
                     </div>
                 </div>
 
@@ -301,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much do I need for forty ewes?</span>
+                        <span>How much is needed for forty ewes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 20 to 25 grams a day about one kilo daily, if copper and label agree. Contact us as a mineral mixture exporter in Lima for packs.</p>
+                        <p>About one kilogram a day at 20 to 25 grams each, after a copper check. Ask a mineral mixture exporter in Lima for suitable packs.</p>
                     </div>
                 </div>
             </div>
@@ -320,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I feed fertiliser phosphate?",
+      "name": "Can phosphate fertiliser be fed to cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It may contain fluorine and heavy metals. Use only feed-grade products."
+        "text": "No. It may contain harmful impurities. Use only ingredients that are produced for animal feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I need calcium with a lot of alfalfa?",
+      "name": "Do alfalfa-fed cows need more calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often less of it, while phosphorus and zinc become more important. A mineral mixture supplier in Lima should check the balance."
+        "text": "Often they need less added calcium. A mineral mixture supplier in Lima should check phosphorus, zinc and the full balance."
       }
     },
     {
@@ -344,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "How much do I need for forty ewes?",
+      "name": "How much is needed for forty ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 20 to 25 grams a day about one kilo daily, if copper and label agree. Contact us as a mineral mixture exporter in Lima for packs."
+        "text": "About one kilogram a day at 20 to 25 grams each, after a copper check. Ask a mineral mixture exporter in Lima for suitable packs."
       }
     }
   ]

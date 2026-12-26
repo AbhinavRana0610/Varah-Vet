@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Khartoum | Varah Healthcare";
-  $description = "Mineral mixture from India for Khartoum traders, dairy, cattle, sheep and goat keepers and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Khartoum traders, dairies, cattle, sheep and goat keepers from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Khartoum,Mineral Mixture supplier in Khartoum,Mineral Mixture exporter in Khartoum,Third party manufacturing of mineral mixture in Khartoum,Private label mineral mixture in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">From the Thorn Tree Drips a Gum That Half the World Has Eaten</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Range Herds and Town Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>In the dry belt women and men scratch the bark of a grey little acacia, and weeks later there are amber tears hanging on it. They're in sweets, inks and lemonades on every continent. Hardly anybody drinking one knows the tree. For traders, dairy, cattle, sheep and goat keepers and importers that need a mineral mixture manufacturer in Khartoum, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
+                        <p>Animals on dry Sudanese range often receive little phosphorus from old grass. Dairy cows near towns may have a different balance because they eat groundnut hay, sorghum and cakes. For traders, dairy, cattle, sheep and goat keepers and importers that need a mineral mixture manufacturer in Khartoum, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For dry range, sorghum straw, groundnut hay and cakes</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Small, unseen, and it holds things together</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg in dry form</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bark</h2>
-                    <p class="vpro-science-desc">Mind the thorns.</p>
+                    <h2 class="vpro-science-title">Compare the Minerals in Common Feeds</h2>
+                    <p class="vpro-science-desc">The best amount depends on the full diet.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tear</h3>
-                                <p>Grams. No more than that.</p>
+                                <h3>Dry Grass and Straw</h3>
+                                <p>Usually low in phosphorus and protein during the dry season.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bottle</h3>
-                                <p>You do not see it in there.</p>
+                                <h3>Groundnut Hay</h3>
+                                <p>Brings more calcium than cereal straw when leaves are retained.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Effect</h3>
-                                <p>You notice when it is gone.</p>
+                                <h3>Bran and Cakes</h3>
+                                <p>Supply phosphorus and must be counted in the calculation.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scratch,<br>Collect, Sort</h2>
+      <h2>Mineral Feeding<br>for Different Herds</h2>
       <p>
-        In the dry season.
+        Adapt the method to the working day.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scratch</h3>
+        <h3>Step 1: Settled Dairy</h3>
         <p>
-          Ask what the feed lacks.
+          Mix a weighed amount into feed for each cow.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Collect</h3>
+        <h3>Step 2: Range Herd</h3>
         <p>
-          Measure exact portions.
+          Use a covered trough at a regular resting or watering place.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sort</h3>
+        <h3>Step 3: Small Flock</h3>
         <p>
-          Right species, right label.
+          Feed goats and copper-checked sheep in small, even groups.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What You Do Not See</h2>
-                <p>In the dry season grass on the range has hardly any phosphorus, and animals that chew bones there are telling you so. A mineral mixture manufacturer in Khartoum's market has something to offer against that, provided there's enough in the belly to begin with. On a starving animal minerals are wasted.</p>
-                <p>Clear away old bones and carcasses. Cattle that chew them can die of botulism, and there's no help for it then.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a general guide adult cattle get 40 to 50 grams a day, calves, sheep and goats 20 to 25. The label decides, and what's in purchased feed is counted too.</p>
-                <p>Groundnut hay brings calcium, sorghum straw brings little of anything, cakes bring phosphorus. So a dairy at the edge of town may need something other than a herd on the move.</p>
-                <p>With walking herds the best moment's at the well, in the evening, when they're all standing there anyway. Offer salt separately. Check copper for sheep, don't feed it to hens, and don't give it to camels unless a label names them.</p>
-                <p>Look for the gum. Put ten ordinary things from the house on a tray: a sweet, a bottle of lemonade, ink, a stamp, a tablet, sesame biscuits and so on. Everyone guesses what contains the gum of the acacia. Most tip three or four, and it may well be more. You don't see it, that's the point. If you left it out, the sweet would crumble and the ink would run. Now put the tray away and get the cow. What's holding her together that you can't see? Go round her and point: bone, tooth, hoof, skin, milk, calf. At each spot somebody says a word. Calcium. Phosphorus. Zinc. It feels odd to say zinc to a hoof, but there it is. Then take the scale. Forty-five grams, that's how it looks, a small heap on a leaf. Everybody finds it ridiculous beside so much cow. Weigh out seven of them and wrap each in paper, like sweets, one for each day of the week. Give them out: each person in the family has one day and is responsible for that little packet getting into the trough. On Saturday count the papers. If there are seven lying there, good. If there are five, two people have eaten them, figuratively speaking. After three months the coat may be smoother, or the hoof firmer, or the bones by the wall are no longer of interest to her. Nobody'll be able to point at it and say, that was it. It's the same with the gum. The tree's standing out there in the dust with its scratches, and isn't famous.</p>
-                <p>For dairies <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is invisible work. How many papers were there on Saturday?</p>
+                <h2>Balancing Minerals on Rangeland and Dairy Rations</h2>
+                <p>Bone chewing is a serious warning sign in cattle. It may point to low phosphorus, and old bones can also cause fatal botulism. A mineral mixture manufacturer in Khartoum's market should advise the owner to remove bones and carcasses safely and speak to a vet. Mineral feeding can support the diet after the animals have been examined.</p>
+                <p>The product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, plus vitamins and lactobacillus. The general guide for adult cattle is 40 to 50 grams daily, and for calves, sheep and goats it is 20 to 25 grams. The label and the minerals already present in feed take priority over a general figure.</p>
+                <p>Range animals must have enough water and dry matter before minerals can help. In a drought, basic feed comes first. When supplementation is possible, begin with pregnant and milking females and growing stock. A covered trough protects powder from wind, and enough space reduces competition between strong and weak animals. Visit the trough regularly, because wet or caked powder should be replaced.</p>
+                <p>Dairy rations need calculation. Groundnut hay and lucerne can supply considerable calcium, while cakes and bran contribute phosphorus. Adding more minerals without checking these feeds may upset the balance. A calcium-rich mixture is often unsuitable for cows in the last weeks before calving, so a nutritionist should plan that period.</p>
+                <p>Common salt supplies sodium and should be considered separately. Animals drinking saline well water may already receive a high amount. Do not mix extra salt into the product by estimate, and make sure clean drinking water is always close to the feeding place. If a feeder is used, record the quantity eaten and divide it by the number of animals and days.</p>
+                <p>Sheep require a check of total copper intake. The mixture is made for ruminants and must not be given to poultry. Other species should not receive it without a suitable label and veterinary advice. Store packs in a dry place, close them after use and never leave the bag where animals can open it.</p>
+                <p>For the wider ration, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture should be measured, recorded and reviewed whenever pasture, hay, cakes or milk yield change.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For dry range, straw and by-product feeds</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Khartoum</h2>
-                <p>Let a mineral mixture supplier in Khartoum know species, numbers, season, feed, whether animals are kept or on the move, and that the checks are done.</p>
-                <p>Traders along the livestock routes need tough bags. Mineral mixture gets lumpy when bags split during loading.</p>
-                <p>Give a scoop with it that's marked for cow and goat.</p>
-                <p>More from the tree:</p>
+                <p>Traders can send species, animal numbers, feeding area and preferred bag. A mineral mixture supplier in Khartoum can calculate how long each pack will last and suggest a practical size.</p>
+                <p>Range customers may need several small sealed bags in place of one large sack. Mineral mixture remains easier to protect and share correctly in this form.</p>
+                <p>Keep a small scale at the point of sale to check measuring scoops.</p>
+                <p>Feeding products that work beside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Traders can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bags with their own sign</a>.</p>
+                <p>Dairy and livestock businesses may review <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own mineral label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Khartoum</h2>
-                <p>The buyer has law, sanctions, bank, insurance, transport and safety checked, the importer levels, species and label. If you need a mineral mixture exporter in Khartoum, sizes come after that.</p>
-                <p>The road from the tree leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who ate two packets? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer reviews nutrient levels, bacterial culture, species and evidence requirements. Companies that need a mineral mixture exporter in Khartoum should name the bag size, annual quantity and storage location.</p>
+                <p>The order conditions are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate a quantity, <a href="../contact-us.php" title="Contact Us">send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Yamoussoukro</h1>
-                    <p class="vpro-product-subtitle">Before a Lorry With Cocoa's Allowed Into the Port Somebody Takes a Hundred Beans at Random, Cuts Every Single One in Half, and Counts How Many Are Mouldy</p>
+                    <p class="vpro-product-subtitle">From India to Abidjan or San-Pédro and Onward by Road to the Centre</p>
 
                     <div class="vpro-product-features">
-                        <p>A board with a hundred hollows, a knife. Brown and cracked inside, that's good. Violet, not fermented enough. White fluff, that's bad. Three in a hundred, and the talking starts. The farmer's standing beside it with folded arms. You can polish a bean outside as much as you like, it gets cut all the same. For companies that need an export animal feed manufacturer in Yamoussoukro, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Goods for Yamoussoukro usually enter Côte d'Ivoire through a sea port and continue inland by truck. Permit, analysis, label and transport details have to agree from the first draft to the final delivery. For companies that need an export animal feed manufacturer in Yamoussoukro, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, dealers and distributors</li>
                             <li><i class="fas fa-check"></i> By sea to Abidjan or San-Pédro, then by road</li>
-                            <li><i class="fas fa-check"></i> Permit, papers in French, sampling, label</li>
-                            <li><i class="fas fa-check"></i> Cut open yourself first</li>
+                            <li><i class="fas fa-check"></i> French label draft for approval by the importer</li>
+                            <li><i class="fas fa-check"></i> Batch documents checked before dispatch</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Board With a Knife</h2>
-                    <p class="vpro-science-desc">Brown. Brown. Violet.</p>
+                    <h2 class="vpro-science-title">Check the File Before the Port Does</h2>
+                    <p class="vpro-science-desc">Three comparisons reveal most document errors.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hundred Beans</h3>
-                                <p>Each paper, each figure. Look inside it.</p>
+                                <h3>Name</h3>
+                                <p>The product must have the same name on the permit, label and invoice.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knife</h3>
-                                <p>Honest checking before somebody else does it.</p>
+                                <h3>Weight</h3>
+                                <p>Net weight, pack count and total must add up on every page.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Violet Ones</h3>
-                                <p>Not ripe yet. Let it lie a while longer.</p>
+                                <h3>Batch</h3>
+                                <p>The analysis must refer to the batch that is actually shipped.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Draw,<br>Cut, Count</h2>
+      <h2>Review, Release<br>and Deliver</h2>
       <p>
-        At random.
+        Nothing moves to the next stage with an open question.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Draw</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          Pull samples of goods and papers alike.
+          The importer confirms rules, documents and inspection needs.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cut</h3>
+        <h3>Step 2: Release</h3>
         <p>
-          Compare what's inside with what's written.
+          Both sides approve product data, label and packing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Count</h3>
+        <h3>Step 3: Deliver</h3>
         <p>
-          Ship only if nothing violet is left.
+          The forwarder arranges port work and covered road transport.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Look Like Cut Open?</h2>
-                <p>The folder's shiny, the analysis is from another batch. Somebody'll cut that open at the port. An export animal feed manufacturer in Yamoussoukro's trade network does it before. Is the batch on the certificate the same as on the bag? Is the weight on the packing list right? Does the French name match the one on the permit?</p>
-                <p>The importer gets the rest from the authorities: which ministry's responsible, is a permit or registration needed, for how long, which certificates, sanitary, free sale, origin? Is there a conformity inspection before shipping, by whom, and who books it? Is an electronic cargo note asked for? What do they sample on arrival? Which rules apply if you sell on to Burkina or Mali?</p>
-                <p>From us there's composition, specification, analysis for exactly this batch, origin, invoice, packing list, photos.</p>
-                <p>The journey ends in a damp harbour. Liners, dry pallets, desiccant, and liquids upright. Unload quickly, because demurrage eats up the margin, and the rainy season eats the bags.</p>
-                <p>If you find something violet, wait. That costs a week. Afterwards it costs the lot.</p>
-                <p>Brown. Brown. The uncle's got a crate, he's varnished it, he's polished it, you can see your face in it eleven times. That's the nephew, he's shining like a chestnut. Off to the port! Knife, says the grandmother. She doesn't cut the nephew, she cuts open the envelope on his tummy. Out comes a sheet: goat feed. And what's written on you? Cattle feed, he says. Violet. She puts it in the first hollow on the board. The next sheet: twenty kilos. The girl puts him on the scales: eighteen. Violet. The next one's for the batch from last year. The vet clicks her tongue. They all sit down round the board. It takes the whole afternoon, the uncle's got to write out everything again, neatly, his tongue's sticking out. A hundred hollows. Brown, brown, brown. Now the nephew's allowed to go. Nobody's varnished him again. A man had cut beans for forty years, he could tell by the sound. One evening he found one that was quite white inside, not mould, just white, he'd never seen that. He showed it to the farmer it came from. It's from the old tree behind our house, said the man, my grandfather planted it, we ought to have felled it ages ago. The cutter put the halves together again and gave them back. I counted ninety-nine, he said.</p>
-                <p>Brown right through: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. What's your export animal feed like when it's cut open?</p>
+                <h2>Organising an Import for Central Côte d'Ivoire</h2>
+                <p>A well-printed certificate has no value if it belongs to another batch. An export animal feed manufacturer in Yamoussoukro's trade network should compare the codes on goods, analysis and packing list before loading. The French product name must also match the wording used in the permit application. One person on each side should be responsible for this final check.</p>
+                <p>The importer has to ask which ministry is responsible, whether registration or an import permit is needed and how long it remains valid. Other questions concern certificates of origin, health papers, conformity inspection and cargo documents. These points may change by product and date, so written confirmation should be requested for the exact shipment.</p>
+                <p>Varah can provide the agreed composition, specification, batch analysis, invoice and packing list. We can also send label drafts and photographs of finished cartons. An Ivorian approval, customs decision or inspection result is outside our control. Production dates should therefore leave time for official answers and for corrections to the label.</p>
+                <p>Shipping conditions require strong moisture protection. Use sealed liners, dry pallets and cartons that can carry the planned stack height. Liquid products need upright packing and a leak test. Desiccant may be useful for powders after discussion with the packer. Unloading should be covered, and damaged goods should be recorded before the truck leaves the port.</p>
+                <p>The road from Abidjan to Yamoussoukro is an established route, but the inland part still needs planning. Agree on the vehicle, delivery address, unloading team and storage space. If a container cannot be stored for long, empty it promptly to avoid extra charges. Count cartons again when the goods arrive at the warehouse.</p>
+                <p>Some companies in the city trade with markets further north. Goods for Burkina Faso or Mali need the permission, label and customs process that apply there. Tell us the final country before production, because transit goods and goods for local sale should not share uncertain papers. Your forwarder can advise on seals and guarantees.</p>
+                <p>Early requests often cover <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A small number of products makes the first export animal feed file easier to verify and gives the warehouse time to establish good stock control.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Yamoussoukro</h2>
-                <p>An export animal feed supplier in Yamoussoukro's trade network asks for the permit first and lays it on the board. Importer, item, species, volume, pack.</p>
-                <p>Many goods go on northwards from here. Export animal feed for transit needs papers of its own, so say so at the start.</p>
-                <p>With a sharp knife.</p>
-                <p>In the same sack:</p>
+                <p>An export animal feed supplier in Yamoussoukro's trade network will need the importer, item, species, volume, pack, destination and required delivery month.</p>
+                <p>If only part of a container is needed, discuss a combined load with your forwarder. Export animal feed must be kept away from chemicals, strong odours and goods that may leak.</p>
+                <p>Ask for a draft document set before final payment terms are agreed.</p>
+                <p>Goods for your import review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and dealers.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For young dairies.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your mark on the sack: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Companies with a registered trademark can use <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Yamoussoukro</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Yamoussoukro's trade network, we answer for goods and papers as far as dispatch. Permit, port, duty, storage, road and sale are the importer's.</p>
-                <p>We don't varnish.</p>
-                <p>Violet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We are contacted by buyers in Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Yamoussoukro's trade network, Varah takes care of the agreed goods and technical papers up to dispatch. Port, duty, road transport and local sale are arranged by the importer.</p>
+                <p>A change to the product name after approval requires a new check of all papers.</p>
+                <p>To begin a file, <a href="../contact-us.php" title="Contact Us">send the importer's checklist</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What goes wrong most often?</span>
+                        <span>Which document errors are most common?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Papers that don't agree: batch, weight, name. An export animal feed supplier in Yamoussoukro's trade network should lay them side by side.</p>
+                        <p>Batch, weight or product name often differ between papers. An export animal feed supplier in Yamoussoukro's trade network should compare all documents before dispatch.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label usually, other papers often. Your importer says which, and checks our draft.</p>
+                        <p>The label usually does, and other papers often need French as well. Your importer confirms this and checks our draft.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you do part loads?</span>
+                        <span>Do you supply part loads?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, combined if possible. Contact us as an export animal feed exporter in Yamoussoukro's trade network.</p>
+                        <p>A combined load can be discussed when product rules and transport allow it. Contact us as an export animal feed exporter in Yamoussoukro's trade network with weight and volume.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What goes wrong most often?",
+      "name": "Which document errors are most common?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Papers that don't agree: batch, weight, name. An export animal feed supplier in Yamoussoukro's trade network should lay them side by side."
+        "text": "Batch, weight or product name often differ between papers. An export animal feed supplier in Yamoussoukro's trade network should compare all documents before dispatch."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "Do papers have to be in French?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label usually, other papers often. Your importer says which, and checks our draft."
+        "text": "The label usually does, and other papers often need French as well. Your importer confirms this and checks our draft."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Do you do part loads?",
+      "name": "Do you supply part loads?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, combined if possible. Contact us as an export animal feed exporter in Yamoussoukro's trade network."
+        "text": "A combined load can be discussed when product rules and transport allow it. Contact us as an export animal feed exporter in Yamoussoukro's trade network with weight and volume."
       }
     }
   ]

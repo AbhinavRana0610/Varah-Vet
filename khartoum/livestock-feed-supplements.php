@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Khartoum | Varah";
-  $description = "Livestock feed supplement range from India for Khartoum sheep, goat and cattle keepers, traders, vets and importers from Varah Healthcare: rumen and iron.";
+  $description = "Livestock feed supplement range for Khartoum sheep, goat and cattle keepers, traders and importers from Varah Healthcare, India: rumen and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Khartoum,Livestock Feed Supplements supplier in Khartoum,Livestock Feed Supplements exporter in Khartoum,Third party manufacturing of livestock feed supplements in Khartoum,Private label livestock feed supplements in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">At the Camel Market Nobody Says a Price Out Loud</p>
+                    <p class="vpro-product-subtitle">Support for Desert Sheep, Goats and Cattle During Feed Changes and Transport</p>
 
                     <div class="vpro-product-features">
-                        <p>On the edge of the desert, dust, bellowing, men in white. Two shake hands under a sleeve and the fingers negotiate, where nobody can see. Before that each has walked round the animal three times and said nothing. For sheep, goat and cattle keepers, traders, vets and importers that need a livestock feed supplement manufacturer in Khartoum, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sudanese sheep, goats and cattle may walk long distances between grazing, water and markets. Fattening then brings a sudden increase in grain unless the change is carefully planned. For sheep, goat and cattle keepers, traders, vets and importers that need a livestock feed supplement manufacturer in Khartoum, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For desert sheep, goats, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For dry range, sorghum straw, groundnut hay and cakes</li>
                             <li><i class="fas fa-check"></i> For long walks, markets, fattening and the first rains</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Before the Handshake</h2>
-                    <p class="vpro-science-desc">Three times round.</p>
+                    <h2 class="vpro-science-title">Health Risks for Moving Flocks</h2>
+                    <p class="vpro-science-desc">They often appear during the first days in a new place.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Round</h3>
-                                <p>Legs, back, belly.</p>
+                                <h3>Acidosis</h3>
+                                <p>Too much sorghum grain too early can damage the rumen and kill sheep.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Round</h3>
-                                <p>Eyes, mouth, dung.</p>
+                                <h3>Exhaustion</h3>
+                                <p>Long walks, heat and lack of water reduce appetite and strength.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Round</h3>
-                                <p>The owner, and his story.</p>
+                                <h3>Mixed Infections</h3>
+                                <p>Animals from different places can bring cough, pox or diarrhoea.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Circle,<br>Feel, Decide</h2>
+      <h2>From Hay to a<br>Fattening Ration</h2>
       <p>
-        Say nothing.
+        Take two to three weeks for the change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Circle</h3>
+        <h3>Step 1: Settle</h3>
         <p>
-          Look at the whole animal.
+          Give rest, clean water and good hay after arrival.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Feel</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          Check condition by hand.
+          Introduce a small amount of grain and increase it in steps.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Control</h3>
         <p>
-          Feed, vet or support?
+          Check dung, appetite, lameness and weight before every increase.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Walk Round It Three Times</h2>
-                <p>The buyers at the market don't let themselves be dazzled by a shiny coat, and nor should you by a shiny label. A livestock feed supplement manufacturer in Khartoum's market offers products for the rumen during feed changes, for stress in transport, iron after a finding, and bone minerals. For each of them there's a time when it fits, and a great many when it doesn't.</p>
-                <p>Sheep that have walked for three weeks and then get sorghum grain by the bucketful die of it. Give them hay and water on the first days, then a handful of grain, then two. A rumen product can go along with that, on advice, but it doesn't speed anything up.</p>
-                <p>When the first rains bring green shoots, bloat and scours come as well, and in wet years the midges and mosquitoes, with fevers that a vet must identify. Vaccinate before the rains, not in the middle of them.</p>
-                <p>Ropes, plastic and rags in the stomach are common near towns. No powder gets them out again.</p>
-                <p>PPR, pox, foot-and-mouth: separate new animals and report. Severe bloat goes to the vet. The 100 ml bottle's for mild cases by label. Have copper checked for sheep. Camels aren't on our labels.</p>
-                <p>Negotiate under the sleeve. Two people stand facing each other, with a cloth over their hands, and between them stands a sheep. One's selling a product, the other's the keeper. They're only allowed to speak with their fingers, and whoever says something out loud pays for the tea. But first the seller has to walk round the sheep three times, or the keeper won't hold out his hand at all. After the first round he points at the legs: thin. After the second, at the mouth: worn teeth, an old lady. After the third he looks at the keeper, who's looking at the ground. She's eaten nothing but straw for a month. Now under the cloth: the seller presses two fingers, meaning, take two bottles. The keeper presses none. Pause. The seller thinks about it and goes round a fourth time, that's rare. He takes hold of her back and feels bones like the edge of a table. Then he presses something different: a flat hand. Groundnut hay. The keeper's eyebrows go up. How much? Five fingers, five days, then more. And the bottle? One finger, bent, for later. Done, they shake on it, and the cloth comes off. The audience hasn't understood a thing and wants it explained. So they do explain it, aloud, and that's when the tea has to be paid for. Do this with three animals that are really standing there. You'll find you nearly always have to go round four times. The camel at the back has been watching all along with an air of having known it from the start.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is the bent finger, for later. How many rounds did you need?</p>
+                <h2>Feeding Sheep, Goats and Cattle Without Sudden Changes</h2>
+                <p>Traders often want quick weight gain before a festival or sale. A livestock feed supplement manufacturer in Khartoum's market should explain the danger of moving too fast. Sheep that have eaten dry grass need time before their rumen can handle sorghum grain. Begin with hay, add small measured meals and increase them over two to three weeks. Yeast or herbs cannot shorten this process safely.</p>
+                <p>Newly bought animals should rest in shade and drink before they receive a full meal. Keep them away from the resident flock for two to three weeks. Look for PPR, sheep and goat pox, foot-and-mouth disease and parasites. Report suspicious cases and do not take sick animals to another market.</p>
+                <p>Sorghum straw supplies bulk but has limited protein. Groundnut hay can improve the diet when it is clean and free from mould. Oilseed cakes add protein, although the amount should be calculated. A supplement for digestion or minerals can be selected after these larger parts of the ration are known.</p>
+                <p>The first green growth during the rainy season can cause loose dung and bloat. Feed dry roughage before grazing and limit time on fresh pasture. Insects also increase in wet years and may spread disease. Ask the vet to plan vaccinations before the season instead of waiting for the first sick animal.</p>
+                <p>Plastic, rope and cloth can block the stomach of animals that graze near towns or markets. Remove waste from holding areas and feed from clean troughs. A powder cannot dissolve these objects. Weight loss, repeated bloat or absence of dung needs a veterinary examination and sometimes surgery.</p>
+                <p>Our bloat product is packed in 100 ml bottles for mild cases covered by the directions. A swollen, distressed animal with breathing difficulty is an emergency. Check copper before using any product for sheep. Camels should receive an item only when the label includes them and a vet considers it suitable.</p>
+                <p>For daily minerals, see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Recovery is covered by <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milk production by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can support a careful transition, but roughage, water and time remain the main protection.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Khartoum</h2>
-                <p>A livestock feed supplement supplier in Khartoum should hear about species, numbers, distances, feed on arrival, season and storage, and about the finished checks.</p>
-                <p>Fattening yards order for the weeks before the great festivals. A livestock feed supplement won't replace the slow change to grain.</p>
-                <p>If evidence on ingredients is needed, name the ingredient.</p>
-                <p>More animals to walk round:</p>
+                <p>Fattening units can send the number of sheep, arrival weight, hay, grain and planned feeding period. A livestock feed supplement supplier in Khartoum can then comment on suitable digestive or mineral support.</p>
+                <p>Traders should keep products in labelled packs during transport. A livestock feed supplement given without a measure can cause uneven intake across the group.</p>
+                <p>Choose dry items if a cool store cannot be guaranteed.</p>
+                <p>Other support for herds and flocks:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Traders could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an arrival pack of their own</a> made.</p>
+                <p>Livestock companies can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Khartoum</h2>
-                <p>Buyer: law, sanctions, bank, insurance, carrier, safety. Importer: strains, herbs, species, label. If you need a livestock feed supplement exporter in Khartoum, please go in this order.</p>
-                <p>Next comes <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did the flat hand mean? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast, herbs, species and claims require separate importer checks. When enquiring with a livestock feed supplement exporter in Khartoum, please describe the animals, feed change and storage conditions.</p>
+                <p>The order process is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss a feeding plan, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give the products to camels?</span>
+                        <span>Can livestock products be given to camels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, not unless a label names camels. A livestock feed supplement supplier in Khartoum should not guess.</p>
+                        <p>Only when the exact label names camels. A livestock feed supplement supplier in Khartoum should not estimate a dose from cattle directions.</p>
                     </div>
                 </div>
 
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can I give the products to camels?",
+      "name": "Can livestock products be given to camels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, not unless a label names camels. A livestock feed supplement supplier in Khartoum should not guess."
+        "text": "Only when the exact label names camels. A livestock feed supplement supplier in Khartoum should not estimate a dose from cattle directions."
       }
     },
     {

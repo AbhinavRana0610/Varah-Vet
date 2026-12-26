@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Lima | Varah Healthcare";
-  $description = "Calcium liquid from India for Lima dairies, vets, layer farms, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with vitamin D3.";
+  $description = "Calcium liquid from India for Lima dairy farms, egg producers, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Lima,Calcium Liquid supplier in Lima,Calcium Liquid exporter in Lima,Third party manufacturing of calcium liquid in Lima,Private label calcium liquid in Lima";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Lima</h1>
-                    <p class="vpro-product-subtitle">The Fish Lies in Lime Juice for Minutes, Not for Hours</p>
+                    <p class="vpro-product-subtitle">Timed Oral Calcium for High-Risk Cows and Shell Support for Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Cubes of sea bass, red onion, chilli, salt. Then the limes, squeezed by hand, not to the last drop, or it turns bitter. The cook stirs, waits, tastes, and it's on the table already. If the guest is still parking the car, the fish becomes rubber. For dairies, vets, layer farms, farm shops and importers that need a calcium liquid manufacturer in Lima, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>High-yielding cows on Peru's coast need close supervision during the hours after calving, especially when alfalfa forms a large part of the feed. Timing and selection are more important than routine drenching. For dairies, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Lima, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> For fresh cows on a veterinary risk list</li>
+                            <li><i class="fas fa-check"></i> For laying hens when named on the label</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> On the minute, then serve</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litre packs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Glass Bowl</h2>
-                    <p class="vpro-science-desc">Is everyone seated?</p>
+                    <h2 class="vpro-science-title">Use the Calving Record</h2>
+                    <p class="vpro-science-desc">An accurate time helps the next person decide.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Too Early</h3>
-                                <p>The cow is not even due.</p>
+                                <h3>Hour of Calving</h3>
+                                <p>Write it on the board as soon as the calf is born.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Just Right</h3>
-                                <p>The hours around calving.</p>
+                                <h3>Condition</h3>
+                                <p>Note whether the cow stands, eats, drinks and swallows.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Too Late</h3>
-                                <p>She is down. Call the vet.</p>
+                                <h3>Earlier Dose</h3>
+                                <p>Record product, amount and time before giving anything else.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Prepare,<br>Time, Serve</h2>
+      <h2>Organise the<br>Night Shift</h2>
       <p>
-        Clock on the wall.
+        Staff need instructions before an emergency.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Prepare</h3>
+        <h3>Step 1: Assign</h3>
         <p>
-          Bottle, label, name of cow.
+          Name the person who checks fresh cows at each hour.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Time</h3>
+        <h3>Step 2: Equip</h3>
         <p>
-          Note the hour of calving.
+          Keep the approved product, light and vet's number in one place.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Report</h3>
         <p>
-          By label, then clear away.
+          Pass on every dose and change in behaviour at shift handover.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Look at the Clock</h2>
-                <p>With no other product does so much depend on when. A calcium liquid manufacturer in Lima's market could fill a page with ingredients, but the clock beside the calving pen is more important. In the first hours after the calf's born the need shoots up. A day or two later the cow's body has usually caught up.</p>
-                <p>Which one needs help? The vet decides on the basis of age, yield, condition and what happened last time. On coastal farms with high yields there are several a month. In the highlands, with ten litres, hardly any.</p>
-                <p>Standing, awake, swallowing: only like this may anything go in by mouth, slowly, on the side, as stated on the label. Lying, cold, sleepy: vet, no bottle, prop her up on her chest.</p>
-                <p>Before calving much alfalfa's unfavourable, because it brings potassium and calcium. Coast farms, where alfalfa's in everything, should have a separate dry cow mix worked out.</p>
-                <p>Layers have their own clock: they make the shell at night. That's why coarse lime in the afternoon does more than fine lime in the morning. Then age, warmth, illness, label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Cook against the clock. Three bowls, three cooks, the same fish, and over the table hangs a big kitchen clock. The first one squeezes his limes at eleven, because he likes to be on the safe side. The guests are coming at one. The second waits till they're sitting down. The third's still looking for the juicer while they're having dessert. Try all three. Rubber. Wonderful. Raw. Well, everybody knew that beforehand, but now it's on their tongues. Clear the table and turn it into a calving pen: the clock stays where it is. Number 18 calved at four forty. Who wrote that down? Nobody? Then it's all guesswork from now on. So a slate goes under the clock, with a column for the hour. Next column: seen by whom. Next: on the list, yes or no. With yes the dose is given and the time noted. The one after that's called over, and it's already got a time in it before the first one's been filled in: the hour at which it stops. That feels strange, like the time to go home at a party. But that's exactly what saves the fish. Go through it with three made-up cows, one of them at half past two at night, by torchlight. The one with the juicer's allowed to be the night watch. He's found it by now. It was in the drawer with the bottle, and he swears that nobody'd told him.</p>
-                <p>What comes on the table every day is at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, eggshells are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a matter of minutes. What time is it?</p>
+                <h2>Calcium Management on Alfalfa-Based Dairies</h2>
+                <p>A dose given too late or to the wrong cow has little value. A calcium liquid manufacturer in Lima's market should ask how calvings are recorded during the night. The main demand for calcium begins around birth and continues through the first day or two. A visible board with time, cow number and observations helps the team act consistently. It also keeps two workers from dosing the same cow.</p>
+                <p>Alfalfa can contain much calcium and potassium, so it may be unsuitable in large amounts for cows near calving. Prepare a separate ration with a nutritionist and check magnesium, body condition and feed space. Extra mineral or calcium drink before calving can work against prevention. Changes should begin early enough to be introduced calmly.</p>
+                <p>Build a risk list from age, milk yield, earlier milk fever and body condition. Second-calf cows are usually at lower risk than those with several lactations. The list needs a veterinary review and should not include every animal by habit. Highland cows producing modest amounts of milk seldom need the same programme. Update the risk list whenever a new group enters the calving pen.</p>
+                <p>Oral use is limited to a cow that is standing, awake and swallowing. Hold her head in a natural position and pour slowly. Follow the label interval if another amount is planned. Any cough, loss of balance or refusal to swallow is a reason to stop and reassess the animal.</p>
+                <p>A cow that lies down and cannot rise needs a veterinarian. Do not force liquid into her mouth. Support her on her breastbone, give her soft ground and protect her from sun or cold fog. Tell the vet when she calved, how she is lying and whether any calcium has already been given.</p>
+                <p>Layers need coarse limestone during the afternoon because much of the shell is formed at night. Check hen age, feed intake, heat, lighting and disease before adding a liquid. Calcium Gold provides 6000 mg per 100 ml, while Calcium Xtrapower provides 3000 mg. Both also supply vitamin D3, B12 and phosphorus, together with Shatavari and Jivanti.</p>
+                <p>Compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for the daily feeding plan. Calcium liquid belongs in a short, supervised programme with a named animal and a recorded time.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Lima</h2>
-                <p>Calvings per month, alfalfa in the dry ration, cows on the list: a calcium liquid supplier in Lima can work out your demand from that.</p>
-                <p>Shops may write on the bag, note the hour. Calcium liquid sold with a pencil is used better.</p>
-                <p>Store it shaded and closed, out of the damp.</p>
-                <p>Also on the menu:</p>
+                <p>Tell us how many cows calve each month and how many have had milk fever. A calcium liquid supplier in Lima can use these numbers to estimate a sensible stock level.</p>
+                <p>Large dairies may choose bigger containers, but every filled measuring bottle needs clear identification. Calcium liquid must never be mixed up with a disinfectant, medicine or udder product.</p>
+                <p>Close containers after use and keep them at the labelled temperature.</p>
+                <p>Products for the calving and egg programme:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Dealers can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with a name of their own</a>.</p>
+                <p>Dairy groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Lima</h2>
-                <p>Registration, herbs, vitamins, species and claims are the importer's to check. If you need a calcium liquid exporter in Lima, state strength, size and number of calvings.</p>
-                <p>The next dish is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where was the juicer? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Send your preferred bottle size and expected use rate to the calcium liquid exporter in Lima. A container should be finished within its opened shelf life, even if the larger size appears cheaper.</p>
+                <p>Packing and shipping are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Would you like the comparison of both strengths? <a href="../contact-us.php" title="Contact Us">Ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How soon after calving does it matter?</span>
+                        <span>When is the risk of milk fever highest?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The first hours up to about a day or two, for cows at risk, by the label and your vet's plan.</p>
+                        <p>Usually from just before calving through the first day or two. Follow your vet's plan and check at-risk cows often.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to every cow to be safe?</span>
+                        <span>Should every fresh cow receive calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That costs money and hides feeding mistakes. A calcium liquid supplier in Lima should ask about the dry ration.</p>
+                        <p>No, routine use can add cost and hide errors in the dry-cow ration. A calcium liquid supplier in Lima should ask about risk and feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does the vet need to know when I ring?</span>
+                        <span>What should I tell the vet about a cow that is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hour of calving, position, ears, last dose. Contact us as a calcium liquid exporter in Lima only for product questions.</p>
+                        <p>Give the calving time, position, temperature and any dose already used. A calcium liquid exporter in Lima can answer product questions only.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How soon after calving does it matter?",
+      "name": "When is the risk of milk fever highest?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first hours up to about a day or two, for cows at risk, by the label and your vet's plan."
+        "text": "Usually from just before calving through the first day or two. Follow your vet's plan and check at-risk cows often."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can I give it to every cow to be safe?",
+      "name": "Should every fresh cow receive calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That costs money and hides feeding mistakes. A calcium liquid supplier in Lima should ask about the dry ration."
+        "text": "No, routine use can add cost and hide errors in the dry-cow ration. A calcium liquid supplier in Lima should ask about risk and feed."
       }
     },
     {
       "@type": "Question",
-      "name": "What does the vet need to know when I ring?",
+      "name": "What should I tell the vet about a cow that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hour of calving, position, ears, last dose. Contact us as a calcium liquid exporter in Lima only for product questions."
+        "text": "Give the calving time, position, temperature and any dose already used. A calcium liquid exporter in Lima can answer product questions only."
       }
     }
   ]

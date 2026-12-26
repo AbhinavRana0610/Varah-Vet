@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Khartoum | Varah Healthcare";
-  $description = "Calcium liquid from India for Khartoum dairies, vets, layer farms, traders and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Khartoum dairies, vets, layer farms, traders and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Khartoum,Calcium Liquid supplier in Khartoum,Calcium Liquid exporter in Khartoum,Third party manufacturing of calcium liquid in Khartoum,Private label calcium liquid in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">When the Wall of Dust Comes, You Have Ten Minutes to Shut the Windows</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for At-Risk Cows, With Storage Advice for Heat</p>
 
                     <div class="vpro-product-features">
-                        <p>First it's a brown strip on the horizon, then it's as high as a mountain. Washing in, children in, wet cloths along the cracks. In half an hour it's over, and afterwards you sweep. Nobody would leave the windows shut all summer because of it. For dairies, vets, layer farms, traders and importers that need a calcium liquid manufacturer in Khartoum, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Heat stress and milk fever can both leave a dairy cow weak, but they need different action. Correct diagnosis is therefore the first step before any calcium product is used. For dairies, vets, layer farms, traders and importers that need a calcium liquid manufacturer in Khartoum, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Shut the window in time, and open it again</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Horizon</h2>
-                    <p class="vpro-science-desc">Look north.</p>
+                    <h2 class="vpro-science-title">Heat Stress or Milk Fever</h2>
+                    <p class="vpro-science-desc">A vet should confirm the cause.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Strip</h3>
-                                <p>Signs: dull, cold ears.</p>
+                                <h3>Signs of Heat Stress</h3>
+                                <p>Heavy panting, drooling and a high temperature during hot weather.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wall</h3>
-                                <p>Calving in a good milker.</p>
+                                <h3>Signs of Milk Fever</h3>
+                                <p>Weakness, cold ears and dullness, mostly soon after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Broom</h3>
-                                <p>Afterwards: normal ration.</p>
+                                <h3>Action for a Down Cow</h3>
+                                <p>Give shade, call a vet and put nothing in her mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Spot,<br>Shut, Open</h2>
+      <h2>Safe Calcium<br>Support</h2>
       <p>
-        Ten minutes.
+        Decide before calving whether it may be needed.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Spot</h3>
+        <h3>Step 1: Assess Risk</h3>
         <p>
-          Know which cow is due.
+          Consider calving number, milk yield, body condition and history.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shut</h3>
+        <h3>Step 2: Use the Label</h3>
         <p>
-          Support by label, on advice.
+          Give the stated dose only to a standing cow that swallows well.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Open</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Stop when it is over.
+          Check walking, appetite, ears, dung and milk during the following day.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Short Storm</h2>
-                <p>Milk fever comes like a wall of dust, quickly and with warning signs that you have to know. The cow's unsteady, stands there with her weight shifted, trembles, doesn't eat. A calcium liquid manufacturer in Khartoum's market can help you be prepared for the few cows this really applies to: crossbreds with plenty of milk, from the third calving on, or with a history.</p>
-                <p>Local breeds with modest yields seldom have this trouble. For them water, shade and fodder at calving are far more important.</p>
-                <p>As long as she's standing and swallowing, the liquid is given in the cheek, slowly, with the head level, in the label's dose. If she's down and dull, nothing goes in her mouth. Get a vet or animal health worker, turn her on to her breastbone, make shade, and pour water over her if it's hot.</p>
-                <p>In great heat cows also collapse from heat alone. Panting, foaming, a very high temperature: then it's shade and water at once, and not calcium.</p>
-                <p>Thin-shelled eggs in the hot months are often due to the heat, because hens pant and eat less. Cool water, feeding in the cool hours, coarse limestone, then the label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Practise for the storm. Somebody stands on the roof or on a crate as a lookout, the others are doing their normal work around the yard. Without warning the lookout calls out: brown strip! That means the red cow's calving, and she was down last year. From now on somebody counts out loud. Who runs where? One fetches the bottle, which has been standing in the coolest corner, in the shade, with the label facing out. One holds her head. One reads out the dose, slowly. One already has the vet's number in the telephone, and whoever's got the best voice sends the children away. At the first attempt three people run to the bottle and no one to the cow. Dust everywhere, says the lookout from above. Once more. On the third attempt it's quiet, everyone has their own window, and the count gets no further than ninety. Good. And now the second half, which is always forgotten: the lookout calls out all clear. That's when the cow's been eating and standing firm for a day or two. Who says that it's over? Who puts the lid on the bottle, writes the date on it and takes it back? If nobody does it, the windows stay shut for weeks, and the bottle's simply given on and on, because it's there. Appoint somebody with a broom. She sweeps the yard, demonstratively, and with that it's finished. The lookout may come down.</p>
-                <p>Behind the storm lie <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid shuts one window for a short time. Who's got the broom?</p>
+                <h2>Using Oral Calcium With Care in a Hot Climate</h2>
+                <p>Crossbred cows with high milk yields have a greater risk of milk fever after the second or third calving. A calcium liquid manufacturer in Khartoum's market should help dairies identify these cows in advance. Local breeds with a modest yield usually have a lower demand and seldom need the product. A vet can review the history and decide whether oral support is appropriate.</p>
+                <p>The dry-cow ration deserves attention several weeks before the due date. Lucerne and some groundnut hays contain much calcium, so they may be unsuitable in large amounts at this stage. A calcium-rich mineral can have the same disadvantage. Ask a nutritionist to check calcium, magnesium, potassium and energy together.</p>
+                <p>Oral liquid may be given only when a cow is standing, alert and able to swallow. Keep the head at a natural height and allow her to swallow between small portions. Stop if she coughs. The product label gives the amount and interval, and using several calcium products together can be harmful.</p>
+                <p>A cow that cannot stand needs emergency help. Milk fever, heat stroke, injury and infection can look similar to an untrained person. Support her on her breastbone, provide shade and moving air and call a veterinarian. Cooling with water may be needed in severe heat, but nothing should be poured into her mouth.</p>
+                <p>Layers also suffer in high temperatures. They pant, eat less and may produce thinner shells. Provide cool water, feed during the coolest hours and coarse limestone late in the day. Check age, disease, light and feed quality before adding a liquid. The exact label must include laying hens and give a poultry dose.</p>
+                <p>Each 100 ml of Calcium Gold contains 6000 mg calcium, compared with 3000 mg in Calcium Xtrapower. Both products contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. Before ordering, compare local storage temperatures with the label. Leave no bottle in a parked vehicle or on a sunny shelf.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the wider cow ration, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers. Calcium liquid has its place when the animal, timing, label and veterinary advice are all in agreement.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Khartoum</h2>
-                <p>Before a calcium liquid supplier in Khartoum makes suggestions, tell them about breed, yield, calvings, storage temperature and the result of the checks.</p>
-                <p>Shops without a cool corner should order a few bottles and not a pallet. Calcium liquid that has stood in the sun shouldn't be sold.</p>
-                <p>Ask for the storage range and keep to it.</p>
-                <p>After the dust:</p>
+                <p>Tell us the number of expected calvings, breed, milk yield and earlier illness. A calcium liquid supplier in Khartoum can then discuss strength, bottle size and storage requirements.</p>
+                <p>Dealers should avoid opening large cans to fill unmarked bottles. Calcium liquid must stay with its original directions, batch number and expiry date.</p>
+                <p>Use a shaded room with a thermometer for stock.</p>
+                <p>Products related to calving and eggshells:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Dairies can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their name</a>.</p>
+                <p>Dealers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Khartoum</h2>
-                <p>Law, sanctions, bank, carrier and safety are cleared by the buyer, herbs, halal needs and label by the importer. If you need a calcium liquid exporter in Khartoum, do that before choosing bottles.</p>
-                <p>It continues on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How far did you count? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Confirm storage conditions along the whole route before choosing a liquid. Businesses that need a calcium liquid exporter in Khartoum should provide expected temperatures and the length of storage with their quantity.</p>
+                <p>Transport checks are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For strengths and directions, <a href="../contact-us.php" title="Contact Us">request the labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

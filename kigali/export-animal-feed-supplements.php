@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Kigali</h1>
-                    <p class="vpro-product-subtitle">Three Boats Tied Together Row Out, and the Singing Sets the Stroke</p>
+                    <p class="vpro-product-subtitle">Import Papers, Transit and Packaging Rules for Feed Orders to Landlocked Rwanda</p>
 
                     <div class="vpro-product-features">
-                        <p>At dusk they set off across the great lake, long poles at bow and stern like antennae, lamps on the water, nets between the hulls. One sings a line, the rest answer and pull. Untied they would drift apart, and catch nothing. For companies that need an export animal feed manufacturer in Kigali, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Sea freight for Rwanda ends at a port in another East African country, and the goods then cross at least one land border. Product approval, transit papers and packaging must be agreed before the shipment starts. For companies that need an export animal feed manufacturer in Kigali, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers with the necessary permits</li>
-                            <li><i class="fas fa-check"></i> Sea freight, then a long way overland</li>
-                            <li><i class="fas fa-check"></i> Maker, forwarder and importer in one rhythm</li>
-                            <li><i class="fas fa-check"></i> Nobody lets go of the rope</li>
+                            <li><i class="fas fa-check"></i> Sea freight with onward road transit</li>
+                            <li><i class="fas fa-check"></i> Packaging materials cleared before purchase</li>
+                            <li><i class="fas fa-check"></i> Duties agreed between maker, forwarder and importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Out on the Lake</h2>
-                    <p class="vpro-science-desc">Lamp on.</p>
+                    <h2 class="vpro-science-title">Information Needed for a Rwanda Order</h2>
+                    <p class="vpro-science-desc">Collect it before asking for a final quotation.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Hull</h3>
-                                <p>Varah: goods and batch papers.</p>
+                                <h3>Product File</h3>
+                                <p>Composition, specification, species, directions, label draft and shelf life.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Hull</h3>
-                                <p>Forwarder: transit and seals.</p>
+                                <h3>Transit File</h3>
+                                <p>Port, corridor, consignee, clearing agent, weights and carton numbers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Hull</h3>
-                                <p>Importer: permits and sale.</p>
+                                <h3>Packaging File</h3>
+                                <p>Accepted materials for inner bags, bottles, cartons and stretch film.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tie,<br>Sing, Row</h2>
+      <h2>Agree, Produce<br>and Dispatch</h2>
       <p>
-        In time.
+        No stage should begin on assumptions.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tie</h3>
+        <h3>Step 1: Agree</h3>
         <p>
-          Agree roles in writing.
+          Confirm permits, packaging, duties and delivery terms in writing.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sing</h3>
+        <h3>Step 2: Produce</h3>
         <p>
-          Report at fixed points.
+          Make and test the batch against the signed specification.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Row</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Dispatch when all are ready.
+          Release goods after comparing cartons with every document.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Three Hulls, One Net</h2>
-                <p>Goods for a country in the middle of the continent pass through a great many hands. An export animal feed manufacturer in Kigali's trade network is only one of three hulls. We make, test, pack and document. The forwarder organises ship, port, transit through neighbouring states and seals. The importer obtains permits, checks labels, pays duty and answers for the sale. If one of them rows in a different rhythm, the net gets torn.</p>
-                <p>The importer starts: what's the product in law, does it have to be registered, who inspects it, which languages belong on the label? And because of the rules on plastic: what may inner bags and wrapping be made of? Answers on this have to be there before the packing's ordered.</p>
-                <p>We send composition, specification, process description, batch analysis and drafts. What's missing is called missing.</p>
-                <p>Six to ten weeks on the road aren't unusual, sometimes it's more. So ask for enough remaining shelf life, robust cartons and pallets that can be reloaded.</p>
-                <p>Only one name for the product, one number of cartons, one weight. If the papers sing different songs, the customs officer hears it at once.</p>
-                <p>Row together. Three rows of chairs, three people in each, tied together with a rope round their waists, and in the middle a bedsheet as a net, with a ball in it. One's the singer. He sings a question and a row answers. Who's got the batch papers? We have, sings the first row, and pulls. Who's booked the ship? We have, sings the second, and pulls. The ball rolls towards the middle, it's going well. Who's got the permit? Silence. The third row looks at each other. One's leafing through something. Meanwhile the first two rows go on pulling, as they're in full swing, and the sheet tilts, and the ball's in the water. Stop. Row back. The singer changes the order: from now on the question about the permit's first, and nobody pulls until the answer has been sung. Once more. It goes slower, but the ball stays where it is. In the third round you try what happens if somebody quietly unties himself to get on faster. He really is faster, for about two metres. After that he's sitting on his own in the middle of the lake without a net. At the end write the song down on a sheet: nine questions, who answers, by when. It hangs in three offices, in three towns. Every Friday someone rings the other two and sings the first line. All right, reading it out will do. The fishermen come home at dawn with small silver fish. They've been singing all night, and are pretty hoarse.</p>
-                <p>In the first net there are usually <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. One export animal feed product, three hulls. Who's got the permit?</p>
+                <h2>Coordinating an Overland Import</h2>
+                <p>Three parties share the work. An export animal feed manufacturer in Kigali's trade network makes the goods, tests the batch and prepares product papers. The forwarder plans the vessel, port handling, transit bond and truck. The importer obtains approval, pays duty and is responsible for sale in Rwanda. A written list prevents one party from assuming that another has completed a task.</p>
+                <p>Permission to import should be settled first. The buyer asks the competent authority how the product is classified, whether it needs registration and which tests or inspections apply. Language, claims and storage statements also need review. The answer for a mineral powder cannot automatically be used for live yeast or a herbal liquid.</p>
+                <p>Packaging is a special point in this market because of national limits on plastic. Ask about primary packs, inner liners, transparent film and materials used around pallets. A product still needs protection from moisture, so any replacement material must be tested. Do not order printed bags before both the authority and product specification have been considered.</p>
+                <p>Truck transport brings vibration, loading changes and waiting periods. Cartons should be strong enough for the full route, with bottles upright and pallets stable. Record seal numbers when the container or truck is loaded. If goods are transferred to another vehicle, the forwarder should note any damage and keep photographs.</p>
+                <p>One product name, weight, batch number and expiry date must appear consistently in the invoice, packing list, analysis and label. Even a harmless spelling difference can cause questions at a border. The buyer should approve document drafts before the originals are issued and keep digital copies ready for the clearing agent.</p>
+                <p>Shelf life should be calculated for the complete chain. Include production, sea transport, port handling, transit, inspection and the time needed to reach shops outside the capital. Agree the lowest acceptable remaining life before manufacture. Dates and transit times cannot be guaranteed, since they also depend on carriers and authorities.</p>
+                <p>The first documents may be reviewed for <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Preparing one export animal feed item carefully gives the importer a useful model for the next product file.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Kigali</h2>
-                <p>At the start an export animal feed supplier in Kigali's trade network has to know importer, forwarder, product, species, volume, allowed packing materials and permit status.</p>
-                <p>Fix who reports what on which day. Export animal feed gets lost less often on the road than between two mailboxes.</p>
-                <p>Note one version number on formula, offer, label and packing list.</p>
-                <p>In the net:</p>
+                <p>For a complete offer, an export animal feed supplier in Kigali's trade network needs product, species, volume, importer, forwarder, delivery terms and permit status.</p>
+                <p>Give every formula, label and offer a version number. Export animal feed documents are then easier to compare, and old drafts are less likely to be used by mistake.</p>
+                <p>Choose one contact in each company for urgent transit questions.</p>
+                <p>Products for the document review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk producers.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, cattle and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For agrovet shops.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>How to paint your own name on the bow is at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>To place your trademark on the goods, read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Kigali</h2>
-                <p>Enquiries come from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Kigali's trade network, we're responsible for goods and batch files, and the importer for permits, duty and sale.</p>
-                <p>We don't promise a day of arrival, but we do report until dispatch.</p>
-                <p>Who untied himself? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Kigali's trade network, we take responsibility for the agreed goods and batch file. Permits, duty, transit instructions and sale belong to the importer and appointed agents.</p>
+                <p>Production and dispatch progress can be reported to the buyer.</p>
+                <p>Send your import and packaging details through <a href="../contact-us.php" title="Contact Us">our enquiry page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long does the journey take?</span>
+                        <span>Can you state how long the journey will take?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often several weeks by sea and road. Your forwarder gives an estimate, and nobody can guarantee it.</p>
+                        <p>Your forwarder can give a current estimate for the sea and road sections. We cannot guarantee arrival, because ports, borders and carriers affect the date.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The forwarder on the importer's instructions. An export animal feed supplier in Kigali's trade network supplies matching goods papers.</p>
+                        <p>The forwarder acts on the importer's instructions. An export animal feed supplier in Kigali's trade network provides product papers that match the goods.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we test one product first?</span>
+                        <span>Which details should our first enquiry include?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, that makes sense. Contact us as an export animal feed exporter in Kigali with species, pack and permit status.</p>
+                        <p>Send the product, species, quantity, pack, importer and permit status. Contact us as an export animal feed exporter in Kigali's trade network with these points.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long does the journey take?",
+      "name": "Can you state how long the journey will take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often several weeks by sea and road. Your forwarder gives an estimate, and nobody can guarantee it."
+        "text": "Your forwarder can give a current estimate for the sea and road sections. We cannot guarantee arrival, because ports, borders and carriers affect the date."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Who is responsible for transit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The forwarder on the importer's instructions. An export animal feed supplier in Kigali's trade network supplies matching goods papers."
+        "text": "The forwarder acts on the importer's instructions. An export animal feed supplier in Kigali's trade network provides product papers that match the goods."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we test one product first?",
+      "name": "Which details should our first enquiry include?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, that makes sense. Contact us as an export animal feed exporter in Kigali with species, pack and permit status."
+        "text": "Send the product, species, quantity, pack, importer and permit status. Contact us as an export animal feed exporter in Kigali's trade network with these points."
       }
     }
   ]

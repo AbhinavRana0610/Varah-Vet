@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Khartoum | Varah Healthcare";
-  $description = "Chick feed supplements from India for Khartoum hatcheries, broiler and layer farms, household keepers and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Khartoum hatcheries, broiler and layer farms, traders and importers. Varah Healthcare offers early vitamin support.";
   $keyword = "Chick Feed Supplements manufacturer in Khartoum,Chick Feed Supplements supplier in Khartoum,Chick Feed Supplements exporter in Khartoum,Third party manufacturing of chick feed supplements in Khartoum,Private label chick feed supplements in Khartoum";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">Beans Simmer All Night in a Pot With a Very Narrow Neck</p>
+                    <p class="vpro-product-subtitle">Early Vitamin and Liver Support for Chicks Exposed to Hot Days and Cool Nights</p>
 
                     <div class="vpro-product-features">
-                        <p>At dawn the first customers are standing in front of the big-bellied kettle. The cook reaches in with a long ladle, mashes the beans with the bottom of a bottle, adds oil, cumin and cheese. It was on the embers for ten hours, never boiling, never cold. For hatcheries, broiler and layer farms, household keepers, traders and importers that need a chick feed manufacturer in Khartoum, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>A poultry house near Khartoum may be cool before sunrise and dangerously hot by early afternoon. Young chicks need close temperature control, cool water and fresh starter feed throughout the day. For hatcheries, broiler and layer farms, household keepers, traders and importers that need a chick feed manufacturer in Khartoum, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hatcheries, farms and courtyards</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and local birds</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Pot</h2>
-                    <p class="vpro-science-desc">Do not let it boil.</p>
+                    <h2 class="vpro-science-title">Temperature Through the Day</h2>
+                    <p class="vpro-science-desc">Adjust the house as the weather changes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Embers</h3>
-                                <p>Even heat, day and night.</p>
+                                <h3>Night</h3>
+                                <p>Use safe heat if chicks gather closely and become noisy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Cool. Changed often.</p>
+                                <h3>Morning</h3>
+                                <p>Reduce heating before the roof becomes hot.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Oil</h3>
-                                <p>Vitamins, at the very end.</p>
+                                <h3>Afternoon</h3>
+                                <p>Increase shade and airflow and keep fresh, cool water available.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Kindle,<br>Hold, Taste</h2>
+      <h2>A Daily Plan for<br>Young Chicks</h2>
       <p>
-        Before dawn.
+        Give one person responsibility for every shift.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Kindle</h3>
+        <h3>Step 1: Before Sunrise</h3>
         <p>
-          Warm the place beforehand.
+          Check warmth, crops, feed and early losses.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: Midday</h3>
         <p>
-          Avoid peaks, up or down.
+          Inspect drinkers, panting, roof heat and ventilation.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Taste</h3>
+        <h3>Step 3: Evening</h3>
         <p>
-          Check with your hand.
+          Refill fresh starter and prepare safe heating for the night.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Neither Boiling nor Cold</h2>
-                <p>Chicks here have two enemies that take turns: the cool desert night and the midday sun on a tin roof. A chick feed manufacturer in Khartoum's market is asked for vitamins, and usually ought to be asked about shade. At forty degrees under the roof the lamp has to go off, the sides have to be opened, and the water has to be cool, or you'll lose more in one afternoon than in the whole week.</p>
-                <p>Vitamins can support chicks for the days on the label after transport. In hot water they break down quickly. So mix small amounts, two or three times a day, and pour away what's left.</p>
-                <p>If the electricity comes and goes, have a plan for both: something for warmth at night, with fumes led outside, and something for air by day, even if it's a child with a piece of cardboard.</p>
-                <p>Starter has to be fresh. Groundnut cake in a home-made mixture may bring in aflatoxin, and chicks are especially sensitive to it.</p>
-                <p>Newcastle vaccine needs to be kept cold until the last moment. Ask how it got here. The vet sets the plan, and mass deaths are to be reported.</p>
-                <p>Cook beans for a night, and keep watch over chicks. A pot's put on the embers in the yard, with a narrow neck and a lid, next to the brooder, and two people share the watch until dawn. The pot shows you what's needed: it should tremble but never bubble. If it bubbles, somebody pulls a coal away. If it goes quiet, somebody puts one on. And every time a person gets up for the beans they also go over to the chicks, that's the deal. One hand on the litter, one glance at the heap. Are they lying spread out like spilt lentils? Fine. All in a corner? Coal. All along the edges with beaks open? Lift the cloth. Enter it in the book, along with the time, and next to it a b for beans. At three in the morning one of them falls asleep. The pot begins to bubble loudly, and wakes him up, that's why it's there! At six o'clock the beans are soft, there's bread, oil, onions, and the whole family sits down in front of the brooder with a plate on their knees. Read the book aloud: eleven times up, eight times it was all right, three times it wasn't. What if nobody had got up those three times? Then make a plan for the noon watch, as that's when it'll be at its worst, and the ones who slept in the night have to take it. For the vitamins there's a jug with today's date on it. Stir it now, in cool water. The oil on top. It's only good on beans that are done.</p>
-                <p>For the bigger ones go to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. After the final day on the label chick feed vitamins go off the table. Who's got the noon watch?</p>
+                <h2>Protecting Chicks From Heat, Poor Water and Feed Problems</h2>
+                <p>The same brooder setting cannot be used for the whole day in a dry climate. A chick feed manufacturer in Khartoum's market should recommend measuring temperature at chick height several times. Chicks that pant and move away from the lamp are too hot. Turn off unnecessary heat, open protected air inlets and improve shade before losses begin. Fewer birds in each square metre also make a hot afternoon easier to manage.</p>
+                <p>Cool nights require another approach. A sudden power cut may leave chicks without heat, while a charcoal heater can fill the room with poisonous gas. Prepare a safe backup and lead all fumes outside. Birds need fresh air at night as well, even when the farmer wants to save warmth. Test the backup before the chicks arrive, so that nobody has to repair it in the dark.</p>
+                <p>Vitamins can lose activity in warm water. If a product is recommended after transport, mix only a small amount and prepare it more often according to the label. Keep drinkers in shade and discard old solution. Complete the stated number of days, then return to clean drinking water. Do not add sugar, salt or another tonic to the same drinker.</p>
+                <p>Starter feed must meet the needs of the breed and age. Groundnut cake is sometimes used in local mixtures, but young birds are very sensitive to aflatoxin. Use only tested, sound ingredients in a formula prepared by a nutritionist. Never give mouldy feed to chicks, even when a binder is available.</p>
+                <p>Vaccination against Newcastle disease and other local risks should follow a veterinary programme. Vaccines need a reliable cold chain from supplier to farm. Do not use a vial that has become warm unless a vet confirms its suitability. Vitamin or liver products cannot provide the protection of a vaccine.</p>
+                <p>Check chicks for clear eyes, active movement, full crops and normal droppings. Swollen joints, bloody dung, breathing trouble or rising deaths need prompt investigation. Take fresh records to the vet, including water use, feed batch, temperature and vaccination dates. Keep visitors out until the cause is known.</p>
+                <p>After the early stage, compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins are intended for short support, while correct temperature, water and starter have to be maintained every day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Khartoum</h2>
-                <p>What a chick feed supplier in Khartoum has to know: midday temperature under the roof, number of chicks, power supply, water, starter and completed checks.</p>
-                <p>Order small sachets which last for a day. Chick feed vitamins in an open tub cake in the dust and lose strength.</p>
-                <p>Store them in the coolest room of the house.</p>
-                <p>Also from the kitchen:</p>
+                <p>Hatcheries can send weekly chick numbers, delivery distance, water conditions and preferred sachet size. A chick feed supplier in Khartoum can then recommend a pack that is finished quickly after opening.</p>
+                <p>Household keepers need clear quantities for small water containers. Chick feed vitamins should not be measured with random kitchen spoons.</p>
+                <p>Keep unopened sachets inside a shaded, dust-free box.</p>
+                <p>Products for the next stage of growth:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Hatcheries might be interested in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sachets with their name</a>.</p>
+                <p>Hatcheries may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-brand sachets</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Khartoum</h2>
-                <p>Law, sanctions, bank, freight and safety: that's for the buyer. Vitamins, species, directions: that's for the importer. If you want a chick feed exporter in Khartoum, write after both.</p>
-                <p>What follows is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>How often did you get up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Storage temperature and species directions should be reviewed before an order. If you want a chick feed exporter in Khartoum, include the importer's requirements and annual number of sachets.</p>
+                <p>Shipping conditions are outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For chick product details, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

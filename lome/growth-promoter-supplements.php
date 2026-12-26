@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Lomé | Varah";
-  $description = "Growth promoter supplements from India for Lomé broiler farms, calf keepers, shops, vets and importers from Varah Healthcare: nutrient liquid, Calf Expert.";
+  $description = "Growth promoter supplements supplier in Lomé: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert for farms, vets and importers.";
   $keyword = "Growth Promoter Supplements manufacturer in Lomé,Growth Promoter Supplements supplier in Lomé,Growth Promoter Supplements exporter in Lomé,Third party manufacturing of growth promoter supplements in Lomé,Private label growth promoter supplements in Lomé";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Lomé</h1>
-                    <p class="vpro-product-subtitle">For Every Yam There Is a Hill of Earth, Made by Hand</p>
+                    <p class="vpro-product-subtitle">Nutrient Liquid for Poultry and Calf Expert for Young Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>Before the rains the fields look as if giant moles have been at work: hundreds of mounds, knee-high, each heaped up with a hoe. The seed yam goes in at the top, with a cap of straw against the sun. The bigger the hill, the bigger the yam, says the old farmer. Nobody pulls at the leaves. For broiler farms, calf keepers, shops, vets and importers that need a growth promoter supplements manufacturer in Lomé, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Growth depends on work done early: healthy young animals, balanced feed, clean housing and disease prevention. A short supplement course cannot replace any of these foundations. For broiler farms, calf keepers, shops, vets and importers that need a growth promoter supplements manufacturer in Lomé, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Build the hill first</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either product</li>
+                            <li><i class="fas fa-check"></i> Weight records recommended before and after use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Field of Mounds</h2>
-                    <p class="vpro-science-desc">Lend me the hoe.</p>
+                    <h2 class="vpro-science-title">What Must Be Ready First</h2>
+                    <p class="vpro-science-desc">A product has little value when these are missing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hill</h3>
-                                <p>House, feed, water, vaccine.</p>
+                                <h3>For Broilers</h3>
+                                <p>Warm brooding, balanced protein, cool air and dry litter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cap</h3>
-                                <p>Shade over the young ones.</p>
+                                <h3>For Calves</h3>
+                                <p>Colostrum, enough milk, clean water and a dry sleeping place.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Yam</h3>
-                                <p>It grows where you cannot see.</p>
+                                <h3>For Both</h3>
+                                <p>A veterinary plan, parasite control and regular observation.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heap,<br>Plant, Dig</h2>
+      <h2>Measure the<br>Real Benefit</h2>
       <p>
-        Not before the time.
+        Choose animals of similar age and size.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heap</h3>
+        <h3>Step 1: Divide</h3>
         <p>
-          Do the heavy work early.
+          Keep one group on the normal programme and one on the labelled course.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Plant</h3>
+        <h3>Step 2: Record</h3>
         <p>
-          Start with sound animals.
+          Write down weight, feed, losses and product cost.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dig</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Weigh when it is time.
+          Compare the finished groups before placing a repeat order.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Bigger the Hill</h2>
-                <p>Between planting and digging up there are eight months in which a yam grower sees only leaves. It's a good school for patience. A growth promoter supplements manufacturer in Lomé's market would like to send some customers there, the ones who want to see something after three days.</p>
-                <p>What we call growth promoter, because it's been the heading on our website for years, is two things. For poultry it's a liquid with soya protein hydrolysate, amino acids and vitamins. For calves it's Calf Expert, herbal, with vitamins and minerals, 500 ml or 1 litre. No antibiotic and no hormone is listed in them. The importer decides if the name may stay.</p>
-                <p>The hill for broilers: sound maize and enough soya, cool air, dry litter, vaccines, not too many to the square metre. If home-mixed feed is short of protein, soya's the first shovelful and the liquid perhaps the last.</p>
-                <p>The hill for calves of the local herds: let them drink before people take milk. A calf that only gets what's left stays a small calf.</p>
-                <p>Rabbits, grasscutters, lambs, kids and piglets are kept by many families here. None of them is on these labels.</p>
-                <p>Build hills. In the yard everybody gets a hoe or a bowl and a square metre of soil, and has ten minutes. Then you stick a small flag in the top with the name of an animal on it. The broiler flag's on a proud one, up to the hip, the son has been digging like a badger. The calf's got a flat little pile, a sort of pancake, for the one who was responsible for that was chatting. Now someone comes with a watering can, that's the rainy season, and pours it over all of them. The pancake's gone. The flag's lying in the puddle. What was it made of, this hill? Milk from its mother, says somebody. How much does he get? Whatever's left. And how much is left? Well, there you have it. Up with the hill! Everyone helps now: half the udder for him until three months. That's six shovels. Dry corner at night, two shovels. Ticks off, one. Clean water, one. Now it's up to your knee, and it holds against the watering can. On the very top goes a cap of straw, that's the thing from the bottle, if the vet's in favour and it says calf on the label. A cap on a pancake would look silly, says the son, and tries it out, and it does look silly. In August, at the yam festival, the first ones are dug up and shown to everybody. The biggest is carried on somebody's head. He walks as if there were an egg on it.</p>
-                <p>Chicks start at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and grow at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, weaned calves go to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are the straw cap. How high's your hill?</p>
+                <h2>Growth Support That Can Be Checked</h2>
+                <p>A visible change after two or three days is not a reliable growth result. A growth promoter supplements manufacturer in Lomé's market should encourage weighing over a complete rearing period. Similar groups, the same feed and full cost records provide better evidence. Water content, appetite and handling can change a single weight, so repeated measurement is useful.</p>
+                <p>Many home-mixed broiler feeds contain enough maize but too little digestible protein. Correct the ration with properly processed soya or another suitable protein source before adding a liquid. High temperature, wet litter and crowding also reduce growth. The house should be improved early in the cycle because lost weeks cannot be recovered fully near market age.</p>
+                <p>Our poultry liquid provides soya protein hydrolysate, amino acids and vitamins in small quantities. It is used in drinking water according to its label and works alongside complete feed. Birds that drink little will receive little product, so check the lines and water temperature first. Prepare a new solution as directed and stop when the course is complete.</p>
+                <p>Calves in local herds may compete with people for milk. Leave enough for steady growth, often at least half of the udder during the first months, and judge the amount by the calf's weight and condition. Offer water and tender forage early. Protect the navel, bedding and sleeping area from heavy contamination.</p>
+                <p>Calf Expert is a separate herbal liquid with vitamins and minerals in 500 ml and 1 litre bottles. It may be used for calves by label when basic care is in place. Diarrhoea, pneumonia, worms or tick-borne disease need a diagnosis and suitable treatment. The product does not replace fluids, medicine or milk.</p>
+                <p>Keep both leaflets and both bottles separate. The poultry liquid has no calf dose, and Calf Expert is not a poultry product. Do not apply either to rabbits, grasscutters, lambs, kids or piglets. Your importer should confirm the category, final name and permitted claims because growth promoter can be understood as a medicine or hormone.</p>
+                <p>Weigh at the same time of day and with the same scale. For calves, a chest tape can show the trend when no livestock scale is available, although it gives only an estimate of true weight.</p>
+                <p>Poultry keepers can continue with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. After weaning, calves can be planned with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements deserve another order only when complete records show a sensible benefit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Lomé</h2>
-                <p>Bird or calf? And what does the hill look like? With these two answers a growth promoter supplements supplier in Lomé can say if a cap's any use.</p>
-                <p>Customers will ask about grasscutters, count on it. Growth promoter supplements from us have no label for them, so please don't sell any for that.</p>
-                <p>Two leaflets in French, never one for both.</p>
-                <p>Other mounds:</p>
+                <p>Choose the species first, then provide age, number, weight and main feed. A growth promoter supplements supplier in Lomé can use this to discuss the relevant product and its limits.</p>
+                <p>Retail staff will also receive questions about rabbits and grasscutters. Growth promoter supplements must not be sold for them on the basis of a poultry or calf label.</p>
+                <p>Provide one French leaflet for each formula.</p>
+                <p>Products to pair with a growth plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                 </div>
-                <p>A better heading can be found with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A suitable market name can be prepared with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Lomé</h2>
-                <p>Name, class, contents, claims and permit are for the importer to clear. If you need a growth promoter supplements exporter in Lomé, order both items separately, with separate papers.</p>
-                <p>The path between the mounds goes to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Whose pancake was that? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Name, composition, category and claims are checked separately for both items. If you need a growth promoter supplements exporter in Lomé, make two order lines and request the matching technical papers.</p>
+                <p>The following stage is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To request poultry or calf data, <a href="../contact-us.php" title="Contact Us">message our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +265,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can grasscutters or rabbits have it?</span>
+                        <span>Can grasscutters or rabbits receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, neither label names them. Ask a vet or the livestock service about their feed.</p>
+                        <p>No, the two products are for poultry and calves. Ask a vet or the livestock service about suitable feed for other species.</p>
                     </div>
                 </div>
 
@@ -284,21 +285,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will I see a result in a week?</span>
+                        <span>Will a result be visible within a week?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Unlikely. A growth promoter supplements supplier in Lomé should suggest weighing two groups to the end.</p>
+                        <p>That is unlikely. A growth promoter supplements supplier in Lomé should suggest comparing the weights of two groups over the full period.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which has more effect, soya or the liquid?</span>
+                        <span>Which matters more, soya or the liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If the feed is short of protein, soya. Contact us as a growth promoter supplements exporter in Lomé with your recipe.</p>
+                        <p>When the feed is short of protein, properly processed soya matters more. Contact us as a growth promoter supplements exporter in Lomé with your recipe.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +314,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can grasscutters or rabbits have it?",
+      "name": "Can grasscutters or rabbits receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, neither label names them. Ask a vet or the livestock service about their feed."
+        "text": "No, the two products are for poultry and calves. Ask a vet or the livestock service about suitable feed for other species."
       }
     },
     {
@@ -329,18 +330,18 @@
     },
     {
       "@type": "Question",
-      "name": "Will I see a result in a week?",
+      "name": "Will a result be visible within a week?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Unlikely. A growth promoter supplements supplier in Lomé should suggest weighing two groups to the end."
+        "text": "That is unlikely. A growth promoter supplements supplier in Lomé should suggest comparing the weights of two groups over the full period."
       }
     },
     {
       "@type": "Question",
-      "name": "Which has more effect, soya or the liquid?",
+      "name": "Which matters more, soya or the liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the feed is short of protein, soya. Contact us as a growth promoter supplements exporter in Lomé with your recipe."
+        "text": "When the feed is short of protein, properly processed soya matters more. Contact us as a growth promoter supplements exporter in Lomé with your recipe."
       }
     }
   ]

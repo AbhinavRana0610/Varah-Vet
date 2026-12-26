@@ -1,4 +1,4 @@
-<?php $page_title = "Poultry Feed Supplements Yamoussoukro | Varah";
+<?php $page_title = "Poultry Feed Supplements in Yamoussoukro | Varah";
   $description = "Poultry feed supplements supplier in Yamoussoukro: Varah Healthcare, India, offers toxin, gut, liver, shell and vitamin items for mills and egg farms.";
   $keyword = "Poultry Feed Supplements manufacturer in Yamoussoukro,Poultry Feed Supplements supplier in Yamoussoukro,Poultry Feed Supplements exporter in Yamoussoukro,Third party manufacturing of poultry feed supplements in Yamoussoukro,Private label poultry feed supplements in Yamoussoukro";
   include('header.php'); ?>
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Yamoussoukro</h1>
-                    <p class="vpro-product-subtitle">At Every Crossroads Girls Run Alongside the Buses With a Tray on Their Heads and Call Out Cold Water, and a Hundred Arms Reach Out of the Windows at the Same Time</p>
+                    <p class="vpro-product-subtitle">Support for Water Quality, Safe Feed, Gut Health and Eggshells</p>
 
                     <div class="vpro-product-features">
-                        <p>Little bags, tied with a knot, ice cold, you bite off a corner. The lights are red for forty seconds. In that time twenty have to be sold, change counted, a joke made. At noon she sells three times what she does in the morning. The ones at the back of the bus don't get any if nobody passes them on. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Yamoussoukro, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Commercial poultry is an important part of Côte d'Ivoire's livestock sector, and feed mills use maize, soya, cottonseed, groundnut and fishmeal in different combinations. Heat and poor water supply can cancel the benefit of a good ration. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Yamoussoukro, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and village flocks</li>
-                            <li><i class="fas fa-check"></i> For maize, soya, cottonseed, groundnut and fish meal, bran</li>
-                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, heat, litter and water</li>
-                            <li><i class="fas fa-check"></i> And the ones at the back?</li>
+                            <li><i class="fas fa-check"></i> For maize, soya, groundnut, fishmeal and bran rations</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, gut, liver, shells and heat periods</li>
+                            <li><i class="fas fa-check"></i> Water products checked for solubility before use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Red Light With a Hundred Arms</h2>
-                    <p class="vpro-science-desc">Cold water!</p>
+                    <h2 class="vpro-science-title">The Last Drinker in the House</h2>
+                    <p class="vpro-science-desc">It shows problems that the tank does not.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bag of Water</h3>
-                                <p>Cool, clean, and there at noon.</p>
+                                <h3>Temperature</h3>
+                                <p>Water warmed in roof pipes reduces drinking in the afternoon.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Back of the Bus</h3>
-                                <p>The end of the pipe. Check the last nipple.</p>
+                                <h3>Flow</h3>
+                                <p>Blocked nipples and low pressure leave some birds short.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Forty Seconds</h3>
-                                <p>Hot hours. What you miss then is gone.</p>
+                                <h3>Cleanliness</h3>
+                                <p>Slime grows faster when sugary or nutrient-rich products remain in lines.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cool,<br>Carry, Pass On</h2>
+      <h2>Prepare a Water<br>Supplement Course</h2>
       <p>
-        Quick!
+        Clean before and after use.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cool</h3>
+        <h3>Step 1: Flush</h3>
         <p>
-          Shade the tank and bury the pipes.
+          Clear old water and check every section of the line.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Carry</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Bring water to where the birds stand.
+          Dissolve the labelled amount in the measured daily volume.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pass On</h3>
+        <h3>Step 3: Rinse</h3>
         <p>
-          Make sure the last in line gets some.
+          Return to plain water and remove product residues.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did the Last One Get Any?</h2>
-                <p>A tank on the roof, black, in the sun: at two o'clock forty-degree water comes out. Hens don't drink that. If they don't drink they don't eat, and if they don't eat there isn't an egg. A poultry feed supplements manufacturer in Yamoussoukro's market puts a hand under the last nipple before anything's added to the water.</p>
-                <p>Shade over the tank, white paint, pipes flushed at noon. One nipple for ten, clean, not dripping. Scrub the lines, there's slime growing in there, sweet supplements feed it. So flush after every course.</p>
-                <p>Then feed. Local maize dried on the roadside, groundnut cake: both are sources of aflatoxin. A test, and if it's a little a binder against part of certain toxins. If it's a lot, not for hens. Maize under thirteen per cent.</p>
-                <p>With a finding there's something for liver, gut, shells or vitamins, by the label, for days. Medicine from a vet, and eggs not sold until the waiting time's over.</p>
-                <p>Coarse lime from four in the afternoon. Newcastle and Gumboro by plan. Bird flu's a constant topic in the region: report deaths, no sales.</p>
-                <p>Cold water! The bus is stopping in front of the henhouse, nineteen beaks at every window. The uncle's running alongside with a tray, he's selling powder. Eleven sorts! For heat, for colour, for courage! Nobody reaches out. It's two o'clock. Water, croaks the hen right at the back, that's the nephew in a feather hat. The grandmother puts her hand under the last nipple. Ouch, she says. That's soup. The girl climbs on the roof with a palm-leaf mat and a pot of white paint. The pipe gets buried. She lets it run till it's cool. Now they're drinking, first the ones in front. Pass it on! shouts the grandmother. The girl unscrews the one at the back, there's something slimy in it. Out. Now it's dripping there as well. After that they eat, says the vet, she's sieving maize, that smells a bit. For those with pale combs one of the uncle's eleven, ten days, and then flush. A girl had sold water at a crossroads and later become an engineer, she was building pipelines. For the opening they wanted to give her a ribbon to cut. She'd rather have the last tap, she said, right at the top in the end house. There lived an old lady who couldn't walk down. She held out her hand. It came, cold. How much is that? asked the old lady.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements need cool water first. Who's sitting at the back?</p>
+                <h2>Making Feed and Water Work Together</h2>
+                <p>Birds that drink too little soon eat too little. A poultry feed supplements manufacturer in Yamoussoukro's market should ask for water temperature and flow at the farthest drinker before offering a product. Shade the tank, protect exposed pipes and flush warm water during the hottest hours. Allow enough drinking points, and check them at bird height every day.</p>
+                <p>Maize dried slowly beside a road may contain mould even when it looks clean. Groundnut cake also carries a known aflatoxin risk. Mills should test suspicious lots and keep safe moisture during storage. A binder can be used within its tested purpose, but heavily contaminated ingredients must be rejected and should not be passed to another animal.</p>
+                <p>Feed formulas need reliable data for energy, amino acids, calcium, phosphorus and salt. Cottonseed products require special limits for poultry because of gossypol, and too much can also affect egg quality. Ask a nutritionist to set the maximum. Vitamins and enzymes work only when they match the ingredients and are mixed evenly.</p>
+                <p>Liquid and soluble supplements should pass a small water test before use in the house. Some powders leave residue or react with hard water. Mix the amount in a clear container and look for lumps, foam or sediment. Do not combine it with vaccine or medicine unless the veterinarian and both labels permit this.</p>
+                <p>Weak shells may be linked to low feed intake, heat, disease, old hens or fine limestone. Provide a suitable amount of coarse calcium later in the day and improve ventilation first. Gut or liver products need a finding from flock records or an examination. Bloody droppings call for veterinary medicine, not a routine gut additive.</p>
+                <p>Newcastle disease, Gumboro and avian influenza require strict prevention. Follow the veterinary vaccination plan, separate age groups and keep visitors away from birds. Report rapid deaths or a sudden fall in egg production. Do not sell birds from an unexplained outbreak. Records of feed, water and movement help the authorities find the source.</p>
+                <p>Early care is covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should be evaluated against water use, feed intake, losses and production cost.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Yamoussoukro</h2>
-                <p>Water temperature at two, at the last nipple: a poultry feed supplements supplier in Yamoussoukro would like that figure. Age, number, maize, eggs.</p>
-                <p>Mills could lend out a moisture meter in the harvest weeks. Poultry feed supplements against toxins would be needed less often then.</p>
-                <p>Shaded, dry, shut.</p>
-                <p>At the same crossroads:</p>
+                <p>Measure water temperature at two in the afternoon and add flock age, feed type and egg or weight records. A poultry feed supplements supplier in Yamoussoukro can then discuss a more precise need.</p>
+                <p>Feed mills may lend customers a moisture meter during harvest. Poultry feed supplements against certain toxins are only one part of a programme that begins with dry grain.</p>
+                <p>Mark each pack for feed use or water use.</p>
+                <p>Products for layers and broilers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might hand out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Yamoussoukro</h2>
-                <p>Powders for water have to dissolve without a rest, or the nipples clog. If you need a poultry feed supplements exporter in Yamoussoukro, try a sample in a glass of your own water first.</p>
-                <p>Off a corner: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Cold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Solubility, additives, species and claims should be checked before import. If you need a poultry feed supplements exporter in Yamoussoukro, test an agreed sample with your own farm water and report the result.</p>
+                <p>Read the packing steps on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For feed or water products, <a href="../contact-us.php" title="Contact Us">send your flock data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How cool should the water be?</span>
+                        <span>How cool should drinking water be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Under twenty-five degrees if at all possible. Shade the tank, bury the pipes, flush at noon.</p>
+                        <p>Below about twenty-five degrees if possible. Shade the tank, cover or bury the pipes and flush the lines at noon.</p>
                     </div>
                 </div>
 
@@ -284,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do additives clog the lines?</span>
+                        <span>Can supplements block drinking lines?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They may feed slime. A poultry feed supplements supplier in Yamoussoukro should tell you to flush after each course.</p>
+                        <p>Undissolved powder and slime can block nipples. A poultry feed supplements supplier in Yamoussoukro should provide mixing directions and advise flushing after each course.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply mills?</span>
+                        <span>Do you supply feed mills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as a poultry feed supplements exporter in Yamoussoukro.</p>
+                        <p>Yes, through an authorised importer. Contact us as a poultry feed supplements exporter in Yamoussoukro with batch size and monthly tonnage.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How cool should the water be?",
+      "name": "How cool should drinking water be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Under twenty-five degrees if at all possible. Shade the tank, bury the pipes, flush at noon."
+        "text": "Below about twenty-five degrees if possible. Shade the tank, cover or bury the pipes and flush the lines at noon."
       }
     },
     {
@@ -329,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "Do additives clog the lines?",
+      "name": "Can supplements block drinking lines?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They may feed slime. A poultry feed supplements supplier in Yamoussoukro should tell you to flush after each course."
+        "text": "Undissolved powder and slime can block nipples. A poultry feed supplements supplier in Yamoussoukro should provide mixing directions and advise flushing after each course."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply mills?",
+      "name": "Do you supply feed mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as a poultry feed supplements exporter in Yamoussoukro."
+        "text": "Yes, through an authorised importer. Contact us as a poultry feed supplements exporter in Yamoussoukro with batch size and monthly tonnage."
       }
     }
   ]
