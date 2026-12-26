@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Niamey | Varah";
-  $description = "Animal feed supplements from India for Niamey importers, livestock shops, cattle, sheep, goat and poultry keepers, made by Varah Healthcare to an order.";
+  $description = "Animal feed supplements from India for Niamey importers, livestock shops and keepers of cattle, sheep, goats and poultry, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Niamey,Animal feed supplements supplier in Niamey,Animal feed supplements exporter in Niamey,Third party manufacturing of animal feed supplements in Niamey,Private label animal feed supplements in Niamey,Veterinary feed supplements Niamey";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">They Dig Half-Moons in Ground as Hard as a Plate, and When It Rains, Each Holds a Bathtub of Water</p>
+                    <p class="vpro-product-subtitle">Supplements for Sahel Cattle, Sheep, Goats and Poultry Supplied Through Niamey</p>
 
                     <div class="vpro-product-features">
-                        <p>Pickaxe, sweat, a line drawn with a string. Four metres across, open towards the slope, the earth piled up at the lower edge like an arm round a child. In dry times it looks like a moonscape. Then one evening it pours, and next morning thousands of little mirrors are lying there. For importers, livestock shops and farms that need an animal feed supplements manufacturer in Niamey, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Niamey stands on the Niger River and serves a country where livestock is a main source of rural income. Keepers here work with one short rainy season, a long dry season and feed that loses quality every month. For importers, livestock shops and farms that need an animal feed supplements manufacturer in Niamey, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, livestock shops and feed sellers</li>
                             <li><i class="fas fa-check"></i> For zebu cattle, sheep, goats, dairy cows and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, approval and halal questions checked by the importer</li>
-                            <li><i class="fas fa-check"></i> First the hollow, then the rain</li>
+                            <li><i class="fas fa-check"></i> Composition sheets and samples for your review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bare Slope</h2>
-                    <p class="vpro-science-desc">Mind the string.</p>
+                    <h2 class="vpro-science-title">Feed Supply Through the Niger Year</h2>
+                    <p class="vpro-science-desc">The right product depends on the month.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hard Ground</h3>
-                                <p>An unprepared herd. It runs off.</p>
+                                <h3>June to September</h3>
+                                <p>Rain brings fresh grazing, together with worms, ticks and muddy ground.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Half-Moon</h3>
-                                <p>Water, fodder, vaccines. It holds.</p>
+                                <h3>October to February</h3>
+                                <p>Millet stalks, cowpea haulm and bush straw are collected, sold and stored.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rain</h3>
-                                <p>A supplement. Now it can soak in.</p>
+                                <h3>March to May</h3>
+                                <p>Heat is at its peak, forage is scarce and animals lose condition.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Measure,<br>Dig, Catch</h2>
+      <h2>Set Priorities<br>Before Buying</h2>
       <p>
-        Before the clouds.
+        Supplements work only when the basics are in place.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Measure</h3>
+        <h3>Step 1: Secure</h3>
         <p>
-          Know how many and how thin.
+          Arrange water, roughage and shade for the dry months.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dig</h3>
+        <h3>Step 2: Protect</h3>
         <p>
-          Make room for what will come.
+          Follow the vaccination and parasite plan of the veterinary service.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Catch</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          Let nothing useful run away.
+          Add a measured product for a shortage you can name.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Does It Run To?</h2>
-                <p>On hard ground the best rain's gone in ten minutes, and it's taken some of the soil with it. An animal feed supplements manufacturer in Niamey's market sees that with bags as well. If a cow's got no water, no straw and a belly full of worms, whatever's in our bag runs straight through her and down the slope.</p>
-                <p>Niger lives on its animals: millions of cattle, sheep and goats that move with the grass, and in the city there's a ram behind nearly every door before the feast. From March to June it's lean. Bran, cowpea haulm and millet stalks are worth money then.</p>
-                <p>The importer asks the livestock authority how an item's classed, whether it's got to be registered, which papers are wanted. They look into animal ingredients, alcohol and capsules for each one. We give composition and specification, and don't put halal on anything without a certificate.</p>
-                <p>For camels and donkeys there's no dose on our labels. Ask a vet.</p>
-                <p>Vaccines against pasteurellosis, anthrax, blackleg and small ruminant plague are the most valuable thing you can catch in a half-moon.</p>
-                <p>Dig one. In the yard the ground's like a plate, and the watering can's a cloud. The nephew's in a hurry, he wants it to rain at once. All right, somebody tips. Whoosh, it runs across the yard, under the gate, on to the road, and the neighbour's hens drink it. What was in it? That was the vitamin, says the vet, for eleven sheep. So a hollow. The uncle hacks, it rings like iron. First one: a trough that isn't leaking. Second: vaccination card, stamped. Third, the smallest, that's cowpea haulm on the roof, twelve bundles, put by since October. The girl draws a crescent round each with her heel, the arm downhill. Now cloud! It pours, it gurgles, and in every hollow it stays standing. There's sky in there. How long's that going to last? Till tomorrow evening, says the grandmother, and by then it's down below, where the roots are. You put the bag's worth into that, a level measure, and it doesn't run under the gate any more. In some valleys that were just stone thirty years ago there are trees now, you can see it from the air. Nobody planted most of them. They'd been in the ground all along, as roots, waiting for someone to stop cutting them.</p>
-                <p>In the hollow: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements need an arm downhill. What's running off at your place?</p>
+                <h2>Choosing Supplements for Farms in Niger</h2>
+                <p>Most cattle, sheep and goats in Niger live on natural pasture and crop residues. Both change greatly between September and May. An animal feed supplements manufacturer in Niamey's market should therefore ask which month the product is meant for. A mineral that suits animals on green grass will do little for a cow that is simply short of feed. Energy, protein and water have to be planned first.</p>
+                <p>Fodder storage gives the best return in many herds. Bush straw cut while it still has some green colour is worth far more than straw collected in the middle of the dry season. Cowpea haulm and groundnut haulm add protein, but their leaves break off easily. Stack them under a roof, raised from the ground, and keep them away from rain, termites and loose animals.</p>
+                <p>Disease control comes before any bag or bottle. Peste des petits ruminants, contagious bovine pleuropneumonia, pasteurellosis and Newcastle disease can remove more animals in a week than poor feeding does in a season. The veterinary service can advise which vaccines are due and when. A supplement given to an unvaccinated flock offers no protection against these diseases.</p>
+                <p>The market is mixed. Milk producers around the city, sheep fatteners, village goat keepers and layer farms all buy from the same shops. Their needs are different, so a dealer should avoid selling one product as an answer for everything. Four or five well understood items are easier to explain, store and reorder than a crowded shelf.</p>
+                <p>Pack size decides who can buy. A household with two goats cannot use a large bag before it cakes, while a feed seller may want bulk packs. Ask for a measure that matches the dose, and for directions that a shop assistant can read aloud. French text with simple drawings is useful, and staff can explain the same points in Hausa or Zarma.</p>
+                <p>Rules and evidence belong at the start of the project. The importer in Niger confirms product class, ingredients, labels and entry conditions with the competent authority. Many customers will also ask about halal evidence, which has to be requested and checked for each item. We share composition and batch information, and we do not state that a product is already accepted there.</p>
+                <p>To compare products by need, begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for grazing stock, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen and feed changes, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for commercial birds. Animal feed supplements deserve a place in the budget when the animal has enough to eat and drink, the dose is known and somebody checks the result after a few weeks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Niamey</h2>
-                <p>Water, haulm in store, vaccines: tell an animal feed supplements supplier in Niamey about these three hollows, then species, number, importer.</p>
-                <p>Livestock shops have their best months from March on. Animal feed supplements for them must stand forty-five degrees and dust.</p>
-                <p>French text with drawings, approved by the importer.</p>
-                <p>Ready for the rain:</p>
+                <p>Tell us the species, number of animals, present feed and month of use. An animal feed supplements supplier in Niamey can work from these four facts to propose a short list.</p>
+                <p>Shops near the livestock markets often serve buyers who travel home the same day. Animal feed supplements for them need strong, light packs and directions that are clear without a long explanation.</p>
+                <p>Keep stock shaded, dry and off the ground.</p>
+                <p>Product groups for this market:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your shop's sign on it, that's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Dealers with regular customers may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Niamey</h2>
-                <p>Making, testing and coding are done in India. An authorised importer brings the goods in with lawful, insured transport through a neighbouring port. If you need an animal feed supplements exporter in Niamey, tell us who that is.</p>
-                <p>The slope goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is there sky in it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production, testing and batch coding take place in India. If you need an animal feed supplements exporter in Niamey, please name the importer who will handle entry and the inland route.</p>
+                <p>Papers and transit are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss your species and season, <a href="../contact-us.php" title="Contact Us">send us an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which comes first, vaccine or supplement?</span>
+                        <span>Which comes first, vaccination or a supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The vaccine. An animal feed supplements supplier in Niamey should never say otherwise.</p>
+                        <p>Vaccination, on the advice of the veterinary service. An animal feed supplements supplier in Niamey should say the same.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can donkeys and camels have your products?</span>
+                        <span>Can donkeys and camels receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The labels give no dose for them. A vet has to decide.</p>
+                        <p>Only where the product label names the species. Ask your veterinarian to confirm the quantity before use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for an answer?</span>
+                        <span>What information do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, number, season, importer. Contact us as an animal feed supplements exporter in Niamey with these four.</p>
+                        <p>Species, number of animals, season and importer. Contact us as an animal feed supplements exporter in Niamey with these details.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Which comes first, vaccine or supplement?",
+      "name": "Which comes first, vaccination or a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The vaccine. An animal feed supplements supplier in Niamey should never say otherwise."
+        "text": "Vaccination, on the advice of the veterinary service. An animal feed supplements supplier in Niamey should say the same."
       }
     },
     {
       "@type": "Question",
-      "name": "Can donkeys and camels have your products?",
+      "name": "Can donkeys and camels receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The labels give no dose for them. A vet has to decide."
+        "text": "Only where the product label names the species. Ask your veterinarian to confirm the quantity before use."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for an answer?",
+      "name": "What information do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, number, season, importer. Contact us as an animal feed supplements exporter in Niamey with these four."
+        "text": "Species, number of animals, season and importer. Contact us as an animal feed supplements exporter in Niamey with these details."
       }
     }
   ]

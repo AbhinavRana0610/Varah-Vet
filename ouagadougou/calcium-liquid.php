@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Ouagadougou | Varah";
-  $description = "Calcium liquid from India for Ouagadougou layer farms, cow keepers, dairies, vets and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Ouagadougou layer farms, milk producers, vets and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Ouagadougou,Calcium Liquid supplier in Ouagadougou,Calcium Liquid exporter in Ouagadougou,Third party manufacturing of calcium liquid in Ouagadougou,Private label calcium liquid in Ouagadougou";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ouagadougou</h1>
-                    <p class="vpro-product-subtitle">Guinea Fowl Eggs Are So Hard That Children Knock Them Together, and the Winner Eats Both</p>
+                    <p class="vpro-product-subtitle">Two Liquid Calcium Strengths for Laying Hens and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Clack. Whoever's cracks has lost. The boys have got a trick, they tap them on their teeth first and listen, that's how you find the champion. Small, brown, pointed, as if they'd been turned on a lathe. The bird itself's as mad as a hatter, screams at leaves, and lays wherever nobody will look. For layer farms, cow keepers, dairies, vets and importers that need a calcium liquid manufacturer in Ouagadougou, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Cracked eggs in hot weather are a familiar loss for layer farms around Ouagadougou. Calcium may be part of the answer, together with shade, water and a check of the feed. For layer farms, milk producers, vets and importers that need a calcium liquid manufacturer in Ouagadougou, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label includes them</li>
+                            <li><i class="fas fa-check"></i> For cows identified by a veterinarian as at risk</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Tap it, and listen</li>
+                            <li><i class="fas fa-check"></i> Small bottles and larger farm containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Egg Against Egg</h2>
-                    <p class="vpro-science-desc">Clack!</p>
+                    <h2 class="vpro-science-title">Causes of Weak Egg Shells</h2>
+                    <p class="vpro-science-desc">Several can be present at the same time.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Champion</h3>
-                                <p>Good grit, cool water, right age.</p>
+                                <h3>Heat</h3>
+                                <p>Panting changes the blood balance and hens also eat less.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Loser</h3>
-                                <p>Something was missing last night.</p>
+                                <h3>Feed</h3>
+                                <p>Limestone may be too fine, too little or unevenly mixed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Second Chance</h3>
-                                <p>A liquid. For some evenings.</p>
+                                <h3>Age and Disease</h3>
+                                <p>Older hens and some infections produce poorer shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Listen, Correct</h2>
+      <h2>Test Before<br>and After</h2>
       <p>
-        On your teeth.
+        A count of eggs is better than an opinion.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Crack-test twenty eggs a week.
+          Record cracked and soft eggs from each house every day.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          Write down how many fail.
+          Improve shade, water and coarse limestone in the weaker house.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Correct</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          One cause, then test again.
+          Use the liquid for its labelled period and count again.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does It Sound Like?</h2>
-                <p>A sound egg goes tick, a bad one tuck. A calcium liquid manufacturer in Ouagadougou's market would like the farm to tap twenty every Monday, before a bottle's bought and afterwards. Otherwise you'll never know what it was.</p>
-                <p>In April it goes tuck everywhere. It's forty-two degrees, the hens are panting, and with it they breathe out just what the shell's made of. They eat less, too. So shade, wind, water from clay jars, feed at four in the morning. Coarse lime, crushed limestone or snail shell, in the late afternoon. Commercial feed: look at the date and ask for real lime content. Then old hens, bronchitis, salt.</p>
-                <p>If you've done all that a liquid may help over a bad week, by the poultry label. Guinea fowl only if they're on it.</p>
-                <p>With cows it's a rare thing here. Local cows with two litres don't need any at calving. Crossbreds with high yields, older, the vet looks at beforehand, and it's by mouth, standing, swallowing. A cow that's lying down in April's usually starving.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. Class, herbs and evidence go to the importer.</p>
-                <p>Knock. Two baskets, twenty children, that's to say eight, and an umpire on a crate. Clack! The nephew's egg's got a dent. It's from the back pen. Clack, dent. Back pen again. The front pen's won eleven times running. What've they got that we haven't? The girl goes and looks at the front: a tree. A water jar in the shade. A tin of grit, coarse, half empty, they've been at it since four. At the back there's a tin roof, a black canister in the sun, hot as tea, and the grit's still got its paper on. Who's in charge of the back? The uncle's studying the clouds. All right, a mat on the roof, the canister out, a jar in, paper off. In a week we'll play again. Monday, clack. The back's lost, but only seven times. Next week five. Last of all the vet gives them something in the morning water, four days, because the wind came from the desert, and then puts the bottle away. Clack, clack, clack, draw! Now the guinea fowl's umpire turns up, that's the grandmother, she's got one in her apron pocket. She knocks once. Everybody's is broken. She's always had that one, says the aunt, it's made of stone. At the market you can really buy such eggs, turned from marble, for people who bet. The seller won't tell you what they're for. He says, decoration.</p>
-                <p>Shells begin at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cows at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's for four mornings. Tick or tuck?</p>
+                <h2>Using Liquid Calcium With Clear Evidence</h2>
+                <p>Start with numbers from the farm. A calcium liquid manufacturer in Ouagadougou's market should know how many eggs are cracked, how old the hens are and whether every house has the same problem. If one shed is worse than the other, compare its roof, air, drinkers and feeders. The difference often reveals a management fault that no product can correct.</p>
+                <p>Heat is most severe from March to May. Whitewashed or insulated roofs, open sides and trees reduce the load on birds. Drinking water should stay cool, so do not leave tanks and pipes in direct sun. Offer more of the feed early in the morning, when appetite is better. Shells often improve when the hens begin to eat normally again.</p>
+                <p>The feed must supply the main calcium every day. Coarse limestone offered in the late afternoon supports shell formation during the night. Clean crushed snail or oyster shell can be another source if it is washed, heated and broken to a suitable size. Check the salt content and mixing quality too, because extra calcium does not solve every shell defect.</p>
+                <p>A liquid can be considered for a short stressful period where laying hens are listed on the label. Prepare the drinker line, mix the stated amount and make sure birds finish it while fresh. Guinea fowl are common in Burkina Faso, but should receive it only if they are named or a veterinarian gives specific advice.</p>
+                <p>Cows need separate assessment. Milk fever is less common in low-yielding zebu than in high-yielding crossbreds. A weak cow in April may be starving or infected. If she is down, cannot swallow or has a twisted neck, give nothing by mouth and call a veterinarian. Treatment into a vein can affect the heart and must be left to a trained person.</p>
+                <p>Calcium Gold has 6000 mg calcium per 100 ml and Calcium Xtrapower has 3000 mg. The formulas also contain vitamin D3, vitamin B12, phosphorus, Shatavari and Jivanti. Containers range from 500 ml to 20 litres. The importer reviews species, herbal ingredients, claims and storage before a strength is selected for the local market.</p>
+                <p>Daily feeding is explained under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cattle. Dairy producers can also read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A course of calcium liquid should have a counted starting point, a finishing date and a clear reason to continue or stop.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ouagadougou</h2>
-                <p>Twenty eggs, how many dents? A calcium liquid supplier in Ouagadougou begins there, followed by age of the hens, grit, water, roof, feed date.</p>
-                <p>Layer farms order canisters in January for March. Calcium liquid that's crossed the bush in May on an open lorry is worth nothing.</p>
-                <p>For cows calves, litres, and the vet's word.</p>
-                <p>In the other basket:</p>
+                <p>Send flock age, number of hens, cracked egg count and water system. A calcium liquid supplier in Ouagadougou can calculate the likely container size from the label directions.</p>
+                <p>For cows, add calving date, milk yield and the opinion of your vet. Calcium liquid should be kept for selected animals and not given to the full herd by routine.</p>
+                <p>Stand canisters upright and protect them from sun and strong heat.</p>
+                <p>Read these pages for the daily ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Egg traders could put out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle of their own</a>.</p>
+                <p>Feed companies may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own liquid calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ouagadougou</h2>
-                <p>Herbs, class, species, evidence, French text: importer. Heat and way: forwarder. If you need a calcium liquid exporter in Ouagadougou, have it travel in the cool months.</p>
-                <p>Clack, on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Dent? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Leak testing, strong caps and shaded storage are important for liquid cargo. If you need a calcium liquid exporter in Ouagadougou, discuss arrival before the hottest months with your forwarder.</p>
+                <p>Carton and pallet details are part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export plan</a>.</p>
+                <p>To calculate the requirement for a flock, <a href="../contact-us.php" title="Contact Us">send us the numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the label includes them. Otherwise ask a vet.</p>
+                        <p>Use the product for guinea fowl only if the label includes them, or if a veterinarian gives specific written advice.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why are my shells thin only in April?</span>
+                        <span>Why are shells thin mainly in April?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Heat, mostly. A calcium liquid supplier in Ouagadougou should talk about roof and water first.</p>
+                        <p>Heat is a common reason. A calcium liquid supplier in Ouagadougou should discuss roof, water and feed before the product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long will a canister last 500 hens?</span>
+                        <span>How long will one container last 500 hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That follows from dose and days. Contact us as a calcium liquid exporter in Ouagadougou and we calculate it.</p>
+                        <p>That depends on the labelled dose and number of days. Contact us as a calcium liquid exporter in Ouagadougou for a calculation.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Is there a dose for guinea fowl?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the label includes them. Otherwise ask a vet."
+        "text": "Use the product for guinea fowl only if the label includes them, or if a veterinarian gives specific written advice."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Why are my shells thin only in April?",
+      "name": "Why are shells thin mainly in April?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heat, mostly. A calcium liquid supplier in Ouagadougou should talk about roof and water first."
+        "text": "Heat is a common reason. A calcium liquid supplier in Ouagadougou should discuss roof, water and feed before the product."
       }
     },
     {
       "@type": "Question",
-      "name": "How long will a canister last 500 hens?",
+      "name": "How long will one container last 500 hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That follows from dose and days. Contact us as a calcium liquid exporter in Ouagadougou and we calculate it."
+        "text": "That depends on the labelled dose and number of days. Contact us as a calcium liquid exporter in Ouagadougou for a calculation."
       }
     }
   ]

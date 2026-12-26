@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Porto-Novo | Varah";
-  $description = "Calcium liquid from India for Porto-Novo egg farms, dairies, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Porto-Novo layer farms, dairies, vets, farm shops and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Porto-Novo,Calcium Liquid supplier in Porto-Novo,Calcium Liquid exporter in Porto-Novo,Third party manufacturing of calcium liquid in Porto-Novo,Private label calcium liquid in Porto-Novo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Porto-Novo</h1>
-                    <p class="vpro-product-subtitle">Up on the Point of the Thatch, Where All the Straws Meet, Sits a Clay Pot, and Without It the House Would Rot</p>
+                    <p class="vpro-product-subtitle">Liquid Calcium for Heat-Stressed Layers and Carefully Selected Milk Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>A round wall, a round roof, steep, thick grass, tied in rings. The rain runs off it like off a duck. But at the very top there's a hole that can't be tied shut, for all the stalks end there. So the last man climbs up with a pot on his arm, turns it upside down, puts it on. In some villages you can tell by the pot who lives there. For egg farms, dairies, vets, shops and importers that need a calcium liquid manufacturer in Porto-Novo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Layer farms in southern Benin face warm nights, high humidity and variable feed quality. Egg shells may weaken even when birds appear healthy. For layer farms, dairies, vets, farm shops and importers that need a calcium liquid manufacturer in Porto-Novo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For layers where the product label permits it</li>
+                            <li><i class="fas fa-check"></i> For individual cows after a veterinary risk check</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> First the roof, then the pot</li>
+                            <li><i class="fas fa-check"></i> Bottles for small use and canisters for farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Round Roof</h2>
-                    <p class="vpro-science-desc">It is raining.</p>
+                    <h2 class="vpro-science-title">Build Shell Strength From the Base</h2>
+                    <p class="vpro-science-desc">Daily feeding carries most of the work.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Thatch</h3>
-                                <p>Feed, grit, D3, laid thickly.</p>
+                                <h3>Fresh Complete Feed</h3>
+                                <p>Correct calcium, phosphorus and vitamin D3 must be mixed evenly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Weak Point</h3>
-                                <p>Peak lay, great heat, calving day.</p>
+                                <h3>Coarse Grit</h3>
+                                <p>Limestone or cleaned oyster shell supports calcium supply at night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pot</h3>
-                                <p>A liquid. It covers one spot.</p>
+                                <h3>Comfortable Birds</h3>
+                                <p>Air, space and cool water keep feed intake steady.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Tie, Cap</h2>
+      <h2>Find the<br>Weak Point</h2>
       <p>
-        Then climb down.
+        Use one week of records before changing the feed.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          Build up reserves in good time.
+          Separate egg losses by house, age and collection time.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tie</h3>
+        <h3>Step 2: Inspect</h3>
         <p>
-          Hold them with sun and balance.
+          Check nests, cages, grit, feed date, water and ventilation.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cap</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Protect the few open days.
+          Give the labelled liquid course only where it has a role.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is It Dripping?</h2>
-                <p>A pot on a bare frame doesn't keep anybody dry. A calcium liquid manufacturer in Porto-Novo's market gets asked for the pot, since that's what you can see from the road. With layers the thatch's this: complete feed with enough calcium, fresh, coarse limestone or clean oyster shells from the lagoon in the afternoon, a high roof, wind, cool water.</p>
-                <p>In March, when it's hot and still, they pant and the shells get thin. Then for some days a liquid may cover the open spot, by the poultry label. Old hens lay big eggs with thin shells, that's age, and there coarser grit's better than any drops.</p>
-                <p>Lagoon cattle and herders' cows get by at calving. In dairies with improved cows the vet picks out who's at risk. By mouth only for one that's standing and swallowing.</p>
-                <p>If she's lying there cold and can't get up it's the vet with a drip, and fast.</p>
-                <p>In Calcium Gold there's 6000 mg per 100 ml, in Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. The importer clears species, herbs and registration.</p>
-                <p>Roof it. The umbrella stand's the wall, over it leans a tepee of brooms, and the girl's laying on grass, that's the green raffia from the craft box, from the bottom up, ring by ring. The uncle's standing beside it with a flowerpot under his arm. Can I? Not yet. Now? No. He puts it on all the same. Rain! calls the nephew, with the watering can. It's pouring in at every side, only the uncle's flowerpot is beautifully dry inside. Hm. Off with it. On goes ring two: that's grit. Ring three: feed from this month, not from before the holidays. Ring four, a window for the wind. The vet's tying it down with string, tight, that's the vitamin that lets it all stick. Rain! It's running off. Drip. Where? Right at the top, a single drop, on the nephew's nose, that's the week with thirty-eight degrees. Now! says the grandmother. The uncle climbs on the stool, solemnly, and puts the pot over it. Rain, rain, rain. Nothing. He stays up there and holds it down with one finger. For how long? Five days, then have a look underneath. In the hills where they build like that a son who marries gets a pot from his mother. If the house falls down one day they take that with them, and put it on the next one. Some pots have seen seven houses.</p>
-                <p>The thatch is at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's the pot. Which ring have you got to?</p>
+                <h2>Reducing Shell Losses and Calving Risks</h2>
+                <p>Cracked eggs do not always begin with a calcium shortage. A calcium liquid manufacturer in Porto-Novo's market should first ask where the cracks occur. Hard nest floors, crowded trays and rough collection can damage a normal shell. Soft or thin shells point more strongly to feed, heat, age or disease. Sorting the losses helps the farm avoid an unnecessary purchase.</p>
+                <p>Warm nights are difficult for heavy laying hens. They cannot release enough heat, and next morning they may eat less. Keep side openings clear, reduce crowding and flush warm water from exposed pipes. Fans must move air at bird level. Offer feed in the coolest hours and check that weaker birds can still reach it.</p>
+                <p>Oyster shell from lagoon areas may be useful when it is clean, heated and crushed into coarse pieces. Dirty shell can carry harmful organisms, sand and salt. The complete feed should still supply the calculated calcium level. Older hens lay larger eggs and often have thinner shells, so their formula and grit may need adjustment.</p>
+                <p>A liquid product can be used for a short period if layers are on the label. Calculate the amount from bird number and actual water use, then prepare only what they will finish in time. Do not combine it with other minerals or medicines without checking compatibility. Return to plain water and record whether shells improved.</p>
+                <p>Milk fever is most relevant to older, high-yielding cows. It should not be assumed in every weak local cow. If a cow stands, is alert and swallows normally, a vet may recommend oral support. One that lies down, becomes cold or cannot swallow must receive nothing by mouth. Call for urgent treatment and keep her safely propped on her chest.</p>
+                <p>Calcium Gold supplies 6000 mg calcium in 100 ml, and Calcium Xtrapower supplies 3000 mg. Both products include vitamin D3, B12, phosphorus, Shatavari and Jivanti. They are packed from 500 ml to 20 litres. Species, herbs, claims and registration must be reviewed by the importer before local sale.</p>
+                <p>For the daily shell plan read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Cattle owners can compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid is suitable for a limited need, and its value should be measured by eggs saved or cows assessed, not by the number of bottles used.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Porto-Novo</h2>
-                <p>Ring by ring: feed, grit, age, noon temperature. That's how a calcium liquid supplier in Porto-Novo looks for the drip.</p>
-                <p>Big layer houses near the border use canisters. Calcium liquid in the half litre is for dealers, with one animal on the picture.</p>
-                <p>Dark and cool, not next to the generator.</p>
-                <p>Under the same roof:</p>
+                <p>Share the number of birds, age, water use, feed date and types of egg damage. A calcium liquid supplier in Porto-Novo can then estimate the need from the product directions.</p>
+                <p>Dairies should add yield, age and calving history for each cow at risk. Calcium liquid should stay beside a written warning about cows that cannot swallow.</p>
+                <p>Place containers in a cool room, away from engines and generators.</p>
+                <p>Products to review with your calcium plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Dealers may cap it with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pot of their own</a>.</p>
+                <p>Distributors may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded calcium line</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Porto-Novo</h2>
-                <p>Plants, species, registration, French directions: importer. If you need a calcium liquid exporter in Porto-Novo, have it on the shelf by February.</p>
-                <p>Down the ladder to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Drip? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Closures, cartons and pallet height should be checked for every liquid order. If you need a calcium liquid exporter in Porto-Novo, state the required container size and storage temperature.</p>
+                <p>Loading details belong to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export plan</a>.</p>
+                <p>For an estimate based on your farm, <a href="../contact-us.php" title="Contact Us">share the records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Are oyster shells from the lagoon good grit?</span>
+                        <span>Can oyster shells be used as poultry grit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, washed, dried and broken to lentil size. Dirty ones carry germs.</p>
+                        <p>Yes, if they come from a clean source and are washed, heated, dried and crushed into coarse pieces.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is lay hardest on the shell?</span>
+                        <span>When are egg shells under most pressure?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At peak lay in the hot months, and in old hens.</p>
+                        <p>During hot periods, at peak production and in older hens. Check feed, water, health and collection methods as well.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can herders use it for cows on trek?</span>
+                        <span>Do cows on seasonal movement need this liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever needed. A calcium liquid supplier in Porto-Novo should talk about phosphorus instead.</p>
+                        <p>Rarely as a routine. A calcium liquid supplier in Porto-Novo should look at phosphorus, fodder and disease risk first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do three thousand hens need?</span>
+                        <span>How much do 3000 hens need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dose times days, in canisters. Contact us as a calcium liquid exporter in Porto-Novo for the sum.</p>
+                        <p>Calculate from the labelled dose and days of use. Contact us as a calcium liquid exporter in Porto-Novo for help with containers.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Are oyster shells from the lagoon good grit?",
+      "name": "Can oyster shells be used as poultry grit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, washed, dried and broken to lentil size. Dirty ones carry germs."
+        "text": "Yes, if they come from a clean source and are washed, heated, dried and crushed into coarse pieces."
       }
     },
     {
       "@type": "Question",
-      "name": "When is lay hardest on the shell?",
+      "name": "When are egg shells under most pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At peak lay in the hot months, and in old hens."
+        "text": "During hot periods, at peak production and in older hens. Check feed, water, health and collection methods as well."
       }
     },
     {
       "@type": "Question",
-      "name": "Can herders use it for cows on trek?",
+      "name": "Do cows on seasonal movement need this liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever needed. A calcium liquid supplier in Porto-Novo should talk about phosphorus instead."
+        "text": "Rarely as a routine. A calcium liquid supplier in Porto-Novo should look at phosphorus, fodder and disease risk first."
       }
     },
     {
       "@type": "Question",
-      "name": "What do three thousand hens need?",
+      "name": "How much do 3000 hens need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dose times days, in canisters. Contact us as a calcium liquid exporter in Porto-Novo for the sum."
+        "text": "Calculate from the labelled dose and days of use. Contact us as a calcium liquid exporter in Porto-Novo for help with containers."
       }
     }
   ]

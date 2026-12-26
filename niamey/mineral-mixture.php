@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Niamey | Varah Healthcare";
-  $description = "Mineral mixture from India for Niamey livestock shops, cattle, sheep, goat and dairy keepers, traders and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Niamey cattle, sheep, goat and dairy keepers and importers: calcium, phosphorus, zinc and vitamins by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Niamey,Mineral Mixture supplier in Niamey,Mineral Mixture exporter in Niamey,Third party manufacturing of mineral mixture in Niamey,Private label mineral mixture in Niamey";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">In the Leather Quarter the Skins Hang Like Washing, Red From Millet Stalks, Black From Rusty Iron</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw, Haulm and Browse Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Down by the river it smells sharply, of bark, ash, wet goat. In sunken pots skins lie in brown broth, seed pods of acacia, for days. Then they're scraped, kneaded, trodden with bare feet, rubbed with oil. A stiff thing like a board turns into a bag that'll outlive its owner. For livestock shops, cattle, sheep, goat and dairy keepers, traders and importers that need a mineral mixture manufacturer in Niamey, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Dry grass and millet stalks fill the animal but contain few of the minerals needed for bone, milk, fertility and healthy skin. For cattle, sheep, goat and dairy keepers, livestock shops and importers that need a mineral mixture manufacturer in Niamey, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For bush straw, stalks, haulm, bran and browse</li>
+                            <li><i class="fas fa-check"></i> For rations based on straw, stalks, haulm and browse</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A good hide begins in the feed</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for farms and shops</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Sunken Pots</h2>
-                    <p class="vpro-science-desc">Breathe through your mouth.</p>
+                    <h2 class="vpro-science-title">Minerals in Common Local Feeds</h2>
+                    <p class="vpro-science-desc">The gap depends on what fills the trough.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hide</h3>
-                                <p>It shows zinc, or its absence.</p>
+                                <h3>Bush Straw</h3>
+                                <p>Phosphorus and protein become very low as the dry season advances.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Broth</h3>
-                                <p>Feed and minerals, day after day.</p>
+                                <h3>Bran</h3>
+                                <p>Rich in phosphorus and poor in calcium, which matters for fattening rams.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Feet</h3>
-                                <p>Work. No bag softens by itself.</p>
+                                <h3>Natural Salt</h3>
+                                <p>Provides sodium, but little phosphorus or zinc for the herd.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Soak,<br>Scrape, Tread</h2>
+      <h2>Give a Fixed<br>Daily Amount</h2>
       <p>
-        For days.
+        Regular use over months is what counts.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Soak</h3>
+        <h3>Step 1: Weigh the Dose</h3>
         <p>
-          Give it regularly, no gaps.
+          Check the household spoon once on an accurate scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Scrape</h3>
+        <h3>Step 2: Mix Well</h3>
         <p>
-          Remove ticks, worms, dirt.
+          Combine it with moist bran so that every animal receives some.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tread</h3>
+        <h3>Step 3: Stay Regular</h3>
         <p>
-          Keep at it through the season.
+          Continue through the planned period and review body condition.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Run Your Hand Across the Skin</h2>
-                <p>The tanner knows at the first touch how an animal lived. Holes from ticks, thin patches from hunger, cracks where something was missing. A mineral mixture manufacturer in Niamey's market would like you to run your hand across it too, but while the hide's still walking about: rough, dull, scaly round the eyes and legs, that could be zinc, or mange, so have it looked at.</p>
-                <p>Bush straw's got little phosphorus and by February next to none. Cows chew bones, and that's dangerous. Traders bring red salt cakes from the desert, that's an old and good custom, for the sodium. It's no source of phosphorus.</p>
-                <p>Our mixture gives 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. A general guide: 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. For small Sahel sheep the officer will rather say less.</p>
-                <p>Fattening rams that get a lot of bran already have plenty of phosphorus. There calcium's what's needed, and this mixture only after calculation.</p>
-                <p>Sheep: copper check. No dose for camels. Not for hens. Evidence on vitamins and culture's requested by the importer.</p>
-                <p>Tan a skin. On the line there's an old jacket, stiff as a board, and next to it stands a bucket of brown water. Everybody's allowed to do something once. The nephew dips it in, takes it out, holds it up: still stiff! It's no good, that stuff. How long was it in for? As long as it takes to say it. That's you with the mineral, says the tanner woman from next door, who's come to watch, a handful on Sunday and then you look at the cow on Monday. In it goes, and it stays in. And tomorrow? Turned. The day after? Turned. Everyone's got a day, with a knot in the string on the bucket handle. On day six the aunt treads it with her bare feet, slap, slap, and it gives. On day twelve the uncle rubs oil in. It's folding! And the brown cow, who's been getting her scoop with the bran in the evening for just as many knots? Run your hand over her. Hm. Still rough. Of course it is, says the tanner, that's a cow and not a jacket, she needs sixty. By knot sixty nobody's thinking about it any more, it's become a habit, and then the girl's leaning against her one evening and says: soft. The red goatskins from here used to travel across the desert on camels to the north, and were sold on from there. In Europe books were bound in them, and people named them after the harbour they'd come from.</p>
-                <p>Straw and rams: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Pale and weak: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture needs sixty knots. Rough or soft?</p>
+                <h2>Mineral Supply for Herds in the Sahel</h2>
+                <p>Cattle that chew bones or hides may be short of phosphorus. The habit is also dangerous, because old carcasses can carry the poison that causes botulism. A mineral mixture manufacturer in Niamey's market should explain both sides. Remove and bury bones where possible, ask about vaccination and offer a mineral source beside enough protein and energy.</p>
+                <p>Traditional salt from the desert remains important in Niger, and keepers know how much animals value it. It supplies sodium and may contain other minerals in varying amounts. It should not be regarded as a complete source of phosphorus or zinc. A mixture can be offered beside it, provided that the total salt intake and drinking water are considered.</p>
+                <p>Our listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General guidance is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. Small Sahel breeds may need the lower end, and the whole ration should be considered.</p>
+                <p>Skin and hair give useful clues without proving the cause. A rough, scaly coat may be related to zinc, but mange, ticks, worms and hunger can look much the same. Have the animal examined before changing the mineral plan. This is of special interest around the red goats of the Maradi region, whose skins have long been valued.</p>
+                <p>Fattening rams on large amounts of bran already receive plenty of phosphorus. Extra phosphorus from a mixture may increase the risk of urinary stones, so calcium balance must be calculated first. Check copper as well before sheep use any product, because they tolerate much less of it than cattle. Poultry need a different premix.</p>
+                <p>Herds that travel cannot carry large sacks. Small, strong bags with a scoop suit them better, and one person should be responsible for the daily amount. Settled herds can use a covered trough, but strong animals may take most of the mineral. In the last weeks before calving, ask a veterinarian whether a calcium-rich product is suitable.</p>
+                <p>Read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for straw and fattening rations, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for weak animals. Mineral mixture shows its value slowly, through better condition, regular calving and stronger young stock over a season, and not after two or three servings.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For bush straw, stalks, haulm and browse diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Niamey</h2>
-                <p>What's the skin like, what are they eating, what salt do they get? That's how it starts with a mineral mixture supplier in Niamey. Then cattle, sheep, goats, each counted.</p>
-                <p>Shops in the cattle markets sell to people who are moving on tomorrow. Mineral mixture for them is a two-kilo bag that can be tied to a saddle.</p>
-                <p>Dry, shut, in the shade, off the sand.</p>
-                <p>In the other pots:</p>
+                <p>Describe the feed, salt source, species and number of animals in each group. A mineral mixture supplier in Niamey can then compare the standard product with the need.</p>
+                <p>Shops in livestock markets serve many keepers who are travelling. Mineral mixture in packs of one or two kilos is easier for them to carry, measure and finish.</p>
+                <p>Keep bags closed, shaded and raised above sand or damp floors.</p>
+                <p>Products that complete the feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Livestock shops could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own mark</a>.</p>
+                <p>Feed sellers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend for their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Niamey</h2>
-                <p>Class, culture, vitamins, copper, evidence and French text go through the importer. If you need a mineral mixture exporter in Niamey, order for the lean season by October.</p>
-                <p>Folded up small it goes to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many knots? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamins and live culture need protection from heat during transit and storage. If you need a mineral mixture exporter in Niamey, plan the order early enough for stock to arrive before the dry season becomes severe.</p>
+                <p>Transport papers are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For values, packs and quantities, <a href="../contact-us.php" title="Contact Us">ask for details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does desert salt replace the mixture?</span>
+                        <span>Can desert salt replace a mineral mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It gives sodium. Phosphorus and zinc have to come from elsewhere.</p>
+                        <p>It mainly supplies sodium. Phosphorus and zinc usually have to come from other feeds or a suitable mineral product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a rough coat always zinc?</span>
+                        <span>Does a rough coat always mean a lack of zinc?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Mange, ticks, worms or hunger may be behind it. Let the auxiliary look.</p>
+                        <p>No. Mange, ticks, worms or hunger can cause similar signs, so ask a veterinarian or trained auxiliary to look.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can fattening rams have it?</span>
+                        <span>Can fattening rams receive the mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after a calculation, because bran holds much phosphorus. A mineral mixture supplier in Niamey should ask about bran.</p>
+                        <p>Only after the ration has been calculated, since bran is high in phosphorus. A mineral mixture supplier in Niamey should ask about bran.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does two kilos last a cow?</span>
+                        <span>How long does a two kilo pack last one cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 45 grams about six weeks. Contact us as a mineral mixture exporter in Niamey for a season's need.</p>
+                        <p>At 45 grams a day, about six weeks. Contact us as a mineral mixture exporter in Niamey with herd numbers.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does desert salt replace the mixture?",
+      "name": "Can desert salt replace a mineral mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It gives sodium. Phosphorus and zinc have to come from elsewhere."
+        "text": "It mainly supplies sodium. Phosphorus and zinc usually have to come from other feeds or a suitable mineral product."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a rough coat always zinc?",
+      "name": "Does a rough coat always mean a lack of zinc?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Mange, ticks, worms or hunger may be behind it. Let the auxiliary look."
+        "text": "No. Mange, ticks, worms or hunger can cause similar signs, so ask a veterinarian or trained auxiliary to look."
       }
     },
     {
       "@type": "Question",
-      "name": "Can fattening rams have it?",
+      "name": "Can fattening rams receive the mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after a calculation, because bran holds much phosphorus. A mineral mixture supplier in Niamey should ask about bran."
+        "text": "Only after the ration has been calculated, since bran is high in phosphorus. A mineral mixture supplier in Niamey should ask about bran."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does two kilos last a cow?",
+      "name": "How long does a two kilo pack last one cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 45 grams about six weeks. Contact us as a mineral mixture exporter in Niamey for a season's need."
+        "text": "At 45 grams a day, about six weeks. Contact us as a mineral mixture exporter in Niamey with herd numbers."
       }
     }
   ]

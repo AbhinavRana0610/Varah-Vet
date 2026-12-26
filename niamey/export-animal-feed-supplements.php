@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">Four Hundred Kilometres of Nothing, and Then One Single Tree, So Important That It Was on the Map</p>
+                    <p class="vpro-product-subtitle">Export Orders for a Landlocked Market With Sea Freight and Road Transit</p>
 
                     <div class="vpro-product-features">
-                        <p>An acacia in the middle of the sand, no other tree far and wide. Caravans used it as a lighthouse, hung their water skins on it, and nobody broke off a twig. Its roots went down thirty-six metres. When it fell, its trunk was taken to a museum in the city, and out there they put up one made of metal. For companies that need an export animal feed manufacturer in Niamey, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Niger has no coast, so goods for Niamey travel by sea to a port in another country and then a long distance by road. Documents, route and packing must be settled before production starts. For companies that need an export animal feed manufacturer in Niamey, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and batch documents.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers and livestock traders inland</li>
-                            <li><i class="fas fa-check"></i> By sea to a neighbour's port, then a thousand kilometres by road</li>
-                            <li><i class="fas fa-check"></i> Transit, papers and halal evidence cleared before loading</li>
-                            <li><i class="fas fa-check"></i> One fixed point on the map</li>
+                            <li><i class="fas fa-check"></i> For importers and livestock traders serving Niger</li>
+                            <li><i class="fas fa-check"></i> Packing planned for sea freight and long road transit</li>
+                            <li><i class="fas fa-check"></i> Route, bank and insurance checked by the buyer first</li>
+                            <li><i class="fas fa-check"></i> Halal evidence requested and reviewed for each item</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Lone Tree</h2>
-                    <p class="vpro-science-desc">Shade for one.</p>
+                    <h2 class="vpro-science-title">Decisions Needed Before Production</h2>
+                    <p class="vpro-science-desc">Each one affects the documents that follow.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tree</h3>
-                                <p>The fixed facts. Do not move them.</p>
+                                <h3>Route</h3>
+                                <p>The forwarder confirms which port and road are open, lawful and insurable.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Well</h3>
-                                <p>Papers. Fill up before you leave.</p>
+                                <h3>Product Status</h3>
+                                <p>The importer confirms class, ingredients and labels with the authority.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sand</h3>
-                                <p>Delays. Expect some, pack for it.</p>
+                                <h3>Payment</h3>
+                                <p>The bank confirms that it can handle the transaction and the papers.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Aim,<br>Fill, Cross</h2>
+      <h2>From Enquiry<br>to Dispatch</h2>
       <p>
-        Before dawn.
+        No step should start before the previous one is closed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Aim</h3>
+        <h3>Step 1: Clear</h3>
         <p>
-          Name goal, importer and goods.
+          Importer, adviser, bank and insurer review the planned trade.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Collect every paper and proof.
+          Both sides sign off formula, sample, label and pack.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cross</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Only with lawful, insured carriers.
+          Goods are made, tested, coded, sealed and loaded with agreed papers.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Are You Steering By?</h2>
-                <p>In sand there are tracks everywhere, and most of them lead nowhere. An export animal feed manufacturer in Niamey's trade network wants one tree in the middle, a sheet everybody steers by: importer, product with version, amount, pack, label text, terms, border posts.</p>
-                <p>The importer goes to the livestock authority with it: class, registration, import permit, health papers, evidence on animal ingredients. We provide composition, specification, analysis for each batch, packing list, codes.</p>
-                <p>The country's got no coast. Goods come through a neighbour's port and need transit papers, a guarantee, a seal, and customs at two or three borders. Which corridor's open, lawful and safe changes, and that's judged by the forwarder, insurer and authorities, not by us. We don't suggest routes and we don't organise escorts.</p>
-                <p>Buyers should also check with their bank and adviser which payment and trade rules hold at the moment.</p>
-                <p>For the road: strong pallets, film, doubled bags, no liquid that can't stand sixty degrees. We don't promise a day.</p>
-                <p>Cross it. The yard's empty, swept, at one end stands the wheelbarrow, at the other the kitchen door, that's Niamey, and in the middle somebody's stuck a broomstick in the ground. That's the tree. Eyes shut, off you go! The uncle marches, sure of himself, curves off to the left, and ends up in the goat pen. He'd been steering by feeling. The nephew counts his steps, that's cleverer, but he's got short legs. The aunt goes as far as the broomstick, holds on to it, feels it. A sheet's pinned to it. She reads it out with her eyes open for a moment, that's allowed at the tree: border post two needs the original, not the copy. So back! She goes back to the wheelbarrow, gets the original, back to the tree. That's how you lose ten minutes and win ten days. From the tree it's straight ahead, the kitchen door smells of onions. The girl's pushing the wheelbarrow behind her, with everything tied down tightly, and the goat's looking over the fence with something white in its mouth. That was the uncle's copy. The real one's supposed to have been knocked down by a lorry driver, in 1973, in four hundred kilometres of empty space, the only thing there was to hit. Nobody knows how. People drive round the metal one in a wide arc.</p>
-                <p>What often travels together: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Is there a broomstick in the middle of your export animal feed plan?</p>
+                <h2>Preparing a Consignment for Niger</h2>
+                <p>The sea journey is only one part of the work. An export animal feed manufacturer in Niamey's trade network should ask about the inland route, the transit country and the final delivery point at the beginning. A document that satisfies one border may lack a detail required at the next. The importer and forwarder should draw up one list that covers both.</p>
+                <p>Conditions on regional routes have changed in recent years. For that reason we do not recommend a port or a road. The buyer first asks legal, banking, insurance and transport advisers whether the trade and the route are permitted and practical at that moment. This answer should be in writing and should be checked again shortly before loading.</p>
+                <p>Product review comes next. The importer sends the composition, intended species, claims and draft label to the competent authority and asks which papers are needed. French label text should be checked by someone who understands animal feeding, because a wrong translation of a dose can cause harm. Halal evidence is treated separately for each product and must be requested early.</p>
+                <p>Heat is a serious test for packing. A container or truck can become extremely hot between March and June, and liquids, vitamins and live cultures are more sensitive than plain minerals. Where the calendar allows it, plan arrival for the cooler months. Strong cartons, inner liners and tight pallets also protect goods during repeated handling.</p>
+                <p>Trucks may be unloaded, inspected or replaced on the way. Seal numbers, carton counts and batch codes should agree on every paper. If an order is divided between vehicles, each one needs its own packing list. Take photographs at loading and again on arrival, so that damage can be linked to the correct stage of the journey.</p>
+                <p>The written quotation states quantity, price basis, delivery term and production timeline. It should also be clear who pays for inspection, storage and waiting time in transit. We provide agreed specifications, batch analysis, invoice and packing list. We cannot issue permits or promise clearance at any border.</p>
+                <p>A sensible first list may contain <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Dry products are usually simpler to move than liquids. An export animal feed order becomes easier to plan once the first consignment has shown which documents and packs perform well on this route.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Niamey</h2>
-                <p>Send your sheet to an export animal feed supplier in Niamey's trade network, half full if need be: importer, item, species, tonnes, corridor chosen by your forwarder.</p>
-                <p>Traders who sell across the borders name the countries. Export animal feed in transit mustn't be opened or sold on the way.</p>
-                <p>Originals, please, and a second set in a different bag.</p>
-                <p>Tied down in the barrow:</p>
+                <p>Please provide the importer's details, products, pack sizes, quantity and proposed port. An export animal feed supplier in Niamey's trade network can use this to prepare a specification for review.</p>
+                <p>Traders sometimes combine several product groups in one container. Export animal feed items should then be listed separately, each with its own batch, weight and shelf life.</p>
+                <p>Printed packs are ordered only after the final label has been accepted.</p>
+                <p>Products to include in the review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk producers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and auxiliaries.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
                 </div>
-                <p>Marked with your sign it's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Brand owners can join this process with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Niamey</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Niamey's trade network, we answer for goods and papers up to dispatch. Transit, permits, duty and sale lie with the importer and the forwarder.</p>
-                <p>You'll hear from us at each step until then.</p>
-                <p>Can you smell onions? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Niamey's trade network, we prepare agreed goods and papers up to dispatch. Transit, permits, duty and sale remain with the importer and forwarder.</p>
+                <p>We report each completed stage, from approved sample to sealed cartons.</p>
+                <p>When your first checks are complete, <a href="../contact-us.php" title="Contact Us">send the order details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which port do you recommend?</span>
+                        <span>Which port do you recommend for Niamey?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None. Your forwarder judges what is open, lawful and insured at the time.</p>
+                        <p>We do not recommend one. Your forwarder confirms which route is open, lawful and insured when the goods are ready.</p>
                     </div>
                 </div>
 
@@ -278,27 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It varies a lot. An export animal feed supplier in Niamey's trade network should not promise days.</p>
+                        <p>It varies with port, road and border conditions. An export animal feed supplier in Niamey's trade network should not promise a number of days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do liquids survive the road?</span>
+                        <span>Can liquids be sent by road in the hot season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some do, by their storage line. In the hottest months it is better to send dry goods.</p>
+                        <p>It depends on the storage limits on the label. Moving liquids in the cooler months is usually the safer choice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you split an order over two trucks?</span>
+                        <span>Can one order travel on two trucks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with separate papers and seals. Contact us as an export animal feed exporter in Niamey's trade network with your forwarder's advice.</p>
+                        <p>Yes, with separate papers and seals. Contact us as an export animal feed exporter in Niamey's trade network after your forwarder has confirmed the plan.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which port do you recommend?",
+      "name": "Which port do you recommend for Niamey?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None. Your forwarder judges what is open, lawful and insured at the time."
+        "text": "We do not recommend one. Your forwarder confirms which route is open, lawful and insured when the goods are ready."
       }
     },
     {
@@ -324,23 +324,23 @@
       "name": "How long does transit take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It varies a lot. An export animal feed supplier in Niamey's trade network should not promise days."
+        "text": "It varies with port, road and border conditions. An export animal feed supplier in Niamey's trade network should not promise a number of days."
       }
     },
     {
       "@type": "Question",
-      "name": "Do liquids survive the road?",
+      "name": "Can liquids be sent by road in the hot season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some do, by their storage line. In the hottest months it is better to send dry goods."
+        "text": "It depends on the storage limits on the label. Moving liquids in the cooler months is usually the safer choice."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you split an order over two trucks?",
+      "name": "Can one order travel on two trucks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with separate papers and seals. Contact us as an export animal feed exporter in Niamey's trade network with your forwarder's advice."
+        "text": "Yes, with separate papers and seals. Contact us as an export animal feed exporter in Niamey's trade network after your forwarder has confirmed the plan."
       }
     }
   ]

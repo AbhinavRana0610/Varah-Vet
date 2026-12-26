@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Porto-Novo | Varah";
-  $description = "Mineral mixture from India for Porto-Novo cattle, goat and sheep keepers, dairies, feed mills, shops and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture from India for Porto-Novo cattle, sheep and goat keepers, dairies, mills and importers: calcium, phosphorus, zinc and vitamins by Varah.";
   $keyword = "Mineral Mixture manufacturer in Porto-Novo,Mineral Mixture supplier in Porto-Novo,Mineral Mixture exporter in Porto-Novo,Third party manufacturing of mineral mixture in Porto-Novo,Private label mineral mixture in Porto-Novo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Porto-Novo</h1>
-                    <p class="vpro-product-subtitle">Twelve Hollows in a Block of Wood, Four Seeds in Each, and You Sow Them One at a Time Till Someone Can Reap</p>
+                    <p class="vpro-product-subtitle">Ruminant Minerals for Tropical Grass, Crop Residues and Cassava-Based Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Two old men, one bench, between them the board, shiny from hands. Tac, tac, tac, tac. He scoops out a hollow and drops one seed into each of the next ones, never two. Whoever keeps his own seeds back loses. Whoever leaves the other one with nothing to play has lost too, that's the rule: you've got to feed him. For cattle, goat and sheep keepers, dairies, mills, shops and importers that need a mineral mixture manufacturer in Porto-Novo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Leached soils and fast-growing tropical grass can leave ruminants short of minerals even when the trough looks full. The right amount depends on body weight and the rest of the ration. For cattle, sheep and goat keepers, dairies, mills and importers that need a mineral mixture manufacturer in Porto-Novo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For Guinea grass, stover, peelings, bran and browse</li>
+                            <li><i class="fas fa-check"></i> For Guinea grass, maize stover, cassava peel and browse</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One seed in every hollow</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs for keepers, shops and mills</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Worn Board</h2>
-                    <p class="vpro-science-desc">Tac, tac.</p>
+                    <h2 class="vpro-science-title">Read the Animal With Caution</h2>
+                    <p class="vpro-science-desc">A visible sign can have several causes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Hollows</h3>
-                                <p>Bone, blood, hoof, milk, womb.</p>
+                                <h3>Rough Skin</h3>
+                                <p>Zinc may be low, but mange, lice or poor feeding can look similar.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seeds</h3>
-                                <p>Minerals. A few to each of them.</p>
+                                <h3>Poor Fertility</h3>
+                                <p>Phosphorus, energy, disease and calf suckling should all be checked.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rule</h3>
-                                <p>Feed all, or the game stops.</p>
+                                <h3>Weak Young Bones</h3>
+                                <p>Calcium, phosphorus and vitamin D have to be considered together.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scoop,<br>Sow, Pass</h2>
+      <h2>Adjust the Dose<br>to Body Size</h2>
       <p>
-        One at a time.
+        Small breeds need particular attention.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scoop</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Take the day's measured amount.
+          Estimate live weight with a tape or suitable scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sow</h3>
+        <h3>Step 2: Count</h3>
         <p>
-          Spread it evenly in the feed.
+          Include minerals already present in concentrate and licks.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pass</h3>
+        <h3>Step 3: Give</h3>
         <p>
-          Tomorrow go round once more.
+          Mix the agreed amount daily and prevent stronger animals from taking it all.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Hollow Is Empty?</h2>
-                <p>If there's nothing left in one you can't pass through it. A mineral mixture manufacturer in Porto-Novo's market looks into each: hoof cracked, that's the zinc hollow. No heat, that's phosphorus. Weak legs in calves, that's calcium along with sun. Dull coat, that may be copper, and with that one you ask first because of the sheep.</p>
-                <p>The red earth in the south is old and washed out. Guinea grass that's high has little in it, stover hardly any, manioc peel almost none. Leaves and cake bring some. Up north herdsmen take their animals to salty earth, that's sodium, and a bit of the rest.</p>
-                <p>Our mixture's got 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, along with vitamins and lactobacillus. As a general guide it's 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. The small lagoon cattle and dwarf goats weigh much less, so ask your vet for less.</p>
-                <p>In damp bran, for each animal, every day.</p>
-                <p>Rams on lots of bran already get a lot of phosphorus. There it can encourage bladder stones. Ask first.</p>
-                <p>Not for hens, not for pigs.</p>
-                <p>Play. The egg box has got twelve hollows, and the nephew's got forty-eight beans. He puts all of them into the first one, since that's the finest. Your turn, he says to the uncle, who's the cow, and the uncle looks at his side: empty. He can't play. Then you've won! No, says the grandmother, then you've lost, you've got to feed him. Again. Four in each. The girl scoops: hoof, tac, womb, tac, bone, tac, milk, tac. One each. Next day again, another hollow. Tac tac tac tac. It's going round. The uncle's allowed to reap now, he gets two, that's a calf. Good move, says the vet. The nephew's thinking hard and keeps his hand over a hollow. What've you got there? Nothing. Eleven beans, he's been saving them up for the feast. She shakes her head. They're no use to anybody in there, sow them. Meanwhile the dog's eaten two, that was the sheep's copper, just as well. Towards evening the box is almost even, and nobody knows any more who's winning. That's how it's got to be, says the grandmother. In the palace the king used to play it, but only by day. At night the board was put away, for then the ancestors were playing on it, and you could hear it, if you lay awake: tac, tac, tac, tac. They never finished, the servants said. In the morning it was always all square.</p>
-                <p>Fodder: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's one seed per hollow each day. Which one's your hand on?</p>
+                <h2>Balancing Minerals for Small and Large Ruminants</h2>
+                <p>Green forage does not always give a complete mineral supply. A mineral mixture manufacturer in Porto-Novo's market should ask about soil, plant age and other feeds. Tall Guinea grass and maize stover may contain limited phosphorus and zinc. Cassava peel adds energy but contributes little to bone or milk. Leaves and oilseed cake can improve the diet, though their quality varies.</p>
+                <p>Our listed analysis is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, while calves, sheep and goats receive 20 to 25 grams. These are starting figures and should be checked against actual body weight and the full diet.</p>
+                <p>Dwarf goats, coastal sheep and small local cattle need special care with dose. A quantity suitable for a large animal can be too much for them. Ask a veterinarian or livestock adviser to set a lower amount where needed. Sheep also require a copper calculation that includes feed, licks, water and the mineral batch.</p>
+                <p>In northern areas, natural salty earth is an important source of sodium for some herds. It should not be assumed to supply enough phosphorus, calcium or zinc. When herds move, one person should carry the mineral and measure it consistently. Fresh water must be available, particularly if salt is also offered. Avoid polluted soil and roadside deposits.</p>
+                <p>Fattening males receiving plenty of bran already consume a lot of phosphorus. Additional phosphorus may favour the formation of urinary stones, so the calcium balance has to be checked before using this mixture. Pregnant dairy cows also need advice before calving, because a high-calcium intake during the last weeks can be unsuitable for some of them.</p>
+                <p>Damp air turns exposed minerals into lumps. Open only one pack at a time, use a dry scoop and return the bag to a raised shelf. Mix the dose with slightly moist bran or another accepted feed and offer it immediately. Do not leave it in the rain. Poultry require a premix designed for their own needs.</p>
+                <p>Digestive transitions are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and diagnosed weakness under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture should be used regularly in the correct small amount, together with suitable forage, protein and planned parasite control.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For red-soil grass, stover and peel diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Porto-Novo</h2>
-                <p>What do they weigh, what do they eat, what does the hoof look like? A mineral mixture supplier in Porto-Novo goes round the board with you.</p>
-                <p>Mills could put it straight in the ruminant feed. Mineral mixture for shops: one-kilo bags with a scoop that says cattle on it, and goat.</p>
-                <p>Shut it, or the damp will play too.</p>
-                <p>More seeds:</p>
+                <p>Please state average weight, feed type, number of animals and minerals already used. A mineral mixture supplier in Porto-Novo can then discuss a sensible amount and pack size.</p>
+                <p>Mills may add the product to a ruminant concentrate after calculating the full formula. Mineral mixture sold through shops needs a separate household measure for cattle and small ruminants.</p>
+                <p>Do not place open bags on a concrete floor.</p>
+                <p>Ruminant products for related needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Mills may carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a board of their own</a>.</p>
+                <p>Mills can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend for their label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Porto-Novo</h2>
-                <p>Culture, vitamins, copper, registration, French label: by way of the importer. If you need a mineral mixture exporter in Porto-Novo, order for the dry months while it's still raining.</p>
-                <p>Tac, tac, on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Your move? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may need details on mineral sources, vitamins and the culture. If you need a mineral mixture exporter in Porto-Novo, request the specification and storage limits at the same time.</p>
+                <p>Continue with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for packing and papers.</p>
+                <p>To calculate a daily and yearly quantity, <a href="../contact-us.php" title="Contact Us">send your animal groups</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much for a dwarf goat of twenty kilos?</span>
+                        <span>How much does a 20 kg dwarf goat need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Probably less than the general guide. Let your vet set the amount.</p>
+                        <p>Probably less than the general guide for sheep and goats. Ask your veterinarian to set the amount after checking the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can fattening rams have it?</span>
+                        <span>Can fattening rams receive the mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask first. With much bran, extra phosphorus can favour bladder stones.</p>
+                        <p>Have the ration calculated first. With a lot of bran, extra phosphorus can raise the risk of urinary stones.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is salty earth enough for my herd?</span>
+                        <span>Is natural salty earth enough for a herd?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is mostly sodium. A mineral mixture supplier in Porto-Novo would look at phosphorus and zinc.</p>
+                        <p>It mainly provides sodium. A mineral mixture supplier in Porto-Novo should also ask about phosphorus, calcium and zinc in the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a mill order twenty-kilo bags?</span>
+                        <span>Can a feed mill order 20 kg bags?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Contact us as a mineral mixture exporter in Porto-Novo with tonnes of ruminant feed per month.</p>
+                        <p>Yes. Contact us as a mineral mixture exporter in Porto-Novo with the monthly volume of ruminant feed you produce.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much for a dwarf goat of twenty kilos?",
+      "name": "How much does a 20 kg dwarf goat need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Probably less than the general guide. Let your vet set the amount."
+        "text": "Probably less than the general guide for sheep and goats. Ask your veterinarian to set the amount after checking the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Can fattening rams have it?",
+      "name": "Can fattening rams receive the mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask first. With much bran, extra phosphorus can favour bladder stones."
+        "text": "Have the ration calculated first. With a lot of bran, extra phosphorus can raise the risk of urinary stones."
       }
     },
     {
       "@type": "Question",
-      "name": "Is salty earth enough for my herd?",
+      "name": "Is natural salty earth enough for a herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is mostly sodium. A mineral mixture supplier in Porto-Novo would look at phosphorus and zinc."
+        "text": "It mainly provides sodium. A mineral mixture supplier in Porto-Novo should also ask about phosphorus, calcium and zinc in the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a mill order twenty-kilo bags?",
+      "name": "Can a feed mill order 20 kg bags?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Contact us as a mineral mixture exporter in Porto-Novo with tonnes of ruminant feed per month."
+        "text": "Yes. Contact us as a mineral mixture exporter in Porto-Novo with the monthly volume of ruminant feed you produce."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Niamey | Varah Healthcare";
-  $description = "Calcium liquid from India for Niamey layer farms, cow keepers, vets, livestock shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Niamey layer farms, cow keepers, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Niamey,Calcium Liquid supplier in Niamey,Calcium Liquid exporter in Niamey,Third party manufacturing of calcium liquid in Niamey,Private label calcium liquid in Niamey";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">In the Old Town of the Desert Every House Has a Different Front, Shaped by Hand Out of Mud</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layers and Selected Cows in Hot Climates</p>
 
                     <div class="vpro-product-features">
-                        <p>Birds, stars, chains, a clock with no hands, everything raised in relief from the wall, with bare fingers, while the clay was wet. The mason keeps saying a verse, then it'll hold, they say. After each rainy season it has to be smoothed over again. Whoever leaves that out for three years has a heap. For layer farms, cow keepers, vets, livestock shops and importers that need a calcium liquid manufacturer in Niamey, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Extreme heat reduces feed intake, and with it the calcium that laying hens and fresh cows receive each day. A liquid can support selected animals for a short time beside a balanced ration. For layer farms, cow keepers, vets and importers that need a calcium liquid manufacturer in Niamey, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Smooth over cracks, rebuild if it is hollow</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Mason's Ladder</h2>
-                    <p class="vpro-science-desc">Pass me the bucket.</p>
+                    <h2 class="vpro-science-title">Where a Calcium Shortage Shows</h2>
+                    <p class="vpro-science-desc">Look at the animal and at the feed together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wall</h3>
-                                <p>Daily lime and minerals.</p>
+                                <h3>Thin Shells</h3>
+                                <p>Low intake in heat, too little limestone or disease may be responsible.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rain</h3>
-                                <p>Heat, laying, calving. It wears.</p>
+                                <h3>Weakness After Calving</h3>
+                                <p>Unsteady cows with cold ears need a veterinarian without delay.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fresh Coat</h3>
-                                <p>A liquid. Thin, for some days.</p>
+                                <h3>Poor Bone Strength</h3>
+                                <p>Young stock need calcium, phosphorus and vitamin D in balance.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scrape,<br>Wet, Smooth</h2>
+      <h2>Check, Correct<br>and Support</h2>
       <p>
-        With bare hands.
+        The liquid comes after the daily feed.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scrape</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Find what is loose and why.
+          Examine limestone, water, feed age and shed temperature.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wet</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Correct water, feed and shade.
+          Repair the ration and give birds or cows relief from heat.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Smooth</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Then a coat, by the label.
+          Use the labelled amount for the labelled number of days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>After the Rainy Season</h2>
-                <p>Every wall loses something, that's no disgrace. It's a disgrace if nobody goes up the ladder. A calcium liquid manufacturer in Niamey's market thinks of hens who lay an egg nearly every day at forty-three degrees: each one takes away two grams of lime from the wall, and in the feed there's often half of what's needed.</p>
-                <p>So up the ladder. Is there coarse limestone or crushed shell in the evening? Does the water stand in the shade, in clay jars? Has the sack been under the tin roof since February, so that the vitamin D's gone? Is the roof whitewashed? Then the shells mostly get better in a fortnight.</p>
-                <p>If it's still crumbling, the liquid can bridge some days, by the poultry label.</p>
-                <p>Azawak cows with a few litres almost never go down at calving. If there's one that has before, the vet decides on a dose by mouth, standing and swallowing. If she's lying cold on her side: vet, infusion, nothing in the mouth. A thin cow that can't stand up in May is hungry, and that's got nothing to do with calcium.</p>
-                <p>Calcium Gold 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. The importer checks class, plants, evidence.</p>
-                <p>Smooth it over. The wall of the hen house has a crack from top to bottom, and everyone's got clay up to their elbows. Slap, slap, it's closed. Finished! says the nephew. The mason, that's the grandfather, lays his palm on it and pushes. The whole patch falls off, together with a hen's nest. What's behind there? Sand. The swallows have been at it, and the water from the gutter. That's how it is with your eggs, he says: what's behind them? The girl fetches a sieve and tips layer mash through it. What stays on top? Nothing. No grit, not a crumb. So there's sand behind there, too. You go and get shells from the river, pounded, a tin at five in the afternoon. And the water jar's standing in the sun. Move it. And the sack's from March, says the aunt, March of which year? Oh. By now the wall's been hollowed out, refilled, tamped, and now, now he smooths it, with wet hands, a thin coat, and because there's a bit left over he makes a star out of it with five points. One for each day by the label. When it's dry you stop. The mosque in that town has had a tower of mud and palm trunks for five hundred years, with sticks poking out of it all over. They aren't decoration. They're the ladder.</p>
-                <p>Behind it: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cattle <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's the thin coat with a star. What's behind yours?</p>
+                <h2>Sensible Use of Liquid Calcium Around Niamey</h2>
+                <p>One egg shell holds about two grams of calcium. A hen that lays most days has to find this amount in her feed again and again. A calcium liquid manufacturer in Niamey's market should first ask how much limestone the ration contains. If the daily feed is short, a bottle in the drinking water can cover only a small part of the gap.</p>
+                <p>Particle size also matters. Coarse limestone or shell grit stays longer in the gizzard and releases calcium during the night, when most of the shell is formed. Sieve a kilo of feed to see whether any coarse pieces are present. Offering extra grit in the late afternoon is a simple measure for small flocks, and hens usually take what they need.</p>
+                <p>During April and May the temperature in a shed can pass 40 degrees. Hens eat less, pant and lose shell quality even with a good formula. Shade, moving air, cool drinking water and feeding in the early morning come first. A liquid product may support them for some days if the label includes laying hens.</p>
+                <p>Milk fever is mostly a disease of high-yielding dairy cows. In local zebu cows, a cow that cannot stand at the end of the dry season may instead be starving, injured or infected. The distinction needs a veterinarian. A cow that is lying down and cannot swallow properly must receive nothing by mouth, because the liquid can enter her lungs.</p>
+                <p>For a standing, alert cow in a risk group, the liquid is given slowly with the head level. Follow the label for amount and repeat doses. High-calcium feeding in the last weeks before calving is often unsuitable, so discuss timing with a veterinarian. Do not use the product as a daily habit for every cow in the herd.</p>
+                <p>The two strengths differ clearly. Calcium Gold contains 6000 mg calcium per 100 ml, while Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer checks ingredients, species, French directions and storage limits before sale. Large containers suit busy farms, and small bottles suit keepers with a single cow.</p>
+                <p>For everyday minerals read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for milk cows compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and for hens see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is a short-term support with a clear reason, and it cannot make old, damp or poorly mixed feed acceptable.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Niamey</h2>
-                <p>What stayed in the sieve? A calcium liquid supplier in Niamey would ask that first, and then about the date on the sack, the age of the hens, the water.</p>
-                <p>Egg farms round the city order canisters for February to June. Calcium liquid belongs in the coolest room there is.</p>
-                <p>Nothing for camels without a vet.</p>
-                <p>More for the wall:</p>
+                <p>Let us know the number of hens or cows, age, feed formula and main sign. A calcium liquid supplier in Niamey can then discuss strength, container size and quantity.</p>
+                <p>Shops should ask one question before every sale: can the animal stand and swallow? Calcium liquid may be considered for some that can, while the others need a veterinarian.</p>
+                <p>Close containers tightly and keep them in the coolest shaded place.</p>
+                <p>Related items for shells, milk and bones:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Egg sellers might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own front</a>.</p>
+                <p>Farm suppliers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Niamey</h2>
-                <p>Class, species, herbs, evidence, French directions, lawful transport: the importer. If you need a calcium liquid exporter in Niamey, get it on the road in the cool months.</p>
-                <p>Down the ladder and on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Clay up to your elbows? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy and sensitive to heat, so timing and packing need attention. If you need a calcium liquid exporter in Niamey, plan the road journey for the cooler part of the year where possible.</p>
+                <p>Packing and transit are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For strengths and pack sizes, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I see whether there is grit in the feed?</span>
+                        <span>How can I check for coarse limestone in feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sieve a kilo. Coarse limestone pieces should stay on top. If none do, offer some in a tin.</p>
+                        <p>Sieve one kilo. Coarse pieces should remain on the sieve. If there are none, ask your feed mixer to review the formula.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow cannot get up in the lean season. Is it calcium?</span>
+                        <span>My cow cannot stand in the dry season. Is it calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>More likely hunger. Ask the vet at once, and prop her up in the shade.</p>
+                        <p>Hunger, injury or infection is also possible. Give nothing by mouth if she cannot swallow, keep her shaded and call a veterinarian at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can old feed be saved with vitamins?</span>
+                        <span>Can old feed be improved with vitamins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not if it smells or lumps. A calcium liquid supplier in Niamey should tell you to replace it.</p>
+                        <p>Not if it smells, is damp or has lumps. A calcium liquid supplier in Niamey should advise you to replace it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How big are the canisters?</span>
+                        <span>Which container sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From half a litre to 20 litres. Contact us as a calcium liquid exporter in Niamey with bird numbers.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Niamey with bird or cow numbers.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I see whether there is grit in the feed?",
+      "name": "How can I check for coarse limestone in feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sieve a kilo. Coarse limestone pieces should stay on top. If none do, offer some in a tin."
+        "text": "Sieve one kilo. Coarse pieces should remain on the sieve. If there are none, ask your feed mixer to review the formula."
       }
     },
     {
       "@type": "Question",
-      "name": "My cow cannot get up in the lean season. Is it calcium?",
+      "name": "My cow cannot stand in the dry season. Is it calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "More likely hunger. Ask the vet at once, and prop her up in the shade."
+        "text": "Hunger, injury or infection is also possible. Give nothing by mouth if she cannot swallow, keep her shaded and call a veterinarian at once."
       }
     },
     {
       "@type": "Question",
-      "name": "Can old feed be saved with vitamins?",
+      "name": "Can old feed be improved with vitamins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not if it smells or lumps. A calcium liquid supplier in Niamey should tell you to replace it."
+        "text": "Not if it smells, is damp or has lumps. A calcium liquid supplier in Niamey should advise you to replace it."
       }
     },
     {
       "@type": "Question",
-      "name": "How big are the canisters?",
+      "name": "Which container sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From half a litre to 20 litres. Contact us as a calcium liquid exporter in Niamey with bird numbers."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Niamey with bird or cow numbers."
       }
     }
   ]

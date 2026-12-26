@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Porto-Novo | Varah";
-  $description = "Dairy cattle feed supplements from India for Porto-Novo dairies, herders, vets, co-ops and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Porto-Novo dairies, cattle keepers, vets and importers: energy, calcium and udder items by Varah.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Porto-Novo,Dairy Cattle Feed Supplements supplier in Porto-Novo,Dairy Cattle Feed Supplements exporter in Porto-Novo,Third party manufacturing of dairy cattle feed supplements in Porto-Novo,Private label dairy cattle feed supplements in Porto-Novo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Porto-Novo</h1>
-                    <p class="vpro-product-subtitle">There Is a Kind of Farm Here Where Nothing Leaves: Peel Feeds Goats, Dung Feeds Flies, Flies Feed Fish</p>
+                    <p class="vpro-product-subtitle">Practical Milk Nutrition Using Guinea Grass, Legumes and Local By-Products</p>
 
                     <div class="vpro-product-features">
-                        <p>A visitor asks where the rubbish goes. The boy who's showing him round doesn't understand the question. Pineapple skins to the animals. What they leave behind into a tank, that makes gas to cook on. What's left in the tank to the maggots, they go to the ducks and fish, the pond water goes to the vegetables. And the peelings? They're here again. For dairies, herders, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Porto-Novo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk in Benin comes largely from local cattle, with a smaller number of improved dairy cows on specialised farms. Humid heat, tall forage and parasites limit yield more often than a lack of additives. For dairies, cattle keepers, vets and importers that need a dairy cattle feed supplements manufacturer in Porto-Novo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For small dairies, herders' cows and mixed farms</li>
-                            <li><i class="fas fa-check"></i> For Guinea grass, legumes, peelings, bran and cottonseed cake</li>
-                            <li><i class="fas fa-check"></i> For humid heat, dry months, calving and breeding</li>
-                            <li><i class="fas fa-check"></i> Follow one bucket all the way round</li>
+                            <li><i class="fas fa-check"></i> For small dairies, cattle keepers and mixed farms</li>
+                            <li><i class="fas fa-check"></i> For Guinea grass, legumes, peel, bran and oilseed cake</li>
+                            <li><i class="fas fa-check"></i> For humid heat, calving, milk and breeding periods</li>
+                            <li><i class="fas fa-check"></i> Different advice for local and improved cows</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Once Round the Yard</h2>
-                    <p class="vpro-science-desc">Where does it go?</p>
+                    <h2 class="vpro-science-title">Where Milk Is Lost on Small Farms</h2>
+                    <p class="vpro-science-desc">Several losses can be stopped without buying a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Into the Cow</h3>
-                                <p>Fodder, water, minerals.</p>
+                                <h3>Forage Cut Too Late</h3>
+                                <p>Tall, stemmy grass fills the cow but supplies less energy and protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Out of the Cow</h3>
-                                <p>Milk, dung, a calf. All tell you.</p>
+                                <h3>Too Little Drinking</h3>
+                                <p>Milk cows need water within reach through the whole day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Back to the Field</h3>
-                                <p>Dung grows the next fodder.</p>
+                                <h3>Warm Milk</h3>
+                                <p>Bacteria multiply quickly when delivery or heating is delayed.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Follow,<br>Close, Turn</h2>
+      <h2>Improve the<br>Farm Cycle</h2>
       <p>
-        Round and round.
+        Forage, cow and manure belong together.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Follow</h3>
+        <h3>Step 1: Grow</h3>
         <p>
-          Trace feed from field to pail.
+          Cut grass young and plant suitable legumes near the farm.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Close</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Mend the place where it leaks.
+          Offer clean forage, measured concentrate, minerals and water.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Return</h3>
         <p>
-          Then the ring gives more itself.
+          Compost manure under cover and use it on the forage plot.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is It Leaking?</h2>
-                <p>If the ring's got a hole you can pour in what you like. A dairy cattle feed supplements manufacturer in Porto-Novo's market walks round with you. The grass is cut when it's as tall as a man: leak. The dung lies out in the rain: leak. The cow drinks twice a day: leak. The milk stands in the sun for three hours: that's the biggest.</p>
-                <p>Cut Guinea or elephant grass young, with legumes along the fence. Peelings of pineapple and manioc make good feed, wilted or ensiled, never bitter manioc raw. Cottonseed cake for protein, in moderation. Bran.</p>
-                <p>Minerals each day, since the red soils are washed out.</p>
-                <p>Bypass fat's for herds that give a lot and have a worked-out ration. For a cow with four litres it's thrown into the pond.</p>
-                <p>Local breeds put up with tsetse country. High-bred ones don't, and need a vet with a plan.</p>
-                <p>Udder: dry floor, washed hands, foremilk, dip. Heat the milk, turn it into cheese the same day. Our udder item's a feed, no medicine.</p>
-                <p>Follow the bucket. On the lawn there's a circle of chalk with six stations on it, and the uncle's got to carry a bucket of water round without spilling any. One: field. He scoops up. Two: cow, that's the aunt on a stool. She drinks half of it, and there's only that much there. More! shouts the vet, sixty litres! Off he runs. Three: pail, white water, that's milk. He puts it down in the sun and wipes his forehead. The girl's knocking on a wristwatch. Into the shade! Four: dung. The nephew's responsible for that, he's holding his nose, and there it's leaking, it's running down the path, off, gone. That was next year's grass, says the grandmother. They dig a pit and put a roof on it. Five: compost, six: field. Round! And again. The bucket's got lighter by a finger. Where? They look. There's a hole in it, quite a small one, one drop per step: that's the minerals. A pinch of something white goes in, stop, tight. The uncle's fetched a gold jug, fat for a high yield. She gives four litres, says the vet. He carries it round once and puts it back in the cupboard, full. The man who started such a farm was a priest who'd come home from abroad. He's said to have asked for the worst piece of land there was. They gave him one with nothing growing on it, and laughed.</p>
-                <p>The drop's at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, a bad stomach at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements aren't any good in a bucket with a hole. Where's it dripping?</p>
+                <h2>Raising Milk Output in a Humid Climate</h2>
+                <p>The age of the grass can matter more than its quantity. A dairy cattle feed supplements manufacturer in Porto-Novo's market should ask when it was cut. Young Guinea or elephant grass has more leaf and is easier to digest. Once it stands taller than a person, much of the plant is stem. Regular cutting and legumes can improve milk without a complicated formula.</p>
+                <p>Local by-products offer useful energy. Pineapple peel can be mixed with grass after gradual introduction, while cassava peel should be properly dried or ensiled because fresh bitter types may contain cyanide compounds. Wet material spoils quickly in this climate. Feed only what cows finish, and remove leftovers before they heat or grow mould.</p>
+                <p>Oilseed cake can close part of the protein gap. Cottonseed cake is for adult cows in controlled amounts and should be kept away from young calves. Check soya, palm kernel or other cakes for freshness and price per unit of protein. New concentrates should be introduced over two to three weeks, with long forage available every day.</p>
+                <p>Humidity makes 32 degrees feel much hotter to a cow. Provide shade with open sides, avoid crowding and keep the floor dry. Improved breeds usually need more cooling than local cattle and are also more vulnerable in tsetse areas. Bypass fat should be considered only for higher-yielding cows on a calculated ration, not as a remedy for poor grass.</p>
+                <p>Clean milking protects the income that feeding creates. Prepare a dry place, wash hands and teats, check the first milk and use clean metal containers. Milk for fresh cheese also needs safe heat treatment and clean water. A painful quarter, clots or fever require a veterinarian. The udder supplement does not treat mastitis or replace a milk test.</p>
+                <p>Good breeding records reveal hidden feeding problems. If many cows fail to return to heat, review condition, minerals, parasites and calf suckling with a professional. A uterine or breeding product may support an individual cow after examination. It should not be given to every open cow in the hope that one will become pregnant.</p>
+                <p>For everyday minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving support is explained under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, and digestive products are grouped in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A useful dairy cattle feed supplements plan should be affordable at the farm's real milk price and should build on young forage, enough water and healthy cows.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to mixed farms and small dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Porto-Novo</h2>
-                <p>Draw your ring, and mark the leak: that's what a dairy cattle feed supplements supplier in Porto-Novo would like. Litres, breed, last calving.</p>
-                <p>Co-ops that make cheese know which herder has good milk. Dairy cattle feed supplements could be passed on there, with a receipt.</p>
-                <p>Close the bag, put it up high.</p>
-                <p>More stations:</p>
+                <p>Tell us the breed, litres per cow, forage type, by-products and last calving dates. A dairy cattle feed supplements supplier in Porto-Novo can then judge which stage needs attention.</p>
+                <p>Milk collectors and cheese makers may order for several cattle keepers. Dairy cattle feed supplements in small sealed packs are easier to share than one large open sack.</p>
+                <p>Store minerals and fats away from wet floors.</p>
+                <p>Useful product groups for milk farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops may bring <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own line</a> into the ring.</p>
+                <p>Co-operatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy range under one label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Porto-Novo</h2>
-                <p>Fat origin, halal evidence if it's wanted, registration, French label: the importer. If you need a dairy cattle feed supplements exporter in Porto-Novo, begin with minerals and one calcium item.</p>
-                <p>Once round to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Dripping? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A clear ingredient origin list will help your importer with fats and protein materials. If you need a dairy cattle feed supplements exporter in Porto-Novo, request this list before choosing quantities.</p>
+                <p>The preparation of goods is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To talk through your forage and milk records, <a href="../contact-us.php" title="Contact Us">send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can cows have pineapple skins?</span>
+                        <span>Can cows eat pineapple peel?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, in moderation, fresh or ensiled, with grass. Add slowly.</p>
+                        <p>Yes, in moderate amounts with grass. Introduce it slowly, use it fresh or properly ensiled, and discard mouldy material.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much water does a cow need here?</span>
+                        <span>How much water does a milk cow need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Forty to eighty litres a day, more in milk and heat.</p>
+                        <p>Often 40 to 80 litres a day, and more with high yield or heat. The best rule is clean water at all times.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which breed suits tsetse areas?</span>
+                        <span>Which cattle suit tsetse areas?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Local tolerant ones. A dairy cattle feed supplements supplier in Porto-Novo cannot make up for the wrong breed.</p>
+                        <p>Local tolerant types usually cope better. A dairy cattle feed supplements supplier in Porto-Novo cannot replace breed choice or disease control.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is your calcium suitable for herders' cows?</span>
+                        <span>Do local cows need liquid calcium after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Seldom needed. Contact us as a dairy cattle feed supplements exporter in Porto-Novo about minerals first.</p>
+                        <p>It is seldom needed as a routine. Contact us as a dairy cattle feed supplements exporter in Porto-Novo about daily minerals first.</p>
                     </div>
                 </div>
             </div>
@@ -308,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can cows have pineapple skins?",
+      "name": "Can cows eat pineapple peel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, in moderation, fresh or ensiled, with grass. Add slowly."
+        "text": "Yes, in moderate amounts with grass. Introduce it slowly, use it fresh or properly ensiled, and discard mouldy material."
       }
     },
     {
       "@type": "Question",
-      "name": "How much water does a cow need here?",
+      "name": "How much water does a milk cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Forty to eighty litres a day, more in milk and heat."
+        "text": "Often 40 to 80 litres a day, and more with high yield or heat. The best rule is clean water at all times."
       }
     },
     {
       "@type": "Question",
-      "name": "Which breed suits tsetse areas?",
+      "name": "Which cattle suit tsetse areas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Local tolerant ones. A dairy cattle feed supplements supplier in Porto-Novo cannot make up for the wrong breed."
+        "text": "Local tolerant types usually cope better. A dairy cattle feed supplements supplier in Porto-Novo cannot replace breed choice or disease control."
       }
     },
     {
       "@type": "Question",
-      "name": "Is your calcium suitable for herders' cows?",
+      "name": "Do local cows need liquid calcium after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seldom needed. Contact us as a dairy cattle feed supplements exporter in Porto-Novo about minerals first."
+        "text": "It is seldom needed as a routine. Contact us as a dairy cattle feed supplements exporter in Porto-Novo about daily minerals first."
       }
     }
   ]

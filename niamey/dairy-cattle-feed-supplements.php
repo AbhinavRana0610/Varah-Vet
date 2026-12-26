@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Niamey | Varah";
-  $description = "Dairy cattle feed supplements from India for Niamey milk producers, collection centres, vets, mills and importers from Varah Healthcare: energy, calcium.";
+  $description = "Dairy cattle feed supplements from India for Niamey milk producers, collection centres, vets and importers: energy, calcium and udder items by Varah.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Niamey,Dairy Cattle Feed Supplements supplier in Niamey,Dairy Cattle Feed Supplements exporter in Niamey,Third party manufacturing of dairy cattle feed supplements in Niamey,Private label dairy cattle feed supplements in Niamey";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">Balls of Millet, Pounded, Cooked, Crumbled Into Cool Sour Milk, and the Ladle Goes Round</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Azawak and Local Zebu Cows in Peri-Urban Milk Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>It's noon, forty-two degrees, and nobody can manage anything hot. So a calabash comes to the table, with something white and grainy in it, a little sugar, a little chilli. One long wooden ladle, everyone takes a swallow, passes it on. After that you can keep going until evening. Without the milk it'd be flour. For milk producers, collection centres, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Niamey, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Demand for fresh milk in Niamey is met partly by small herds kept in and around the city, where Azawak and other zebu cows live mainly on straw, haulm and bran. For milk producers, collection centres, vets and importers that need a dairy cattle feed supplements manufacturer in Niamey, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For peri-urban herds, collection centres and small dairies</li>
-                            <li><i class="fas fa-check"></i> For bush straw, millet stalks, cowpea haulm, bran and cottonseed cake</li>
-                            <li><i class="fas fa-check"></i> For hot dry months, rains, calving and clean milk</li>
-                            <li><i class="fas fa-check"></i> Milk begins with what is in the calabash</li>
+                            <li><i class="fas fa-check"></i> For cows on straw, millet stalks, cowpea haulm and bran</li>
+                            <li><i class="fas fa-check"></i> Planned for hot months, calving and early milk</li>
+                            <li><i class="fas fa-check"></i> Nutritional products that work beside veterinary care</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Calabash</h2>
-                    <p class="vpro-science-desc">One ladle for all.</p>
+                    <h2 class="vpro-science-title">Main Limits on Milk in Local Herds</h2>
+                    <p class="vpro-science-desc">Correct these before looking at additives.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Millet</h3>
-                                <p>Straw and stalks. The filling.</p>
+                                <h3>Water</h3>
+                                <p>A milking cow in extreme heat may need well over 60 litres a day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>Protein. It makes a meal of it.</p>
+                                <h3>Protein</h3>
+                                <p>Dry straw supplies very little, so haulm or oilseed cake is needed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chilli</h3>
-                                <p>A supplement. You hardly see it.</p>
+                                <h3>Calving Interval</h3>
+                                <p>Thin cows return to heat late, which leaves long periods without milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pound,<br>Soak, Ladle</h2>
+      <h2>Feed by Stage<br>of Milk</h2>
       <p>
-        Pass it on.
+        Give better feed to the cows that can use it.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pound</h3>
+        <h3>Step 1: Before Calving</h3>
         <p>
-          Chop stalks, waste less.
+          Improve body condition slowly and keep the cow close to home.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Soak</h3>
+        <h3>Step 2: Early Milk</h3>
         <p>
-          Dampen bran, mix it well.
+          Offer the best haulm, measured concentrate and constant water.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Ladle</h3>
+        <h3>Step 3: Late Milk</h3>
         <p>
-          Share it by who is in milk.
+          Reduce concentrate, check pregnancy and rebuild reserves.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is in the Calabash?</h2>
-                <p>Dry straw alone's flour without milk. You've got a full mouth and stay hungry. A dairy cattle feed supplements manufacturer in Niamey's market first asks about the wet part: water twice a day at least, haulm from cowpeas or groundnuts, cottonseed cake, bran. Then two litres can become four.</p>
-                <p>Azawak cows are a gem, they give more than most in the Sahel and put up with heat. What they lack from February on isn't breeding but feed. Families round the city buy it by the bowl, and the price climbs each week. Whoever's stored haulm in October has milk in May, when it's dear.</p>
-                <p>Bypass fat is for high yields in a calculated ration. That's hardly anybody here. Minerals and protein pay.</p>
-                <p>Cottonseed cake in moderation, and hardly any for calves. Groundnut haulm and cake: check for mould, since toxins pass into milk.</p>
-                <p>Clean hands, washed calabash or metal can, strain it, off to the centre quickly. Boil it, because of brucellosis and tuberculosis. Our udder product isn't an antibiotic.</p>
-                <p>Fill the calabash. It's empty, and everyone sits round, and in it goes what the brown cow got today, a ladle at a time, and each says his piece. Straw, says the nephew, and lets a handful rustle. Straw, says the uncle. Straw, says the aunt. The grandmother puts in the ladle and lifts it to her lips: dry! She coughs, it's dust. Who's got something wet? The boy who fetches water: at seven in the morning, two buckets. And at noon? At noon it was hot. That was exactly why, says the grandmother. So two more at noon. It's becoming a paste. Haulm! The aunt runs to the roof, brings an armful, green underneath. Now it smells of something. A bowl of bran, damp, a fistful of cake. Stir. Someone wants to tip in a whole packet of something white, vitamins and minerals. A pinch, says the vet, it's the chilli, forty-five grams, and she shows it on the palm of her hand. The ladle goes round. Everyone nods. Now would you give milk on that? I'd try, says the uncle. In the evening you measure with a tin: half a litre more after a week. That's for the calf, says the grandmother, for the first month. Then it's for us. When the ladle comes to you and you don't want any more, you drink a tiny sip and hand it on. It never goes back the way it came.</p>
-                <p>What a calving takes is at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the chilli's at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, stomachs in the rains at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are hardly to be seen. Is yours still dry?</p>
+                <h2>Producing Steady Milk in the Sahel Climate</h2>
+                <p>A cow that gives a few litres on dry season straw is already working close to her limit. A dairy cattle feed supplements manufacturer in Niamey's market has to respect that and look at the whole trough. Often the first improvement is water at any hour, followed by a better roughage. Only then does a mineral or energy product have something to work with.</p>
+                <p>Cowpea and groundnut haulm are the most valued roughages for milk cows in this area. As a rough planning figure, three to four kilos per cow each day for four lean months adds up to roughly 360 to 480 kilos. Buying after harvest usually costs less than buying in April. A livestock officer can adjust the amount to body weight and to the other feeds offered.</p>
+                <p>Bran and cottonseed cake are useful, but they need limits. Bran contains plenty of phosphorus and little calcium. Cottonseed cake carries gossypol, so young calves should not receive it, and mouldy cake belongs in no trough. Introduce either feed over two to three weeks.</p>
+                <p>Heat above 40 degrees lowers feed intake for many hours each day. Feed early in the morning and again in the evening, provide roof or tree shade, and place the water in that shade. Crossbred cows need closer attention than local zebu cows. No additive can replace shade and drinking water.</p>
+                <p>Clean milk begins with a healthy udder. Wash hands and teats, use a clean container and cool or deliver the milk quickly. Clots, swelling or heat in a quarter call for a veterinarian and proper treatment. The udder product in our range is a feed supplement and does not treat mastitis. Milk from treated cows must be kept out of sale for the stated period.</p>
+                <p>Herd owners also have to share milk between the calf and the customer. Taking too much in the first weeks slows the calf and may cost more later than the milk brought in. A cow that has not returned to heat, or has discharge after calving, needs an examination before any uterine or breeding supplement is chosen.</p>
+                <p>For the daily base, read about <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for selected cows near calving compare <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen support is grouped under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements bring the most benefit in herds that already record milk, calving dates and feed bought for the dry months.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family herds and collection centres</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Niamey</h2>
-                <p>Water times, haulm in store, bowls of bran, litres: that's what a dairy cattle feed supplements supplier in Niamey should know before naming a product.</p>
-                <p>Collection centres may pay part of the milk money in feed. Dairy cattle feed supplements should be handed out there with a measuring tin.</p>
-                <p>Order in November for March, by lawful road.</p>
-                <p>More for the ladle:</p>
+                <p>Please send the number of milking cows, daily litres, roughage and concentrate. With that, a dairy cattle feed supplements supplier in Niamey can say which stage of milk needs support.</p>
+                <p>Collection centres can order for many small producers together. Dairy cattle feed supplements then arrive in one lot, with one batch record and the same feeding advice for every member.</p>
+                <p>Protect liquids from direct sun and close every bag after use.</p>
+                <p>Products used around milk production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk centres might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own calabash</a>.</p>
+                <p>Dairies that supply their members can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label pack</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Niamey</h2>
-                <p>Class, papers, evidence on fats and other ingredients: the importer's concern. If you need a dairy cattle feed supplements exporter in Niamey, choose one item for the first year.</p>
-                <p>The ladle's passed on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Another swallow? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The origin of fats and other ingredients should be clear before an order is placed. If you need a dairy cattle feed supplements exporter in Niamey, have your importer list the evidence and declarations required.</p>
+                <p>See how consignments are prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a product list for your herd, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,31 +268,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is cottonseed cake safe?</span>
+                        <span>Is cottonseed cake suitable for dairy cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For adult cows in moderation. Give very little to calves, and none that is mouldy.</p>
+                        <p>Yes, for adult cows in moderate amounts. Do not give it to young calves, and never use mouldy cake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do local cows need fat powder?</span>
+                        <span>Do local zebu cows need fat powder?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Niamey should speak of water, haulm and minerals.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Niamey should look at water, haulm and minerals first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can centres order for their members?</span>
+                        <span>Can a collection centre order for its members?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through the importer. Contact us as a dairy cattle feed supplements exporter in Niamey with cows and months.</p>
+                        <p>Yes, through the importer. Contact us as a dairy cattle feed supplements exporter in Niamey with cow numbers and months of use.</p>
                     </div>
                 </div>
             </div>
@@ -315,26 +315,26 @@
     },
     {
       "@type": "Question",
-      "name": "Is cottonseed cake safe?",
+      "name": "Is cottonseed cake suitable for dairy cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For adult cows in moderation. Give very little to calves, and none that is mouldy."
+        "text": "Yes, for adult cows in moderate amounts. Do not give it to young calves, and never use mouldy cake."
       }
     },
     {
       "@type": "Question",
-      "name": "Do local cows need fat powder?",
+      "name": "Do local zebu cows need fat powder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Niamey should speak of water, haulm and minerals."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Niamey should look at water, haulm and minerals first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can centres order for their members?",
+      "name": "Can a collection centre order for its members?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through the importer. Contact us as a dairy cattle feed supplements exporter in Niamey with cows and months."
+        "text": "Yes, through the importer. Contact us as a dairy cattle feed supplements exporter in Niamey with cow numbers and months of use."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Niamey | Varah";
-  $description = "Livestock feed supplement range from India for Niamey cattle, sheep and goat keepers, traders, fatteners, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Niamey cattle, sheep and goat keepers, fatteners and importers: rumen, bloat, iron and bone by Varah.";
   $keyword = "Livestock Feed Supplements manufacturer in Niamey,Livestock Feed Supplements supplier in Niamey,Livestock Feed Supplements exporter in Niamey,Third party manufacturing of livestock feed supplements in Niamey,Private label livestock feed supplements in Niamey";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">Strips of Meat as Thin as Paper Hang in the Sun, Brushed With Peanut and Chilli, and Keep for a Year</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Zebu Cattle, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>The butcher cuts as if he were peeling an apple, in one go, a whole sheet as big as a newspaper. On to a mat of reeds. Turn it at noon. In the evening a red paste goes on it, briefly over embers, done. In your pocket it weighs nothing, and on the road it's a meal. For cattle, sheep and goat keepers, traders, fatteners, vets and importers that need a livestock feed supplement manufacturer in Niamey, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Ruminants around Niamey move between bush straw, crop residues, bran and the first green grass of the rains. Each change places demands on the rumen. For cattle, sheep and goat keepers, fatteners, traders, vets and importers that need a livestock feed supplement manufacturer in Niamey, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For zebu, feast rams, goats, calves and breeding ewes</li>
-                            <li><i class="fas fa-check"></i> For bush straw, cowpea haulm, millet stalks, bran and browse</li>
-                            <li><i class="fas fa-check"></i> For the lean season, fattening, first rains and long treks</li>
+                            <li><i class="fas fa-check"></i> For zebu cattle, sheep, goats, calves and breeding females</li>
+                            <li><i class="fas fa-check"></i> For rations of straw, haulm, stalks, bran and browse</li>
+                            <li><i class="fas fa-check"></i> For fattening, first rains and long journeys</li>
                             <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Drying Mat</h2>
-                    <p class="vpro-science-desc">Shoo, flies!</p>
+                    <h2 class="vpro-science-title">Risk Periods for Ruminants</h2>
+                    <p class="vpro-science-desc">Prepare before each change begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Meat</h3>
-                                <p>Condition. Saved in good months.</p>
+                                <h3>Late Dry Season</h3>
+                                <p>Low-protein straw slows digestion and animals lose weight.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sun</h3>
-                                <p>The lean season. It dries all out.</p>
+                                <h3>First Green Grass</h3>
+                                <p>Sudden grazing can bring loose dung, bloat and new worm infections.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Paste</h3>
-                                <p>A supplement. Thin, near the end.</p>
+                                <h3>Fattening</h3>
+                                <p>Too much bran too soon may upset the rumen or cause urinary stones.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Dry, Store</h2>
+      <h2>Change the Ration<br>Step by Step</h2>
       <p>
-        Thin as paper.
+        Allow two to three weeks for a full change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Keep Roughage</h3>
         <p>
-          Make haulm while it is green.
+          Straw or haulm stays in front of the animal every day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dry</h3>
+        <h3>Step 2: Raise Bran Slowly</h3>
         <p>
-          Turn it, keep it from the rain.
+          Increase in small steps and hold if the dung softens.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Store</h3>
+        <h3>Step 3: Provide Water</h3>
         <p>
-          On the roof, counted, for May.
+          Clean water must be available before and after each meal.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Have You Got on the Roof?</h2>
-                <p>Dried meat was invented by people who knew that good days end. A livestock feed supplement manufacturer in Niamey's market looks up at the roofs in November. If there are bundles of cowpea haulm up there, groundnut haulm, bush straw cut in September before it turned to wire, then it'll be a fairly easy year.</p>
-                <p>If there's nothing up there then in April people look for a powder. There isn't one that replaces straw.</p>
-                <p>Fattening a ram's a trade in itself, for women above all: three months, haulm, bran, some cake, water, shade, a wash now and then. Too much bran too fast brings acidosis and stones. In the first ten days of the change a yeast or herbal rumen product can help, by the label.</p>
-                <p>First rain, first green: bloat, scours, weak animals that die in the cold wind. Straw in the morning, short grazing.</p>
-                <p>The 100 ml bloat bottle's for mild cases. Gasping: vet or auxiliary. Copper for sheep's to be checked. Plague of small ruminants, pasteurellosis, anthrax: vaccinate and report.</p>
-                <p>Hang something up. A line's stretched across the yard, and every peg's a month, November to June. Everybody's got an armful of paper strips, that's haulm, and may hang them where they like. The uncle's generous, he hangs nearly all of his on November and December. Look how full that is! The animals are shining, the neighbours are praising him. January, a few. February, two. Then there's the bare line, March, April, May, and it's swinging in the wind. The nephew's the ram, he's walking along underneath and eating. At March he stops, and looks up. Baa. What are you going to give him now? The uncle's looking for something in his pockets, finds a sachet, hangs it on the peg for April. It weighs seven grams. The ram looks at it. Then at him. So take everything down, start again. The grandmother holds the scissors: an eighth each, and two sheep are sold before Christmas, while they're fat, so it's enough for the others. Now there's something at each peg, not much, right to the end. And the sachet? She moves it to the one where bran's coming, twelve weeks before the feast, a week and a half. The ram walks along underneath, munching evenly, and in June he goes out through the gate on his own feet. A friend who's travelling gets a packet of the dried meat to take with him. Customs officers all over the world know the smell.</p>
-                <p>Salt and grams: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. The pale ones, with the auxiliary: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement weighs seven grams. What's hanging on your April?</p>
+                <h2>Ruminant Feeding From Dry Season to Rains</h2>
+                <p>Straw fills the rumen but gives its microbes little protein. A livestock feed supplement manufacturer in Niamey's market should therefore talk about cowpea haulm, oilseed cake and other protein sources before rumen products. Yeast or herbs may help an animal that eats a reasonable ration. They cannot turn poor straw into a complete feed.</p>
+                <p>Ram fattening before Tabaski is a major seasonal business. Many keepers start late and then raise bran quickly. A safer plan begins two to three months ahead with a health check, vaccination advice, good haulm and small increases in concentrate. Weigh or tape-measure the rams every two weeks, so that slow growers can be examined while there is still time.</p>
+                <p>Urinary stones deserve attention in male sheep and goats. Bran is rich in phosphorus and low in calcium, and limited water makes the danger greater. A ram that strains without passing urine is an emergency and needs a veterinarian immediately. Balanced calcium, enough roughage and constant water reduce the risk. A mineral product should be calculated against the bran already fed.</p>
+                <p>The first rains create another pressure. Hungry animals rush to short green grass, the rumen changes suddenly and parasites become active. Feed some dry roughage before turnout and limit the first hours of grazing. Vaccination timing for this period should be arranged with the veterinary service well before clouds gather.</p>
+                <p>Bloat must be judged quickly. A mild case may be supported with the 100 ml product if a veterinarian advises it and the animal can swallow. A tight left flank, difficult breathing or collapse means emergency care. Removing the animal from the feed and keeping it standing are sensible first actions while help is called.</p>
+                <p>Transport and trekking reduce feed and water intake. Before a journey, provide roughage, water and rest. On arrival, offer the same in moderate amounts before concentrate. Stress products are for a short labelled period. Use any item for another species only where the label names it, and check copper before a product is given to sheep.</p>
+                <p>For regular use compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Weak animals are discussed under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milk cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should be linked to one planned event, such as fattening, transport or the start of the rains, and reviewed when that event is over.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Niamey</h2>
-                <p>Bundles on the roof, animals underneath, day of the feast: that's how a livestock feed supplement supplier in Niamey does the sum.</p>
-                <p>Women's groups who fatten rams buy together. A livestock feed supplement in a pack for one animal and one change of feed would be right for them.</p>
-                <p>By road it takes a while, so order in autumn.</p>
-                <p>Other things on the line:</p>
+                <p>Please state species, live weight, present ration and the date of the next feed change. A livestock feed supplement supplier in Niamey can suggest a suitable group from this information.</p>
+                <p>Sheep fatteners often buy for one group of rams at a time. A livestock feed supplement packed for that number avoids half-used bags and keeps the cost per animal visible.</p>
+                <p>Keep yeast products within the temperature given on the label.</p>
+                <p>Product lines for ruminant keepers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Fattening groups can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ram pack under their own name</a>.</p>
+                <p>Feed sellers may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant range with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Niamey</h2>
-                <p>Yeast, enzymes, herbs, evidence, species: the importer checks them one by one. If you need a livestock feed supplement exporter in Niamey, reckon backwards from the feast.</p>
-                <p>The peg after June's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Baa? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeasts, enzymes and herbs each need their own import check. If you need a livestock feed supplement exporter in Niamey, count back from the season of use and allow time for documents and transit.</p>
+                <p>The working order is set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To plan for the next season, <a href="../contact-us.php" title="Contact Us">share your ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When do I cut bush straw?</span>
+                        <span>When should bush straw be cut?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In September, while there is still some green in it. In December it is mostly wood.</p>
+                        <p>Around the end of the rains, while the plants still have some green colour. Straw cut months later contains mostly fibre and little protein.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How quickly do I raise bran for a ram?</span>
+                        <span>How quickly can bran be raised for a ram?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Over ten to fourteen days, always with haulm or straw, and with water at all times.</p>
+                        <p>Take two to three weeks, always with haulm or straw and with water available at all times.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I avoid stones in fattening rams?</span>
+                        <span>How can urinary stones in rams be avoided?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not too much bran, the right mineral ratio, plenty of water. A livestock feed supplement supplier in Niamey should mention that.</p>
+                        <p>Limit bran, balance calcium and phosphorus and provide plenty of water. A livestock feed supplement supplier in Niamey should mention this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for one ram?</span>
+                        <span>Can packs be made for small ram groups?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned. Contact us as a livestock feed supplement exporter in Niamey with your group's numbers.</p>
+                        <p>This can be discussed. Contact us as a livestock feed supplement exporter in Niamey with animal numbers and the feeding period.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When do I cut bush straw?",
+      "name": "When should bush straw be cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In September, while there is still some green in it. In December it is mostly wood."
+        "text": "Around the end of the rains, while the plants still have some green colour. Straw cut months later contains mostly fibre and little protein."
       }
     },
     {
       "@type": "Question",
-      "name": "How quickly do I raise bran for a ram?",
+      "name": "How quickly can bran be raised for a ram?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Over ten to fourteen days, always with haulm or straw, and with water at all times."
+        "text": "Take two to three weeks, always with haulm or straw and with water available at all times."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I avoid stones in fattening rams?",
+      "name": "How can urinary stones in rams be avoided?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not too much bran, the right mineral ratio, plenty of water. A livestock feed supplement supplier in Niamey should mention that."
+        "text": "Limit bran, balance calcium and phosphorus and provide plenty of water. A livestock feed supplement supplier in Niamey should mention this."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for one ram?",
+      "name": "Can packs be made for small ram groups?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned. Contact us as a livestock feed supplement exporter in Niamey with your group's numbers."
+        "text": "This can be discussed. Contact us as a livestock feed supplement exporter in Niamey with animal numbers and the feeding period."
       }
     }
   ]

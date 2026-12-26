@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Niamey | Varah";
-  $description = "Poultry feed supplements from India for Niamey layer farms, broiler growers, feed mixers, vets, shops and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for Niamey layer farms, broiler growers, feed mixers and importers: toxin, gut, liver and shell items by Varah.";
   $keyword = "Poultry Feed Supplements manufacturer in Niamey,Poultry Feed Supplements supplier in Niamey,Poultry Feed Supplements exporter in Niamey,Third party manufacturing of poultry feed supplements in Niamey,Private label poultry feed supplements in Niamey";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Niamey</h1>
-                    <p class="vpro-product-subtitle">Rings of Peanut Paste, Squeezed Until No Oil Is Left, Fried Until They Crack Like Glass</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Vitamin Support for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>She kneads, presses, pours warm water over it, and the oil runs into the bowl, that's the first good thing. From what's left she rolls sausages, bends them into rings, and throws them into that same oil. They're the second good thing. Children buy them by the piece. If the nuts were bad you can taste it even on the third day. For layer farms, broiler growers, feed mixers, vets, shops and importers that need a poultry feed supplements manufacturer in Niamey, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Egg and broiler farms near Niamey use mixtures of maize, millet, sorghum, groundnut cake and concentrate. Grain quality and heat are their two main concerns. For farms, feed mixers, vets and importers that need a poultry feed supplements manufacturer in Niamey, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For layer farms near the city, broiler growers and mixers</li>
                             <li><i class="fas fa-check"></i> For millet, sorghum, maize, groundnut cake and concentrate</li>
                             <li><i class="fas fa-check"></i> For aflatoxin, forty-degree heat, gut, liver and shells</li>
-                            <li><i class="fas fa-check"></i> Bad nuts stay bad</li>
+                            <li><i class="fas fa-check"></i> Products for feed mixing or drinking water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Frying Pan</h2>
-                    <p class="vpro-science-desc">It splashes!</p>
+                    <h2 class="vpro-science-title">Main Pressures on Local Flocks</h2>
+                    <p class="vpro-science-desc">Identify which one is active before choosing a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Nut</h3>
-                                <p>Raw material. It decides all.</p>
+                                <h3>Aflatoxin</h3>
+                                <p>Groundnut cake and maize can be contaminated without visible mould.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Press</h3>
-                                <p>Mixing. Everything gets through.</p>
+                                <h3>Heat</h3>
+                                <p>Birds eat less, pant and may die in the hottest hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pinch of Ginger</h3>
-                                <p>A supplement. After, not instead.</p>
+                                <h3>Infection</h3>
+                                <p>Newcastle disease and avian influenza need prevention and official control.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pick Over,<br>Press, Fry</h2>
+      <h2>Improve One Area<br>at a Time</h2>
       <p>
-        One by one.
+        Then you will know what made the difference.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pick Over</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Sort, sniff, test each lot.
+          Check raw materials, storage, water, air movement and bird behaviour.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Press</h3>
+        <h3>Step 2: Act</h3>
         <p>
-          Weigh and mix by formula.
+          Reject poor grain, cool the house or call the veterinarian.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fry</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          Serve fresh, store little.
+          Compare feed intake, eggs, weight and deaths for two weeks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Picked Over the Nuts?</h2>
-                <p>Before she kneads, she sits in front of a flat basket for an hour and picks out the shrivelled, the dark, the ones that are too light. A poultry feed supplements manufacturer in Niamey's market considers that hour the best poultry medicine in the country. Groundnuts and maize stored damp get aflatoxin, and it damages livers, takes eggs, and lets vaccines fail.</p>
-                <p>Heat doesn't destroy it, nor does frying or pressing: it stays in the cake. A test shows it. A binder can lower some of it, with some toxins, if the rate's right. A black lot belongs in a pit, not in a goat.</p>
-                <p>Millet's a good grain for hens, similar to maize, with a little more protein, but it doesn't make yellow yolks. Formula by someone who can calculate.</p>
-                <p>Heat over forty: whitewash, wide eaves, trees, water in clay jars, feed at four in the morning. Losses at noon in May are a matter of air, not of vitamins.</p>
-                <p>Shells: grit, water, age. Medicine through a vet with a waiting time. Newcastle: vaccinate, and bury the dead ones deep.</p>
-                <p>Pick them over. On the mat there's a mountain of peanuts, everybody's sitting round it, and into it somebody's mixed twenty bad ones, painted green on the inside. Who'll find them? The uncle's quick, he's sorting by the handful, whoosh, done, all good! The aunt takes two of them out of his heap, cracks them open: green. Green. He's quiet. The girl's rolling each one between her fingers and listening. This one's too light. Crack: green. How did you know? It didn't say anything, she says. After an hour there are seventeen. Three are missing. They're in the feed now, says the vet, in a real sack that's how it is, you never get all of them. So: a sample to the lab. The slip says, a little, below the limit. And for that and only for that she takes the tin out of her bag, a kilo and a half to the tonne, weighs it, writes it down. The nephew asks why she didn't bring out the tin straight away, then we needn't have sat here. She holds a green one under his nose. He has understood. By evening there are rings, golden, crackling, and nobody's found the last three. Everybody's chewing very carefully. In the old days the children got the first broken pieces for having picked. Some of them picked so slowly that it took all afternoon, on purpose, as that's when the stories were told.</p>
-                <p>Tiny ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements come after the picking. Where are the last three?</p>
+                <h2>Poultry Feeding With Local Grains and High Heat</h2>
+                <p>Groundnut cake is a valuable protein source, but it is also one of the feeds most often linked with aflatoxin. A poultry feed supplements manufacturer in Niamey's market should put raw material checks at the top of the list. Buy from a known source, look at storage, take samples from several bags and test when results are available locally.</p>
+                <p>Roasting, pressing or drying does not reliably remove the toxin once it has formed. A binder can reduce the uptake of certain toxins at low levels when it is mixed as directed. It does not make a rejected batch safe. Remove mouldy material from the farm and do not pass it to sheep, goats or household birds.</p>
+                <p>Millet and sorghum can replace part of the maize in a balanced formula. The mixer has to correct amino acids, energy and calcium when grains change. Yolks may become paler because these grains contain little natural colour. That is a matter of appearance and does not mean that hens are sick.</p>
+                <p>Mixing small quantities evenly is not easy. First blend the supplement with one kilo of ground grain, then with ten kilos, and only then with the full batch. Clean the mixer between products. Write the date on each bag and use prepared feed within a short time, since fat and vitamins deteriorate quickly in high temperatures.</p>
+                <p>Heat losses usually occur in the afternoon. Fewer birds per square metre, a high roof, open sides, reflective roofing and cool water give more protection than any powder. Feed in the early morning and late evening. If birds are already collapsing, act on air and water at once. Electrolytes or vitamins can be considered later.</p>
+                <p>Biosecurity costs little compared with the loss of a flock. Keep footwear for each house, stop the exchange of egg trays with other farms and separate chickens from ducks and guinea fowl. Sudden deaths must be reported to the veterinary service. Vaccines and medicines should be chosen by a veterinarian, with the waiting period for eggs and meat respected.</p>
+                <p>Young birds are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements give useful results only when the grain is sound, the house is cool enough and the farm writes down its daily figures.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Niamey</h2>
-                <p>Kind of grain, kind of cake, how long it's been stored, and a lab slip if there is one: then a poultry feed supplements supplier in Niamey knows where to look. Add age, number, noon temperature.</p>
-                <p>Mixers want the rate per tonne and evidence on ingredients. Poultry feed supplements for two hundred hens are best in bags for one mixing.</p>
-                <p>Pick first, order afterwards.</p>
-                <p>Also on the mat:</p>
+                <p>Tell us the bird type, flock size, formula, housing and the change you have seen. A poultry feed supplements supplier in Niamey can then discuss a product with a clear purpose.</p>
+                <p>Feed mixers often work with batches of a few hundred kilos. Poultry feed supplements in packs matched to one batch reduce weighing mistakes and leave fewer open bags.</p>
+                <p>Protect stock from heat, moisture and rats.</p>
+                <p>Poultry products to compare:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mixers may bake <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Mixers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Niamey</h2>
-                <p>Class, evidence, species, claims: importer. If you need a poultry feed supplements exporter in Niamey, tell us tonnes a month and the storage temperature.</p>
-                <p>Hot from the pan: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crack, green? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Binders, enzymes and vitamins have different storage limits. If you need a poultry feed supplements exporter in Niamey, tell us your monthly feed tonnage and the temperature of your store.</p>
+                <p>Consignment planning is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To review your formula and flock records, <a href="../contact-us.php" title="Contact Us">get in touch</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,33 +268,33 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, not reliably. Neither do pressing or frying. Sort and test before use.</p>
+                        <p>No, not reliably. Pressing and frying do not remove it either, so sort and test the material before use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is millet good for layers?</span>
+                        <span>Is millet suitable for laying hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by formula. Yolks will be paler unless there is a source of colour in the feed.</p>
+                        <p>Yes, within a balanced formula. Yolks may be paler unless the feed contains another source of colour.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do when hens die at noon?</span>
+                        <span>What should be done when hens collapse at midday?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Air, shade, wet sacks, cool water, at once. A poultry feed supplements supplier in Niamey should not sell you a powder for that hour.</p>
+                        <p>Provide air, shade and cool water at once. A poultry feed supplements supplier in Niamey should not offer a powder as the emergency answer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have bags for one mixing?</span>
+                        <span>Can one pack match one feed batch?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -316,28 +316,28 @@
       "name": "Does roasting destroy aflatoxin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, not reliably. Neither do pressing or frying. Sort and test before use."
+        "text": "No, not reliably. Pressing and frying do not remove it either, so sort and test the material before use."
       }
     },
     {
       "@type": "Question",
-      "name": "Is millet good for layers?",
+      "name": "Is millet suitable for laying hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by formula. Yolks will be paler unless there is a source of colour in the feed."
+        "text": "Yes, within a balanced formula. Yolks may be paler unless the feed contains another source of colour."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do when hens die at noon?",
+      "name": "What should be done when hens collapse at midday?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Air, shade, wet sacks, cool water, at once. A poultry feed supplements supplier in Niamey should not sell you a powder for that hour."
+        "text": "Provide air, shade and cool water at once. A poultry feed supplements supplier in Niamey should not offer a powder as the emergency answer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have bags for one mixing?",
+      "name": "Can one pack match one feed batch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "That can be agreed. Contact us as a poultry feed supplements exporter in Niamey with your batch size."
