@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Burkina Faso | Varah";
-  $description = "Looking for poultry feed supplements in Burkina Faso? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Burkina Faso | Varah";
+  $description = "Poultry feed supplements for Burkina Faso mills, egg farms, broiler growers and guinea fowl keepers: toxin, gut, liver and shell products by Varah.";
   $keyword = "Poultry Feed Supplements manufacturer in Burkina Faso,Poultry Feed Supplements supplier in Burkina Faso,Poultry Feed Supplements exporter in Burkina Faso,Third party manufacturing of poultry feed supplements in Burkina Faso,Private label poultry feed supplements in Burkina Faso";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Burkina Faso - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Burkina Faso - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Burkina Faso - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Burkina Faso</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Vitamin and Shell Products for Commercial Houses and Village Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Burkina Faso, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Poultry in Burkina Faso ranges from housed layers near the towns to chickens and guinea fowl that search the yard for grain. Both kinds suffer when maize is damp or water is hot. As a poultry feed supplements manufacturer in Burkina Faso's import market, VARAH HEALTHCARE makes toxin, gut, liver, vitamin and shell products in India for mills, farms and dealers.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For feed mills, layer farms, broiler growers and dealers</li>
+                            <li><i class="fas fa-check"></i> Toxin, gut, liver, vitamin and shell products</li>
+                            <li><i class="fas fa-check"></i> Feed-mix and drinking water forms</li>
+                            <li><i class="fas fa-check"></i> Other poultry only where the label names them</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Burkina Faso - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Burkina Faso - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Raw Materials to Watch</h2>
+                    <p class="vpro-science-desc">Check them on arrival, before they enter the mixer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Burkina Faso starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Maize and Groundnut</h3>
+                                <p>Both can carry aflatoxin after poor drying or storage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Sorghum</h3>
+                                <p>Low-tannin types suit birds, while high-tannin grain lowers digestion.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Cottonseed Cake</h3>
+                                <p>Gossypol limits its use and may discolour yolks.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Read the Flock<br>in Ten Minutes</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Follow the same order every morning.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Listen</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Note coughs or unusual silence before switching on more light.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Look</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Check droppings, litter, combs and birds that stay seated.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Log</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Write down feed, water, eggs and deaths at once.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Burkina Faso need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Burkina Faso, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Many poultry distributors in Burkina Faso offer our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> together with this range, giving farmers complete support from hatching to market.</p>
+                <h2>Feed Quality and Heat Control for Burkina Faso Flocks</h2>
+                <p>Feed is the largest cost on an egg farm, and maize is often the largest part of the feed. A poultry feed supplements manufacturer in Burkina Faso's market should start in the grain store. Buying well-dried maize after harvest and keeping it on pallets, away from walls and rats, protects more value than an additive used later.</p>
+                <p>Aflatoxin cannot be judged by eye. Clean-looking groundnut cake may still be contaminated, and birds show it through poor growth, pale livers or falling lay. Test suspicious lots or buy from a source that does. A binder can reduce uptake from low levels. It does not make mouldy feed safe.</p>
+                <p>Sorghum is a sensible partner for maize when its type is known. White, low-tannin grain can replace a good share, though yolks turn paler because sorghum lacks pigment. Mills should change one ingredient at a time and recalculate lysine and methionine. An enzyme or gut product will not correct a formula short of amino acids.</p>
+                <p>The weeks before the rains are the most dangerous for heavy broilers. Lower the stocking density, open the sides, keep feed out of the hottest hours and cool the drinking water. Vitamins or electrolytes may help for the labelled days. Emergency measures such as wetting the roof work only if air can move.</p>
+                <p>Village flocks have other priorities. Newcastle disease can empty a yard within days, so regular vaccination comes first, followed by worm control, shelter and some grain. A small house that can be swept, and closed at night, also reduces losses to theft and predators. Guinea fowl are seasonal layers and need more protein than scavenging gives in the dry months. Their dose must come from a label or a veterinarian.</p>
+                <p>Report sudden multiple deaths, swollen heads or a sharp fall in eggs to the veterinary service. Do not sell or move birds while you wait, and wash hands and footwear before and after entering the house. No supplement protects a flock from avian influenza.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first weeks, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for shell support. Choose poultry feed supplements for one measured problem, and stop if the records show no change.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Burkina Faso</li>
+                    <li><i class="fas fa-check-circle"></i> Options against feed toxins</li>
+                    <li><i class="fas fa-check-circle"></i> Gut and liver products</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin and shell support</li>
+                    <li><i class="fas fa-check-circle"></i> Forms for mill or drinker</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Burkina Faso</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Burkina Faso. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Burkina Faso means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>A mill should send its formula, tonnes per month and mixer type. A farm should add bird age, house size and water source. A poultry feed supplements supplier in Burkina Faso needs these details to avoid duplicate ingredients.</p>
+                <p>Dealers who serve villages can keep a very short list. Poultry feed supplements there must be simple to dose for twenty birds, and vaccination dates should be displayed beside them.</p>
+                <p>Keep feed products away from pesticides and fuel.</p>
+                <p>Select by bird and stage:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Burkina Faso, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Mills may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a premix companion in their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Burkina Faso</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Burkina Faso for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Burkina Faso keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Mills plan by the month, while imported goods arrive by the consignment. Agree on inclusion rate, bag weight and safety stock with your poultry feed supplements exporter in Burkina Faso's trade, so that production does not stop between deliveries.</p>
+                <p>Packing and papers are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare options, <a href="../contact-us.php" title="Contact Us">send your formula or flock data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can sorghum replace maize for layers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>Partly or largely, if it is a low-tannin type and the formula is rebalanced. Yolks will be paler unless another pigment source is used.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>Does a binder solve an aflatoxin problem?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Only in part and at low levels. A poultry feed supplements supplier in Burkina Faso should advise testing and removal of mouldy material first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Are the products suitable for guinea fowl?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Burkina Faso, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Burkina Faso, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Check each label. If guinea fowl are not listed, ask a veterinarian before use and do not apply the chicken dose by habit.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a mill order by inclusion rate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Burkina Faso, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, that is the best basis. As a poultry feed supplements exporter in Burkina Faso, we need kilograms per tonne and monthly feed output.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can sorghum replace maize for layers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "Partly or largely, if it is a low-tannin type and the formula is rebalanced. Yolks will be paler unless another pigment source is used."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "Does a binder solve an aflatoxin problem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Only in part and at low levels. A poultry feed supplements supplier in Burkina Faso should advise testing and removal of mouldy material first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Are the products suitable for guinea fowl?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Burkina Faso, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Burkina Faso, we plan every delivery so your stock reaches you on time."
+        "text": "Check each label. If guinea fowl are not listed, ask a veterinarian before use and do not apply the chicken dose by habit."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a mill order by inclusion rate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Burkina Faso, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, that is the best basis. As a poultry feed supplements exporter in Burkina Faso, we need kilograms per tonne and monthly feed output."
       }
     }
   ]

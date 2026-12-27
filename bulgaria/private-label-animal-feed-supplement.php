@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer BG | Varah";
-  $description = "Looking for private label animal feed supplements in Bulgaria? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement in Bulgaria | Varah";
+  $description = "Private label animal feed supplement manufacturer in Bulgaria: Varah Healthcare, India, supports formulas, samples, label content and tested batches.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Bulgaria,Private Label Animal Feed Supplements supplier in Bulgaria,Private Label Animal Feed Supplements exporter in Bulgaria,Third party manufacturing of private label animal feed supplements in Bulgaria,Private label private label animal feed supplements in Bulgaria";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bulgaria - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Bulgaria - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bulgaria - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Bulgaria</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Bulgaria</h1>
+                    <p class="vpro-product-subtitle">Own-Brand Minerals, Liquids and Powders for Bulgarian Feed and Farm Businesses</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Bulgaria, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>A regional feed company already has customers, vehicles and a known name. What it may lack is a supplement line made to its own specification. Mills, wholesalers, dairies and farm pharmacies that want a private label animal feed supplement manufacturer in Bulgaria can work with VARAH HEALTHCARE on formula, sample, label content and packing, with all production carried out in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For mills, wholesalers, dairies, pharmacies and co-operatives</li>
+                            <li><i class="fas fa-check"></i> Start from a listed product or a custom formula</li>
+                            <li><i class="fas fa-check"></i> Artwork begins after the importer's formula review</li>
+                            <li><i class="fas fa-check"></i> Trademark and market claims controlled by the brand owner</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bulgaria - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Bulgaria - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Costs to Settle Before a Launch</h2>
+                    <p class="vpro-science-desc">The price per pack is only one figure.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Bulgaria starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Cost per Day</h3>
+                                <p>Farmers compare what one animal costs, not only the bag price.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Printing Volume</h3>
+                                <p>Each extra design or size adds its own packaging quantity.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Shelf Time</h3>
+                                <p>Stock should be sold with enough remaining life for the farmer.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Taking a Brand<br>to Market</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Finish one stage before paying for the next.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Define</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Choose the animal, feeding method, pack and sales region.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Confirm</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Review formula, sample and Bulgarian label with the importer.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Launch</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Release the batch and train shop staff on correct use.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Bulgaria are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Bulgaria, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Brands in Bulgaria that plan to sell in more than one country can also rely on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service for documentation and shipping, and can add our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> to their own range.</p>
+                <h2>Developing an Own-Brand Supplement for Bulgarian Buyers</h2>
+                <p>Local knowledge is the brand owner's strongest contribution. A private label animal feed supplement manufacturer in Bulgaria's market can offer formulas, but the owner knows whether customers keep thirty ewes, two hundred cows or a yard of laying hens. That knowledge decides pack weight, measuring method and season. Put it in writing before asking for a price.</p>
+                <p>A brand can begin with one mineral for ruminants and add other items later. The first product then teaches both sides how review, printing and transport work. If poultry is the main market, choose a poultry formula from the start. Renaming a cattle mineral for hens would be wrong and unsafe.</p>
+                <p>Formula review belongs to the importer. It covers feed category, permitted additives, total zinc and copper, producer requirements and claims. Ask for objections in writing so that the specification can be corrected in one step. Expressions such as cure, guaranteed yield or growth promoter can cause trouble and should be avoided in early drafts.</p>
+                <p>Bulgarian text in Cyrillic usually needs its own layout, not a line squeezed under an English label. The typeface must remain readable at small size, and figures should stand beside their units. Show the species near the product name. The importer confirms the mandatory details and approves the final proof for printing.</p>
+                <p>Test a sample on farms with different routines. One may mix by shovel, another by machine, and a third may sprinkle the product over grain. Record dust, separation, taste refusal and errors in measuring. With liquids, check the cap, the pouring speed and whether the label survives wet hands.</p>
+                <p>The agreement should state who supplies artwork, who pays for changes and which specification applies. Varah arranges production, testing, filling, sealing and batch coding as agreed. Minimum quantity depends on the formula and packaging and is given in the quotation. Complaints can be handled faster when the customer reports the batch code.</p>
+                <p>Suitable first ideas are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A private label animal feed supplement earns its shelf space through steady quality, honest directions and a price per day that the farmer can calculate.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bulgaria</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples for approval</li>
+                    <li><i class="fas fa-check-circle"></i> Powder and liquid packing</li>
+                    <li><i class="fas fa-check-circle"></i> Label content support</li>
+                    <li><i class="fas fa-check-circle"></i> Batch tests and codes</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Bulgaria</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Bulgaria move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Bulgaria means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Bulgaria</h2>
+                <p>Describe the intended buyer, product form, pack size and yearly forecast. A private label animal feed supplement supplier in Bulgaria can then say whether an existing formula fits or new development is needed.</p>
+                <p>Businesses that also sell in neighbouring countries should plan languages at the beginning. One private label animal feed supplement may need different label versions even when the content is the same.</p>
+                <p>Compare printing quantity with expected sales, since a legal change can make old packs unusable.</p>
+                <p>Product groups open to own branding:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy groups.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and dealers.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Bulgaria, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Shops that prefer ready products can order from <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the Varah catalogue</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Bulgaria</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Bulgaria for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Bulgaria keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Bulgaria</h2>
+                <p>Own-brand goods carry the name of the buyer, so the buyer should understand every statement on the pack. Companies selecting a private label animal feed supplement exporter in Bulgaria need formula approval and trademark clearance before printing.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how goods are prepared for shipment</a> for the later stages.</p>
+                <p>Do you already have a brand name? <a href="../contact-us.php" title="Contact Us">Share your product brief</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can we start with a single product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>Yes. One well-defined item is often easier to review and sell than a full range. Quantity and pack options are stated in the quotation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>Who owns the brand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>You do. A private label animal feed supplement supplier in Bulgaria makes the goods, while trademark registration and its use remain your responsibility.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can our logo be placed on a formula Varah already makes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bulgaria, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Bulgaria, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes, once the importer has accepted the formula and label for the intended market. Changes to content would need a new review.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>How do we compare two offers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Bulgaria, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Compare nutrients, daily amount, cost per animal, pack quality and documents. Contact us as a private label animal feed supplement exporter in Bulgaria for a written offer.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can we start with a single product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "Yes. One well-defined item is often easier to review and sell than a full range. Quantity and pack options are stated in the quotation."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "Who owns the brand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "You do. A private label animal feed supplement supplier in Bulgaria makes the goods, while trademark registration and its use remain your responsibility."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can our logo be placed on a formula Varah already makes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bulgaria, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Bulgaria, we plan every delivery so your stock reaches you on time."
+        "text": "Yes, once the importer has accepted the formula and label for the intended market. Changes to content would need a new review."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "How do we compare two offers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Bulgaria, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Compare nutrients, daily amount, cost per animal, pack quality and documents. Contact us as a private label animal feed supplement exporter in Bulgaria for a written offer."
       }
     }
   ]

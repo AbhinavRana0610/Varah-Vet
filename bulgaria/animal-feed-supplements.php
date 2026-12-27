@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Bulgaria | Varah";
-  $description = "Looking for animal feed supplements in Bulgaria? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Bulgaria | Varah";
+  $description = "Animal feed supplements for Bulgaria importers, mills and livestock farms. Varah Healthcare makes cattle, sheep, goat and poultry products in India.";
   $keyword = "Animal feed supplements manufacturer in Bulgaria,Animal feed supplements supplier in Bulgaria,Animal feed supplements exporter in Bulgaria,Third party manufacturing of animal feed supplements in Bulgaria,Private label animal feed supplements in Bulgaria,Veterinary feed supplements Bulgaria";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Bulgaria - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Bulgaria</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">A Product Range for Grain-Belt Dairies, Mountain Flocks and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Bulgaria, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Wheat, barley, maize and sunflower are widely grown in Bulgaria, so many farms have energy and protein feeds close by. Minerals, vitamins and seasonal support are often the parts still to be bought. Importers, mills, wholesalers and farms looking for an animal feed supplements manufacturer in Bulgaria can review the cattle, sheep, goat and poultry range that VARAH HEALTHCARE produces at Pilkhani, Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, wholesalers, feed mills and farm shops</li>
+                            <li><i class="fas fa-check"></i> Ruminant and poultry products kept in separate groups</li>
+                            <li><i class="fas fa-check"></i> Produced in India under ISO and GMP certification</li>
+                            <li><i class="fas fa-check"></i> EU feed status examined by the importer before purchase</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Three Farm Types, Three Shopping Lists</h2>
+                    <p class="vpro-science-desc">The main feed decides what is worth adding.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Bulgaria starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Lowland Dairy</h3>
+                                <p>Maize silage and grain supply energy, so minerals and fresh cow care come first.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Hill Sheep and Goats</h3>
+                                <p>Dry summer pasture and winter hay leave seasonal gaps in vitamins and minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Poultry Houses</h3>
+                                <p>A complete feed covers daily needs, and additions serve short, defined periods.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Narrowing Down<br>the Catalogue</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Three filters remove most unsuitable items.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Species</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Keep only products whose label names the animal you feed.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Season</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Match the item to summer heat, winter housing or the birth season.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Status</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Ask the importer whether the formula can be sold as feed.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Bulgaria need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Bulgaria, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Bulgaria combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Choosing Supplements for Farms Across Bulgaria</h2>
+                <p>Home-grown grain lowers the feed bill, yet it does not make a ration complete. Cereals are low in calcium, and their phosphorus is only partly available to poultry. Any animal feed supplements manufacturer in Bulgaria or abroad should know the grain share of the diet before proposing a mineral or vitamin product. A farm that buys finished compound feed starts from a very different point.</p>
+                <p>The Danube plain, Dobrudzha and the Thracian lowlands are cropping areas where straw, bran and sunflower meal are easy to find. In the Balkan Mountains and the Rhodopes, animals rely more on pasture and conserved hay. A wholesaler covering both kinds of area can plan two short assortments instead of offering every shop the same shelf.</p>
+                <p>Hot, dry summers and cold winters divide the year clearly. From July onward, natural pasture loses quality and animals eat less during the day. In January the concern shifts to frozen drinkers, stored forage and housed groups. Orders placed one season ahead leave time for the formula review and sea transport.</p>
+                <p>The range includes mineral mixture, liquid calcium, rumen and bloat products, udder and breeding support, vitamins, iron, liver support, and gut, shell and toxin products for birds. Nobody needs all of these. A sensible opening list has one item for each clear need, together with the species and daily amount printed on the pack.</p>
+                <p>Bulgaria applies European Union feed legislation. The importer sorts each item into the right feed category, compares its additives with the permitted uses and examines the producer, label and claims. Zinc and copper are assessed for the whole daily ration. Varah does not state that any item is already registered or cleared for the Bulgarian market.</p>
+                <p>Supplements have no role in treating infections. Fever, abortions, mouth sores, rapid deaths or a sudden loss of milk or eggs must be reported to a veterinarian, and animals should stay where they are until the cause is known. Vaccines and medicines also come only through the vet.</p>
+                <p>Ruminant keepers may open <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> first. Milk producers have their own page under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and hatcheries can turn to <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Animal feed supplements bring the best value when they complete local feeds and do not duplicate them.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bulgaria</li>
+                    <li><i class="fas fa-check-circle"></i> Products for cattle, sheep, goats and poultry</li>
+                    <li><i class="fas fa-check-circle"></i> Powder and liquid forms</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulas available</li>
+                    <li><i class="fas fa-check-circle"></i> Samples for approval</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Bulgaria</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Bulgaria. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Bulgaria means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>An enquiry is easy to answer when it lists animals, main feeds, pack size, estimated quantity and the company that will import. From these points an animal feed supplements supplier in Bulgaria can prepare a short, relevant selection.</p>
+                <p>Farm shops need packs that one family can finish, while mills order by the pallet. Animal feed supplements for these two channels differ in pack, label and price.</p>
+                <p>Keep bags off concrete floors and liquids out of frost and direct sun.</p>
+                <p>Browse by animal or purpose:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Bulgaria, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Wholesalers building a brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-label production</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Bulgaria</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Bulgaria for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Bulgaria keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Varah manufactures and packs in India, and the Bulgarian importer handles entry and sale. Businesses comparing an animal feed supplements exporter in Bulgaria should request composition, directions and pack data for each item on their list.</p>
+                <p>The order of work is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">exports to Bulgaria</a>.</p>
+                <p>Tell us which animals and feeds you work with. <a href="../contact-us.php" title="Contact Us">Send your product list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Does Varah have a warehouse in Bulgaria?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. Varah has no factory, warehouse or office there. Goods are made at Pilkhani, Saharanpur, India, and are brought in by the buyer's authorised importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Our farm grows its own wheat and sunflower. What is usually missing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Calcium, salt, trace elements and vitamins are the first points to calculate. An animal feed supplements supplier in Bulgaria should see the full ration before suggesting a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can one product serve cattle, sheep and hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bulgaria, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Bulgaria, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. Ruminants and poultry need different formulas, and sheep need a copper check. Use each product only for the species on its label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What should a first enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Bulgaria, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Contact us as an animal feed supplements exporter in Bulgaria with species, product names, quantities and importer details. We reply with a written quotation.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Does Varah have a warehouse in Bulgaria?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. Varah has no factory, warehouse or office there. Goods are made at Pilkhani, Saharanpur, India, and are brought in by the buyer's authorised importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Our farm grows its own wheat and sunflower. What is usually missing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Calcium, salt, trace elements and vitamins are the first points to calculate. An animal feed supplements supplier in Bulgaria should see the full ration before suggesting a product."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can one product serve cattle, sheep and hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bulgaria, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Bulgaria, we plan every delivery so your stock reaches you on time."
+        "text": "No. Ruminants and poultry need different formulas, and sheep need a copper check. Use each product only for the species on its label."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What should a first enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Bulgaria, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Contact us as an animal feed supplements exporter in Bulgaria with species, product names, quantities and importer details. We reply with a written quotation."
       }
     }
   ]
