@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Brazil | Varah";
-  $description = "Looking for dairy cattle feed supplements in Brazil? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Brazil | Varah";
+  $description = "Dairy cattle feed supplements for farms, cooperatives and importers in Brazil from Varah Healthcare, India: energy, calcium, udder and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Brazil,Dairy Cattle Feed Supplements supplier in Brazil,Dairy Cattle Feed Supplements exporter in Brazil,Third party manufacturing of dairy cattle feed supplements in Brazil,Private label dairy cattle feed supplements in Brazil";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Brazil - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Brazil - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Brazil - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Brazil</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Holstein, Jersey and Girolando Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Brazil, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>Milk in Brazil comes from two very different kinds of herd: high-yielding Holstein and Jersey cows in the cooler south, and Girolando and other zebu crosses on warm pasture farther north. Their rations have little in common. For cooperatives, dairies, nutritionists and importers that need a dairy cattle feed supplements manufacturer in Brazil, VARAH HEALTHCARE supplies energy, calcium, udder, uterine and breeding products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For cooperatives, dairies, nutritionists and importers</li>
+                            <li><i class="fas fa-check"></i> Confined, semi-confined and grazing herds</li>
+                            <li><i class="fas fa-check"></i> Selected by lactation stage and actual yield</li>
+                            <li><i class="fas fa-check"></i> Fat and protein sources to be checked for ruminant use</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Brazil - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Brazil - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">Herd Types and Their Weak Points</h2>
+                    <p class="vpro-science-desc">Breed and housing decide where support may be needed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Brazil starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Confined Holsteins</h3>
+                                <p>High intake, heavy fresh-cow demands and a real risk of heat stress.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Grazing Crossbreds</h3>
+                                <p>Milk follows grass quality, which falls as tropical pasture matures.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Small Family Herds</h3>
+                                <p>Mixed ages in one group make individual feeding difficult.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Select by<br>Lactation Stage</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Three groups cover most decisions.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Dry Cows</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Control calcium and energy, and provide shade and clean bedding.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Fresh Cows</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Watch appetite, temperature and rumen fill for the first weeks.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Later Lactation</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Rebuild body condition and avoid paying for milk that is not there.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Brazil depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Brazil, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>For complete herd health in Brazil, many dairy farmers pair these supplements with our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to support fertility and bone strength, and our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever in high-yielding cows after calving.</p>
+                <h2>Dairy Supplement Planning From the South to the Tropics</h2>
+                <p>A national dairy range cannot be built around one average cow. The dairy cattle feed supplements manufacturer in Brazil that a cooperative chooses should be able to say which product belongs to a confined herd in Paraná and which to a grazing herd in Minas Gerais. Yield, milking frequency and forage analysis are the starting point, and the price per bag comes later.</p>
+                <p>Maize silage forms the base of many southern and southeastern rations. Its value depends on dry matter at harvest, kernel breakage, packing and the speed at which the open face is used. A supplement cannot recover nutrients lost in a badly sealed silo. Have each silo analysed when it is opened, then adjust concentrate and minerals to the figures.</p>
+                <p>Winter oats and ryegrass give southern herds high-quality grazing in the cool months. This feed is rich in protein and low in effective fibre, so cows still need forage with structure and a measured amount of energy. Changes between winter and summer pasture should be spread over two to three weeks to let the rumen adjust.</p>
+                <p>Heat is the common enemy in the warmer states. Cows stand instead of lying down, eat at night and drink far more water. Shade, fans, sprinklers and feed offered in the cooler hours should be installed before money goes into additives. Crossbred cows tolerate heat better than pure Holsteins, although they also lose milk when nights stay warm.</p>
+                <p>Concentrated energy products are intended for cows whose milk output runs ahead of their appetite after calving. Give them by group and for a defined period. Because animal-derived ingredients in cattle feed are restricted, the importer must see the origin of every fat and protein source before a product is considered for sale to dairies.</p>
+                <p>Udder health depends mainly on the milking routine. Clean teats, a serviced machine, the right milking order and culture results guide the work. Our udder item is a feed supplement and does not treat mastitis. Clots, swelling or fever call for a veterinarian, and the same applies to uterine discharge or cows that repeatedly fail to conceive.</p>
+                <p>Minerals for the whole herd are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements deserve a line in the ration sheet, with a named group, a daily amount and a review date.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Brazil</li>
+                    <li><i class="fas fa-check-circle"></i> Options for confined and grazing dairies</li>
+                    <li><i class="fas fa-check-circle"></i> Energy support for early lactation</li>
+                    <li><i class="fas fa-check-circle"></i> Udder, uterine and breeding items</li>
+                    <li><i class="fas fa-check-circle"></i> Directions by stage</li>
+                    <li><i class="fas fa-check-circle"></i> Units certified to ISO and GMP</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Brazil</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Brazil. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Brazil means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Cooperative technicians can send us a typical ration, average yield and breed. A dairy cattle feed supplements supplier in Brazil should compare that sheet with the product data before naming an item.</p>
+                <p>Member farms differ in size, so agree on pack formats early. Dairy cattle feed supplements for a family farm with twenty cows should not come in a pack that lasts a year.</p>
+                <p>Keep feed products apart from teat dips and cleaning chemicals.</p>
+                <p>Related items for milk producers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Brazil, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Milk cooperatives may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Brazil</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Brazil for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Brazil keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Before a dairy cattle feed supplements exporter in Brazil receives an order, the importer should have cleared the ingredient list, the product class and the Portuguese directions for use.</p>
+                <p>Steps between the quotation and the port are explained in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export guide</a>.</p>
+                <p>For product data matched to your herds, <a href="../contact-us.php" title="Contact Us">send a ration sheet</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Do Holstein and Girolando herds need the same product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Not usually. Yield, heat tolerance, forage and calving risk differ, so each group should be calculated separately by a nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>Can a supplement make up for poor silage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>No. It can balance a known shortage of a nutrient, but it cannot restore energy lost through poor harvest or sealing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What should be checked in fat products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Brazil, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Brazil, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Their origin. A dairy cattle feed supplements supplier in Brazil must give the importer this information, since animal-derived material is restricted for ruminants.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>Will milk yield rise after use?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Brazil, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>We promise no increase. Response depends on ration, health and heat. As a dairy cattle feed supplements exporter in Brazil, we provide composition and directions for your adviser.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Do Holstein and Girolando herds need the same product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Not usually. Yield, heat tolerance, forage and calving risk differ, so each group should be calculated separately by a nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "Can a supplement make up for poor silage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "No. It can balance a known shortage of a nutrient, but it cannot restore energy lost through poor harvest or sealing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What should be checked in fat products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Brazil, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Brazil, we plan every delivery so your stock reaches you on time."
+        "text": "Their origin. A dairy cattle feed supplements supplier in Brazil must give the importer this information, since animal-derived material is restricted for ruminants."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "Will milk yield rise after use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Brazil, we provide export-grade packaging and the documentation international buyers need."
+        "text": "We promise no increase. Response depends on ration, health and heat. As a dairy cattle feed supplements exporter in Brazil, we provide composition and directions for your adviser."
       }
     }
   ]

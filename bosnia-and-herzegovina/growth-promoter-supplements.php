@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer BA | Varah";
-  $description = "Looking for growth promoter supplements in Bosnia and Herzegovina? Varah Healthcare offers third-party manufacturing for faster growth.";
+<?php $page_title = "Growth Promoter Supplements in Bosnia and Herzegovina | Varah";
+  $description = "Growth promoter supplements supplier in Bosnia and Herzegovina: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert for calves.";
   $keyword = "Growth Promoter Supplements manufacturer in Bosnia and Herzegovina,Growth Promoter Supplements supplier in Bosnia and Herzegovina,Growth Promoter Supplements exporter in Bosnia and Herzegovina,Third party manufacturing of growth promoter supplements in Bosnia and Herzegovina,Private label growth promoter supplements in Bosnia and Herzegovina";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Bosnia and Herzegovina - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Bosnia and Herzegovina - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Bosnia and Herzegovina - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Bosnia and Herzegovina</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">A Poultry Amino Acid Liquid and a Separate Herbal Product for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Bosnia and Herzegovina, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>Two different products appear under this heading, and each has its own species. The liquid with soya protein hydrolysate is for poultry, while Calf Expert is a herbal product for calves. For broiler farms, calf rearers, vets and importers that need a growth promoter supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE makes both in India. Neither formula lists an antibiotic or a hormone.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Liquid with amino acids and vitamins for poultry</li>
+                            <li><i class="fas fa-check"></i> Calf Expert in 500 ml and 1 litre</li>
+                            <li><i class="fas fa-check"></i> Neither one lists antibiotics or hormones</li>
+                            <li><i class="fas fa-check"></i> Names and claims reviewed by the importer</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Bosnia and Herzegovina - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Bosnia and Herzegovina - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Drives Early Growth</h2>
+                    <p class="vpro-science-desc">Products come after these three points.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Bosnia and Herzegovina starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>First Milk</h3>
+                                <p>Calves need clean colostrum in the first hours of life.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>First Feed</h3>
+                                <p>Broilers need fresh starter and water as soon as they arrive.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Clean Housing</h3>
+                                <p>Dry bedding and fresh air reduce scours, coughing and leg problems.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Following Growth<br>With Simple Tools</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A tape or a scale is enough to begin.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Start Weight</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Weigh a sample of birds, or tape each calf soon after birth.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Repeat</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Measure again at the same age in every group.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Search for the reason when growth falls behind the target.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Bosnia and Herzegovina are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Many distributors in Bosnia and Herzegovina stock our growth range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, so they can serve both poultry farms and livestock owners from one supplier.</p>
+                <h2>Raising Calves and Broilers on Sound Basics</h2>
+                <p>The term growth promoter can be misunderstood, because in many places it is linked with antibiotics or hormones. A growth promoter supplements manufacturer in Bosnia and Herzegovina's market should clear this up on the first page of an offer. The importer reviews whether the words may appear on the pack or whether a neutral name such as nutritional liquid is safer.</p>
+                <p>On small cattle farms a calf may stay with its dam or be fed from a bucket. Either way, someone should see that it drinks enough first milk. Weak calves need help within the first few hours. Dip the navel, provide clean straw and keep the newborn away from older calves, which may carry germs without looking ill.</p>
+                <p>Bucket-fed calves do well with regular times, steady milk temperature and clean equipment. Offer water and a handful of fresh starter from the first week. Hay can be available, but it does not develop the rumen as starter does. Weaning is safer when starter intake has been good for several days in a row.</p>
+                <p>Calf Expert contains herbs, vitamins and minerals and may accompany this plan in the amount on its label. It is not intended for lambs, kids or birds. A calf with diarrhoea needs electrolytes and enough fluid, and one with sunken eyes, fever or no sucking reflex needs a vet quickly. A growth product has no role at that moment.</p>
+                <p>The poultry liquid supplies nutrients from soya protein hydrolysate with added amino acids and vitamins. A complete broiler feed already contains amino acids, so more is not automatically better. A farm should ask what the present feed delivers and at which age support is planned. Clean lines before and after use, since protein residues can encourage slime.</p>
+                <p>Judge the result with numbers. Weight, feed used, losses and cost belong on one sheet for each flock or calf group. Seasonal weather, a new feed delivery or another chick source can also change growth. For this reason one good group proves little, and we give no promise of a fixed gain.</p>
+                <p>Chicks begin with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and older birds with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves can move on to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Growth promoter supplements stay useful only when the species on the label matches the animal in the pen.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bosnia and Herzegovina</li>
+                    <li><i class="fas fa-check-circle"></i> Poultry liquid with soya hydrolysate</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert with herbs and minerals</li>
+                    <li><i class="fas fa-check-circle"></i> One product for each species</li>
+                    <li><i class="fas fa-check-circle"></i> Label content for the importer's review</li>
+                    <li><i class="fas fa-check-circle"></i> Made in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Bosnia and Herzegovina</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Bosnia and Herzegovina. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Bosnia and Herzegovina means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Write whether you rear calves or birds, how many and at what age. A growth promoter supplements supplier in Bosnia and Herzegovina should send one matching data sheet, not a mixed offer.</p>
+                <p>Shops need separate shelf places for growth promoter supplements meant for poultry and for calves. A picture of the animal on the shelf label makes mistakes less likely.</p>
+                <p>Store liquids upright, cool and free from frost.</p>
+                <p>What young stock may need later:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Bosnia and Herzegovina, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>A neutral product name can be developed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packing</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Bosnia and Herzegovina</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Bosnia and Herzegovina for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Bosnia and Herzegovina keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Each of the two formulas needs its own review and its own label. Anyone searching for a growth promoter supplements exporter in Bosnia and Herzegovina should ask the importer first which name and claims are allowed.</p>
+                <p>Preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export information</a>.</p>
+                <p>Calf rearers and poultry farms can <a href="../contact-us.php" title="Contact Us">ask for the right data sheet</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Is the amino acid liquid also suitable for calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>No. It is meant for poultry only. For calves there is Calf Expert, with its own label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Do these products contain hormones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>No hormone or antibiotic is listed in either formula. A growth promoter supplements supplier in Bosnia and Herzegovina should provide the composition so that you can check it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>When can a calf be weaned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Look at starter intake, health and weight instead of age alone. Several days of steady intake are a better sign than a date.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Which pack sizes does Calf Expert have?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It comes in 500 ml and 1 litre. Contact us as a growth promoter supplements exporter in Bosnia and Herzegovina for a quotation.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Is the amino acid liquid also suitable for calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "No. It is meant for poultry only. For calves there is Calf Expert, with its own label."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Do these products contain hormones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "No hormone or antibiotic is listed in either formula. A growth promoter supplements supplier in Bosnia and Herzegovina should provide the composition so that you can check it."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "When can a calf be weaned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time."
+        "text": "Look at starter intake, health and weight instead of age alone. Several days of steady intake are a better sign than a date."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Which pack sizes does Calf Expert have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It comes in 500 ml and 1 litre. Contact us as a growth promoter supplements exporter in Bosnia and Herzegovina for a quotation."
       }
     }
   ]

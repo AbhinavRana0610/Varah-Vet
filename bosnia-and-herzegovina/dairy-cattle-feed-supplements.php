@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer BA | Varah";
-  $description = "Looking for dairy cattle feed supplements in Bosnia and Herzegovina? Varah Healthcare offers third-party manufacturing for better milk yield.";
+<?php $page_title = "Dairy Cattle Feed Supplements in Bosnia and Herzegovina | Varah";
+  $description = "Dairy cattle feed supplements supplier in Bosnia and Herzegovina: Varah Healthcare, India, offers energy, calcium, udder and fertility support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Bosnia and Herzegovina,Dairy Cattle Feed Supplements supplier in Bosnia and Herzegovina,Dairy Cattle Feed Supplements exporter in Bosnia and Herzegovina,Third party manufacturing of dairy cattle feed supplements in Bosnia and Herzegovina,Private label dairy cattle feed supplements in Bosnia and Herzegovina";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Bosnia and Herzegovina</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Energy, Mineral, Udder and Fertility Support for Small and Medium Milk Producers</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Bosnia and Herzegovina, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>Many milk producers in the country keep dual-purpose Simmental cattle, and others have specialised dairy cows with a higher peak yield. For farms, dairies, vets and importers that need a dairy cattle feed supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding products made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For family herds, medium farms and milk processors</li>
+                            <li><i class="fas fa-check"></i> For grass, clover hay, haylage and maize silage</li>
+                            <li><i class="fas fa-check"></i> For early lactation, breeding, udder and dry period</li>
+                            <li><i class="fas fa-check"></i> Chosen by yield, body condition and stage</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">Reading the Herd at a Glance</h2>
+                    <p class="vpro-science-desc">These signs cost nothing to check.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Bosnia and Herzegovina starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Resting Cows</h3>
+                                <p>Most cows that lie quietly should be chewing the cud.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Dung</h3>
+                                <p>Loose, shiny dung with undigested grain points to too much starch.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Ribs and Hips</h3>
+                                <p>Fast loss of condition after calving shows a shortage of energy.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Improving Milk<br>in Clear Steps</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Change one point, then look at the tank.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Write down milk per cow at least once a month.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Group</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Separate fresh, late-lactation and dry cows where space allows.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Use a supplement for the group that needs it and set an end date.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Bosnia and Herzegovina depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>To build a full dairy program in Bosnia and Herzegovina, our team recommends combining these products with a balanced <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for reproductive health and a fast-acting <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows around calving time.</p>
+                <h2>Feeding Dairy Cows on Home-Grown Forage</h2>
+                <p>A Simmental cow that gives moderate milk and holds her condition may need little more than good forage, some concentrate and minerals. A specialised cow at peak yield is under far greater pressure. A dairy cattle feed supplements manufacturer in Bosnia and Herzegovina's market should therefore ask for breed, yield and days in milk before naming a product.</p>
+                <p>Silage quality is often decided on the day of harvest. Maize that is too dry is hard to compact, and grass that is too wet loses juice and ferments badly. Press each layer, cover the clamp at once and weigh the sheet down. Discard mouldy material instead of mixing it into the feed.</p>
+                <p>Milk sold for cheese is judged by more than litres. Fat, protein, cell count and freedom from residues all influence what the processor can do with it. Long fibre and steady meals support milk fat. A supplement may help a balanced ration, but we promise no fixed gain in milk or solids.</p>
+                <p>Summer heat is strongest in Herzegovina and in low valleys. Offer shade, moving air and plenty of drinking water, and move the larger feed to early morning and evening. Protected fat may be considered for thin, high-yielding cows when the ration has enough fibre and protein.</p>
+                <p>Weak heats and repeated services have several causes, among them weight loss, sore feet, infection and missed observation. Watch cows for twenty minutes, twice a day, when the barn is quiet. The vet should examine those with discharge or no visible heat. Breeding and uterine products do not replace that examination.</p>
+                <p>A swollen quarter, clots in milk or fever means a visit from the vet. The Varah udder product is a feed supplement and does not treat mastitis. Clean hands, dry teats, a working milking machine and milking infected cows last are the main tools. Withholding times for medicines apply to home cheese as well as to delivered milk.</p>
+                <p>Plan the dry period with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows, base minerals with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and feed changes with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should follow the lactation curve, with the closest attention in the first hundred days.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bosnia and Herzegovina</li>
+                    <li><i class="fas fa-check-circle"></i> Choices for each stage of lactation</li>
+                    <li><i class="fas fa-check-circle"></i> Protected fat and energy options</li>
+                    <li><i class="fas fa-check-circle"></i> Udder, uterine and breeding support</li>
+                    <li><i class="fas fa-check-circle"></i> Mineral and calcium options</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-tested production in India</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Bosnia and Herzegovina</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Bosnia and Herzegovina. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Bosnia and Herzegovina means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Please send breed, number of cows, daily yield and the main forages. A dairy cattle feed supplements supplier in Bosnia and Herzegovina can then suggest a short list for the stage that causes most difficulty.</p>
+                <p>Milk processors may wish to offer dairy cattle feed supplements to their suppliers. Small and large packs can carry the same formula with clear directions.</p>
+                <p>Close opened bags and keep oils and liquids at the labelled temperature.</p>
+                <p>Products that go with a milk ration:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Bosnia and Herzegovina, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Processors and co-ops can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Bosnia and Herzegovina</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Bosnia and Herzegovina for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Bosnia and Herzegovina keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Dairies that sell milk products to the EU may set extra feed conditions for their farms. When you ask for a dairy cattle feed supplements exporter in Bosnia and Herzegovina, share those conditions so the importer can compare them with our composition data.</p>
+                <p>The path from formula to dispatch is set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>Farms and dairies can <a href="../contact-us.php" title="Contact Us">send us their ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Do Simmental cows need the same supplements as Holsteins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Not always. Simmental cows usually have a lower peak and keep condition more easily, so the choice depends on yield, forage and stage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>Does the udder product cure mastitis?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>No. It is a feed supplement. A dairy cattle feed supplements supplier in Bosnia and Herzegovina should refer every suspected case to a vet and speak about milking hygiene.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is protected fat useful on a small farm?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bosnia and Herzegovina, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time.</p>
+                        <p>It can be, for a thin cow with high milk in early lactation. For a cow with moderate yield, better forage is generally the first investment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Tell us the product, pack size, quantity and delivery point. Contact us as a dairy cattle feed supplements exporter in Bosnia and Herzegovina, together with your importer.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Do Simmental cows need the same supplements as Holsteins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Not always. Simmental cows usually have a lower peak and keep condition more easily, so the choice depends on yield, forage and stage."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "Does the udder product cure mastitis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "No. It is a feed supplement. A dairy cattle feed supplements supplier in Bosnia and Herzegovina should refer every suspected case to a vet and speak about milking hygiene."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is protected fat useful on a small farm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bosnia and Herzegovina, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time."
+        "text": "It can be, for a thin cow with high milk in early lactation. For a cow with moderate yield, better forage is generally the first investment."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Tell us the product, pack size, quantity and delivery point. Contact us as a dairy cattle feed supplements exporter in Bosnia and Herzegovina, together with your importer."
       }
     }
   ]

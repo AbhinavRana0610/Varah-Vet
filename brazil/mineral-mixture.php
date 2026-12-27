@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Brazil | Varah";
-  $description = "Looking for mineral mixture in Brazil? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Brazil | Varah Healthcare";
+  $description = "Mineral mixture for cattle, goat and sheep farms in Brazil from Varah Healthcare, India: 25.5% calcium, 12.75% phosphorus, zinc and vitamins, 1-20 kg.";
   $keyword = "Mineral Mixture manufacturer in Brazil,Mineral Mixture supplier in Brazil,Mineral Mixture exporter in Brazil,Third party manufacturing of mineral mixture in Brazil,Private label mineral mixture in Brazil";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Brazil - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Brazil - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Brazil - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Brazil</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">A Weighed Feed Mineral With Calcium, Phosphorus, Zinc, Vitamins and Lactobacillus</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Brazil, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Phosphorus shortage in tropical pasture is well known in Brazil, and ranchers can choose among many local mineral salts. Our product is a different type: a concentrated feed mineral that is weighed into the ration. For dairies, feedlots, mills and importers that need a mineral mixture manufacturer in Brazil, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For ruminants that receive a daily ration</li>
+                            <li><i class="fas fa-check"></i> Calcium and phosphorus in a 2 to 1 ratio</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
+                            <li><i class="fas fa-check"></i> Custom mineral levels open to discussion</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Brazil - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Brazil - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Reading a Mineral Label Side by Side</h2>
+                    <p class="vpro-science-desc">Three lines explain most price differences.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Brazil starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Often the costly part, and the main shortage on poor tropical soils.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Sodium</h3>
+                                <p>Drives free intake from a trough and must be supplied by salt.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Daily Intake</h3>
+                                <p>The amount eaten turns a percentage into grams per animal.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Calculate Before<br>You Compare</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Price per bag can mislead.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Intake</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Take the recommended grams per animal per day.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Supply</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Work out the grams of phosphorus and calcium delivered.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Cost</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Divide the daily cost by the nutrient you need most.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Brazil increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Brazil, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>For cows in milk, farmers in Brazil often add our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for quick calcium support after calving, and use our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily nutrition of cattle, goats and sheep.</p>
+                <h2>Placing a Feed Mineral Beside Brazilian Mineral Salts</h2>
+                <p>Many acid tropical soils hold little available phosphorus, and the grass grown on them reflects it. A mineral mixture manufacturer in Brazil's cattle market has to say how its product would be fed. Grazing Nelore herds normally take minerals mixed with common salt from a covered trough. Our mixture is intended for animals whose feed is measured each day.</p>
+                <p>The declared levels are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with added vitamins and lactobacillus. At 50 grams, an adult animal receives about 12.8 grams of calcium and 6.4 grams of phosphorus. Those figures allow a direct comparison with a local product at its own recommended intake.</p>
+                <p>As a general guide, an adult animal gets 40 to 50 grams a day, while calves, goats and sheep get 20 to 25 grams. One hundred adult cattle would use 4 to 5 kilograms daily, or 120 to 150 kilograms over thirty days. A nutritionist should correct the amount for forage, concentrate, body weight and production.</p>
+                <p>Phosphorus gives its best return when cattle also have enough protein and energy, which on pasture usually means the green season. In the dry months, protein tends to limit animals first. High-grain diets are another case, because cereals are low in calcium and already carry phosphorus. The standard ratio may then need adjustment.</p>
+                <p>Cattle that chew bones, wood or soil may be short of phosphorus. Bones from dead animals can also carry botulinum toxin, so remove carcasses, ask a veterinarian about vaccination and correct the mineral supply. Lameness, broken bones or poor fertility have other causes as well and deserve an examination before the mineral is blamed.</p>
+                <p>The importer should ask for the phosphate source, fluorine data and a declaration on animal-derived material, since the product is meant for ruminants. Copper from every feed must be added up before sheep are included. Do not use the mixture for poultry, and seek advice before giving a calcium-rich mineral to cows close to calving.</p>
+                <p>Feeding plans may also involve <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the rumen, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected animals at calving. Mineral mixture from India is worth importing when the grams delivered, the landed cost and the feeding method all compare well with local supply.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Brazil</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium and 12.75% phosphorus</li>
+                    <li><i class="fas fa-check-circle"></i> 9000 mg zinc per kg</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus included</li>
+                    <li><i class="fas fa-check-circle"></i> Pack sizes from 1 to 20 kg</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded by batch</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Brazil</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Brazil. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Brazil means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Send the label of the mineral you use today, with daily intake and ration. A mineral mixture supplier in Brazil can set the nutrients side by side and show where the two products differ.</p>
+                <p>Dairy cooperatives and small goat farms may prefer 1 to 5 kg packs, while feedlots look at 20 kg bags. Mineral mixture in an opened bag should be protected from moist air.</p>
+                <p>Place pallets away from walls, fertiliser and roof leaks.</p>
+                <p>Items that complement daily minerals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Brazil, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed companies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral in their own bag</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Brazil</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Brazil for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Brazil keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Heavy, low-priced goods are sensitive to freight. Ask your mineral mixture exporter in Brazil for net and gross weights per pallet, so that the forwarder can calculate the landed cost per kilogram.</p>
+                <p>Loading and paperwork are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the shipping page</a>.</p>
+                <p>For a nutrient comparison with your present mineral, <a href="../contact-us.php" title="Contact Us">send its label</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Can it replace the mineral salt in a pasture trough?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>Not in its standard form. It is a feed mineral for weighed use. Cattle at pasture need a product made with salt for controlled intake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>How much do one hundred cattle use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>About 120 to 150 kg by the general guide. A mineral mixture supplier in Brazil should confirm this after seeing the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can the phosphorus level be raised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Brazil, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Brazil, we plan every delivery so your stock reaches you on time.</p>
+                        <p>A custom formula can be discussed. Your nutritionist should set the target, and the importer has to review the new composition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Is it suitable for sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Brazil, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only after a check of total copper in the diet. As a mineral mixture exporter in Brazil we supply the composition for that calculation.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Can it replace the mineral salt in a pasture trough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "Not in its standard form. It is a feed mineral for weighed use. Cattle at pasture need a product made with salt for controlled intake."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "How much do one hundred cattle use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "About 120 to 150 kg by the general guide. A mineral mixture supplier in Brazil should confirm this after seeing the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can the phosphorus level be raised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Brazil, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Brazil, we plan every delivery so your stock reaches you on time."
+        "text": "A custom formula can be discussed. Your nutritionist should set the target, and the importer has to review the new composition."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Is it suitable for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Brazil, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only after a check of total copper in the diet. As a mineral mixture exporter in Brazil we supply the composition for that calculation."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Bosnia and Herzegovina | Varah";
-  $description = "Looking for calcium liquid in Bosnia and Herzegovina? Varah Healthcare makes fast-absorbing calcium for dairy animals and poultry.";
+<?php $page_title = "Calcium Liquid Supplier in Bosnia and Herzegovina | Varah";
+  $description = "Calcium liquid from Varah Healthcare, India, for Bosnia and Herzegovina: Calcium Gold and Calcium Xtrapower for selected dairy cows and layers.";
   $keyword = "Calcium Liquid manufacturer in Bosnia and Herzegovina,Calcium Liquid supplier in Bosnia and Herzegovina,Calcium Liquid exporter in Bosnia and Herzegovina,Third party manufacturing of calcium liquid in Bosnia and Herzegovina,Private label calcium liquid in Bosnia and Herzegovina";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Bosnia and Herzegovina - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Bosnia and Herzegovina - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Bosnia and Herzegovina - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Bosnia and Herzegovina</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Calving Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Bosnia and Herzegovina, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>On a farm with six cows, one case of milk fever can take away a large share of the month's milk. Preparation in the dry period is the best protection, and oral calcium can assist chosen cows that stand and swallow normally. For farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For older or previously affected cows, on advice</li>
+                            <li><i class="fas fa-check"></i> For layers where the label includes them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in each 100 ml</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Bosnia and Herzegovina - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Bosnia and Herzegovina - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Cows That Deserve a Closer Look</h2>
+                    <p class="vpro-science-desc">Risk differs from one animal to the next.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Bosnia and Herzegovina starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Age</h3>
+                                <p>Risk rises from the third calving onward and is low in first-calf heifers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>History</h3>
+                                <p>A cow with milk fever last year is more likely to have it again.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Condition</h3>
+                                <p>Very fat cows eat less around calving and adapt poorly.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Preparing for<br>a Night Calving</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Have everything ready two weeks before.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Pen</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Provide deep, dry bedding with a floor that does not slip.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Plan</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Agree with the vet which cows may receive oral calcium.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Phone</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Post the emergency number where every helper can see it.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Bosnia and Herzegovina rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Many distributors in Bosnia and Herzegovina stock our calcium products together with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, giving dairy farmers one complete solution for milk production and herd health.</p>
+                <h2>Calcium Support on Small Dairy Farms</h2>
+                <p>Family farms know each cow by name, which is an advantage at calving. A calcium liquid manufacturer in Bosnia and Herzegovina's market can build on that knowledge with a simple list: age, last calving, earlier trouble and present condition. Two or three cows may stand out. Discuss these with the vet.</p>
+                <p>Dry cows are sometimes given the leftovers of the milking group. This can bring too much calcium, potassium or energy just before calving. Mature grass hay with a modest potassium content is often a better base than young lucerne. A calcium-rich mineral is also frequently unsuitable in the last weeks, so ask the adviser about a dedicated dry cow product.</p>
+                <p>The body needs a day or more to increase its release of calcium when milk starts to flow. Oral calcium can bridge part of that gap in a cow that is alert and on her feet. Follow the label for amount and timing. Let her swallow at her own pace, with the muzzle no higher than the line of her back.</p>
+                <p>If she cannot rise, the situation has changed completely. Give nothing by mouth, because the swallowing reflex may be weak. Roll her onto her chest, support her with straw bales, keep her warm and call the vet immediately. On remote hill farms the drive takes time, so call first.</p>
+                <p>In every 100 ml, Calcium Gold supplies 6000 mg of calcium and Calcium Xtrapower supplies 3000 mg. Phosphorus, vitamin D3, vitamin B12, Shatavari and Jivanti are listed in both. The higher figure does not make one product right for every cow. The importer checks herbs, classification and claims.</p>
+                <p>Hens use calcium mainly at night, when the shell is formed. Coarse limestone in the afternoon feed keeps a reserve in the gizzard. Weak shells may also come from heat, disease, old age or a lack of phosphorus and vitamin D3. A liquid course is an option only when the label names laying hens and the ration has been examined.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the weeks after calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the rest of the year and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid should be bought before the calving season and used only for the animals on the list.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bosnia and Herzegovina</li>
+                    <li><i class="fas fa-check-circle"></i> 6000 mg per 100 ml in Calcium Gold</li>
+                    <li><i class="fas fa-check-circle"></i> 3000 mg per 100 ml in Calcium Xtrapower</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin D3, B12 and phosphorus</li>
+                    <li><i class="fas fa-check-circle"></i> Shatavari and Jivanti in both</li>
+                    <li><i class="fas fa-check-circle"></i> Sizes from 500 ml to 20 litres</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Bosnia and Herzegovina</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Bosnia and Herzegovina. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Bosnia and Herzegovina means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Count the cows expected to calve between autumn and spring, then mark those past their third calving. A calcium liquid supplier in Bosnia and Herzegovina can estimate packs from these figures.</p>
+                <p>Pharmacies can place a printed warning beside calcium liquid: never pour it into a cow that is lying down.</p>
+                <p>Do not let bottles freeze in an unheated store.</p>
+                <p>Useful pages for cows and hens:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Bosnia and Herzegovina, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Veterinary pharmacies can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Bosnia and Herzegovina</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Bosnia and Herzegovina for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Bosnia and Herzegovina keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Liquids are heavy, so freight has a visible effect on the cost per dose. Buyers who need a calcium liquid exporter in Bosnia and Herzegovina should compare bottle, can and carton sizes in one quotation.</p>
+                <p>Transport roles are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Vets and pharmacies can <a href="../contact-us.php" title="Contact Us">ask for both data sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Is oral calcium useful for first-calf heifers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>Normally they do not need it, because milk fever is rare at that age. A weak heifer should be examined for other causes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>What must I do when a cow is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>Call the vet at once and give nothing by mouth. A calcium liquid supplier in Bosnia and Herzegovina should give the same answer at any hour.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is the 6000 mg product always better?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. The right strength depends on the cow, the amount given and the advice of the vet. Both products list the same vitamins and herbs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can we order several pack sizes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, sizes from 500 ml to 20 litres can be quoted. Contact us as a calcium liquid exporter in Bosnia and Herzegovina with the split you expect.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Is oral calcium useful for first-calf heifers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "Normally they do not need it, because milk fever is rare at that age. A weak heifer should be examined for other causes."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "What must I do when a cow is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "Call the vet at once and give nothing by mouth. A calcium liquid supplier in Bosnia and Herzegovina should give the same answer at any hour."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is the 6000 mg product always better?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time."
+        "text": "No. The right strength depends on the cow, the amount given and the advice of the vet. Both products list the same vitamins and herbs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can we order several pack sizes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, sizes from 500 ml to 20 litres can be quoted. Contact us as a calcium liquid exporter in Bosnia and Herzegovina with the split you expect."
       }
     }
   ]

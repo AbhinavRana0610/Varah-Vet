@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer BA | Varah";
-  $description = "Looking for poultry feed supplements in Bosnia and Herzegovina? Varah Healthcare offers third-party manufacturing for better flock growth.";
+<?php $page_title = "Poultry Feed Supplements in Bosnia and Herzegovina | Varah";
+  $description = "Poultry feed supplements exporter in Bosnia and Herzegovina: Varah Healthcare, India, offers toxin, gut, liver and shell support for flocks and mills.";
   $keyword = "Poultry Feed Supplements manufacturer in Bosnia and Herzegovina,Poultry Feed Supplements supplier in Bosnia and Herzegovina,Poultry Feed Supplements exporter in Bosnia and Herzegovina,Third party manufacturing of poultry feed supplements in Bosnia and Herzegovina,Private label poultry feed supplements in Bosnia and Herzegovina";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Bosnia and Herzegovina</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Kidney and Shell Support for Broilers, Layers and Yard Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Bosnia and Herzegovina, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Feed is the largest cost on most poultry farms, so grams lost through spillage, poor gut health or weak shells quickly become money. Records show where the loss begins. For mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE offers toxin, gut, liver, kidney, shell and vitamin products made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For feed mills, broiler farms and egg producers</li>
+                            <li><i class="fas fa-check"></i> For maize, wheat, soya and sunflower rations</li>
+                            <li><i class="fas fa-check"></i> For feed safety, gut health, shells and hot days</li>
+                            <li><i class="fas fa-check"></i> Formats for feed mixing or drinking water</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Figures Worth Tracking</h2>
+                    <p class="vpro-science-desc">Follow these three numbers every week.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Bosnia and Herzegovina starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Feed Conversion</h3>
+                                <p>Kilograms of feed used for each kilogram of live weight or eggs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Water to Feed</h3>
+                                <p>Birds often drink close to twice the weight of feed, and more in heat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Second-Grade Eggs</h3>
+                                <p>Cracked, dirty or thin-shelled eggs as a share of the daily total.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Finding a Loss<br>in the Flock</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Work from the simple to the complex.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Check feeder height, spillage, drinkers, litter and light.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Set this week's figures beside the breed guide and the last flock.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Test</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Send feed or birds to a laboratory if the cause is not visible.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Bosnia and Herzegovina need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Many poultry distributors in Bosnia and Herzegovina offer our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> together with this range, giving farmers complete support from hatching to market.</p>
+                <h2>Practical Flock Management Before Additives</h2>
+                <p>A feeder set too low lets birds scratch feed into the litter, and no additive will bring it back. A poultry feed supplements manufacturer in Bosnia and Herzegovina's market should mention such basics first. Raise the pan to the height of the bird's back, fill it moderately and inspect the litter beneath.</p>
+                <p>Farms that mix their own feed need accurate scales and a fixed order of loading. Small ingredients should be blended with some ground maize before they enter the mixer. Ask for the recommended mixing time and clean the machine between recipes. A toxin binder has to be spread evenly through the batch.</p>
+                <p>Grain from a wet autumn can bring mould into the store. Dry it to a safe moisture level, remove broken kernels and test suspicious lots for more than one toxin. A binder can be part of the plan at low contamination, according to its directions. It does not make spoiled grain fit for birds, and lots above the permitted limit stay out of the feed.</p>
+                <p>Hot days are common in the south and in lowland houses during July and August. Birds pant, eat less and lay eggs with thinner shells. Increase air speed, flush warm water from the lines and avoid disturbing birds at midday. Vitamins may be used for a few days, while salt and electrolytes must be counted with those already in feed.</p>
+                <p>Wet droppings have many explanations, among them coccidiosis, bacteria, excess salt, poor fat and leaking nipples. The vet can narrow the list with a post-mortem and a dropping sample. Gut and liver products support birds during recovery and are not a treatment. Antibiotics need a prescription, and their withholding period protects eggs and meat.</p>
+                <p>Yard flocks and commercial farms share the same diseases. Keep feed under cover, stop contact with wild birds and avoid borrowing crates. Newcastle disease and avian influenza have to be reported on suspicion, and official instructions apply to small keepers as well.</p>
+                <p>Early care is explained in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and liquid support for hens in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements earn their place when a farm can name the figure that should improve.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bosnia and Herzegovina</li>
+                    <li><i class="fas fa-check-circle"></i> Binders for feed safety plans</li>
+                    <li><i class="fas fa-check-circle"></i> Support for gut, liver and kidneys</li>
+                    <li><i class="fas fa-check-circle"></i> Shell and vitamin products</li>
+                    <li><i class="fas fa-check-circle"></i> Feed and water formats</li>
+                    <li><i class="fas fa-check-circle"></i> Data for mill formulators</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Bosnia and Herzegovina</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Bosnia and Herzegovina. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Bosnia and Herzegovina means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Share bird type, age, flock size and the last weekly record. A poultry feed supplements supplier in Bosnia and Herzegovina can use these figures to separate a feed question from a health question.</p>
+                <p>Mills should request the inclusion rate, carrier and particle details before poultry feed supplements enter a recipe. A small mixing test can show whether the product spreads evenly.</p>
+                <p>Rotate stock by date and protect it from mice and damp.</p>
+                <p>Items for different birds:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Bosnia and Herzegovina, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Egg brands and mills may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry items in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Bosnia and Herzegovina</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Bosnia and Herzegovina for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Bosnia and Herzegovina keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Processors with customers in the EU or with halal programmes may ask for more detail than the law does. Send these requirements when you look for a poultry feed supplements exporter in Bosnia and Herzegovina, because evidence is checked product by product.</p>
+                <p>The sequence for a shipment is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export details</a>.</p>
+                <p>Farms and mills can <a href="../contact-us.php" title="Contact Us">send a question with flock figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>How can feed waste be reduced?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>Adjust feeder height, avoid overfilling and check litter for spilled feed. These steps cost little and should come before a new product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>Can cattle minerals be added to hen feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>No. A poultry feed supplements supplier in Bosnia and Herzegovina should offer products made for birds, since a ruminant mineral has a different balance.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Does heat explain every thin shell?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. Age, disease, light, phosphorus and vitamin D3 also matter. Compare feed intake and egg records, then ask the flock vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a mill receive technical data first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, composition and use level can be discussed before an order. Contact us as a poultry feed supplements exporter in Bosnia and Herzegovina with your recipe type.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "How can feed waste be reduced?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "Adjust feeder height, avoid overfilling and check litter for spilled feed. These steps cost little and should come before a new product."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "Can cattle minerals be added to hen feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "No. A poultry feed supplements supplier in Bosnia and Herzegovina should offer products made for birds, since a ruminant mineral has a different balance."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Does heat explain every thin shell?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time."
+        "text": "No. Age, disease, light, phosphorus and vitamin D3 also matter. Compare feed intake and egg records, then ask the flock vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a mill receive technical data first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, composition and use level can be discussed before an order. Contact us as a poultry feed supplements exporter in Bosnia and Herzegovina with your recipe type."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Botswana | Varah";
-  $description = "Looking for animal nutrition supplements in Botswana? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Botswana | Varah";
+  $description = "Animal nutrition supplements from Varah Healthcare, India, for Botswana vets, farm stores and importers: iron, liver, vitamin, energy and immunity support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Botswana,Animal Nutrition Supplements supplier in Botswana,Animal Nutrition Supplements exporter in Botswana,Third party manufacturing of animal nutrition supplements in Botswana,Private label animal nutrition supplements in Botswana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Botswana - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Botswana - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Botswana - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Botswana</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin, Energy and Immunity Support for the Weeks After Illness</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Botswana, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>An animal that has survived tick-borne disease, worms or a long drought often remains thin and dull for some time. Good feed does most of the repair work, and a chosen supplement may assist. For vets, farm stores and importers seeking an animal nutrition supplements manufacturer in Botswana, VARAH HEALTHCARE produces oral iron, liver, vitamin, energy and immunity products in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, farm stores and wholesalers</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry named on the label</li>
+                            <li><i class="fas fa-check"></i> For the recovery period and not for emergencies</li>
+                            <li><i class="fas fa-check"></i> Ingredient lists supplied so that overlaps can be found</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Botswana - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Botswana - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Decide Who Needs the Product</h2>
+                    <p class="vpro-science-desc">Sort weak animals into three groups.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Botswana starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Sick</h3>
+                                <p>Fever, drooling, staggering or fast breathing calls for a vet today.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Hungry</h3>
+                                <p>Thin but bright animals need roughage, protein and water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Recovering</h3>
+                                <p>Treated animals that are eating again may benefit from support.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Manage a Recovery<br>Pen</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Keep it small, shaded and near water.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Move weak stock away from animals that push them off feed.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Feed Little</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Offer several small meals of good hay before richer feed.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Reassess</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Return each animal to the herd once appetite and strength are normal.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Botswana increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Botswana, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Nutrition support works best as part of a complete feeding plan. Farmers in Botswana often use these products with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for everyday health and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for faster, healthier weight gain.</p>
+                <h2>Recovery Feeding After Disease, Parasites and Drought</h2>
+                <p>Distance often separates a sick animal from professional help, which makes a clear plan more valuable than a crowded medicine box. An animal nutrition supplements manufacturer in Botswana's market should support the vet's plan with products that have one purpose each. Iron, vitamins, liver nutrients and energy answer different needs. Giving all four at once only hides which of them was useful.</p>
+                <p>Any animal with mouth or foot sores must stay where it is. Foot and mouth disease affects the movement of cattle and the sale of beef, so suspicion has to be reported to the veterinary authorities without delay. Do not drive the herd to another waterpoint and do not treat the sores privately. Nutrition becomes relevant only after officials have given instructions.</p>
+                <p>Paralysis is another warning. Cattle that have chewed old bones may develop botulism, which begins with weakness and difficulty in swallowing. Nothing should be poured into the mouth of such an animal. No tonic, vitamin or mineral will reverse the toxin. The herd needs a vet, carcass removal and a review of vaccination and phosphorus supply.</p>
+                <p>After a serious tick infestation, blood loss and infection can leave cattle pale and tired. The vet first identifies the disease and treats it. Iron with B vitamins may then be used for a fixed period if the animal is eating. Follow-up matters, since pale gums that do not improve can mean that parasites are still present.</p>
+                <p>Starved animals need patience. A rumen that has handled very little feed cannot accept a bucket of maize, and sudden grain may kill faster than hunger. Begin with hay and water, add a safe protein source gradually and allow two to three weeks for the full change. An energy supplement follows the same rule and starts at the label amount.</p>
+                <p>Vitamin A is stored in the liver during green months and used up in long dry spells. Night blindness, weak calves or rough coats may point to a shortage, although other causes exist. Ask a vet before supplementing. Two products that both contain vitamin A or D can take the total too high.</p>
+                <p>Once an animal is strong again, ordinary feeding resumes with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and grazing. Rumen items are listed on <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and support for birds on <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements then go back on the shelf until a vet or a trained adviser finds a new reason to use them.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Botswana</li>
+                    <li><i class="fas fa-check-circle"></i> Single-purpose products for recovery</li>
+                    <li><i class="fas fa-check-circle"></i> Oral forms with label directions</li>
+                    <li><i class="fas fa-check-circle"></i> Batch codes on every pack</li>
+                    <li><i class="fas fa-check-circle"></i> Made in ISO and GMP certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Composition supplied for veterinary review</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Botswana</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Botswana. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Botswana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Practices can describe the conditions they see after the rains and at the end of the dry season. With those two lists, an animal nutrition supplements supplier in Botswana can propose a small set of products for each period.</p>
+                <p>Stores without a vet on site need a referral rule. Animal nutrition supplements should be refused when the customer describes sores, paralysis, collapse or several sudden deaths.</p>
+                <p>Products for healthy stock and other stages:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Botswana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Veterinary wholesalers may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a recovery line in their own packs</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +245,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Botswana</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Botswana for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Botswana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Label claims influence whether a product is treated as feed or as medicine. Have the importer read the wording before you confirm an order with an animal nutrition supplements exporter in Botswana.</p>
+                <p>Shipping documents are described with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export service</a>.</p>
+                <p>To compare compositions, <a href="../contact-us.php" title="Contact Us">request the product sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>Can a supplement help cattle with botulism?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>No. Botulism is a poisoning that needs immediate veterinary attention, and a paralysed animal must not be given anything by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>What should a starved animal eat first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>Give good hay and clean water in small amounts. Introduce protein and energy feeds slowly over two to three weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which product suits an anaemic goat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Botswana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Botswana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>The cause has to be found first, and worms are a common one. An animal nutrition supplements supplier in Botswana can then offer an iron product for the period set by the vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Are the products sold as medicines?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Botswana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No, they are offered as nutritional products, and the authority decides on classification. Contact us as an animal nutrition supplements exporter in Botswana for the label text and composition.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "Can a supplement help cattle with botulism?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "No. Botulism is a poisoning that needs immediate veterinary attention, and a paralysed animal must not be given anything by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "What should a starved animal eat first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "Give good hay and clean water in small amounts. Introduce protein and energy feeds slowly over two to three weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which product suits an anaemic goat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Botswana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Botswana, we plan every delivery so your stock reaches you on time."
+        "text": "The cause has to be found first, and worms are a common one. An animal nutrition supplements supplier in Botswana can then offer an iron product for the period set by the vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Are the products sold as medicines?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Botswana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No, they are offered as nutritional products, and the authority decides on classification. Contact us as an animal nutrition supplements exporter in Botswana for the label text and composition."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer BA | Varah";
-  $description = "Looking for animal feed supplements in Bosnia and Herzegovina? Varah Healthcare offers reliable third-party manufacturing and bulk supply.";
+<?php $page_title = "Animal Feed Supplements in Bosnia and Herzegovina | Varah";
+  $description = "Animal feed supplements supplier in Bosnia and Herzegovina: Varah Healthcare, India, makes cattle, sheep, goat and poultry products for importers.";
   $keyword = "Animal feed supplements manufacturer in Bosnia and Herzegovina,Animal feed supplements supplier in Bosnia and Herzegovina,Animal feed supplements exporter in Bosnia and Herzegovina,Third party manufacturing of animal feed supplements in Bosnia and Herzegovina,Private label animal feed supplements in Bosnia and Herzegovina,Veterinary feed supplements Bosnia and Herzegovina";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Bosnia and Herzegovina - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Bosnia and Herzegovina</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">One Range for Lowland Cattle, Hill Dairies, Mountain Sheep, Goats and Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Bosnia and Herzegovina, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>The maize fields beside the Sava, the green hills of central Bosnia and the dry limestone of Herzegovina call for different feeding plans. A supplement should be chosen for the farm type, not for the country as a whole. For importers, mills, co-ops and farm shops that need an animal feed supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE makes products for cattle, sheep, goats and poultry in Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, layers and broilers</li>
+                            <li><i class="fas fa-check"></i> Produced in India in ISO and GMP certified units</li>
+                            <li><i class="fas fa-check"></i> Composition data and samples for the buyer's review</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Three Farming Zones to Plan For</h2>
+                    <p class="vpro-science-desc">Feed and climate change over short distances.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Bosnia and Herzegovina starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Northern Plains</h3>
+                                <p>Maize, cereals and silage support larger dairies, beef units and poultry.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Central Hills</h3>
+                                <p>Grass, clover and hay feed small and medium cattle herds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Southern Limestone</h3>
+                                <p>Dry summers and thin soils suit sheep and goats that graze and browse.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Choosing a Product<br>for Each Farm</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Begin with what the animals already receive.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: List the Ration</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Write down each feed and the weight offered per day.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Name the Gap</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Ask an adviser or vet which nutrient is likely to be short.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Set the Period</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Fix a start date, a daily amount and a day for review.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Bosnia and Herzegovina need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Bosnia and Herzegovina, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Distributors in Bosnia and Herzegovina often stock our feed range alongside our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving their customers one trusted source for complete farm animal nutrition.</p>
+                <h2>Supplements That Fit Local Farming</h2>
+                <p>A dealer in the north may sell mostly to dairies that feed silage, while a shop in the south serves goat keepers. An animal feed supplements manufacturer in Bosnia and Herzegovina's market has to respect that difference. Selling the same bag to both customers is simple, but one of them will probably pay for nutrients that the ration already contains.</p>
+                <p>Home-grown feed is the base on most farms. Its quality varies with cutting date, rain at harvest and storage. When the budget allows only one laboratory test, sample the forage that makes up the largest part of the winter ration. The result tells an adviser whether protein, energy or minerals should be corrected first.</p>
+                <p>Compound feed also counts. Dairy pellets, layer mash and broiler feed normally include a premix with vitamins and trace elements. Adding a second concentrated product may bring no benefit, and some nutrients are harmful in excess. Show the feed label to your adviser before buying.</p>
+                <p>The country is outside the European Union, and its national requirements apply to imported feed. The importer asks the competent authority about ingredients, registration, label and entry before goods are ordered. Farms and processors that sell food to EU buyers may have to meet EU feed rules too, so these customers should be identified at the beginning.</p>
+                <p>Farm shops can help by asking three short questions: which species, how many animals and what they eat now. Sheep need special attention because copper that is acceptable for cattle can poison them. A product goes to a species only where its label names that species.</p>
+                <p>No supplement replaces a diagnosis. Fever, abortion, sudden deaths, lameness in many animals or a fast drop in milk should be seen by a veterinarian first. Good water, trough space, dry bedding and parasite control come before any product.</p>
+                <p>Ruminant keepers can continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, milk producers with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and flock owners with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements give better value when each one has a purpose that the farmer can explain.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bosnia and Herzegovina</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Products for four main farm species</li>
+                    <li><i class="fas fa-check-circle"></i> Every batch tested and coded</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulas on request</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed packs for farm and trade</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Bosnia and Herzegovina</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Bosnia and Herzegovina. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Bosnia and Herzegovina means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Describe your sales area and the farm types you serve. An animal feed supplements supplier in Bosnia and Herzegovina can use this to shorten the catalogue to the products that match your customers.</p>
+                <p>Animal feed supplements for hill farms may need smaller bags than those for a mill in the plains. Tell us the preferred weights, so the quotation covers real needs.</p>
+                <p>Powders keep best on pallets in a dry room, away from chemicals.</p>
+                <p>Main groups for a first look:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Bosnia and Herzegovina, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Shops and co-ops can also plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Bosnia and Herzegovina</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Bosnia and Herzegovina for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Bosnia and Herzegovina keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Goods travel from India to a buyer who works with an authorised importer. If you want an animal feed supplements exporter in Bosnia and Herzegovina, send the importer's questions on composition and labelling with your first message.</p>
+                <p>Papers, packing and responsibilities are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare products for your region, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Where are the products made?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>They are made at Pilkhani near Saharanpur in Uttar Pradesh, India. An authorised importer arranges entry and local sale.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can one supplement serve cattle and sheep together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Only if the label names both and the copper content is safe for sheep in the whole ration. An animal feed supplements supplier in Bosnia and Herzegovina should check this before recommending a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which feed should be analysed first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Test the forage that makes up most of the winter ration, usually hay or silage. The result shows an adviser where a supplement may be useful.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>How can a farm shop start an enquiry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>List the species, pack sizes and yearly quantity you expect. Contact us as an animal feed supplements exporter in Bosnia and Herzegovina, and include your importer's details if you have them.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Where are the products made?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "They are made at Pilkhani near Saharanpur in Uttar Pradesh, India. An authorised importer arranges entry and local sale."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can one supplement serve cattle and sheep together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Only if the label names both and the copper content is safe for sheep in the whole ration. An animal feed supplements supplier in Bosnia and Herzegovina should check this before recommending a product."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which feed should be analysed first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bosnia and Herzegovina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Bosnia and Herzegovina, we plan every delivery so your stock reaches you on time."
+        "text": "Test the forage that makes up most of the winter ration, usually hay or silage. The result shows an adviser where a supplement may be useful."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "How can a farm shop start an enquiry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Bosnia and Herzegovina, we provide export-grade packaging and the documentation international buyers need."
+        "text": "List the species, pack sizes and yearly quantity you expect. Contact us as an animal feed supplements exporter in Bosnia and Herzegovina, and include your importer's details if you have them."
       }
     }
   ]

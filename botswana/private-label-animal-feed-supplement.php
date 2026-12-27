@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer BW | Varah";
-  $description = "Looking for private label animal feed supplements in Botswana? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement in Botswana | Varah";
+  $description = "Private label animal feed supplement manufacturer in Botswana: Varah Healthcare, India, makes, tests and packs cattle, goat and poultry products.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Botswana,Private Label Animal Feed Supplements supplier in Botswana,Private Label Animal Feed Supplements exporter in Botswana,Third party manufacturing of private label animal feed supplements in Botswana,Private label private label animal feed supplements in Botswana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Botswana - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Botswana - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Botswana - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Botswana</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Botswana</h1>
+                    <p class="vpro-product-subtitle">Contract Production in India for Ranch Brands, Farm Stores and Feed Companies</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Botswana, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>A store that has served cattle owners for years knows which questions come up at the counter. Its own brand can answer one of them with a product, a clear label and steady quality. For companies choosing a private label animal feed supplement manufacturer in Botswana, VARAH HEALTHCARE handles formula work, samples, batch testing, filling and packing at its certified units in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For store groups, feed companies, breeders' groups and vets</li>
+                            <li><i class="fas fa-check"></i> Existing recipes or a composition written for your market</li>
+                            <li><i class="fas fa-check"></i> Sample approval comes before any bulk production</li>
+                            <li><i class="fas fa-check"></i> You own the brand name and hold local permissions</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Botswana - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Botswana - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Match the Idea to Real Conditions</h2>
+                    <p class="vpro-science-desc">Put the plan through three checks.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Botswana starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Range Check</h3>
+                                <p>Does the product address a shortage found on local grazing?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>User Check</h3>
+                                <p>Can a herder measure it correctly without special tools?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Channel Check</h3>
+                                <p>May cattle sold to strict beef buyers receive it?</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Move From Idea<br>to Repeat Order</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Written approval closes every step.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Specify</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Set out species, daily amount, format, pack and yearly need.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Sample</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Examine smell, texture, mixing, label and closure.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Repeat</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Use the approved specification again for each new batch.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Botswana are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Botswana, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Brands in Botswana that plan to sell in more than one country can also rely on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service for documentation and shipping, and can add our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> to their own range.</p>
+                <h2>Developing an Own Brand for the Livestock Trade</h2>
+                <p>An own brand carries the store's reputation to places its staff may never see. For that reason, a private label animal feed supplement manufacturer in Botswana's market should be judged on consistency before artwork. We check incoming materials, mix to the agreed formula, analyse the batch and mark each pack with its code. If a question comes back from a farm, that code leads to the production record.</p>
+                <p>Beef herds dominate livestock farming in Botswana, so a range mineral may seem the obvious first product. Study the labels of licks already on sale. A new brand needs a real difference, such as a suitable phosphorus level, a better pack or simpler directions.</p>
+                <p>Formula choices should be based on evidence. Forage analysis, blood results and advice from a nutritionist tell you more than a competitor's leaflet. We can adjust minerals, vitamins and other permitted ingredients to your brief. A high-phosphorus lick, for example, needs its own specification and cannot be made by changing the name on a standard mixture.</p>
+                <p>Check permissions while the project is still on paper. The importer confirms product category, ingredients, claims and registration, and a trademark adviser checks the name. Beef buyers may ask for further assurances. We help with label content from the technical side, but we do not register brands or represent them before local authorities.</p>
+                <p>The front of the pack should show the species first. Many homes keep cattle, goats and hens, and a clear picture reduces mistakes when several people do the feeding. English and Setswana can share the back panel if the text stays readable. Ask a native speaker to approve the translation and a herder to read it aloud before printing.</p>
+                <p>Choose packs that survive the road and the store. A tub with a firm lid keeps out dust and rodents and can be closed again after use. Large bags cost less per kilogram but are awkward where animals are few. Let a filled sample stand in a hot storeroom for several weeks, then check colour, lumps, seal and print.</p>
+                <p>Good candidates for a first brief are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. The minimum quantity appears in our quotation, so compare it with expected sales over the shelf life. A private label animal feed supplement earns its place when customers return for the same pack a second time.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Botswana</li>
+                    <li><i class="fas fa-check-circle"></i> Formula development or existing recipes</li>
+                    <li><i class="fas fa-check-circle"></i> Samples for written approval</li>
+                    <li><i class="fas fa-check-circle"></i> Technical help with label content</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded production batches</li>
+                    <li><i class="fas fa-check-circle"></i> Quotation with minimum quantity and timeline</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,19 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Botswana</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Botswana move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Botswana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Botswana</h2>
+                <p>Prepare one page before you approach a private label animal feed supplement supplier in Botswana. It should name the customer, the animal, the shortage, the daily amount and the highest price that still makes sense per head.</p>
+                <p>Include the brand file, any existing label and the importer's comments. A private label animal feed supplement moves faster through development when one person gathers all replies and signs the final version.</p>
+                <p>Lines that can carry your name:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary shops.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Botswana, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>To view the standard products first, open <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the full list of supplements</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Botswana</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Botswana for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Botswana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Botswana</h2>
+                <p>Printed packs cannot easily be corrected once they are on the water. Ask the private label animal feed supplement exporter in Botswana for a final proof, and have the importer sign it together with the formula.</p>
+                <p>Freight stages are covered in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the guide to export orders</a>.</p>
+                <p>Have a product idea on paper? <a href="../contact-us.php" title="Contact Us">Share your brief</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,41 +263,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can you make a phosphorus lick for our brand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>We dispatch across Botswana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Botswana, we plan every delivery so your stock reaches you on time.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
+                        <p>We can study a custom formula. Your nutritionist should set the target levels, and the importer must confirm that the ingredients are permitted.</p>
                     </div>
                 </div>
 
@@ -301,17 +277,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
+                        <p>You do. Please check that the name is free to use and protect it through your own adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
+                        <span>What is the minimum order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Botswana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It depends on the product and pack. A private label animal feed supplement supplier in Botswana should state it in the written quotation before you pay for design.</p>
+                    </div>
+                </div>
+
+                <div class="vpro-faq-item">
+                    <div class="vpro-faq-question">
+                        <span>Can we launch several products together?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="vpro-faq-answer">
+                        <p>It is possible, but each needs its own review and stock. Contact us as a private label animal feed supplement exporter in Botswana to compare a single launch with a wider range.</p>
                     </div>
                 </div>
             </div>
@@ -326,34 +312,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can you make a phosphorus lick for our brand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help with label and packaging design?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which areas do you deliver to?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We dispatch across Botswana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Botswana, we plan every delivery so your stock reaches you on time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a minimum order for private label?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
+        "text": "We can study a custom formula. Your nutritionist should set the target levels, and the importer must confirm that the ingredients are permitted."
       }
     },
     {
@@ -361,15 +323,23 @@
       "name": "Who owns the brand name?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
+        "text": "You do. Please check that the name is free to use and protect it through your own adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
+      "name": "What is the minimum order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Botswana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It depends on the product and pack. A private label animal feed supplement supplier in Botswana should state it in the written quotation before you pay for design."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we launch several products together?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is possible, but each needs its own review and stock. Contact us as a private label animal feed supplement exporter in Botswana to compare a single launch with a wider range."
       }
     }
   ]
