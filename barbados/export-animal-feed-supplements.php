@@ -1,8 +1,7 @@
-<?php $page_title = "Export Animal Feed Supplements Manufacturer in Barbados | Varah";
-  $description = "Looking for export animal feed supplements in Barbados? Varah Healthcare offers third-party manufacturing, export packing and documentation support.";
+<?php $page_title = "Export Animal Feed Supplier in Barbados | Varah Healthcare";
+  $description = "Export animal feed supplements from India for Barbados importers, mills and farm shops. Varah Healthcare prepares formula data, labels and tested batches.";
   $keyword = "Export Animal Feed Supplements manufacturer in Barbados,Export Animal Feed Supplements supplier in Barbados,Export Animal Feed Supplements exporter in Barbados,Third party manufacturing of export animal feed supplements in Barbados,Private label export animal feed supplements in Barbados";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Barbados - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Barbados - VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles" title="VARAH Energy Force bottles" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Barbados - VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in Barbados</h1>
-                    <p class="vpro-product-subtitle">Global Standards, Reliable Supply</p>
+                    <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Barbados</h1>
+                    <p class="vpro-product-subtitle">Order Size, Import Papers and Sea Freight for Buyers Supplied Through Bridgetown</p>
 
                     <div class="vpro-product-features">
-                        <p>Overseas buyers need products that meet strict quality, labelling and documentation standards. VARAH HEALTHCARE develops feed supplements built for international markets. As a trusted export animal feed supplements manufacturer in Barbados, we produce multivitamins, energy boosters, minerals and calcium formulas with export-grade packaging and the paperwork needed for smooth customs clearance.</p>
+                        <p>A product may be suitable for Barbadian farms and still fail as an import if the quantity is too large, a paper is missing or the shelf life is too short. For importers, mills and wholesalers that need an export animal feed manufacturer in Barbados, VARAH HEALTHCARE supplies ruminant and poultry products from India with agreed formulas, English labels, sealed packs and batch documents.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Export-grade packaging and labelling</li>
-                            <li><i class="fas fa-check"></i> Complete product documentation</li>
-                            <li><i class="fas fa-check"></i> Consistent, tested batch quality</li>
-                            <li><i class="fas fa-check"></i> Custom formulas for local markets</li>
+                            <li><i class="fas fa-check"></i> For importers, wholesalers, mills and farm shops</li>
+                            <li><i class="fas fa-check"></i> Sea freight to Bridgetown on a route set by the carrier</li>
+                            <li><i class="fas fa-check"></i> Quantities based on animal numbers and shelf life</li>
+                            <li><i class="fas fa-check"></i> Species and copper information settled before printing</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
+                    <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Barbados - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Barbados - VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Decide These Points Before Production</h2>
+                    <p class="vpro-science-desc">Each one is hard to change once goods are packed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an export animal feed supplements manufacturer in Barbados starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Permission</h3>
+                                <p>The importer obtains written import conditions for every product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Quantity</h3>
+                                <p>Demand must cover the minimum without leaving old stock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Timing</h3>
+                                <p>Arrival should allow for the hurricane season and changes of vessel.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Export Animal Feed Supplements</h2>
+      <h2>From Enquiry<br>to Loading</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Production waits until the first two steps are complete.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Turn animal numbers and daily doses into a yearly need.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Agree formula, sample, label, pack and documents in writing.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Load</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Match batch codes, carton count and papers before dispatch.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Importers and distributors in Barbados need a partner that understands both quality and compliance. As an experienced export animal feed supplements manufacturer in Barbados, VARAH HEALTHCARE helps brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>We share complete product details, plan production around your shipping schedule and prepare labels for your market, so your products move through the supply chain and reach customers without delays.</p>
-                <p>Along with export supply, distributors in Barbados can build their own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> service, using proven formulas from our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> range.</p>
+                <h2>Planning a Realistic Import Order for a Small Market</h2>
+                <p>Order planning begins with arithmetic. If shops expect to supply 600 goats and copper-checked sheep at 20 grams of mineral a day, the need is 12 kilograms daily, or about 360 kilograms in a month of 30 days. An export animal feed manufacturer in Barbados's trade network should ask for this type of estimate.</p>
+                <p>The next figure is the production minimum. It differs by formula and pack, and it is given in the written quotation. A small market does not remove that minimum. If yearly demand falls below it, the importer can compare a standard formula, a more general product or a joint purchase with other permitted buyers. Stock that expires on the shelf is never a saving.</p>
+                <p>Direct sailings from India should not be assumed. Cargo is often transferred at a larger port, which adds handling and may change the schedule. Pallets need strong corners, liners and a top cover. The importer and forwarder should agree who books freight, who insures it and who pays storage if papers or vessels are late.</p>
+                <p>Officially, the Atlantic hurricane season lasts from June to November. Goods that farms depend on should be planned with a reserve before the busiest storm months. We can state when production is expected to finish, but we give no arrival date. Buyers should also decide in advance where cartons will be placed if a storm warning is issued soon after clearance.</p>
+                <p>Questions from the competent authority may concern herbs, live cultures, vitamins, animal-derived materials or wooden packing. Ask for the requirements in writing and send them to us unchanged. Varah prepares composition, specification, batch analysis, invoice and packing list as agreed. Availability of any extra certificate has to be confirmed before production, not while the container is at sea.</p>
+                <p>Species information belongs on every carton. For ruminant products, tell us at the start that sheep are common in the market, so that copper content and the warning text are reviewed early. Poultry goods should be stacked separately and marked clearly.</p>
+                <p>Buyers often compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for a first list. An export animal feed order has a better chance of running smoothly when three or four products are fully approved than when ten are still under discussion.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Barbados</li>
+                    <li><i class="fas fa-check-circle"></i> Formula, label and pack agreed in writing</li>
+                    <li><i class="fas fa-check-circle"></i> Batch analysis with each production lot</li>
+                    <li><i class="fas fa-check-circle"></i> English label content prepared for review</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-resistant and tamper-evident packing</li>
+                    <li><i class="fas fa-check-circle"></i> Dispatch information shared with the buyer</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Supplier in Barbados</h2>
-                <p>We keep ready stock of our most popular export formulas for importers, distributors and veterinary marketing companies serving Barbados. Orders are packed to export standards and shipped through trusted logistics partners. Choosing VARAH as your export animal feed supplements supplier in Barbados means consistent quality, clear pricing and shipments that arrive on time.</p>
-                <p>Popular products for export include:</p>
+                <h2>Export Animal Feed Supplier in Barbados</h2>
+                <p>State the importer, products, pack sizes, yearly need and permit position. An export animal feed supplier in Barbados's trade network can use this to separate items ready for quotation from those that need more checks.</p>
+                <p>Wholesalers who serve neighbouring islands must obtain approval for each country. Export animal feed cartons should then carry clear destination marks, since one label may not meet every rule.</p>
+                <p>Check remaining shelf life again on the day before loading.</p>
+                <p>Products to assess for import:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and dealers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible export animal feed supplements supplier in Barbados, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Companies with an established name can add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packing</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Exporter in Barbados</h2>
-                <p>International markets expect consistent quality and clear documentation on every shipment. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable export animal feed supplements exporter in Barbados for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and test reports in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced export animal feed supplements exporter in Barbados keeps your supply chain simple. <a href="../contact-us.php" title="Contact Us">Talk to our export team</a>.</p>
+                <h2>Export Animal Feed Exporter in Barbados</h2>
+                <p>Varah receives enquiries from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Barbados's trade network, we make the goods and prepare the agreed Indian papers, while entry permission, clearance, duties and local sale remain with the importer.</p>
+                <p>Please keep one approved list of product names and use it on every document.</p>
+                <p>To check quantities, <a href="../contact-us.php" title="Contact Us">send your yearly estimate</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which products can you export?</span>
+                        <span>Is there a minimum quantity?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours.</p>
+                        <p>Yes. It depends on the formula and pack and appears in the quotation. Send your yearly need so that it can be compared with shelf life.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What documents do you provide with export orders?</span>
+                        <span>How do I estimate mineral demand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed.</p>
+                        <p>Multiply animals by daily dose and feeding days. For example, 100 goats at 20 grams use 2 kilograms a day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which documents can Varah prepare?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Barbados, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Barbados, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Composition, specification, batch analysis, invoice and packing list. An export animal feed supplier in Barbados's trade network should confirm anything further before production.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you confirm an arrival date?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can labels be made in the buyer's language?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Do you handle small trial orders for new markets?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an export animal feed supplements exporter in Barbados, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need.</p>
+                        <p>No, vessels and clearance are outside our control. As an export animal feed exporter in Barbados's trade network, we give a production timeline in writing.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which products can you export?",
+      "name": "Is there a minimum quantity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours."
+        "text": "Yes. It depends on the formula and pack and appears in the quotation. Send your yearly need so that it can be compared with shelf life."
       }
     },
     {
       "@type": "Question",
-      "name": "What documents do you provide with export orders?",
+      "name": "How do I estimate mineral demand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed."
+        "text": "Multiply animals by daily dose and feeding days. For example, 100 goats at 20 grams use 2 kilograms a day."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which documents can Varah prepare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Barbados, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Barbados, we plan every delivery so your stock reaches you on time."
+        "text": "Composition, specification, batch analysis, invoice and packing list. An export animal feed supplier in Barbados's trade network should confirm anything further before production."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you confirm an arrival date?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can labels be made in the buyer's language?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle small trial orders for new markets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an export animal feed supplements exporter in Barbados, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need."
+        "text": "No, vessels and clearance are outside our control. As an export animal feed exporter in Barbados's trade network, we give a production timeline in writing."
       }
     }
   ]

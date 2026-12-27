@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Bangladesh | Varah";
-  $description = "Looking for poultry feed supplements in Bangladesh? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Bangladesh | Varah";
+  $description = "Poultry feed supplements for Bangladesh feed mills, broiler and layer farms and importers: toxin, gut, liver, shell and vitamin support from Varah.";
   $keyword = "Poultry Feed Supplements manufacturer in Bangladesh,Poultry Feed Supplements supplier in Bangladesh,Poultry Feed Supplements exporter in Bangladesh,Third party manufacturing of poultry feed supplements in Bangladesh,Private label poultry feed supplements in Bangladesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bangladesh - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Bangladesh - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bangladesh - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Bangladesh</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Support for Commercial Broilers, Layers and Feed Mills in Hot and Humid Conditions</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Bangladesh, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Large broiler and egg businesses in Bangladesh work with tight margins, high feed costs and long periods of heat and humidity. A small loss in feed quality or intake soon appears in the accounts. For feed mills, integrators, farms and importers that need a poultry feed supplements manufacturer in Bangladesh, VARAH HEALTHCARE supplies toxin, gut, liver, shell, vitamin and water support products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For feed mills, integrators, breeders and egg farms</li>
+                            <li><i class="fas fa-check"></i> For mash, crumble and pellet feeding systems</li>
+                            <li><i class="fas fa-check"></i> For heat, mould risk, gut health and shell quality</li>
+                            <li><i class="fas fa-check"></i> Feed-mix and drinking-water formats</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bangladesh - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Bangladesh - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Control Points From Mill to House</h2>
+                    <p class="vpro-science-desc">Quality can be lost at each one.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Bangladesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Grain Intake</h3>
+                                <p>Moisture and mould checks decide whether a maize lot is accepted.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Finished Feed</h3>
+                                <p>Pellets that are bagged warm can sweat and spoil in storage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Bird House</h3>
+                                <p>Heat, water flow and litter decide how much of the feed is used.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Assess a Product<br>on Your Farm</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Keep the comparison fair.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Set the Measure</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Choose one figure such as feed conversion or cracked eggs.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Run Two Houses</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Use the same age, feed and care, with the product in one house.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Calculate</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Compare the result with the full cost of the product.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Bangladesh need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Bangladesh, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>For a strong start, poultry farmers in Bangladesh can use our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> during the first weeks, and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support faster and healthier weight gain in broilers.</p>
+                <h2>Feed Quality and Flock Performance in Commercial Production</h2>
+                <p>Commercial buyers want numbers and clear limits. A poultry feed supplements manufacturer in Bangladesh's market should provide composition, inclusion rate, mixing advice and the reason for use before discussing price. The technical team can then place the product in the formula without exceeding any nutrient or enzyme level. A brochure full of general benefits does not help them make that calculation.</p>
+                <p>Humidity puts stored grain under pressure for much of the year. Measure moisture on arrival, reject hot or musty lots and clean bins fully before refilling. Cool pellets properly before bagging, because trapped steam creates wet spots. A toxin binder may support a control plan when contamination is low and has been tested. It cannot rescue grain that is visibly spoiled.</p>
+                <p>Heat stress reduces feed intake first and growth or egg weight afterwards. Air movement over the birds is the main tool in open houses, followed by roof insulation, cool water and lower stocking density. Avoid disturbing birds in the hottest hours. Vitamins or electrolytes may be given for a limited period, after checking what the feed and water already contain.</p>
+                <p>Gut health depends on many small controls. Feed changes, poor water, damp litter, coccidiosis and bacterial disease can all lead to wet droppings. Post-mortem examination and laboratory work show which one is active. Gut and liver products can support recovery or a planned programme, but they do not replace a prescribed medicine or make routine antibiotic use acceptable.</p>
+                <p>Egg producers should watch shells by hen age and season. Older hens lay larger eggs with a thinner covering, and hot weather makes this worse. Review calcium source, particle size, phosphorus, vitamin D3 and night lighting with the nutritionist. If breakage rises only in one house, inspect cages, egg belts and collection times before changing the feed.</p>
+                <p>Biosecurity protects every other investment. Avian influenza and Newcastle disease remain serious threats, so control visitors, egg trays, vehicles and wild birds. Follow the vaccination plan of a poultry veterinarian and report unusual losses to the livestock authority. Where customers ask for halal evidence on additives, request it for each item before the formula is changed.</p>
+                <p>Young flocks need the advice under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acid support is described with <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and extra calcium for layers under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Selected through trials and records, poultry feed supplements can earn their place in a commercial formula or be removed without regret.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bangladesh</li>
+                    <li><i class="fas fa-check-circle"></i> Toxin, gut and liver support</li>
+                    <li><i class="fas fa-check-circle"></i> Shell and vitamin products</li>
+                    <li><i class="fas fa-check-circle"></i> Formats for mills and farms</li>
+                    <li><i class="fas fa-check-circle"></i> Composition data for formulators</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Bangladesh</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Bangladesh. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Bangladesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Mills should state feed types, monthly tonnage, mixer size and present premix. A poultry feed supplements supplier in Bangladesh can then discuss inclusion rate and bag size.</p>
+                <p>Farms using open houses may need products for the hottest months only. Poultry feed supplements for water lines should first be mixed in a clear container to check for sediment.</p>
+                <p>Inspect the bag seals whenever stock is moved between stores.</p>
+                <p>Choose by bird stage and need:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Bangladesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Mills can place selected items under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand they own</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Bangladesh</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Bangladesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Bangladesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Additives with enzymes, binders or vitamins may need separate review in the importing country. A poultry feed supplements exporter in Bangladesh should therefore send composition for every item and not one paper for the range.</p>
+                <p>Loading and document details are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare products for a mill or farm, <a href="../contact-us.php" title="Contact Us">share your data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can a toxin binder make mouldy maize usable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>No. Visibly mouldy grain should be rejected. A binder is only one support measure where contamination is low and has been tested.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>What should be corrected first in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Air speed, roof heat, cool water and bird density come first. Vitamins and electrolytes are short-term support after those measures.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How should a farm test a new additive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bangladesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Bangladesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Compare similar houses on one figure. A poultry feed supplements supplier in Bangladesh should supply the inclusion rate and period of use for the comparison.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you offer products for feed mills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Bangladesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, with mixing data for review. Contact us as a poultry feed supplements exporter in Bangladesh with your feed types and monthly tonnage.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can a toxin binder make mouldy maize usable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "No. Visibly mouldy grain should be rejected. A binder is only one support measure where contamination is low and has been tested."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "What should be corrected first in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Air speed, roof heat, cool water and bird density come first. Vitamins and electrolytes are short-term support after those measures."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How should a farm test a new additive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bangladesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Bangladesh, we plan every delivery so your stock reaches you on time."
+        "text": "Compare similar houses on one figure. A poultry feed supplements supplier in Bangladesh should supply the inclusion rate and period of use for the comparison."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you offer products for feed mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Bangladesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, with mixing data for review. Contact us as a poultry feed supplements exporter in Bangladesh with your feed types and monthly tonnage."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Azerbaijan | Varah";
-  $description = "Looking for calcium liquid in Azerbaijan? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Azerbaijan | Varah Healthcare";
+  $description = "Calcium liquid from India for Azerbaijan dairy farms, village vets, egg farms and importers. Varah Healthcare offers Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Azerbaijan,Calcium Liquid supplier in Azerbaijan,Calcium Liquid exporter in Azerbaijan,Third party manufacturing of calcium liquid in Azerbaijan,Private label calcium liquid in Azerbaijan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Azerbaijan - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Azerbaijan - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Azerbaijan - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Azerbaijan</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Oral Calcium in Two Strengths for Selected Cows, Buffalo and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Azerbaijan, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>A cow that calves in a remote village may be hours away from veterinary help, so prevention and early recognition matter more than the bottle itself. Oral calcium has a place in that plan for animals that can stand and swallow. For dairies, village vets, egg farms and importers that need a calcium liquid manufacturer in Azerbaijan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For standing cows chosen on veterinary advice</li>
+                            <li><i class="fas fa-check"></i> For buffalo and hens named on the label</li>
+                            <li><i class="fas fa-check"></i> Calcium Gold with 6000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Calcium Xtrapower with 3000 mg per 100 ml</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Azerbaijan - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Azerbaijan - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Deciding Whether Oral Calcium Is Safe</h2>
+                    <p class="vpro-science-desc">Look at the animal before opening the pack.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Azerbaijan starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>She may be suitable if she belongs to a risk group and swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Weak or Trembling</h3>
+                                <p>Speak to a vet at once, as her condition can change within hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Lying and Dull</h3>
+                                <p>Give nothing by mouth. She needs urgent veterinary treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Calving Preparation<br>on Remote Farms</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Arrange these points before the due date.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Contact</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Keep the number of the nearest vet and a second one at hand.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Clean a pen, spread dry straw and place water within reach.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Look at the cow every few hours through the first two days.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Azerbaijan rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Azerbaijan, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Many distributors in Azerbaijan stock our calcium products together with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, giving dairy farmers one complete solution for milk production and herd health.</p>
+                <h2>Calcium Support Around Calving and Lay</h2>
+                <p>Blood calcium falls when milk begins faster than the cow can draw on her bones. A calcium liquid manufacturer in Azerbaijan's market should explain that this ability is trained in the dry period. About three weeks on a ration with controlled calcium and potassium and adequate magnesium prepares most cows well. Lucerne is high in calcium and potassium, so it is a poor main feed for that group.</p>
+                <p>Grass hay, some straw and a calculated concentrate usually make a better base. Farms that have only lucerne can ask a nutritionist how much to replace. Calcium-rich mineral powders are often paused too. Return to the normal lactation ration after calving.</p>
+                <p>Risk is not equal across a herd. Older cows, heavy milkers, overfat animals and those with a previous case deserve attention first. Local cows with modest yields have a lower risk but can still be affected. Buffalo may also develop milk fever, so watch them in the same way and use a product only if the label covers them.</p>
+                <p>Give liquid slowly at the side of the mouth, keeping the head level or slightly raised. Stop if she coughs. Never pull the tongue or pour quickly, because fluid in the lungs can kill. The label states the amount and interval. Repeated weakness needs a new examination.</p>
+                <p>Every 100 ml of Calcium Gold holds 6000 mg of calcium, against 3000 mg in Calcium Xtrapower. Vitamin D3, B12 and phosphorus are included in both, together with the herbs Shatavari and Jivanti. Read the strength on the pack before measuring, since equal volumes provide different amounts of calcium. Packs range from 500 ml to 20 litres.</p>
+                <p>Laying hens draw calcium for the shell mostly during the night. Coarse limestone in the afternoon feed is the normal source. When shells become thin in a hot lowland summer, first check how much feed the birds really eat. A liquid may be used for the period on the label if layers are included, with the calcium in feed counted as well.</p>
+                <p>Related pages cover <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> after calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the milking ration and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers. Calcium liquid is one tool for selected animals, and a sound dry-period ration reduces how often it is needed.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Azerbaijan</li>
+                    <li><i class="fas fa-check-circle"></i> Two calcium strengths</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin D3, B12 and phosphorus included</li>
+                    <li><i class="fas fa-check-circle"></i> Contains Shatavari and Jivanti</li>
+                    <li><i class="fas fa-check-circle"></i> Packs from 500 ml to 20 litres</li>
+                    <li><i class="fas fa-check-circle"></i> Batch coded in certified units</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Azerbaijan</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Azerbaijan. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Azerbaijan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Share the number of calvings per season, the age of the cows and any milk fever cases from last year. A calcium liquid supplier in Azerbaijan can estimate how many packs are likely to be used before expiry.</p>
+                <p>Vets who travel between villages need sizes that fit in a vehicle and close tightly. Calcium liquid for large farms can come in cans, provided a clean measuring jug is kept with them.</p>
+                <p>Store the two strengths separately.</p>
+                <p>Products used alongside this one:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For practices.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Azerbaijan, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dairy suppliers can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Azerbaijan</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Azerbaijan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Azerbaijan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Liquids add weight and can leak if caps loosen on a long overland route. A buyer who needs a calcium liquid exporter in Azerbaijan should agree on cap seals, carton strength and upright loading as well as on the formula.</p>
+                <p>More on packing is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>How many cows are due this season? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>How does milk fever begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>Early signs include cold ears, trembling, poor appetite and an unsteady walk. Call a vet straight away, because the cow may be lying down soon afterwards.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>What is the difference between the two products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>The strength. Gold provides 6000 mg calcium per 100 ml, which is twice the level of Xtrapower. A calcium liquid supplier in Azerbaijan can explain which label suits your animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can I give calcium liquid to a cow lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Azerbaijan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Azerbaijan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. A cow that is down around calving needs a vet, and liquid poured into her mouth may enter the lungs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Are large cans available for dairies?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Azerbaijan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, sizes go up to 20 litres. Ask us as a calcium liquid exporter in Azerbaijan for packing details, and include the number of calvings per month.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "How does milk fever begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "Early signs include cold ears, trembling, poor appetite and an unsteady walk. Call a vet straight away, because the cow may be lying down soon afterwards."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "What is the difference between the two products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "The strength. Gold provides 6000 mg calcium per 100 ml, which is twice the level of Xtrapower. A calcium liquid supplier in Azerbaijan can explain which label suits your animals."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can I give calcium liquid to a cow lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Azerbaijan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Azerbaijan, we plan every delivery so your stock reaches you on time."
+        "text": "No. A cow that is down around calving needs a vet, and liquid poured into her mouth may enter the lungs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Are large cans available for dairies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Azerbaijan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, sizes go up to 20 litres. Ask us as a calcium liquid exporter in Azerbaijan for packing details, and include the number of calvings per month."
       }
     }
   ]

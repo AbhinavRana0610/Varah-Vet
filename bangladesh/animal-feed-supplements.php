@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Bangladesh | Varah";
-  $description = "Looking for animal feed supplements in Bangladesh? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Bangladesh | Varah";
+  $description = "Animal feed supplements for Bangladesh importers, feed mills, dairies, goat keepers and poultry farms, made in India by Varah Healthcare to agreed orders.";
   $keyword = "Animal feed supplements manufacturer in Bangladesh,Animal feed supplements supplier in Bangladesh,Animal feed supplements exporter in Bangladesh,Third party manufacturing of animal feed supplements in Bangladesh,Private label animal feed supplements in Bangladesh,Veterinary feed supplements Bangladesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Bangladesh - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Bangladesh</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">One Product Range for Wetland, North-Western and Coastal Herds and Poultry Sheds</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Bangladesh, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Farming conditions change quickly across Bangladesh, from the deep seasonal wetlands of the north-east to the drier north-west and the salty coastal belt. Feed, water and disease pressure change with them. For importers, wholesalers and feed companies that need an animal feed supplements manufacturer in Bangladesh, VARAH HEALTHCARE produces cattle, buffalo, goat, sheep and poultry products at Pilkhani, Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For national importers, wholesalers and feed mills</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffaloes, goats, sheep and poultry</li>
+                            <li><i class="fas fa-check"></i> Produced and batch tested in India</li>
+                            <li><i class="fas fa-check"></i> Pack sizes for smallholders and commercial farms</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Regional Conditions That Affect Feeding</h2>
+                    <p class="vpro-science-desc">A national product list should allow for all three.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Bangladesh starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Seasonal Wetlands</h3>
+                                <p>Grazing land disappears under water for months, so stored feed carries the herd.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Drier North-West</h3>
+                                <p>Dry winters reduce grass, while crop residues and maize are easier to find.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Coastal Belt</h3>
+                                <p>Salty water and storms affect fodder, drinking supply and safe storage.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Build a Range<br>for National Sale</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Decide in this order before asking for a quotation.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Choose Regions</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          List the districts your dealers reach and the animals kept there.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Rank the Needs</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Put daily minerals, dairy, goat and poultry products in order of demand.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Set the Packs</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Match each pack to herd size, days of use and local transport.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Bangladesh need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Bangladesh, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Bangladesh combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Planning a Supplement Range for the Whole Country</h2>
+                <p>A list that sells well in one division may be wrong for another. An animal feed supplements manufacturer in Bangladesh's market should ask where the goods will be used before recommending anything. A wholesaler serving milk producers in the north needs a different balance from one supplying duck and buffalo keepers in low country.</p>
+                <p>Smallholders own a large share of the ruminants, and commercial companies dominate much of the broiler and egg business. These two groups buy in different ways. A family with two cows wants a pack that can be carried home and finished within a month. A layer farm compares composition, inclusion rate and test results first.</p>
+                <p>The farming calendar also guides demand. Rice harvests bring fresh straw, winter allows fodder and maize to grow, and the hot weeks before the monsoon reduce appetite in every species. Importers who place products in the districts ahead of each change avoid shortages when dealers are hardest to reach.</p>
+                <p>No supplement makes up for hunger. Where animals are thin because roughage is short, the money is better spent on fodder first. Our products are intended for narrower tasks, such as balancing minerals, supporting rumen function or supplying vitamins for a limited period. Fever, sudden deaths, severe diarrhoea and animals that cannot rise belong with a veterinarian.</p>
+                <p>An authorised importer in Bangladesh has to confirm product classification, registration, permitted ingredients, claims and label language with the competent authority. We make no statement that any item is already accepted there. Where halal evidence is required, please ask for it product by product before ordering, because it has to be checked against the actual ingredients.</p>
+                <p>Moisture is the main threat to stock in transit and in store. Choose lined packs, keep them on pallets away from walls and leave space for air to move. Dealers in flood-prone areas should know which upper shelf or neighbouring building will be used when water rises.</p>
+                <p>Commercial flocks are covered by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, milk herds by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and mixed farms by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A focused group of animal feed supplements, each with a stated species and purpose, is easier for field staff to explain in every division.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bangladesh</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified production units</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and batch coding</li>
+                    <li><i class="fas fa-check-circle"></i> Ruminant and poultry products</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulas can be discussed</li>
+                    <li><i class="fas fa-check-circle"></i> Written quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Bangladesh</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Bangladesh. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Bangladesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Tell us which divisions you cover, who your dealers sell to and what volume you expect in a year. An animal feed supplements supplier in Bangladesh can then propose a list that fits those customers.</p>
+                <p>Field staff need one clear page for each item. Animal feed supplements with the species, daily amount and storage advice in plain Bangla lead to fewer mistakes than a long brochure.</p>
+                <p>Review slow products once a year and remove those without a clear user.</p>
+                <p>Main product groups for Bangladesh:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For small dairies.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Bangladesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Companies with an existing brand can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Bangladesh</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Bangladesh for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Bangladesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Our work covers manufacture, testing, packing and the agreed papers. The importer deals with permission, customs and sale. When contacting an animal feed supplements exporter in Bangladesh, include the species, form and pack you prefer.</p>
+                <p>The stages of an order are set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export supply page</a>.</p>
+                <p>To compare products for your region, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Does Varah have a factory or office in Bangladesh?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. Production takes place at Pilkhani in Saharanpur, Uttar Pradesh, India, and goods reach Bangladesh only through the buyer's importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Which products should a new importer consider first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Usually a mineral for ruminants, one rumen product and one or two poultry items. An animal feed supplements supplier in Bangladesh should adjust that list to your districts.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can the same product be given to cattle, goats and chickens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bangladesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Bangladesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Only if the label names all of them. Needs and safe amounts differ, and a ruminant mineral must never be fed to poultry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What information is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Bangladesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Send the product, species, pack size, yearly quantity and importer's name. Contact us as an animal feed supplements exporter in Bangladesh and we will reply with a written offer.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Does Varah have a factory or office in Bangladesh?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. Production takes place at Pilkhani in Saharanpur, Uttar Pradesh, India, and goods reach Bangladesh only through the buyer's importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Which products should a new importer consider first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Usually a mineral for ruminants, one rumen product and one or two poultry items. An animal feed supplements supplier in Bangladesh should adjust that list to your districts."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can the same product be given to cattle, goats and chickens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bangladesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Bangladesh, we plan every delivery so your stock reaches you on time."
+        "text": "Only if the label names all of them. Needs and safe amounts differ, and a ruminant mineral must never be fed to poultry."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What information is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Bangladesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Send the product, species, pack size, yearly quantity and importer's name. Contact us as an animal feed supplements exporter in Bangladesh and we will reply with a written offer."
       }
     }
   ]
