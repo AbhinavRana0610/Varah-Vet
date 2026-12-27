@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Belgium | Varah";
-  $description = "Looking for animal nutrition supplements in Belgium? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Exporter in Belgium | Varah";
+  $description = "Animal nutrition supplements for Belgium vets, clinics, dealers and importers from Varah Healthcare, India: iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Belgium,Animal Nutrition Supplements supplier in Belgium,Animal Nutrition Supplements exporter in Belgium,Third party manufacturing of animal nutrition supplements in Belgium,Private label animal nutrition supplements in Belgium";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Belgium - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Belgium - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Belgium - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Belgium</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Recovery Under Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Belgium, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>Wet pastures, long housing periods and difficult calvings can all leave an animal in poor condition, but each needs a different answer. Feeding support makes sense after the cause has been found. For veterinary practices, dealers and importers that need an animal nutrition supplements manufacturer in Belgium, VARAH HEALTHCARE supplies iron, liver, vitamin, energy and immunity products made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, farm shops and importers</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry, as labelled</li>
+                            <li><i class="fas fa-check"></i> Used after diagnosis, for a limited period</li>
+                            <li><i class="fas fa-check"></i> Composition sheet available for the vet's review</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Belgium - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Belgium - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Common Reasons for Poor Condition</h2>
+                    <p class="vpro-science-desc">Laboratory results narrow the list quickly.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Belgium starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Liver Fluke</h3>
+                                <p>Wet grazing exposes cattle and sheep, and signs often appear from autumn on.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Low Selenium</h3>
+                                <p>Home-grown forage can be low, which affects muscle and young calves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Slow Recovery After Surgery</h3>
+                                <p>Pain, infection and low intake need attention from the operating vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Recovery Support<br>in Good Order</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Medicine and feeding have separate tasks.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Let the vet decide on blood, dung or milk samples.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Complete the prescribed course and respect the waiting period.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Feed Up</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Offer palatable forage, water and one chosen supplement.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Belgium increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Belgium, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Nutrition support works best as part of a complete feeding plan. Farmers in Belgium often use these products with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for everyday health and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for faster, healthier weight gain.</p>
+                <h2>Matching Support to a Diagnosis</h2>
+                <p>Weak cattle at the end of winter may have fluke, worms, chronic lameness, poor silage or simply too little space at the feed fence. An animal nutrition supplements manufacturer in Belgium's market should not suggest that one tonic covers them all. The label states what a product contains. Only an examination can state what the animal lacks.</p>
+                <p>Fluke damages the liver and causes blood and protein loss. Treatment depends on the stage of the parasite and on the waiting period for milk or meat, so the veterinarian chooses it. Iron and liver support can follow during recovery. Draining wet corners, or fencing them off, lowers the risk for the next grazing season.</p>
+                <p>Selenium and iodine deserve a test on farms that feed mostly their own forage. Suckler herds on hay and grass silage without a mineral are more exposed than dairy cows on compound feed. Deficiency and excess can both do harm. Any correction should therefore follow blood results and include the trace elements that the ration already supplies.</p>
+                <p>Belgian Blue cows often calve by caesarean section, and good aftercare makes a difference. Clean bedding, pain relief as prescribed, fresh water and appetising feed come first. If the vet agrees, a vitamin or energy product may support intake for a few days. Swelling at the wound, fever or refusal to eat calls for another visit.</p>
+                <p>In sheep and goats, pale eyelids, bottle jaw and loose dung suggest a heavy worm burden. A dung sample shows whether treatment is needed and, later, whether it worked. Iron helps the body rebuild blood once the parasites are gone. Copper content must be checked before any cattle product is given to sheep, and Texel types are especially sensitive.</p>
+                <p>Belgian veterinarians record medicines carefully, and supplements should be written down with the same discipline. Note the animal, reason, product, daily amount and final day. Two vitamin products used together can supply too much vitamin A or D. The importer also has to make sure that no wording on the pack turns a feed into a medicine.</p>
+                <p>Longer-term needs belong with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and a balanced ration. Rumen upsets are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and flock support under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are intended for the weeks between illness and normal feeding, not for the whole year.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Belgium</li>
+                    <li><i class="fas fa-check-circle"></i> Separate iron, liver and vitamin products</li>
+                    <li><i class="fas fa-check-circle"></i> Oral powders and liquids</li>
+                    <li><i class="fas fa-check-circle"></i> Species and quantity on the label</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
+                    <li><i class="fas fa-check-circle"></i> Help with label content</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Belgium</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Belgium. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Belgium means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Practices can write to us with the species, the usual cases and the pack size they dispense. An animal nutrition supplements supplier in Belgium should answer with composition and directions, and leave the diagnosis to the vet.</p>
+                <p>Farm shops should agree with a local practice on when to refer a customer. Animal nutrition supplements are not suitable as first aid for an animal that cannot stand.</p>
+                <p>Keep vitamins away from sunlight and note the date of opening.</p>
+                <p>Other products by task:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Belgium, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Veterinary groups can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products carrying their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Belgium</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Belgium for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Belgium keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The line between feed and veterinary medicine is drawn by composition and claims. A practice that needs an animal nutrition supplements exporter in Belgium should have each text reviewed by the importer before ordering.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how an export order runs</a> for the next steps.</p>
+                <p>Need a composition sheet for your vet? <a href="../contact-us.php" title="Contact Us">Ask for it here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>Can iron be given to a pale sheep straight away?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>First find the cause with a dung or blood test. Treat the parasites as the vet advises, then check copper and species on the supplement label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Does the range replace a selenium injection?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>No. An animal nutrition supplements supplier in Belgium should refer selenium cases to the vet, who decides on testing, form and dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How long should a recovery product be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Belgium, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Belgium, we plan every delivery so your stock reaches you on time.</p>
+                        <p>For the number of days on the label or set by your vet. Stop when the animal eats normally and review it if progress is slow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a veterinary wholesaler place an order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Belgium, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, with an authorised importer. Contact us as an animal nutrition supplements exporter in Belgium and list the products you want to review.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "Can iron be given to a pale sheep straight away?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "First find the cause with a dung or blood test. Treat the parasites as the vet advises, then check copper and species on the supplement label."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Does the range replace a selenium injection?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "No. An animal nutrition supplements supplier in Belgium should refer selenium cases to the vet, who decides on testing, form and dose."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How long should a recovery product be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Belgium, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Belgium, we plan every delivery so your stock reaches you on time."
+        "text": "For the number of days on the label or set by your vet. Stop when the animal eats normally and review it if progress is slow."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a veterinary wholesaler place an order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Belgium, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, with an authorised importer. Contact us as an animal nutrition supplements exporter in Belgium and list the products you want to review."
       }
     }
   ]

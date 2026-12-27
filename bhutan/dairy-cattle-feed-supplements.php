@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Bhutan | Varah";
-  $description = "Looking for dairy cattle feed supplements in Bhutan? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Bhutan | Varah";
+  $description = "Dairy cattle feed supplements for Bhutan milk cooperatives, vets and importers from Varah Healthcare, India: energy, udder, calving and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Bhutan,Dairy Cattle Feed Supplements supplier in Bhutan,Dairy Cattle Feed Supplements exporter in Bhutan,Third party manufacturing of dairy cattle feed supplements in Bhutan,Private label dairy cattle feed supplements in Bhutan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bhutan - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Bhutan - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bhutan - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Bhutan</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Energy, Udder, Uterine and Breeding Support for Two-Cow and Ten-Cow Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Bhutan, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>Fresh milk, butter and datshi cheese are everyday foods in Bhutan, and much of the supply comes from families with only a handful of cows. Feed bought for those cows must earn its cost. For milk cooperatives, vets, farm shops and importers searching for a dairy cattle feed supplements manufacturer in Bhutan, VARAH HEALTHCARE supplies energy, udder, uterine, calving and breeding products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For cooperatives, collection points and family dairies</li>
+                            <li><i class="fas fa-check"></i> For Jersey crosses, other improved cows and local cattle</li>
+                            <li><i class="fas fa-check"></i> For fresh cows, breeding, the dry period and lean months</li>
+                            <li><i class="fas fa-check"></i> Used beside forage planning and veterinary care</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bhutan - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Bhutan - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">What Limits Milk on Small Dairies</h2>
+                    <p class="vpro-science-desc">Check these before buying an additive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Bhutan starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Forage Quality</h3>
+                                <p>Overgrown grass fills the cow but supplies little energy or protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Water</h3>
+                                <p>A milking cow drinks heavily, and a dry bucket lowers intake the same day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Calving Interval</h3>
+                                <p>Every extra month without a calf reduces the milk sold over her lifetime.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Work Out the Return<br>on Each Purchase</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Use one cow as the example.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Record her morning and evening milk for seven days.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Change</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Adjust a single part of the feeding and note the cost.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Continue only if milk, condition or breeding improves enough.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Bhutan depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Bhutan, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Dairy herds in Bhutan perform best when daily feeding is backed by the right minerals. That is why buyers often add our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for better conception rates and our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for quick calcium support during peak lactation.</p>
+                <h2>Dairy Nutrition Where Every Cow Counts</h2>
+                <p>In a herd of three, one poor lactation removes a third of the income. That is why a dairy cattle feed supplements manufacturer in Bhutan's market has to think in single cows and household budgets. Start with the calving date of each animal. The first hundred days strongly influence the whole lactation, and they are also the time when a cow uses her own body reserves because appetite rises more slowly than milk.</p>
+                <p>Forage sets the ceiling. In the warm south, tall grasses such as Napier grow fast and should be cut while leafy. In cooler valleys, temperate grass with clover gives better feed for a shorter season. Straw has a place as a source of fibre, but a milking cow given mainly straw needs protein and energy from other feeds.</p>
+                <p>Bought concentrate is costly after a long road journey, so it should go to the animals that can use it. Fresh cows and higher yielders come first, while a cow late in lactation needs less. Weigh the amount, split it over two or more feeds and keep it dry. Sudden increases can cause rumen acidosis.</p>
+                <p>Energy products and bypass fat are meant for cows whose intake cannot cover their yield. For a good crossbred that is losing condition after calving, they can be useful for a limited period, provided forage and protein are in order. We make no promise of extra litres from any product.</p>
+                <p>Long gaps between calves are common where heats are missed. Tethered cows show less activity, so watch for heat calmly twice a day. Discharge, a retained afterbirth or several failed services need a veterinarian. Uterine and breeding supplements belong beside that examination and cannot replace it.</p>
+                <p>Milk for cheese and butter still has to be clean milk. Wash and dry the teats, look at the first strips, milk with dry hands and keep cans covered. Clots, a hard quarter or fever call for testing and treatment by a vet. The udder product in our list is a feed supplement and does not treat mastitis.</p>
+                <p>Daily minerals are set out under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, products for the days around calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen items under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements give the clearest result when a cooperative chooses two or three and teaches members how to use them.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bhutan</li>
+                    <li><i class="fas fa-check-circle"></i> Products arranged by stage of lactation</li>
+                    <li><i class="fas fa-check-circle"></i> Energy and bypass fat options</li>
+                    <li><i class="fas fa-check-circle"></i> Udder and uterine feed support</li>
+                    <li><i class="fas fa-check-circle"></i> Composition available for your adviser</li>
+                    <li><i class="fas fa-check-circle"></i> Made in ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Bhutan</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Bhutan. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Bhutan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>A cooperative can send its member count, average yield and the months when milk falls. From that, a dairy cattle feed supplements supplier in Bhutan can suggest what belongs in regular stock and what should be ordered for named cows only.</p>
+                <p>Feeding advice travels best with the milk. Dairy cattle feed supplements can be explained at the collection point.</p>
+                <p>Related pages for milk producers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Bhutan, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Cooperatives that sell inputs to members can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +239,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Bhutan</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Bhutan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Bhutan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Ask your importer whether ingredients of animal origin raise questions for cattle feed. When you contact a dairy cattle feed supplements exporter in Bhutan, request the source of fats and proteins together with the price.</p>
+                <p>The order of work, from sample to truck, is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Tell us about your cows and milk volume. <a href="../contact-us.php" title="Contact Us">Use the enquiry form</a> or ring +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +257,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Which cow should receive concentrate first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Give priority to the cow that calved recently and still milks well. Late-lactation cows in good condition can manage with less, as long as forage is adequate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>Do these products treat mastitis?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>No. A swollen quarter or clots in milk need a veterinarian. The udder item is a feed supplement for general support.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is bypass fat worthwhile for local cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bhutan, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Bhutan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>It rarely is at low yields. A dairy cattle feed supplements supplier in Bhutan should recommend better forage and minerals before fat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>Can a cooperative place one joint order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, with an authorised importer named on the papers. Contact us as a dairy cattle feed supplements exporter in Bhutan and include the total quantity for all members.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +306,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Which cow should receive concentrate first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Give priority to the cow that calved recently and still milks well. Late-lactation cows in good condition can manage with less, as long as forage is adequate."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "Do these products treat mastitis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "No. A swollen quarter or clots in milk need a veterinarian. The udder item is a feed supplement for general support."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is bypass fat worthwhile for local cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bhutan, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Bhutan, we plan every delivery so your stock reaches you on time."
+        "text": "It rarely is at low yields. A dairy cattle feed supplements supplier in Bhutan should recommend better forage and minerals before fat."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "Can a cooperative place one joint order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, with an authorised importer named on the papers. Contact us as a dairy cattle feed supplements exporter in Bhutan and include the total quantity for all members."
       }
     }
   ]

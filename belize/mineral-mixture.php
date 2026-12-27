@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Belize | Varah";
-  $description = "Looking for mineral mixture in Belize? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Belize | Varah Healthcare";
+  $description = "Mineral mixture from India for Belize cattle ranches, dairies, goat keepers and importers: calcium, phosphorus, zinc and vitamins by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Belize,Mineral Mixture supplier in Belize,Mineral Mixture exporter in Belize,Third party manufacturing of mineral mixture in Belize,Private label mineral mixture in Belize";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Belize - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Belize - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Belize - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Belize</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle on Tropical Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Belize, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Tropical grass can look plentiful and still leave cattle short of minerals. Leached soils in wet areas and limestone soils in the north create different gaps, which a test can help to identify. For ranches, dairies, feed mills and importers that need a mineral mixture manufacturer in Belize, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a ruminant product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For beef cows, dairy cows, calves and goats</li>
+                            <li><i class="fas fa-check"></i> For sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> For daily use with pasture, fodder or concentrate</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Belize - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Belize - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Reasons Minerals Run Short</h2>
+                    <p class="vpro-science-desc">Soil, season and feeding method all play a part.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Belize starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Heavy Rain</h3>
+                                <p>Years of leaching can leave soils and grass low in several minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Limestone Ground</h3>
+                                <p>High soil pH can hold back phosphorus and zinc from the plant.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Uncovered Trough</h3>
+                                <p>Rain dissolves salt, hardens the mineral and lowers intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Set Up a<br>Mineral Point</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A good trough matters as much as a good formula.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Cover</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Build a simple roof that keeps out rain from the side.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Position</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Choose firm ground where all cattle pass during the day.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Refill</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Top up small amounts often and remove hard lumps.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Belize increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Belize, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Many distributors in Belize offer our mineral range together with our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving farmers one complete solution for herd health and productivity.</p>
+                <h2>Daily Minerals for Pasture and Dairy Herds</h2>
+                <p>White salt is sometimes the only supplement on a ranch. It supplies sodium, which cattle need, but no phosphorus or zinc. When you speak with a mineral mixture manufacturer in Belize, ask for the declared content per kilogram and the daily amount per head. These two figures allow a fair comparison with any other bag.</p>
+                <p>The listed content of the Varah product is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, together with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 g a day, while calves, sheep and goats receive 20 to 25 g. A nutritionist may change these amounts after looking at the full ration.</p>
+                <p>Phosphorus is important for growth, fertility and milk. Low intake may show as rough coats, chewing of bones or wood, and cows that take long to conceive again. These signs have other causes too, including lack of energy and parasites. Forage analysis or blood tests ordered by a vet give a firmer answer than appearance alone.</p>
+                <p>Feeding by hand in concentrate gives the most even intake and suits dairies. On open pasture, mineral is commonly offered with salt in a covered trough. Record how much disappears each week and divide it by the number of adult cattle. Low use may mean a poor location or caked product. Very high use calls for a check of the salt level and the grass.</p>
+                <p>Two groups need extra care. Cows in the last weeks before calving can be harmed by calcium-rich minerals, because these may raise the risk of milk fever. In sheep, copper builds up over months and can become poisonous. Ask a veterinarian to review both rations. The mixture is made for ruminants and must not be given to chickens, whose needs differ.</p>
+                <p>Humidity turns open mineral into a solid block. Keep bags on pallets, roll the liner closed and choose a size that lasts two or three weeks after opening. Discard mineral that smells sour or has collected dirt.</p>
+                <p>Related support is listed under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the rumen, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. Mineral mixture fed steadily through both seasons does more for a herd than large amounts offered now and then.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Belize</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium and 12.75% phosphorus</li>
+                    <li><i class="fas fa-check-circle"></i> 9000 mg zinc in each kilogram</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus added</li>
+                    <li><i class="fas fa-check-circle"></i> 1 to 20 kg packs</li>
+                    <li><i class="fas fa-check-circle"></i> Tested, coded and sealed</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Belize</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Belize. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Belize means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Provide the head count by age, the pasture area, the current salt or mineral and any test results. A mineral mixture supplier in Belize can calculate a monthly quantity from them.</p>
+                <p>Buyers for a store should stock at least two sizes. Mineral mixture in a small pack suits goat keepers and family cows, while ranches want bags that fill a trough without many trips.</p>
+                <p>Rotate stock by date, particularly before the wet months.</p>
+                <p>Complementary products:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Belize, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Belize</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Belize for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Belize keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The authority may ask for the source of calcium and phosphorus or for further tests. Raise these points with a mineral mixture exporter in Belize before the order is confirmed, so that both sides know which papers can be supplied.</p>
+                <p>Sea freight and packing are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a quantity estimate, <a href="../contact-us.php" title="Contact Us">send your head count</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Is common salt enough for cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>No. Salt provides sodium and chloride, but phosphorus, zinc and other minerals have to come from forage, feed or a suitable mineral.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>How much do 100 adult cattle need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>At 40 to 50 g each per day, about 120 to 150 kg. A mineral mixture supplier in Belize will adjust this for calves and for the rest of the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can the mixture be fed right before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Belize, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Belize, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Often it is unsuitable then because of its calcium content. Ask your vet for a dry-cow mineral and return to the mixture after calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a special formula be made for our area?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Belize, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, it can be developed from forage or soil results. Contact us as a mineral mixture exporter in Belize with the analysis and expected volume.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Is common salt enough for cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "No. Salt provides sodium and chloride, but phosphorus, zinc and other minerals have to come from forage, feed or a suitable mineral."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "How much do 100 adult cattle need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "At 40 to 50 g each per day, about 120 to 150 kg. A mineral mixture supplier in Belize will adjust this for calves and for the rest of the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can the mixture be fed right before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Belize, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Belize, we plan every delivery so your stock reaches you on time."
+        "text": "Often it is unsuitable then because of its calcium content. Ask your vet for a dry-cow mineral and return to the mixture after calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a special formula be made for our area?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Belize, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, it can be developed from forage or soil results. Contact us as a mineral mixture exporter in Belize with the analysis and expected volume."
       }
     }
   ]

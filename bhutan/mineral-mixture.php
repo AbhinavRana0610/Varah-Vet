@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Bhutan | Varah";
-  $description = "Looking for mineral mixture in Bhutan? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Bhutan | Varah Healthcare";
+  $description = "Mineral mixture from India for cattle, goats and sheep in Bhutan. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins in 1 to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Bhutan,Mineral Mixture supplier in Bhutan,Mineral Mixture exporter in Bhutan,Third party manufacturing of mineral mixture in Bhutan,Private label mineral mixture in Bhutan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bhutan - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Bhutan - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bhutan - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bhutan</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Daily Calcium, Phosphorus, Zinc and Vitamins for Household and Dairy Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Bhutan, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Salt is given to livestock across the Himalaya, and animals come eagerly to lick it. Salt supplies sodium and chloride, but it does not supply the calcium, phosphorus or zinc that growing and milking animals need. For dairies, farm shops, cooperatives and importers that need a mineral mixture manufacturer in Bhutan, VARAH HEALTHCARE makes a ruminant product in India with vitamins and lactobacillus.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves and goats, and for sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
+                            <li><i class="fas fa-check"></i> For ruminants only, never for poultry</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bhutan - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Bhutan - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What a Daily Amount Contains</h2>
+                    <p class="vpro-science-desc">Figures for 50 grams of the standard mixture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Bhutan starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Calcium</h3>
+                                <p>About 12.75 grams, used for milk, bone and muscle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Phosphorus</h3>
+                                <p>About 6.4 grams, linked to appetite, growth and breeding.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Zinc</h3>
+                                <p>About 450 mg, important for skin, hooves and healing.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Measure Once,<br>Feed Every Day</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Regular use counts more than large amounts.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Find a spoon or cup that holds the right number of grams.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Stir it into damp bran or concentrate for each animal.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Date</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Write the opening day on the pack and see how long it lasts.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Bhutan increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Bhutan, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Minerals work best with the right support. Along with this product, buyers in Bhutan choose our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> to keep the whole herd healthy.</p>
+                <h2>Daily Minerals for Bhutan's Cattle, Goats and Sheep</h2>
+                <p>Many keepers believe that salt covers all mineral needs, so this is the first point to explain. A mineral mixture manufacturer in Bhutan's market offers something different: a measured source of calcium, phosphorus and zinc. Salt can still be given separately, according to the ration and with water always available. The two should not be exchanged for each other.</p>
+                <p>Feeds bring different minerals. Straw and mature grass are poor in phosphorus, bran is rich in it, and legumes or many tree leaves supply calcium. A cow that eats bran every day may need a different balance from one that lives on forest grazing. Soil also varies greatly between valleys. A laboratory test of forage is the best guide.</p>
+                <p>The composition is 25.5% calcium and 12.75% phosphorus, with 9000 mg zinc in each kilogram, plus vitamins and lactobacillus. As a general guide, adult cattle get 40 to 50 grams a day. Calves, goats and sheep get 20 to 25 grams. An adviser may change this if concentrate or another mineral already supplies part of the need.</p>
+                <p>Working out the pack is simple. Three adult cows at 50 grams use 150 grams a day, so a 5 kg pack lasts about 33 days. Eight goats at 25 grams use 200 grams, and the same pack lasts 25 days. If it runs out much sooner, check the measure.</p>
+                <p>Signs of shortage develop slowly. Rough hair, weak heats, chewing of wood or bones, cracked hooves and poor growth may all have a mineral element, though worms and hunger look much the same. Results should be expected over months, not days. Animals should never have access to old bones, which can carry botulism, and a vet should examine those that stay thin.</p>
+                <p>Some animals need special attention. Cows in the last weeks before calving often do better on a different mineral, since a calcium-rich one can raise the risk of milk fever. For sheep, compare total copper from all feeds before starting. Yaks and their crosses should receive the product only where the label names them, or on a veterinarian's instruction.</p>
+                <p>Wider feeding questions are answered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while calving cases belong with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is a daily item, and its value lies in steady use, a correct measure and a dry, closed pack.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bhutan</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium and 12.75% phosphorus</li>
+                    <li><i class="fas fa-check-circle"></i> 9000 mg zinc in each kg</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus included</li>
+                    <li><i class="fas fa-check-circle"></i> 1 kg to 20 kg pack choice</li>
+                    <li><i class="fas fa-check-circle"></i> Custom blends open to discussion</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bhutan</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Bhutan. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Bhutan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Let us have the number of adults, calves and small ruminants in your area. A mineral mixture supplier in Bhutan can turn those figures into a monthly quantity and a sensible mix of pack sizes.</p>
+                <p>Cooperatives may collect forage or soil results from their members. Mineral mixture can then be compared with a custom blend if tests show the same gap on many farms.</p>
+                <p>Other products for ruminant keepers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For risk cows around calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Bhutan, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Groups with steady demand may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals in packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +251,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bhutan</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Bhutan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Bhutan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Powder is simple to transport if it stays dry. When asking a mineral mixture exporter in Bhutan for a price, state the pack weight as well as the tonnage, because small packs need more cartons and more time to load.</p>
+                <p>The route and the importer's tasks are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export information page</a>.</p>
+                <p>Want help with a monthly quantity? <a href="../contact-us.php" title="Contact Us">Send your herd numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +269,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Is salt enough for cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>No. Salt gives sodium and chloride only. Calcium, phosphorus, zinc and other elements must come from feed or a mineral product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>How long does a 5 kg pack last?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>For three adult cows at 50 grams each, about 33 days. For one cow at the same rate, about 100 days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>May sheep have this mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bhutan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Bhutan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Check copper in the whole ration first. A mineral mixture supplier in Bhutan can provide the composition for that comparison.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you make a blend for one region?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, a custom formula can be discussed when test results support it. Contact us as a mineral mixture exporter in Bhutan and attach the results.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +318,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Is salt enough for cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "No. Salt gives sodium and chloride only. Calcium, phosphorus, zinc and other elements must come from feed or a mineral product."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "How long does a 5 kg pack last?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "For three adult cows at 50 grams each, about 33 days. For one cow at the same rate, about 100 days."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "May sheep have this mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bhutan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Bhutan, we plan every delivery so your stock reaches you on time."
+        "text": "Check copper in the whole ration first. A mineral mixture supplier in Bhutan can provide the composition for that comparison."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you make a blend for one region?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, a custom formula can be discussed when test results support it. Contact us as a mineral mixture exporter in Bhutan and attach the results."
       }
     }
   ]

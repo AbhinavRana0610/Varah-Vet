@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer BT | Varah";
-  $description = "Looking for private label animal feed supplements in Bhutan? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement in Bhutan | Varah";
+  $description = "Private label animal feed supplement manufacturer in Bhutan: Varah Healthcare, India, handles formulas, samples, batch tests and packing for your brand.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Bhutan,Private Label Animal Feed Supplements supplier in Bhutan,Private Label Animal Feed Supplements exporter in Bhutan,Third party manufacturing of private label animal feed supplements in Bhutan,Private label private label animal feed supplements in Bhutan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bhutan - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Bhutan - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bhutan - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Bhutan</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Bhutan</h1>
+                    <p class="vpro-product-subtitle">Your Brand on Minerals, Dairy Products and Poultry Vitamins Made in India</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Bhutan, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>Bhutanese farmers usually buy from people they know, such as the shop at the bus stand, the milk cooperative or the pullet dealer. That trust can support a modest own brand. For businesses that need a private label animal feed supplement manufacturer in Bhutan, VARAH HEALTHCARE develops or adapts formulas, prepares samples, tests each batch and packs finished goods in India under the buyer's name.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For wholesalers, cooperatives, pullet dealers and vets</li>
+                            <li><i class="fas fa-check"></i> Ready formulas or a composition made to your brief</li>
+                            <li><i class="fas fa-check"></i> Samples for approval ahead of production</li>
+                            <li><i class="fas fa-check"></i> Brand rights and local permission stay with you</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bhutan - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Bhutan - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Three Figures That Decide an Own Brand</h2>
+                    <p class="vpro-science-desc">Work them out before design begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Bhutan starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Yearly Sales</h3>
+                                <p>Count packs you could sell in twelve months, using past records.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Minimum Run</h3>
+                                <p>Compare that count with the minimum quantity in the quotation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Shelf Life</h3>
+                                <p>Make sure the whole run can be sold well before it expires.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>From Brief<br>to Finished Pack</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Settle each point before moving to the next.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Brief</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          State animal, purpose, format, pack weight and target quantity.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Approval</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Review the sample, composition and label text with your importer.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Manufacture</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          The batch is mixed, tested, filled, sealed and coded.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Bhutan are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Bhutan, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Your own-brand range in Bhutan does not have to stop at feed supplements. You can include our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and mineral support, and when you are ready to grow abroad, our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service handles international supply.</p>
+                <h2>Creating a Brand That Fits a Small Market</h2>
+                <p>The first question is volume. A private label animal feed supplement manufacturer in Bhutan's market will quote a minimum quantity, since printed packs and a separate production run have fixed costs. Bhutan's farming population is small and scattered, so the honest answer may be one product and one pack size.</p>
+                <p>Next comes the reason to exist. A buyer may want a pack light enough to carry uphill, directions a whole household can follow or a composition adjusted to local fodder. Write that reason in one sentence. If it only says that the logo will be different, the shop may do better by selling an existing product and saving the cost of artwork.</p>
+                <p>The label has to work for readers of different ages and languages. English and Dzongkha are both used, and some customers rely on drawings. Show the animal, the measure and the number of measures a day. The importer confirms which languages and statements are required. Your own reader should approve the translation, because we can print only what has been supplied and signed off.</p>
+                <p>Claims need restraint. Words such as pure, natural or organic look attractive on the front of a pack, and it is tempting to add them for that reason alone. Varah Healthcare does not offer these products as certified organic, so the label must not suggest it. Statements about treating disease can also change how the authority classifies the item.</p>
+                <p>Packaging should be chosen for the worst week of the year. Humid air in the foothills softens thin cartons and clumps powder, while loads on hill roads shake for hours. A lined bag, a tub with a firm lid or a bottle with an inner seal may each be right for a different product. Leave a filled sample closed in a damp store for some weeks and inspect it.</p>
+                <p>Keep ownership and duties in one agreement. The buyer owns the brand name, checks that it is free to use and arranges any registration of the product with the importer. We manufacture to the approved formula, test the batch and mark each pack with its code.</p>
+                <p>Suitable starting points are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, selected <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and early vitamins from <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. A private label animal feed supplement earns its place when customers ask for it again by name, and repeat sales should guide the second product.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bhutan</li>
+                    <li><i class="fas fa-check-circle"></i> Standard and custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples before full production</li>
+                    <li><i class="fas fa-check-circle"></i> Label content support</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> Costs and timeline in writing</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,19 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Bhutan</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Bhutan move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Bhutan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Bhutan</h2>
+                <p>A useful brief fits on one page. Give a private label animal feed supplement supplier in Bhutan the species, purpose, format, pack weight, yearly quantity and importer, and attach any label you admire.</p>
+                <p>Cooperatives should name one person to collect comments and sign the proof. A private label animal feed supplement is delayed most often by late changes from several people.</p>
+                <p>Product groups suited to an own label:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy groups.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary shops.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Bhutan, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Those who are not ready for a brand can begin with <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the existing range</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Bhutan</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Bhutan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Bhutan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Bhutan</h2>
+                <p>Permission may be tied to the brand, the maker and the exact formula. Speak to your importer before asking a private label animal feed supplement exporter in Bhutan to print packs.</p>
+                <p>Transport and papers are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for overland orders</a>.</p>
+                <p>Ready to describe your product? <a href="../contact-us.php" title="Contact Us">Share your brief</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>What is the minimum order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>It depends on the formula, pack and printing. The figure is stated in the written quotation, so it can be compared with your yearly sales.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>Can the pack say organic?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>No, because we do not offer these products as certified organic. A plain nutritional description is safer and clearer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Who approves the Dzongkha text?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bhutan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Bhutan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>You and your importer do. A private label animal feed supplement supplier in Bhutan prints the wording that has been checked and signed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>How long does development take?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It depends on samples, artwork and local permission. Contact us as a private label animal feed supplement exporter in Bhutan and the quotation will include a production timeline.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "What is the minimum order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "It depends on the formula, pack and printing. The figure is stated in the written quotation, so it can be compared with your yearly sales."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "Can the pack say organic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "No, because we do not offer these products as certified organic. A plain nutritional description is safer and clearer."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Who approves the Dzongkha text?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bhutan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Bhutan, we plan every delivery so your stock reaches you on time."
+        "text": "You and your importer do. A private label animal feed supplement supplier in Bhutan prints the wording that has been checked and signed."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "How long does development take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It depends on samples, artwork and local permission. Contact us as a private label animal feed supplement exporter in Bhutan and the quotation will include a production timeline."
       }
     }
   ]

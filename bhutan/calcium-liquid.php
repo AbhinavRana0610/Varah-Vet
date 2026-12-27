@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Bhutan | Varah";
-  $description = "Looking for calcium liquid in Bhutan? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Bhutan | Varah Healthcare";
+  $description = "Calcium liquid from India for Bhutan dairies, egg farms, vets and importers. Varah Healthcare makes Calcium Gold and Calcium Xtrapower in several sizes.";
   $keyword = "Calcium Liquid manufacturer in Bhutan,Calcium Liquid supplier in Bhutan,Calcium Liquid exporter in Bhutan,Third party manufacturing of calcium liquid in Bhutan,Private label calcium liquid in Bhutan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Bhutan - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Bhutan - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Bhutan - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Bhutan</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Two Oral Strengths for Selected Dairy Cows and for Layers Named on the Label</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Bhutan, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>The day a cow calves is also the day her need for calcium jumps. Most cows adjust within a short time, while older and better milkers sometimes cannot. For vets, dairies, egg farms and importers that need a calcium liquid manufacturer in Bhutan, VARAH HEALTHCARE makes Calcium Gold and Calcium Xtrapower in India, both with phosphorus, vitamin D3, vitamin B12 and the herbs Shatavari and Jivanti.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For dairy cows selected with a veterinarian</li>
+                            <li><i class="fas fa-check"></i> For laying birds where the label includes them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in every 100 ml</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Bhutan - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Bhutan - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Choosing Between the Two Liquids</h2>
+                    <p class="vpro-science-desc">Strength, herd size and storage guide the choice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Bhutan starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Calcium Gold</h3>
+                                <p>Holds 6000 mg calcium per 100 ml, so less volume carries the same calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Calcium Xtrapower</h3>
+                                <p>Holds 3000 mg per 100 ml and comes in larger cans for groups.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Pack Size</h3>
+                                <p>A one-cow household should not open a 20 litre can.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Prepare in the Last<br>Weeks of Pregnancy</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Do this while the cow is still dry.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Find out her age, past milk fever and expected calving date.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Agree the dry cow feed and mineral with an adviser.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Arrange</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Save the vet's number and prepare a clean, dry calving place.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Bhutan rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Bhutan, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>For complete care of high-yielding cows in Bhutan, buyers pair this product with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> during lactation and a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to keep calcium and phosphorus in the right balance.</p>
+                <h2>Oral Calcium in Its Proper Place</h2>
+                <p>Milk fever is a failure to move calcium into the blood fast enough, and it is often seen in Jersey types from the third calving onward. A buyer dealing with a calcium liquid manufacturer in Bhutan's market should understand that point first. Feeding large amounts of calcium throughout the dry period can make the problem worse, because the cow stops drawing on her bones.</p>
+                <p>A ten-litre cow puts roughly twelve grams of calcium into her milk each day. One hundred millilitres of Calcium Gold contains six grams and the same volume of Calcium Xtrapower contains three. The liquid therefore adds to the ration of a cow that is eating. It is not a substitute for the injection a vet may give in an emergency.</p>
+                <p>Read the cow before opening the bottle. She should be standing, alert and able to swallow. Keep her head level, place the liquid at the side of the mouth and allow pauses. Coughing means stop. A cow that is lying down, limp or bloated receives nothing by mouth, since fluid may run into her lungs. She needs a veterinarian without delay.</p>
+                <p>Remote farms should plan for the time a vet needs to arrive. While waiting, prop the cow on her breastbone, turn her hips from one side to the other at intervals and shield her from cold ground with straw. Keep people from forcing her to rise on a slippery slope.</p>
+                <p>Laying hens have a different need. A hen in full lay uses around four grams of calcium daily, mostly from her feed and coarse limestone. If shells turn thin, check the feed and flock health first. Liquid calcium may be used in water for a short period where the label names layers, with fresh solution mixed every day.</p>
+                <p>Cold and heat both affect handling. Liquids become thick in an unheated winter store, so let the closed bottle reach room temperature and shake it before measuring. In the south, keep it in the shade. The importer should also have the herbal ingredients, vitamin levels and claims examined before the product is offered for sale.</p>
+                <p>For the rest of the year, daily supply comes from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and the wider ration described with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Egg producers will find shell topics in <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should be kept for animals with a known need.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bhutan</li>
+                    <li><i class="fas fa-check-circle"></i> Calcium Gold at 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Calcium Xtrapower at 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin D3, B12 and phosphorus included</li>
+                    <li><i class="fas fa-check-circle"></i> Shatavari and Jivanti in both products</li>
+                    <li><i class="fas fa-check-circle"></i> Sizes from 500 ml up to 20 litres</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Bhutan</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Bhutan. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Bhutan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Let us know how many cows calve each month and whether they belong to one farm or many. A calcium liquid supplier in Bhutan can then balance small bottles against larger cans.</p>
+                <p>Agro-vet counters can hand out a short warning with every bottle, saying that a cow lying down must not be drenched. Calcium liquid should be sold with that advice every time.</p>
+                <p>Products used around calving and lay:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Bhutan, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dairy suppliers may add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +251,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Bhutan</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Bhutan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Bhutan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Liquids are heavy, and freight is paid by weight or space. A calcium liquid exporter in Bhutan should quote each size separately, so that you can compare the cost of calcium delivered and not only the price of a bottle.</p>
+                <p>Handling on the road is discussed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the overland supply page</a>.</p>
+                <p>Which strength suits your customers? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +269,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Why are there two calcium products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>They offer two strengths. Gold holds 6000 mg calcium per 100 ml, twice the 3000 mg in Xtrapower.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>Should dry cows receive calcium every day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>Not as a routine. Too much calcium before calving can raise the risk of milk fever, so ask a vet about the dry cow ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What if the cow cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bhutan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Bhutan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Call a veterinarian and give nothing by mouth. A calcium liquid supplier in Bhutan should repeat this warning to every buyer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can we order mixed sizes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, sizes can be combined in one enquiry. Contact us as a calcium liquid exporter in Bhutan with the number of bottles and cans.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +318,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Why are there two calcium products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "They offer two strengths. Gold holds 6000 mg calcium per 100 ml, twice the 3000 mg in Xtrapower."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "Should dry cows receive calcium every day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "Not as a routine. Too much calcium before calving can raise the risk of milk fever, so ask a vet about the dry cow ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What if the cow cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bhutan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Bhutan, we plan every delivery so your stock reaches you on time."
+        "text": "Call a veterinarian and give nothing by mouth. A calcium liquid supplier in Bhutan should repeat this warning to every buyer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can we order mixed sizes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Bhutan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, sizes can be combined in one enquiry. Contact us as a calcium liquid exporter in Bhutan with the number of bottles and cans."
       }
     }
   ]
