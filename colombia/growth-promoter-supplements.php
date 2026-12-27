@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Colombia | Varah";
-  $description = "Looking for growth promoter supplements in Colombia? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Colombia | Varah";
+  $description = "Growth promoter supplements for Colombia: a nutrient liquid for poultry and herbal Calf Expert for calves, made in India by Varah Healthcare.";
   $keyword = "Growth Promoter Supplements manufacturer in Colombia,Growth Promoter Supplements supplier in Colombia,Growth Promoter Supplements exporter in Colombia,Third party manufacturing of growth promoter supplements in Colombia,Private label growth promoter supplements in Colombia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Colombia - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Colombia - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Colombia - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Colombia</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">A Poultry Nutrient Liquid and a Separate Herbal Product for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Colombia, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>Broiler growers count progress in days, while a calf needs many months to show how well it was reared. The two therefore need different products. For poultry farms, calf rearers, vets, dealers and importers that need a growth promoter supplements manufacturer in Colombia, VARAH HEALTHCARE offers a poultry nutrient liquid and Calf Expert, with no antibiotic or hormone listed in either formula.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Nutrient liquid for poultry only</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, in 500 ml and 1 litre</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either product</li>
+                            <li><i class="fas fa-check"></i> Product name and claims checked by the importer</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Colombia - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Colombia - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Each Product Contains</h2>
+                    <p class="vpro-science-desc">Composition decides the species.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Colombia starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Liquid for Birds</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Calf Expert</h3>
+                                <p>Herbs with vitamins and minerals for young cattle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Shared Principle</h3>
+                                <p>Both add nutrients to a sound diet and replace none of it.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Set Up Growth<br>on the Farm</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The basics produce most of the gain.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Begin Well</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Provide colostrum for calves and warm housing for chicks.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Feed Enough</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Match milk, starter or compound feed to age and weight.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Track Weight</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Use a scale or girth tape at fixed intervals.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Colombia are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Colombia, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Many distributors in Colombia stock our growth range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, so they can serve both poultry farms and livestock owners from one supplier.</p>
+                <h2>Rearing Calves and Broilers With Realistic Aims</h2>
+                <p>The word promoter raises expectations, so the explanation has to be honest. A growth promoter supplements manufacturer in Colombia's market should say what is in the bottle and what it cannot do. Our items supply nutrients. Neither formula lists hormones or antibiotics, and neither product can make up for weak stock, poor feed or disease.</p>
+                <p>In dual-purpose herds, the calf and the milk buyer compete for the same milk. Calves that receive too little fall behind early and stay small. Leaving enough milk in the udder, offering clean water and giving access to good leafy forage are the first measures. Calf Expert can be considered afterwards, at the labelled amount.</p>
+                <p>Specialised dairies usually rear calves away from the cow. There, the essentials are prompt, clean colostrum, a disinfected navel, dry bedding and buckets washed after every meal. Starter should be offered from the first week and replaced daily. Weaning is safer when the calf eats starter steadily than when it simply reaches a certain age.</p>
+                <p>Diarrhoea is a frequent reason for poor early growth. A calf with sunken eyes or no appetite needs fluids and a veterinarian, not a growth product. Ticks and worms take their share later, once calves graze. Control plans should be made with local advice, because the pressure differs between cool and warm areas.</p>
+                <p>Broilers have a short life in which every lost day counts. Feed form, light, stocking density and house temperature should be right before a liquid is added. The poultry product may support birds after vaccination, a feed change or a hot spell. Give it for the labelled period and rinse the drinking lines afterwards.</p>
+                <p>Claims need the importer's approval before sale. Names that suggest a medicine or hormone may be unsuitable, and a neutral title such as nutritional liquid could be clearer. This decision should be made together with the Spanish label. Promises of a fixed daily gain should not appear on it.</p>
+                <p>Further reading includes <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding stage, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for growing birds and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for weaned cattle. Growth promoter supplements should be compared by weight, health and cost at the end of a set period.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Colombia</li>
+                    <li><i class="fas fa-check-circle"></i> Amino acids and vitamins for poultry</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert for calves</li>
+                    <li><i class="fas fa-check-circle"></i> Two products with separate labels</li>
+                    <li><i class="fas fa-check-circle"></i> No antibiotics or hormones listed</li>
+                    <li><i class="fas fa-check-circle"></i> Made in ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Colombia</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Colombia. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Colombia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Name the species first, then the age, number of animals and present feed. A growth promoter supplements supplier in Colombia can then send the correct composition sheet.</p>
+                <p>Shops should place the poultry liquid and the calf product in different sections. Growth promoter supplements for different species are easily exchanged by mistake.</p>
+                <p>Discard mixed water that remains at the end of the day.</p>
+                <p>Suitable next steps by age:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Colombia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>A neutral product name can be developed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Colombia</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Colombia for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Colombia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Because one liquid is for birds and the other for calves, each needs its own import review. Ask a growth promoter supplements exporter in Colombia for two separate files with composition and label content.</p>
+                <p>For the general procedure, open <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Say which animals you rear through <a href="../contact-us.php" title="Contact Us">our enquiry form</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Can the poultry liquid be given to calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>No. It is made for poultry only. Calf Expert is the separate product for calves and has its own directions.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Do the formulas contain antibiotics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>No antibiotics or hormones are listed in either product. Medicines should come only from a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What growth increase can we expect?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Colombia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Colombia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>We promise no figure. A growth promoter supplements supplier in Colombia should advise weighing a comparable group without the product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Which sizes does Calf Expert come in?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Colombia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It comes in 500 ml and 1 litre. Contact us as a growth promoter supplements exporter in Colombia for the label content.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Can the poultry liquid be given to calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "No. It is made for poultry only. Calf Expert is the separate product for calves and has its own directions."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Do the formulas contain antibiotics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "No antibiotics or hormones are listed in either product. Medicines should come only from a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What growth increase can we expect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Colombia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Colombia, we plan every delivery so your stock reaches you on time."
+        "text": "We promise no figure. A growth promoter supplements supplier in Colombia should advise weighing a comparable group without the product."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Which sizes does Calf Expert come in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Colombia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It comes in 500 ml and 1 litre. Contact us as a growth promoter supplements exporter in Colombia for the label content."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Colombia | Varah";
-  $description = "Looking for livestock feed supplements in Colombia? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Exporter in Colombia | Varah";
+  $description = "Livestock feed supplement range for Colombia cattle, sheep and goat farms: rumen, bloat, iron, bone and stress products made in India by Varah.";
   $keyword = "Livestock Feed Supplements manufacturer in Colombia,Livestock Feed Supplements supplier in Colombia,Livestock Feed Supplements exporter in Colombia,Third party manufacturing of livestock feed supplements in Colombia,Private label livestock feed supplements in Colombia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Colombia - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Colombia - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Colombia - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Colombia</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Colombia</h1>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron and Stress Support for Grazing Herds, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Colombia, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>Zebu and crossbred cattle graze wide areas of the eastern plains and the Caribbean lowlands, while goats and sheep use drier land with sparse vegetation. All of them must adapt when rain begins or stops. For farms, vets, dealers and importers that need a livestock feed supplement manufacturer in Colombia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For beef cattle, dual-purpose herds, sheep and goats</li>
+                            <li><i class="fas fa-check"></i> For tropical grass, shrubs, crop residues and by-products</li>
+                            <li><i class="fas fa-check"></i> For season changes, weaning and road transport</li>
+                            <li><i class="fas fa-check"></i> Separate products for rumen, bloat, iron and stress</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Colombia - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Colombia - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Pressure Points in Tropical Grazing</h2>
+                    <p class="vpro-science-desc">Each one calls for a different response.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Colombia starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Dry Months</h3>
+                                <p>Old grass is fibrous and low in protein, so intake drops.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>First Rains</h3>
+                                <p>Watery regrowth changes the rumen and may loosen dung.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Long Journeys</h3>
+                                <p>Heat, thirst and mixing with strange animals reduce appetite.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Keep the Rumen<br>Steady</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Gradual change protects animals and money.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Examine forage supply, water and dung before the season turns.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Blend</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Replace part of the old feed at a time over two to three weeks.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Weigh or score a sample group and correct the plan.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Colombia, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Colombia, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Many farms in Colombia keep both meat and milk animals, so buyers often order our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> along with this range to cover every animal in the herd.</p>
+                <h2>Feeding Grazing Animals Through Wet and Dry Months</h2>
+                <p>Cattle on tropical grass can stand in tall pasture and still be hungry for nutrients. A livestock feed supplement manufacturer in Colombia's market should explain why: as grass matures, fibre rises, protein falls and digestion slows. Better grazing rotation, conserved forage or a protein source addresses the main shortage. Rumen products come second and depend on that base.</p>
+                <p>Trees and shrubs are a real asset in warm regions. Leucaena and other forage shrubs can add protein and shade when they are planted with grass. Leucaena also contains mimosine, so animals should be introduced to it gradually and never kept on it alone. Local advice on suitable proportions is worth more than a general recipe.</p>
+                <p>Palm kernel cake, rice bran, molasses and cassava are used where they are produced nearby. Each has limits. Rice bran turns rancid in heat, and fresh bitter cassava can release cyanide unless it is processed correctly. Copper in palm kernel cake is a concern for sheep. Ask for an analysis and introduce one by-product at a time.</p>
+                <p>Hot afternoons are the wrong time to load cattle. Early departure, enough space, non-slip floors and water on arrival reduce weight loss and injuries. Long forage should be offered before concentrate. A stress product may support healthy animals for a few days if the label permits it. Animals that are lame, sick or close to calving should stay at home.</p>
+                <p>Goats in dry country select leaves that cattle ignore, yet they suffer when stocking is too high. Kids and milking does need the best forage. Hair sheep cope well with heat but remain sensitive to copper. Worm checks should be planned for the rainy months, when larvae survive more easily on pasture.</p>
+                <p>Bloat may follow a sudden move to lush legumes or finely ground grain. The 100 ml bloat product is intended for suitable mild cases under advice. A tight left flank with laboured breathing is an emergency, and waiting for a drench to work can cost the animal's life. Call a veterinarian without delay.</p>
+                <p>Farms with a steady diet may only need <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while weak animals should be assessed for <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Cows in milk have their own page at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement does its job when it helps animals through a planned change and is then withdrawn.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Colombia</li>
+                    <li><i class="fas fa-check-circle"></i> For cattle, sheep and goats</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen and appetite products</li>
+                    <li><i class="fas fa-check-circle"></i> Bloat product in a 100 ml pack</li>
+                    <li><i class="fas fa-check-circle"></i> Iron, bone and stress options</li>
+                    <li><i class="fas fa-check-circle"></i> Batch tested in India</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Colombia</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Colombia. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Colombia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Colombia</h2>
+                <p>Useful facts are the region, forage, herd size, animal class and the change you expect. From these, a livestock feed supplement supplier in Colombia can recommend a product or advise that better forage would help more.</p>
+                <p>Ranches far from town need packs that survive several transfers by truck, boat or mule. A livestock feed supplement in a damaged bag loses value quickly.</p>
+                <p>Keep yeast products within the temperature on the label.</p>
+                <p>Compare with these categories:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Colombia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Cattle associations can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product range of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Colombia</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Colombia for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Colombia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Colombia</h2>
+                <p>Yeast, enzymes and plant extracts are reviewed by source as well as by name. Ask any livestock feed supplement exporter in Colombia for the exact ingredient description before the importer files an application.</p>
+                <p>The remaining steps appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Tell us which animals and season you are planning for through <a href="../contact-us.php" title="Contact Us">our contact page</a>, or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>Why do cattle lose weight when grass is plentiful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Mature tropical grass has much fibre and little protein. Animals fill up without covering their needs, so forage quality must improve.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>Can sheep eat palm kernel cake?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Only with caution, because its copper content may harm them. Have the total ration checked by a nutritionist or veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How should cattle be prepared for transport?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Colombia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Colombia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Move fit animals in cool hours with water before and after. A livestock feed supplement supplier in Colombia can discuss labelled stress support.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Is the bloat product suitable for emergencies?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Colombia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No, severe bloat needs a vet immediately. Contact us as a livestock feed supplement exporter in Colombia for its normal directions.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "Why do cattle lose weight when grass is plentiful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Mature tropical grass has much fibre and little protein. Animals fill up without covering their needs, so forage quality must improve."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "Can sheep eat palm kernel cake?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Only with caution, because its copper content may harm them. Have the total ration checked by a nutritionist or veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How should cattle be prepared for transport?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Colombia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Colombia, we plan every delivery so your stock reaches you on time."
+        "text": "Move fit animals in cool hours with water before and after. A livestock feed supplement supplier in Colombia can discuss labelled stress support."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Is the bloat product suitable for emergencies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Colombia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No, severe bloat needs a vet immediately. Contact us as a livestock feed supplement exporter in Colombia for its normal directions."
       }
     }
   ]

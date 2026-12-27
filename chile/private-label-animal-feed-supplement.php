@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer CL | Varah";
-  $description = "Looking for private label animal feed supplements in Chile? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement Supplier in Chile | Varah";
+  $description = "Private label animal feed supplement manufacturer in Chile's import market: Varah Healthcare, India, offers formulas, samples, testing and packing.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Chile,Private Label Animal Feed Supplements supplier in Chile,Private Label Animal Feed Supplements exporter in Chile,Third party manufacturing of private label animal feed supplements in Chile,Private label private label animal feed supplements in Chile";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Chile - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Chile - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Chile - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Chile</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Chile</h1>
+                    <p class="vpro-product-subtitle">Own-Brand Mineral, Liquid and Poultry Products Planned Around Import Approval</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Chile, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>A brand owner in Chile carries responsibility for the name, the claims and the registration, so the product behind the label must be fully documented. VARAH HEALTHCARE is a private label animal feed supplement manufacturer in Chile's import market. We offer formula development, samples, batch testing, packing and help with label content from our units in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> Your brand on ruminant or poultry products</li>
+                            <li><i class="fas fa-check"></i> Formula reviewed for import before design</li>
+                            <li><i class="fas fa-check"></i> Samples to approve ahead of production</li>
+                            <li><i class="fas fa-check"></i> Trademark and final label held by you</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Chile - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Chile - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Decisions That Shape the Brand</h2>
+                    <p class="vpro-science-desc">Settle these before a designer is hired.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Chile starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Customer</h3>
+                                <p>Dairy co-op member, sheep farmer, goat keeper or poultry technician.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Format</h3>
+                                <p>Powder for mixing, liquid for dosing or water-soluble pack.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Evidence</h3>
+                                <p>Only statements that the composition and records can support.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Develop a Product<br>for Your Brand</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Changes cost least at the beginning.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Brief</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Describe species, purpose, feeding method and pack.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Check the sample, specification and Spanish draft.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Produce</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Release the batch to the signed specification.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Chile are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Chile, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Brands in Chile that plan to sell in more than one country can also rely on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service for documentation and shipping, and can add our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> to their own range.</p>
+                <h2>Planning an Own-Brand Range for Chilean Farms</h2>
+                <p>Start with a customer group that you already reach. When a private label animal feed supplement manufacturer in Chile's supply chain receives a brief for southern dairy farms, the discussion soon turns to grass, silage and calving. A brief that says only cattle gives no such direction, and the formula cannot be fitted to a real feeding system.</p>
+                <p>Next comes the import question. A new blend may contain an ingredient that needs special permission, and artwork cannot solve that. Give the importer a draft formula with levels, carriers and origins. Once the answer is known, the recipe can be simplified or confirmed. Design work should wait until then.</p>
+                <p>Geography matters for minerals. Volcanic soils in the south hold phosphorus tightly, while the dry north and irrigated centre have different forages altogether. Laboratory results from customers' farms can justify a regional blend. For sheep, the copper content must be suitable and clearly stated. Selenium should be included only within safe and permitted limits.</p>
+                <p>Pack size should follow the work on the farm. A milking parlour may want a large liquid container with a measure, whereas a family with goats needs a small bag that closes well. Cartons for Patagonia travel a long way after leaving the port. Strong seals and readable codes are worth more than decorative printing.</p>
+                <p>Sample approval has to be specific. Check colour, smell, flow, solubility, weight and closure, and write down the accepted range for each. Test water products with the water used on your customers' farms. The signed specification then becomes the standard for each batch, which is tested and coded before packing.</p>
+                <p>The trademark search and registration belong to the brand owner. So do claims, prices and customer advice. Avoid wording that promises more milk, faster growth or freedom from disease. Terms such as natural or organic may carry legal conditions, and the importer should clear them before they reach the final Spanish label.</p>
+                <p>A first range might combine <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for ruminant customers, or build on <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg and broiler farms. Two or three items are enough to begin with, because each one needs its own import file, label and stock. Add another only after sales records show a steady need. A private label animal feed supplement should keep the same composition from batch to batch and carry directions that fit the way animals are fed.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Chile</li>
+                    <li><i class="fas fa-check-circle"></i> Existing or custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples for approval</li>
+                    <li><i class="fas fa-check-circle"></i> Help with label content</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed, batch-coded packs</li>
+                    <li><i class="fas fa-check-circle"></i> Production in ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,19 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Chile</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Chile move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Chile means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Chile</h2>
+                <p>A private label animal feed supplement supplier in Chile's market can quote more accurately with a short brief: animal, purpose, format, pack, yearly quantity and importer.</p>
+                <p>Decide who signs the final version. A private label animal feed supplement passes through brand owner, importer, designer and factory, and only one approved file should be used for printing.</p>
+                <p>Possible starting points for a brand:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy groups.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Chile, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>The entire selection is shown under <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Chile</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Chile for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Chile keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Chile</h2>
+                <p>Printed packs cannot easily be corrected after shipment. Agree with your private label animal feed supplement exporter in Chile's trade on the approved artwork, product codes and carton marks before the batch is scheduled.</p>
+                <p>Entry steps are the same as for other goods and are explained on the <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export page</a>.</p>
+                <p>To discuss a brand brief, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>We dispatch across Chile, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Chile, we plan every delivery so your stock reaches you on time.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
                         <span>Who owns the brand name?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
+                        <p>You do. Your company should search for and register the trademark in Chile, then authorise its use on the agreed packs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
+                        <span>Can we change a standard formula?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Chile, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, custom formulas are possible. A private label animal feed supplement supplier in Chile's market should ask the importer to review the revised composition before samples are approved.</p>
+                    </div>
+                </div>
+
+                <div class="vpro-faq-item">
+                    <div class="vpro-faq-question">
+                        <span>What is the minimum quantity?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="vpro-faq-answer">
+                        <p>It depends on the formula, pack and printing. The written quotation states the quantity and the production timeline for your project.</p>
+                    </div>
+                </div>
+
+                <div class="vpro-faq-item">
+                    <div class="vpro-faq-question">
+                        <span>Will Varah prepare the Spanish label?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="vpro-faq-answer">
+                        <p>We help with technical content, and your importer confirms the Spanish wording. Contact us as a private label animal feed supplement exporter in Chile's trade with your draft.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help with label and packaging design?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which areas do you deliver to?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We dispatch across Chile, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Chile, we plan every delivery so your stock reaches you on time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a minimum order for private label?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Who owns the brand name?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
+        "text": "You do. Your company should search for and register the trademark in Chile, then authorise its use on the agreed packs."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
+      "name": "Can we change a standard formula?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Chile, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, custom formulas are possible. A private label animal feed supplement supplier in Chile's market should ask the importer to review the revised composition before samples are approved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the minimum quantity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the formula, pack and printing. The written quotation states the quantity and the production timeline for your project."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will Varah prepare the Spanish label?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We help with technical content, and your importer confirms the Spanish wording. Contact us as a private label animal feed supplement exporter in Chile's trade with your draft."
       }
     }
   ]

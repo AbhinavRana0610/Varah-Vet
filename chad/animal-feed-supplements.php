@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Chad | Varah";
-  $description = "Looking for animal feed supplements in Chad? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Chad | Varah Healthcare";
+  $description = "Animal feed supplements made in India by Varah Healthcare for Chad importers, veterinary shops and livestock groups: cattle, sheep, goats and poultry.";
   $keyword = "Animal feed supplements manufacturer in Chad,Animal feed supplements supplier in Chad,Animal feed supplements exporter in Chad,Third party manufacturing of animal feed supplements in Chad,Private label animal feed supplements in Chad,Veterinary feed supplements Chad";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Chad - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Chad</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Mineral, Rumen, Recovery and Poultry Products for Herding and Mixed Farming Areas</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Chad, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Chad stretches from the Sahara to wooded savanna, so a herd in the centre and a farm near the southern cotton fields need different support. VARAH HEALTHCARE, an animal feed supplements manufacturer in Chad's import trade, produces everything at Pilkhani, Saharanpur, India. The range covers cattle, sheep, goats and poultry, with separate directions for each group.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> Separate lines for ruminants and birds</li>
+                            <li><i class="fas fa-check"></i> For importers, shops, vets and livestock associations</li>
+                            <li><i class="fas fa-check"></i> Pack sizes suited to herds on the move</li>
+                            <li><i class="fas fa-check"></i> Entry and label checks made by your importer</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Livestock Zones From North to South</h2>
+                    <p class="vpro-science-desc">Location decides which feeds an animal finds.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Chad starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Desert Edge</h3>
+                                <p>Camels and goats use sparse browse, and water points set the daily route.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Sahel Belt</h3>
+                                <p>Zebu cattle and sheep graze annual grasses that dry out soon after the rains.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Southern Savanna</h3>
+                                <p>Crops, plough oxen, goats and hens share the same village.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Prepare a<br>First Enquiry</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Short, exact answers give a more useful quotation.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Customers</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Say whether you sell to herders, crop farmers, vets or poultry keepers.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Stock Class</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          List species, ages and approximate numbers.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Supply Plan</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          State the months in which goods must be on the shelf.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Chad need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Chad, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Chad that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>Selecting Supplements for Pastoral and Farming Customers</h2>
+                <p>Mobility shapes demand. Many herds follow grass and water over long distances, and their owners buy when they pass a market town. An animal feed supplements manufacturer in Chad has to consider weight, pack strength and simple dosing along with the formula. A heavy sack is awkward on a donkey, while a small sealed pack travels easily. Directions should also be short enough to remember after the first explanation.</p>
+                <p>Standing hay in the Sahel loses protein and phosphorus as the dry months advance. Animals fill their stomachs and still grow thinner. Protein-rich feed has to come first at that point, because minerals cannot replace it. Where cake or haulm is available, a mineral product then helps to complete the diet.</p>
+                <p>Southern households have more choice. Sorghum and maize stalks, groundnut haulm and cotton by-products can all be stored if they are kept dry. Oxen, milk cows and pregnant goats should have first claim on the best material. Cottonseed products suit adult ruminants in limited amounts and should be kept from poultry and very young animals.</p>
+                <p>Poultry is a smaller business with its own needs. Birds do not use ruminant minerals, and a product for layers may be wrong for chicks. Shops should shelve these lines apart, with the species visible from the front of the pack.</p>
+                <p>Camel owners may ask for the same goods. Offer a product for camels only where the label names them, and follow the quantity printed there. Do not estimate an amount from a cattle dose. When the label is silent, the question belongs to a veterinarian.</p>
+                <p>Disease needs a different answer from a shop. Sudden deaths, swollen throats, laboured breathing or repeated abortions should be reported to the veterinary service. Selling a tonic in such cases wastes time and may help an infection to spread.</p>
+                <p>Compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for grazing stock, then <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for laying and meat birds. Animal feed supplements earn their place when the feed gap, the dose and the finishing date are all known.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Chad</li>
+                    <li><i class="fas fa-check-circle"></i> Production in ISO and GMP certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Ruminant and poultry formulas kept distinct</li>
+                    <li><i class="fas fa-check-circle"></i> Every batch tested and coded</li>
+                    <li><i class="fas fa-check-circle"></i> Samples available for approval</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulas on request</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Chad</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Chad. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Chad means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Write to us with the towns you serve and the animals your buyers keep. An animal feed supplements supplier in Chad can match that information with a compact opening list.</p>
+                <p>Livestock associations may prefer one shared order for several groups. Animal feed supplements can then be divided on arrival, as long as each unopened pack keeps its code and directions.</p>
+                <p>Shade, dry flooring and closed doors protect stock through the hot months.</p>
+                <p>Continue with a product group:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary shops.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Chad, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Established traders can also ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own mark</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Chad</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Chad for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Chad keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Cargo for Chad crosses a neighbouring country after leaving the ship. An animal feed supplements exporter in Chad's trade should therefore confirm gross weight, carton strength and remaining shelf life before you book transport.</p>
+                <p>Order stages are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">supply to landlocked markets</a>.</p>
+                <p>Ready to describe your market? <a href="../contact-us.php" title="Contact Us">Write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Where are the products manufactured?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>At Pilkhani, Saharanpur, Uttar Pradesh, India. Varah has no factory, office or store in Chad, so local sale is handled by the importer and dealers.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Which item should a new dealer stock first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Start from the most common animal among your customers. For grazing cattle and goats that is usually a mineral, and an animal feed supplements supplier in Chad can advise on further items.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is there a single product for cattle and hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Chad, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Chad, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. Their mineral and vitamin needs differ widely. Use a ruminant product for cattle and a poultry product for hens, each at its own labelled amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What should a price request contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Chad, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Name the product, pack, yearly quantity, delivery point and importer. As an animal feed supplements exporter in Chad's market, we then prepare a written quotation.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Where are the products manufactured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "At Pilkhani, Saharanpur, Uttar Pradesh, India. Varah has no factory, office or store in Chad, so local sale is handled by the importer and dealers."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Which item should a new dealer stock first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Start from the most common animal among your customers. For grazing cattle and goats that is usually a mineral, and an animal feed supplements supplier in Chad can advise on further items."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is there a single product for cattle and hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Chad, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Chad, we plan every delivery so your stock reaches you on time."
+        "text": "No. Their mineral and vitamin needs differ widely. Use a ruminant product for cattle and a poultry product for hens, each at its own labelled amount."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What should a price request contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Chad, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Name the product, pack, yearly quantity, delivery point and importer. As an animal feed supplements exporter in Chad's market, we then prepare a written quotation."
       }
     }
   ]

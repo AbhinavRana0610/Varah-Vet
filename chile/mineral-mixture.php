@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Chile | Varah";
-  $description = "Looking for mineral mixture in Chile? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Chile | Varah Healthcare";
+  $description = "Mineral mixture from Varah Healthcare, India, for cattle, goats and copper-checked sheep in Chile: calcium, phosphorus, zinc and vitamins, 1 to 20 kg.";
   $keyword = "Mineral Mixture manufacturer in Chile,Mineral Mixture supplier in Chile,Mineral Mixture exporter in Chile,Third party manufacturing of mineral mixture in Chile,Private label mineral mixture in Chile";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Chile - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Chile - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Chile - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Chile</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Grazing and Fodder-Fed Ruminants</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Chile, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Soil, forage and rainfall change so much along Chile that mineral needs must be judged farm by farm. Volcanic soils in the south, for example, bind phosphorus and can limit what pasture offers. VARAH HEALTHCARE is a mineral mixture manufacturer in Chile's import market, producing a ruminant blend in India with calcium, phosphorus, zinc, vitamins and lactobacillus.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium and 12.75% phosphorus</li>
+                            <li><i class="fas fa-check"></i> 9000 mg zinc in each kilogram</li>
+                            <li><i class="fas fa-check"></i> For ruminants, with a copper check for sheep</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Chile - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Chile - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Mineral Questions by Type of Forage</h2>
+                    <p class="vpro-science-desc">Test results should confirm each point.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Chile starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Southern Pasture</h3>
+                                <p>Look at phosphorus, magnesium, selenium and copper.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Lucerne Rations</h3>
+                                <p>Calcium is already high, so phosphorus balance matters more.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Dry Browse</h3>
+                                <p>Phosphorus and vitamin A may decline as plants mature.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>From Analysis<br>to Daily Amount</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Use figures from your own farm.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Send representative forage and water to a laboratory.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Include licks, concentrate, fertiliser effects and other supplements.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Weigh Out</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Measure the daily amount and check that all animals get it.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Chile increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Chile, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>For cows in milk, farmers in Chile often add our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for quick calcium support after calving, and use our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily nutrition of cattle, goats and sheep.</p>
+                <h2>Balancing Minerals on Different Soils</h2>
+                <p>The same bag cannot be right for a dairy cow on ryegrass and a goat eating shrubs. Before choosing a mineral mixture manufacturer in Chile, buyers should collect forage results from the regions they plan to serve. If the figures vary widely, a custom blend may be more suitable than one national formula.</p>
+                <p>The standard blend declares 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg. Vitamins and lactobacillus are included. As a general guide, an adult bovine receives 40 to 50 grams a day, and a calf, sheep or goat 20 to 25 grams. A nutritionist can change that amount after reviewing the entire diet.</p>
+                <p>Phosphorus deserves a closer look in volcanic areas. Fertiliser, soil acidity and pasture type all influence how much reaches the plant. Cattle that chew bones, grow slowly or fail to come into heat may be deficient, though energy shortage gives similar signs. Forage and blood tests help to separate the two.</p>
+                <p>Selenium and magnesium call for separate decisions. Neither is among the main values declared for this product, so it should not be bought to solve white muscle disease or grass tetany. A veterinarian can advise on tests, safe sources and timing. Trembling or collapsed cattle need immediate treatment, not a mineral trough.</p>
+                <p>Copper is the key point for sheep. They store it in the liver, and signs may appear only when it is too late. Request the copper value of the batch and add other sources, including copper footbaths, drenches and concentrates. If the total is uncertain, do not feed the mixture to the flock.</p>
+                <p>In the high rainfall districts, open troughs quickly turn powder into paste. Use a roof, raise the feeder and refill it often with small amounts. Housed animals are easier to manage, because the measured dose can be mixed into the daily ration. Close-up dry cows should have their own mineral plan, because extra calcium is often unsuitable for them.</p>
+                <p>This page connects with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking groups, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for calving cows chosen by a vet. A mineral mixture should be reviewed whenever pasture, silage or production changes, and at least once in each main season.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Chile</li>
+                    <li><i class="fas fa-check-circle"></i> Declared calcium, phosphorus and zinc</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus added</li>
+                    <li><i class="fas fa-check-circle"></i> 1 to 20 kg pack sizes</li>
+                    <li><i class="fas fa-check-circle"></i> Custom blends can be developed</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and batch-coded</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Chile</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Chile. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Chile means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Forage analysis, species, animal numbers and present licks are the best starting data for a mineral mixture supplier in Chile. If no test exists, say so, and arrange one before settling the formula.</p>
+                <p>Work out demand from the daily amount. One hundred adult cattle at 50 grams need 5 kg a day, or 150 kg in thirty days. Store that mineral mixture on pallets and close each bag after use.</p>
+                <p>See also these product groups:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Chile, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Co-operatives with good regional data can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded mineral blend</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +251,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Chile</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Chile for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Chile keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Lactobacillus and vitamins must be declared together with the mineral salts. When you approach a mineral mixture exporter in Chile's supply chain, ask where the phosphorus comes from and how the carrier is described.</p>
+                <p>Your importer will find the working order on the <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply page</a>.</p>
+                <p>With forage results in hand, <a href="../contact-us.php" title="Contact Us">ask for a formula review</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +269,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Is the mixture suitable for lucerne-fed cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>Check the ration first. Lucerne already brings plenty of calcium, so a blend with a different calcium to phosphorus balance may be better.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>Can sheep in Patagonia receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>Only after total copper has been checked. A mineral mixture supplier in Chile should be asked for the batch value, which your veterinarian can then assess.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Does it correct selenium shortage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Chile, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Chile, we plan every delivery so your stock reaches you on time.</p>
+                        <p>It should not be relied on for that, because selenium is not among its main declared values. Ask a veterinarian about testing and safe supplementation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can the formula be changed for one region?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Chile, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, a custom blend can be discussed. Contact us as a mineral mixture exporter in Chile's import trade with laboratory results and expected yearly tonnage.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +318,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Is the mixture suitable for lucerne-fed cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "Check the ration first. Lucerne already brings plenty of calcium, so a blend with a different calcium to phosphorus balance may be better."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "Can sheep in Patagonia receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "Only after total copper has been checked. A mineral mixture supplier in Chile should be asked for the batch value, which your veterinarian can then assess."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Does it correct selenium shortage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Chile, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Chile, we plan every delivery so your stock reaches you on time."
+        "text": "It should not be relied on for that, because selenium is not among its main declared values. Ask a veterinarian about testing and safe supplementation."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can the formula be changed for one region?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Chile, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, a custom blend can be discussed. Contact us as a mineral mixture exporter in Chile's import trade with laboratory results and expected yearly tonnage."
       }
     }
   ]
