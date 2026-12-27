@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer CF | Varah";
-  $description = "Looking for livestock feed supplements in Central African Republic? Varah Healthcare offers third-party manufacturing for cattle and goats.";
+<?php $page_title = "Livestock Feed Supplement in Central African Republic | Varah";
+  $description = "Livestock feed supplement supplier in Central African Republic trade: Varah Healthcare, India, makes rumen, bloat, iron, bone and stress products.";
   $keyword = "Livestock Feed Supplements manufacturer in Central African Republic,Livestock Feed Supplements supplier in Central African Republic,Livestock Feed Supplements exporter in Central African Republic,Third party manufacturing of livestock feed supplements in Central African Republic,Private label livestock feed supplements in Central African Republic";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Central African Republic - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Central African Republic - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Central African Republic - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Central African Republic</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Central African Republic</h1>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Herds on the Move and Goats at Home</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Central African Republic, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>Cattle that walk between seasonal pastures meet new grass, new water and new parasites on the way. Village goats face different hazards, often in the kitchen yard. VARAH HEALTHCARE is a livestock feed supplement manufacturer in Central African Republic import trade and makes rumen, bloat, iron, bone and stress products in India for cattle, sheep and goats.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For mobile herds, settled farms and goat keepers</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress groups</li>
+                            <li><i class="fas fa-check"></i> Chosen for a defined event, then stopped</li>
+                            <li><i class="fas fa-check"></i> Light packs for transport on foot or motorcycle</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Central African Republic - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Central African Republic - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Pressure Points in the Herding Year</h2>
+                    <p class="vpro-science-desc">Plan for these events instead of reacting to them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Central African Republic starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Departure</h3>
+                                <p>Weak, lame and heavily pregnant animals may be unfit for a long walk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>New Grass</h3>
+                                <p>A fast change to wet growth upsets the rumen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Return to Stubble</h3>
+                                <p>Harvested fields offer residues but also spoiled grain and peel.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Carry Only<br>What Will Be Used</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A herder's bag has limited space.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Foresee</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Choose the two events most likely to cause trouble.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Pack</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Take one labelled item for each, with a measure.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Account</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Note which animal received what, and on which day.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Central African Republic, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Central African Republic, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Many farms in Central African Republic keep both meat and milk animals, so buyers often order our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> along with this range to cover every animal in the herd.</p>
+                <h2>Feeding Support for Mobile Herds and Village Goats</h2>
+                <p>Distance shapes this market. A livestock feed supplement manufacturer in Central African Republic trade has to think about someone carrying the product for days, far from a shop or a clinic. Concentrated powders in strong pouches are practical. Glass, large cans and loosely tied bags are not, whatever they contain.</p>
+                <p>Rumen microbes adapt slowly. When a herd leaves dry standing grass for a fresh green flush, allow part-day grazing at first and let the animals fill up on coarse grass beforehand. The full change takes two to three weeks. Rumen herbs, enzymes or yeast may assist, but gradual feeding does the main work.</p>
+                <p>Bloat appears as a tight swelling high on the left side. Keep the animal standing and moving calmly, and get veterinary help. The 100 ml bloat product may be used in a mild case on advice. Laboured breathing, staggering or collapse is an emergency that no oral product should delay.</p>
+                <p>Goats near houses may eat large amounts of fresh cassava peel. Bitter types release cyanide, and a hungry goat can be poisoned within a short time. Slice and sun-dry peel thoroughly before feeding it in small amounts. Keep animals away from soaking pits and from heaps of discarded roots.</p>
+                <p>Long walks strain feet, joints and appetite. Rest near water during the hottest hours, and let calves set the pace. Stress products can be considered for a few days around departure, transport or sale. Lameness with fever, mouth blisters or drooling suggests an infectious disease and must be reported.</p>
+                <p>Skin also suffers in humid months. Crusts, scabs and matted hair may be dermatophilosis, which is often linked to ticks and wet conditions. A mineral or iron product does not remove the infection. Ask a vet about treatment and tick control, and avoid sharing ropes and brushes.</p>
+                <p>Everyday minerals are found under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and support after disease under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A livestock feed supplement is useful when the keeper can say which event it is for and when it will end.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Central African Republic</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
+                    <li><i class="fas fa-check-circle"></i> Bloat product in 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Iron and bone options</li>
+                    <li><i class="fas fa-check-circle"></i> Stress support by label</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Central African Republic</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Central African Republic. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Central African Republic means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Central African Republic</h2>
+                <p>Outline the route, months, species and usual losses. A livestock feed supplement supplier in Central African Republic trade can separate the problems nutrition may help from those that belong to a vet.</p>
+                <p>Traders at cattle markets may deal with several herds in one day. A livestock feed supplement sold there should carry directions that remain with the pack after the seller has left.</p>
+                <p>Check the storage temperature of any live yeast before buying it.</p>
+                <p>Other items for ruminant keepers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For risk cows around calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Central African Republic, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Herder associations might consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack carrying the association's name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Central African Republic</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Central African Republic for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Central African Republic keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Central African Republic</h2>
+                <p>Herbs, enzymes and yeast have different origins and storage needs. Ask the livestock feed supplement exporter in Central African Republic trade for separate ingredient details, so that the importer can review each formula on its own.</p>
+                <p>Transit planning is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export steps</a>.</p>
+                <p>To plan for the next season, <a href="../contact-us.php" title="Contact Us">tell us the route and species</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>What should be done first when a cow bloats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Keep her standing, remove her from the feed and call a vet. If breathing is difficult, treat it as an emergency.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>Is dried cassava peel safe for goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>It is much safer than fresh peel when sliced thin and fully dried. Feed moderate amounts together with leaves or grass.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which product suits a long walk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Central African Republic, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Central African Republic, we plan every delivery so your stock reaches you on time.</p>
+                        <p>A mineral and perhaps a stress item. A livestock feed supplement supplier in Central African Republic trade should first ask about water, rest days and health.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can horses with the herd receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Central African Republic, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only where the label names horses. Ask us, as a livestock feed supplement exporter in Central African Republic trade, for the label directions of each item.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "What should be done first when a cow bloats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Keep her standing, remove her from the feed and call a vet. If breathing is difficult, treat it as an emergency."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "Is dried cassava peel safe for goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "It is much safer than fresh peel when sliced thin and fully dried. Feed moderate amounts together with leaves or grass."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which product suits a long walk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Central African Republic, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Central African Republic, we plan every delivery so your stock reaches you on time."
+        "text": "A mineral and perhaps a stress item. A livestock feed supplement supplier in Central African Republic trade should first ask about water, rest days and health."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can horses with the herd receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Central African Republic, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only where the label names horses. Ask us, as a livestock feed supplement exporter in Central African Republic trade, for the label directions of each item."
       }
     }
   ]

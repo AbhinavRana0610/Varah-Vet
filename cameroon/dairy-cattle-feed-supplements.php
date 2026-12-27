@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Cameroon | Varah";
-  $description = "Looking for dairy cattle feed supplements in Cameroon? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Exporter in Cameroon | Varah";
+  $description = "Dairy cattle feed supplements from Varah Healthcare, India, for Cameroon dairy farms, milk groups, vets and importers: energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Cameroon,Dairy Cattle Feed Supplements supplier in Cameroon,Dairy Cattle Feed Supplements exporter in Cameroon,Third party manufacturing of dairy cattle feed supplements in Cameroon,Private label dairy cattle feed supplements in Cameroon";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Cameroon - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Cameroon - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Cameroon - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Cameroon</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Fertility Support for Highland and Plateau Milk Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Cameroon, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>Milk comes from two very different cows in Cameroon: the zebu that shares her milk with a calf on pasture, and the improved or crossbred cow fed near the farmhouse. Their rations should not be planned in the same way. For dairy farms, milk groups, vets and importers choosing a dairy cattle feed supplements manufacturer in Cameroon, VARAH HEALTHCARE supplies lactation and fertility products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For highland dairies, crossbred cows and milked zebu</li>
+                            <li><i class="fas fa-check"></i> Energy, calcium, udder, uterine and breeding support</li>
+                            <li><i class="fas fa-check"></i> For use with planted grass, legumes, bran and oilseed cake</li>
+                            <li><i class="fas fa-check"></i> Matched to the lactation stage and the label</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Cameroon - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Cameroon - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">Two Milk Systems Compared</h2>
+                    <p class="vpro-science-desc">The same product can be useful in one and wasted in the other.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Cameroon starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Highland Dairy</h3>
+                                <p>Cooler weather suits improved cows, which need planned feeding all year.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Zebu Herd</h3>
+                                <p>Low yields depend on pasture, water and the share left for the calf.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Town-Edge Farm</h3>
+                                <p>Feed is mostly bought, so ration cost and freshness need close control.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Feeding by Stage<br>of Lactation</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Group cows even when the herd is small.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Early Stage</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Offer the best forage and raise concentrate gradually after calving.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Middle Stage</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Adjust concentrate to measured milk and confirm pregnancy.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Late Stage</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Restore moderate condition and prepare for drying off.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Cameroon depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Cameroon, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>For complete herd health in Cameroon, many dairy farmers pair these supplements with our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to support fertility and bone strength, and our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever in high-yielding cows after calving.</p>
+                <h2>Practical Dairy Feeding in Highland and Savanna Areas</h2>
+                <p>Cooler highland areas give improved dairy cows a real advantage, because heat reduces appetite. A dairy cattle feed supplements manufacturer in Cameroon's market should first ask how much good forage is available there in January and February. Brachiaria, Guatemala grass and elephant grass grow quickly in the rains, but they need cutting at a young stage if they are to support milk.</p>
+                <p>Hay or silage made during the wetter months protects the herd later. Where drying weather is unreliable, silage in a small pit or a sealed bag may be easier. Pack it tightly, exclude air and discard any mouldy part. Cows on well-kept forage need less concentrate, and their rumen works more steadily.</p>
+                <p>Cottonseed cake, soya meal, palm kernel cake and maize or wheat bran are possible concentrate ingredients. Their quality and price vary between regions, so formulas should be recalculated when a load changes. Palm kernel cake is fibrous and can be gritty to eat. Mix it with other feeds and introduce it over two to three weeks.</p>
+                <p>Zebu cows milked once a day on pasture rarely need a large group of supplements. Water, salt, a daily mineral and dry-season protein usually matter more. Leave enough milk for the calf, since poor calf growth costs the herd owner a future heifer or bull. Energy products are better reserved for cows with a clear need.</p>
+                <p>Long calving intervals reduce income in both systems. Record calving, heat and service dates, then ask a vet to examine cows that do not return to heat. Brucellosis can cause abortion and can infect people, so wear gloves with aborted material and boil raw milk. Breeding support cannot solve an infection.</p>
+                <p>Mastitis checks should be part of each milking. Strip a few drops into a dark cup, milk affected cows last and keep teats clean. The udder product sold by Varah is a feed supplement. It does not treat mastitis, and a painful or hard quarter must be examined by a vet.</p>
+                <p>Further reading is available under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected fresh cows, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily intake and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for calf products. Dairy cattle feed supplements bring the clearest benefit on farms that measure milk and keep breeding dates.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Cameroon</li>
+                    <li><i class="fas fa-check-circle"></i> Products for each lactation stage</li>
+                    <li><i class="fas fa-check-circle"></i> Powder and liquid formats</li>
+                    <li><i class="fas fa-check-circle"></i> Two calcium strengths</li>
+                    <li><i class="fas fa-check-circle"></i> Herbal, vitamin and mineral ingredients</li>
+                    <li><i class="fas fa-check-circle"></i> Samples for approval</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Cameroon</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Cameroon. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Cameroon means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Send the number of cows in milk, their breed, average daily yield and main forage. A dairy cattle feed supplements supplier in Cameroon can use this to separate daily products from those needed for a few cows.</p>
+                <p>Milk groups can agree on one recording sheet before they buy. When dairy cattle feed supplements are introduced on several farms, the same sheet makes the results easier to compare.</p>
+                <p>Pages for milk producers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Cameroon, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Milk groups and dealers may also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +239,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Cameroon</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Cameroon for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Cameroon keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Highland roads and wet weather call for strong cartons and well-closed liners. Discuss them with the dairy cattle feed supplements exporter in Cameroon when you choose between small packs and larger bags.</p>
+                <p>General shipping information is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To review products for a dairy herd, <a href="../contact-us.php" title="Contact Us">send your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +257,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Do milked zebu cows need the full dairy range?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Usually not. Begin with pasture, water, salt and minerals, and use other products only where a clear need is found.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>Is palm kernel cake suitable for dairy cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>It can form part of the ration when it is fresh, limited and introduced slowly. A dairy cattle feed supplements supplier in Cameroon should ask for the full ration before suggesting additions.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can these products correct repeat breeding?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Cameroon, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Cameroon, we plan every delivery so your stock reaches you on time.</p>
+                        <p>They can support nutrition, but infection, poor heat detection and service timing need a veterinary check first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>Can a milk group place one combined order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Cameroon, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, through an authorised importer. The dairy cattle feed supplements exporter in Cameroon can quote for the total quantity and the packs required.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +306,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Do milked zebu cows need the full dairy range?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Usually not. Begin with pasture, water, salt and minerals, and use other products only where a clear need is found."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "Is palm kernel cake suitable for dairy cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "It can form part of the ration when it is fresh, limited and introduced slowly. A dairy cattle feed supplements supplier in Cameroon should ask for the full ration before suggesting additions."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can these products correct repeat breeding?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Cameroon, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Cameroon, we plan every delivery so your stock reaches you on time."
+        "text": "They can support nutrition, but infection, poor heat detection and service timing need a veterinary check first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "Can a milk group place one combined order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Cameroon, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, through an authorised importer. The dairy cattle feed supplements exporter in Cameroon can quote for the total quantity and the packs required."
       }
     }
   ]

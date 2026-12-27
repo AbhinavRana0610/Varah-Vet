@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Cape Verde | Varah";
-  $description = "Looking for animal nutrition supplements in Cape Verde? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Exporter in Cape Verde | Varah";
+  $description = "Animal nutrition supplements for Cape Verde vets, farm shops and importers: iron, liver, vitamin and energy products from Varah Healthcare, India.";
   $keyword = "Animal Nutrition Supplements manufacturer in Cape Verde,Animal Nutrition Supplements supplier in Cape Verde,Animal Nutrition Supplements exporter in Cape Verde,Third party manufacturing of animal nutrition supplements in Cape Verde,Private label animal nutrition supplements in Cape Verde";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Cape Verde - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Cape Verde - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Cape Verde - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Cape Verde</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Recovery Under Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Cape Verde, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>When a vet is not close by, a weak goat should not be given whatever bottle is at hand. Describe the signs by telephone, find the cause and then choose nutritional support. For clinics, farm shops, dealers and importers that need an animal nutrition supplements manufacturer in Cape Verde, VARAH HEALTHCARE supplies iron, liver, vitamin, energy and immunity products made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For vets, clinics, farm shops and dealers</li>
+                            <li><i class="fas fa-check"></i> For livestock and poultry named on the label</li>
+                            <li><i class="fas fa-check"></i> For use after a cause has been found</li>
+                            <li><i class="fas fa-check"></i> Oral products with a defined course</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Cape Verde - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Cape Verde - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Information a Vet Will Ask For</h2>
+                    <p class="vpro-science-desc">Collect it before making the call.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Cape Verde starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Animal</h3>
+                                <p>Species, age, pregnancy, milk and approximate body weight.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Signs</h3>
+                                <p>Appetite, dung, breathing, eyelid colour, swelling and when each began.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Feed</h3>
+                                <p>Recent changes, new plants, access to rubbish and every product already given.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>From Diagnosis<br>to Recovery</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Support belongs to the last stage, not the first.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Move the animal to shade with clean water and quiet company.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Diagnose</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Follow the vet's examination, test and treatment.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Give the chosen product for its labelled number of days.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Cape Verde increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Cape Verde, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Nutrition support works best as part of a complete feeding plan. Farmers in Cape Verde often use these products with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for everyday health and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for faster, healthier weight gain.</p>
+                <h2>Using Recovery Products With a Clear Purpose</h2>
+                <p>A thin animal does not always need a tonic. Too little feed, worms, worn teeth and long-standing disease can look alike from across a yard. An animal nutrition supplements manufacturer in Cape Verde's market should say this openly. If the reason is hunger at the end of the dry season, feed is the remedy and a vitamin bottle is only an extra cost.</p>
+                <p>Iron has a specific place. It supports the building of new blood after losses, for example once blood-sucking parasites have been treated. It does not remove worms. Ask the vet for a dung test where one is available and weigh the animal for the correct medicine dose. Repeated iron without a diagnosis can hide the problem and may cause harm.</p>
+                <p>Long periods without green feed can reduce the supply of vitamin A, and stored roughage loses part of its vitamin content with age. Young and pregnant animals are more sensitive. Purchased concentrate may already cover the need, so the label should be read first. Fat-soluble vitamins accumulate in the body, which is why higher doses are not safer doses.</p>
+                <p>Goats browse close to settlements and may swallow plastic bags, string or packaging. Poor appetite, a full belly and scanty dung deserve an examination, since no liver tonic will clear a blocked rumen. Fencing off rubbish and offering enough roughage reduce the danger. Unknown plants, eaten when better browse is gone, are a further risk.</p>
+                <p>Transport by boat is another demanding time. Animals may stand for hours in wind and sun with little to drink. Load only those fit to travel, provide shade and offer water and familiar feed on arrival. Energy or vitamin support can be considered afterwards if the label covers the species. Animals that stay dull the next day need attention.</p>
+                <p>Medicines and vaccines should come only through a vet. A supplement label must not claim to cure infection, fever or parasites, and the importer needs to check how each formula is classified. Clear wording also helps shop staff to explain what a product is for and when a vet is needed.</p>
+                <p>Once recovery is complete, return to ordinary feeding and compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Rumen items are described with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal nutrition supplements should leave the feed room when the course ends, with any opened bottle dated and closed.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Cape Verde</li>
+                    <li><i class="fas fa-check-circle"></i> Iron, liver, vitamin and energy items</li>
+                    <li><i class="fas fa-check-circle"></i> For use by species as labelled</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for clinic and shop sale</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> Samples available for approval</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Cape Verde</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Cape Verde. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Cape Verde means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Clinics can send the cases they see most often, by species, instead of a list of brand names. An animal nutrition supplements supplier in Cape Verde can answer with a shorter and more relevant selection.</p>
+                <p>Shops on smaller islands should agree with a vet which signs always need a call. Animal nutrition supplements must not be sold for unexplained deaths, bloody dung or animals that cannot stand.</p>
+                <p>Store bottles upright in a cupboard away from windows.</p>
+                <p>Related products for ordinary feeding:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Cape Verde, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Veterinary businesses can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a clinic label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Cape Verde</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Cape Verde for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Cape Verde keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Iron salts, liver herbs and vitamins may be assessed differently at entry. A buyer seeking an animal nutrition supplements exporter in Cape Verde should request the full composition of each item and let the importer obtain a written classification.</p>
+                <p>Our part in that process is set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export documents</a>.</p>
+                <p>To review compositions, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>My goat is thin. Which tonic should I buy?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>Check feed, water, teeth and worms with a vet first. The answer may be more roughage or a dewormer, with no tonic needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Can iron be given with deworming?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>Your vet should decide, because dose and timing depend on the animal. Iron supports recovery and has no effect on the worms themselves.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How long should a course last?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Cape Verde, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Cape Verde, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Follow the number of days on the label. An animal nutrition supplements supplier in Cape Verde should not advise open-ended use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a clinic order directly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Cape Verde, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Goods must enter through an authorised importer. Contact us as an animal nutrition supplements exporter in Cape Verde and include that company in the discussion.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "My goat is thin. Which tonic should I buy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "Check feed, water, teeth and worms with a vet first. The answer may be more roughage or a dewormer, with no tonic needed."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Can iron be given with deworming?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "Your vet should decide, because dose and timing depend on the animal. Iron supports recovery and has no effect on the worms themselves."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How long should a course last?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Cape Verde, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Cape Verde, we plan every delivery so your stock reaches you on time."
+        "text": "Follow the number of days on the label. An animal nutrition supplements supplier in Cape Verde should not advise open-ended use."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a clinic order directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Cape Verde, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Goods must enter through an authorised importer. Contact us as an animal nutrition supplements exporter in Cape Verde and include that company in the discussion."
       }
     }
   ]

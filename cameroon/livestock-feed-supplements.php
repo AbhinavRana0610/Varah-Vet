@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Cameroon | Varah";
-  $description = "Looking for livestock feed supplements in Cameroon? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Exporter in Cameroon | Varah";
+  $description = "Livestock feed supplement range for Cameroon cattle, sheep and goat keepers from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Cameroon,Livestock Feed Supplements supplier in Cameroon,Livestock Feed Supplements exporter in Cameroon,Third party manufacturing of livestock feed supplements in Cameroon,Private label livestock feed supplements in Cameroon";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Cameroon - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Cameroon - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Cameroon - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Cameroon</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Cameroon</h1>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Bone and Stress Products for Herds on Seasonal Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Cameroon, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>Cattle on the Adamawa plateau and in the northern savannas follow grass and water through the year. Goats and sheep in the villages of the south live beside crops and houses instead. For herd owners, fatteners, dealers, vets and importers interested in a livestock feed supplement manufacturer in Cameroon, VARAH HEALTHCARE prepares ruminant support products in India for these changing conditions.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For grazing zebu, fattening bulls, sheep and goats</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress support</li>
+                            <li><i class="fas fa-check"></i> For the dry season, first rains, transport and new rations</li>
+                            <li><i class="fas fa-check"></i> Selected by species, weight and actual feed</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Cameroon - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Cameroon - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Seasonal Pressure on Ruminants</h2>
+                    <p class="vpro-science-desc">Each period brings its own main risk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Cameroon starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Long Dry Months</h3>
+                                <p>Fibre is plentiful, but protein, phosphorus and water run short.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Start of the Rains</h3>
+                                <p>Hungry stock eat soft new grass quickly and pick up more parasites.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Festival Fattening</h3>
+                                <p>Rams and bulls can fall sick if they are moved to rich feed within a few days.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Prepare the Herd<br>for the Next Season</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Begin a month before conditions change.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Score body condition and select weak, pregnant and young animals.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Reserve</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Store hay, stalks, haulms and cake for those that need them.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Change feed slowly and use a suitable product during the change.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Cameroon, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Cameroon, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Livestock owners in Cameroon with dairy animals can add our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for better milk yield, and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to correct the mineral gaps that often slow growth and fertility.</p>
+                <h2>Ruminant Management on Savanna and Village Farms</h2>
+                <p>Seasonal movement is a sensible answer to scarce grass, but it costs animals energy. A livestock feed supplement manufacturer in Cameroon's market should know when herds leave, how far they walk and where they drink. Rest days, access to water and a mineral supply along the route will usually help more than a mixture of tonics bought on return.</p>
+                <p>Dry grass is digested slowly because rumen microbes lack nitrogen. A modest daily amount of cottonseed cake or groundnut cake can improve intake of the poor forage that is already there. Rumen herbs, enzymes or live yeast may support appetite when the label and the case are suitable. They cannot replace the missing protein.</p>
+                <p>Fattening rams and bulls requires patience. Start with roughage and a small concentrate portion, then increase it over two to three weeks. Loose dung, dullness or a swollen belly shows that the change was too fast. Return to forage, provide water and ask a vet to see any animal that stops eating.</p>
+                <p>The bloat product comes in a 100 ml pack for use as labelled in mild cases. Fast breathing, a tight left side or collapse means that minutes count, and a vet must be called at once. To lower the risk, let animals fill up on dry roughage before they enter wet, leafy legume growth.</p>
+                <p>Village goats in the forest zone find leaves, peel and kitchen waste for much of the year. Their usual limits are worms, damp housing, mange and contagious disease. A raised slatted floor and a feeding rack keep fodder away from dung. Ask the local vet about vaccination against peste des petits ruminants.</p>
+                <p>Tsetse areas require extra care when animals are bought or moved. Trypanosomosis lowers appetite and working strength, and the medicine must be selected by a vet. Stress and iron products belong to the recovery period. For sheep, count the copper in cake, concentrate and minerals before adding another product.</p>
+                <p>A daily base is described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while recovery products are listed on <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk herds have a separate page at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement works best for a defined season or feed change and should not become a permanent substitute for forage.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Cameroon</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
+                    <li><i class="fas fa-check-circle"></i> A 100 ml bloat product</li>
+                    <li><i class="fas fa-check-circle"></i> Iron, bone and stress options</li>
+                    <li><i class="fas fa-check-circle"></i> Cattle, sheep and goat directions by label</li>
+                    <li><i class="fas fa-check-circle"></i> Tested batches in sealed packs</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,19 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Cameroon</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Cameroon. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Cameroon means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Cameroon</h2>
+                <p>Describe the herd, the present feed, the month and the next planned change. A livestock feed supplement supplier in Cameroon can then judge whether rumen, bone, iron or stress support is relevant.</p>
+                <p>Shops in market towns should prepare stock before peak trading periods. A livestock feed supplement sold for new arrivals must come with advice on rest, water and gradual feeding.</p>
+                <p>Continue by animal or purpose:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Cameroon, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Regional dealers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant range with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Cameroon</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Cameroon for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Cameroon keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Cameroon</h2>
+                <p>Live yeast has storage limits that should be compared with the sea journey and the inland climate. Ask the livestock feed supplement exporter in Cameroon for the storage directions of each item before you decide on quantity.</p>
+                <p>The order process is outlined at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply from India</a>.</p>
+                <p>To plan stock for the coming season, <a href="../contact-us.php" title="Contact Us">tell us about your herds</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>What helps cattle most at the end of the dry season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Water, roughage and a limited protein source come first. Minerals and rumen support can be added when those basics are covered.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>How quickly can a ram be moved to concentrate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Allow two to three weeks. A livestock feed supplement supplier in Cameroon should not suggest a product as a way to shorten that period.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can the bloat product be used in a severe case?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Cameroon, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Cameroon, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Do not rely on it. Severe swelling with difficult breathing is an emergency that needs a vet immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Are products suitable for both cattle and goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Cameroon, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Some are, where the label gives both species and doses. A livestock feed supplement exporter in Cameroon can send the directions for checking before you order.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "What helps cattle most at the end of the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Water, roughage and a limited protein source come first. Minerals and rumen support can be added when those basics are covered."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "How quickly can a ram be moved to concentrate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Allow two to three weeks. A livestock feed supplement supplier in Cameroon should not suggest a product as a way to shorten that period."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can the bloat product be used in a severe case?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Cameroon, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Cameroon, we plan every delivery so your stock reaches you on time."
+        "text": "Do not rely on it. Severe swelling with difficult breathing is an emergency that needs a vet immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Are products suitable for both cattle and goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Cameroon, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Some are, where the label gives both species and doses. A livestock feed supplement exporter in Cameroon can send the directions for checking before you order."
       }
     }
   ]
