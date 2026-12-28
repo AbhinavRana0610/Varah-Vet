@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Cyprus | Varah";
-  $description = "Looking for poultry feed supplements in Cyprus? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Exporter in Cyprus | Varah";
+  $description = "Poultry feed supplements for Cyprus feed mills, broiler growers and egg farms from Varah Healthcare, India: toxin, gut, liver, shell and vitamin support.";
   $keyword = "Poultry Feed Supplements manufacturer in Cyprus,Poultry Feed Supplements supplier in Cyprus,Poultry Feed Supplements exporter in Cyprus,Third party manufacturing of poultry feed supplements in Cyprus,Private label poultry feed supplements in Cyprus";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Cyprus - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Cyprus - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Cyprus - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Cyprus</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Feed and Water Products for Broilers, Layers and the Mills That Supply Them</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Cyprus, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Poultry feed on the island relies heavily on grain and protein meals brought in by ship. Quality at unloading, dry storage and cool sheds therefore count as much as the formula. For mills, growers, egg producers, vets and importers in need of a poultry feed supplements manufacturer in Cyprus, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For feed mills, broiler farms, egg farms and vets</li>
+                            <li><i class="fas fa-check"></i> For diets with maize, wheat, barley and soya meal</li>
+                            <li><i class="fas fa-check"></i> For hot weather, shell quality, gut and liver support</li>
+                            <li><i class="fas fa-check"></i> Separate formats for feed and drinking water</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Cyprus - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Cyprus - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Where Losses Begin</h2>
+                    <p class="vpro-science-desc">Follow the feed from the silo to the bird.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Cyprus starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>At Delivery</h3>
+                                <p>Moisture, smell, insects and broken grain deserve a check before unloading.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>In the Silo</h3>
+                                <p>Condensation under the roof can start mould on the top layer.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>In the House</h3>
+                                <p>Dust, blocked nipples and warm water reduce what birds take in.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Testing a Product<br>on the Farm</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A fair comparison needs only a few rules.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: One Change</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Keep feed, lighting and stocking the same during the test.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Two Groups</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Compare houses or pens of the same age and breed.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Full Figures</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Count feed, water, deaths, weight or eggs, and product cost.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Cyprus need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Cyprus, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Healthy flocks begin with healthy chicks. Along with this range, buyers in Cyprus often choose our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding stage and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for better feed conversion.</p>
+                <h2>Keeping Flocks Productive in a Hot Climate</h2>
+                <p>Feed intake is the first thing to fall when a poultry house becomes hot. A poultry feed supplements manufacturer in Cyprus can offer vitamins and electrolytes, but moving air and cool water do most of the work. Check fans, inlets, curtains and cooling pads before the first hot spell. Feeding can be moved towards the cooler hours.</p>
+                <p>Sample each arriving lot of maize or wheat at several points, measure moisture and test suspicious grain for mycotoxins. A lot above the legal limit must be handled as the rules require and must not be blended to hide the problem. A toxin binder may support a feed with low, permitted levels, provided the importer has cleared the ingredient and its claim.</p>
+                <p>Barley can be part of a poultry diet, although its fibre and beta-glucans may cause sticky droppings in young birds. Enzymes can improve its use when the right type and level are chosen. They must be authorised for the species concerned. The nutritionist should then recalculate the complete formula.</p>
+                <p>Thin egg shells may come from age, heat, disease, poor calcium particles or low intake. Collect a sample at the same time each day and record cracks separately from dirty eggs. Coarse limestone, correct phosphorus and vitamin D come first. A shell product can then be considered for hens where its label allows.</p>
+                <p>Wet litter often starts with drinkers, ventilation, salt or gut disease. Repair leaks and measure water use against feed before adding a gut product. If droppings contain blood or birds become dull, a veterinarian should examine fresh carcasses. Coccidiosis and bacterial disease need a proper plan, and medicines require the prescribed withdrawal time for eggs and meat.</p>
+                <p>Red mites hide in cracks by day and feed on hens at night. They cause restlessness, pale combs and marked eggs. Inspect perch ends and joints regularly, and act early with methods permitted for occupied houses. Keep wild birds and rodents out of feed areas, and contact the vet or authority quickly when deaths rise without an obvious reason.</p>
+                <p>Day-old birds are covered on <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, and oral calcium for hens on <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements justify their cost when one problem has been identified and the flock figures show a difference after use.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Cyprus</li>
+                    <li><i class="fas fa-check-circle"></i> Toxin and gut support</li>
+                    <li><i class="fas fa-check-circle"></i> Liver, kidney and shell products</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin options for hot periods</li>
+                    <li><i class="fas fa-check-circle"></i> Formats for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Cyprus</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Cyprus. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Cyprus means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Give the type of bird, number, age, main ingredients and the record that concerns you. A poultry feed supplements supplier in Cyprus can compare this with the purpose of each product.</p>
+                <p>Mill managers should ask about particle size, carrier and mixing rate. Poultry feed supplements for the water line need a different check, starting with full solubility in the farm's own water.</p>
+                <p>Keep feed products on pallets in a dry room and rotate them by expiry date.</p>
+                <p>Also for poultry businesses:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Cyprus, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Egg and broiler companies can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Cyprus</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Cyprus for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Cyprus keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Binders, enzymes and vitamins each have their own EU conditions. A buyer choosing a poultry feed supplements exporter in Cyprus should send the full formula to the importer before discussing containers or labels.</p>
+                <p>Shipment stages are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To go through your flock figures, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can a binder make grain above the legal toxin limit usable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>No. Such grain must be dealt with according to the rules. A binder is not a way to make rejected feed acceptable.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>What should be checked first in a heatwave?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Air speed, water temperature, water flow and stocking density. Vitamins or electrolytes come after those points.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do layers and broilers need the same product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Cyprus, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Cyprus, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Not usually. A poultry feed supplements supplier in Cyprus should ask for age and purpose, because calcium and other needs differ widely.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a feed mill request technical data?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Cyprus, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. Contact Varah as a poultry feed supplements exporter in Cyprus and state the product, inclusion rate and type of feed.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can a binder make grain above the legal toxin limit usable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "No. Such grain must be dealt with according to the rules. A binder is not a way to make rejected feed acceptable."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "What should be checked first in a heatwave?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Air speed, water temperature, water flow and stocking density. Vitamins or electrolytes come after those points."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do layers and broilers need the same product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Cyprus, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Cyprus, we plan every delivery so your stock reaches you on time."
+        "text": "Not usually. A poultry feed supplements supplier in Cyprus should ask for age and purpose, because calcium and other needs differ widely."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a feed mill request technical data?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Cyprus, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. Contact Varah as a poultry feed supplements exporter in Cyprus and state the product, inclusion rate and type of feed."
       }
     }
   ]

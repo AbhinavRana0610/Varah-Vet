@@ -1,8 +1,7 @@
-<?php $page_title = "Export Animal Feed Supplements Manufacturer in Cyprus | Varah";
-  $description = "Looking for export animal feed supplements in Cyprus? Varah Healthcare offers third-party manufacturing, export packing and documentation support.";
+<?php $page_title = "Export Animal Feed Exporter in Cyprus | Varah Healthcare";
+  $description = "Export animal feed supplements from Varah Healthcare, India, to Cyprus importers: agreed formulas, label content, sealed packs and coded, tested batches.";
   $keyword = "Export Animal Feed Supplements manufacturer in Cyprus,Export Animal Feed Supplements supplier in Cyprus,Export Animal Feed Supplements exporter in Cyprus,Third party manufacturing of export animal feed supplements in Cyprus,Private label export animal feed supplements in Cyprus";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Cyprus - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Cyprus - VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles" title="VARAH Energy Force bottles" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Cyprus - VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in Cyprus</h1>
-                    <p class="vpro-product-subtitle">Global Standards, Reliable Supply</p>
+                    <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Cyprus</h1>
+                    <p class="vpro-product-subtitle">Order Planning, Documents and Packing for Sea Freight to the Island</p>
 
                     <div class="vpro-product-features">
-                        <p>Overseas buyers need products that meet strict quality, labelling and documentation standards. VARAH HEALTHCARE develops feed supplements built for international markets. As a trusted export animal feed supplements manufacturer in Cyprus, we produce multivitamins, energy boosters, minerals and calcium formulas with export-grade packaging and the paperwork needed for smooth customs clearance.</p>
+                        <p>Feed supplements travelling from India to Cyprus enter the European Union, so they must meet EU import conditions as well as local ones. The work starts with documents and ends with goods in a dry store. For companies that need an export animal feed manufacturer in Cyprus, VARAH HEALTHCARE prepares cattle, small ruminant and poultry products with agreed specifications, packs and batch papers.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Export-grade packaging and labelling</li>
-                            <li><i class="fas fa-check"></i> Complete product documentation</li>
-                            <li><i class="fas fa-check"></i> Consistent, tested batch quality</li>
-                            <li><i class="fas fa-check"></i> Custom formulas for local markets</li>
+                            <li><i class="fas fa-check"></i> For authorised feed importers, mills and wholesalers</li>
+                            <li><i class="fas fa-check"></i> Sea freight planned to Limassol or another agreed port</li>
+                            <li><i class="fas fa-check"></i> Formula and label reviewed before goods are made</li>
+                            <li><i class="fas fa-check"></i> Invoice, packing list and batch details matched</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
+                    <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Cyprus - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Cyprus - VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Who Does What</h2>
+                    <p class="vpro-science-desc">Clear roles prevent gaps between seller, importer and carrier.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an export animal feed supplements manufacturer in Cyprus starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Varah</h3>
+                                <p>Produces, tests, packs, codes and supplies the agreed commercial papers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Importer</h3>
+                                <p>Confirms category, additives, establishment status, label and entry.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Freight Agent</h3>
+                                <p>Books the sailing and advises on port handling and delivery.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Export Animal Feed Supplements</h2>
+      <h2>From Enquiry<br>to Loading</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Each stage gives the next one firm information.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Data Review</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          The importer studies composition, origin and intended claims.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Written Agreement</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Formula, sample, label, quantity and delivery terms are settled.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Production</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          The batch is made, tested, sealed, coded and handed over for shipping.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Importers and distributors in Cyprus need a partner that understands both quality and compliance. As an experienced export animal feed supplements manufacturer in Cyprus, VARAH HEALTHCARE helps brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>We share complete product details, plan production around your shipping schedule and prepare labels for your market, so your products move through the supply chain and reach customers without delays.</p>
-                <p>Every export order for Cyprus can draw from our full range of <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a>, and buyers who want their own brand on the pack can opt for our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> with custom labels and packaging.</p>
+                <h2>Bringing Indian Feed Supplements Into an EU Market</h2>
+                <p>Start with the question of whether the product may enter at all. An export animal feed manufacturer in Cyprus's trade network can describe what is in a formula, but the importer decides with the competent authority how it is classified. Complementary feed, premixtures and additives follow different paths.</p>
+                <p>Additives need a line-by-line check. In the EU, vitamins, trace elements, live microorganisms, enzymes and many flavourings may be used only where they are authorised for the species and purpose. The mineral form matters as well as the name. Ask for the exact source of zinc or copper and compare the total daily intake with current limits before confirming a formula.</p>
+                <p>The place of production also has to be acceptable. Importers should ask which establishment, representative or listing requirements apply to feed from India for the chosen category. If anything contains material of animal origin, separate veterinary conditions may follow. Varah does not claim that its unit or products already hold an approval for Cyprus or another EU country.</p>
+                <p>Labels are written for the country where the feed will be sold. The importer should confirm the label language, the name and address of the responsible business, the feed type, the instructions and the declared additives. Send a complete draft. Artwork can be printed once one final version has been accepted by both sides.</p>
+                <p>Sea freight suits heavy minerals but takes planning. A container may pass through another port on the way, and it can become hot inside. Discuss carton strength, pallet type and the position of liquids with the freight agent. On arrival, inspect seals, count the cartons and move the goods quickly to a shaded, dry store.</p>
+                <p>Order size should reflect the market. A country with a modest number of farms uses minerals steadily but may take much longer to sell a specialised liquid. Work out expected monthly sales for each item and compare them with the remaining shelf life after transport and clearance.</p>
+                <p>Reviews often begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Once the first export animal feed order has been completed, keep its checklist and correct it. The next shipment can then use the same sequence, provided the formula and the rules have not changed.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Cyprus</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing before dispatch</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed and coded packs</li>
+                    <li><i class="fas fa-check-circle"></i> Help with label content</li>
+                    <li><i class="fas fa-check-circle"></i> Written quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Supplier in Cyprus</h2>
-                <p>We keep ready stock of our most popular export formulas for importers, distributors and veterinary marketing companies serving Cyprus. Orders are packed to export standards and shipped through trusted logistics partners. Choosing VARAH as your export animal feed supplements supplier in Cyprus means consistent quality, clear pricing and shipments that arrive on time.</p>
-                <p>Popular products for export include:</p>
+                <h2>Export Animal Feed Supplier in Cyprus</h2>
+                <p>An export animal feed supplier in Cyprus's trade network needs the product name, quantity, pack, delivery port and importer details for a quotation. Mention any document format that your customs agent prefers.</p>
+                <p>Mills and wholesalers sometimes combine their needs through one importer. Export animal feed orders of this kind should still show each product, batch and quantity on a separate line.</p>
+                <p>Agree on the delivery term, insurance and payment method in writing.</p>
+                <p>Products to include in the review:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies and co-ops.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For wholesalers and vets.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible export animal feed supplements supplier in Cyprus, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Importers who own a brand can combine these steps with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packing</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Exporter in Cyprus</h2>
-                <p>International markets expect consistent quality and clear documentation on every shipment. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable export animal feed supplements exporter in Cyprus for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and test reports in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced export animal feed supplements exporter in Cyprus keeps your supply chain simple. <a href="../contact-us.php" title="Contact Us">Talk to our export team</a>.</p>
+                <h2>Export Animal Feed Exporter in Cyprus</h2>
+                <p>As an export animal feed exporter in Cyprus's trade network, Varah is responsible for the agreed goods and the papers it issues. Import permission, border checks, taxes, storage and local sale remain with the importer.</p>
+                <p>A product that fails the legal review should be changed or left out before any packaging is printed.</p>
+                <p>For a specification to show your importer, <a href="../contact-us.php" title="Contact Us">send the product name</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which products can you export?</span>
+                        <span>Is a product allowed in Cyprus because it is sold in India?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours.</p>
+                        <p>No. EU and national requirements have to be checked separately for each formula, claim and label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What documents do you provide with export orders?</span>
+                        <span>Which port is used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed.</p>
+                        <p>Limassol is the usual choice for container cargo, but the importer and freight agent decide. The port is written into the order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can Varah guarantee customs clearance?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Cyprus, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Cyprus, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. An export animal feed supplier in Cyprus's trade network can provide accurate papers, while the decision belongs to the authorities.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>What should I send first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can labels be made in the buyer's language?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Do you handle small trial orders for new markets?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an export animal feed supplements exporter in Cyprus, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need.</p>
+                        <p>Send one product name, the species, the pack and the importer's questions. You can reach Varah as an export animal feed exporter in Cyprus's trade network by phone or through the contact page.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which products can you export?",
+      "name": "Is a product allowed in Cyprus because it is sold in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours."
+        "text": "No. EU and national requirements have to be checked separately for each formula, claim and label."
       }
     },
     {
       "@type": "Question",
-      "name": "What documents do you provide with export orders?",
+      "name": "Which port is used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed."
+        "text": "Limassol is the usual choice for container cargo, but the importer and freight agent decide. The port is written into the order."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can Varah guarantee customs clearance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Cyprus, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Cyprus, we plan every delivery so your stock reaches you on time."
+        "text": "No. An export animal feed supplier in Cyprus's trade network can provide accurate papers, while the decision belongs to the authorities."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "What should I send first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can labels be made in the buyer's language?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle small trial orders for new markets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an export animal feed supplements exporter in Cyprus, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need."
+        "text": "Send one product name, the species, the pack and the importer's questions. You can reach Varah as an export animal feed exporter in Cyprus's trade network by phone or through the contact page."
       }
     }
   ]

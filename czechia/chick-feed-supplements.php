@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Czechia | Varah";
-  $description = "Looking for chick feed supplements in Czechia? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Czechia | Varah Healthcare";
+  $description = "Chick feed supplements for hatcheries, poultry farms and spring chick sellers in Czechia. Varah Healthcare, India, offers vitamins and liver items.";
   $keyword = "Chick Feed Supplements manufacturer in Czechia,Chick Feed Supplements supplier in Czechia,Chick Feed Supplements exporter in Czechia,Third party manufacturing of chick feed supplements in Czechia,Private label chick feed supplements in Czechia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Czechia - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Czechia - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Czechia - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Czechia</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Czechia</h1>
+                    <p class="vpro-product-subtitle">Early Vitamins, Liver and Kidney Support for Farm Flocks and Garden Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Czechia, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>Spring is the season when many Czech households collect pullets or day-old chicks, while commercial houses are filled throughout the year. Both kinds of keeper face the same first task: every bird must find warmth, water and starter on the day it arrives. VARAH HEALTHCARE of India supplies vitamin, liver and kidney items to those comparing a chick feed manufacturer in Czechia with producers abroad.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, broiler farms and pullet rearers</li>
+                            <li><i class="fas fa-check"></i> For shops that sell chicks to households</li>
+                            <li><i class="fas fa-check"></i> Vitamin products for short use in water</li>
+                            <li><i class="fas fa-check"></i> To be used with a complete starter feed</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Czechia - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Czechia - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Reading Chick Behaviour</h2>
+                    <p class="vpro-science-desc">The birds show what a thermometer may miss.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Czechia starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Huddled Together</h3>
+                                <p>They are cold or sitting in a draught.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Spread and Panting</h3>
+                                <p>The brooder is too hot and heat must be reduced.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Evenly Scattered</h3>
+                                <p>Temperature, light and access to feed are about right.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Receiving a<br>Delivery of Chicks</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Prepare the house before the van arrives.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Preheat</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Warm the floor and litter, not only the air.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Unload</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Place chicks quickly and close to drinkers.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Verify</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Feel crops in the evening and again the next morning.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Czechia know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Czechia, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>Hatcheries and poultry distributors in Czechia usually stock our chick range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers get support from day one until market age.</p>
+                <h2>Rearing Chicks Through Cold Springs and Winter Placements</h2>
+                <p>Floor temperature is easily overlooked. Air may feel comfortable at head height while the litter is still cold, and chicks sitting on it stop eating. A chick feed manufacturer in Czechia or any other country would give the same first advice: start the heating well ahead, especially in frost, and measure at the level of the birds.</p>
+                <p>Chicks delivered from the hatchery have already spent hours without feed. Drinkers should therefore be full and reachable without a climb, and starter can be spread on paper during the first day. Crops ought to feel soft and filled by the next morning. If many are empty, look at light, water height and temperature before opening any supplement.</p>
+                <p>A vitamin product in water can support chicks after a tiring transport or during another short, defined strain. Mix only what the flock will drink in the labelled time and throw the rest away. Remember that a complete starter already contains vitamins. More is not better, and vitamins A and D can be overdosed.</p>
+                <p>Household keepers often mix feed intended for different birds. Layer feed holds too much calcium for chicks and can damage their kidneys. Kitchen scraps and whole grain fill the crop without balancing the diet. Shops can prevent this with one clear sentence at the counter: chick starter until the age printed on the bag.</p>
+                <p>Coccidia thrive in warm, wet litter. Repair leaking drinkers, turn or replace damp patches and avoid crowding. If droppings contain blood or birds stand hunched with ruffled feathers, a vet should be called. Starter may include a coccidiostat, which matters when other species have access to it, so read the bag carefully.</p>
+                <p>Vaccination plans come from the veterinarian and the hatchery. Where a vaccine is given in drinking water, disinfectants and some supplements can interfere, and the vet should set a pause. Report unusual deaths without delay. Keeping wild birds away from feed and water is important for small outdoor flocks as well.</p>
+                <p>Later weeks are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and the amino acid liquid under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Good chick feed in the trough, a warm floor and clean drinkers do most of the work. Vitamin or liver items have a limited role, with a start date and an end date.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Czechia</li>
+                    <li><i class="fas fa-check-circle"></i> Water-soluble vitamin options</li>
+                    <li><i class="fas fa-check-circle"></i> Items for liver and kidney support</li>
+                    <li><i class="fas fa-check-circle"></i> Dose per litre or bird on the label</li>
+                    <li><i class="fas fa-check-circle"></i> Sizes for farms and retail shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Coded and sealed packs</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Czechia</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Czechia. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Czechia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Czechia</h2>
+                <p>Give the number of chicks, their type and the months in which you sell them. A chick feed supplier in Czechia with a strong spring trade needs stock before the season, not halfway through it.</p>
+                <p>Retail staff should place chick feed products beside starter and drinkers, away from anything meant for adult hens.</p>
+                <p>Use a dry measuring spoon and shut the container after each use.</p>
+                <p>Products for the following stages:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary shops.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Czechia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a vitamin pack with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Czechia</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Czechia for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Czechia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Czechia</h2>
+                <p>Seasonal sales demand early planning, because import review and transport both take time. Hatcheries that want a chick feed exporter in Czechia's supply chain should begin the discussion in the autumn before the season concerned.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how export orders are prepared</a> for the sequence.</p>
+                <p>To ask about vitamin content, <a href="../contact-us.php" title="Contact Us">send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>Can chicks eat layer feed for a few days?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>It should be avoided. The calcium level is made for hens in lay and can harm young kidneys. Use a chick starter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>Do healthy chicks need vitamin water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>Not routinely if starter is complete and fresh. A chick feed supplier in Czechia should ask for the reason before selling a course.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Why are some chicks not drinking?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Czechia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Czechia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Drinkers may be too high, too far away or too cold. Dip a few beaks gently and correct the position.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can we stock retail packs for spring?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Czechia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, once an importer has cleared the item. Contact us as a chick feed exporter in Czechia's retail trade with size and quantity.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "Can chicks eat layer feed for a few days?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "It should be avoided. The calcium level is made for hens in lay and can harm young kidneys. Use a chick starter."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "Do healthy chicks need vitamin water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "Not routinely if starter is complete and fresh. A chick feed supplier in Czechia should ask for the reason before selling a course."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Why are some chicks not drinking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Czechia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Czechia, we plan every delivery so your stock reaches you on time."
+        "text": "Drinkers may be too high, too far away or too cold. Dip a few beaks gently and correct the position."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can we stock retail packs for spring?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Czechia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, once an importer has cleared the item. Contact us as a chick feed exporter in Czechia's retail trade with size and quantity."
       }
     }
   ]
