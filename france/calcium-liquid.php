@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in France | Varah";
-  $description = "Looking for calcium liquid in France? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Exporter in France | Varah Healthcare";
+  $description = "Calcium liquid from Varah Healthcare, India, for dairy and layer farms in France. Calcium Gold and Calcium Xtrapower contain vitamin D3, B12 and herbs.";
   $keyword = "Calcium Liquid manufacturer in France,Calcium Liquid supplier in France,Calcium Liquid exporter in France,Third party manufacturing of calcium liquid in France,Private label calcium liquid in France";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in France - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in France - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in France - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in France</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in France, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>Milk fever mostly affects older, high-yielding cows within a day or two of calving. Good dry cow feeding lowers the number of cases, and oral calcium is reserved for selected cows that can still stand and swallow. For importers, wholesalers and vets looking for a calcium liquid manufacturer in France, VARAH HEALTHCARE makes two strengths in India, both with vitamin D3, vitamin B12, phosphorus, Shatavari and Jivanti.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For selected cows around calving, on veterinary advice</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label names them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in France - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in France - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Reading the Fresh Cow</h2>
+                    <p class="vpro-science-desc">Her posture decides what may be given.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in France starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral calcium may be possible if she swallows normally and the vet's plan includes it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Weak or Staggering</h3>
+                                <p>Stop, keep her on a safe floor and telephone the vet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Lying and Unable to Rise</h3>
+                                <p>Give nothing by mouth. She needs urgent veterinary treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Prepare Before<br>the First Calving</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Night staff should not have to decide alone.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: List</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Mark cows with several lactations or earlier milk fever.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Agree</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Let the vet set the product, amount and timing for each risk group.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Train</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Show staff how to give a liquid slowly with the head held level.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in France rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in France, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Calcium works best with a balanced diet. Dairy farmers in France often use this calcium formula along with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for higher milk yield and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for better bone and reproductive health.</p>
+                <h2>Calcium Support for Dairy and Egg Production</h2>
+                <p>The dry cow ration comes first. A calcium liquid manufacturer in France or abroad should ask what cows eat in the last three weeks, because grass silage rich in potassium makes it harder for them to release calcium from bone. Forage analysis tells the adviser which correction is needed.</p>
+                <p>Herds differ widely in risk. Breed, age, body condition and milk level all play a part. Keep a simple count of cases by month and lactation number. After one season, the vet can see whether a few older cows or the whole ration need attention.</p>
+                <p>Timing and technique decide whether an oral product is safe. The cow must be on her feet and swallow freely. Give small amounts slowly, pause often and never lift the nose high. Coughing is a signal to stop. An animal that is cold, drowsy or lying flat may inhale the liquid, and she must be seen by a vet at once.</p>
+                <p>Per 100 ml, there are 6000 mg of calcium in Calcium Gold and 3000 mg in Calcium Xtrapower. The stronger product is not automatically the better one, since volume, purpose and label amount must be considered together. Compare grams of calcium per portion with products already used by French clinics.</p>
+                <p>Regulatory review covers more than calcium. Products intended to lower the risk of milk fever can fall under special EU conditions for dietetic feed, and herbal ingredients need their own check. The importer must also decide whether vitamin D3 in the liquid, the mineral and the compound feed remains acceptable in total.</p>
+                <p>In laying hens, calcium is stored and released in a daily rhythm. The complete feed supplies most of it, with coarse particles in the evening helping shell formation overnight. If shells suddenly become thin or rough, check feed intake, water, lighting and infection. A liquid can assist for a short, labelled period, but it should not hide a disease or a mixing error.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the weeks around calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant minerals and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers. Calcium liquid is best kept as one agreed step in the calving protocol, with the vet's number written beside it.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of France</li>
+                    <li><i class="fas fa-check-circle"></i> Calcium Gold with 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Calcium Xtrapower with 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin D3, B12 and phosphorus</li>
+                    <li><i class="fas fa-check-circle"></i> Shatavari and Jivanti in both products</li>
+                    <li><i class="fas fa-check-circle"></i> Sizes from 500 ml to 20 litres</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in France</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across France. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in France means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Useful details are the yearly calvings, number of milk fever cases, present product and preferred size. A calcium liquid supplier in France or India can estimate a sensible quantity from these figures.</p>
+                <p>Large containers suit big dairies, while practices may prefer single bottles. Calcium liquid should be ordered in a size that will be finished within the period stated on the label.</p>
+                <p>Protect bottles from frost, direct sun and unsupervised use.</p>
+                <p>For the same cows and hens:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in France, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Wholesalers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in France</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in France for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in France keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Heavy liquids need sound caps, strong cartons and careful stacking. When you compare a calcium liquid exporter in France with local suppliers, include freight per litre and possible leakage in the calculation.</p>
+                <p>Loading is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which strength suits your customers? <a href="../contact-us.php" title="Contact Us">Ask us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Can I give oral calcium to a cow that cannot get up?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>No. She may inhale the liquid and die. Keep her propped upright if this is safe, and call the vet immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>What is the difference between the two products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>Calcium Gold supplies 6000 mg of calcium in 100 ml, twice the 3000 mg of Calcium Xtrapower. Both contain vitamin D3, B12, phosphorus, Shatavari and Jivanti.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Should every cow receive calcium at calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across France, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in France, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Usually not. A calcium liquid supplier in France should support a vet's plan that selects cows by age, history and condition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>May the label mention a lower risk of milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in France, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only if the importer confirms that the product meets the EU conditions for such a claim. As a calcium liquid exporter in France, we supply the composition for that check.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Can I give oral calcium to a cow that cannot get up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "No. She may inhale the liquid and die. Keep her propped upright if this is safe, and call the vet immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "What is the difference between the two products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "Calcium Gold supplies 6000 mg of calcium in 100 ml, twice the 3000 mg of Calcium Xtrapower. Both contain vitamin D3, B12, phosphorus, Shatavari and Jivanti."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Should every cow receive calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across France, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in France, we plan every delivery so your stock reaches you on time."
+        "text": "Usually not. A calcium liquid supplier in France should support a vet's plan that selects cows by age, history and condition."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "May the label mention a lower risk of milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in France, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only if the importer confirms that the product meets the EU conditions for such a claim. As a calcium liquid exporter in France, we supply the composition for that check."
       }
     }
   ]
