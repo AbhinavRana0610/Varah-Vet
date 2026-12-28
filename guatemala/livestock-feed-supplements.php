@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Guatemala | Varah";
-  $description = "Looking for livestock feed supplements in Guatemala? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Guatemala | Varah";
+  $description = "Livestock feed supplement range for Guatemala cattle, sheep and goat farms from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Guatemala,Livestock Feed Supplements supplier in Guatemala,Livestock Feed Supplements exporter in Guatemala,Third party manufacturing of livestock feed supplements in Guatemala,Private label livestock feed supplements in Guatemala";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Guatemala - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Guatemala - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Guatemala - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Guatemala</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Guatemala</h1>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Cattle, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Guatemala, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>Ruminants in Guatemala may eat cane tops on the coast, tropical grass in the north, maize stover in the mountains or thorny browse in the east. The rumen has to adapt whenever one feed replaces another. For ranches, small farms, vets, dealers and importers that need a livestock feed supplement manufacturer in Guatemala, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For beef ranches, dual-purpose herds, sheep flocks and goat keepers</li>
+                            <li><i class="fas fa-check"></i> For pasture, cane tops, molasses, stover, silage and browse</li>
+                            <li><i class="fas fa-check"></i> For feed changes, weaning, transport and dry periods</li>
+                            <li><i class="fas fa-check"></i> Copper checked in every ration meant for sheep</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Guatemala - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Guatemala - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Regional Feeds and Their Limits</h2>
+                    <p class="vpro-science-desc">Each low-cost feed has a condition attached.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Guatemala starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Cane Tops and Molasses</h3>
+                                <p>Energy and bulk without enough protein or minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Palm Kernel Meal</h3>
+                                <p>Useful for cattle, but its copper is a danger for sheep.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Fruit and Coffee Waste</h3>
+                                <p>Wet, quick to spoil and suited only to limited feeding.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Change Feed<br>Over Several Weeks</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Allow two to three weeks for a full change.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Blend</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Mix a little of the new feed into the familiar one.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Watch dung, chewing, belly shape and leftovers each day.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Increase</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Add more only while the whole group stays settled.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Guatemala, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Guatemala, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Livestock owners in Guatemala with dairy animals can add our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for better milk yield, and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to correct the mineral gaps that often slow growth and fertility.</p>
+                <h2>Rumen Care With Local Feeds and Seasonal Grazing</h2>
+                <p>By-products are attractive when a mill or packing plant is close. A livestock feed supplement manufacturer in Guatemala's market should help buyers to see their limits as well as their price. Molasses given without roughage can upset the rumen and nervous system. Urea is dangerous in the hands of untrained staff. Neither should be started without an exact ration.</p>
+                <p>Beef cattle in the northern lowlands usually live on extensive pasture. Overgrazed paddocks give little protein, even when they look green. Rotational rest, legumes and a suitable stocking rate improve the base diet. Rumen support may assist during a planned feed change, yet it does not turn mature stems into rich forage.</p>
+                <p>Fattening on grain and molasses near the sugar zone raises the risk of acidosis. Cattle that come from pasture need roughage first and starch later. Divide the daily allowance, keep trough space for timid animals and remove sour leftovers. Loose grey dung, sore feet and dull behaviour mean that the change is moving too fast.</p>
+                <p>Sheep in the western highlands are kept for wool, manure, meat and savings. They are also the species most easily harmed by copper. Palm kernel meal, cattle minerals and poultry litter should stay out of their ration unless a professional has calculated the total. Dry night shelter and planned parasite control protect them further.</p>
+                <p>Goats in the eastern dry corridor select leaves that cattle leave behind. During a failed rainy season, browse becomes sparse and pregnant does lose condition. Hay, dried pods or tree fodder should be collected early. A veterinarian can advise on worms and vaccination before extra feed is offered to weak animals.</p>
+                <p>Bloat may appear when hungry cattle enter young, wet legumes or eat too much grain. Our 100 ml bloat product may support a mild case on veterinary advice. A tight left flank with laboured breathing is an emergency, and the animal can die within a short time. Call for help before trying another remedy.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily needs, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk. A livestock feed supplement supports the rumen best when feed changes are slow, roughage is always present and each species has its own label.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Guatemala</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen and appetite support</li>
+                    <li><i class="fas fa-check-circle"></i> Bloat product in a 100 ml pack</li>
+                    <li><i class="fas fa-check-circle"></i> Iron and bone options</li>
+                    <li><i class="fas fa-check-circle"></i> Support during transport and weaning</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-coded production in India</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Guatemala</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Guatemala. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Guatemala means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Guatemala</h2>
+                <p>List the present feed, planned feed, animal weight and number of days available. A livestock feed supplement supplier in Guatemala can then judge which product fits the change.</p>
+                <p>Dealers near the coast and dealers in the mountains should not stock identical shelves. Each livestock feed supplement needs directions for the species and feeds common in that district.</p>
+                <p>Keep feed stores closed to rats, rain and loose animals.</p>
+                <p>Useful pages for ruminant farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Guatemala, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Ranch suppliers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a cattle range with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Guatemala</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Guatemala for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Guatemala keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Guatemala</h2>
+                <p>Yeast, enzymes, minerals and plant extracts may be reviewed in different ways. Before ordering from a livestock feed supplement exporter in Guatemala, the importer should compare the full ingredient list with current entry requirements.</p>
+                <p>Order stages are shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Planning a new ration or a move to other pasture? <a href="../contact-us.php" title="Contact Us">Send us the feed plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>Is palm kernel meal safe for sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>It carries a copper risk. Keep it away from sheep unless a nutritionist has calculated the copper in the complete ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>How fast can cattle change to molasses?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Introduce it slowly with roughage always available. A livestock feed supplement supplier in Guatemala should refer you to a nutritionist for the exact amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Does the bloat product replace a veterinarian?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Guatemala, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Guatemala, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. It may support a mild case on advice. Severe swelling or difficult breathing needs emergency care immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can one shipment serve ranches and small farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Guatemala, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, with suitable pack sizes for both. Contact us as a livestock feed supplement exporter in Guatemala and list the volume for each size.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "Is palm kernel meal safe for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "It carries a copper risk. Keep it away from sheep unless a nutritionist has calculated the copper in the complete ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "How fast can cattle change to molasses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Introduce it slowly with roughage always available. A livestock feed supplement supplier in Guatemala should refer you to a nutritionist for the exact amount."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Does the bloat product replace a veterinarian?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Guatemala, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Guatemala, we plan every delivery so your stock reaches you on time."
+        "text": "No. It may support a mild case on advice. Severe swelling or difficult breathing needs emergency care immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can one shipment serve ranches and small farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Guatemala, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, with suitable pack sizes for both. Contact us as a livestock feed supplement exporter in Guatemala and list the volume for each size."
       }
     }
   ]

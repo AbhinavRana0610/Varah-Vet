@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Guatemala | Varah";
-  $description = "Looking for poultry feed supplements in Guatemala? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Guatemala | Varah";
+  $description = "Poultry feed supplements for Guatemala feed mills, egg farms and broiler growers from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Guatemala,Poultry Feed Supplements supplier in Guatemala,Poultry Feed Supplements exporter in Guatemala,Third party manufacturing of poultry feed supplements in Guatemala,Private label poultry feed supplements in Guatemala";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Guatemala - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Guatemala - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Guatemala - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Guatemala</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver and Shell Support for Feed Mills, Egg Farms and Broiler Growers</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Guatemala, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Guatemala has a strong commercial egg and broiler industry served by its own feed mills, and hens are also kept in countless rural yards. Both rely heavily on maize. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Guatemala, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For feed mills, integrated farms, egg producers and small flocks</li>
+                            <li><i class="fas fa-check"></i> For rations based on maize, sorghum and soya meal</li>
+                            <li><i class="fas fa-check"></i> For toxin risk, gut, liver, shell quality, heat and litter</li>
+                            <li><i class="fas fa-check"></i> Feed-mix and drinking-water products kept clearly apart</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Guatemala - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Guatemala - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Where Flock Results Are Lost</h2>
+                    <p class="vpro-science-desc">Look at these points before adding a new product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Guatemala starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Raw Material</h3>
+                                <p>Moist or damaged maize may hold aflatoxin without visible mould.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>House</h3>
+                                <p>Poor air movement reduces feed intake on warm afternoons.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Drinker Line</h3>
+                                <p>Biofilm and scale reduce flow and spoil water additives.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Sample, Review<br>and Adjust</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Let figures lead the decision.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Test each grain lot with probes taken at several depths.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Review</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Compare intake, weight, eggs, shells and losses by house.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Correct one cause at a time and note the date.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Guatemala need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Guatemala, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>For a strong start, poultry farmers in Guatemala can use our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> during the first weeks, and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support faster and healthier weight gain in broilers.</p>
+                <h2>Feed Quality and Flock Health in Commercial and Yard Systems</h2>
+                <p>Aflatoxin control starts at the intake pit. A poultry feed supplements manufacturer in Guatemala's market should ask how maize is dried, sampled and stored. One clean handful proves little, because toxin gathers in small pockets. Take many small samples, combine them and test the mixture. Lots above the permitted level must be handled according to the rules and kept away from birds.</p>
+                <p>A binder may lower the effect of some toxins at modest levels. It does not work equally against all of them, and it cannot rescue spoiled grain. Dry silos, fast turnover, insect control and cleaned augers offer broader protection. Liver support may be discussed with a veterinarian after a confirmed toxin problem.</p>
+                <p>Mills need consistency. Give the supplement its own bin, weigh it with a checked scale and avoid adding it straight against the mixer wall. Mixer tests show whether every bird will receive a similar dose. Enzymes and vitamins can also be affected by pelleting, so the technical team should review processing conditions beforehand.</p>
+                <p>Egg farms should read shell faults as evidence. Rising cracks may come from hen age, small limestone particles, heat, rough cages or infection. Coarse calcium in the afternoon supports shell formation overnight. If production falls suddenly or eggs become misshapen, ask a veterinarian to investigate disease before changing the feed formula.</p>
+                <p>Broiler houses on the warm coast need moving air, cool water and a sensible stocking density. Highland houses may face the opposite problem, with closed curtains and ammonia at dawn. Gut products have limited effect on wet litter caused by leaking drinkers. Repair the leak and restore dry bedding first.</p>
+                <p>Yard hens often receive maize, kitchen scraps and whatever they find. They lay more reliably with a balanced layer feed, clean water, a dry night shelter and planned vaccination. Workers from commercial houses should not keep hens at home, because shoes and clothing can carry disease. Sudden deaths must be reported to a veterinarian or the authority, and birds should not be sold.</p>
+                <p>The first days are explained under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and extra calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements bring the clearest benefit when a tested raw material, a well-run house and a defined goal are already in place.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Guatemala</li>
+                    <li><i class="fas fa-check-circle"></i> Toxin binder options</li>
+                    <li><i class="fas fa-check-circle"></i> Gut, liver and shell support</li>
+                    <li><i class="fas fa-check-circle"></i> Products for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> Technical data for formulators</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Guatemala</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Guatemala. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Guatemala means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Bird type, age, flock size, main grains and laboratory results help a poultry feed supplements supplier in Guatemala to prepare a relevant proposal for a mill or farm.</p>
+                <p>Rural shops need fewer items and plainer instructions. Poultry feed supplements for yard flocks should state the dose for a small number of birds, using a common measure.</p>
+                <p>Rotate stock by date and keep it away from fuel and pesticides.</p>
+                <p>Related products for flocks:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Guatemala, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry additive line in their own bags</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Guatemala</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Guatemala for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Guatemala keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Binders, enzymes, herbs and vitamins each need an ingredient review. If you are assessing a poultry feed supplements exporter in Guatemala, ask for inclusion rates, carriers and analysis so that the importer and formulator can work from one file.</p>
+                <p>Bulk packing and freight are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>What do your latest grain tests show? <a href="../contact-us.php" title="Contact Us">Discuss them with our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can I see aflatoxin in maize?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>Not reliably. Clean-looking grain may be contaminated, so representative sampling and a laboratory or rapid test are needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>Will a binder make rejected maize usable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>No. A poultry feed supplements supplier in Guatemala should advise you to follow the rules for rejected grain and to use binders only within their purpose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Why are my eggs cracking more often?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Guatemala, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Guatemala, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Check hen age, limestone size, heat, cages and collection equipment. Ask a veterinarian about infection if production has fallen too.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you work with feed mills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Guatemala, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, through an importer. Contact us as a poultry feed supplements exporter in Guatemala with monthly tonnage, formula type and pack preference.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can I see aflatoxin in maize?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "Not reliably. Clean-looking grain may be contaminated, so representative sampling and a laboratory or rapid test are needed."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "Will a binder make rejected maize usable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "No. A poultry feed supplements supplier in Guatemala should advise you to follow the rules for rejected grain and to use binders only within their purpose."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Why are my eggs cracking more often?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Guatemala, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Guatemala, we plan every delivery so your stock reaches you on time."
+        "text": "Check hen age, limestone size, heat, cages and collection equipment. Ask a veterinarian about infection if production has fallen too."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you work with feed mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Guatemala, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, through an importer. Contact us as a poultry feed supplements exporter in Guatemala with monthly tonnage, formula type and pack preference."
       }
     }
   ]

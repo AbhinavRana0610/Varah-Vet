@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Ghana | Varah";
-  $description = "Looking for calcium liquid in Ghana? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Ghana | Varah Healthcare";
+  $description = "Calcium liquid from India for Ghana layer farms, dairies, vets and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare in two strengths.";
   $keyword = "Calcium Liquid manufacturer in Ghana,Calcium Liquid supplier in Ghana,Calcium Liquid exporter in Ghana,Third party manufacturing of calcium liquid in Ghana,Private label calcium liquid in Ghana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Ghana - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Ghana - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Ghana - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ghana</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Laying Hens and Cows at Risk</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Ghana, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>Egg farms in Ghana depend on calcium every day, because each shell is built from what the hen eats. Milking cows near calving are a smaller group with a different risk. For layer farms, dairies, vets and importers looking for a calcium liquid manufacturer in Ghana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, both with vitamin D3, B12 and phosphorus.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For laying hens, where the label allows</li>
+                            <li><i class="fas fa-check"></i> For cows a vet considers at risk</li>
+                            <li><i class="fas fa-check"></i> Two strengths: 6000 mg and 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml up to 20 litres</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Ghana - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Ghana - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Reasons for Weak Shells</h2>
+                    <p class="vpro-science-desc">Calcium shortage is only one of them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Ghana starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Age of the Hen</h3>
+                                <p>Older hens lay larger eggs with thinner shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Heat</h3>
+                                <p>Hens pant, eat less and take in less calcium during hot weeks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Disease</h3>
+                                <p>A sudden rise in soft or misshapen eggs needs a vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Check, Correct<br>and Support</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Use the liquid as the third step.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Count cracked and soft eggs daily and compare them with flock age.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Look at feed calcium, particle size, intake and water.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Give the liquid for the labelled period, then count again.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Ghana rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Ghana, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>For complete care of high-yielding cows in Ghana, buyers pair this product with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> during lactation and a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to keep calcium and phosphorus in the right balance.</p>
+                <h2>Calcium for Egg Farms and Milking Cows</h2>
+                <p>Cracked eggs sell for less or not at all, and the loss is repeated each day. A calcium liquid manufacturer in Ghana's market should start with the layer feed all the same. Coarse limestone or crushed oyster shell supplies most of the calcium a hen needs. If the feed is short of it, no bottle in the water line will correct the ration for long.</p>
+                <p>Particle size deserves attention. Fine limestone passes through quickly, while coarse pieces stay in the gizzard and release calcium during the night, when the shell is formed. Many farms therefore give part of the calcium in the afternoon. Check that shell grit is clean, free of sand and salt, and spread evenly along the trough.</p>
+                <p>The hottest months cut feed intake just when shells are already under pressure. Better air movement, cool water and feeding at dawn help hens to eat. A liquid may be considered for a short time in such a period, provided laying hens are named on the label and the drinking lines are flushed afterwards.</p>
+                <p>Local cows with modest yields seldom suffer from milk fever. The risk is greater in older crossbred cows that give more milk. Large amounts of calcium-rich mineral are often unsuitable just before calving, so a veterinarian should plan the last weeks. Afterwards an oral product can be useful for a cow that stands and swallows normally.</p>
+                <p>Give nothing by mouth to a cow that cannot stand, feels cold or cannot swallow, because liquid can run into her lungs. Prop her on her chest in the shade and call a veterinarian without delay. Injectable calcium is a treatment for trained hands, because it can disturb the heart.</p>
+                <p>The two products differ in strength: 6000 mg calcium per 100 ml in Calcium Gold and 3000 mg in Calcium Xtrapower. Shatavari and Jivanti are included in both, together with vitamin D3, B12 and phosphorus. Your importer needs to check these herbs and the intended claims as part of the product review.</p>
+                <p>Shell quality is also discussed under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, daily ruminant minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and cow stages under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid is a short-term aid for a defined group, while the daily ration carries the main load.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ghana</li>
+                    <li><i class="fas fa-check-circle"></i> 6000 mg calcium per 100 ml in Gold</li>
+                    <li><i class="fas fa-check-circle"></i> 3000 mg calcium per 100 ml in Xtrapower</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin D3, B12 and phosphorus included</li>
+                    <li><i class="fas fa-check-circle"></i> 500 ml to 20 litre packs</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-coded production</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ghana</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Ghana. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Ghana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>For hens, send flock size, age, laying rate and the share of cracked eggs. For cows, send breed and number due. A calcium liquid supplier in Ghana can then talk about strength and pack size with real figures.</p>
+                <p>Large layer houses may prefer 20 litre cans, while small dairies finish a 500 ml bottle sooner. Calcium liquid should be shaken and measured with a marked cup in both cases.</p>
+                <p>Keep cans closed, upright and in the shade.</p>
+                <p>Related choices for hens and cows:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Ghana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Egg groups and dealers may use <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ghana</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Ghana for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Ghana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Heavy cans travel a long way by ship and lorry, so caps, seals and cartons deserve a careful look at sample stage. Ask a calcium liquid exporter in Ghana how many cartons may be stacked and which way up they must stand.</p>
+                <p>Loading and papers are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For layers or cows, <a href="../contact-us.php" title="Contact Us">send us your numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Can the liquid replace oyster shell or limestone?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>No. A laying hen needs a large daily amount from feed. The liquid is a short addition where the label allows it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>May I give it to a cow that cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>No. She could breathe it into her lungs. Call a veterinarian, keep her propped on her chest and protect her from the sun.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which strength should a layer farm choose?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ghana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Ghana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>It depends on the label rate, water use and cost. A calcium liquid supplier in Ghana should compare both strengths for your flock size.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>What sizes can be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Ghana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Packs run from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Ghana and state the size, number and port.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Can the liquid replace oyster shell or limestone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "No. A laying hen needs a large daily amount from feed. The liquid is a short addition where the label allows it."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "May I give it to a cow that cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "No. She could breathe it into her lungs. Call a veterinarian, keep her propped on her chest and protect her from the sun."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which strength should a layer farm choose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ghana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Ghana, we plan every delivery so your stock reaches you on time."
+        "text": "It depends on the label rate, water use and cost. A calcium liquid supplier in Ghana should compare both strengths for your flock size."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "What sizes can be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Ghana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Packs run from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Ghana and state the size, number and port."
       }
     }
   ]
