@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Costa Rica | Varah";
-  $description = "Looking for animal nutrition supplements in Costa Rica? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Exporter in Costa Rica | Varah";
+  $description = "Animal nutrition supplements from India for Costa Rica vets, farm shops and importers: iron, liver, vitamin and energy products by Varah Healthcare.";
   $keyword = "Animal Nutrition Supplements manufacturer in Costa Rica,Animal Nutrition Supplements supplier in Costa Rica,Animal Nutrition Supplements exporter in Costa Rica,Third party manufacturing of animal nutrition supplements in Costa Rica,Private label animal nutrition supplements in Costa Rica";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Costa Rica - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Costa Rica - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Costa Rica - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Costa Rica</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Vitamin, Iron, Liver and Energy Support to Follow Veterinary Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Costa Rica, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>Even after successful treatment, lost appetite, weight and blood can take weeks to recover. That recovery phase is where a nutritional product may be useful. For vets, farm shops, co-operatives and importers that need an animal nutrition supplements manufacturer in Costa Rica, VARAH HEALTHCARE provides iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics, farm shops and co-operatives</li>
+                            <li><i class="fas fa-check"></i> For the species and ages printed on each label</li>
+                            <li><i class="fas fa-check"></i> For convalescence, weakness and periods of low intake</li>
+                            <li><i class="fas fa-check"></i> Chosen after diagnosis, with a clear end date</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Costa Rica - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Costa Rica - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">When a Supplement Has to Wait</h2>
+                    <p class="vpro-science-desc">Call a veterinarian first in these cases.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Costa Rica starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Wound With Larvae</h3>
+                                <p>Screwworm is possible, so treatment and reporting should not be delayed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Nervous Signs</h3>
+                                <p>Rabies can affect cattle, and handling the mouth puts people at risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Dark Urine and Fever</h3>
+                                <p>Blood parasites carried by ticks need rapid diagnosis.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>A Recovery Plan<br>on One Page</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Write it down so that every worker follows it.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Enter temperature, appetite, dung and the vet's diagnosis.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Support</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Offer water, fresh forage, shelter and the agreed product.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Recheck</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Compare weight and appetite after one and two weeks.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Costa Rica increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Costa Rica, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Along with our nutrition range, buyers in Costa Rica can choose our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for daily feed improvement and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for young and growing animals that need an extra boost.</p>
+                <h2>Using Nutritional Support After Illness</h2>
+                <p>Two pale animals may need completely different care. One has lost blood to worms and the other is losing red cells to a tick-borne infection. An animal nutrition supplements manufacturer in Costa Rica can offer iron and B vitamins for the rebuilding stage, but laboratory work and medicine have to come before it.</p>
+                <p>Tick pressure is greatest in warm, humid areas and can be lower on cool mountain farms. Animals moved downhill may therefore meet infections against which they have little immunity. Ask a veterinarian about preparation before the move, inspect cattle daily afterwards and act on fever at once. A tonic given in advance offers no protection.</p>
+                <p>Flies that lay eggs in fresh wounds make small injuries serious. Check navels, dehorning sites, ear-tag holes and recently calved cows. If larvae are seen, have the wound treated and follow the reporting instructions of the animal health service. Better nutrition helps healing later, and it does not remove an infestation.</p>
+                <p>The liver deals with toxins, fats and many drugs. Poor appetite after calving, mouldy silage, fluke or long treatment can all strain it. A liver product may accompany recovery once the cause is known. Overweight cows that stop eating soon after calving need a prompt check for ketosis, since waiting for a tonic to work can cost valuable days.</p>
+                <p>Vitamin and energy products are useful for short periods of low intake, for example after long transport. They have limits: vitamins A and D can be harmful in excess, and iron should not be given without a reason. Compare the labels of all products in use and avoid repeating the same vitamins.</p>
+                <p>How a product is given matters as much as what it contains. Drenching suits only an alert animal with a normal swallowing reflex. A weak animal lying on its side, or one that coughs and drools, must not receive anything by mouth and needs a veterinarian. Mark treated animals and note the last day of the course.</p>
+                <p>Healthy herds are better served by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and a balanced ration, while milking cows have their own section under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements belong in a written recovery plan, with one person responsible for ending it when the animal eats and gains normally.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Costa Rica</li>
+                    <li><i class="fas fa-check-circle"></i> Products for blood, liver and vitality</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin and energy choices</li>
+                    <li><i class="fas fa-check-circle"></i> Directions by species and dose</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed packs carrying a batch code</li>
+                    <li><i class="fas fa-check-circle"></i> Composition sheets for veterinary review</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Costa Rica</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Costa Rica. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Costa Rica means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Clinics can send a list of common cases together with the species they see. An animal nutrition supplements supplier in Costa Rica should then propose a compact range, with each product linked to a stage of recovery.</p>
+                <p>Farm shops should ask what the vet found before selling animal nutrition supplements. If the animal has not been examined, a referral is the better service.</p>
+                <p>Turn stock by expiry date and protect liquids from sunlight.</p>
+                <p>Where to look next:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Costa Rica, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Clinic groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Costa Rica</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Costa Rica for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Costa Rica keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Wording such as treatment or cure can change the legal category of a tonic. An animal nutrition supplements exporter in Costa Rica should receive the importer's comments on ingredients and claims before labels are prepared.</p>
+                <p>Shipping information is collected under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">importer guidance</a>.</p>
+                <p>For product data, <a href="../contact-us.php" title="Contact Us">tell us which recovery cases you support</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>Can iron correct anaemia caused by ticks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>Not by itself. The infection and the ticks must be dealt with by a veterinarian, and iron is considered afterwards if tests or signs support it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Do healthy animals benefit from a tonic every month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>Usually a balanced ration serves them better. Routine tonics add cost and may duplicate vitamins that the feed already supplies.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which products can a farm shop sell?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time.</p>
+                        <p>This depends on the classification given by the competent authority. An animal nutrition supplements supplier in Costa Rica must leave that confirmation to the importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can we receive the full composition?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, for the items under discussion. Write to us as an animal nutrition supplements exporter in Costa Rica and list the products your vet wishes to assess.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "Can iron correct anaemia caused by ticks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "Not by itself. The infection and the ticks must be dealt with by a veterinarian, and iron is considered afterwards if tests or signs support it."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Do healthy animals benefit from a tonic every month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "Usually a balanced ration serves them better. Routine tonics add cost and may duplicate vitamins that the feed already supplies."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which products can a farm shop sell?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time."
+        "text": "This depends on the classification given by the competent authority. An animal nutrition supplements supplier in Costa Rica must leave that confirmation to the importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can we receive the full composition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, for the items under discussion. Write to us as an animal nutrition supplements exporter in Costa Rica and list the products your vet wishes to assess."
       }
     }
   ]

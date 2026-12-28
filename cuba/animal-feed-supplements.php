@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Cuba | Varah";
-  $description = "Looking for animal feed supplements in Cuba? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Cuba | Varah";
+  $description = "Animal feed supplements made in India for Cuba importers, feed mills and farms with cattle, sheep, goats or poultry. See the full range from Varah.";
   $keyword = "Animal feed supplements manufacturer in Cuba,Animal feed supplements supplier in Cuba,Animal feed supplements exporter in Cuba,Third party manufacturing of animal feed supplements in Cuba,Private label animal feed supplements in Cuba,Veterinary feed supplements Cuba";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Cuba - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Cuba</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">One Range for Pasture Herds, Small Ruminants and Poultry Houses Across the Island</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Cuba, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>From the grazing plains of Camagüey to the dry southern coast of Guantánamo, farms on one island work under quite different rainfall. A useful product list starts with the animal, its feed and the month. For importers, feed mills and farms that need an animal feed supplements manufacturer in Cuba, VARAH HEALTHCARE produces cattle, sheep, goat and poultry items at Pilkhani, Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, mills, farm groups and vets</li>
+                            <li><i class="fas fa-check"></i> Separate items for ruminants, calves and birds</li>
+                            <li><i class="fas fa-check"></i> Batch-tested and coded in India</li>
+                            <li><i class="fas fa-check"></i> Legal and trade checks made by the buyer first</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Changes Between Farms</h2>
+                    <p class="vpro-science-desc">Rain, species and storage each influence the choice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Cuba starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Rainfall</h3>
+                                <p>Wet uplands and dry coastal strips do not produce the same forage in the same month.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Species</h3>
+                                <p>Hens, goats and milking cows need different nutrients and separate directions.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Storage</h3>
+                                <p>Sea air and summer humidity make tight closures and dry shelves essential.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Build a Short<br>Product List</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Let each item earn its place.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Sort</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Place animals in groups by species, age and production.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Match</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Link one feeding gap to one product and its label.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Compare condition, output and product use after a month.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Cuba need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Cuba, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Cuba combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>How to Select Products for an Island With Varied Farming</h2>
+                <p>A catalogue is easier to use when it is read by farm type. An animal feed supplements manufacturer in Cuba's market should ask whether an enquiry concerns a grazing herd, a milk unit, a goat flock or a hen house. These four customers share very little beyond the climate. Their needs should be listed on separate lines, each with animal numbers and present feed.</p>
+                <p>Grazing herds depend on grass growth, which slows when the rains end. Energy and protein then become the main limits. A mineral or rumen product can complete a ration, although it cannot fill an empty paddock. Conserved forage, cane and sensible stocking have to carry the herd, with supplements calculated on top of that base.</p>
+                <p>Poultry units look at a different set of figures. Birds eat a mixed feed, so any addition has to be compared with the premix already present. Two sources of the same vitamin raise cost and may exceed the intended level. Ask the mill for its formula sheet before choosing a gut, liver or shell product.</p>
+                <p>Species mistakes cause real harm. Cattle minerals are unsuitable for hens, and sheep can be poisoned by copper that cattle tolerate. Stores that hold several items should give each species its own shelf and measuring scoop. The person who feeds the animals must be able to read the directions, so clear Spanish wording is part of product safety.</p>
+                <p>Storms deserve a place in the feeding plan. Before the hurricane months, raise feed and supplements above possible flood water, check the roof and keep a list of stock with batch codes. Any pack that has been under water or has a broken seal should be discarded, even when the powder inside still looks dry.</p>
+                <p>Registration, product class and permitted ingredients are matters for the authorised importer and the competent authority. We can supply composition and batch analysis for that work. No approval in the country is claimed for any item shown here, and a supplement never takes the place of a diagnosis or a prescribed medicine.</p>
+                <p>Milk units can go directly to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while goat and beef keepers will find rumen items under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Egg and broiler managers should open <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are easiest to judge when only one new product is introduced at a time.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Cuba</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Products for ruminants and poultry</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed packs with batch codes</li>
+                    <li><i class="fas fa-check-circle"></i> Existing or custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Written quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Cuba</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Cuba. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Cuba means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Send species, head count, main feeds and the intended province. An animal feed supplements supplier in Cuba can then narrow the range to a few items worth comparing.</p>
+                <p>Buyers serving both farms and shops may need two pack sizes of one formula. Animal feed supplements in the smaller size are finished sooner after opening, which helps in humid weather.</p>
+                <p>State the yearly volume, as it affects the pack and the quotation.</p>
+                <p>Find the page for your animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Cuba, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Groups with a trademark can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Cuba</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Cuba for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Cuba keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Everything is made in India and would travel by sea. Before asking an animal feed supplements exporter in Cuba for a final offer, have qualified advisers examine the legal, payment, insurance and transport side.</p>
+                <p>Those checks are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export page</a>.</p>
+                <p>To discuss a product list, <a href="../contact-us.php" title="Contact Us">send your animal groups</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Where are the products manufactured?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>At Pilkhani, Saharanpur, in Uttar Pradesh, India. We have no factory or office in Cuba.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can one product serve cattle and hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>No. Their mineral needs differ greatly, so use only an item whose label names the species.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How many products should a new buyer choose?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Cuba, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Cuba, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Two or three are usually enough to begin with. An animal feed supplements supplier in Cuba can compare them with the feeds already used.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What information is available for review?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Cuba, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Composition, pack data and batch analysis can be discussed. Contact us as an animal feed supplements exporter in Cuba with the product names.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Where are the products manufactured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "At Pilkhani, Saharanpur, in Uttar Pradesh, India. We have no factory or office in Cuba."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can one product serve cattle and hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "No. Their mineral needs differ greatly, so use only an item whose label names the species."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How many products should a new buyer choose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Cuba, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Cuba, we plan every delivery so your stock reaches you on time."
+        "text": "Two or three are usually enough to begin with. An animal feed supplements supplier in Cuba can compare them with the feeds already used."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What information is available for review?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Cuba, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Composition, pack data and batch analysis can be discussed. Contact us as an animal feed supplements exporter in Cuba with the product names."
       }
     }
   ]

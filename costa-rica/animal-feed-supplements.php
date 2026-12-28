@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Costa Rica | Varah";
-  $description = "Looking for animal feed supplements in Costa Rica? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Costa Rica | Varah";
+  $description = "Animal feed supplements from India for Costa Rica importers, feed mills, co-operatives, dairies, beef and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Costa Rica,Animal feed supplements supplier in Costa Rica,Animal feed supplements exporter in Costa Rica,Third party manufacturing of animal feed supplements in Costa Rica,Private label animal feed supplements in Costa Rica,Veterinary feed supplements Costa Rica";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Costa Rica - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Costa Rica</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Ruminant and Poultry Products for Highland, Humid Lowland and Dry Pacific Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Costa Rica, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Three farming climates lie close together in Costa Rica: cool mountain pasture, humid plains in the north and east, and the seasonally dry Pacific northwest. Each creates its own feeding gaps. For importers, co-operatives and mills that need an animal feed supplements manufacturer in Costa Rica, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, co-operatives, feed mills and farm suppliers</li>
+                            <li><i class="fas fa-check"></i> For dairy and beef cattle, goats, sheep and poultry</li>
+                            <li><i class="fas fa-check"></i> Produced in India, with entry handled by your importer</li>
+                            <li><i class="fas fa-check"></i> Composition data and samples available for assessment</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">One Country, Three Feeding Situations</h2>
+                    <p class="vpro-science-desc">Altitude and rainfall shape the ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Costa Rica starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Highlands</h3>
+                                <p>Cool, leafy pasture supports milk but can be low in effective fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Humid Plains</h3>
+                                <p>Grass grows for most of the year, while mud and wet feed cause losses.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Dry Northwest</h3>
+                                <p>Several months without good rain leave grass mature and poor in protein.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>How to Narrow<br>the Choice</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Begin with the ration and end with the product.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Note the species, production stage, altitude and present feed.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Identify</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Ask an adviser which nutrient or function is falling short.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Pick the item that answers that point and set a review date.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Costa Rica need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Costa Rica, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Costa Rica that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>Selecting Supplements by Region and Farm Type</h2>
+                <p>Product lists are often arranged by species alone, but region matters just as much here. A Jersey herd on a cool slope and a Brahman herd near the Pacific are both cattle, and they share very few feeding problems. An animal feed supplements manufacturer in Costa Rica should ask where the animals live before recommending an item.</p>
+                <p>Where a dairy buys compound feed, part of the mineral and vitamin supply is already covered. The useful question is what the concentrate leaves out. Read its label, multiply by the kilograms fed and compare the total with the needs of the cow. Supplements that repeat the same nutrients raise cost and can lead to excess.</p>
+                <p>Beef farms may have no such base if cattle live only on grass, salt and whatever fodder was stored for the dry months. Minerals deserve attention all year, but thin cattle in March need protein and energy too. A supplement placed beside an empty paddock does not replace hay, silage or cut cane.</p>
+                <p>Commercial poultry depends on complete feed prepared by a nutritionist. Additional products are chosen for a purpose, such as toxin management, shell quality or support in hot weather. The mill should know about every product used on the farm, since double dosing can happen without anyone noticing.</p>
+                <p>Rain affects stock control as well as pasture. Powders draw moisture and liquids suffer in direct sun. Order according to monthly use, stack on pallets away from walls and sell older dates first. Shops on the Caribbean side should plan for damp air throughout the year, not only in one season.</p>
+                <p>Before an order is placed, the authorised importer checks with the competent authority how each item is classified and whether its ingredients, claims and Spanish label are acceptable. We provide technical data for that review. Varah has no branch or stock in Costa Rica, and a product shown here is not thereby registered for sale.</p>
+                <p>Grazing herds can start with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, milk producers with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and egg or meat producers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are easiest to judge when one is introduced at a time and intake, health and output are written down before and after.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Costa Rica</li>
+                    <li><i class="fas fa-check-circle"></i> Production units with ISO and GMP certification</li>
+                    <li><i class="fas fa-check-circle"></i> Distinct ranges for ruminants and birds</li>
+                    <li><i class="fas fa-check-circle"></i> Every batch tested and coded</li>
+                    <li><i class="fas fa-check-circle"></i> Formulas can be adapted to a specification</li>
+                    <li><i class="fas fa-check-circle"></i> Quotation and timeline given in writing</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Costa Rica</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Costa Rica. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Costa Rica means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>An enquiry is most useful when it names the region, the species and the feed already in use. With that, an animal feed supplements supplier in Costa Rica can recommend a few items instead of sending a long catalogue.</p>
+                <p>Co-operatives may serve highland and lowland members from the same store. Animal feed supplements should then be grouped by farm type on the shelf, with dosing explained in Spanish.</p>
+                <p>Keep products for sheep apart from cattle minerals because of copper.</p>
+                <p>Main product groups:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies and co-ops.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, sheep and goats.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Costa Rica, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Organisations with an established name can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label range</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Costa Rica</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Costa Rica for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Costa Rica keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Costa Rica has ports on two oceans, and your forwarder can advise which one suits the destination of the goods. Give an animal feed supplements exporter in Costa Rica the chosen port together with the product list and pack sizes.</p>
+                <p>Papers, packing and freight are treated on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for importers</a>.</p>
+                <p>To start, <a href="../contact-us.php" title="Contact Us">describe your market and products</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Where are the products manufactured?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>Production is in northern India, at Pilkhani near Saharanpur in Uttar Pradesh. The buyer appoints an authorised importer for each delivery to Costa Rica.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Do highland and Guanacaste cattle need the same supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Not automatically. Forage, concentrate and season differ, so the total ration should be reviewed in each region before a product is chosen.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is a mineral useful if cows already eat concentrate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Sometimes, but only for the part that is missing. An animal feed supplements supplier in Costa Rica should ask for the concentrate label first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What should our first message contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Send the products of interest, species, pack sizes, estimated annual volume and importer details. We can then respond as an animal feed supplements exporter in Costa Rica with suitable options.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Where are the products manufactured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "Production is in northern India, at Pilkhani near Saharanpur in Uttar Pradesh. The buyer appoints an authorised importer for each delivery to Costa Rica."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Do highland and Guanacaste cattle need the same supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Not automatically. Forage, concentrate and season differ, so the total ration should be reviewed in each region before a product is chosen."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is a mineral useful if cows already eat concentrate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time."
+        "text": "Sometimes, but only for the part that is missing. An animal feed supplements supplier in Costa Rica should ask for the concentrate label first."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What should our first message contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Send the products of interest, species, pack sizes, estimated annual volume and importer details. We can then respond as an animal feed supplements exporter in Costa Rica with suitable options."
       }
     }
   ]

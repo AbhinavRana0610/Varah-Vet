@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Costa Rica | Varah";
-  $description = "Looking for growth promoter supplements in Costa Rica? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Costa Rica | Varah";
+  $description = "Growth promoter supplements from India for Costa Rica broiler farms, calf rearers and importers: an amino acid liquid for poultry and Calf Expert by Varah.";
   $keyword = "Growth Promoter Supplements manufacturer in Costa Rica,Growth Promoter Supplements supplier in Costa Rica,Growth Promoter Supplements exporter in Costa Rica,Third party manufacturing of growth promoter supplements in Costa Rica,Private label growth promoter supplements in Costa Rica";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Costa Rica - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Costa Rica - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Costa Rica - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Costa Rica</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">Poultry Nutrient Liquid and Herbal Calf Expert, Each for Its Own Species</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Costa Rica, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>Broiler houses and dairy calf pens have one thing in common: early setbacks are hard to make up later. Nutritional support can help during demanding phases if housing, feed and health are in order. For poultry farms, calf rearers, vets and importers that need a growth promoter supplements manufacturer in Costa Rica, VARAH HEALTHCARE offers a poultry liquid and the separate product Calf Expert.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Liquid made for poultry with protein hydrolysate</li>
+                            <li><i class="fas fa-check"></i> Herbal Calf Expert in 500 ml and 1 litre bottles</li>
+                            <li><i class="fas fa-check"></i> Formulas list neither antibiotics nor hormones</li>
+                            <li><i class="fas fa-check"></i> Sales name and claims reviewed by the importer</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Costa Rica - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Costa Rica - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Growth Targets That Can Be Checked</h2>
+                    <p class="vpro-science-desc">Use a scale instead of an estimate.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Costa Rica starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Broiler Uniformity</h3>
+                                <p>Weigh birds from several parts of the house, not only near the door.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Calf Weight</h3>
+                                <p>Tape or weigh at birth, weaning and at regular points between.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Feed Conversion</h3>
+                                <p>Include wasted feed and dead birds in the calculation.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Before Opening<br>a Bottle</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Three questions prevent the wrong use.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Which Animal</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Poultry liquid for birds, Calf Expert for calves.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Which Reason</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Name the stress, setback or phase that calls for support.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Which Period</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Follow the label dose and write the final day in the diary.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Costa Rica are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Costa Rica, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Buyers in Costa Rica use this range for both birds and animals, so it fits well with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flock health and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily herd nutrition.</p>
+                <h2>Supporting Early Growth in Flocks and Calf Pens</h2>
+                <p>When animals are behind target, the delay may have begun weeks earlier. A growth promoter supplements manufacturer in Costa Rica should therefore ask about the first days of life. Poor brooding in chicks or late colostrum in calves leaves a mark that a bottle can hardly remove.</p>
+                <p>Soya protein hydrolysate, amino acids and vitamins make up the liquid for poultry. It adds readily available nutrients for a limited period, for instance after transport or reduced intake. The ration must still supply the correct energy and digestible amino acids. If the whole flock is light, ask the nutritionist to review the feed before anything is added to the water.</p>
+                <p>Dairy heifer calves are the future milking herd and deserve one of the driest places on the farm. In misty highland areas, dry bedding and shelter from draughts save energy for growth. In hot areas, shade and airflow matter more. Calves of all ages need clean water, including those that receive milk.</p>
+                <p>Colostrum should be clean, of good quality and given as early as possible, within the first hours. After that, feed milk at steady times and temperatures, and offer a palatable starter from the first week. Wean according to starter intake and health, not by date alone. A calf that eats little solid feed will lose weight when milk stops.</p>
+                <p>Calf Expert contains herbs with vitamins and minerals and is intended for calves only. Use it as the label directs in a calf that is alert and drinking. Diarrhoea, fever, coughing or a swollen navel requires prompt veterinary advice and often fluids. A weak calf that cannot swallow must not be drenched.</p>
+                <p>In both species, the claim on the pack should remain modest. The words growth promoter are sometimes linked with antibiotics, so the importer may prefer a different description in Spanish. Neither Varah formula lists an antibiotic or hormone, but the finished label must still be accepted under local rules.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for brooding and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for growing cattle after weaning. Growth promoter supplements should be compared on cost per kilogram of extra gain, using animals of the same age that received the same feed and care.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Costa Rica</li>
+                    <li><i class="fas fa-check-circle"></i> Amino acids and vitamins for poultry</li>
+                    <li><i class="fas fa-check-circle"></i> Soya protein hydrolysate in the liquid</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert with herbs and minerals</li>
+                    <li><i class="fas fa-check-circle"></i> Individual directions for each product</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-tested and sealed in India</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Costa Rica</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Costa Rica. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Costa Rica means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Please order the two products by name, not simply as growth tonic. A growth promoter supplements supplier in Costa Rica needs the number of birds or calves, their age and the planned period to calculate the right volume.</p>
+                <p>Dairies that also keep poultry should store growth promoter supplements for each species in separate places, so that a worker does not pick up the wrong bottle.</p>
+                <p>Do not use leftovers from an earlier course without checking the date.</p>
+                <p>Further options for young animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Costa Rica, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>A distinct Spanish product name can be developed with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-brand packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Costa Rica</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Costa Rica for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Costa Rica keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Have the importer assess the poultry liquid and Calf Expert as two items, even if they share one order. A growth promoter supplements exporter in Costa Rica can provide a composition sheet for each.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">documents and freight</a> for the remaining steps.</p>
+                <p>To choose between the products, <a href="../contact-us.php" title="Contact Us">tell us the species and age</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Does the poultry liquid contain antibiotics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>None are listed. It is a nutritional liquid with soya protein hydrolysate, amino acids and vitamins, and no hormone is listed either.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>When may Calf Expert be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>In calves that are alert and able to drink, for the purpose and period on the label. Sick calves should be examined by a veterinarian first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can one bottle serve both chicks and calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. The formulas and directions differ, so a growth promoter supplements supplier in Costa Rica must keep the two products separate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>How should we describe the product in Spanish?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Let the importer confirm a name that the authority accepts. We can adapt the pack as a growth promoter supplements exporter in Costa Rica after approval.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Does the poultry liquid contain antibiotics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "None are listed. It is a nutritional liquid with soya protein hydrolysate, amino acids and vitamins, and no hormone is listed either."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "When may Calf Expert be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "In calves that are alert and able to drink, for the purpose and period on the label. Sick calves should be examined by a veterinarian first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can one bottle serve both chicks and calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time."
+        "text": "No. The formulas and directions differ, so a growth promoter supplements supplier in Costa Rica must keep the two products separate."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "How should we describe the product in Spanish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Let the importer confirm a name that the authority accepts. We can adapt the pack as a growth promoter supplements exporter in Costa Rica after approval."
       }
     }
   ]

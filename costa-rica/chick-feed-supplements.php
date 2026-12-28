@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Costa Rica | Varah";
-  $description = "Looking for chick feed supplements in Costa Rica? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Costa Rica | Varah Healthcare";
+  $description = "Chick feed supplements from India for Costa Rica hatcheries, broiler and pullet farms, shops and importers: early vitamins and liver support by Varah.";
   $keyword = "Chick Feed Supplements manufacturer in Costa Rica,Chick Feed Supplements supplier in Costa Rica,Chick Feed Supplements exporter in Costa Rica,Third party manufacturing of chick feed supplements in Costa Rica,Private label chick feed supplements in Costa Rica";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Costa Rica - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Costa Rica - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Costa Rica - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Costa Rica</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Costa Rica</h1>
+                    <p class="vpro-product-subtitle">Water-Soluble Vitamins and Liver Support for Chicks at Any Altitude</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Costa Rica, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>A brooder house at fifteen hundred metres and one on the Caribbean plain need different settings, although the chicks have the same needs. Temperature, humidity and airflow must be adjusted to the site. For hatcheries, broiler and pullet farms, shops and importers that need a chick feed manufacturer in Costa Rica, VARAH HEALTHCARE supplies vitamins and liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, broiler farms, pullet rearers and shops</li>
+                            <li><i class="fas fa-check"></i> For the arrival period and other short stress periods</li>
+                            <li><i class="fas fa-check"></i> Dissolved in clean drinking water as directed</li>
+                            <li><i class="fas fa-check"></i> Given alongside a complete chick starter</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Costa Rica - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Costa Rica - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Let the Chicks Show the Setting</h2>
+                    <p class="vpro-science-desc">Watch quietly for two minutes before touching a control.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Costa Rica starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Too Cold</h3>
+                                <p>Chicks crowd together under the heater and call loudly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Too Hot</h3>
+                                <p>They move to the edges, pant and hold their wings away.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Draught</h3>
+                                <p>The group gathers on one side and avoids the other.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Arrival Day<br>in Order</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Prepare the house on the previous day.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Warm Up</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Heat the floor and litter, not only the air.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Welcome</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Place chicks beside water and feed as soon as they arrive.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Confirm</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Feel a sample of crops that evening and again next morning.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Costa Rica know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Costa Rica, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>A good start needs good follow-up. Poultry farmers in Costa Rica often continue with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> after the brooding stage, and add our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support healthy weight gain.</p>
+                <h2>Early Care for Chicks in Cool and Humid Areas</h2>
+                <p>The thermometer on the wall tells only part of the story. A chick feed manufacturer in Costa Rica should ask for the temperature at floor level, where the birds live. Many guides begin at about 32 to 33 degrees Celsius and lower it week by week. High farms need more heating capacity for cold nights, and warm farms need more care in the afternoon.</p>
+                <p>Humidity changes how warmth is felt. Moist air at a high setting can overheat chicks, while very dry heated air can dehydrate them. Add a hygrometer to the house, follow the breed manual and exchange enough air to remove moisture and gas. Heaters that burn fuel must be maintained, because carbon monoxide is dangerous to birds and people.</p>
+                <p>Feed and water within easy reach matter more than any additive on the first day. Use extra trays, keep drinkers at the correct height and clean them several times. Water that stands beside a heater soon becomes warm and unattractive. In a uniform group, nearly all crops are full by the next morning.</p>
+                <p>Vitamins may be helpful after a long journey, a late placement or a period of heat. Measure the product and the water accurately, prepare only what will be consumed within the labelled time and rinse the line. A longer course is not a stronger one, since starter feed is already fortified.</p>
+                <p>Liver and kidney support should have a reason, such as a problem confirmed by a veterinarian. Swollen kidneys can result from lack of water, infection, toxins or an unsuitable mineral level. Never give chicks a layer ration or cattle mineral, because the calcium can damage their kidneys.</p>
+                <p>Losses should be recorded each day and compared with the target of the hatchery or breed guide. A sudden increase, bloody droppings, gasping or lameness needs veterinary diagnosis. Vaccines require their own water plan, and a vitamin product may be mixed with them only if the vet confirms that this is acceptable.</p>
+                <p>Older birds are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, while <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> explains the amino acid liquid for poultry. Chick feed vitamins are a short addition to sound brooding, and the best sign of success is an even flock at the end of the first week.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Costa Rica</li>
+                    <li><i class="fas fa-check-circle"></i> Early-life vitamins for use in water</li>
+                    <li><i class="fas fa-check-circle"></i> Products for liver and kidney support</li>
+                    <li><i class="fas fa-check-circle"></i> Short courses with label directions</li>
+                    <li><i class="fas fa-check-circle"></i> Sizes agreed for farms and shops</li>
+                    <li><i class="fas fa-check-circle"></i> Batch code on each sealed pack</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Costa Rica</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Costa Rica. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Costa Rica means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Costa Rica</h2>
+                <p>Placement size, altitude, brooding method and tank volume help a chick feed supplier in Costa Rica to calculate the amount for one course. Send the planned dates too, so that the production month can be discussed.</p>
+                <p>Large farms and households may need different pack sizes of the same chick feed products, but the directions should be equally precise.</p>
+                <p>Store vitamins in a cool, dark cupboard, away from disinfectants.</p>
+                <p>Further reading for poultry keepers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Costa Rica, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries can offer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a vitamin pack in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Costa Rica</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Costa Rica for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Costa Rica keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Costa Rica</h2>
+                <p>Check the remaining shelf life on arrival, not just the total period on the pack. A chick feed exporter in Costa Rica should discuss production month and storage temperature with the importer before the order is fixed.</p>
+                <p>Transport questions are answered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">goods for export</a>.</p>
+                <p>For a course calculation, <a href="../contact-us.php" title="Contact Us">send your placement plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>Does altitude change how chicks are brooded?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>Yes, mainly through colder nights and a greater need for heating. The target at chick level stays the same, and ventilation must continue.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>Can vitamins be mixed with a vaccine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>Do not mix them unless your veterinarian and the vaccine instructions allow it. Give them at separate times when in doubt.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How is the right pack size found?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Multiply daily water use by the dose and the number of days. A chick feed supplier in Costa Rica can check this calculation with you.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can these vitamins replace starter feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No. Chicks need a complete starter from the first day. Ask us as a chick feed exporter in Costa Rica how the products fit beside it.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "Does altitude change how chicks are brooded?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "Yes, mainly through colder nights and a greater need for heating. The target at chick level stays the same, and ventilation must continue."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "Can vitamins be mixed with a vaccine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "Do not mix them unless your veterinarian and the vaccine instructions allow it. Give them at separate times when in doubt."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How is the right pack size found?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Costa Rica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Costa Rica, we plan every delivery so your stock reaches you on time."
+        "text": "Multiply daily water use by the dose and the number of days. A chick feed supplier in Costa Rica can check this calculation with you."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can these vitamins replace starter feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Costa Rica, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No. Chicks need a complete starter from the first day. Ask us as a chick feed exporter in Costa Rica how the products fit beside it."
       }
     }
   ]
