@@ -117,7 +117,7 @@
                     <ul>
                         <li><a href="../" title="Home">Home</a></li>
                         <li><a href="../about-us.php" title="About Us">About Us</a></li>
-                        <li><a href="../locations.php">Global</a></li>
+                        <li><a href="../locations.php">AI Modelling</a></li>
                         <li><a href="../contact-us.php" title="Contact">Contact Us</a></li>
                     </ul>
                 </div>

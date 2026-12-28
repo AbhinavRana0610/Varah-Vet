@@ -21,8 +21,7 @@
 
     <meta name="description" content="  <?php echo isset($description) ? $description : 'Varah Healthcare is a trusted third-party manufacturer of animal feed supplements in India, dedicated to improving animal health, farm productivity, and rural livelihoods through quality nutrition.'; ?>">
    
-   <meta name="keywords" content="<?php echo isset($keyword) ? $keyword : 'varahvet,Third party manufacturer of animal feed supplements in India,Third party suppliers of animal feed supplements in India,Third party exporters of animal feed supplements in India,Animal feed supplements,Feed supplement manufacturers,Animal supplement exporters,Feed additive suppliers,Veterinary supplements,Cattle feed manufacturers,third-party manufacturer of dairy cattle feed supplements in India,third-party supplier of dairy cattle feed supplements in India,third-party exporters of dairy cattle feed supplements in India,Dairy cattle feed,Cattle feed supplements,third-party animal nutrition supplements manufacturer in India,third-party animal nutrition supplements suppliers in India,third-party animal nutrition supplements exporters in India,Contract manufacturing of animal nutrition supplements India,export animal feed supplement manufacturer in India,export animal feed supplement suppliers in India'; ?>">
-<link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>" />
+<link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Varah Healthcare" />
@@ -77,10 +76,10 @@
           <li><a href="../animal-feed-supplements.php" alt="Home" title="Home">Home</a></li>
           <li><a href="../about-us.php" alt="About Us" title="About Us">About Us</a></li>
           <li>
-            <a href="../products.php" class="vra-nav-dropdown-toggle">Products</a>
+            <a href="products.php" class="vra-nav-dropdown-toggle">Products</a>
             <div class="vra-nav-dropdown-menu">
               <div class="vra-nav-dropdown-column">
-                <a href="../products.php" alt="All Products" title="All Products">All Products</a>
+                <a href="products.php" alt="All Products" title="All Products">All Products</a>
                 <!-- <h4><i class="fas fa-cow" style="margin-right:8px;"></i>Cattle</h4> -->
                 <a href="animal-feed-supplements.php" alt="Animal Feed Supplements" title="Animal Feed Supplements">Animal Feed Supplements</a>
                 <a href="dairy-cattle-feed-supplements.php" alt="Dairy Cattle Feed Supplements" title="Dairy Cattle Feed Supplements">Dairy Cattle Feed Supplements</a>
@@ -104,7 +103,7 @@
               </div> -->
             </div>
           </li>
-          <li><a href="blog.php" alt="Blog" title="Blog">Blog</a></li>
+          <li><a href="../blog.php" alt="Blog" title="Blog">Blog</a></li>
           <li><a href="../contact-us.php" alt="Contact Us" title="Contact Us">Contact Us</a></li>
           <!-- <li>
             <div class="vra-nav-search-box">
