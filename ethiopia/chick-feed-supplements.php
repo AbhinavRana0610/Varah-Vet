@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Ethiopia | Varah";
-  $description = "Looking for chick feed supplements in Ethiopia? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Ethiopia | Varah Healthcare";
+  $description = "Chick feed supplements from Varah Healthcare, India, for Ethiopia hatcheries, chick growers, dealers and importers: early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Ethiopia,Chick Feed Supplements supplier in Ethiopia,Chick Feed Supplements exporter in Ethiopia,Third party manufacturing of chick feed supplements in Ethiopia,Private label chick feed supplements in Ethiopia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Ethiopia - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Ethiopia - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Ethiopia - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Ethiopia</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Ethiopia</h1>
+                    <p class="vpro-product-subtitle">Vitamin, Liver and Kidney Support for the First Weeks of Commercial and Household Chicks</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Ethiopia, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>Day-old chicks may travel from a hatchery to a district town and then on to a village before they drink properly. The first hours after arrival decide much of what follows. For hatcheries, chick growers, dealers and importers interested in a chick feed manufacturer in Ethiopia, VARAH HEALTHCARE offers soluble early vitamins with liver and kidney support, made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, growers, dealers and village projects</li>
+                            <li><i class="fas fa-check"></i> For layer, broiler and dual-purpose chicks</li>
+                            <li><i class="fas fa-check"></i> Used beside a complete starter feed</li>
+                            <li><i class="fas fa-check"></i> Fresh solution mixed every day</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Ethiopia - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Ethiopia - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">First Checks After a Long Journey</h2>
+                    <p class="vpro-science-desc">Do these before opening any supplement.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Ethiopia starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Legs and Eyes</h3>
+                                <p>Healthy chicks stand well, look alert and have a dry, closed navel.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>First Drink</h3>
+                                <p>Dip a few beaks gently and see that the others copy them.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Crop</h3>
+                                <p>By the next day it should feel full and soft, not empty or hard.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Receive Chicks<br>Without Delay</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Prepare the room before the transport leaves.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Warm</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Heat the brooder and litter several hours in advance.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Water</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Set out clean drinkers that small birds can reach but not fall into.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Scatter starter on paper and refill it in small portions.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Ethiopia know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Ethiopia, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>Hatcheries and poultry distributors in Ethiopia usually stock our chick range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers get support from day one until market age.</p>
+                <h2>Raising Strong Chicks From Hatchery to Household</h2>
+                <p>A cold chick neither drinks nor eats enough. A chick feed manufacturer in Ethiopia should ask about the brooder before naming a vitamin. Around 32 to 33 degrees at chick level suits the first days and is then lowered step by step. In cool highland towns the night is the test, while lowland rooms may overheat at noon.</p>
+                <p>Behaviour shows whether the temperature is right. Chicks piled together are cold, those pressed against the wall with open beaks are hot, and a quiet, even spread shows comfort. Look at them late in the evening and again before dawn. Move the heat source or the guard ring instead of waiting for losses.</p>
+                <p>Water quality varies between a town supply, a hand pump and a river. Use the cleanest source available and wash drinkers daily with a brush. Vitamins should dissolve fully and be used on the day they are mixed. Offer plain water after the course, because more days do not mean better growth.</p>
+                <p>Starter feed has to provide the protein, energy and minerals that a chick needs. Kitchen scraps or whole grain cannot replace it in the early weeks. Buy fresh bags, keep them dry and check the date. Vitamins in water are a short addition after transport or stress, never the main diet.</p>
+                <p>Growers who raise birds for village families carry special responsibility. Chicks sold too young, without vaccination or feathers, often die in the first cold week. Agree on an age, a vaccine record and simple advice for the buyer. Families can then prepare a night shelter and protect the birds from cats, dogs and birds of prey.</p>
+                <p>Losses need numbers. Count deaths each day and note age, weather, feed and signs. Blood in the droppings, paralysis, gasping or a sudden jump in deaths calls for a vet and, if possible, a laboratory examination. Liver and kidney support may be used on advice during recovery, but it does not treat an infection.</p>
+                <p>Older birds are covered at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and the amino acid liquid is explained at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Within the first weeks, chick feed vitamins should remain a small part of the plan, behind heat, clean water, starter and vaccination.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ethiopia</li>
+                    <li><i class="fas fa-check-circle"></i> Soluble early vitamins</li>
+                    <li><i class="fas fa-check-circle"></i> Liver and kidney support</li>
+                    <li><i class="fas fa-check-circle"></i> Short course by the label</li>
+                    <li><i class="fas fa-check-circle"></i> For farms and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded in India</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Ethiopia</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Ethiopia. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Ethiopia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Ethiopia</h2>
+                <p>Let us know chicks per batch, transport distance and type of drinker. A chick feed supplier in Ethiopia can then work out how much product one course requires and which pack size avoids leftovers.</p>
+                <p>Dealers who sell live chicks can add a one-page care sheet. Chick feed vitamins should appear on it only after heat, water and starter have been explained.</p>
+                <p>Keep opened packs closed, dry and away from children.</p>
+                <p>Products for later stages:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Ethiopia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an early vitamin pack in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Ethiopia</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Ethiopia for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Ethiopia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Ethiopia</h2>
+                <p>Vitamin products need dry packing, a clear expiry date and enough remaining shelf life for inland distribution. Discuss all three with a chick feed exporter in Ethiopia before your importer approves the label.</p>
+                <p>General steps are on the page for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export customers</a>.</p>
+                <p>When is your next hatch or delivery? <a href="../contact-us.php" title="Contact Us">Give us the bird numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>What do newly delivered chicks need first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>Warmth and clean water at once, followed by starter feed. A vitamin course may be added for the days stated on the label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>At what age can chicks go to village homes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>When they are feathered, vaccinated and used to eating by themselves. Ask a poultry adviser for the right age for your breed and climate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can vitamins be mixed for several days?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ethiopia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Ethiopia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. Prepare a fresh solution daily. A chick feed supplier in Ethiopia should state the exact amount per litre.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can hatcheries buy larger packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Ethiopia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Pack size can be discussed for each product. Contact us as a chick feed exporter in Ethiopia with your weekly number of chicks.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "What do newly delivered chicks need first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "Warmth and clean water at once, followed by starter feed. A vitamin course may be added for the days stated on the label."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "At what age can chicks go to village homes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "When they are feathered, vaccinated and used to eating by themselves. Ask a poultry adviser for the right age for your breed and climate."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can vitamins be mixed for several days?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ethiopia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Ethiopia, we plan every delivery so your stock reaches you on time."
+        "text": "No. Prepare a fresh solution daily. A chick feed supplier in Ethiopia should state the exact amount per litre."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can hatcheries buy larger packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Ethiopia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Pack size can be discussed for each product. Contact us as a chick feed exporter in Ethiopia with your weekly number of chicks."
       }
     }
   ]

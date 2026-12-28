@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Eswatini | Varah";
-  $description = "Looking for animal feed supplements in Eswatini? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Eswatini | Varah";
+  $description = "Animal feed supplements from India for Eswatini importers, farm shops, feed mills, vets and keepers of cattle, goats and poultry, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Eswatini,Animal feed supplements supplier in Eswatini,Animal feed supplements exporter in Eswatini,Third party manufacturing of animal feed supplements in Eswatini,Private label animal feed supplements in Eswatini,Veterinary feed supplements Eswatini";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Eswatini - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Eswatini</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Cattle, Goat, Dairy and Poultry Products for the Highveld, Middleveld and Lowveld</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Eswatini, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Eswatini is a small country, yet its farms range from cool, wet highveld to hot, dry lowveld. Most cattle graze communal land, while ranches, dairies and poultry units buy more of their feed. For importers, feed mills, vets and farm shops that need an animal feed supplements manufacturer in Eswatini, VARAH HEALTHCARE makes ruminant and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, farm shops and vets</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, dairy cows, layers and broilers</li>
+                            <li><i class="fas fa-check"></i> Made in India, with registration checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Pack sizes for homesteads, ranches and poultry units</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">How Altitude Changes the Feeding Plan</h2>
+                    <p class="vpro-science-desc">The three main farming zones do not run short at the same time.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Eswatini starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Highveld</h3>
+                                <p>Rainfall is higher, but the sour grass loses much of its feeding value in winter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Middleveld</h3>
+                                <p>Maize fields and grazing sit close together, so crop residues matter after harvest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Lowveld</h3>
+                                <p>Grazing holds its quality longer, although drought and heat can leave too little of it.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Narrowing Down<br>the Product List</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Work from the animal towards the pack.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Group</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Count breeding cows, young stock, goats and birds separately.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Set the present diet beside what each group needs.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Select</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Choose one product for each gap that has been identified.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Eswatini need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Eswatini, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Eswatini that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>Selecting Supplements for Mixed Farming in Eswatini</h2>
+                <p>Many homesteads keep cattle, a few goats and some hens, while a commercial farm may keep only one species. An animal feed supplements manufacturer in Eswatini's market has to serve both without mixing up their needs. The first task is to separate ruminant products from poultry products. The second is to find out which months of the year leave each group short of feed.</p>
+                <p>Winter is the difficult season for grazing stock. Little rain falls between about May and September, grass turns fibrous and its protein and phosphorus decline. A mineral supplies only part of what is missing. Cattle also need enough roughage and a source of protein, otherwise they continue to lose weight however good the supplement is.</p>
+                <p>Local by-products can reduce the cost of a ration. Maize stover fills the rumen, and molasses from the sugar industry adds energy and makes dry feed more palatable. Neither is balanced. Molasses contains little protein or phosphorus, and too much of it upsets digestion. It should be introduced slowly and fed in limited amounts with plenty of roughage.</p>
+                <p>Ticks and the diseases they carry, heartwater among them, are a matter for the veterinarian and the dipping programme. A feed supplement does not control ticks and must never be sold for that purpose. An animal with fever, nervous signs or sudden weakness needs an examination on the same day.</p>
+                <p>Shops serving rural customers do best with a compact range. A ruminant mineral, a rumen product, early vitamins for chicks and one item for laying hens cover most common requests. Staff can then learn each dose properly. Clear directions in English, with siSwati added where the importer advises it, help every household to measure correctly.</p>
+                <p>Every product has its own species list. The mineral mixture is made for ruminants and is unsuitable for poultry, while the poultry liquid is not for cattle or goats. Sheep need a copper check before any mineral is introduced. Where a farm keeps other animals, use a product only if the label names them.</p>
+                <p>Grazing herds can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, stock on changing diets with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flocks with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements earn their place when a real shortage has been found and the daily amount is measured.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Eswatini</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified production</li>
+                    <li><i class="fas fa-check-circle"></i> Separate ruminant and poultry lines</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-tested and coded goods</li>
+                    <li><i class="fas fa-check-circle"></i> Existing or custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed packs from India</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Eswatini</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Eswatini. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Eswatini means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Describe your customers, their animals and the zone where they farm. An animal feed supplements supplier in Eswatini can use this to propose a first range and realistic pack sizes.</p>
+                <p>Demand is seasonal, so purchases should be as well. Animal feed supplements for grazing cattle need to be in the shop before the grass declines, while poultry items sell all year.</p>
+                <p>Keep sacks on pallets, away from walls and out of the afternoon sun.</p>
+                <p>Where to look next:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For small dairies.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Eswatini, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Businesses with their own name in the trade may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packs</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Eswatini</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Eswatini for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Eswatini keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Eswatini has no coast, so goods land at a port in a neighbouring country and finish the journey by road. Before choosing an animal feed supplements exporter in Eswatini, ask your importer which product papers are required for entry and for transit.</p>
+                <p>How an order moves forward is shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a suggested product list, <a href="../contact-us.php" title="Contact Us">tell us what you keep or sell</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Does Varah have a factory or office in Eswatini?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. Everything is produced at Pilkhani, Saharanpur, India, and reaches the country through the buyer's own importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can molasses replace a mineral supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>No. Molasses mainly supplies energy and contains very little phosphorus. A herd may need both, together with roughage and a protein source.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which product suits goats and which suits hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Eswatini, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Eswatini, we plan every delivery so your stock reaches you on time.</p>
+                        <p>They need different items. An animal feed supplements supplier in Eswatini should offer a ruminant product for goats and a poultry product for hens, each with its own dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>How can a shop request prices?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Eswatini, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Send the product names, pack sizes, quantities and importer details. Contact us as an animal feed supplements exporter in Eswatini and we will prepare a written quotation.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Does Varah have a factory or office in Eswatini?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. Everything is produced at Pilkhani, Saharanpur, India, and reaches the country through the buyer's own importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can molasses replace a mineral supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "No. Molasses mainly supplies energy and contains very little phosphorus. A herd may need both, together with roughage and a protein source."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which product suits goats and which suits hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Eswatini, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Eswatini, we plan every delivery so your stock reaches you on time."
+        "text": "They need different items. An animal feed supplements supplier in Eswatini should offer a ruminant product for goats and a poultry product for hens, each with its own dose."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "How can a shop request prices?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Eswatini, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Send the product names, pack sizes, quantities and importer details. Contact us as an animal feed supplements exporter in Eswatini and we will prepare a written quotation."
       }
     }
   ]

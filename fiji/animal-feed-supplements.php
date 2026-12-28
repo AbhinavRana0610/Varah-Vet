@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Fiji | Varah";
-  $description = "Looking for animal feed supplements in Fiji? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Fiji | Varah";
+  $description = "Animal feed supplements from Varah Healthcare, India, for Fiji importers, feed mills, farm shops and cattle, goat, sheep and poultry keepers.";
   $keyword = "Animal feed supplements manufacturer in Fiji,Animal feed supplements supplier in Fiji,Animal feed supplements exporter in Fiji,Third party manufacturing of animal feed supplements in Fiji,Private label animal feed supplements in Fiji,Veterinary feed supplements Fiji";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Fiji - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Fiji</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">One Product Range for Island Dairies, Beef Herds, Goat Farms and Poultry Units</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Fiji, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Farm size in Fiji runs from a few tethered goats behind a house to commercial dairy, beef and poultry units. Rainfall changes just as sharply from one coast to the other. For importers, feed mills, co-operatives and farm shops that need an animal feed supplements manufacturer in Fiji, VARAH HEALTHCARE produces cattle, goat, sheep and poultry items at Saharanpur, India, and shares composition data for the import review.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, mills, co-operatives and farm retailers</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep, layers, broilers and chicks</li>
+                            <li><i class="fas fa-check"></i> Made in India, entry checks completed by your importer</li>
+                            <li><i class="fas fa-check"></i> Powders and liquids chosen by species and local ration</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Shapes Feeding Across the Islands</h2>
+                    <p class="vpro-science-desc">Three conditions decide most product choices.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Fiji starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Rainfall Side</h3>
+                                <p>Windward pasture grows for most of the year, while leeward pasture slows in the drier months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Farm Scale</h3>
+                                <p>A household flock and a broiler company need different packs and directions.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Distance by Sea</h3>
+                                <p>Every pack arrives by ship, and some travel on again between islands.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>From Farm Need<br>to Product List</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Work through these points in order.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Write down the species, head count, present ration and the problem seen.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Shortlist</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Select only the items that supply something the ration lacks.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Clear</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Have the importer confirm permits, ingredients and label before ordering.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Fiji need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Fiji, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Fiji combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Building a Useful Supplement Range for Fiji</h2>
+                <p>Buyers often ask for a full catalogue when two or three products would serve their customers better. An animal feed supplements manufacturer in Fiji's market should first learn who will use the goods. A milk producer on the wet side, a cane grower with six bullocks and a layer farm have little in common.</p>
+                <p>Pasture supplies most of the diet for cattle, goats and sheep. Guinea grass, koronivia grass and leucaena all have value when they are grazed at the right stage. Mature grass is bulky and low in protein, so animals can feel full and still lose weight. Minerals cannot make up for missing protein or energy, and the forage has to be corrected first.</p>
+                <p>Local by-products reduce the need for imported feed. Sugar cane tops add roughage, molasses adds energy, copra meal adds protein, and dried cassava peel adds starch. Fresh cassava material can release cyanide, so it needs proper drying, and any copra meal with mould or a rancid smell should be rejected. New feeds are best introduced over two to three weeks.</p>
+                <p>Poultry must be planned apart from ruminants. Commercial birds normally eat complete compound feed, which already holds vitamins and minerals. Household hens live on scraps, coconut and what they find. A water or feed product may help either group for a limited time, but a cattle mineral must never be given to birds.</p>
+                <p>Entry conditions come ahead of price. Fiji is strict about animal and plant health, and feed products can carry both kinds of risk. The authorised importer should put the composition, any ingredient of animal origin, the label and the claims before the competent authority. Our range is not presented as registered or permitted there, and no order should be placed until the answer is known.</p>
+                <p>Storage decides how much value reaches the animal. Damp air cakes powder once a bag is open. Shops can choose pack sizes that customers finish within weeks, keep them on racks and sell the oldest batch first.</p>
+                <p>Ruminant farms can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, mixed farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and bird keepers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements earn their place when the shortage is known, the dose is measured and the result is written down.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Fiji</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified production units</li>
+                    <li><i class="fas fa-check-circle"></i> Separate ruminant, calf and poultry products</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed packs with a batch code</li>
+                    <li><i class="fas fa-check-circle"></i> Standard or custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Written quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Fiji</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Fiji. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Fiji means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Tell us which islands you serve, the main species and the volume expected in a year. An animal feed supplements supplier in Fiji can work from that to a short list with sensible pack sizes.</p>
+                <p>Many shops sell to dairy, goat and poultry customers across the same counter. Animal feed supplements should then be shelved by species, so that nobody takes a cattle product home for hens.</p>
+                <p>Ask staff to read the species line aloud at the sale.</p>
+                <p>Main product groups:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Fiji, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Retail groups can also ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Fiji</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Fiji for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Fiji keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Our part is to manufacture, test, pack and document the goods in India. Companies looking for an animal feed supplements exporter in Fiji should name their importer in the first message, because that business has to obtain the entry conditions.</p>
+                <p>Shipping steps are set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which animals do your customers keep? <a href="../contact-us.php" title="Contact Us">Send us a short list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Does Varah have an office or store in Fiji?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. Everything is made at Pilkhani, Saharanpur, in India, and local sale is handled by the importer or buyer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Which product should a mixed farm look at first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Usually a ruminant mineral for cattle, goats and copper-checked sheep, with a separate poultry product only if the flock needs one.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can an order be placed before the permit is ready?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Fiji, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Fiji, we plan every delivery so your stock reaches you on time.</p>
+                        <p>We advise against it. An animal feed supplements supplier in Fiji should wait until the importer has confirmed entry conditions, ingredients and label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What should an enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Fiji, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Species, product type, yearly volume, pack size and importer. Contact us as an animal feed supplements exporter in Fiji with these details.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Does Varah have an office or store in Fiji?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. Everything is made at Pilkhani, Saharanpur, in India, and local sale is handled by the importer or buyer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Which product should a mixed farm look at first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Usually a ruminant mineral for cattle, goats and copper-checked sheep, with a separate poultry product only if the flock needs one."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can an order be placed before the permit is ready?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Fiji, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Fiji, we plan every delivery so your stock reaches you on time."
+        "text": "We advise against it. An animal feed supplements supplier in Fiji should wait until the importer has confirmed entry conditions, ingredients and label."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What should an enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Fiji, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Species, product type, yearly volume, pack size and importer. Contact us as an animal feed supplements exporter in Fiji with these details."
       }
     }
   ]
