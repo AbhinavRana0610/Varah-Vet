@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in El Salvador | Varah";
-  $description = "Looking for animal feed supplements in El Salvador? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in El Salvador | Varah";
+  $description = "Animal feed supplements from India for El Salvador importers, feed mills, farm shops, cattle and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in El Salvador,Animal feed supplements supplier in El Salvador,Animal feed supplements exporter in El Salvador,Third party manufacturing of animal feed supplements in El Salvador,Private label animal feed supplements in El Salvador,Veterinary feed supplements El Salvador";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in El Salvador - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in El Salvador</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Cattle, Goat, Sheep and Poultry Supplements for a Country of Small and Medium Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in El Salvador, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Farmland in El Salvador is shared among many small and medium holdings, and cattle, maize, sorghum and hens are often found on the same property. Supplements therefore have to suit mixed farms as well as commercial poultry houses. For importers, feed mills, farm shops and producers that need an animal feed supplements manufacturer in El Salvador, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, farm shops and producer groups</li>
+                            <li><i class="fas fa-check"></i> For dual-purpose cattle, goats, sheep, broilers and layers</li>
+                            <li><i class="fas fa-check"></i> Produced in India, with registration confirmed by the importer</li>
+                            <li><i class="fas fa-check"></i> Product lists prepared by species and by season</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Changes Between Rain and Drought</h2>
+                    <p class="vpro-science-desc">The same herd needs a different plan in each period.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in El Salvador starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Rainy Months</h3>
+                                <p>Pasture grows fast, and its water content can be high.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Midsummer Dry Spell</h3>
+                                <p>A break in the rains may damage maize and slow regrowth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Long Dry Season</h3>
+                                <p>Standing grass loses protein, so stored fodder carries the herd.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>List, Compare<br>and Select</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Begin with the feed already on the farm.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: List</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Write down residues, silage, pasture, molasses and bought feed.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Set these against the needs of each animal group.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Select</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Pick one product for the clearest remaining gap.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in El Salvador need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in El Salvador, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in El Salvador combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Choosing Supplements for Mixed Farms and Commercial Flocks</h2>
+                <p>A farm with twelve cows, a few goats and forty hens cannot use one product for all of them. An animal feed supplements manufacturer in El Salvador's market should separate the species before discussing quantity. Ruminants need minerals and rumen support, while birds depend on complete feed. Copper that suits cattle can harm sheep, so labels must be read each time.</p>
+                <p>Crop residues are a major dry-season resource. Maize stalks and sorghum stubble fill the rumen but supply little protein, phosphorus or vitamin A. Molasses adds quick energy without correcting that shortage. A protein source has to be planned first, and only then does a mineral or vitamin product have a sound base to work on.</p>
+                <p>Farmers can prepare for the dry months while rain is still falling. Fodder sorghum cut at the right stage makes useful silage, and surplus grass can be conserved during dry intervals. A simple store of feed protects milk income better than emergency purchases in March, when many neighbours are looking for the same fodder.</p>
+                <p>Commercial broiler and egg farms work to another rhythm. Their feed changes with bird age rather than with the weather, although heat still reduces intake. Mills need inclusion rates, carrier details and batch analysis. Backyard keepers need a small pack, a clear dose and the reminder that household scraps are not a balanced diet.</p>
+                <p>Every product sold in the country needs a responsible importer. That company confirms the feed category, registration, ingredients, Spanish label and permitted claims with the competent authority. Varah Healthcare contributes the composition, specification and batch analysis. We have no office or approval in the country, and we say so before any quotation is discussed.</p>
+                <p>Supplements are not a treatment for sick animals. Fever, sudden weakness, bloody dung or several deaths in a flock call for a veterinarian. Once the cause is known, a nutritional product may support recovery. Shops that ask about symptoms before selling a bottle give their buyers a better service.</p>
+                <p>Compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> to see the main groups. Animal feed supplements earn their place when a farm knows what it lacks, measures the daily amount and checks the result after some weeks.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of El Salvador</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Ranges for ruminants and poultry</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
+                    <li><i class="fas fa-check-circle"></i> Sealed packs in several sizes</li>
+                    <li><i class="fas fa-check-circle"></i> Written quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in El Salvador</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across El Salvador. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in El Salvador means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Tell us the species, animal numbers and usual feeds in the wet and dry months. With this information an animal feed supplements supplier in El Salvador can shorten a long catalogue to a few relevant items.</p>
+                <p>Farm shops usually serve cattle owners and poultry keepers at one counter. Animal feed supplements should be shelved by species there, with Spanish directions facing the buyer.</p>
+                <p>Keep stock dry, shaded and off the floor during the rains.</p>
+                <p>Main product groups:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in El Salvador, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Distributors with a known name can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in El Salvador</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in El Salvador for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in El Salvador keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Goods are made, tested and packed in India, and the importer handles entry and local sale. When you write to an animal feed supplements exporter in El Salvador, include the importer's name, the products and the expected quantity.</p>
+                <p>The order sequence is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Send us your species and feed list. <a href="../contact-us.php" title="Contact Us">Contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Where are the products made?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>All products come from our units at Pilkhani, Saharanpur, India. Varah Healthcare has no factory or branch in El Salvador.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Which product should a mixed farm buy first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Start with the group that has the clearest shortage. An animal feed supplements supplier in El Salvador should ask about forage and concentrate before suggesting an item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is molasses enough for cattle in the dry season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across El Salvador, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in El Salvador, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. It supplies energy but very little protein. Cattle also need roughage, a protein source, minerals and plenty of water.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What does an importer receive for review?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in El Salvador, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>We provide the composition, specification and batch analysis for the chosen items. Contact us as an animal feed supplements exporter in El Salvador with your product list.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Where are the products made?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "All products come from our units at Pilkhani, Saharanpur, India. Varah Healthcare has no factory or branch in El Salvador."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Which product should a mixed farm buy first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Start with the group that has the clearest shortage. An animal feed supplements supplier in El Salvador should ask about forage and concentrate before suggesting an item."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is molasses enough for cattle in the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across El Salvador, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in El Salvador, we plan every delivery so your stock reaches you on time."
+        "text": "No. It supplies energy but very little protein. Cattle also need roughage, a protein source, minerals and plenty of water."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What does an importer receive for review?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in El Salvador, we provide export-grade packaging and the documentation international buyers need."
+        "text": "We provide the composition, specification and batch analysis for the chosen items. Contact us as an animal feed supplements exporter in El Salvador with your product list."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer GQ | Varah";
-  $description = "Looking for growth promoter supplements in Equatorial Guinea? Varah Healthcare offers third-party manufacturing for faster growth.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Equatorial Guinea | Varah";
+  $description = "Growth promoter supplements from India for Equatorial Guinea broiler growers, calf keepers, vets and importers: poultry liquid and Calf Expert by Varah.";
   $keyword = "Growth Promoter Supplements manufacturer in Equatorial Guinea,Growth Promoter Supplements supplier in Equatorial Guinea,Growth Promoter Supplements exporter in Equatorial Guinea,Third party manufacturing of growth promoter supplements in Equatorial Guinea,Private label growth promoter supplements in Equatorial Guinea";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Equatorial Guinea - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Equatorial Guinea - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Equatorial Guinea - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Equatorial Guinea</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">Amino Acid Liquid for Poultry and the Herbal Product Calf Expert for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Equatorial Guinea, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>Broilers and calves both need steady feeding in the heat of Equatorial Guinea, but they digest feed in different ways and need entirely different formulas. For broiler growers, calf keepers, vets and importers that need a growth promoter supplements manufacturer in Equatorial Guinea, VARAH HEALTHCARE offers a nutrient liquid for poultry and Calf Expert for calves, both made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Poultry liquid with soya protein hydrolysate</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, 500 ml and 1 litre</li>
+                            <li><i class="fas fa-check"></i> No antibiotic or hormone listed in either formula</li>
+                            <li><i class="fas fa-check"></i> Permitted product name confirmed by the importer</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Equatorial Guinea - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Equatorial Guinea - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Two Products With Different Uses</h2>
+                    <p class="vpro-science-desc">The animal on the label decides the choice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Equatorial Guinea starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>For Poultry</h3>
+                                <p>Amino acids and vitamins in liquid form, for birds only.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>For Calves</h3>
+                                <p>Herbs, vitamins and minerals in a separate product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>For Goats and Sheep</h3>
+                                <p>Neither product is meant for kids or lambs, so ask a vet about their diet.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Check Growth<br>With Simple Records</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Good notes prevent wrong conclusions.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Take a sample of birds weekly, or tape each calf monthly.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Use breed, age, feed and season when reading the result.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Continue only if health, growth and cost justify it.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Equatorial Guinea are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Equatorial Guinea, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Buyers in Equatorial Guinea use this range for both birds and animals, so it fits well with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flock health and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily herd nutrition.</p>
+                <h2>Better Conditions for Broilers and Calves to Grow</h2>
+                <p>The product name needs explaining from the start. In many places a growth promoter means an antibiotic or a hormone. A growth promoter supplements manufacturer in Equatorial Guinea's market should make clear that these two formulas list neither. They supply nutrients and herbs for a limited time. The importer confirms whether the name itself may be used or another description is needed.</p>
+                <p>Broiler growth depends first on feed intake. Heat, stale feed, crowded feeders and warm water all reduce it. Raise feeders with the birds, clean drinkers daily and provide air movement during still evenings. When these points are in order, the poultry liquid can add amino acids and vitamins for the short course on its label.</p>
+                <p>The formula includes soya protein hydrolysate, which means soya protein broken into smaller parts. It does not replace the protein in a finisher or starter ration. If the feed is already balanced, extra use may bring no visible gain. Doubling the dose raises cost and can foul drinking lines, so stay with the stated amount.</p>
+                <p>A calf begins with colostrum. It should drink within the first hours, have its navel treated and lie on dry ground under cover. In very wet months, mud and flies weaken young calves quickly. Clean the feeding bucket after each use and separate any calf with diarrhoea from the others.</p>
+                <p>Calf Expert may be added once a calf is healthy, eating and old enough under the label. Diarrhoea, cough, fever or pale gums call for a vet, and a calf that cannot swallow must not be drenched. Cattle in forest zones can also carry trypanosomes, so poor growth should not simply be blamed on feeding.</p>
+                <p>Results need fair comparison. Birds from two chick deliveries may differ in weight before any product is given, and imported feed may change between batches. Record the starting weight, feed name, deaths and product dates. Several groups tell more than one, and even then no fixed gain can be promised.</p>
+                <p>The first days are described under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and later flock care under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves can be planned with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are an addition to good rearing, with a separate bottle, label and dose for each species.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Equatorial Guinea</li>
+                    <li><i class="fas fa-check-circle"></i> Amino acids and vitamins for birds</li>
+                    <li><i class="fas fa-check-circle"></i> Herbal Calf Expert for calves</li>
+                    <li><i class="fas fa-check-circle"></i> No listed antibiotics or hormones</li>
+                    <li><i class="fas fa-check-circle"></i> Separate directions by species</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Equatorial Guinea</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Equatorial Guinea. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Equatorial Guinea means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Name the species first, then the number, age and feed. A growth promoter supplements supplier in Equatorial Guinea can send the matching composition sheet and work out the amount for one course.</p>
+                <p>Broiler units may use the poultry product with several batches a year. Growth promoter supplements for calves may sell more slowly where cattle are few, so order less of them to avoid expired stock.</p>
+                <p>Place a poultry sign and a calf sign on separate shelves.</p>
+                <p>Products for the same animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle and goats.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Equatorial Guinea, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Another product name can be developed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packing</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Equatorial Guinea</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Equatorial Guinea for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Equatorial Guinea keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The name, ingredients and claims of both liquids should be checked before purchase. A growth promoter supplements exporter in Equatorial Guinea must send a separate data sheet for the poultry product and for Calf Expert.</p>
+                <p>The approval sequence appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To get the correct data sheet, <a href="../contact-us.php" title="Contact Us">state whether you keep birds or calves</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Is the poultry liquid also suitable for calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>No. It is for poultry only. Calf Expert is the separate product for calves, and it has its own label and dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Does either product contain antibiotics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>None is listed in either formula, and no hormone is listed. Ask for the composition sheet and let your importer review it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Why are my broilers growing slowly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Equatorial Guinea, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Equatorial Guinea, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Heat, stale feed, disease or poor chicks may be involved. A growth promoter supplements supplier in Equatorial Guinea should ask about these before selling a liquid.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>How do we order the two products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Equatorial Guinea, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>List them separately with pack size and quantity. Contact us as a growth promoter supplements exporter in Equatorial Guinea through your importer.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Is the poultry liquid also suitable for calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "No. It is for poultry only. Calf Expert is the separate product for calves, and it has its own label and dose."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Does either product contain antibiotics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "None is listed in either formula, and no hormone is listed. Ask for the composition sheet and let your importer review it."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Why are my broilers growing slowly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Equatorial Guinea, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Equatorial Guinea, we plan every delivery so your stock reaches you on time."
+        "text": "Heat, stale feed, disease or poor chicks may be involved. A growth promoter supplements supplier in Equatorial Guinea should ask about these before selling a liquid."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "How do we order the two products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Equatorial Guinea, we provide export-grade packaging and the documentation international buyers need."
+        "text": "List them separately with pack size and quantity. Contact us as a growth promoter supplements exporter in Equatorial Guinea through your importer."
       }
     }
   ]

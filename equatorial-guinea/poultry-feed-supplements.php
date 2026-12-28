@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer Equatorial Guinea | Varah";
-  $description = "Looking for poultry feed supplements in Equatorial Guinea? Varah Healthcare offers third-party manufacturing for better flock growth.";
+<?php $page_title = "Poultry Feed Supplements Exporter in Equatorial Guinea | Varah";
+  $description = "Poultry feed supplements from India for Equatorial Guinea egg and broiler units, shops, vets and importers: toxin, gut, liver and shell support by Varah.";
   $keyword = "Poultry Feed Supplements manufacturer in Equatorial Guinea,Poultry Feed Supplements supplier in Equatorial Guinea,Poultry Feed Supplements exporter in Equatorial Guinea,Third party manufacturing of poultry feed supplements in Equatorial Guinea,Private label poultry feed supplements in Equatorial Guinea";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Equatorial Guinea - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Equatorial Guinea - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Equatorial Guinea - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Equatorial Guinea</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Vitamin Support for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Equatorial Guinea, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Poultry in Equatorial Guinea ranges from a few hens behind the house to small commercial units that rely on imported feed. Both face heat, humidity and the risk of spoiled feed. For egg producers, broiler growers, vets, shops and importers that need a poultry feed supplements manufacturer in Equatorial Guinea, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For small commercial units and household flocks</li>
+                            <li><i class="fas fa-check"></i> For birds fed complete feed or a farm mixture</li>
+                            <li><i class="fas fa-check"></i> For hot spells, damp litter, weak shells and recovery</li>
+                            <li><i class="fas fa-check"></i> Products for mixing into feed or water</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Equatorial Guinea - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Equatorial Guinea - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Checks That Come Before a Supplement</h2>
+                    <p class="vpro-science-desc">Most of them take only a few minutes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Equatorial Guinea starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Open a Bag</h3>
+                                <p>Look for lumps, warmth, insects, mould and an old date.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Watch the Birds</h3>
+                                <p>Wings held away from the body and panting show heat stress.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Lift the Litter</h3>
+                                <p>It should crumble in the hand and not form a wet ball.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Use Flock Records<br>to Choose</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Three figures explain many problems.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Water</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Note daily use, as a change often appears before illness.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Compare intake with bird age and the weather.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Output</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Record eggs, weight and deaths for every group.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Equatorial Guinea need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Equatorial Guinea, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Healthy flocks begin with healthy chicks. Along with this range, buyers in Equatorial Guinea often choose our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding stage and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for better feed conversion.</p>
+                <h2>Protecting Imported Feed and the Birds That Eat It</h2>
+                <p>Compound feed that has crossed the sea is expensive, and spoilage wastes both money and health. A poultry feed supplements manufacturer in Equatorial Guinea's market should ask how feed is stored before recommending a toxin binder. Raise bags on pallets, keep them off the walls, use the oldest first and empty the feeders regularly. Fresh feed added over stale dust soon becomes musty.</p>
+                <p>Mould toxins cannot be seen, and clean-looking feed may still contain them. A binder can reduce the effect of certain toxins when it is mixed at the labelled rate. It does not act equally on every toxin and never makes visibly mouldy feed safe. Laboratory testing is the better choice when several flocks show poor intake or liver damage.</p>
+                <p>Heat stress is common in humid air because panting cools the bird less well. Low bird density, open sides, a shaded roof and cool water bring the greatest benefit. Move the main feeding to early morning and evening. Vitamins or electrolytes may support a flock through a hot period, but the course should have a clear end.</p>
+                <p>Loose droppings may result from heat, too much salt, coccidia, bacteria or a sudden change of feed. A vet can separate these causes with a post-mortem or a dropping test. Gut and liver products are more useful after that step. Any antibiotic needs veterinary instructions and a waiting period for eggs and meat.</p>
+                <p>Layers need a complete layer ration, coarse calcium and a steady day length. Pale or thin shells late in lay may be normal ageing, while a sudden change in young hens suggests disease, heat or a feed error. Shell support can then be used for a limited time, beside the correction of the actual cause.</p>
+                <p>Household hens gain from simple measures. Shut them in at night, feed a small amount of balanced ration, give clean water and keep wild birds and rats away from the feeder. Isolate purchased birds for two weeks. Unusual deaths should be reported to a vet promptly, and sick birds must not be sold.</p>
+                <p>Keepers of very young birds should open <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Broiler growers can compare <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and egg producers <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements have the best chance of helping when feed is fresh, litter is dry and the problem has been identified.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Equatorial Guinea</li>
+                    <li><i class="fas fa-check-circle"></i> Toxin, gut and liver support</li>
+                    <li><i class="fas fa-check-circle"></i> Shell, vitamin and water products</li>
+                    <li><i class="fas fa-check-circle"></i> Formats for feed and drinkers</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for farms and shops</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Equatorial Guinea</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Equatorial Guinea. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Equatorial Guinea means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Give bird type, age, number, current feed and recent changes. A poultry feed supplements supplier in Equatorial Guinea can use this to recommend one product instead of several with similar contents.</p>
+                <p>A unit that mixes its own feed needs a rate per tonne, while a household needs a rate per kilogram or litre. Poultry feed supplements should show the measure that the buyer will really use.</p>
+                <p>Never store supplements in the same room as wet litter or cleaning chemicals.</p>
+                <p>Products by bird and stage:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Equatorial Guinea, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Poultry firms can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">supplements under a farm brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Equatorial Guinea</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Equatorial Guinea for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Equatorial Guinea keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Binders, plant extracts and vitamins need separate ingredient checks by the importer. Ask a poultry feed supplements exporter in Equatorial Guinea for the composition and rate of use of each item, in writing.</p>
+                <p>Moisture protection for the voyage is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To narrow the choice, <a href="../contact-us.php" title="Contact Us">share recent flock records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Does a toxin binder make mouldy feed usable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>No. Visibly mouldy feed should be discarded. A binder is only a support against certain toxins at low levels and within its label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>How do I keep feed dry in the wet months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Use a sound roof, pallets, space from the wall and closed bags. Buy smaller quantities more often if the store is humid.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do complete feeds need extra vitamins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Equatorial Guinea, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Equatorial Guinea, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Not as routine. A poultry feed supplements supplier in Equatorial Guinea should read the feed label with you before adding a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can small poultry units order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Equatorial Guinea, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, through an importer or shop. Contact us as a poultry feed supplements exporter in Equatorial Guinea with flock size and product type.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Does a toxin binder make mouldy feed usable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "No. Visibly mouldy feed should be discarded. A binder is only a support against certain toxins at low levels and within its label."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "How do I keep feed dry in the wet months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Use a sound roof, pallets, space from the wall and closed bags. Buy smaller quantities more often if the store is humid."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do complete feeds need extra vitamins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Equatorial Guinea, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Equatorial Guinea, we plan every delivery so your stock reaches you on time."
+        "text": "Not as routine. A poultry feed supplements supplier in Equatorial Guinea should read the feed label with you before adding a product."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can small poultry units order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Equatorial Guinea, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, through an importer or shop. Contact us as a poultry feed supplements exporter in Equatorial Guinea with flock size and product type."
       }
     }
   ]

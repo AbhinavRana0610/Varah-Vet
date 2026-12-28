@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer SV | Varah";
-  $description = "Looking for private label animal feed supplements in El Salvador? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement in El Salvador | Varah";
+  $description = "Private label animal feed supplement manufacturer in El Salvador: Varah Healthcare, India, offers formula work, samples, tested batches and packing.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in El Salvador,Private Label Animal Feed Supplements supplier in El Salvador,Private Label Animal Feed Supplements exporter in El Salvador,Third party manufacturing of private label animal feed supplements in El Salvador,Private label private label animal feed supplements in El Salvador";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in El Salvador - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in El Salvador - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in El Salvador - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in El Salvador</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in El Salvador</h1>
+                    <p class="vpro-product-subtitle">Own-Brand Feed Supplements for Distributors, Feed Mills and Farm Shop Groups</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in El Salvador, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>Distances in El Salvador are short, and a distributor can know many of its farm shops and producers personally. That knowledge is a strong starting point for an own-brand product. For businesses that need a private label animal feed supplement manufacturer in El Salvador, VARAH HEALTHCARE offers custom formulas, samples, tested production, help with label content and sealed packing from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For distributors, feed mills, farm shops and producer groups</li>
+                            <li><i class="fas fa-check"></i> Existing formulas or a custom blend</li>
+                            <li><i class="fas fa-check"></i> Samples for approval before printing</li>
+                            <li><i class="fas fa-check"></i> Brand rights, registration and final claims handled by you</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in El Salvador - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in El Salvador - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Parts of a Complete Product Brief</h2>
+                    <p class="vpro-science-desc">A short written brief saves several rounds of changes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in El Salvador starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Animal and Purpose</h3>
+                                <p>Name one species group and one nutritional need.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Pack and Price Level</h3>
+                                <p>State the size, material and daily cost you aim for.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Market and Volume</h3>
+                                <p>Give the countries of sale and expected yearly quantity.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Define, Sample<br>and Pack</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Each decision is confirmed in writing.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Define</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Agree on composition, dose, pack and label content.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Sample</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Check colour, smell, mixing and pack closure.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Pack</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Fill, seal and code the batch after approval.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in El Salvador are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in El Salvador, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Brands in El Salvador that plan to sell in more than one country can also rely on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service for documentation and shipping, and can add our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> to their own range.</p>
+                <h2>Building an Own-Brand Range for Local Farms</h2>
+                <p>A brand is easier to launch when it answers one familiar request. A private label animal feed supplement manufacturer in El Salvador's market should ask what shops hear every week. It may be a mineral for cows on stalks, a vitamin for new chicks or rumen support for the first rains. One clear answer is better than ten weak ones.</p>
+                <p>Look at the products already on local shelves before choosing a formula. Compare nutrient content, daily dose, number of feeding days and the clarity of the directions. A pack may seem cheap because it holds little active material. Your own version should make the daily cost easy for a farmer to work out.</p>
+                <p>Custom formulas are possible, but they need a reason. Volcanic soils, cane by-products or a common concentrate may justify a different mineral balance if analysis supports it. An existing formula shortens development and gives the importer a finished data sheet to examine. The choice depends on volume, registration work and real nutritional value.</p>
+                <p>Spanish directions should use the words farmers use. State the dose with a familiar measure and also in grams or millilitres. Show the species clearly and give warnings the same visibility as benefits. Avoid any promise of cure, fixed milk gain or disease prevention. The importer has the final word on claims.</p>
+                <p>Packaging has a working life after the sale. A bag may stand in a humid storeroom, be opened with wet hands and closed with string. Test a sample under those conditions. Look for caking, torn seams, faded print and loose caps before artwork is ordered in quantity. A plain, strong pack protects your name.</p>
+                <p>Responsibilities need to be settled early. You choose and protect the trademark, approve artwork and arrange registration through the authorised importer. We source and check materials, manufacture, test, fill, seal and code. Minimum quantity, price basis and timeline are set out in a written quotation.</p>
+                <p>Many ranges begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and add <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> later. A private label animal feed supplement keeps its buyers when each batch looks, mixes and performs as the last one did.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of El Salvador</li>
+                    <li><i class="fas fa-check-circle"></i> Custom or existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples for approval</li>
+                    <li><i class="fas fa-check-circle"></i> Help with label content</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
+                    <li><i class="fas fa-check-circle"></i> Packs for shops and farms</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in El Salvador</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across El Salvador move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in El Salvador means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in El Salvador</h2>
+                <p>Send your brief with species, purpose, pack size and yearly volume. A private label animal feed supplement supplier in El Salvador can reply with a suitable existing formula or the points needed for a new one.</p>
+                <p>Shop groups should agree on one design before asking for prices. A private label animal feed supplement with many small variations raises printing cost and slows stock rotation.</p>
+                <p>Check that the brand name is free to use before artwork begins.</p>
+                <p>Products that can carry your brand:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For small dairies.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in El Salvador, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Browse every product group under <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in El Salvador</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in El Salvador for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in El Salvador keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in El Salvador</h2>
+                <p>Printed packs should be ordered only after the importer has cleared formula and text. Buyers who need a private label animal feed supplement exporter in El Salvador should also decide who keeps the print files and how changes are recorded.</p>
+                <p>Freight and papers are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>Send a short product brief to begin. <a href="../contact-us.php" title="Contact Us">Share your idea</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,41 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can I start with an existing formula?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>We dispatch across El Salvador, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in El Salvador, we plan every delivery so your stock reaches you on time.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
+                        <p>Yes. It is often the simpler choice, because the composition and data sheet are ready for the importer to review.</p>
                     </div>
                 </div>
 
@@ -301,17 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
+                        <p>You do, provided you have the right to use it. Trademark searches and registration are your responsibility.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
+                        <span>Can Spanish directions be printed on the pack?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in El Salvador, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. A private label animal feed supplement supplier in El Salvador should print the final text confirmed by the importer.</p>
+                    </div>
+                </div>
+
+                <div class="vpro-faq-item">
+                    <div class="vpro-faq-question">
+                        <span>What affects the minimum quantity?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="vpro-faq-answer">
+                        <p>Formula, pack type and printing all play a part. Contact us as a private label animal feed supplement exporter in El Salvador for a written quotation.</p>
                     </div>
                 </div>
             </div>
@@ -326,34 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can I start with an existing formula?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help with label and packaging design?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which areas do you deliver to?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We dispatch across El Salvador, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in El Salvador, we plan every delivery so your stock reaches you on time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a minimum order for private label?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
+        "text": "Yes. It is often the simpler choice, because the composition and data sheet are ready for the importer to review."
       }
     },
     {
@@ -361,15 +324,23 @@
       "name": "Who owns the brand name?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
+        "text": "You do, provided you have the right to use it. Trademark searches and registration are your responsibility."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
+      "name": "Can Spanish directions be printed on the pack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in El Salvador, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. A private label animal feed supplement supplier in El Salvador should print the final text confirmed by the importer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What affects the minimum quantity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Formula, pack type and printing all play a part. Contact us as a private label animal feed supplement exporter in El Salvador for a written quotation."
       }
     }
   ]
