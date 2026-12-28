@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer DO | Varah";
-  $description = "Looking for animal nutrition supplements in Dominican Republic? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements in Dominican Republic | Varah";
+  $description = "Animal nutrition supplements supplier in Dominican Republic: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and dealers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Dominican Republic,Animal Nutrition Supplements supplier in Dominican Republic,Animal Nutrition Supplements exporter in Dominican Republic,Third party manufacturing of animal nutrition supplements in Dominican Republic,Private label animal nutrition supplements in Dominican Republic";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Dominican Republic - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Dominican Republic - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Dominican Republic - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Dominican Republic</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support During Convalescence</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Dominican Republic, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>Tropical warmth allows ticks, worms and flies to stay active for most of the year, and animals can lose condition long before an owner calls for help. Nutrition has a role once treatment has begun. For veterinary practices, dealers, wholesalers and importers that need an animal nutrition supplements manufacturer in Dominican Republic, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, wholesalers, dealers and importers</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry named on the label</li>
+                            <li><i class="fas fa-check"></i> After parasites, wounds, difficult calving or a period of poor feed</li>
+                            <li><i class="fas fa-check"></i> To accompany veterinary care for a limited time</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Dominican Republic - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Dominican Republic - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Cases That Must Go to a Veterinarian</h2>
+                    <p class="vpro-science-desc">A supplement would only delay the help these animals need.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Dominican Republic starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Maggots in a Wound</h3>
+                                <p>Screwworm larvae feed on living tissue and need prompt treatment.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Red Urine With Fever</h3>
+                                <p>Tick-borne blood disease is one possible cause and can be fatal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Sudden Group Illness</h3>
+                                <p>Separate the animals, stop sales and inform the animal health service.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Examine, Treat<br>and Rebuild</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Feeding support is the last stage, not the first.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Record temperature, gum colour, dung, appetite and body weight.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Follow the prescription and complete every dose.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Offer palatable feed, water and one suitable supplement.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Dominican Republic increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Dominican Republic, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Many distributors in Dominican Republic offer our nutrition formulas together with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers can cover daily health, immunity and growth from one supplier.</p>
+                <h2>Using Recovery Products With a Clear Purpose</h2>
+                <p>Recovery is a process of days or weeks, and the needs of the animal change along the way. An animal nutrition supplements manufacturer in Dominican Republic's market should state where each product fits. Fluids and treatment belong to the first stage. Appetite, energy and vitamin support come next, while protein-rich feed does most of the work in rebuilding muscle.</p>
+                <p>Ticks take blood and can transmit infections that destroy red blood cells. An affected animal may be pale, breathless and unwilling to walk. Keep it calm, since forced movement can be fatal, and call a veterinarian. Iron may be useful after blood loss, but in diseases that destroy red cells its value has to be judged by the vet.</p>
+                <p>Every wound deserves attention in a climate with active flies. Check navels, dehorning sites, ear tag holes and tick bites daily. Screwworm is a serious concern in the Caribbean, and larvae should be collected and reported as the veterinarian directs. A vitamin product cannot close an infested wound or replace this inspection.</p>
+                <p>Liver support is often requested without a clear reason. Poor appetite may come from fluke, spoiled feed, toxic plants or a digestive upset. Remove doubtful feed first and let the veterinarian decide on tests. When the cause has been controlled, a liver product may be used for the number of days printed on its label.</p>
+                <p>Goats in the dry provinces can become weak through hunger alone, particularly late in pregnancy. Does carrying twins need more energy when there is least to browse. Small, frequent meals of good forage and some concentrate are the foundation. A doe that stops eating, grinds her teeth or lies down needs urgent care.</p>
+                <p>Clinics and dealers should avoid selling several tonics together. Many contain the same vitamins, and vitamins A and D can be harmful in excess. Write the product, dose and final day on the receipt. If the animal has not improved by then, the diagnosis should be reviewed instead of the bottle being renewed.</p>
+                <p>Healthy animals return to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and flock needs are covered by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are meant for a defined recovery period, after which ordinary good feeding should be enough.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Dominican Republic</li>
+                    <li><i class="fas fa-check-circle"></i> Iron, liver and vitamin options</li>
+                    <li><i class="fas fa-check-circle"></i> Oral products with label directions</li>
+                    <li><i class="fas fa-check-circle"></i> Pack sizes for clinics and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> Technical details for vets</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Dominican Republic</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Dominican Republic. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Dominican Republic means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Practices can send an animal nutrition supplements supplier in Dominican Republic a short description of their most frequent recovery cases, by species and season.</p>
+                <p>We reply with compositions, directions and available sizes. Animal nutrition supplements with overlapping vitamins are pointed out, so that a small range is enough.</p>
+                <p>Store liquids in the shade and note the opening date.</p>
+                <p>Products for the time after recovery:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Dominican Republic, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Wholesalers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a clinic range under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Dominican Republic</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Dominican Republic for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Dominican Republic keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The line between feed and veterinary medicine is drawn by local rules, not by the manufacturer. An importer who needs an animal nutrition supplements exporter in Dominican Republic should have ingredients and claims classified for every formula.</p>
+                <p>Read more about <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">preparing an export order</a>.</p>
+                <p>Request composition sheets for your review. <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>Can a supplement treat screwworm?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>No. Larvae must be removed and the wound treated under veterinary direction. Report the case as the animal health service requires.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Should every pale animal receive iron?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>No. Paleness can come from worms, ticks, injury or blood disease. An animal nutrition supplements supplier in Dominican Republic should ask for the diagnosis first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How long may a vitamin product be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Dominican Republic, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Dominican Republic, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Give it only for the days shown on the label. Longer use can lead to an excess of vitamins that the body stores.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can veterinary wholesalers order several items together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Dominican Republic, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, a mixed enquiry is possible. Contact us as an animal nutrition supplements exporter in Dominican Republic with quantities for each item.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "Can a supplement treat screwworm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "No. Larvae must be removed and the wound treated under veterinary direction. Report the case as the animal health service requires."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Should every pale animal receive iron?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "No. Paleness can come from worms, ticks, injury or blood disease. An animal nutrition supplements supplier in Dominican Republic should ask for the diagnosis first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How long may a vitamin product be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Dominican Republic, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Dominican Republic, we plan every delivery so your stock reaches you on time."
+        "text": "Give it only for the days shown on the label. Longer use can lead to an excess of vitamins that the body stores."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can veterinary wholesalers order several items together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Dominican Republic, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, a mixed enquiry is possible. Contact us as an animal nutrition supplements exporter in Dominican Republic with quantities for each item."
       }
     }
   ]

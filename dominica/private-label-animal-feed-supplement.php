@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer DM | Varah";
-  $description = "Looking for private label animal feed supplements in Dominica? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement Exporter in Dominica | Varah";
+  $description = "Private label animal feed supplement manufacturer in Dominica: Varah Healthcare, India, offers formulas, samples, batch tests and label help.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Dominica,Private Label Animal Feed Supplements supplier in Dominica,Private Label Animal Feed Supplements exporter in Dominica,Third party manufacturing of private label animal feed supplements in Dominica,Private label private label animal feed supplements in Dominica";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Dominica - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Dominica - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Dominica - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Dominica</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Dominica</h1>
+                    <p class="vpro-product-subtitle">Own-Brand Goat, Cattle and Poultry Products in Quantities That Can Be Sold</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Dominica, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>A farm shop in Dominica often knows its customers by name and hears quickly when a product fails. That closeness is a good basis for an own brand, provided the first range stays small. For businesses that need a private label animal feed supplement manufacturer in Dominica, VARAH HEALTHCARE offers formulas, samples, tested production, label guidance and packing from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For farm shops, importers, vets and farmer groups</li>
+                            <li><i class="fas fa-check"></i> Existing formulas or new ones made to a brief</li>
+                            <li><i class="fas fa-check"></i> Samples approved before labels are printed</li>
+                            <li><i class="fas fa-check"></i> Trademark and final claims stay with the brand owner</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Dominica - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Dominica - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Decide What the Brand Will Stand For</h2>
+                    <p class="vpro-science-desc">A few clear choices guide all later work.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Dominica starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>One Customer Group</h3>
+                                <p>Begin with goat keepers, egg producers or cattle owners, not all three.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>One Clear Benefit</h3>
+                                <p>State the nutritional purpose in words a new keeper understands.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>One Practical Pack</h3>
+                                <p>Choose a size that is easy to carry, close and finish.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Develop the Pack<br>and the Product Together</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A formula and its container have to suit each other.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Brief</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Give species, purpose, feed base, pack and yearly volume.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Test samples for smell, flow, mixing and closure.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Approve</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Sign off formula, label, quantity and batch standard.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Dominica are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Dominica, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Your own-brand range in Dominica does not have to stop at feed supplements. You can include our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and mineral support, and when you are ready to grow abroad, our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service handles international supply.</p>
+                <h2>Planning an Own-Brand Supplement for Dominica</h2>
+                <p>Start with the sales book. Requests from the past year show which products customers return for and which ones stood still. A private label animal feed supplement manufacturer in Dominica's market needs this information more than a logo.</p>
+                <p>Next, test the numbers. Multiply the likely users by the daily amount and the days of use, and compare the result with the minimum production quantity. Remember that Dominica is a small country and that stock ages. Where one island cannot absorb a run, the brand owner may ask importers elsewhere in the region whether they could use the same formula. Each country still needs its own approval.</p>
+                <p>Using an existing formula is usually the simplest route. A custom formula may be worthwhile when forage tests, a common concentrate or a vet's advice points to a specific gap. Changes affect cost, testing and shelf life, so ask for them only with a reason. For sheep, the total copper has to be reviewed. For poultry, a ruminant mineral is never the starting point.</p>
+                <p>Packs have to cope with wet hands, humid rooms and transport on winding roads. Compare a tub, a lined bag and a small pouch under real conditions for several weeks. Check that the scoop delivers the labelled amount and that the powder still flows after repeated opening. Ink should not run when the pack gets damp, since a keeper must be able to read the dose until the end.</p>
+                <p>Label text needs discipline. Give the species, composition, directions, warnings, storage, batch, expiry date and origin in plain English. Leave out promises of higher yields or claims against disease. The importer checks the wording with the competent authority, and the brand owner approves the artwork and protects the trademark. Varah helps with the content of the label.</p>
+                <p>After launch, keep a record of every batch sold. Note questions from users, damaged packs and repeat purchases. If a complaint arrives, the batch code shows which production run the pack came from.</p>
+                <p>Suitable first products can be found under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A private label animal feed supplement gains a lasting place when customers can store it, dose it and buy it again.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Dominica</li>
+                    <li><i class="fas fa-check-circle"></i> Existing and custom formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples before production</li>
+                    <li><i class="fas fa-check-circle"></i> Help with label content</li>
+                    <li><i class="fas fa-check-circle"></i> Tested and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP certified units</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Dominica</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Dominica move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Dominica means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Dominica</h2>
+                <p>Tell us who will buy the product, which animal it is for and how many packs could be sold each year. A private label animal feed supplement supplier in Dominica can then say whether an existing formula fits the plan.</p>
+                <p>Farmer groups may share one brand among several outlets. A private label animal feed supplement needs a single person to approve artwork, or small differences between shops will delay printing.</p>
+                <p>Keep the signed label file together with the approved sample.</p>
+                <p>Product types to consider for a brand:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Dominica, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>To see everything that can be branded, open <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the general product page</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Dominica</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Dominica for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Dominica keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Dominica</h2>
+                <p>Printing should wait until the importer has accepted formula and wording. If you need a private label animal feed supplement exporter in Dominica, build this review into your launch date.</p>
+                <p>Freight and papers are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>With a first product in mind, <a href="../contact-us.php" title="Contact Us">send your brief and estimated volume</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,41 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Is an own brand sensible for a very small market?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>We dispatch across Dominica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Dominica, we plan every delivery so your stock reaches you on time.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
+                        <p>It can be, with one or two products and careful quantities. Compare the minimum run with expected sales and the remaining shelf life.</p>
                     </div>
                 </div>
 
@@ -301,17 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
+                        <p>The buyer does. The buyer chooses and registers the trademark and is responsible, together with the importer, for final claims.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
+                        <span>Can I change the formula later?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Dominica, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, after a new review, sample and label check. A private label animal feed supplement supplier in Dominica should never change it without written approval.</p>
+                    </div>
+                </div>
+
+                <div class="vpro-faq-item">
+                    <div class="vpro-faq-question">
+                        <span>What do you need to prepare an offer?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="vpro-faq-answer">
+                        <p>Animal, purpose, pack, yearly volume and importer. Contact us as a private label animal feed supplement exporter in Dominica with these points.</p>
                     </div>
                 </div>
             </div>
@@ -326,34 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Is an own brand sensible for a very small market?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help with label and packaging design?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which areas do you deliver to?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We dispatch across Dominica, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Dominica, we plan every delivery so your stock reaches you on time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a minimum order for private label?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
+        "text": "It can be, with one or two products and careful quantities. Compare the minimum run with expected sales and the remaining shelf life."
       }
     },
     {
@@ -361,15 +324,23 @@
       "name": "Who owns the brand name?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
+        "text": "The buyer does. The buyer chooses and registers the trademark and is responsible, together with the importer, for final claims."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
+      "name": "Can I change the formula later?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Dominica, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, after a new review, sample and label check. A private label animal feed supplement supplier in Dominica should never change it without written approval."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do you need to prepare an offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Animal, purpose, pack, yearly volume and importer. Contact us as a private label animal feed supplement exporter in Dominica with these points."
       }
     }
   ]
